@@ -1,0 +1,94 @@
+{
+  "field": {
+    "field_highest_seed": [
+      {
+        "coefficient": 1,
+        "symmetric_indices": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "wedge_indices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "coefficient": -1,
+        "symmetric_indices": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "wedge_indices": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "coefficient": 1,
+        "symmetric_indices": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "wedge_indices": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "coefficient": -1,
+        "symmetric_indices": [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        "wedge_indices": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "field_raising_rank": 3,
+    "field_raising_rows": 3,
+    "field_weight": [
+      5,
+      1,
+      1,
+      1,
+      0
+    ],
+    "field_weight_columns": 4,
+    "five_B5_raising_checks_zero": true,
+    "physical_z5_B_weight_parity_note": "The B5 highest weight sum is even, whereas z^5 tensor (v1 wedge v2 wedge v3) has odd sum. A D5-only lowering path cannot give the physical pairing; a B5 fifth-root transport must be included before any longitudinal or selector claim.",
+    "source_domain": "H5(V) tensor Lambda3(V), then U composed with i_p"
+  },
+  "first_height_candidate": 0,
+  "passed": true,
+  "schema": "p06-grade10-q6-theta22-40010-highest-preflight-v1",
+  "scope": "Bounded unique h0 source preflight for the grade10 q6 40010 channel. Highest seeds are exact; the physical Clebsch, longitudinal normalization, common-A prime jet, C_sigma and selector are not tested.",
+  "theta": {
+    "theta10_highest_support": 34,
+    "theta10_raising_rank": 45,
+    "theta10_raising_rows": 75,
+    "theta10_weight_columns": 46,
+    "theta22_L6_divisor": 1,
+    "theta22_highest_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-highest.bin",
+    "theta22_highest_sha256": "332f1986bc4b82ba2a768342e4f619d155de951d8defb07f56817d71569f43d6",
+    "theta22_highest_support": 34,
+    "theta22_weight_columns": 46
+  }
+}

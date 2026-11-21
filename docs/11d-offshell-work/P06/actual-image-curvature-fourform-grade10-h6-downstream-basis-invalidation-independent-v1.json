@@ -1,0 +1,50 @@
+{
+  "branches": {
+    "minus": {
+      "all_eight_stale_basis_vectors_violate_corrected_h6": true,
+      "corrected_first_row_on_stale_selected2": [
+        "4257513358788246735974400000/216850272782351",
+        "-956434098303631118746080000/1517951909476457"
+      ],
+      "corrected_first_row_on_stale_selected8": [
+        "-41549650108892371353600000/24580184001097",
+        "-28789494720347831500800000/24580184001097",
+        "-35219485900559396766865920000/565344232025231",
+        "21266742140569305854115840000/24580184001097",
+        "132520055037121382400000/176835856123",
+        "-1472265640005834710931840000000/565344232025231",
+        "44908072137968857664901120000/319542392014261",
+        "-191981940330145032959518440000/51446325114296021"
+      ],
+      "old_three_rows_zero_on_stale_selected8": true
+    },
+    "plus": {
+      "all_eight_stale_basis_vectors_violate_corrected_h6": true,
+      "corrected_first_row_on_stale_selected2": [
+        "78203037247509784987238400000/279158110107383611",
+        "-15740576211436127906078880000/1954106770751685277"
+      ],
+      "corrected_first_row_on_stale_selected8": [
+        "-2457930499921016234311680000/10750320044681653",
+        "-1703084790485721576407040000/10750320044681653",
+        "50071188425409911033091840000/204256080848951407",
+        "-822058282513614872779554816000/204256080848951407",
+        "7839418244757765765120000/77340431976127",
+        "2513993405410777448180436480000/204256080848951407",
+        "-1394917983728079473208029184000/2655329051036368291",
+        "295573156315126413164670204000/18587303357254578037"
+      ],
+      "old_three_rows_zero_on_stale_selected8": true
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-h6-raw-three-row-preflight-v1.json": "38a827e854e3c845a027b91c7ac21b9b000cccce65e1e6f842e92020bba8fa1d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-two-row-necessary-binder-v1.json": "0490608ab2b5d894bca5db635db41eb61bce1c6daca28f0eccc2df773d467d92",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h6-three-row-two-rotor-independent-v2.json": "fd5b14bdf69fd6e2d346fefc02b7fbbb333c7a26a1e6fb0b394eb1773a3b3a70",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected11-all-image-factors-final-binder-v1.json": "e77a732b0880192c9c746987d9bf821042760dff5674c8a9c9916cb0751c8128",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-six-row-necessary-binder-v1.json": "d7ab4034d92fdd3cd42b9f6f2187d1ccb71c9f26a0f8ac178345f15812031fc5"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h6-downstream-basis-invalidation-independent-v1",
+  "scope": "Algebraic dependency invalidation only. The archived later selected8 and selected2 bases satisfy the old erroneous h6 row but violate the corrected literal h6 row, so their necessary-source interpretation is suspended pending a rebuilt chain. Individual raw target and ambient-zero receipts remain arithmetic data."
+}

@@ -1,0 +1,107 @@
+{
+  "complete_raw_weight_columns_zero_per_row": 335372,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n6-radial-wedge-independent-audit.json": "3afacfdbc2551e5568d787fb0b8ea89bf0d33865b7ad197f2c34e398fee4cac0",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "functional_cache": {
+        "currsize": 500000,
+        "hits": 423116,
+        "maxsize": 500000,
+        "misses": 4602837
+      },
+      "producer_sha256": "97fd6e10ff60b01a10b6180370284f0b2222295b404f6a0ad26d7af3ed148648",
+      "row": 1,
+      "sectors": [
+        {
+          "full_raw_weight_columns_zero": 57415,
+          "sector": "44x128"
+        },
+        {
+          "full_raw_weight_columns_zero": 110271,
+          "sector": "84x128"
+        },
+        {
+          "full_raw_weight_columns_zero": 57415,
+          "sector": "128x44"
+        },
+        {
+          "full_raw_weight_columns_zero": 110271,
+          "sector": "128x84"
+        }
+      ],
+      "unit_input_output": [
+        54817,
+        26898
+      ],
+      "unrestricted_control_exact": [
+        "0",
+        "-2640"
+      ]
+    },
+    {
+      "functional_cache": {
+        "currsize": 500000,
+        "hits": 423116,
+        "maxsize": 500000,
+        "misses": 4602837
+      },
+      "producer_sha256": "1d9cdebfd89012b087999e887d2f077686fa5a9d7647e35dcb773463ab79f11b",
+      "row": 2,
+      "sectors": [
+        {
+          "full_raw_weight_columns_zero": 57415,
+          "sector": "44x128"
+        },
+        {
+          "full_raw_weight_columns_zero": 110271,
+          "sector": "84x128"
+        },
+        {
+          "full_raw_weight_columns_zero": 57415,
+          "sector": "128x44"
+        },
+        {
+          "full_raw_weight_columns_zero": 110271,
+          "sector": "128x84"
+        }
+      ],
+      "unit_input_output": [
+        27031,
+        5739
+      ],
+      "unrestricted_control_exact": [
+        "0",
+        "1320"
+      ]
+    }
+  ],
+  "schema": "p06-grade16-h7-n6-full-independent-audit-v1",
+  "scope": "Separate complete 335,372-column raw target-weight scan on each of two h7 N6 rows, with independent physical tensor expansion, exact Morita covector, cached recursive W6 and full PBW selected-row support. This is an ambient zero-row proof before C_sigma or lattice restrictions; remaining lower h6 correction sectors and source target determinants are bound in separate receipts.",
+  "selected_full_PBW_Fhat_rows": {
+    "26898": [
+      [
+        26898,
+        660
+      ],
+      [
+        38433,
+        -660
+      ]
+    ],
+    "5739": [
+      [
+        5739,
+        660
+      ],
+      [
+        10647,
+        660
+      ]
+    ]
+  }
+}

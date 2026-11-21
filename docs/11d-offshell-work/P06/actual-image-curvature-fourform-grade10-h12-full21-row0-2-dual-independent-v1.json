@@ -1,0 +1,316 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-source-manifest.json": "1c4f616d2a8adcfb00a8ddc73112375a59e91674ab303813498c60b3a83e07b2",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-full38-source-line-v1.json": "9265a47713899bc64198d40bedcc2fe9311d26d5c3be692b7f88e5dcc210af68",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-source-guided-preflight-v1.json": "ae29fe9abe1e79ea5c55a8008ecf4ab3be1bd53a12cc1ff7e078cd3cf7225827",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-remaining-height-independent-inventory-v2.json": "db78ea6a163e8fa0fc7064919ad6976540a065e7009b9edcd90aff8d5c788d8d",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "full38_line_responses": {
+    "minus": 4530685750542336000,
+    "plus": 51958354280448000
+  },
+  "input": 0,
+  "normalization": "full PBW reverse row2 diagonal660; right-Q vacuum gives state32768:-1; pair-factorized H transpose, N-filter, Hinv transpose, divide by 2^(formal_degree/2+1)",
+  "output": 2,
+  "passed": true,
+  "schema": "p06-grade10-h12-full21-row0-2-dual-independent-v1",
+  "scope": "Exact one literal full-Fhat raw target row0 to2 on all21 h12 candidate source blocks. The formal source is reconstructed from each frozen cyclic payload at the common physical parameter, and dual exterior transport is independently pair-factorized. Ambient h11 correction and complete h10 selector quotient remain separate.",
+  "source_rows": [
+    {
+      "cyclic_payload_sha256": "6013bd9a868dfc5676d6f0d3e4c8ba7a4cb5e7a1e33c25d5b855fbfb8f9567a8",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 18,
+      "formal_support": 273564,
+      "index": 1,
+      "name": "q2-theta14-00010-s0-copy1",
+      "radical_degree": 10,
+      "raw_row_value": -2162688000
+    },
+    {
+      "cyclic_payload_sha256": "f35fde38339a01c5e99052eab860483052b73feef2e7e24bf3f55a4e4c3fed2d",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 18,
+      "formal_support": 6006,
+      "index": 2,
+      "name": "q2-theta14-00010-s0-copy2",
+      "radical_degree": 10,
+      "raw_row_value": 5913600
+    },
+    {
+      "cyclic_payload_sha256": "5634939cbac910ddbf154b642bb4a8d901cc36f5f54afd34c1ea0dd179c4b8a7",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 18,
+      "formal_support": 274318,
+      "index": 3,
+      "name": "q2-theta14-10100-s0-copy1",
+      "radical_degree": 10,
+      "raw_row_value": -7785676800
+    },
+    {
+      "cyclic_payload_sha256": "6aafbb3b25226f9b6e67fe587063f3ed8a5ce7ac23ad32a1896df1bd3c1939a9",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 14,
+      "formal_support": 135558,
+      "index": 10,
+      "name": "q4-theta18-20010-s0-copy1",
+      "radical_degree": 8,
+      "raw_row_value": -430848000
+    },
+    {
+      "cyclic_payload_sha256": "f989a34aa4a991bd829abd1882c6a4694ed6b2b235d25a65eed19d6d1ef0a614",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 14,
+      "formal_support": 217584,
+      "index": 11,
+      "name": "q4-theta18-20010-s0-copy2",
+      "radical_degree": 8,
+      "raw_row_value": 0
+    },
+    {
+      "cyclic_payload_sha256": "e6eac6fc63a39c6d281e3938891d05861ba32c9262080195ceb9e5f2f4f7679d",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 14,
+      "formal_support": 338852,
+      "index": 12,
+      "name": "q4-theta18-20010-s0-copy3",
+      "radical_degree": 8,
+      "raw_row_value": -176799744000
+    },
+    {
+      "cyclic_payload_sha256": "dfb6b4bfd592a6726177fb57c3126035371af1570670fc37f1b566c374fe2834",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 14,
+      "formal_support": 338852,
+      "index": 13,
+      "name": "q4-theta18-20010-s0-copy4",
+      "radical_degree": 8,
+      "raw_row_value": 703143936000
+    },
+    {
+      "cyclic_payload_sha256": "d0d0c369aad1370692868e734235099a8189556c5522be649cfa95ce29367c8e",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 14,
+      "formal_support": 326214,
+      "index": 14,
+      "name": "q4-theta18-30100-s0-copy1",
+      "radical_degree": 8,
+      "raw_row_value": -66664857600
+    },
+    {
+      "cyclic_payload_sha256": "319b73593427d6ee280fc3ac7c9d8179306f5ffce84808966411432c594bca89",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 14,
+      "formal_support": 278268,
+      "index": 15,
+      "name": "q4-theta18-30100-s0-copy2",
+      "radical_degree": 8,
+      "raw_row_value": -1784217600
+    },
+    {
+      "cyclic_payload_sha256": "821b994956b0c482a5cf98a10864c90a344d0a3f11d2924f57b7abcc466f13e4",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 14,
+      "formal_support": 273564,
+      "index": 16,
+      "name": "q4-theta18-00010-s1-copy1",
+      "radical_degree": 8,
+      "raw_row_value": -540672000
+    },
+    {
+      "cyclic_payload_sha256": "bfcf658c5cdadbd33a1ae4167cd174af107b8970805d04b3ba6545a96ce30d21",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 14,
+      "formal_support": 6006,
+      "index": 17,
+      "name": "q4-theta18-00010-s1-copy2",
+      "radical_degree": 8,
+      "raw_row_value": 1478400
+    },
+    {
+      "cyclic_payload_sha256": "81621b13180ee49222a1cc8811832a481d0d75750933db5d1cbe83d84d4da69d",
+      "dual_support": {
+        "formal": 12012,
+        "split": 3003,
+        "unit": 3003
+      },
+      "formal_degree": 14,
+      "formal_support": 274318,
+      "index": 18,
+      "name": "q4-theta18-10100-s1-copy1",
+      "radical_degree": 8,
+      "raw_row_value": -1946419200
+    },
+    {
+      "cyclic_payload_sha256": "62e18da7ed3b08765d0b478c1b86f93d9faaa1e45fc056489650f5d206ac6909",
+      "dual_support": {
+        "formal": 4004,
+        "split": 1001,
+        "unit": 1001
+      },
+      "formal_degree": 10,
+      "formal_support": 57406,
+      "index": 25,
+      "name": "q6-theta22-40010-s0-copy1",
+      "radical_degree": 6,
+      "raw_row_value": 278784000
+    },
+    {
+      "cyclic_payload_sha256": "50f68894237e92a52c4980937c9961f3c3d20e613f3c4a75f766746d122d8d30",
+      "dual_support": {
+        "formal": 4004,
+        "split": 1001,
+        "unit": 1001
+      },
+      "formal_degree": 10,
+      "formal_support": 32218,
+      "index": 26,
+      "name": "q6-theta22-20010-s1-copy1",
+      "radical_degree": 6,
+      "raw_row_value": 53856000
+    },
+    {
+      "cyclic_payload_sha256": "3468a92ec238fe5134e04ab0e49dad98a2233121b568d0d993ee90139260c653",
+      "dual_support": {
+        "formal": 4004,
+        "split": 1001,
+        "unit": 1001
+      },
+      "formal_degree": 10,
+      "formal_support": 45070,
+      "index": 27,
+      "name": "q6-theta22-20010-s1-copy2",
+      "radical_degree": 6,
+      "raw_row_value": 0
+    },
+    {
+      "cyclic_payload_sha256": "467456530422b9bf7cd24a869b704cbed17b766a47abe9b120dce664a0ab48a8",
+      "dual_support": {
+        "formal": 4004,
+        "split": 1001,
+        "unit": 1001
+      },
+      "formal_degree": 10,
+      "formal_support": 58030,
+      "index": 28,
+      "name": "q6-theta22-20010-s1-copy3",
+      "radical_degree": 6,
+      "raw_row_value": 1622016000
+    },
+    {
+      "cyclic_payload_sha256": "e7995b023a97de1e4717255ae869a93d0d99254b6259c8c1590c05e7eb5d5ba5",
+      "dual_support": {
+        "formal": 4004,
+        "split": 1001,
+        "unit": 1001
+      },
+      "formal_degree": 10,
+      "formal_support": 52784,
+      "index": 29,
+      "name": "q6-theta22-30100-s1-copy1",
+      "radical_degree": 6,
+      "raw_row_value": 446054400
+    },
+    {
+      "cyclic_payload_sha256": "4fd8d0cd591209d3f987a26811cec399b9de5aae6b217e88b341e0b66712287b",
+      "dual_support": {
+        "formal": 4004,
+        "split": 1001,
+        "unit": 1001
+      },
+      "formal_degree": 10,
+      "formal_support": 2002,
+      "index": 30,
+      "name": "q6-theta22-00010-s2-copy1",
+      "radical_degree": 6,
+      "raw_row_value": 1774080
+    },
+    {
+      "cyclic_payload_sha256": "6a405449e5fccbe0e2315cc12d3194d80457395a37a981cef28db9638db2ac48",
+      "dual_support": {
+        "formal": 364,
+        "split": 91,
+        "unit": 91
+      },
+      "formal_degree": 6,
+      "formal_support": 1118,
+      "index": 34,
+      "name": "q8-theta26-20010-s2-copy1",
+      "radical_degree": 4,
+      "raw_row_value": -2692800
+    },
+    {
+      "cyclic_payload_sha256": "2cbbb2d2c93297e632386543bd51b4ba49fc7cb75ee5c7b1fe4d00f06d8535a4",
+      "dual_support": {
+        "formal": 364,
+        "split": 91,
+        "unit": 91
+      },
+      "formal_degree": 6,
+      "formal_support": 182,
+      "index": 35,
+      "name": "q8-theta26-00010-s3-copy1",
+      "radical_degree": 4,
+      "raw_row_value": -147840
+    },
+    {
+      "cyclic_payload_sha256": "132e15c5bb38daf17fe1e5d695de54d1efbf9f4d4bf84bd7ad81503507fa56b5",
+      "dual_support": {
+        "formal": 4,
+        "split": 1,
+        "unit": 1
+      },
+      "formal_degree": 2,
+      "formal_support": 2,
+      "index": 37,
+      "name": "q10-theta30-00010-s4-copy1",
+      "radical_degree": 2,
+      "raw_row_value": 5280
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "entries": [
+    {
+      "all_mask_split_replay": false,
+      "formal_terms": 6006,
+      "height": 10,
+      "name": "q2-theta18-00010",
+      "single_formal_mask_canaries": 8,
+      "single_mask_cpp_matches": true,
+      "single_mask_nonzero_outputs": 8547,
+      "split_h10_terms": 3003
+    },
+    {
+      "all_mask_split_replay": false,
+      "formal_terms": 273564,
+      "height": 10,
+      "name": "q2-theta18-00010-copy1",
+      "single_formal_mask_canaries": 8,
+      "single_mask_cpp_matches": true,
+      "single_mask_nonzero_outputs": 14598,
+      "split_h10_terms": 158013
+    },
+    {
+      "all_mask_split_replay": false,
+      "formal_terms": 274318,
+      "height": 10,
+      "name": "q2-theta18-10100",
+      "single_formal_mask_canaries": 8,
+      "single_mask_cpp_matches": true,
+      "single_mask_nonzero_outputs": 14598,
+      "split_h10_terms": 236480
+    },
+    {
+      "all_mask_split_replay": true,
+      "formal_terms": 2002,
+      "height": 10,
+      "name": "q4-theta22-00010",
+      "single_formal_mask_canaries": 8,
+      "single_mask_cpp_matches": true,
+      "single_mask_nonzero_outputs": 602,
+      "split_h10_terms": 1001
+    },
+    {
+      "all_mask_split_replay": true,
+      "formal_terms": 182,
+      "height": 10,
+      "name": "q6-theta26-00010",
+      "single_formal_mask_canaries": 8,
+      "single_mask_cpp_matches": true,
+      "single_mask_nonzero_outputs": 76,
+      "split_h10_terms": 91
+    },
+    {
+      "all_mask_split_replay": true,
+      "formal_terms": 2,
+      "height": 10,
+      "name": "q8-theta30-00010",
+      "single_formal_mask_canaries": 2,
+      "single_mask_cpp_matches": true,
+      "single_mask_nonzero_outputs": 2,
+      "split_h10_terms": 1
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-filtered-jets.json": "78eb3686a653619730e1af6d2b4af6297d4856c9b48c5a706c7679fe4a136e52",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-source-regression.json": "9329d969fe06637f9529f733678e9d8477e6cc0e56bb55449f143a1e9fc7a5be",
+    "results/p06_grade14_filtered_rotor_generic": "4b66855566b17384549c7e700e83372a30be4ce2dafc1e0bf90aca14a5855305",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "schema": "p06-grade14-h10-source-independent-audit-v1",
+  "scope": "Independent inverse-rotor exterior expansion on every formal mask for three small sources and eight one-mask canaries on each q2 source, with all-mask degree, height, hash and common /2 checks. Large q2 full split payloads are bound by saved source regression, not independently recomputed here. No h9 selector correction inference."
+}

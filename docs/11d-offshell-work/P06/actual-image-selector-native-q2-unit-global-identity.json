@@ -1,0 +1,18 @@
+{
+  "input_sha256": {
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/p06_grade24_h3_f1_probe.py": "a16b2f44dbef2ea3209f4edd26093aff427c806a3606f3ae65841d6d674c524f",
+    "scripts/offshell11/p06_selector_split_to_unit_fock_adapter.py": "051495b995d2aa4e947499851ddf404f1f72d89bc0288083e7327b64e53f9a20",
+    "scripts/offshell11/vector_grade14_transverse_scalar_coordinate_charge_dual.py": "2e5a2df8241b00f6baee5d822bb05af5dd7d77f581a1c2c97f1b5a3e8ea7bde3"
+  },
+  "maximum_absolute_charge_eigenvalue_times_two": 16,
+  "native_split_polynomial": "q2_apply = sum_a c_a t_(15-a) r_a, where c_a=radial_b(a,15-a); prime_active=(-1)^(|A|+1)g_active converts the native q2_apply sign exactly",
+  "nonzero_charge_states": 52666,
+  "off_diagonal_entries": 0,
+  "passed": true,
+  "schema": "p06-selector-native-q2-unit-global-identity-v1",
+  "scope": "Global exact q2 polynomial identity on the entire 65,536-state unit Fock basis. Combined with native U_phys generator intertwining, it transports M=q8 between native split and unit frames. B8/N_old uses the same formal generators and their archived ordered word, but its separate polynomial coefficients remain bound by their saved receipts.",
+  "unit_fock_states_checked": 65536,
+  "unit_polynomial": "Under H, sum c_a H(t_(15-a)) H(r_a)/2 = 2 q_unit; q_unit(state)=-sum_(occupied i)(-1)^popcount(i)",
+  "zero_charge_states": 12870
+}

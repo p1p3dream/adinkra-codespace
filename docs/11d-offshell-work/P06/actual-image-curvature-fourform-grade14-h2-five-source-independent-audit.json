@@ -1,0 +1,76 @@
+{
+  "C_kernel_projection_ranks": {
+    "minus": 5,
+    "plus": 5
+  },
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-first-hook-common-jets.json": "50205053edb77db97dea2c3a2dc1f7ae581e7356e115dac82a8eb0e3058e44b6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-full20-rank.json": "fddaece0eeef9bdd4693e51dbd12a7ddbae741819ec1a3031dd47751ea11e006",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h2-five-source-target-rank.json": "225a7a32e166cda1cf4a0a34e30d76761db849067854187e97d7bc9f66fb0eba",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-hook-common-parameter-jets.json": "18a927a0dbae2d573764b1cf0dae361ab1b0e1f4fb0ed360565014f610199e9f",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "exact_determinant": "11780599316144218461913540090606387200000000",
+  "passed": true,
+  "schema": "p06-grade14-h2-five-source-independent-audit-v1",
+  "scope": "Independent raw h2 right-Q then source then left-F target rank on four primitive q4 hooks plus s-dressed q6 hook on one common A'. The q4 unit sources carry rotor numerator scale32, q6 is normalized at scale1; rank is invariant under those nonzero column scales. No h1 ambient correction analysis or selector exclusion.",
+  "selected_rows": [
+    [
+      -1779148800,
+      0,
+      -17517772800,
+      2919628800,
+      -2471040
+    ],
+    [
+      0,
+      -35481600,
+      1231718400,
+      91238400,
+      0
+    ],
+    [
+      1067489280,
+      18247680,
+      -16149196800,
+      2372198400,
+      2471040
+    ],
+    [
+      2055905280,
+      508231680,
+      23843635200,
+      -3487334400,
+      9884160
+    ],
+    [
+      0,
+      101376000,
+      9306316800,
+      -1115136000,
+      0
+    ]
+  ],
+  "source_names": [
+    "q4-theta22-20010-copy1",
+    "q4-theta22-20010-copy2",
+    "q4-theta22-20010-copy3",
+    "q4-theta22-30100",
+    "q6-theta26-20010-s1"
+  ],
+  "split_terms": [
+    1530,
+    4994,
+    5949,
+    5527,
+    34
+  ],
+  "unit_numerator_terms": [
+    77984,
+    176084,
+    197144,
+    183234,
+    2176
+  ]
+}

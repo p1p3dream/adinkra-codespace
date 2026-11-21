@@ -1,0 +1,81 @@
+{
+  "bounded_residual_channels": "Per branch: at most one M_sigma target128 row, and for each of the two q=+/-3 672 copies, N_old multiplicities 128:1, 432:1, 768:2. These are representation-channel upper bounds, not evaluated residual coefficients.",
+  "doubled_highest_weights": {
+    "128": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "16": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "432": [
+      3,
+      3,
+      1,
+      1
+    ],
+    "768": [
+      3,
+      3,
+      3,
+      1
+    ]
+  },
+  "h3_candidate_dimensions_by_target": {
+    "128": 5,
+    "16": 2,
+    "432": 3,
+    "768": 2
+  },
+  "h3_candidate_explanation": "At N2, radical Lambda2(16)=36+84 and the odd active factor is128. N0 adds one odd128 source and nothing to the other targets. These are source multiplicity dimensions before the C_sigma constraints or F map.",
+  "input_sha256": {
+    "docs/constrained-construction-physical-socle-actual-two-constraint-bridge-20260913.md": "b822d40676463c27d05e462fe134f129dd9c6f316983889f676e2bad0085c00c"
+  },
+  "known_zero_target": "The whole type16 isotypic lies in C_sigma integrally by the pinned source theorem, so no residual solve is needed there.",
+  "m_sigma_possible_target": "Only 128 among these spinorial targets, since the M_sigma Morita image has character 44+84|128.",
+  "n2_source_multiplicity_by_radical_form": {
+    "128": {
+      "36": 2,
+      "84": 2
+    },
+    "16": {
+      "36": 1,
+      "84": 1
+    },
+    "432": {
+      "36": 1,
+      "84": 2
+    },
+    "768": {
+      "36": 1,
+      "84": 1
+    }
+  },
+  "n_old_672_multiplicity_by_spectator": {
+    "128": {
+      "44": 0,
+      "84": 1
+    },
+    "16": {
+      "44": 0,
+      "84": 0
+    },
+    "432": {
+      "44": 0,
+      "84": 1
+    },
+    "768": {
+      "44": 1,
+      "84": 1
+    }
+  },
+  "passed": true,
+  "radical_target_decomposition": "84 tensor16 =16+128+432+768, each once",
+  "schema": "p06-grade24-radical-constraint-B4-character-v1",
+  "scope": "Exact B4 Weyl-alternating character bound. It does not evaluate the three h-block N2 preimages or prove constrained radical annihilation."
+}

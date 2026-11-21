@@ -1,0 +1,220 @@
+{
+  "schema": "offshell11-packet-plan-v1",
+  "version": "1.0",
+  "date": "2026-10-27",
+  "status": "specification_only",
+  "execution_authorized": false,
+  "scope": "Local implementation assignments require explicit packet selection; remote or GPU execution requires separate authorization.",
+  "dependency_semantics": "Dependencies are completion gates, not assertions that packets have run. P01 interface drafting may overlap P00. P09 prerequisite source investigation may precede P07/P08; final parent comparison may not. P12 additionally requires P09 for a parent-specific deformation. P13 reviews each supplied packet certificate independently.",
+  "review_policy": "Every promotion to constructed or excluded_within_family requires P13 review; no cyclic execution dependency on P13 is implied.",
+  "packets": [
+    {
+      "id": "P00",
+      "title": "Baseline conventions and provenance",
+      "depends_on": [],
+      "lane": "audit",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": 3,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P01",
+      "title": "Exact algebra and presentation interfaces",
+      "depends_on": [
+        "P00"
+      ],
+      "lane": "infrastructure",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": 5,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P02",
+      "title": "Portable polynomial closure import",
+      "depends_on": [
+        "P00",
+        "P01"
+      ],
+      "lane": "baseline_verification",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P03",
+      "title": "Generic feasibility and category audit",
+      "depends_on": [
+        "P00",
+        "P01"
+      ],
+      "lane": "admissibility",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P04",
+      "title": "Defect classes and compact obstructions",
+      "depends_on": [
+        "P01",
+        "P02",
+        "P03"
+      ],
+      "lane": "defect_presentation",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P05",
+      "title": "Partial off-shell positive control",
+      "depends_on": [
+        "P00",
+        "P01",
+        "P02"
+      ],
+      "lane": "control",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": 5,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P06",
+      "title": "Complete bounded candidate families",
+      "depends_on": [
+        "P01",
+        "P03",
+        "P04"
+      ],
+      "lane": "family_definition",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P07",
+      "title": "Full field and gauge closure",
+      "depends_on": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "lane": "closure",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P08",
+      "title": "Invariant action and auxiliary mechanism",
+      "depends_on": [
+        "P07"
+      ],
+      "lane": "action",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P09",
+      "title": "Parent realization",
+      "depends_on": [
+        "P00",
+        "P07",
+        "P08"
+      ],
+      "lane": "parent_comparison",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P10",
+      "title": "Actual on-shell selector carrier",
+      "depends_on": [
+        "P00",
+        "P01"
+      ],
+      "lane": "onshell_presentation",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": 5,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P11",
+      "title": "Selector origin and base change",
+      "depends_on": [
+        "P10"
+      ],
+      "lane": "onshell_origin",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P12",
+      "title": "First nonlinear deformation",
+      "depends_on": [
+        "P08"
+      ],
+      "lane": "nonlinear",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    },
+    {
+      "id": "P13",
+      "title": "Independent verification and integration",
+      "depends_on": [],
+      "lane": "review",
+      "status": "not_started",
+      "work_packet_file": "WORK_PACKETS.md",
+      "proposed_working_day_cap": null,
+      "cap_is_proof_bound": false,
+      "remote_execution_authorized": false,
+      "gpu_execution_authorized": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "archived_dressed_adapter_canary": {
+    "all_cell_equality": true,
+    "irrep": "00100",
+    "q_at_grade8": 3,
+    "s_power": 1,
+    "terms": 275808,
+    "theta": 14
+  },
+  "common_physical_field_at_s1": {
+    "dressed_s_i_p_A": "1/2 B",
+    "primitive_i_p_A": "1/2 B"
+  },
+  "input_sha256": {
+    "data/eleven_dimensional_spinor_bridge/level14_00100_highest_weight_kernel_1.i16le": "ed2239e59b111537bd58b8a53f9fa60c49d7b436cd5fc732833121ab63aef9f8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q1-q2-cyclic-independent-audit.json": "6c8009ad5cf16d739ce9d39995ae268e964d5e6168e8702ce3c0e06576afa15e",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q1-theta14-00100-copy1-longitudinal.bin": "3a88dab864610f981454975f427dd54e94f3ce49141d6aea15d08562adc116c6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-complete18-highest-manifest-v1.json": "9f0c94654acf8b5868bdd623e27846778fc98e56b1002eddbd669a3de5e97e1c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-theta10-00100-copy1-highest-contracted-v1.bin": "3c93dce8ee2ec0d5e9a41216a941a8792ca1d4eb2ff61917b16d0104ef5f792d"
+  },
+  "passed": true,
+  "primitive_channel": {
+    "cyclic_absolute_sum": 2002,
+    "cyclic_first_cell": [
+      67108806,
+      1
+    ],
+    "cyclic_max_abs": 1,
+    "cyclic_phase": [
+      -1
+    ],
+    "cyclic_terms": 2002,
+    "irrep": "00100",
+    "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-q1-theta10-00100-longitudinal-v1.bin",
+    "payload_sha256": "c06be88eaa73302daf35cc9408ddf621dc216d01cd654a2584b8c88d8ae0d736",
+    "positive_terms": 2002,
+    "q": 1,
+    "theta": 10
+  },
+  "schema": "p06-grade8-q1-theta10-cyclic-canary-v1",
+  "scope": "One primitive highest-to-cyclic source, full archived dressed adapter equality, and common physical field one-half normalization at s=1. This does not certify the other 17 primitive descendants, complete g8 source manifest, i64/VRAM, C/Fhat or selector."
+}

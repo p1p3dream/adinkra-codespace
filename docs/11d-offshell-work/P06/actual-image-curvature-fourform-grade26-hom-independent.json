@@ -1,0 +1,46 @@
+{
+  "channels": [
+    {
+      "channels": {
+        "00010": 1
+      },
+      "hom_dimension": 1,
+      "momentum_degree": 0,
+      "target_formal_degree": 6,
+      "theta_level": 26
+    },
+    {
+      "channels": {
+        "00100": 1
+      },
+      "hom_dimension": 1,
+      "momentum_degree": 1,
+      "target_formal_degree": 4,
+      "theta_level": 28
+    },
+    {
+      "channels": {
+        "00010": 2
+      },
+      "hom_dimension": 2,
+      "momentum_degree": 2,
+      "target_formal_degree": 2,
+      "theta_level": 30
+    },
+    {
+      "channels": {},
+      "hom_dimension": 0,
+      "momentum_degree": 3,
+      "target_formal_degree": 0,
+      "theta_level": 32
+    }
+  ],
+  "grade": "theta degree minus 2*momentum degree = 26",
+  "input_sha256": {
+    "src/eleven_dimensional_prepotential.rs": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+  },
+  "passed": true,
+  "q2_geometric_basis": "p\u00b2 A and p wedge i_p A span the two 00010 q2 channels; the second vanishes on transverse A at nonnull p and is needed for the longitudinal 120 test",
+  "schema": "p06-curvature-fourform-grade26-hom-independent-v1",
+  "scope": "Complete Lorentz Hom inventory only. A transverse210 cancellation fixes only the p\u00b2A coefficient and does not prove the full unrestricted A330 source lies in either C_sigma."
+}

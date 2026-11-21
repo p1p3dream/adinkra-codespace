@@ -1,0 +1,32 @@
+{
+  "branches": {
+    "minus": {
+      "actual_h12_jet_rank": 9,
+      "actual_h14_jet_rank_on_h12_kernel": 4,
+      "h10_full_fhat_target_nonzero_on_remaining_line": -350957115801600,
+      "h10_source_jet_rank_on_remaining_line_at_least": 1,
+      "joint_actual_h10_h12_h14_source_jet_rank": 14,
+      "joint_actual_source_jet_kernel_dimension": 0,
+      "selected_source_dimension": 14
+    },
+    "plus": {
+      "actual_h12_jet_rank": 9,
+      "actual_h14_jet_rank_on_h12_kernel": 4,
+      "h10_full_fhat_target_nonzero_on_remaining_line": 9746369740800,
+      "h10_source_jet_rank_on_remaining_line_at_least": 1,
+      "joint_actual_h10_h12_h14_source_jet_rank": 14,
+      "joint_actual_source_jet_kernel_dimension": 0,
+      "selected_source_dimension": 14
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-common-line-row1-3-dual-independent-v1.json": "773d12376bb7e56647dbe17a1d299e72d16d11fbb22d420b3243e7d3f4f84447",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-active-coordinate-image-bound-v1.json": "c73b6431956f022d1d8b1e646734a74b69c36aa3db5536464f15f980d0d09538",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-actual-jet-rank-selected14-v1.json": "b6e95da63ed9f7d364a4156542bd49c355404d7dd244794b8b70b8a7e9088974",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-h14-common-jet-kernel-image-v1.json": "f81c7c72106af46f96c19cb5a86f561c0886a2dd13234f128ee67ca99d0fdbad",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-all17-actual-jets-independent-v2.json": "ad177577572f1fee444d86fe401023895930bfa1d241b560ca5708e5326d2c75"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h10-h12-h14-actual-jet-injectivity-v1",
+  "scope": "Exact source-jet rank chain on the selected14D kernel. Actual h12 split jets rank nine, actual h14 jets rank four on their five-dimensional kernel, and a full unfiltered Fhat h10 target is nonzero on the remaining line, forcing its h10 source jet nonzero. Thus the cumulative actual source-jet map is injective on this selected14D span. This is not a selector quotient or image exclusion: ambient corrections and all full target rows remain open."
+}

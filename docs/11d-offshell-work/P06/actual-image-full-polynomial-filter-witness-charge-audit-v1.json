@@ -1,0 +1,88 @@
+{
+  "boundary": "Charge-filter scope correction on two saved witnesses. Other P06 gates require separate dependency review; no exclusion is reinstated.",
+  "grade10_all_witness_outputs_killed_by_full_Fhat": true,
+  "grade10_decoded": {
+    "0": {
+      "output_charge": 1,
+      "output_fock_state": 43694,
+      "source_fock_state": 43688
+    },
+    "2": {
+      "output_charge": -2,
+      "output_fock_state": 44778,
+      "source_fock_state": 60072
+    },
+    "22": {
+      "output_charge": 0,
+      "output_fock_state": 44010,
+      "source_fock_state": 47784
+    },
+    "3": {
+      "output_charge": 2,
+      "output_fock_state": 60078,
+      "source_fock_state": 60072
+    },
+    "38": {
+      "output_charge": 2,
+      "output_fock_state": 43710,
+      "source_fock_state": 43704
+    },
+    "6": {
+      "output_charge": 0,
+      "output_fock_state": 43758,
+      "source_fock_state": 43752
+    },
+    "7": {
+      "output_charge": 0,
+      "output_fock_state": 43758,
+      "source_fock_state": 59562
+    },
+    "866998": {
+      "output_charge": 2,
+      "output_fock_state": 6,
+      "source_fock_state": 0
+    },
+    "866999": {
+      "output_charge": -2,
+      "output_fock_state": 9,
+      "source_fock_state": 0
+    },
+    "90": {
+      "output_charge": -1,
+      "output_fock_state": 43756,
+      "source_fock_state": 59560
+    }
+  },
+  "grade10_witness_cells": [
+    0,
+    2,
+    3,
+    6,
+    7,
+    22,
+    38,
+    90
+  ],
+  "grade12_both_outputs_killed_by_full_Fhat": true,
+  "grade12_literal_outputs": [
+    {
+      "output_charge": -1,
+      "output_fock_state": 32771
+    },
+    {
+      "output_charge": -1,
+      "output_fock_state": 296
+    }
+  ],
+  "input_sha256": {
+    "cuda/p06_curvature_fourform_longitudinal_membership_grade10_allcharge_v2.cu": "a0b4a2e54b41830d32f557182f94ad0226761db608f98a38975f8ab678ef3f39",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-allcharge-selected8-rank-v2.json": "0a131caaaf781fca7054d2cab86f652722dbe856066cac711037cc6085f43f6d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-post-h9-two-row-full-output-necessary.json": "013929687e2bb82b6b72a02a12c5f178d18d1d4878ed65c6e2f912d7b3f3b60f",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fhat_unit_filter_audit_v1.json": "aace1f4df210680fbf841a19d44e4e8ca17f926acbd9cf9c8b9ea08de5210758",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "scripts/offshell11/p06_full_polynomial_filter_witness_charge_audit_v1.py": "66573981420cc283a5184297ab1c19a6e4080a97ef64e80b83835e8d6a61dd99"
+  },
+  "longitudinal_weight_block_cells": 1639960,
+  "passed": true,
+  "schema": "p06-full-polynomial-filter-witness-charge-audit-v1"
+}

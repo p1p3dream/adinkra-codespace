@@ -1,0 +1,93 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 256,
+      "raw_target_weight_columns": 836,
+      "sector": "44x128",
+      "unit_input_output": [
+        54817,
+        26898
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 256,
+      "raw_target_weight_columns": 1733,
+      "sector": "84x128",
+      "unit_input_output": [
+        54817,
+        26898
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 256,
+      "raw_target_weight_columns": 836,
+      "sector": "128x44",
+      "unit_input_output": [
+        54817,
+        26898
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 256,
+      "raw_target_weight_columns": 1733,
+      "sector": "128x84",
+      "unit_input_output": [
+        54817,
+        26898
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 836,
+      "sector": "44x128",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 1733,
+      "sector": "84x128",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 836,
+      "sector": "128x44",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 1733,
+      "sector": "128x84",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-selected-fhat-row-independent-audit.json": "e882a218ef64b4b87952db97bbe7a55edc9039e576dc65f9bc30f00d3177ce64",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-weight-row-shortcut.json": "add38a0cf8112daeab47c07aa8a65678f69bd1f68be02199d50e1da4781f9437",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-selector-n2-weight-rows-independent-audit-v1",
+  "scope": "Separate exact target-weight replay of both selected grade20 h3 rows using archived physical free representatives, U_phys and right Morita pairing. Zero on the raw tensor weight basis covers every highest type768 N2 correction. It does not by itself bind the h3 geometric minor or sN0 correction."
+}

@@ -1,0 +1,80 @@
+{
+  "common_parameter": "A'=w1 wedge B, B=v2 wedge v3 wedge v4, p=v1+s w1, i_p A'=B/2",
+  "entries": [
+    {
+      "L_power": 7,
+      "first_cell": [
+        3229613568,
+        1024
+      ],
+      "formal_degree": 16,
+      "height": 7,
+      "name": "q2-theta16-00010",
+      "physical_to_GPU_map_scale": -128,
+      "q": 2,
+      "radical_degree": 7,
+      "s_order": 0,
+      "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q2-theta16-00010-common-h7-split.bin",
+      "split_payload_sha256": "e414a9da64fc2d1e06886809257643cb3edc4d83b5b3a7116a95cd087163522a",
+      "split_support": 3432
+    },
+    {
+      "L_power": 5,
+      "first_cell": [
+        3223320576,
+        -256
+      ],
+      "formal_degree": 12,
+      "height": 7,
+      "name": "q4-theta20-00010",
+      "physical_to_GPU_map_scale": -32,
+      "q": 4,
+      "radical_degree": 5,
+      "s_order": 1,
+      "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q4-theta20-00010-common-h7-split.bin",
+      "split_payload_sha256": "be1a375333c011b0975dc0f464658dccbc5f7b22fe364e30047f2f0515425144",
+      "split_support": 2002
+    },
+    {
+      "L_power": 3,
+      "first_cell": [
+        3221741568,
+        -64
+      ],
+      "formal_degree": 8,
+      "height": 7,
+      "name": "q6-theta24-00010",
+      "physical_to_GPU_map_scale": -8,
+      "q": 6,
+      "radical_degree": 3,
+      "s_order": 2,
+      "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q6-theta24-00010-common-h7-split.bin",
+      "split_payload_sha256": "9cc7a8c9a45883a357c4d78f87775a09b140d7815d74ba1465c59a4a8eecdcf8",
+      "split_support": 364
+    },
+    {
+      "L_power": 1,
+      "first_cell": [
+        3221323776,
+        16
+      ],
+      "formal_degree": 4,
+      "height": 7,
+      "name": "q8-theta28-00010",
+      "physical_to_GPU_map_scale": -2,
+      "q": 8,
+      "radical_degree": 1,
+      "s_order": 3,
+      "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q8-theta28-00010-common-h7-split.bin",
+      "split_payload_sha256": "4dc3edc428d5eb4beef9f851844b53fd2fc52d397d192554611e6b650abf0ab5",
+      "split_support": 14
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-geometric-manifest.json": "9a794e37a3c59ef6363568a374d6e4dc3f2dcf2d70ed96242a0d0de568dbb259",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "schema": "p06-grade12-h7-geometric-first-jets-v1",
+  "scope": "Four geometric first h7 blocks in the normalized CUDA column coordinates. Exact all-cell cyclic/rotor bridge is -2^L times the direct divided Lefschetz common-parameter source. Extra q2 copies, q4/q6 later jets, Fhat target and correction remain separate."
+}

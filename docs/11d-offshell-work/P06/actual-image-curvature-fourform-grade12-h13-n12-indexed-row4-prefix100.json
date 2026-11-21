@@ -1,0 +1,70 @@
+{
+  "entries": [
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "44x128",
+      "target_weight_columns_scanned_until_first_hit": 100,
+      "unit_input": 46241,
+      "unit_output": 45673
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "84x128",
+      "target_weight_columns_scanned_until_first_hit": 100,
+      "unit_input": 46241,
+      "unit_output": 45673
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x44",
+      "target_weight_columns_scanned_until_first_hit": 100,
+      "unit_input": 46241,
+      "unit_output": 45673
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x84",
+      "target_weight_columns_scanned_until_first_hit": 100,
+      "unit_input": 46241,
+      "unit_output": 45673
+    },
+    {
+      "unit_input": 46241,
+      "unit_output": 45673,
+      "unrestricted_physical_tensor_positive_control": {
+        "exact_row": [
+          "0",
+          "2640"
+        ],
+        "left_physical": 138,
+        "radical_decatuple": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          12,
+          13
+        ],
+        "right_physical": 52
+      }
+    }
+  ],
+  "full_raw_target_weight_basis_zero": false,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n8-radial-wedge-control.json": "7b1e378dd1af0a439c5249cb5a759c1676bef0d3c6ca50d0e5a450e9d41cb8e3",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/physical_null_graviton_arrow_v1/device_report.json.bin": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378"
+  },
+  "max_columns_per_sector": 100,
+  "passed": true,
+  "row": 4,
+  "schema": "p06-grade12-h13-n12-indexed-row-v1",
+  "scope": "Indexed exact selected-row screen on up to the requested cap of raw target-weight columns per sector for ambient N12 at grade12 h13. A nonzero raw vector only defeats the universal vanishing shortcut; a complete zero scan covers every highest type768 N12 correction. C_sigma and null-lattice membership are not assumed."
+}

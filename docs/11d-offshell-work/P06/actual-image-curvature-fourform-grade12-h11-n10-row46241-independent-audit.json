@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 1024,
+      "raw_target_weight_columns": 57415,
+      "sector": "44x128"
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 1024,
+      "raw_target_weight_columns": 110271,
+      "sector": "84x128"
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 1024,
+      "raw_target_weight_columns": 57415,
+      "sector": "128x44"
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 1024,
+      "raw_target_weight_columns": 110271,
+      "sector": "128x84"
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h11-n10-additional-indexed-row4.json": "f10c65edffa8e45aed08ec3b8d1dece7bf5fbe3579aa9e0aa44e56a35de31310",
+    "docs/11d-offshell-work/P06/actual-image-selector-n10-radial-wedge-chevalley-control.json": "a292e388dbc3231ddb67053fcc30e4ef58b1ce4cc6b0f480f15c74a70a52b604",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "one_record_mutation_delta_imaginary": 2640,
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade12-h11-n10-row46241-independent-audit-v1",
+  "scope": "Separate Chevalley/Morita full raw target-weight replay of the selected grade12 h11 row46241. Zero on every raw type768 N10 weight basis column, with unrestricted positive control. Other h10 correction sectors and full selector remain separate.",
+  "unrestricted_positive_control": {
+    "decatuple": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      10,
+      12,
+      13
+    ],
+    "exact_row_imaginary": 2640,
+    "left_physical": 138,
+    "right_physical": 52
+  }
+}

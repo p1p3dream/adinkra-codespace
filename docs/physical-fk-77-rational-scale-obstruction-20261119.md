@@ -1,0 +1,29 @@
+# No rational momentum dressing repairs the frozen 77-column survivor
+
+19 November 2026. This result keeps the fixed corrected homogeneous 77 frame operators, ordinary scalar-preserving gauge descent, the literal strict metric and matter extractions, and the unchanged descendant. It allows rational functions of the central momenta as coefficient functions and an arbitrary rational independent scale operator. It does not add independent covariants or fields.
+
+## The literal scale three-form is injective at the null reference point
+
+The [joint scale curvature result](physical-fk-no-scalar-completion-20261119.md#exact-scale-only-matter-kernel-on-the-same-fibre) shows that any scale coefficient with zero ordinary four-form and strict Rarita curls belongs to the top radical degree. The kernel of the literal scale $A_3$ is contained in that joint kernel, since the strict gravitino is a fixed linear derivative projection of $A_3$.
+
+On the top radical degree only active derivatives survive. The [literal scale-only $A_3$ replay](../results/fk_eq40_20261031/physical-dual-typed-first-local-gauge-20261119/frozen-null-literal-scale-potential-socle-injectivity.json) has 72 Cartesian form slots and 576 ordered active terms. The 18,432 by 256 matrix has full column rank at each of primes 257 and 509. Independent ordered-word and native action assemblies agree coefficient by coefficient, and independent CPU and GPU eliminations both return 256. The two active spinor/Clifford charts of the null comparison are related by the same transported literal scale operation. Thus the scale potential itself has zero kernel on the top radical slice and hence on the full regular null PBW fibre.
+
+The scalar-to-three-form potential map is polynomial in the ordered PBW basis. Full column rank at the chosen null point gives a minor whose determinant is a unit in its local ring. Therefore, if a rational scale coefficient has a regular literal $A_3$ output there, it is itself regular there. This is a local algebraic statement. It does not require covariance of the scale coefficient.
+
+In fact the scale potential image is saturated over the central polynomial ring. Covariance and the common dilation carry the tested null rank to every nonzero null point over the algebraic closure. A full-rank polynomial minor is nonzero on a dense open set, so it is nonzero at some nonnull point. Transitivity up to dilation carries that rank to every nonnull point. Thus any rational scale with polynomial $A_3$ is regular over the whole punctured momentum space. Normality of the polynomial ring extends each coefficient across the origin, so the scale is polynomial. This does not assert the existence of a global polynomial left inverse on arbitrary three-form outputs.
+
+## Dressing the surviving line does not evade the obstruction
+
+Let
+$$
+X=8A_1-4A_2-A_{15}+A_{16}+A_{17}-A_{18}.
+$$
+Suppose $c(p)X$ has a rational scale completion obeying the unchanged descendant, where $c$ is any nonzero rational function. Divide the complete putative pair by $c$ in the central fraction field. The equations are linear in the coefficient functions and central clearing of denominators preserves them. By the [timelike prolongation](physical-fk-unchanged-descendant-nonnull-obstruction-20261119.md), the ordinary four-form and Rarita curls of the dressed pair vanish identically. The [strict potential injectivity theorem](physical-fk-frozen-ordinary-kernel-factorization-20261119.md) then forces its literal $A_3$ to vanish over the fraction field.
+
+Consequently the rational scale coefficient for $X$ must cancel the literal, polynomial frame $A_3$ of $X$. The unit-minor argument forces that scale coefficient to be regular at the reference null point. This contradicts the existing exact arbitrary-regular-scale exclusion: the nonzero frame Rarita coefficient $2816/3$ occurs at radical degree 10, whereas a regular scale with zero ordinary four-form can only affect radical degree 16. This excludes even dressings by nonzero powers of $p^2$, which would hide the original witness if tested without first using the saturation argument.
+
+## Extending the 77 coefficient scalars from constants to rational functions
+
+The [exact scalar-preserving ordinary descent result](physical-fk-direct-ordinary-null-Weyl-and-fourform-77-20261119.md#exact-generic-joint-rank-and-physical-verdict) has constant-coefficient kernel precisely $X$. The corrected columns and readouts are covariant and have the same column homogeneity. On the complex nonnull orbit, rotations and a common momentum dilation identify the pointwise coefficient kernels: a constant coefficient relation at one nonnull point is carried to every other nonnull point. The target and gauge parameter spaces are transported together. Since the descent identities are polynomial identities after choosing the regular metric conformal compensator, a relation on that dense orbit is the corresponding global constant-coefficient relation. Thus the pointwise kernel over the nonnull fraction field is the span of the same fixed six-entry vector. Allowing arbitrary rational functions of momentum just multiplies $X$ by one such function.
+
+Combining this with the saturation argument gives **zero joint kernel** in the fixed rational-coefficient frame family when both ordinary scalar-preserving descent and the unchanged physical descendant are required, even allowing an independent rational scale. With zero frame, the scale itself must vanish by the same literal scale-$A_3$ injectivity. The [sealed evidence](../results/fk_eq40_20261031/physical-dual-typed-first-local-gauge-20261119/frozen-rational-77-scale-obstruction.json) states the assumptions and binds the independent computations. The ordinary descent kernel alone is still a line, and the physical coupled smooth-null curvature calculation is a separate test.

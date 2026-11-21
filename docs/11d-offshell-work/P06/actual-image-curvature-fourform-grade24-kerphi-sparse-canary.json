@@ -1,0 +1,169 @@
+{
+  "basis": "GRAVPOL1 physical orthogonal vector basis eta=(-,+,...,+), four-form enumeration lexicographic, spinor indices 0..31",
+  "input_sha256": {
+    "results/scalar_gravitino_polynomial_lift_v1/device_report.json.bin": "eeb3246acc2874267b8f1ac1f1b626eb8ce4afe5ae168ce6f1ff63f816879f6e"
+  },
+  "kappa_terms": [
+    {
+      "coefficient": 1,
+      "form_index": 36,
+      "four_form": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "spinor": 0
+    },
+    {
+      "coefficient": -1,
+      "form_index": 8,
+      "four_form": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "spinor": 31
+    },
+    {
+      "coefficient": 1,
+      "form_index": 10,
+      "four_form": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "spinor": 19
+    },
+    {
+      "coefficient": -1,
+      "form_index": 15,
+      "four_form": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "spinor": 25
+    },
+    {
+      "coefficient": -1,
+      "form_index": 21,
+      "four_form": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "spinor": 21
+    },
+    {
+      "coefficient": 1,
+      "form_index": 38,
+      "four_form": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "spinor": 12
+    },
+    {
+      "coefficient": -1,
+      "form_index": 43,
+      "four_form": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "spinor": 6
+    },
+    {
+      "coefficient": 1,
+      "form_index": 49,
+      "four_form": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "spinor": 10
+    }
+  ],
+  "mutation_remove_last_nonzero_cells": 55,
+  "null_momentum": "p^a=(1,1,0,...), p_a=(-1,1,0,...), p^2=0",
+  "p_g_kappa_nonzero_cells": 8,
+  "p_g_kappa_support": [
+    [
+      0,
+      0,
+      2,
+      3,
+      4,
+      -1
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      1
+    ],
+    [
+      6,
+      0,
+      2,
+      4,
+      5,
+      1
+    ],
+    [
+      6,
+      1,
+      2,
+      4,
+      5,
+      -1
+    ],
+    [
+      10,
+      0,
+      2,
+      5,
+      6,
+      -1
+    ],
+    [
+      10,
+      1,
+      2,
+      5,
+      6,
+      1
+    ],
+    [
+      12,
+      0,
+      2,
+      3,
+      6,
+      -1
+    ],
+    [
+      12,
+      1,
+      2,
+      3,
+      6,
+      1
+    ]
+  ],
+  "passed": true,
+  "phi_image_nonzero_cells": 0,
+  "schema": "p06-grade24-kerphi-sparse-canary-v1",
+  "scope": "This is a nontrivial eight-term vector in ker(Phi/30) whose old curvature input is nonzero. It does not evaluate Q T P_G kappa or its intrinsic null-image class; the H R_Phi gate remains open."
+}

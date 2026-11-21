@@ -1,0 +1,88 @@
+{
+  "branches": {
+    "minus": {
+      "rows": [
+        {
+          "conditional_two_source_values": [
+            -113694324648365260800,
+            -276114788431744204800
+          ],
+          "input": 2452,
+          "output": 1641
+        },
+        {
+          "conditional_two_source_values": [
+            -5002550284528071475200,
+            -25012751422640357376000
+          ],
+          "input": 27031,
+          "output": 5739
+        },
+        {
+          "conditional_two_source_values": [
+            0,
+            0
+          ],
+          "input": 54817,
+          "output": 26898
+        },
+        {
+          "conditional_two_source_values": [
+            -2501275142264035737600,
+            -12506375711320178688000
+          ],
+          "input": 5737,
+          "output": 5739
+        }
+      ],
+      "selected_first_two_row_determinant": 1462529767162902596459238938757656739840000,
+      "selected_raw_target_rank_on_conditional_residual": 2
+    },
+    "plus": {
+      "rows": [
+        {
+          "conditional_two_source_values": [
+            -341082973945095782400,
+            -276114788431744204800
+          ],
+          "input": 2452,
+          "output": 1641
+        },
+        {
+          "conditional_two_source_values": [
+            -15007650853584214425600,
+            -25012751422640357376000
+          ],
+          "input": 27031,
+          "output": 5739
+        },
+        {
+          "conditional_two_source_values": [
+            0,
+            0
+          ],
+          "input": 54817,
+          "output": 26898
+        },
+        {
+          "conditional_two_source_values": [
+            -7503825426792107212800,
+            -12506375711320178688000
+          ],
+          "input": 5737,
+          "output": 5739
+        }
+      ],
+      "selected_first_two_row_determinant": 4387589301488707789377716816272970219520000,
+      "selected_raw_target_rank_on_conditional_residual": 2
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-conditional-preflight.json": "b4df107969ae601998649cc13d75b71b9da59f7f31b8710a360a3753ea2c4849",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-dual-target-preflight.json": "397a4e1cd7ef6c056e496cdc9d9f16ef469f328cb7fdee619361b28723234dd8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-filtered-jets.json": "78eb3686a653619730e1af6d2b4af6297d4856c9b48c5a706c7679fe4a136e52"
+  },
+  "passed": true,
+  "schema": "p06-grade14-h10-conditional-target-rank2-v1",
+  "scope": "Selected exact raw h10 target rank2 on a conditional two-dimensional source residual. The residual assumes completed h8 selector correction exclusion. No h9 ambient correction row has been screened, so no h10 selector or grade14 no-go follows."
+}

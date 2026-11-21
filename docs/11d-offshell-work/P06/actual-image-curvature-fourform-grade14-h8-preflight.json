@@ -1,0 +1,120 @@
+{
+  "ambient_raw_type768_weight_counts": {
+    "1": {
+      "radial_words": 16,
+      "raw_sector_counts": [
+        24,
+        63,
+        63,
+        135,
+        351
+      ],
+      "raw_target_weight_columns": 636
+    },
+    "3": {
+      "radial_words": 560,
+      "raw_sector_counts": [
+        1197,
+        2447,
+        2447,
+        4791,
+        13602
+      ],
+      "raw_target_weight_columns": 24484
+    },
+    "5": {
+      "radial_words": 4368,
+      "raw_sector_counts": [
+        9560,
+        18681,
+        18681,
+        35808,
+        103949
+      ],
+      "raw_target_weight_columns": 186679
+    },
+    "7": {
+      "radial_words": 11440,
+      "raw_sector_counts": [
+        24770,
+        47835,
+        47835,
+        91077,
+        266226
+      ],
+      "raw_target_weight_columns": 477743
+    }
+  },
+  "boost_gap_proof": "Every strict regular source is U(i_p A), with i_p A'=B/2. For m=q-1 and formal degree d, covariance under p(s)=sqrt(s)*boost_s(z) gives exactly one monomial s^((m+N-d/2)/2) for each radical N block. Allowed N changes by two, so height h=N+2 ord_s changes by four. No fixed homogeneous h6 channel has a same-N extra-s jet or any h8 contribution.",
+  "complete_regular_h7_correction": "N7 + s*N5 + s\u00b2*N3 + s\u00b3*N1",
+  "h6_source_next_block_check": [
+    {
+      "formal_degree": 14,
+      "leading_radical_degree": 6,
+      "leading_s_order": 0,
+      "name": "q2-theta18-00010",
+      "next_height": 10,
+      "next_radical_degree": 8
+    },
+    {
+      "formal_degree": 14,
+      "leading_radical_degree": 6,
+      "leading_s_order": 0,
+      "name": "q2-theta18-00010-copy1",
+      "next_height": 10,
+      "next_radical_degree": 8
+    },
+    {
+      "formal_degree": 14,
+      "leading_radical_degree": 6,
+      "leading_s_order": 0,
+      "name": "q2-theta18-10100",
+      "next_height": 10,
+      "next_radical_degree": 8
+    },
+    {
+      "formal_degree": 10,
+      "leading_radical_degree": 4,
+      "leading_s_order": 1,
+      "name": "q4-theta22-00010",
+      "next_height": 10,
+      "next_radical_degree": 6
+    },
+    {
+      "formal_degree": 6,
+      "leading_radical_degree": 2,
+      "leading_s_order": 2,
+      "name": "q6-theta26-00010",
+      "next_height": 10,
+      "next_radical_degree": 4
+    },
+    {
+      "formal_degree": 2,
+      "leading_radical_degree": 0,
+      "leading_s_order": 3,
+      "name": "q8-theta30-00010",
+      "next_height": 10,
+      "next_radical_degree": 2
+    }
+  ],
+  "h8_first_source_coordinate_projection_rank_from_five_dimensional_h6_survivor": {
+    "minus": 5,
+    "plus": 5
+  },
+  "h8_first_source_names": [
+    "q1-theta16-00100",
+    "q3-theta20-00100",
+    "q5-theta24-00100",
+    "q7-theta28-00100",
+    "q1-theta16-00100-copy1"
+  ],
+  "h8_target_source_completeness": "The five listed first-h8 channels are the only h8 source channels in this fixed homogeneous strict regular family; h6 channels next contribute at h10 or not at all.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-full20-rank.json": "fddaece0eeef9bdd4693e51dbd12a7ddbae741819ec1a3031dd47751ea11e006",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-three-row-necessary-reduction.json": "ed182f17ded8202483c030270c7a2bc110b114f8f211e0f2ad8dfc3a8954fcfe",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-source-height-inventory.json": "462b75a4a0ff1a7d910ccad2fdff3aedfb60faa992c2d8e1990a9fd38e91162f"
+  },
+  "passed": true,
+  "schema": "p06-grade14-h8-preflight-v1",
+  "scope": "Exact source-coordinate and raw correction-size preflight only. No h8 target rank, correction-image, selector, grade14 or off-shell verdict."
+}

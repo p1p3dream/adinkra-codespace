@@ -1,0 +1,81 @@
+{
+  "common_integer_source_scale": 1024,
+  "correction_space": "h2=N2,j0 plus s*N0,j1. Complete N2 raw type768 target-weight basis vanishes on both rows; complete two N0 highest corrections have zero Fhat rows. No C_sigma or null-DVR liftability assumption is used.",
+  "full10_kernel_rows_by_branch": {
+    "minus": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -180287078400,
+        998513049600,
+        0,
+        0,
+        -210862080
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3467059200,
+        0,
+        0,
+        0
+      ]
+    ],
+    "plus": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -180287078400,
+        998513049600,
+        0,
+        0,
+        -210862080
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3467059200,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-6169-n2-independent-audit.json": "fdbd1d5ed062c5b29ce6b8bb50283f5a0dd1c14b42791737d547c55e78094e37",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-hook-target-preflight.json": "3256c315e1bd7c3a2522dc975f170805eff38b91dfb7656f4c184e658b5cf063",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q4-h1-independent-audit.json": "974f3826b384f0c1952c104d49d5571b47a772843155e0a2a5d7165a8d2fce04",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-weight-rows-independent-audit.json": "5948799c57a8083b5b66e67cbcdcd6265269fb8296cc922d749a842367196cc9"
+  },
+  "passed": true,
+  "rank2_minor_K5_K6": -625065973807841280000,
+  "raw_q3copy1_q3copy3_q5_rows": [
+    [
+      -2372198400,
+      52553318400,
+      -52715520
+    ],
+    [
+      0,
+      182476800,
+      0
+    ]
+  ],
+  "schema": "p06-grade16-h3-hook-necessary-rank-v1",
+  "scope": "Two exact correction-free h3 rows on the surviving grade16 C kernel after the q4 h1 gate. They impose K6=0 and K9=-855*K5, leaving at most six source dimensions after h1+h3 necessary tests. No sufficiency, all-row h3 identity, h5/h7 or full grade16 selector verdict."
+}

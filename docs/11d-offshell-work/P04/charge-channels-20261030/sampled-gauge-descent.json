@@ -1,0 +1,752 @@
+{
+  "prime": 65521,
+  "results": [
+    {
+      "basis_dimension": 10,
+      "candidate_descent_dimension": 7,
+      "candidate_integer_kernel": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "gauge_lifts_and_frozen_defect_satisfy_sampled_constraints": true,
+      "grade": 1,
+      "independent_constraint_rows": [
+        {
+          "constraint_row": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            -2,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "form_axes": [
+            6
+          ],
+          "momentum_pair": [
+            6,
+            8
+          ],
+          "output_vector": 7,
+          "spinor_input": 30,
+          "spinor_output": 25
+        },
+        {
+          "constraint_row": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            9
+          ],
+          "momentum_pair": [
+            4,
+            4
+          ],
+          "output_vector": 6,
+          "spinor_input": 26,
+          "spinor_output": 29
+        },
+        {
+          "constraint_row": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "form_axes": [
+            8
+          ],
+          "momentum_pair": [
+            10,
+            10
+          ],
+          "output_vector": 8,
+          "spinor_input": 18,
+          "spinor_output": 18
+        }
+      ],
+      "pivot_columns": [
+        0,
+        4,
+        6
+      ],
+      "sampled_constraint_rank": 3,
+      "sampled_trials": 5000
+    },
+    {
+      "basis_dimension": 13,
+      "candidate_descent_dimension": 9,
+      "candidate_integer_kernel": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "gauge_lifts_and_frozen_defect_satisfy_sampled_constraints": true,
+      "grade": 2,
+      "independent_constraint_rows": [
+        {
+          "constraint_row": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            -2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2
+          ],
+          "form_axes": [
+            1,
+            7
+          ],
+          "momentum_pair": [
+            1,
+            2
+          ],
+          "output_vector": 6,
+          "spinor_input": 29,
+          "spinor_output": 18
+        },
+        {
+          "constraint_row": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "form_axes": [
+            6,
+            8
+          ],
+          "momentum_pair": [
+            8,
+            8
+          ],
+          "output_vector": 9,
+          "spinor_input": 28,
+          "spinor_output": 25
+        },
+        {
+          "constraint_row": [
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            6,
+            10
+          ],
+          "momentum_pair": [
+            0,
+            6
+          ],
+          "output_vector": 0,
+          "spinor_input": 14,
+          "spinor_output": 14
+        },
+        {
+          "constraint_row": [
+            0,
+            0,
+            0,
+            0,
+            -2,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2
+          ],
+          "form_axes": [
+            6,
+            8
+          ],
+          "momentum_pair": [
+            3,
+            8
+          ],
+          "output_vector": 6,
+          "spinor_input": 23,
+          "spinor_output": 24
+        }
+      ],
+      "pivot_columns": [
+        0,
+        4,
+        6,
+        7
+      ],
+      "sampled_constraint_rank": 4,
+      "sampled_trials": 5000
+    },
+    {
+      "basis_dimension": 14,
+      "candidate_descent_dimension": 10,
+      "candidate_integer_kernel": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "gauge_lifts_and_frozen_defect_satisfy_sampled_constraints": true,
+      "grade": 5,
+      "independent_constraint_rows": [
+        {
+          "constraint_row": [
+            0,
+            0,
+            0,
+            0,
+            -2,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            2
+          ],
+          "form_axes": [
+            2,
+            5,
+            6,
+            7,
+            10
+          ],
+          "momentum_pair": [
+            4,
+            10
+          ],
+          "output_vector": 3,
+          "spinor_input": 30,
+          "spinor_output": 31
+        },
+        {
+          "constraint_row": [
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "form_axes": [
+            4,
+            5,
+            6,
+            9,
+            10
+          ],
+          "momentum_pair": [
+            4,
+            5
+          ],
+          "output_vector": 5,
+          "spinor_input": 6,
+          "spinor_output": 8
+        },
+        {
+          "constraint_row": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            -2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            -2
+          ],
+          "form_axes": [
+            0,
+            1,
+            5,
+            8,
+            9
+          ],
+          "momentum_pair": [
+            1,
+            10
+          ],
+          "output_vector": 5,
+          "spinor_input": 20,
+          "spinor_output": 4
+        },
+        {
+          "constraint_row": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "form_axes": [
+            1,
+            2,
+            7,
+            8,
+            9
+          ],
+          "momentum_pair": [
+            2,
+            4
+          ],
+          "output_vector": 2,
+          "spinor_input": 14,
+          "spinor_output": 29
+        }
+      ],
+      "pivot_columns": [
+        0,
+        4,
+        6,
+        7
+      ],
+      "sampled_constraint_rank": 4,
+      "sampled_trials": 5000
+    }
+  ],
+  "schema": "offshell11-p04-sampled-gauge-descent-v1",
+  "scope": "sampled necessary constraints only; candidate kernel is not complete until full polynomial coefficient verification",
+  "source_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+}

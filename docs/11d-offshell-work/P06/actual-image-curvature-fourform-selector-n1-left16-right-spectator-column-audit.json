@@ -1,0 +1,120 @@
+{
+  "arbitrary_right_bra_selected_row": {
+    "all_reachable_left16_Fhat_rows_zero": true,
+    "output": 26898,
+    "split_inverse_radials": [
+      0,
+      1,
+      4,
+      5,
+      16,
+      17,
+      20,
+      21,
+      32,
+      33,
+      36,
+      37,
+      48,
+      49,
+      52,
+      53,
+      128,
+      129,
+      132,
+      133,
+      144,
+      145,
+      148,
+      149,
+      160,
+      161,
+      164,
+      165,
+      176,
+      177,
+      180,
+      181
+    ],
+    "unit_input": 54817,
+    "unreachable_positive_control": [
+      19,
+      6082560
+    ]
+  },
+  "columns": [
+    {
+      "Fhat_imag_support": 0,
+      "Fhat_real_support": 0,
+      "contracted_right_spectator_labels": [],
+      "input": 54817,
+      "integer_scale": 1,
+      "inverse_support": 32,
+      "selected_Fhat_imag_scaled": 0,
+      "selected_Fhat_real_scaled": 0,
+      "selected_output": 26898,
+      "unit_ket_support": 0
+    },
+    {
+      "Fhat_imag_support": 0,
+      "Fhat_real_support": 0,
+      "contracted_right_spectator_labels": [
+        [
+          104,
+          "-1/64"
+        ]
+      ],
+      "input": 5992,
+      "integer_scale": 1,
+      "inverse_support": 128,
+      "selected_Fhat_imag_scaled": 0,
+      "selected_Fhat_real_scaled": 0,
+      "selected_output": 27543,
+      "unit_ket_support": 64
+    },
+    {
+      "Fhat_imag_support": 0,
+      "Fhat_real_support": 0,
+      "contracted_right_spectator_labels": [
+        [
+          233,
+          "1/128"
+        ]
+      ],
+      "input": 27031,
+      "integer_scale": 1,
+      "inverse_support": 128,
+      "selected_Fhat_imag_scaled": 0,
+      "selected_Fhat_real_scaled": 0,
+      "selected_output": 5739,
+      "unit_ket_support": 164
+    }
+  ],
+  "frame_status": "UNDER_REVIEW: U_cd phase does not match native B8 act_word tensor grading; U_phys transport pending",
+  "independent_nonzero_bra_control": {
+    "full_operator_row": "-1485",
+    "inverse_coefficient": "-1/4096",
+    "right_active_bra_basis": 237,
+    "split_radial": 19,
+    "unit_Fhat_row_from_radial19": 6082560,
+    "unit_input": 27031
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-selector-n1-left16-probe.json": "38ffc1cf008586c2259822411353c1401f15271409b615ec70abb3ee85646735",
+    "docs/11d-offshell-work/P06/actual-image-selector-split-to-unit-fock-adapter.json": "3463928b6921626d327b50dce3c3a2a82076f7d3df5e6de316cfde5dd4ee75b9",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "operator_contract": "X_unit=U_cd X_split U_cd^-1; X_split=a y^T tensor radial source. The right spectator y is contracted with the exact sparse split preimage of each literal unit input before ket transport.",
+  "passed": false,
+  "right_physical84_active_covector": [
+    [
+      23,
+      -32
+    ]
+  ],
+  "schema": "p06-selector-n1-left16-right-spectator-column-audit-v1",
+  "scope": "Three exact full-operator columns for one reduced-left16 tensor right84 highest source. At input54817/output26898 this left16 highest contributes zero for every right-active bra, since all reachable split radial columns have zero unit Fhat row. Other reduced-left types and the complete selector correction module remain open.",
+  "valid_unit_Fhat_inference": false
+}

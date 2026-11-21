@@ -1,0 +1,18 @@
+{
+  "basis": "U_phys=(-1)^(|R|(|R|+1)/2) U_raw=(-1)^(|A||R|) U_cd",
+  "direct_B8_single_word_action_checks": 2048,
+  "formal_generator_intertwining_checks": 2048,
+  "input_sha256": {
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/p06_selector_split_to_unit_fock_adapter.py": "051495b995d2aa4e947499851ddf404f1f72d89bc0288083e7327b64e53f9a20",
+    "scripts/offshell11/vector_grade14_strict_source_b8_probe.py": "10823db0cecbbc66f40c6cd91536bde75ec24e0f89ba8663d72922b40cea6054",
+    "scripts/offshell11/vector_grade14_strict_source_m_row_exact.py": "b48c35de4f758f3efff7b693b9902e5266de1c754a816add0b73faaedeece4e6"
+  },
+  "native_B8_action": "radical: (-1)^|A| prime_act; active: g_act",
+  "old_U_cd_phase_mutation_detected": true,
+  "passed": true,
+  "schema": "p06-selector-split-to-unit-physical-adapter-independent-audit-v2",
+  "scope": "Exact native B8 generator and split q2 projector transport to unit Fock on 64 selected basis labels. It fixes the state convention for C_sigma and Fhat joins, not a selector outcome.",
+  "split_q2_to_unit_charge_checks": 64,
+  "unit_charge": "-sum_(occupied bit i) (-1)^popcount(i)"
+}

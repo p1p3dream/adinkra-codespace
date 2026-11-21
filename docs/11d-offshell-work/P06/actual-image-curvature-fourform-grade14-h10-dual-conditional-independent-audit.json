@@ -1,0 +1,107 @@
+{
+  "branches": {
+    "minus": {
+      "conditional_two_source_minor": 1462529767162902596459238938757656739840000,
+      "raw_rank": 2
+    },
+    "plus": {
+      "conditional_two_source_minor": 4387589301488707789377716816272970219520000,
+      "raw_rank": 2
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-conditional-preflight.json": "b4df107969ae601998649cc13d75b71b9da59f7f31b8710a360a3753ea2c4849",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-conditional-target-rank2.json": "af7d7a98b357f32f8a060d4dec6059a53dc998a39a6c58b9e11c8eda3a27ed5a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-dual-target-preflight.json": "397a4e1cd7ef6c056e496cdc9d9f16ef469f328cb7fdee619361b28723234dd8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-filtered-jets.json": "78eb3686a653619730e1af6d2b4af6297d4856c9b48c5a706c7679fe4a136e52",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-small-forward-dual-crosscheck.json": "c899610f1c2e7c031e6bd5b2a9e898cc5096fbaf8da15dd5ea6d1b3fb8c99533",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-source-regression.json": "9329d969fe06637f9529f733678e9d8477e6cc0e56bb55449f143a1e9fc7a5be",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-three-row-necessary-reduction.json": "8400956a2e5187363bec09d2c63c2d948592aabe1f1cbdeed0b786f8be271bef",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-00010-common-h10-split.bin": "1965b976d8be025f9d73b4d73c62992f0af254319aa77292c5ab8bf5357ddd18",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-00010-copy1-common-h10-split.bin": "d87a96dc352c1e94c554a0d7db4cbc715e3e5bb3ba7f9e9cac4fc5673c79f86d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-10100-common-h10-split.bin": "69f48ca4e8a6917bbffeb1d11cacb4d32c0f62ff15af53d7c15f619e4df776aa",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-00010-common-h10-split.bin": "837960e28c462471748104ae10a140258656800a72ff082525b0732517fdc0c5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q6-theta26-00010-common-h10-split.bin": "4150627691234a9a6c93715db601cd361f19431baf2f84b95e11f128aadd6f98",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q8-theta30-00010-common-h10-split.bin": "fabfdbd01f0b3fe2c6c54360df7e2a8cc4dabf95ba1aade5b888c2b3d70c5fcd",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/p06_grade14_h10_dual_rows_independent.cpp": "855136e07e7903bb12c094f874ff7eea8637d2c0caaccb1a947162f1049d70f0"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "functional_support_by_degree": {
+        "10": 1001,
+        "14": 3007,
+        "2": 1,
+        "6": 91
+      },
+      "input": 2452,
+      "output": 1641,
+      "source_values": {
+        "q2-theta18-00010": 55756800,
+        "q2-theta18-00010-copy1": -1378713600,
+        "q2-theta18-10100": 4082073600,
+        "q4-theta22-00010": -10222080,
+        "q6-theta26-00010": -908160,
+        "q8-theta30-00010": -5280
+      }
+    },
+    {
+      "functional_support_by_degree": {
+        "10": 2002,
+        "14": 6008,
+        "2": 2,
+        "6": 182
+      },
+      "input": 27031,
+      "output": 5739,
+      "source_values": {
+        "q2-theta18-00010": -2319482880,
+        "q2-theta18-00010-copy1": 19626393600,
+        "q2-theta18-10100": -87426662400,
+        "q4-theta22-00010": -241612800,
+        "q6-theta26-00010": -6589440,
+        "q8-theta30-00010": -21120
+      }
+    },
+    {
+      "functional_support_by_degree": {
+        "10": 1002,
+        "14": 3018,
+        "2": 1,
+        "6": 91
+      },
+      "input": 54817,
+      "output": 26898,
+      "source_values": {
+        "q2-theta18-00010": 111513600,
+        "q2-theta18-00010-copy1": -2595225600,
+        "q2-theta18-10100": 9083289600,
+        "q4-theta22-00010": -20444160,
+        "q6-theta26-00010": -1816320,
+        "q8-theta30-00010": -10560
+      }
+    },
+    {
+      "functional_support_by_degree": {
+        "10": 2002,
+        "14": 6008,
+        "2": 2,
+        "6": 182
+      },
+      "input": 5737,
+      "output": 5739,
+      "source_values": {
+        "q2-theta18-00010": -1159741440,
+        "q2-theta18-00010-copy1": 9813196800,
+        "q2-theta18-10100": -43713331200,
+        "q4-theta22-00010": -120806400,
+        "q6-theta26-00010": -3294720,
+        "q8-theta30-00010": -10560
+      }
+    }
+  ],
+  "schema": "p06-grade14-h10-dual-conditional-independent-audit-v1",
+  "scope": "Independent right-Q, PBW reverse row, exterior transpose rotor and six-source selected h10 values, plus exact conditional rank2. This is raw target only. Complete h9 correction and h10 selector remain open."
+}

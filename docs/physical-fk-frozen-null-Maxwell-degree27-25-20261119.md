@@ -1,0 +1,13 @@
+# The 71-input Maxwell packet passes degree 27 and stops at degree 25
+
+19 November 2026. The earlier 71 covariant Maxwell inputs admit a normalized witness through the complete degree-27 descendant and ordinary Euler rows, with zero ordinary metric curvature. No normalized witness in those same 71 inputs can also satisfy the degree-25 descendant. The failure is an exact linear relation, not an inference from a single modular rank.
+
+The complete source contractions through the degree-23 derivative band were staged. The degree-27 calculation has 20,572 nonzero descendant rows and 332 nonzero Rarita Euler rows. Combined with the preceding exact constraints, the rank is **48**, and it rises to **49** with Maxwell normalization. The Gaussian row-span replay checks 1,486,598 coefficients. There are **22 normalized affine parameters** and an explicit 47-term witness in this source basis.
+
+Six actual degree-25 rows, together with the certified upper row basis, express the top Maxwell normalization row in characteristic zero. The replay verifies the relation in all 71 columns. It has 17 nonzero coefficients. Therefore vanishing of these lower constraints forces zero Maxwell normalization in this subspace, regardless of any additional lower equations. The 4090 verifies the corresponding modular ranks: 48 and 49 at degree 27, then 54 both before and after adjoining normalization to the degree-25 probes. This does not claim a characteristic-zero rank for the entire degree-25 tail.
+
+The exact proof uses both embeddings of \(i\) at 27 primes. The product has 177 bits, above the 172-bit numerator bound for the selected degree-25 rows. Independent raw descendant replays include all six obstruction probes and the omitted Cartan rows. Direct Clifford route controls independently cover 47,413 operator words. Maxwell Euler has no compatible weights in these lower bands.
+
+The [independent bottom-volume theorem](physical-fk-frozen-null-bottom-volume-requirement-20261119.md) gives the stronger direction for the actual lift: every complete Maxwell or Rarita lift needs source momentum degree at least six. The 176-input degree-three expansion can improve a truncated test but cannot alone finish the normalized Maxwell lift. The CUDA endpoint replay finds an allowed pointwise degree-six frame channel. The next test is global covariance of that bottom channel and compatibility with the already verified upper bands.
+
+[Exact witnesses, obstruction and replay operands](../results/fk_eq40_20261031/physical-dual-typed-first-local-gauge-20261119/frozen-null-Maxwell-degree27-25-20261119/). The exact shell and source grades here are unchanged. The off-shell gauge map and decisive 77-column calculation remain separate.

@@ -1,0 +1,19 @@
+# The selected physical four-form has a regular normal lift with S0 retained
+
+19 November 2026. After releasing the homogeneous relation channels S1, S3 and S4, the selected physical four-form has an exact polynomial continuation along the complete normal momentum line. The continuation preserves the ordinary four-form Bianchi identity and the retained 32-component S0 relation. Its potential has degree three in the normal variable. This concerns the selected four-form, not a full off-shell supergravity complex.
+
+## Exact calculation
+
+The [normal chart and first-order tests](physical-fk-selected-physical-fourform-normal-gate-20261119.md) fix the nonzero null momentum, the normal line, the normalized physical leading value, and the transverse Spin(9) symmetry. Let (p(t)=p_*+tN) and write the four-form as (p(t)\wedge A(t)). Treating the constant active Clifford algebra in one right column, the carriers are the sixteen radical charges and the 256-dimensional active module (44\oplus84\oplus128). The Cartesian frames were built from the previously verified physical tensors, with exact simple-root actions in their weight bases.
+
+The normal grading permits 81 invariant potential coordinates, including the leading one. In orders zero through eight the transverse multiplicities are 1, 3, 6, 9, 11, 9, 6, 3, 1; the longitudinal multiplicities are 0, 1, 3, 5, 7, 7, 5, 3, 1. Exact rational highest-weight elimination gave these dimensions in all 17 nonempty slots, with zero substitution residuals. They agree with the independent signed character count. Lowering and the invariant exterior pairing turn each highest coefficient into its full invariant tensor.
+
+The exact S0 map has complex rank 56, equal to the independently counted invariant output dimension. The solve used every literal residual coefficient in the highest-spin readout of the two boost blocks. A normalized kernel vector uses 19 basis directions, distributed as 1, 4, 8 and 6 across orders zero through three. Its leading direction is the unique invariant transverse three-form coefficient at order zero. Rescaling it to the original physical coefficient preserves the homogeneous equations.
+
+A separate full-spinor substitution replayed the witness through the literal Cartesian Clifford four-form trace, without restricting the spinor output to highest weights. All 32 components vanish over the Gaussian rationals. The union of the contributing literal coordinates is 273,587, in normal orders one through four. The zero-order residual already vanishes. Higher orders have no support after assembly. There is no inverse of (p^2). The form gauge transformation (A\mapsto A+p\wedge\lambda) leaves the curvature unchanged on the chart.
+
+## Scope
+
+The previous exclusions for retaining S1, S3 or S4 now have a matching sufficiency result on this chart: releasing all three and retaining S0 suffices for a regular normal continuation of the physical four-form. The dimension 9,120 counts released relation coordinates, not independent auxiliary fields. Constant active right multiplication transports the witness to the other physical polarizations on this line. The [explicit chart transport](physical-fk-selected-S0-global-lift-20261120.md) extends this result to the punctured cone and gives globally polynomial lifts after multiplying by \(\mathfrak m^{28}\). Undressed lifting at the vertex, coupled metric and gravitino continuation, and the frozen 77-column result remain separate.
+
+The [exact witness, frame, and full-spinor residual receipt](../results/fk_eq40_20261031/physical-dual-typed-first-local-gauge-20261119/frozen-selected-S0-full-normal-20261119/) record the operand hashes and basis-column scales. The replay uses the three scripts `stage_selected_normal_spin9_frames.py`, `solve_selected_normal_spin9_highest.py`, and `solve_selected_S0_full_normal.py`; the last script accepts `--verify-from` to check all spinor components against the saved witness.

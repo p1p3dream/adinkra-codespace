@@ -1,0 +1,101 @@
+{
+  "branches": {
+    "minus": {
+      "all21_source_channels_accounted_for": true,
+      "complete_input0_output2_response": "0",
+      "nine_pivot_physical_contribution": "334098631184969830400000/743771309057",
+      "nonzero_source_channel_indices": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        26
+      ],
+      "selected11_source_basis_column": 1,
+      "three_omitted_direct_physical_contribution": "-334098631184969830400000/743771309057"
+    },
+    "plus": {
+      "all21_source_channels_accounted_for": true,
+      "complete_input0_output2_response": "0",
+      "nine_pivot_physical_contribution": "334098631184969830400000/743771309057",
+      "nonzero_source_channel_indices": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        26
+      ],
+      "selected11_source_basis_column": 1,
+      "three_omitted_direct_physical_contribution": "-334098631184969830400000/743771309057"
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-formal-source-cache-v1.json": "f116ace5d623f5664508099642dcd1e40c4f8fe6d491ffec8e383d17cc639247",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-full21-row0-2-dual-independent-v1.json": "50adfb531c955a7f67cb8a99c27b49c9a752dca9fb6587618dace5e1fbac8dde",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-index13-common-formal-v1.bin": "718ea44f2c27bc3824f4acafb3b1f6693713c3768cbc8f6e5395a612ed541f26",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-index16-common-formal-v1.bin": "3dc9f478a0c0846d49f034aed9d69b7ef5707bb3ca2fec60e1db7020a03dc810",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-index18-common-formal-v1.bin": "3e9e565ef341bd80eb769fb4d6314b9579cadc7cea03f70cfb5e7036153c8121",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-input0-module-rank-v1.json": "da197994877ea69cd8a23da94a1f0fe0a93eece672e846b514415a1d75a784ce",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-two-row-necessary-binder-v1.json": "0490608ab2b5d894bca5db635db41eb61bce1c6daca28f0eccc2df773d467d92",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "omitted_channel_replays": [
+    {
+      "direct_chevalley_row_hits": 2997,
+      "exact_full_pbw_value": 703143936000,
+      "formal_support": 338852,
+      "input_output": [
+        0,
+        2
+      ],
+      "one_record_doubling_delta": -303842880,
+      "source_index": 13,
+      "split_support": 278426,
+      "unit_support": 1278836
+    },
+    {
+      "direct_chevalley_row_hits": 2667,
+      "exact_full_pbw_value": -540672000,
+      "formal_support": 273564,
+      "input_output": [
+        0,
+        2
+      ],
+      "one_record_doubling_delta": -168960,
+      "source_index": 16,
+      "split_support": 158013,
+      "unit_support": 589590
+    },
+    {
+      "direct_chevalley_row_hits": 2594,
+      "exact_full_pbw_value": -1946419200,
+      "formal_support": 274318,
+      "input_output": [
+        0,
+        2
+      ],
+      "one_record_doubling_delta": 1520640,
+      "source_index": 18,
+      "split_support": 236480,
+      "unit_support": 747278
+    }
+  ],
+  "passed": true,
+  "schema": "p06-grade10-h12-full21-omitted-channel-canary-independent-v1",
+  "scope": "Direct formal-to-split-to-unit transport and direct Chevalley physical input0 to output2 replay for omitted h12 channels13,16,18, with a one-record mutation. Together with the previously independently replayed nine pivot channels and exact selected11 basis coefficients, this reconstructs the complete21-channel response on one selected11 source basis vector and confirms cancellation. Other ten source basis vectors and full operator rank remain open."
+}

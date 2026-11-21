@@ -1,0 +1,17 @@
+# Full-group GPU run with native atomics
+
+20 November 2026. The matched three-prime [checkpoint replays](physical-fk-p3-gpu-performance-20261119.md) established exact parity and shorter wall time on selected slices. The next test computes a previously unpublished group from word zero instead of repeating another short slice.
+
+The isolated Stonkbot run covers **group 29, column 47**, at all three pinned primes. It uses the same group manifest and map bank as the canonical job, with native global atomics enabled and the experimental host accounting path disabled. The native runner writes to its own directory and does not share the live job's locks or output files. After a successful worker exit, the publication audit independently checks each cubic payload, its semantic hash, the embedded quadratic row hashes, and the final checkpoint transition. It writes the audit only if all checks pass. An isolated output is not part of a contiguous certified prefix until earlier groups are covered and the source binding is checked.
+
+The old group-20 sanitizer experiment had reached its one-word limit and had left an orphan that held **496 MiB** of device memory and consumed roughly one host core without advancing. The shadow checkpoint had not changed for over 12 hours. The actual group-20 publication had already completed all 752 words. The orphan no longer exists, its last checkpoint is unchanged, and the canonical process was neither interrupted nor replaced.
+
+[Launch record and resource-recovery receipt](../results/fk_eq40_20261031/physical-p3-native-full-g29-20261120/). Both workers used the same GPU.
+
+The native worker published **752 words, 32,521 batches and 4,212,549,992 raw source terms** with exit code zero. The local replay of all three persisted cubic byte streams, embedded quadratic semantic hashes and terminal transition matches the independent remote audit. The worker elapsed **8,229.724 seconds**; the fused cubic events account for **3,720.159 seconds**, a shared total reported under each prime, not three additive durations. This is a completed production-size run of the optimization, not a matched full-group speed comparison against the baseline.
+
+The [joined diagnostic](../results/fk_eq40_20261031/physical-p3-native-full-g29-20261120/covariant-prefix-0-26-plus-native-29.json) preserves the same 27 certified groups and eight repaired B5 paths, then adds native column 47. The tested set is **columns 0 through 40 and 47**, and the leading, inner cubic and stacked ranks each reach **42** at all three primes by independently checked minors. Groups 27 and 28 are not included. This does not advance the contiguous prefix beyond group 26.
+
+The [verified isolated adoption](../results/fk_eq40_20261031/physical-p3-native-full-g29-20261120/legacy-adoption-canary.json) uses the exact running original executable against a fresh copy of the sealed fused checkpoint and the three cubic artifacts, with no individual job reports staged. The worker rebuilt the source plans and regenerated all three reports in **18.5 seconds**, with **zero** new words or batches. The only report difference is the publication timestamp. The output checkpoint and cubic payloads remained byte-identical. This tests a way to avoid repeating the finished GPU calculation. It did not modify either live run or import a checkpoint into a live output tree.
+
+This is the canonical axis-retaining cubic diagnostic. It does not add the missing outer contraction or construct a regular physical gauge arrow.

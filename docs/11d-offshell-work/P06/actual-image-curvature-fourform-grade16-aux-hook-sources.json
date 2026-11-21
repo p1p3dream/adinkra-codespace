@@ -1,0 +1,93 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q4-theta26-20010-longitudinal.json": "8efbe4433bdab1b7cc6c00782e823dd267a734f536241d1eb8a67c8c091fd8ad",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-20100-longitudinal.json": "e5b275547488c37b794e7aaaeaa5532bfe2e51fcc7b1db84e78c81d1e52e412e",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-20100-pbw-path-basis.json": "3b0b7c154a5ec2da4f84d2716ba3584cf77bfca7131a012637b9428b18291b46"
+  },
+  "passed": true,
+  "q4_20010": [
+    {
+      "copy": 1,
+      "descendant_first": [
+        134217660,
+        13
+      ],
+      "descendant_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-longitudinal-copy1.bin",
+      "descendant_sha256": "1584c748b379e3b485852ab0ce8e36806d26e4fb50625c1e99057f4bdbccbd3b",
+      "descendant_support": 8252,
+      "five_D5_raising_checks": true,
+      "seed_first": [
+        125566974,
+        2
+      ],
+      "seed_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-seed-copy1.bin",
+      "seed_sha256": "39fb8e7430c3b6aa9963eae7622fbb044d8630c55774b76880665ce6a8b15402",
+      "seed_support": 340,
+      "source_sha256": "6cf887f519484fb0e26c6a6cadd2f46ddaddbbc7e9f7d8d659b310be4f0adad5"
+    },
+    {
+      "copy": 2,
+      "descendant_first": [
+        134217660,
+        4
+      ],
+      "descendant_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-longitudinal-copy2.bin",
+      "descendant_sha256": "9bcb13aae50a6763c968a5b6aca5c4582aba16ac69b6a4f953ece7d352e2a7b2",
+      "descendant_support": 10088,
+      "five_D5_raising_checks": true,
+      "seed_first": [
+        125566974,
+        -6
+      ],
+      "seed_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-seed-copy2.bin",
+      "seed_sha256": "3109bde623242ba4ec77c5decd699512cbb43da6b972c61d524955d80e73c9cb",
+      "seed_support": 806,
+      "source_sha256": "bca943b65f13f60f372813b3c19c26bc4d9eb3567326e7419bec5749c9e117fe"
+    },
+    {
+      "copy": 3,
+      "seed_zero": true,
+      "source_sha256": "4aa8521805e558da435b5cacf813b69a53153675df8a04cebc20f78d1a4074b6"
+    },
+    {
+      "copy": 4,
+      "seed_zero": true,
+      "source_sha256": "5bc2967e91510f252b2785903d80cfc1661b4ff63860e6f66f37e0a47d6b9b50"
+    }
+  ],
+  "q4_field_pairing_reference": "+21 in H^3(V) tensor Lambda^3(V) on z^3 tensor B, archived grade18 q4 proof; target Hom scales free",
+  "q5_20100": [
+    {
+      "copy": 1,
+      "descendant_first": [
+        268435446,
+        -12
+      ],
+      "descendant_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20100-theta26-longitudinal-copy1.bin",
+      "descendant_sha256": "e3165791c1e7f2fc19714d316f8fc9fe4f888152d1339f328024b5952fba9281",
+      "descendant_support": 1118,
+      "five_D5_raising_checks": true,
+      "seed_first": [
+        267845631,
+        -1
+      ],
+      "seed_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20100-theta26-seed-copy1.bin",
+      "seed_sha256": "dcf40f01fa867cce8d617f21ee05372687de5b36cc97f891148ec0378126b476",
+      "seed_support": 62,
+      "source_sha256": "812d533789c72068226a7b2507de002bce1da1c1e4aa420c845cd058d96fa5c4"
+    },
+    {
+      "copy": 2,
+      "seed_zero": true,
+      "source_sha256": "f32eacfb6b48a6de051a7bd6da4d7884ab16be8388630c0b30a6ee3f583b9f10"
+    },
+    {
+      "copy": 3,
+      "seed_zero": true,
+      "source_sha256": "b025e0a5e80cedbffd3a89ad5c9c075b7e05b0f8e0d588fd61ae918c88d67d54"
+    }
+  ],
+  "q5_nonzero_field_map_argument": "The strict regular q5 20100 source Hom is nonzero in the exact D4 inventory. At nonnull p, contraction i_p maps Lambda4 onto transverse Lambda3. If its longitudinal120 restriction vanished, Spin10 equivariance and nonnull orbit density would force the polynomial map to vanish identically. Thus the target 20100 D5 120 line is hit with a nonzero free scale.",
+  "schema": "p06-grade16-aux-hook-source-v1",
+  "scope": "Exact B5 highest and D5 longitudinal target source lines only. q4 physical Clebsch uses archived +21 reference; q5 physical nonzero follows strict regular Hom/nonnull transverse irreducibility with free scale. No cyclic GPU, C_sigma, or selector inference."
+}

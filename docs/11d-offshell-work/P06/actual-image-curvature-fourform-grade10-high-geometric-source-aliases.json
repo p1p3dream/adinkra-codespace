@@ -1,0 +1,57 @@
+{
+  "entries": [
+    {
+      "alias_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-q2-theta26-00010-geometric-longitudinal.bin",
+      "alias_sha256": "2cbbb2d2c93297e632386543bd51b4ba49fc7cb75ee5c7b1fe4d00f06d8535a4",
+      "base_grade": 22,
+      "base_q": 2,
+      "byte_identical": true,
+      "grade10_explicit_s_power": 3,
+      "grade10_q": 8,
+      "irrep": "00010",
+      "source_grade14_name": "q6-theta26-00010",
+      "source_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q6-theta26-00010-longitudinal.bin",
+      "source_sha256": "2cbbb2d2c93297e632386543bd51b4ba49fc7cb75ee5c7b1fe4d00f06d8535a4",
+      "terms": 182,
+      "theta_degree": 26
+    },
+    {
+      "alias_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade26-q1-theta28-00100-geometric-longitudinal.bin",
+      "alias_sha256": "3256ebc3fbef1f05116147d20fd027288200724a7adcadbc19a9387c5893b08a",
+      "base_grade": 26,
+      "base_q": 1,
+      "byte_identical": true,
+      "grade10_explicit_s_power": 4,
+      "grade10_q": 9,
+      "irrep": "00100",
+      "source_grade14_name": "q7-theta28-00100",
+      "source_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q7-theta28-00100-longitudinal.bin",
+      "source_sha256": "3256ebc3fbef1f05116147d20fd027288200724a7adcadbc19a9387c5893b08a",
+      "terms": 28,
+      "theta_degree": 28
+    },
+    {
+      "alias_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade26-q2-theta30-00010-geometric-longitudinal.bin",
+      "alias_sha256": "132e15c5bb38daf17fe1e5d695de54d1efbf9f4d4bf84bd7ad81503507fa56b5",
+      "base_grade": 26,
+      "base_q": 2,
+      "byte_identical": true,
+      "grade10_explicit_s_power": 4,
+      "grade10_q": 10,
+      "irrep": "00010",
+      "source_grade14_name": "q8-theta30-00010",
+      "source_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q8-theta30-00010-longitudinal.bin",
+      "source_sha256": "132e15c5bb38daf17fe1e5d695de54d1efbf9f4d4bf84bd7ad81503507fa56b5",
+      "terms": 2,
+      "theta_degree": 30
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-regular-hom-inventory.json": "6ae7105904d6a4781cff3319cede911b4a40d362ca82703fc44790ff1e6d4bf7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-geometric-cyclic-independent-audit.json": "17a89951fe5ed15498d00d75e3f535ee7b82cd03ae4a5efc0c6a79e2b8b6f922",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-regular-source-manifest.json": "a69c5a5d9bd0d2ba3fab9bde9590d74b3caa604a3bdc68504be05b3d20afe20b"
+  },
+  "passed": true,
+  "schema": "p06-grade10-high-geometric-source-aliases-v1",
+  "scope": "Three byte-identical geometric high-grade longitudinal sources retyped at grade22/26 and s-dressed into grade10. Existing all-mask cyclic audit bound; free Hom scale remains. C_sigma, Fhat, and selector untested."
+}

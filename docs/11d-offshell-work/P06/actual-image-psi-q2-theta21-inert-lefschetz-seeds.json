@@ -1,0 +1,48 @@
+{
+  "L_raising_checks": 5,
+  "passed": true,
+  "schema": "p06-psi-q2-theta21-inert-lefschetz-seeds-v1",
+  "scope": "Complete exact theta21 01001 and 11001 highest seed bases by invariant L and L^2/2 lifts, conditional only on the saved character multiplicities. No q2 field Clebsch or source membership claim.",
+  "theta17_11001_raising_checks": 15,
+  "theta17_11001_source_sha256": [
+    "05e2ff11b0bdff9f70990f9d215f18b8cc42caff705467eef79b72e53d2349cd",
+    "bb52e53f77fa704d0eac8ad3f7604211b076cecf719efee20491ef905a6d7eb6",
+    "89fe48accbc7d197902d7c196c45c19a35fe14b58e6596b27c943d809dd3793c"
+  ],
+  "theta19_01001_source_sha256": "59ecde0c3e0089261c88bfe02323d9696044a917cafc785a9a46ecf53d5d588c",
+  "theta21_01001_output": {
+    "max_abs": 144,
+    "path": "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-01001-lefschetz-highest.bin",
+    "sha256": "359509e12cbfddc821e1166da89bb9961258d35e1d9d40e3700c6af6012be312",
+    "support": 2860
+  },
+  "theta21_01001_relation": "L wedge theta19 copy1 = -4 times L wedge theta19 copy2 on every mask",
+  "theta21_01001_structural_canary": "L wedge (theta19 copy1 + 4 copy2) = 0",
+  "theta21_11001_output": [
+    {
+      "max_abs": 560,
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-11001-copy1-lefschetz-highest.bin",
+      "sha256": "2447d79eeb520d7f01e1576924dd4f23c6801ab072135844c1a4d316a2b7de30",
+      "support": 4455
+    },
+    {
+      "max_abs": 67200,
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-11001-copy2-lefschetz-highest.bin",
+      "sha256": "d7f2a9e9e5eca32bf60b9d3c4ef6161fb9b8c748462844b4133f092ba9d06582",
+      "support": 24461
+    }
+  ],
+  "theta21_11001_rank_two_witness": {
+    "copy1_value": 224,
+    "copy2_value": 530,
+    "exact_minor": 118720,
+    "mask_first_only": 58621948,
+    "mask_second_only": 3225386971
+  },
+  "theta21_11001_third_support": 24461,
+  "theta21_character_multiplicities": {
+    "01001": 1,
+    "11001": 2
+  },
+  "theta21_raising_checks": 20
+}

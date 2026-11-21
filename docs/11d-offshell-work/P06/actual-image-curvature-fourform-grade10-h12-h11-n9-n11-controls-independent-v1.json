@@ -1,0 +1,69 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n10-radial-wedge-chevalley-control.json": "a292e388dbc3231ddb67053fcc30e4ef58b1ce4cc6b0f480f15c74a70a52b604",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "controls": [
+    {
+      "chevalley_vs_symmetric_states": 8,
+      "direct_factorial_state": 63,
+      "exact_unrestricted_row": [
+        "330",
+        "0"
+      ],
+      "input": 0,
+      "left_physical": 0,
+      "nonzero_contributors": 1,
+      "one_record_doubling_mutation_delta": [
+        "330",
+        "0"
+      ],
+      "output": 2,
+      "radical_word": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        14
+      ],
+      "right_physical": 52
+    },
+    {
+      "chevalley_vs_symmetric_states": 8,
+      "direct_factorial_state": null,
+      "exact_unrestricted_row": [
+        "330",
+        "0"
+      ],
+      "input": 0,
+      "left_physical": 0,
+      "nonzero_contributors": 1,
+      "one_record_doubling_mutation_delta": [
+        "330",
+        "0"
+      ],
+      "output": 2,
+      "radical_word": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        14
+      ],
+      "right_physical": 52
+    }
+  ],
+  "passed": true,
+  "schema": "p06-grade10-h12-h11-n9-n11-controls-independent-v1",
+  "scope": "Independent symmetric 1/n exterior versus Chevalley Wick actions on every contributing radial state for unrestricted W9/W11 physical tensors on literal row0 to2. One nonzero W9 state also passes direct 9! antisymmetry. CAR is bound. These positive controls do not establish raw type768 correction-row vanishing or selector solvability."
+}

@@ -1,0 +1,110 @@
+{
+  "branches": {
+    "minus": {
+      "full38_source_indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank_on_selected2": 1,
+      "selected2_raw_row_0_to_578": [
+        "838291847743276729982080000/13661567185288113",
+        "-203970675932110504009505000/95630970297016791"
+      ],
+      "source_coefficients": [
+        [
+          "-3964169875513925/15360727679104",
+          "-1789539543803429000/294853968027801",
+          "-566309982216275/18720886858908",
+          "3377101643116030225/70259488381481724"
+        ],
+        [
+          "16312623768396875/1966173142925312",
+          "6443486388516765625/33023644419113712",
+          "16312623768396875/16773914625581568",
+          "-94631778561120188425/62952501589807624704"
+        ]
+      ]
+    },
+    "plus": {
+      "full38_source_indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "rank_on_selected2": 1,
+      "selected2_raw_row_0_to_578": [
+        "-33606958660319662579005440000/5862320312255055831",
+        "966445922507051793819655000/41036242185785390817"
+      ],
+      "source_coefficients": [
+        [
+          "-3826488027404175/1235896447625384",
+          "-9212725460264528000/126524898825648687",
+          "-728854862362700/2008331727391249",
+          "17137845964949419300/7537268972899357497"
+        ],
+        [
+          "2827621860060249075/27842275172104650752",
+          "372303544907932794875/155878675353199182384",
+          "942540620020083025/79176470020672600576",
+          "-9339094301823078200075/297149291987584269961728"
+        ]
+      ]
+    }
+  },
+  "h4_one_stage_calibration": "The already audited h4 source split-to-unit stage includes all eleven per-channel row54817-to26898 calibrations. Here the same split dual pairs with four freshly reconstructed h6 split jets, and the second inverse-transpose stage separately gives identical values.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-two-row-necessary-binder-v1.json": "0490608ab2b5d894bca5db635db41eb61bce1c6daca28f0eccc2df773d467d92",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h6-primitive-one-row-dual-n6-0-578.bin": "b5380445e0df3dcfba553ecb465c80eab246022fdb07ef91ce13833b344cb735",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h6-two-rotor-dual-independent-v1.json": "9df2a843de901a55118509e5e70f3cf46a7d8782b20b5b7f5ebd31bbbd33531d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q3-theta16-primitive-sources.json": "6ca1560852750286739c7378ea134ece860839d934d13ec952d18d6f357665ca",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected11-all-image-factors-final-binder-v1.json": "e77a732b0880192c9c746987d9bf821042760dff5674c8a9c9916cb0751c8128",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-fulloutput-independent-v1.json": "0f335409d534c76465a44863f153a5925c6eebe930bc14244f11d9a07b444702",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-six-row-necessary-binder-v1.json": "d7ab4034d92fdd3cd42b9f6f2187d1ccb71c9f26a0f8ac178345f15812031fc5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "primitive_values": [
+    {
+      "name": "q3-theta16-10010",
+      "one_stage_split_pairing": 324403200,
+      "split_dual_support": 924,
+      "split_pair_groups": 8620,
+      "split_support": 155196,
+      "two_stage_formal_pairing": 324403200
+    },
+    {
+      "name": "q3-theta16-20100-copy1",
+      "one_stage_split_pairing": -72483840,
+      "split_dual_support": 924,
+      "split_pair_groups": 5298,
+      "split_support": 59280,
+      "two_stage_formal_pairing": -72483840
+    },
+    {
+      "name": "q3-theta16-20100-copy2",
+      "one_stage_split_pairing": 3690086400,
+      "split_dual_support": 924,
+      "split_pair_groups": 8620,
+      "split_support": 174440,
+      "two_stage_formal_pairing": 3690086400
+    },
+    {
+      "name": "q3-theta16-20100-copy3",
+      "one_stage_split_pairing": -3811737600,
+      "split_dual_support": 924,
+      "split_pair_groups": 8582,
+      "split_support": 170972,
+      "two_stage_formal_pairing": -3811737600
+    }
+  ],
+  "row": [
+    0,
+    578
+  ],
+  "schema": "p06-grade10-h6-two-rotor-projection-independent-v1",
+  "scope": "One h6 literal raw row is nonzero on the certified selected2 source residual. Ambient h5 correction and other h6 source/target rows remain open."
+}

@@ -1,0 +1,403 @@
+{
+  "abi_assumption": "little-endian Linux x86_64, uint32_t and int32_t 4 bytes, uint64_t 8 bytes and 8-byte alignment; native C++ struct representation pinned by source declarations and observed length/header fields",
+  "coefficient_identity_verified": false,
+  "formats": {
+    "BOSGAUH1": {
+      "arrays": [
+        {
+          "element_bytes": 8,
+          "elements": 8049888,
+          "flattening": "(charge pair,gauge parameter,boson)",
+          "name": "boson_gauge_lift",
+          "offset": 32,
+          "type": "i64"
+        },
+        {
+          "element_bytes": 4,
+          "elements": 5808,
+          "flattening": "(momentum,charge pair)",
+          "name": "translation",
+          "offset": 64399136,
+          "type": "i32"
+        }
+      ],
+      "expected_bytes": 64422368,
+      "json_report": "results/component_boson_closure_gauge_homotopy_v1/device.json",
+      "magic": "BOSGAUH1",
+      "observed_bytes": 64422368,
+      "path": "results/component_boson_closure_gauge_homotopy_v1/device.json.bin",
+      "sha256": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+      "sha256_matches_baseline": true,
+      "source_file": "cuda/component_boson_closure_gauge_homotopy.cu",
+      "source_header_matches_json": true,
+      "stats_bytes": 24,
+      "stats_fields": {
+        "bad": {
+          "bytes": 4,
+          "offset": 0
+        },
+        "checks": {
+          "bytes": 8,
+          "offset": 16
+        },
+        "controls": {
+          "bytes": 4,
+          "offset": 4
+        },
+        "max_closure": {
+          "bytes": 4,
+          "offset": 8
+        },
+        "max_lift": {
+          "bytes": 4,
+          "offset": 12
+        }
+      },
+      "stats_values": {
+        "bad": 0,
+        "checks": 309920688,
+        "controls": 273568,
+        "max_closure": 12,
+        "max_lift": 108
+      }
+    },
+    "EQSUSYP1": {
+      "arrays": [
+        {
+          "element_bytes": 2,
+          "elements": 3552384,
+          "flattening": "(momentum symmetric pair,boson padded row,boson padded column)",
+          "name": "KB",
+          "offset": 56,
+          "type": "i16"
+        },
+        {
+          "element_bytes": 2,
+          "elements": 1362944,
+          "flattening": "(momentum,fermion row,fermion column)",
+          "name": "KF",
+          "offset": 7104824,
+          "type": "i16"
+        }
+      ],
+      "expected_bytes": 9830712,
+      "json_report": "results/component_susy_euler_polynomial_v1/device.json",
+      "magic": "EQSUSYP1",
+      "observed_bytes": 9830712,
+      "path": "results/component_susy_euler_polynomial_v1/device.json.bin",
+      "sha256": "478137027af1a25e2582b7519317a6786700c3f84e45b12c4f3385320bd14b3e",
+      "sha256_matches_baseline": true,
+      "source_file": "cuda/component_susy_euler_polynomial.cu",
+      "source_header_matches_json": true,
+      "stats_bytes": 48,
+      "stats_fields": {
+        "bad": {
+          "bytes": 4,
+          "offset": 0
+        },
+        "checks": {
+          "bytes": 8,
+          "offset": 24
+        },
+        "controls": {
+          "bytes": 4,
+          "offset": 20
+        },
+        "max_kb": {
+          "bytes": 4,
+          "offset": 4
+        },
+        "max_kf": {
+          "bytes": 4,
+          "offset": 8
+        },
+        "pivot": {
+          "bytes": 8,
+          "offset": 12
+        },
+        "x": {
+          "bytes": 8,
+          "offset": 32
+        },
+        "y": {
+          "bytes": 8,
+          "offset": 40
+        }
+      },
+      "stats_values": {
+        "bad": 0,
+        "checks": 171730944,
+        "controls": 681120,
+        "max_kb": 2,
+        "max_kf": 1,
+        "pivot": [
+          3967,
+          39120
+        ],
+        "x": [
+          -2,
+          1
+        ],
+        "y": [
+          3,
+          -3
+        ]
+      }
+    },
+    "FERMEUH1": {
+      "arrays": [
+        {
+          "element_bytes": 2,
+          "elements": 1362944,
+          "flattening": "(momentum,fermion row,fermion column)",
+          "name": "R_p",
+          "offset": 48,
+          "type": "i16"
+        },
+        {
+          "element_bytes": 2,
+          "elements": 65421312,
+          "flattening": "(charge pair,fermion row,fermion column)",
+          "name": "J9",
+          "offset": 2725936,
+          "type": "i16"
+        },
+        {
+          "element_bytes": 4,
+          "elements": 5947392,
+          "flattening": "(charge pair,spinor row,fermion column)",
+          "name": "H9",
+          "offset": 133568560,
+          "type": "i32"
+        }
+      ],
+      "expected_bytes": 157358128,
+      "json_report": "results/component_fermion_closure_euler_homotopy_v1/device.json",
+      "magic": "FERMEUH1",
+      "observed_bytes": 157358128,
+      "path": "results/component_fermion_closure_euler_homotopy_v1/device.json.bin",
+      "sha256": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+      "sha256_matches_baseline": true,
+      "source_file": "cuda/component_fermion_closure_euler_homotopy.cu",
+      "source_header_matches_json": true,
+      "stats_bytes": 40,
+      "stats_fields": {
+        "bad": {
+          "bytes": 4,
+          "offset": 0
+        },
+        "checks": {
+          "bytes": 8,
+          "offset": 24
+        },
+        "controls": {
+          "bytes": 4,
+          "offset": 4
+        },
+        "coverage_bad": {
+          "bytes": 4,
+          "offset": 20
+        },
+        "inverse_checks": {
+          "bytes": 8,
+          "offset": 32
+        },
+        "max_closure": {
+          "bytes": 4,
+          "offset": 8
+        },
+        "max_h": {
+          "bytes": 4,
+          "offset": 16
+        },
+        "max_j": {
+          "bytes": 4,
+          "offset": 12
+        }
+      },
+      "stats_values": {
+        "bad": 0,
+        "checks": 719634432,
+        "controls": 12730944,
+        "coverage_bad": 0,
+        "inverse_checks": 2725888,
+        "max_closure": 16,
+        "max_h": 108,
+        "max_j": 96
+      }
+    },
+    "GHSTHOM1": {
+      "arrays": [
+        {
+          "element_bytes": 4,
+          "elements": 383328,
+          "flattening": "(charge pair,vector,gauge parameter)",
+          "name": "H2",
+          "offset": 64,
+          "type": "i32"
+        },
+        {
+          "element_bytes": 8,
+          "elements": 5808,
+          "flattening": "(charge pair,vector)",
+          "name": "H3",
+          "offset": 1533376,
+          "type": "i64"
+        }
+      ],
+      "expected_bytes": 1579840,
+      "json_report": "results/component_reducibility_closure_homotopy_v1/device.json",
+      "magic": "GHSTHOM1",
+      "observed_bytes": 1579840,
+      "path": "results/component_reducibility_closure_homotopy_v1/device.json.bin",
+      "sha256": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd",
+      "sha256_matches_baseline": true,
+      "source_file": "cuda/component_reducibility_closure_homotopy.cu",
+      "source_header_matches_json": true,
+      "stats_bytes": 56,
+      "stats_fields": {
+        "bad": {
+          "bytes": 4,
+          "offset": 0
+        },
+        "checks": {
+          "bytes": 40,
+          "offset": 16
+        },
+        "controls": {
+          "bytes": 4,
+          "offset": 4
+        },
+        "j_symmetry_bad": {
+          "bytes": 4,
+          "offset": 8
+        },
+        "max_r": {
+          "bytes": 4,
+          "offset": 12
+        }
+      },
+      "stats_values": {
+        "bad": 0,
+        "checks": [
+          5947392,
+          25299648,
+          702768,
+          5808,
+          65421312
+        ],
+        "controls": 39040,
+        "j_symmetry_bad": 0,
+        "max_r": 432
+      }
+    },
+    "H1760MJ1": {
+      "arrays": [
+        {
+          "element_bytes": 8,
+          "elements": 1024,
+          "flattening": "(row,column)",
+          "name": "basis",
+          "offset": 8,
+          "type": "complex_i32"
+        },
+        {
+          "element_bytes": 8,
+          "elements": 1024,
+          "flattening": "(row,column)",
+          "name": "inverse2",
+          "offset": 8200,
+          "type": "complex_i32"
+        },
+        {
+          "element_bytes": 1,
+          "elements": 11264,
+          "flattening": "(vector,row,column)",
+          "name": "gamma",
+          "offset": 16392,
+          "type": "i8"
+        },
+        {
+          "element_bytes": 1,
+          "elements": 1024,
+          "flattening": "(row,column)",
+          "name": "charge",
+          "offset": 27656,
+          "type": "i8"
+        }
+      ],
+      "coefficient_identity_verified": false,
+      "expected_bytes": 28680,
+      "magic": "H1760MJ1",
+      "observed_bytes": 28680,
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+      "sha256_matches_baseline": true,
+      "source_file": "cuda/h_spinor_1760_physical_join.cu",
+      "stats_bytes": 0
+    },
+    "QGAUGEP1": {
+      "arrays": [
+        {
+          "element_bytes": 4,
+          "elements": 2601984,
+          "flattening": "(charge,boson,fermion)",
+          "name": "BF",
+          "offset": 32,
+          "type": "i32"
+        },
+        {
+          "element_bytes": 4,
+          "elements": 28621824,
+          "flattening": "(momentum,charge,fermion,boson)",
+          "name": "six_FB",
+          "offset": 10407968,
+          "type": "i32"
+        }
+      ],
+      "expected_bytes": 124895264,
+      "json_report": "results/component_susy_gauge_polynomial_v1/device.json",
+      "magic": "QGAUGEP1",
+      "observed_bytes": 124895264,
+      "path": "results/component_susy_gauge_polynomial_v1/device.json.bin",
+      "sha256": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+      "sha256_matches_baseline": true,
+      "source_file": "cuda/component_susy_gauge_polynomial.cu",
+      "source_header_matches_json": true,
+      "stats_bytes": 24,
+      "stats_fields": {
+        "bad": {
+          "bytes": 4,
+          "offset": 0
+        },
+        "checks": {
+          "bytes": 8,
+          "offset": 16
+        },
+        "controls": {
+          "bytes": 4,
+          "offset": 4
+        },
+        "max_bf": {
+          "bytes": 4,
+          "offset": 8
+        },
+        "max_fb": {
+          "bytes": 4,
+          "offset": 12
+        }
+      },
+      "stats_values": {
+        "bad": 0,
+        "checks": 51667968,
+        "controls": 3872,
+        "max_bf": 2,
+        "max_fb": 3
+      }
+    }
+  },
+  "packet": "P00",
+  "schema": "offshell11-legacy-layouts-v1",
+  "status": "layout_and_header_check_only",
+  "verification": "Source-declared struct/array layout, header values against JSON report, exact file length, and full SHA-256 against earlier immutable baseline. No independent mathematical coefficient replay."
+}

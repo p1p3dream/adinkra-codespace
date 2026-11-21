@@ -1,0 +1,13 @@
+# Grade-20 four-form: K2 first-selector obstruction
+
+October 31, 2026. The complete homogeneous grade-20 strict regular-G4 constrained-source space has three independent source lines, conventionally (K_0,K_1,K_2). This note addresses **only (K_2)**.
+
+Use the common regular null parameter (A'=w_1\wedge(v_2\wedge v_3\wedge v_4)), not the old (p\wedge B) diagnostic. The (K_2) term begins at height (h=1). The corrected right-charge, source, left-curvature order gives a pure Spin(9) highest type-(768) target with literal unit-Fock input 54817, output 31638, coefficient (+302,016,000). An independent replay derives the underlying (q_3) coefficient (+686,400), multiplied by the exact (K_2) coefficient 440.
+
+A regular source correction at preceding height (h=0) must have radical degree (N=0) and (s)-order zero, since (h=N+2\operatorname{ord}_s). The full ambient active Morita module is ((44\oplus84\mid128)_{\rm left}\otimes(44\oplus84\mid128)^*_{\rm right}). Its type-(768) highest multiplicity is exactly two: (84_{\rm left}\otimes128_{\rm right}) and (128_{\rm left}\otimes84_{\rm right}), one copy each.
+
+Both highest source lines were converted to physical free coordinates with gamma-trace and representative reconstruction checks. The (U_{\rm phys}) inverse, right covector (C_FJ^{-1}h), and radial identity were applied. **Both give zero split ket on literal unit input 54817, before the curvature projector.** Each has a separate nonzero split-input control. Spin(9) semisimplicity and curvature-projector equivariance therefore exclude an ambient (h=0) preimage of the nonzero highest (K_2) target. The stronger constrained-source and null-DVR lift conditions cannot restore one.
+
+Thus a selector-admissible combination in this homogeneous grade-20 family must have (K_2=0). The (K_0,K_1) two-dimensional span begins at (h=3) and remains open. This is not a full grade-20 exclusion, a mixed-grade theorem, or a universal parent obstruction.
+
+Receipts: `actual-image-curvature-fourform-grade20-k2-ambient-n0-selector-row.json` SHA `ffcd9ed84858b7a446e33e83e4e4e16ed2a0ab340a2ad0edede1d457a6e74181`; independent N0 character SHA `50481a1be166d4b4caedbacf265b09d1169f0e0c3d0b7d93ecc60941a84ee328`; independent source typing SHA `395be1a1bbce25560833909c656e134c12c5aacb5983659feb6afc395426556f`; independent N0 row audit SHA `66c6960beebc216444d0f5755cd3a0996d4a45a7c8311006e8f91b1353bbc311`; independent target/highest audit SHA `0a2cec1446d13996858f11939158e82462e290714711aa28cd4c25b6fd339c8e`; independent combined proof audit SHA `479434e6b365868ddb41e980938d21300a22d3ad905d5101133b3004a5186b3b`.

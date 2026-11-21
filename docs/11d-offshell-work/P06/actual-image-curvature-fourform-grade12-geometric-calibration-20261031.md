@@ -1,0 +1,11 @@
+# Grade-12 four-form source calibration
+
+**Status:** independently audited nine-channel calibration only. The complete homogeneous strict regular-G4 grade-12 source has 29 channels; 20 nongeometric channels are not yet included in the constraint join.
+
+The exact Koszul source-Hom inventory gives momentum-degree multiplicities `2,3,6,5,6,3,2,1,1` for `q=1,...,9`, totaling 29. The nine geometric channels use the common longitudinal input `p=z`, `A=z∧v1∧v2∧v3`, so `i_p A=v1∧v2∧v3`. Their cyclic payloads have formal degrees 18 down to 2. All nine normal, replay, memcheck, and synccheck GPU outputs agree byte-for-byte; each one-cell mutation changes its output.
+
+On all 60,612 normalized nonnull `C_sigma` rows in each sign branch, the nine-column matrix has exact rank three and kernel dimension six. Adding all 548 longitudinal `Fhat` rows gives rank five, so the image of the **nine-channel constrained kernel** has rank two. These ranks do not determine the complete 29-channel kernel or its physical-null image.
+
+The complete abstract [regular-Hom inventory](actual-image-curvature-fourform-grade12-regular-hom-inventory.json) SHA `ea35cddf997b447b80a94a3228247df52641938002552e85ca775c9a05a98467` was independently replayed in [the character audit](actual-image-curvature-fourform-grade12-regular-hom-independent-audit.json) SHA `9677e693f2046a5af94be89a410eca6b923089e1a312bc7ab56fe496bd02fbe2`. The [geometric manifest](actual-image-curvature-fourform-grade12-geometric-manifest.json) SHA `9a794e37a3c59ef6363568a374d6e4dc3f2dcf2d70ed96242a0d0de568dbb259` passed [the all-mask cyclic audit](actual-image-curvature-fourform-grade12-geometric-cyclic-independent-audit.json) SHA `cf18dd25523d649163c9f52094e81d1006d40611393a752c33e4091ac07b2be0`. The [all-row calibration receipt](actual-image-curvature-fourform-grade12-geometric-stream-rank.json) SHA `80358db0a155ae6eb25a543b203309ceed80f2a79d9633e1358589aa2ebec533` passed [independent sparse replay](actual-image-curvature-fourform-grade12-geometric-stream-independent-audit.json) SHA `1ea5f67fa8ad57fa3670f2826088c16e13aae3cef834053e2494c757e2400162`.
+
+The physical-null selector, full 29-channel source constraint, mixed grades, image-only descent, singular lifts, changed parents, and off-shell existence remain open.

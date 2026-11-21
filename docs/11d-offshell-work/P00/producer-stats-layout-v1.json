@@ -1,0 +1,55 @@
+{
+  "compiler_role": "independent cross-target layout check, not the historical producer compiler",
+  "layouts_checked": 5,
+  "records": [
+    {
+      "field_offsets_checked": 5,
+      "magic": "BOSGAUH1",
+      "selected_declaration": "last Stats declaration",
+      "source_file": "cuda/component_boson_closure_gauge_homotopy.cu",
+      "source_sha256": "e4008d23e325a223fb6255ee37870172a709e069e94d2795473ee187a51312b4",
+      "stats_bytes": 24,
+      "stats_declarations_in_source": 1
+    },
+    {
+      "field_offsets_checked": 8,
+      "magic": "EQSUSYP1",
+      "selected_declaration": "last Stats declaration",
+      "source_file": "cuda/component_susy_euler_polynomial.cu",
+      "source_sha256": "5ffdb20cb8ad621aa2dea8002b2fc2b25bf4a47bb6154c329fee350f2af509e3",
+      "stats_bytes": 48,
+      "stats_declarations_in_source": 2
+    },
+    {
+      "field_offsets_checked": 8,
+      "magic": "FERMEUH1",
+      "selected_declaration": "last Stats declaration",
+      "source_file": "cuda/component_fermion_closure_euler_homotopy.cu",
+      "source_sha256": "9bfdbd7fa015f8e68bd66b334ae4ecdf1573e4a246d5cf7497eef5f1fe8e61cc",
+      "stats_bytes": 40,
+      "stats_declarations_in_source": 2
+    },
+    {
+      "field_offsets_checked": 5,
+      "magic": "GHSTHOM1",
+      "selected_declaration": "last Stats declaration",
+      "source_file": "cuda/component_reducibility_closure_homotopy.cu",
+      "source_sha256": "c5779b6f261f24bea36339e0e484d928834e62990c1fed74797608bc3a3bdf07",
+      "stats_bytes": 56,
+      "stats_declarations_in_source": 1
+    },
+    {
+      "field_offsets_checked": 5,
+      "magic": "QGAUGEP1",
+      "selected_declaration": "last Stats declaration",
+      "source_file": "cuda/component_susy_gauge_polynomial.cu",
+      "source_sha256": "ecadf091459fe360a1dae6363b8144b90df758f05d38edfcae7d3435847d3ed0",
+      "stats_bytes": 24,
+      "stats_declarations_in_source": 1
+    }
+  ],
+  "schema": "offshell11-producer-stats-layout-v1",
+  "scope": "source-declared Stats layout corroboration only; not a portable coefficient export, compiler identity proof or full historical provenance",
+  "target": "x86_64-unknown-linux-gnu, C++17, no packing attribute or pragma in selected files",
+  "total_field_offsets_checked": 31
+}

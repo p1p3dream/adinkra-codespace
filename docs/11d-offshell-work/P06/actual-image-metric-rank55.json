@@ -1,0 +1,79 @@
+{
+  "actual_metric_sector_generic_nonnull_rank": {
+    "minus": 55,
+    "plus": 55
+  },
+  "boundary": "Actual gauge-descending metric-sector injection at generic non-null momentum only. No three-form, gravitino, full 175|320 retention, strict old Q action, null physical-socle identification, action, or off-shell formulation follows.",
+  "carrier": "I_sigma=Fhat120(C_sigma), each sign branch",
+  "certified_compositions_imported": [
+    "M_sigma J_sigma=0",
+    "N_old J_sigma=0",
+    "F120 J_sigma(p sym xi)=0",
+    "F120=s^4 Fhat120 with Fhat120 polynomial and ambient U torsionfree"
+  ],
+  "derived_gauge_identity": "Fhat120 J_sigma(p sym xi)=0 over Q[p] by cancellation of nonzero s^4",
+  "doubled_grade": {
+    "Fhat120_operator": 32,
+    "J_sigma_source": -16,
+    "image": 16
+  },
+  "existing_source_map": "J_sigma(h)=U_sigma(STF h)+(21/11)tr(h)V_sigma",
+  "generic_nonnull_stabilizer": "Spin(10)",
+  "input_bindings": [
+    {
+      "path": "results/constrained_construction_trace_lift_v1/normal.json",
+      "sha256": "68882510dc00c891e1ba6064c42a2839b1b7f126e04e9ad008e13824ee69a0ab"
+    },
+    {
+      "path": "results/constrained_construction_trace_lift_v1/sealed_report.json",
+      "sha256": "b580eebfe3a406cfe52abf0c385fe5aedde44eaabbc4db4708a7a3b134e85fd6"
+    },
+    {
+      "path": "results/scalar_120_quotient_preflight_v1/device.json",
+      "sha256": "f8428c3e255ea62654c8326956d59f59432bc6d650ee73b2d9b3205e907fa667"
+    },
+    {
+      "path": "results/scalar_120_quotient_preflight_v1/sealed_report.json",
+      "sha256": "2a878dfc8b4cbfc85a8224b98c2e77f6e64ae5d0b130acdc76da1365edffeca7"
+    },
+    {
+      "path": "results/scalar_120_mass_shell_factor_v1/device.json",
+      "sha256": "2d0187a2d1b4d953b52fb632e04c98f72b58cff060cc6427de8ac430432f7b09"
+    }
+  ],
+  "metric_gauge_quotient_decomposition": {
+    "spatial_scalar": 1,
+    "traceless_spatial": 54
+  },
+  "not_the_theta22_grade14_test": true,
+  "schema": "offshell11-p06-actual-image-metric-rank55-v1",
+  "selected_q6_profile": {
+    "B12_B14_B16": [
+      364,
+      64,
+      1
+    ],
+    "branches": {
+      "minus": {
+        "Fhat_on_selected_line_at_s_one": "115075344384000",
+        "J_sigma_inverse_metric_on_selected_line": "93434880/13",
+        "V_sigma_on_selected_A_plus_660_line": "4449280/13",
+        "scalar_quotient_image_nonzero": true
+      },
+      "plus": {
+        "Fhat_on_selected_line_at_s_one": "115075344384000",
+        "J_sigma_inverse_metric_on_selected_line": "-1182720/13",
+        "V_sigma_on_selected_A_plus_660_line": "-56320/13",
+        "scalar_quotient_image_nonzero": true
+      }
+    },
+    "correction_plus": "-2252800/13",
+    "primitive_Omega_equals_256A_selected_value": 168960,
+    "scalar_quotient_representative": "spatial trace h_ij=delta_ij is gauge-equivalent to inverse metric G^-1; J_sigma(G^-1)=21 V_sigma"
+  },
+  "traceless_54_nonzero_witness": {
+    "prior_reference_h0_modular_rank_lower_bound": 28,
+    "prior_reference_h0_nonzero_cells": 136,
+    "reason_full_54_injective": "nonzero equivariant map from irreducible Spin(10) 54 has zero kernel"
+  }
+}

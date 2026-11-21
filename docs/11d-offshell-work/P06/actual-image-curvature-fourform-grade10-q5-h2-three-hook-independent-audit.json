@@ -1,0 +1,100 @@
+{
+  "N1_complete_raw_columns_per_row": 636,
+  "determinant": 7377973508505600000000,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h2-filtered-height-inventory.json": "3e86a908f82dda7500ac750d855b2e5dc8658f60336bdd3f1bd4d1cdb6f26f0c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-h2-dual-target-preflight.json": "cbf1ba9cb4f8d67c8afd2d0f654a7d404223e453e4494b7e794424b20f641b2d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-h2-filtered-jets.json": "68c9c5797a2c2de35924b7e4326b108f909a305df63782f3a95de8d201b8bd0a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-h2-independent-audit.json": "53bd60eb24f446e23e03887aef19ab8f4d4faab8fe3e4219e6f3a310a2f537f7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-h2-three-hook-necessary-gate.json": "33dca33ccbfbe79259bae5309cba61389f6892a2e0e6b69ca12ce717aaedc05a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-theta20-30010-copy1-common-h2-split.bin": "9b6dad87a0f9303c98a306eecbd55abf757ac123aa211f69d40ed9e3ff7fbc06",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-theta20-30010-copy2-common-h2-split.bin": "5f627b0cbe2686a51165ba3b689cea501533a65208e6ab528f8b980d68f2b789",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-theta20-40100-common-h2-split.bin": "590402873f36724df2513020e3438b7be643b6a2f6e1c5e8df6c1d1ca182d9c8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-h0-independent-audit.json": "fd61f45db578d6f6080ec340dbe527ca15044097156ba2859f26e8393b342f37",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h2-n1-weight-row-independent-audit.json": "b8e6b8fd25f9de69f58605e1d266483f1472781e6c6aa128f461226644fcff51",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade18-h4-n1-weight-row-shortcut.json": "febc9561d75c643f147655f0757710b9dc27e24f0da66f1a2540ac2ba6305eec",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "s_dressed_q6_channels_first_height_h4": 4,
+  "schema": "p06-grade10-q5-h2-three-hook-independent-audit-v1",
+  "scope": "Independent dual rotor/right-Q/full Fhat selected target rows for three primitive grade10 q5 h2 channels, with complete previously independently audited ambient N1 raw-basis zero rows and h0 elimination. Forces three channel coefficients zero only. Full38 C_sigma kernel, higher heights, mixed grades and off-shell remain open.",
+  "source_all_mask_audit_sha256": "53bd60eb24f446e23e03887aef19ab8f4d4faab8fe3e4219e6f3a310a2f537f7",
+  "three_rows": [
+    {
+      "dual_split_support": 60,
+      "input": 54817,
+      "output": 26898,
+      "reverse_fhat": [
+        [
+          26898,
+          660
+        ],
+        [
+          38433,
+          -660
+        ]
+      ],
+      "right_q": {
+        "54816": -2
+      },
+      "unit_functional_support": 2008,
+      "values": [
+        101376000,
+        0,
+        32313600
+      ]
+    },
+    {
+      "dual_split_support": 14,
+      "input": 6169,
+      "output": 5739,
+      "reverse_fhat": [
+        [
+          5739,
+          660
+        ],
+        [
+          10647,
+          660
+        ]
+      ],
+      "right_q": {
+        "6168": -2,
+        "38937": 1
+      },
+      "unit_functional_support": 112,
+      "values": [
+        14256000,
+        -4752000,
+        5385600
+      ]
+    },
+    {
+      "dual_split_support": 93,
+      "input": 32389,
+      "output": 28566,
+      "reverse_fhat": [
+        [
+          28566,
+          660
+        ],
+        [
+          40809,
+          -660
+        ]
+      ],
+      "right_q": {
+        "32388": -2,
+        "65157": 1
+      },
+      "unit_functional_support": 649,
+      "values": [
+        -121968000,
+        -22176000,
+        -50265600
+      ]
+    }
+  ]
+}

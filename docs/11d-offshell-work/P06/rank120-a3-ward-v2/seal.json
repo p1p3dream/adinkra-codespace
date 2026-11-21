@@ -1,0 +1,117 @@
+{
+  "binary_sha256": "8eac7e278903a93e7121efef306de12494c5514f28919db21c69683a2ccdc107",
+  "gpu": "RTX 4090",
+  "gpu_lock": "results/scalar_source_certificate_queue/queue.lock",
+  "host": "stonkbot",
+  "input_bindings": {
+    "cuda/p06_a3_rank120_gauge_highest_v1.cu": "8f3487312e1835a1b3b6e45f88c341382ff7ce83c05816e7a2c735520dc0c950",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "d91bd660195fbdd3a9b67d4d8acf212341be07d39fc35de860107045d3ef17fa",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61",
+    "docs/11d-offshell-work/P06/actual-image-a3-gauge-highest-two-copy.bin": "8c1a25df77c2a8349dea0a1eb1e4e404447f81546a5bd52977f1d49353e4ad1b",
+    "docs/11d-offshell-work/P06/actual-image-a3-saved-seed-join.json": "81b813f1acda672b7d3629b3feaa3ed0117028deab15c12220a7990ced06bf69",
+    "docs/11d-offshell-work/P06/actual-image-a3-transverse-highest-two-copy.bin": "76ba1377526add35443c97be88a08ca803b402d76609dbe58f0583e2e430c747",
+    "docs/11d-offshell-work/P06/actual-image-a3-two-copy-lazy-pbw.json": "cff6341ca9a925c1da7dd01fd36314f10eacf6f27abc7072ccd6018964c9395e",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "mutation_report_sha256": "c376e50cbcdf05068895b9dbb379175ea7d91543dcedabd16e955e3db73490a3",
+  "passed": true,
+  "schema": "p06-a3-rank120-gauge-transverse-seal-v2",
+  "scope": "Exact unit nonnull p=z source-image test. Full 45 gauge orbit follows by Spin10 equivariance; transverse 120 retention follows by irreducibility. M_sigma/N_old source membership and null physical retention are untested.",
+  "stages": {
+    "gauge": {
+      "report_sha256": "e9c9dc000d1fdfb2be7ee2469fc4565453e4a9ce4f21f6ca1ca43cab1abdcecd",
+      "result": {
+        "exact_minor": "0",
+        "first_witness": [
+          4294967295,
+          0,
+          0
+        ],
+        "image_max_abs": [
+          0,
+          0
+        ],
+        "image_nonzero": [
+          0,
+          0
+        ],
+        "image_rank": 0,
+        "matrix_cells": 2042528,
+        "matrix_checks": [
+          2042528,
+          2042528
+        ],
+        "max_block": 222,
+        "mode": "gauge",
+        "passed": true,
+        "raw_max_abs": [
+          253440,
+          3432
+        ],
+        "raw_nonzero": [
+          820208,
+          32768
+        ],
+        "schema": "p06-a3-rank120-source-highest-v2",
+        "scope": "Nonnull p=z Spin10 source-highest filter on two undressed theta16 A3 copies. Gauge mode probes the 45 gauge orbit; transverse mode probes a physical 120 source orbit. No source constraints or null physical comparison.",
+        "second_witness": [
+          4294967295,
+          0,
+          0
+        ]
+      },
+      "sanitizer_log_sha256": {
+        "memcheck": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+        "synccheck": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+      }
+    },
+    "transverse": {
+      "report_sha256": "d573e8de69bc6cd318234bec86c2f13c320ff9e2c68b0fb635736ee3b3a4c453",
+      "result": {
+        "exact_minor": "-1766375424000",
+        "first_witness": [
+          77186,
+          -55059840,
+          -174240
+        ],
+        "image_max_abs": [
+          381237120,
+          2265120
+        ],
+        "image_nonzero": [
+          2276,
+          548
+        ],
+        "image_rank": 2,
+        "matrix_cells": 1639960,
+        "matrix_checks": [
+          1639960,
+          1639960
+        ],
+        "max_block": 222,
+        "mode": "transverse",
+        "passed": true,
+        "raw_max_abs": [
+          591360,
+          3432
+        ],
+        "raw_nonzero": [
+          557332,
+          16384
+        ],
+        "schema": "p06-a3-rank120-source-highest-v2",
+        "scope": "Nonnull p=z Spin10 source-highest filter on two undressed theta16 A3 copies. Gauge mode probes the 45 gauge orbit; transverse mode probes a physical 120 source orbit. No source constraints or null physical comparison.",
+        "second_witness": [
+          84200,
+          -65197440,
+          -174240
+        ]
+      },
+      "sanitizer_log_sha256": {
+        "memcheck": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+        "synccheck": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+      }
+    }
+  }
+}

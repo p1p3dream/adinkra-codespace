@@ -1,0 +1,102 @@
+{
+  "frame_contract": "M_sigma and N_old use native split tensor kets. Fhat uses phase-correct U_cd split-to-unit kets. The right-active Morita spectator is not fixed by this source test.",
+  "frame_status": "UNDER_REVIEW: U_cd phase does not match native B8 act_word tensor grading; U_phys transport pending",
+  "inference": "The physical84 N1 left768 highest has nonzero native N_old, so this individual irreducible source copy is not contained in either C_sigma. This does not exclude other left768 copies or arbitrary combinations across physical44,84,128 sectors.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-h1-type768-nold-rank.json": "603acb597b47a791ea4a43670c736e0960cca2804b10cb55d6c9d8bdbc4b5aad",
+    "docs/11d-offshell-work/P06/actual-image-selector-split-to-unit-fock-adapter.json": "3463928b6921626d327b50dce3c3a2a82076f7d3df5e6de316cfde5dd4ee75b9",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/direct_splitting_grade14_weyl_20261031/receipt.json": "bd202702127f1e69d297eb83c9ce932003e60925fd185b7a3c1f8bbd6aa78b07",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "mutation_detected": true,
+  "passed": true,
+  "rows": [
+    {
+      "native_M_q8_support": 0,
+      "native_N_old_first": null,
+      "native_N_old_support": 0,
+      "native_q3_support": 4,
+      "split_dual": 3,
+      "split_source": [
+        [
+          49154,
+          -128,
+          0
+        ]
+      ],
+      "unit_Fhat_first_real": null,
+      "unit_Fhat_imag_support": 0,
+      "unit_Fhat_real_support": 0,
+      "unit_source_support": 8
+    },
+    {
+      "native_M_q8_support": 0,
+      "native_N_old_first": [
+        1736,
+        83577658398474240000,
+        0
+      ],
+      "native_N_old_support": 32,
+      "native_q3_support": 16,
+      "split_dual": 15,
+      "split_source": [
+        [
+          49166,
+          -128,
+          0
+        ]
+      ],
+      "unit_Fhat_first_real": null,
+      "unit_Fhat_imag_support": 0,
+      "unit_Fhat_real_support": 0,
+      "unit_source_support": 32
+    },
+    {
+      "native_M_q8_support": 0,
+      "native_N_old_first": null,
+      "native_N_old_support": 0,
+      "native_q3_support": 0,
+      "split_dual": 31,
+      "split_source": [
+        [
+          49182,
+          128,
+          0
+        ]
+      ],
+      "unit_Fhat_first_real": [
+        27012,
+        1351680
+      ],
+      "unit_Fhat_imag_support": 0,
+      "unit_Fhat_real_support": 4,
+      "unit_source_support": 64
+    },
+    {
+      "native_M_q8_support": 0,
+      "native_N_old_first": [
+        1784,
+        16715531679694848000,
+        0
+      ],
+      "native_N_old_support": 177,
+      "native_q3_support": 64,
+      "split_dual": 63,
+      "split_source": [
+        [
+          49214,
+          -128,
+          0
+        ]
+      ],
+      "unit_Fhat_first_real": null,
+      "unit_Fhat_imag_support": 0,
+      "unit_Fhat_real_support": 0,
+      "unit_source_support": 128
+    }
+  ],
+  "schema": "p06-selector-n1-left768-independent-audit-v1",
+  "source_type": "physical84 tensor radical16 highest (3,3,3,1); one reduced-left768 copy",
+  "valid_unit_Fhat_inference": false
+}

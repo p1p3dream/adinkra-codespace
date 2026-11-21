@@ -1,0 +1,48 @@
+{
+  "generic_h0_candidate_multiplicity": 6,
+  "generic_h0_rows": [
+    {
+      "corrected_generic_lower_bound": 0,
+      "irrep": "40010",
+      "multiplicity": 1,
+      "old_incorrect_lower_bound": 0,
+      "q": 6,
+      "s_power": 0
+    },
+    {
+      "corrected_generic_lower_bound": 0,
+      "irrep": "20010",
+      "multiplicity": 3,
+      "old_incorrect_lower_bound": 2,
+      "q": 6,
+      "s_power": 1
+    },
+    {
+      "corrected_generic_lower_bound": 0,
+      "irrep": "30100",
+      "multiplicity": 1,
+      "old_incorrect_lower_bound": 2,
+      "q": 6,
+      "s_power": 1
+    },
+    {
+      "corrected_generic_lower_bound": 0,
+      "irrep": "00010",
+      "multiplicity": 1,
+      "old_incorrect_lower_bound": 4,
+      "q": 6,
+      "s_power": 2
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-h2-three-hook-independent-audit.json": "04d9b262b5b386eba71471d2f35be651b98834540b2faadb4eae7335c7dfc0d9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-h0-independent-audit.json": "fd61f45db578d6f6080ec340dbe527ca15044097156ba2859f26e8393b342f37",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-regular-hom-inventory.json": "6ae7105904d6a4781cff3319cede911b4a40d362ca82703fc44790ff1e6d4bf7"
+  },
+  "literal_q6_40010_h0_cell_nonzero": 473932800,
+  "old_h0_family_uniqueness_and_h2_three_coefficient_elimination_superseded": true,
+  "passed": true,
+  "schema": "p06-grade10-height-formula-correction-independent-audit-v1",
+  "scope": "The generic q-degree height formula already includes explicit s dressing through q=primitive+2s. Subtracting 2s from old bounds reveals five additional possible h0 source copies. Exact filtered jets may remove them, but old inventory alone cannot force q6 40010 coefficient zero in a full38-source combination. The three q5 h2 target rows remain a valid submatrix, not a family-level elimination.",
+  "three_primitive_q5_h2_submatrix_determinant": 7377973508505600000000
+}

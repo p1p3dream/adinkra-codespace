@@ -1,0 +1,29 @@
+{
+  "cuda_sha256": "a1c00ec444b9135fe6c338a36d22922ee88ec25f3f9dc23702ff712402e090c6",
+  "cuda_source": "cuda/p06_psi_q1_mixed_opposite_rank120_gauge_v1.cu",
+  "mode_sha256": {
+    "memcheck": "d09402613b3dd5df3a0746230210a06d1381f0d7b873545086e8848ec687ae28",
+    "normal": "d09402613b3dd5df3a0746230210a06d1381f0d7b873545086e8848ec687ae28",
+    "replay": "d09402613b3dd5df3a0746230210a06d1381f0d7b873545086e8848ec687ae28",
+    "synccheck": "d09402613b3dd5df3a0746230210a06d1381f0d7b873545086e8848ec687ae28"
+  },
+  "pbw_prerequisite_sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+  "remote_binary_sha256": "ef09b27d8d06e92374b7cb109e4013f534716cdd8e6c315d47ba92b92b049c53",
+  "result": {
+    "first_nonzero": 4294967295,
+    "image_max_abs": 0,
+    "image_nonzero": 0,
+    "matrix_cells": 2400846,
+    "matrix_checks": 2400846,
+    "max_block": 222,
+    "passed": true,
+    "raw_max_abs": 384384000,
+    "raw_nonzero": 768710,
+    "schema": "p06-psi-q1-mixed-opposite-rank120-gauge-highest-v1",
+    "scope": "Ambient Fhat120 on opposite Spin10 chirality for correctly graded theta17 plus p theta19 mixed psi gauge-highest candidate. No constrained-source result."
+  },
+  "sanitizers_zero_errors": true,
+  "schema": "p06-psi-q1-rank120-image-seal-v1",
+  "source_payload": "actual-image-psi-q1-mixed-opposite-highest.bin",
+  "source_sha256": "ed2853f7582ba475c6bc04eb898c724329c9e0bdf1dc16f916de45a316918017"
+}

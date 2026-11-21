@@ -1,0 +1,83 @@
+{
+  "exact_primitive_irrep_counts": {
+    "theta16-q1": {
+      "00100": 2
+    },
+    "theta18-q2": {
+      "00010": 2,
+      "10100": 1
+    },
+    "theta20-q3": {
+      "20100": 2
+    },
+    "theta22-q4": {
+      "20010": 3,
+      "30100": 1
+    },
+    "theta24-q5": {
+      "30010": 1
+    }
+  },
+  "manifest_sha256": "a69c5a5d9bd0d2ba3fab9bde9590d74b3caa604a3bdc68504be05b3d20afe20b",
+  "passed": true,
+  "payloads": [
+    {
+      "degree": 16,
+      "mutation_sha256": "2b3519071e8524466d209275bf36f83b7d2fc138897379abd4f4f0aeeba3ecad",
+      "name": "q1-theta16-00100",
+      "payload_sha256": "d6fbbc969eda4fc5be49e58ae65154604429e3ef9180419e393de9d042d260f9",
+      "terms": 6864
+    },
+    {
+      "degree": 14,
+      "mutation_sha256": "3e37fd0f5b6b55230170cf0edb0d0b387969067a84e4f8f35a353e81d5031880",
+      "name": "q2-theta18-00010",
+      "payload_sha256": "c4b5cd59ae7e6580cc22c5261b2010a294fd9893d5c9bad77c2010a9fff920d1",
+      "terms": 6006
+    },
+    {
+      "degree": 12,
+      "mutation_sha256": "dac36fa169250aa6d80a70cfe31d28a51fd3b3bdda5d63300123900680b30c7e",
+      "name": "q3-theta20-00100",
+      "payload_sha256": "8c884fad8fc305adaa1d62b1d914b6bcdafaa1926879733c79c55564885ba681",
+      "terms": 4004
+    },
+    {
+      "degree": 10,
+      "mutation_sha256": "df65525e3afa0d1b9bd30c6f49a9b75b66368a1930cc6bc4271deeb15de8920f",
+      "name": "q4-theta22-00010",
+      "payload_sha256": "4fd8d0cd591209d3f987a26811cec399b9de5aae6b217e88b341e0b66712287b",
+      "terms": 2002
+    },
+    {
+      "degree": 8,
+      "mutation_sha256": "2c8cd7d227be765bb150697f2f23ffc6059e50f05a803881bbcdab00f76ebc8c",
+      "name": "q5-theta24-00100",
+      "payload_sha256": "61c7dd083e68df9aa3d84fe0af573944dbc09076d0824bdd3db69ecc7b2357ee",
+      "terms": 728
+    },
+    {
+      "degree": 6,
+      "mutation_sha256": "c1b66d5e4878981bc5862b6d88222c0091dd3b71a0c0c4b975b1e95987a6e102",
+      "name": "q6-theta26-00010",
+      "payload_sha256": "2cbbb2d2c93297e632386543bd51b4ba49fc7cb75ee5c7b1fe4d00f06d8535a4",
+      "terms": 182
+    },
+    {
+      "degree": 4,
+      "mutation_sha256": "6d2d9e7176324b550533c7dc922db46adeb983db2caef46ce2e886a802e17ef3",
+      "name": "q7-theta28-00100",
+      "payload_sha256": "3256ebc3fbef1f05116147d20fd027288200724a7adcadbc19a9387c5893b08a",
+      "terms": 28
+    },
+    {
+      "degree": 2,
+      "mutation_sha256": "55e93aa75447f6c10714154763594ea9856fe8756b29c51ca4e4d97654a506d2",
+      "name": "q8-theta30-00010",
+      "payload_sha256": "132e15c5bb38daf17fe1e5d695de54d1efbf9f4d4bf84bd7ad81503507fa56b5",
+      "terms": 2
+    }
+  ],
+  "schema": "p06-grade14-geometric-cyclic-independent-audit-v1",
+  "scope": "Independent Weyl-character source count and exact all-mask cyclic ABI for eight geometric grade14 columns. Twelve non-geometric Clebsch payloads, C_sigma, Fhat and selector remain open."
+}

@@ -1,0 +1,58 @@
+{
+  "active_source_indices": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    34,
+    35,
+    37
+  ],
+  "branches": {
+    "minus": {
+      "active_h12_coordinate_kernel_dimension": 5,
+      "active_h12_coordinate_rank": 9,
+      "coordinate_image_rowspace_intersection_dimension": 1,
+      "coordinate_plus_image_joint_rank": 11,
+      "nonnull_image_rank": 3,
+      "nonnull_image_rank_on_complete_h12_coordinate_kernel": 2,
+      "sampled_six_plus_image_joint_rank": 9,
+      "sampled_six_raw_row_rank": 6,
+      "selected_source_dimension": 14
+    },
+    "plus": {
+      "active_h12_coordinate_kernel_dimension": 5,
+      "active_h12_coordinate_rank": 9,
+      "coordinate_image_rowspace_intersection_dimension": 0,
+      "coordinate_plus_image_joint_rank": 12,
+      "nonnull_image_rank": 3,
+      "nonnull_image_rank_on_complete_h12_coordinate_kernel": 3,
+      "sampled_six_plus_image_joint_rank": 9,
+      "sampled_six_raw_row_rank": 6,
+      "selected_source_dimension": 14
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-stream-rank.json": "1381305c0fab8be504e7cc3c5f14144f2795f7f8c936660480a325163633e31a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-a-line-reachable-raw-rows-v1.json": "4a7d49f0fa1db37923c43226c20afe1f6d19b7a13cc6686379d8a2d47893b5fa",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-formal-source-cache-v1.json": "f116ace5d623f5664508099642dcd1e40c4f8fe6d491ffec8e383d17cc639247",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-row0-2-necessary-binder-v1.json": "fbbed0e0ef2540a09773d23c7b8f2e81af3c0052940e6c14057d4c4daa1b67b4"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h12-active-coordinate-image-bound-v1",
+  "scope": "Exact source-coordinate bound on the selected post-h12-row0-to2 14D kernel. Every h12 raw target functional factors through these 21 coordinates, and complete ambient correction can only reduce its rowspace, so h12 alone cannot remove all normalized-nonnull image: rank3 persists on the full h12 coordinate kernel in plus, rank2 in minus. This is not an h12 target-rank or selector-survival certificate; other heights and earlier unselected rows remain open."
+}

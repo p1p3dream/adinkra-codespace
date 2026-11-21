@@ -1,0 +1,47 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-dual-5864-formal.bin": "7fb5e328c4d34ba8ba75b79c2f0a9e21da5d684536f75525bd334da7dc385e5c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-dual-5864-split.bin": "4f274ade825cc525f46314afd538f0b7509d8b243c842b8b85a2bd3a6f73f247",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-dual-5864-unit.bin": "37f0eaa980932bf5cd78416abe29f90cfcfe93bddefd2f7a9bdbb3e1d7308d2f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-formal-sources-v1.json": "3f89e35650d82947407c22e3df81196183320150513749978c772a9c55fdfb48",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-theta14-00010-copy1-formal.bin": "047a44956b24270bb3b9ab1c905116e010fc2c99fa3ed4f2d2c2b0de4b3067ff",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-theta14-00010-copy2-formal.bin": "2c1d15a5d8d3b476b530066ba3fd0395185ccab5ed8de858b9ac0c1a2703e8c5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-theta14-10100-formal.bin": "d8765f4b88ba2b398159c1aee649e79d58b3de992d6f0d72cd27100d0b5020cf",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-two-additional-row-dual-target-v1.json": "8b8171a150d376bfa315ccfebb5ab6e9ddcb090d4e0ad9fd1b1645cac4a5f3ca",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q2-theta14-00010-copy1-longitudinal.bin": "6013bd9a868dfc5676d6f0d3e4c8ba7a4cb5e7a1e33c25d5b855fbfb8f9567a8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q2-theta14-00010-copy2-longitudinal.bin": "f35fde38339a01c5e99052eab860483052b73feef2e7e24bf3f55a4e4c3fed2d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q2-theta14-10100-longitudinal.bin": "5634939cbac910ddbf154b642bb4a8d901cc36f5f54afd34c1ea0dd179c4b8a7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q2-theta14-primitive-sources.json": "88ff6cd9ae3e45cc3a15ddaa4b904b8f986132b14d1b7ff9e82a029455ba00fb",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "formal_dual_support": 30648,
+      "input": 5864,
+      "output": 10390,
+      "source_values": {
+        "q2-theta14-00010-copy1": -14273740800,
+        "q2-theta14-00010-copy2": 0,
+        "q2-theta14-10100": 33305395200
+      },
+      "split_support": 6171,
+      "unit_support": 796
+    },
+    {
+      "formal_dual_support": 24700,
+      "input": 5864,
+      "output": 27070,
+      "source_values": {
+        "q2-theta14-00010-copy1": -3568435200,
+        "q2-theta14-00010-copy2": -36241920,
+        "q2-theta14-10100": -8326348800
+      },
+      "split_support": 6171,
+      "unit_support": 3007
+    }
+  ],
+  "schema": "p06-grade10-h8-q2-two-extra-dual-independent-audit-v1",
+  "scope": "All-mask reconstruction of three primitive q2 theta14 formal sources, independent literal right-Q and full PBW Fhat unit dual, Python local-pair transpose-forward N8 projection and inverse-transpose rotor, exact three-row contraction divided by 1024. Ambient correction and selector dimension separate."
+}

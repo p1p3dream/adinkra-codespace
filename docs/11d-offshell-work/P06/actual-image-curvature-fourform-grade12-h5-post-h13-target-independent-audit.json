@@ -1,0 +1,154 @@
+{
+  "Fhat_output1641_reverse_row": [
+    [
+      1641,
+      660
+    ],
+    [
+      2454,
+      -660
+    ]
+  ],
+  "all_three_split_and_unit_payloads_exact_cell_equal": true,
+  "combined_witness_input4_output1641": "-387193385779200",
+  "exact_global_raw_target_rank_from_one_dimensional_source_projection_and_witness": 1,
+  "four_times_normalized_combination": [
+    16395,
+    -2448320,
+    881395200
+  ],
+  "gcd_primitive_combination": [
+    3,
+    -448,
+    161280
+  ],
+  "independent_pair_factorized_source_to_split_and_split_to_unit": true,
+  "independent_post_h13_h5_source_projection": {
+    "minus": {
+      "active_channels": [
+        "q3-theta18-20100-copy1",
+        "q5-theta22-20100-copy1",
+        "q7-theta26-20100-copy1"
+      ],
+      "active_coordinate_triple": [
+        1049280,
+        -39173120,
+        3525580800
+      ],
+      "basis_dimension": 5,
+      "h5_coordinate_rank": 1,
+      "nonzero_basis_column": 4,
+      "ratio_to_primary_triple": [
+        1,
+        1
+      ]
+    },
+    "plus": {
+      "active_channels": [
+        "q3-theta18-20100-copy1",
+        "q5-theta22-20100-copy1",
+        "q7-theta26-20100-copy1"
+      ],
+      "active_coordinate_triple": [
+        1049280,
+        -39173120,
+        3525580800
+      ],
+      "basis_dimension": 5,
+      "h5_coordinate_rank": 1,
+      "nonzero_basis_column": 4,
+      "ratio_to_primary_triple": [
+        1,
+        1
+      ]
+    }
+  },
+  "passed": true,
+  "primary_sha256": "24af882696a458d576b8cec216bdff2ef78af63903308a85458963d3faaa20fc",
+  "right_Q_input4_preimage": [
+    32772,
+    1
+  ],
+  "schema": "p06-grade12-h5-post-h13-target-independent-audit-v1",
+  "scope": "Independent exact source rotor, unit rotor, direct Clifford-word witness, and rational 5D residual source-coordinate rank one. The full 65,536-input/120-coordinate target payload cell count is producer-only here; the nonzero witness plus source-coordinate upper bound proves global raw target rank one. Ambient h4 corrections remain open.",
+  "source_reports": [
+    {
+      "direct_intermediate_outputs": {
+        "1641": 0,
+        "2454": -6709248
+      },
+      "direct_word_action_hits": 210,
+      "name": "q3-theta18-20100-copy1",
+      "saved_target_cells": 29900,
+      "source_sha256": "d1c91fc2d7fb311c86c4fcbdabe5df8827c4eb4f01358d0eb5ac55d67cf36adc",
+      "split": {
+        "dense_transform_slots": 1079196,
+        "input_terms": 135558,
+        "output_terms": 49746,
+        "pair_groups": 4722
+      },
+      "split_sha256": "5459fafd09f17f997f6c6f6f78f6cdb99c035a383fa0ec753938b4ca92f71eb2",
+      "target_sha256": "0babc5bbf7ae0e5176dc32ca03498c9a4350c0aebcce029cfaaffbac3e19f191",
+      "unit": {
+        "dense_transform_slots": 1050688,
+        "input_terms": 49746,
+        "output_terms": 457644,
+        "pair_groups": 4201
+      },
+      "unit_sha256": "2b337193d706c5d2d9f654cad7e58801ce8558fa946c3a5a1bc3f342ebf477fd",
+      "witness_value": 4428103680
+    },
+    {
+      "direct_intermediate_outputs": {
+        "1641": 0,
+        "2454": 389376
+      },
+      "direct_word_action_hits": 45,
+      "name": "q5-theta22-20100-copy1",
+      "saved_target_cells": 29960,
+      "source_sha256": "62e8bc2ad59faf19147c61a8241cc9cc655d97324689df40f1de278dd67388e3",
+      "split": {
+        "dense_transform_slots": 187012,
+        "input_terms": 32218,
+        "output_terms": 11118,
+        "pair_groups": 1585
+      },
+      "split_sha256": "d7895583c19529998b38cb9a4b6641fc201fa99bb4b07fd00a150d65c1f52fd9",
+      "target_sha256": "cdf08a2623601b7ad2e81a0d86758582c94f34de3d0d241a62356a914e85cabd",
+      "unit": {
+        "dense_transform_slots": 183424,
+        "input_terms": 11118,
+        "output_terms": 105462,
+        "pair_groups": 1408
+      },
+      "unit_sha256": "17b1b5a23ef5114402e9249f072c89ffc34bac8cd942e0d7efd31da077e60d88",
+      "witness_value": -256988160
+    },
+    {
+      "direct_intermediate_outputs": {
+        "1641": 0,
+        "2454": 1872
+      },
+      "direct_word_action_hits": 1,
+      "name": "q7-theta26-20100-copy1",
+      "saved_target_cells": 29888,
+      "source_sha256": "d4ec9d13e9842f58531656f61e73ab8b0763da0006237a180aafcdfe375645d0",
+      "split": {
+        "dense_transform_slots": 4228,
+        "input_terms": 1118,
+        "output_terms": 320,
+        "pair_groups": 145
+      },
+      "split_sha256": "4746f14ed047db0f34e342a814eef244705c9715ce3ee8fe2b4b5b82d044cd09",
+      "target_sha256": "c2882ab852285f29014df2b43e90ca7e976c60d2d6296e5211f5474745a4b6cd",
+      "unit": {
+        "dense_transform_slots": 4128,
+        "input_terms": 320,
+        "output_terms": 3676,
+        "pair_groups": 120
+      },
+      "unit_sha256": "0ff13ed0aedeb3814737bf214735b19ff88db7ce07dc1ae86aebdd4141086aa9",
+      "witness_value": -1235520
+    }
+  ]
+}

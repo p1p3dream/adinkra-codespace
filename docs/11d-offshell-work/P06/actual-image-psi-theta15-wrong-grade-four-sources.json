@@ -1,0 +1,55 @@
+{
+  "base_theta_degree": 17,
+  "boundary": "Wrong source-lift grade for P06. This theta15 one-momentum payload is quarantined and must not enter a P06 Ward matrix; correct q1 level is theta19 with one gauge-active and three gauge-inert channels.",
+  "candidate_theta_degree": 15,
+  "candidate_theta_minus_twice_momentum": 13,
+  "field_gauge_decomposition": "z tensor z tensor e0 = S/11 + 4 G/143 + 4 H/13, with H source recipe scaled by 64",
+  "gauge_active_columns": 4,
+  "grading_admissible": false,
+  "inventory_sha256": "5eb989bea79c4ffc4e2364652480c2b6ab69fc9eeee6ac70844169dd9212949a",
+  "momentum_degree": 1,
+  "payload_sha256": "bdeaccf1fe1627054f6c5fb6d6752c1eb4cfb27fb23641de59d37684cf1afcef",
+  "required_theta_minus_twice_momentum": 17,
+  "schema": "p06-psi-theta15-wrong-grade-diagnostic-v1",
+  "source_d5_highest_checks": 10,
+  "source_fixtures": [
+    {
+      "basis_size": 591810,
+      "path": "data/eleven_dimensional_bridge/00001_highest_weight_kernel_1.i16le",
+      "sha256": "6e56975b88f6c33f4f217aee7b229c2ec659f85008c10e8f750cde9bd118e1b5"
+    },
+    {
+      "basis_size": 591810,
+      "path": "data/eleven_dimensional_bridge/00001_highest_weight_kernel_2.i16le",
+      "sha256": "9579d69698366505e010f9f67998add2978e2d6b0da635776f982f022b714dbf"
+    },
+    {
+      "basis_size": 388720,
+      "path": "data/eleven_dimensional_bridge/10001_highest_weight_kernel.i16le",
+      "sha256": "3555b746ef1e70868e7bae3e647e728e4b440d2573d7907cdb19aec868370178"
+    },
+    {
+      "basis_size": 166158,
+      "path": "results/vector_parent_redefinition_highest_v1/20001_copy1_device.json.source15.i64le",
+      "sha256": "99afb0803f445719205786c805dd2fedcb31c8d09db68abf198cb6b2d9a70163"
+    }
+  ],
+  "source_max_abs": [
+    3960,
+    1,
+    46200,
+    4435200
+  ],
+  "source_order": [
+    "00001 copy1",
+    "00001 copy2",
+    "10001 copy1",
+    "20001 copy1"
+  ],
+  "source_support": [
+    374246,
+    6435,
+    373686,
+    373686
+  ]
+}

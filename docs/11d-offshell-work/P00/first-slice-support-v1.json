@@ -1,0 +1,64 @@
+{
+  "charge_pair": [
+    0,
+    0
+  ],
+  "dropped_BF_0_0_removes_boson_product_cell_0_1": true,
+  "input_sha256": {
+    "BOSGAUH1": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "EQSUSYP1": "478137027af1a25e2582b7519317a6786700c3f84e45b12c4f3385320bd14b3e",
+    "FERMEUH1": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "QGAUGEP1": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600"
+  },
+  "mask_encoding": "C-order row-major bytes, one unsigned byte per output cell, 1 for potential support and 0 otherwise",
+  "momentum_axis": 0,
+  "row_driven_product_supports_match": true,
+  "schema": "offshell11-first-slice-support-v1",
+  "scope": "complete potential support of imported first-slice BF/six_FB, translation, bosonic gauge, J9*KF and fermionic gauge terms; no coefficient cancellation, GPU replay or closure proof",
+  "sectors": {
+    "boson": {
+      "gauge": {
+        "potential_cells": 130,
+        "row_major_u8_sha256": "ae90873665398198bf335440e37e27706f7f8efc3683dcaafc20acefe076df10"
+      },
+      "product": {
+        "potential_cells": 1123,
+        "row_major_u8_sha256": "af9e63d551023200919fa89a9ca2a916be82f6af9451aa53e414f63f68968134"
+      },
+      "provably_unsupported": 52192,
+      "translation": {
+        "potential_cells": 231,
+        "row_major_u8_sha256": "f3ff6274ab38c868b91948d611450d26c91855c3e305a0e148bbdcb521486cf3"
+      },
+      "union": {
+        "potential_cells": 1169,
+        "row_major_u8_sha256": "236d263c9267b3563935e78c0bc79aa6a95a5f709dbd0bc18a7c88a92fba529f"
+      }
+    },
+    "fermion": {
+      "euler": {
+        "potential_cells": 2757,
+        "row_major_u8_sha256": "a3e667eaaab0abf82d72b106dd9cfb3a9a3a39f3dac8df8e3a7b0db149253a32"
+      },
+      "gauge": {
+        "potential_cells": 136,
+        "row_major_u8_sha256": "0171e16d09991b82e78b5533330fa25fdba580ba351abd25042b1910c1a7c508"
+      },
+      "product": {
+        "potential_cells": 2324,
+        "row_major_u8_sha256": "2b50e6fc54849da5b4d6c24254624115ca6fd6704bdac972affcc2387ae10f7c"
+      },
+      "provably_unsupported": 120712,
+      "translation": {
+        "potential_cells": 352,
+        "row_major_u8_sha256": "ad4f007c7e40d75ad9df7ce40a1311a5327d52ae231c9ca916e4d72983ca7daf"
+      },
+      "union": {
+        "potential_cells": 3192,
+        "row_major_u8_sha256": "b9753cfba394d74df546e0d0a640b226546bf592bf05e2e338e903c89586b323"
+      }
+    }
+  },
+  "total_potential_cells": 4361,
+  "total_unsupported_cells": 172904
+}

@@ -1,0 +1,66 @@
+{
+  "hom_channels": [
+    {
+      "hom_dimension": 1,
+      "irreps": {
+        "00010": 1
+      },
+      "momentum_degree": 0,
+      "theta_level": 24
+    },
+    {
+      "hom_dimension": 1,
+      "irreps": {
+        "00100": 1
+      },
+      "momentum_degree": 1,
+      "theta_level": 26
+    },
+    {
+      "hom_dimension": 3,
+      "irreps": {
+        "00010": 2,
+        "10002": 1
+      },
+      "momentum_degree": 2,
+      "theta_level": 28
+    },
+    {
+      "hom_dimension": 1,
+      "irreps": {
+        "00100": 1
+      },
+      "momentum_degree": 3,
+      "theta_level": 30
+    },
+    {
+      "hom_dimension": 0,
+      "irreps": {},
+      "momentum_degree": 4,
+      "theta_level": 32
+    }
+  ],
+  "inference": "The q0 grade24 source has a nonzero fixed-frame scalar unit before source constraints; the new q2 10002 channel makes this a genuinely new correction family.",
+  "input_sha256": {
+    "results/constrained_construction_weyl_theta22_overlap_v2/preflight.json.bin": "aada604fdd7453de3a56d757d6688e47c56b1f27cc6d3b5b860762845e8cfd9c",
+    "src/eleven_dimensional_prepotential.rs": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+  },
+  "new_channel": "q2 theta28 10002, dimension 4290; absent from grade26 Hom",
+  "next_gate": "Construct exact theta28 10002 highest source and the Sym2(p) tensor A Clebsch, then test the full three-column transverse210 M_sigma/N_old residual rank. Only if a nonzero transverse kernel survives, add the q1/q3 and longitudinal120 columns.",
+  "passed": true,
+  "q0_max_abs_coefficient": 16,
+  "q0_scalar_beta_first_nonzero": [
+    86,
+    384,
+    0
+  ],
+  "q0_scalar_beta_hits": 30,
+  "q0_scalar_beta_nonzero_components": 8,
+  "q0_scalar_beta_word_checks": 93184,
+  "q0_source": "(L^3/3!) wedge Z4(A), A=v1 wedge v2 wedge v3 wedge v4, correctly raised index",
+  "q0_source_terms": 364,
+  "schema": "p06-curvature-fourform-grade24-preflight-v1",
+  "scope": "Character inventory and one scalar projection only. No raw C_sigma membership, global polynomial source, physical-null84 retention, or chain map is claimed.",
+  "stop_condition": "If the transverse210 residual matrix has rank three in each branch, no unrestricted grade24 map can retain that transverse sector. A full no-go also requires ruling out longitudinal-only maps; do not infer it from transverse rank alone.",
+  "total_hom_dimension": 6
+}

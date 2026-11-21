@@ -1,0 +1,48 @@
+{
+  "entries": [
+    {
+      "after_T_support": 86,
+      "formal_degree": 6,
+      "height": 0,
+      "kernel_target_cell": -256988160,
+      "label": "q4-20010",
+      "right_Q_T_left_F_cell": [
+        54817,
+        26898,
+        -2471040
+      ],
+      "selected_PBW_row_terms": 1,
+      "source_coefficient_in_kernel": 104,
+      "split_terms": 34,
+      "unit_terms": 2176
+    },
+    {
+      "after_T_support": 114,
+      "formal_degree": 8,
+      "height": 2,
+      "kernel_target_cell": 1713254400,
+      "label": "q3-20100",
+      "right_Q_T_left_F_cell": [
+        54817,
+        26898,
+        131788800
+      ],
+      "selected_PBW_row_terms": 1,
+      "source_coefficient_in_kernel": 13,
+      "split_terms": 2660,
+      "unit_terms": 26768
+    }
+  ],
+  "height_argument": "On common A_prime=w1 wedge B, q4-20010 first height0 and q3-20100 first height2; six geometric columns first height at least4. With regular h=N+2ord_s, q4 has no h-1 correction; q3 h2 permits only h1=N1,j0 correction.",
+  "highest_argument": "B=v2 wedge v3 wedge v4 and formal right charge r0 are highest under four Spin9 roots; nonzero Fhat targets lie on the top type768 line.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-full-eight-stream-rank.json": "7fe043d29ef143804fb565c49ec34fa79702018190b8beadaabcec7a5d3efe1c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-hook-common-parameter-jets.json": "18a927a0dbae2d573764b1cf0dae361ab1b0e1f4fb0ed360565014f610199e9f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-hook-common-selector-gate.json": "28dde1c160d80191cb7ccf3f71022d7ecddb56b0cb4e04a8974a6741a536a067",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "schema": "p06-selector-grade18-hook-target-independent-audit-v1",
+  "scope": "Independent selected h0/h2 hook target and source-kernel normalization replay only. Ambient N1 correction exclusion and geometric h4 remain separate."
+}

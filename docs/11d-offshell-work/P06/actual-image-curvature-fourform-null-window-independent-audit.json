@@ -1,0 +1,51 @@
+{
+  "candidate_unit_grades": [
+    -2,
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-engineering-grade-table.json": "4fb5245574ace02c137f809f7603fd17af201d48df4f6ed93d5880139c9924ad",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-koszul-finite-presentation.json": "5376d2ee2153f6700e3eca83b10caef9da1c1949aedd336482189d62a4204da8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-regular-koszul-rank-independent-audit.json": "a52d0f1f7c1667b4e8d44748ada06fa37acc9e6908d1b565fd86e0a9209ab5b7"
+  },
+  "lower_exclusion": "For g<-2, T=sT0. Because \u03b44,M_sigma,N_old target free modules are s-torsion-free, \u03b44(T)=M(T)=N(T)=0 implies \u03b44(T0)=M(T0)=N(T0)=0. Thus Fhat(T)=s Fhat(T0) lies in s I_C and is zero in the intrinsic null image fiber I_C/s I_C.",
+  "null_curve": "p(s)=v1+s w1, g(v1,w1)=1/2, so p(s)^2=s",
+  "passed": true,
+  "primitive_entries": 74,
+  "primitive_grade_counts": {
+    "-2": 5,
+    "0": 12,
+    "10": 18,
+    "12": 16,
+    "14": 12,
+    "16": 7,
+    "18": 4,
+    "2": 16,
+    "20": 3,
+    "22": 2,
+    "24": 2,
+    "26": 2,
+    "28": 1,
+    "4": 18,
+    "6": 18,
+    "8": 18
+  },
+  "primitive_rank": 154,
+  "schema": "p06-fourform-null-window-independent-audit-v1",
+  "scope": "Necessary finite grade window for homogeneous polynomial strict regular-G4 maps in C_sigma with regular null parameter jets. No claim for poles, image-only relation descent, compensators, changed parents, or mixed engineering-grade architectures.",
+  "upper_exclusion": "g>28 has no polynomial strict regular-G4 source map"
+}

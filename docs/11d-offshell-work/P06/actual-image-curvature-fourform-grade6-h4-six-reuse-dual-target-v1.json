@@ -1,0 +1,236 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h4-first-jets-v1.json": "79ae6070c9163216b5d84fbcd80cb6b5fa0be28384f97c098b4bfdb2b46d1ad1",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h4-six-reuse-dual-options-v1.bin": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70",
+    "results/p06_grade14_filtered_rotor_generic": "4b66855566b17384549c7e700e83372a30be4ce2dafc1e0bf90aca14a5855305",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "normalization": "Unscaled integer source numerators; physical column denominators are 256 for d16 N4, 64 for d12 N2, and 16 for d8 N0. Column rescaling preserves rank.",
+  "passed": true,
+  "rows": [
+    {
+      "fhat_reverse_row": [
+        [
+          872,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d12n2": [
+          120,
+          0
+        ],
+        "d16n4": [
+          252,
+          0
+        ],
+        "d8n0": [
+          10,
+          0
+        ]
+      },
+      "input": 0,
+      "output": 872,
+      "source_values": {
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "49": 0
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          920,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d12n2": [
+          120,
+          0
+        ],
+        "d16n4": [
+          252,
+          0
+        ],
+        "d8n0": [
+          10,
+          0
+        ]
+      },
+      "input": 0,
+      "output": 920,
+      "source_values": {
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "49": 0
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          962,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d12n2": [
+          120,
+          0
+        ],
+        "d16n4": [
+          252,
+          0
+        ],
+        "d8n0": [
+          10,
+          0
+        ]
+      },
+      "input": 0,
+      "output": 962,
+      "source_values": {
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "49": 0
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          1976,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d12n2": [
+          28,
+          28
+        ],
+        "d16n4": [
+          70,
+          70
+        ],
+        "d8n0": [
+          1,
+          1
+        ]
+      },
+      "input": 0,
+      "output": 1976,
+      "source_values": {
+        "14": 4561920000,
+        "15": 0,
+        "16": -23417856000,
+        "17": 1378713600,
+        "18": 1378713600,
+        "37": -171072000,
+        "38": 6336000,
+        "39": -43084800,
+        "49": 198000
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          2018,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d12n2": [
+          28,
+          28
+        ],
+        "d16n4": [
+          70,
+          70
+        ],
+        "d8n0": [
+          1,
+          1
+        ]
+      },
+      "input": 0,
+      "output": 2018,
+      "source_values": {
+        "14": 3548160000,
+        "15": 0,
+        "16": -10644480000,
+        "17": 0,
+        "18": 0,
+        "37": -82368000,
+        "38": -6336000,
+        "39": 0,
+        "49": -198000
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          2996,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d12n2": [
+          28,
+          28
+        ],
+        "d16n4": [
+          70,
+          70
+        ],
+        "d8n0": [
+          1,
+          1
+        ]
+      },
+      "input": 0,
+      "output": 2996,
+      "source_values": {
+        "14": 7096320000,
+        "15": 0,
+        "16": -21288960000,
+        "17": 0,
+        "18": 0,
+        "37": -164736000,
+        "38": -12672000,
+        "39": 0,
+        "49": -396000
+      }
+    }
+  ],
+  "schema": "p06-grade6-h4-six-reuse-dual-target-v1",
+  "scope": "Six previously certified correction-clean height-four literal Fhat target rows evaluated on all nine new grade-six first-height source jets. This is a source-side reuse preflight; the same-row N3+sN1 ambient certificates must be rebound before calling them grade-six necessary equations.",
+  "source_indices": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    37,
+    38,
+    39,
+    49
+  ]
+}

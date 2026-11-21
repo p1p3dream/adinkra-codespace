@@ -1,0 +1,62 @@
+{
+  "four_modes_byte_identical": true,
+  "inputs_and_outputs": [
+    {
+      "path": "cuda/primitive_scalar_pbw_rectangular_v1.cuh",
+      "sha256": "f48fc86df00d9e459d6848421e53014a74fc942b37c839823718d9dd0f9a1680"
+    },
+    {
+      "path": "results/primitive_scalar_pbw_v2/device.json.bin",
+      "sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+    },
+    {
+      "path": "scripts/offshell11/p06_psi_three_copy_gauge_highest.py",
+      "sha256": "7687ee87b5479c88cf6deb2c35e34a049cc1691df86862d71092d0a4c5cc72f8"
+    },
+    {
+      "path": "cuda/p06_psi_three_copy_rank120_gauge_v1.cu",
+      "sha256": "7729bd59d20627c4a15977a868c444badb55c8a6b318f64625ba7075b541c75a"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-three-copy-gauge-highest.bin",
+      "sha256": "3f1659a26e19e819c0519c342fa3dd4e43f99dcfac6c3bb2016906dd181ab53c"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-three-copy-gauge-highest.json",
+      "sha256": "04f597bff1169cec15785b81bc30116034496f73c5d7443f5c63127a7e5818e0"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-three-copy-gauge-v1/normal.json",
+      "sha256": "79cfec94b2972d9ff4d1b63c71bfb5c7ff9fbd74ed9f5060bc8c37436220e5dd"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-three-copy-gauge-v1/memcheck.json",
+      "sha256": "79cfec94b2972d9ff4d1b63c71bfb5c7ff9fbd74ed9f5060bc8c37436220e5dd"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-three-copy-gauge-v1/synccheck.json",
+      "sha256": "79cfec94b2972d9ff4d1b63c71bfb5c7ff9fbd74ed9f5060bc8c37436220e5dd"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-three-copy-gauge-v1/replay.json",
+      "sha256": "79cfec94b2972d9ff4d1b63c71bfb5c7ff9fbd74ed9f5060bc8c37436220e5dd"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-three-copy-gauge-v1/memcheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-three-copy-gauge-v1/synccheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-three-copy-gauge-v1/mutation.json",
+      "sha256": "edb6d7255bd8719e0db68edb3a03178c16cf0f6ef5d7823a1b790577d5a460b3"
+    }
+  ],
+  "mutation_detected": true,
+  "normal_report_sha256": "79cfec94b2972d9ff4d1b63c71bfb5c7ff9fbd74ed9f5060bc8c37436220e5dd",
+  "passed": true,
+  "schema": "p06-psi-three-copy-ambient-gauge-highest-v1",
+  "scope": "Ambient Fhat120 gauge-highest screen for three undressed theta17 psi channels. No C_sigma membership or null physical conclusion."
+}

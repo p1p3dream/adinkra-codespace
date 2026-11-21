@@ -1,0 +1,94 @@
+{
+  "candidate_preimage_degrees": {
+    "h3": [
+      0,
+      2
+    ],
+    "h5": [
+      0,
+      2,
+      4
+    ],
+    "h7": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  "corrected_null_rotation_scope": "Raw J_i vanishing is exact. Corrected J_i agrees on a physical active orbit only after the radical-Q condition is established; this preflight does not claim that condition.",
+  "exact_radical_preimage_criterion": "For a radical charge R(s)=t T^-1 R(1) T, vanishing in the full image fiber is equivalent to solving F(1) C_(h-1)=R(1) F(1) B_h for each h=3,5,7, where C_(h-1) uses source PBW degrees N=0,2,...,h-1 with s-orders j=(h-1-N)/2. For the constrained image fiber, the same equations are sufficient only with C_(h-1) in the appropriately transported C_sigma lattice. Failure of the full-image solve is already an obstruction. This is not a pointwise F(0) test.",
+  "frame": "p(s)=v1+s w1, s=p\u00b2, T=t^N, t\u00b2=s, F(s)=t^16 T^-1 F(1) T",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-restricted-curvature-gate.json": "916985f3b0c9544a23c74b0d4911291a5d2a3b4deaaf766d3a25b541a6f7fdb2",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "mutation": "Changing the q0 coefficient -3 to -2 changes the h3 canonical payload hash",
+  "null_rotation_exact_polynomial_canary": [
+    0,
+    -4,
+    0
+  ],
+  "passed": true,
+  "payload_sha256": "7768c2538abc64333934823393ab76b2e325b88bc697f12fea61672dd68c01a4",
+  "raw_null_rotation": "For J_i(s)=(k-(s/2)n) wedge e_i, p(s)=k+(s/2)n and G=p(s) wedge e_i wedge e_j wedge e_l, J_i p=0 and J_i G=-s k wedge n wedge e_j wedge e_l. Since T and Fhat are Lorentz-equivariant, J_i Fhat T(G) lies in s I_C. The same holds for all nine transverse i by covariance.",
+  "schema": "p06-grade24-physical84-selector-weight-preflight-v1",
+  "scope": "This freezes the complete three-block source input and full-versus-constrained preimage criteria. It has not computed F(1) or R(1) on those blocks and therefore makes no selector verdict.",
+  "source": "T(v1+s w1 wedge B), equivalently 2 T(P_G(w1 wedge B)); the factor2 is a unit and does not change selector membership",
+  "source_weight_blocks": [
+    {
+      "components": [
+        {
+          "radical_degree": 3,
+          "source_s_order": 0,
+          "terms": 364
+        },
+        {
+          "radical_degree": 1,
+          "source_s_order": 1,
+          "terms": 14
+        }
+      ],
+      "h": 3,
+      "max_abs": 384,
+      "sha256": "dc525675959630e1eac73f096f83dcabd193af3af2d57537f26334ae478978ce",
+      "terms": 378
+    },
+    {
+      "components": [
+        {
+          "radical_degree": 3,
+          "source_s_order": 1,
+          "terms": 182
+        },
+        {
+          "radical_degree": 1,
+          "source_s_order": 2,
+          "terms": 2
+        }
+      ],
+      "h": 5,
+      "max_abs": 1232,
+      "sha256": "1172ea447ba57fcae93df832d2e90c158ae151d74b92326a5a96a074a0f15acb",
+      "terms": 184
+    },
+    {
+      "components": [
+        {
+          "radical_degree": 5,
+          "source_s_order": 1,
+          "terms": 364
+        },
+        {
+          "radical_degree": 3,
+          "source_s_order": 2,
+          "terms": 14
+        }
+      ],
+      "h": 7,
+      "max_abs": 384,
+      "sha256": "adea07987bc46c7a18e997eedb7a46ceb30d2edb81fe5100c7135762c8fa8aeb",
+      "terms": 378
+    }
+  ]
+}

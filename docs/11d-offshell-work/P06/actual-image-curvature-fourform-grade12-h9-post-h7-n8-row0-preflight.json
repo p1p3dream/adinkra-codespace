@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "44x128",
+      "target_weight_columns_scanned_until_first_hit": 91345,
+      "unit_input": 0,
+      "unit_output": 2
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "84x128",
+      "target_weight_columns_scanned_until_first_hit": 174762,
+      "unit_input": 0,
+      "unit_output": 2
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x44",
+      "target_weight_columns_scanned_until_first_hit": 91345,
+      "unit_input": 0,
+      "unit_output": 2
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x84",
+      "target_weight_columns_scanned_until_first_hit": 174762,
+      "unit_input": 0,
+      "unit_output": 2
+    }
+  ],
+  "full_raw_target_weight_basis_zero": true,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n8-radial-wedge-control.json": "7b1e378dd1af0a439c5249cb5a759c1676bef0d3c6ca50d0e5a450e9d41cb8e3",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/physical_null_graviton_arrow_v1/device_report.json.bin": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378"
+  },
+  "max_columns_per_sector": 200000,
+  "passed": true,
+  "row": 1,
+  "schema": "p06-grade12-h9-post-h7-n8-row0-preflight-v1",
+  "scope": "Exploratory indexed exact raw target-weight N8 correction screen on literal input0 to full-Fhat output2, up to requested cap. No unrestricted control or selector inference; nonzero hit defeats universal vanishing."
+}

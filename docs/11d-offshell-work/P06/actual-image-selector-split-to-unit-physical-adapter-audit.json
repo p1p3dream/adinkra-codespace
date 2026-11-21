@@ -1,0 +1,20 @@
+{
+  "exact_generator_checks": 2048,
+  "former_basis": "U_cd=(-1)^(|A||R|) U_phys; it intertwines a different tensor convention and is not native C_sigma coordinates",
+  "former_basis_first_native_mismatch": [
+    1,
+    1,
+    0
+  ],
+  "input_sha256": {
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/p06_selector_split_to_unit_fock_adapter.py": "051495b995d2aa4e947499851ddf404f1f72d89bc0288083e7327b64e53f9a20",
+    "scripts/offshell11/vector_grade14_strict_source_b8_probe.py": "10823db0cecbbc66f40c6cd91536bde75ec24e0f89ba8663d72922b40cea6054"
+  },
+  "native_split_action": "b8.act_word on formal labels, identity charge-dual map: radical (-1)^|active| prime_act, active g_act",
+  "passed": true,
+  "physical_unit_basis": "U_phys(A,R)=(-1)^(|R|(|R|+1)/2) U_raw(A,R)",
+  "sampled_label_pairs": 64,
+  "schema": "p06-selector-split-to-unit-physical-adapter-audit-v1",
+  "scope": "Native split-to-unit state adapter only. Correction-operator bra, source membership and selector image require separate joins. Prior U_cd-based Fhat correction receipts are not physical certificates."
+}

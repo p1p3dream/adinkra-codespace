@@ -1,0 +1,59 @@
+{
+  "binary_sha256": "42d1644e45ce84d59d49aba02d487c3cfe6443687b34a181ffccf34ea546e9c8",
+  "exact_minor_Mminus_N": "-51583814782156800000",
+  "exact_minor_Mplus_N": "-120362234491699200000",
+  "field_to_D_reversal_sign": {
+    "theta17": 1,
+    "theta19": -1
+  },
+  "gpu": "RTX 4090",
+  "gpu_lock": "results/scalar_source_certificate_queue/queue.lock",
+  "host": "stonkbot",
+  "input_bindings": {
+    "cuda/p06_psi_q1_mixed_source_membership_v1.cu": "ec40bcf480d5c61d0268afa533b1013e6b241b239753861268b5e269c373cb2e",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "ca13d749c9617b4d0bab9c8af4bb5964879fec56d5d7082d719677562fb5f966",
+    "docs/11d-offshell-work/P06/actual-image-psi-q1-gauge-active-source-obstruction-20261031.md": "4fa8897b9a8f9ffcef80f8f519c51dcce7ad99cf3c017209bd9827b1bb523110",
+    "docs/11d-offshell-work/P06/actual-image-psi-q1-hom-inventory.json": "5eb989bea79c4ffc4e2364652480c2b6ab69fc9eeee6ac70844169dd9212949a",
+    "docs/11d-offshell-work/P06/actual-image-psi-q1-mixed-gauge-candidate.bin": "9f2f364cd1c5d4dce84fd46bc2fc52b7428611195d3e4d3115f633dc96fd84e5",
+    "docs/11d-offshell-work/P06/actual-image-psi-three-copy-gauge-highest.bin": "3f1659a26e19e819c0519c342fa3dd4e43f99dcfac6c3bb2016906dd181ab53c",
+    "docs/11d-offshell-work/P06/actual-image-psi-trace-first-highest.bin": "98af5cd263356c093a61a850f6d7a36143449985e5e3541eb46582b75f33e0f4",
+    "results/momentum_quartic_scalar_spectrum_v1/device.json.bin": "3458b4f558c1b1b3574b7c168b83446849e71e92f3c131cf2339564ab81c4d99",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "membership_nonzero": {
+    "mixed": [
+      2,
+      2,
+      58368
+    ],
+    "trace": [
+      2,
+      2,
+      58368
+    ]
+  },
+  "passed": true,
+  "sanitizer_errors": {
+    "q1_memcheck": 0,
+    "q1_synccheck": 0,
+    "trace_memcheck": 0,
+    "trace_synccheck": 0
+  },
+  "schema": "p06-psi-q1-gauge-active-membership-seal-v1",
+  "scope": "At p=z first-chirality gauge-highest, two-dimensional Fhat Ward kernel spanned by undressed trace and corrected theta17+p theta19 mixed source has zero intersection with C_plus or C_minus. Gauge-inert alternating theta19 channels and higher orders are not excluded.",
+  "stages": {
+    "q1": {
+      "memcheck": "b242f7d5fdafa594bc5eaa47d828376bdb2a8358b55ba4a0afa346d90a6a4085",
+      "normal": "b242f7d5fdafa594bc5eaa47d828376bdb2a8358b55ba4a0afa346d90a6a4085",
+      "replay": "b242f7d5fdafa594bc5eaa47d828376bdb2a8358b55ba4a0afa346d90a6a4085",
+      "synccheck": "b242f7d5fdafa594bc5eaa47d828376bdb2a8358b55ba4a0afa346d90a6a4085"
+    },
+    "trace": {
+      "memcheck": "dc3c1d9ded200bf193f46795e950526bd460427618bd875f8a41c97f8fb986dd",
+      "normal": "dc3c1d9ded200bf193f46795e950526bd460427618bd875f8a41c97f8fb986dd",
+      "replay": "dc3c1d9ded200bf193f46795e950526bd460427618bd875f8a41c97f8fb986dd",
+      "synccheck": "dc3c1d9ded200bf193f46795e950526bd460427618bd875f8a41c97f8fb986dd"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "absolute_output_charge": 1,
+  "after_T": [
+    [
+      2,
+      4515840000
+    ],
+    [
+      32771,
+      -2064384000
+    ]
+  ],
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-a-line-unit-independent-v1.bin": "0ff15efde7ff4d5d36e15ce9022f7938e326c27651a94940a33024491c2616db",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-a-only-global-target-v1.json": "8ccf5747ee61d067e0f1897f806a9f9073921323e66969dbbb1b654cb95d564a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-a-only-unit-v1.bin": "2593d633ad737ce982540c093907d61b95e549866d12fae342d95052b9c72e42",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "charge_six_projection": [],
+  "full_Fhat_output": [
+    [
+      2,
+      2980454400000
+    ],
+    [
+      32771,
+      -1362493440000
+    ]
+  ],
+  "input": 0,
+  "passed": true,
+  "right_q": [
+    [
+      32768,
+      -1
+    ]
+  ],
+  "schema": "p06-grade10-h12-a-line-full-pbw-countercanary-independent-v1",
+  "scope": "The producer's all-input zero is only its |charge|=6 projection. Full PBW output is nonzero already at input0. This countercanary does not settle ambient h11 correction or selector compatibility.",
+  "unit_normalization": "producer(mask)*2^(formal_degree/2)=2*independent(mask) on all 16384 masks"
+}

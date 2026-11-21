@@ -1,0 +1,260 @@
+{
+  "common_integer_source_scale": 32768,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-complete-ambient-three-row-rank.json": "9b5101d5e9f7b586e72a07e1058b2d33aeae5ece634a8c7f0e9d3eeb831413c4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-geometric-target-preflight.json": "5ca4da00bd0d10f9ce86289150ea6c8ade2747e90c12d98ecea8217c13a0724d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q1-q3-common-parameter-jets.json": "25b25e5457167d172b2da2e05bea285901c1699112fcad10e3219fc37483806c",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "q1extra_one_coefficient_mutation": {
+    "common_scale_row_delta": 84480,
+    "new_coefficient": -3194879,
+    "old_coefficient": -3194880,
+    "unit_mask": 1268029152,
+    "unit_row_delta": 42240
+  },
+  "q1extra_rows": {
+    "27031": {
+      "F_T_right_r": [
+        [
+          5739,
+          -6394635878400
+        ],
+        [
+          10647,
+          -6394635878400
+        ]
+      ],
+      "after_T_support": 4,
+      "direct_term_checks": 551616
+    },
+    "46241": {
+      "F_T_right_r": [],
+      "after_T_support": 33,
+      "direct_term_checks": 275808
+    },
+    "49769": {
+      "F_T_right_r": [
+        [
+          10390,
+          -1079613849600
+        ],
+        [
+          33385,
+          1079613849600
+        ]
+      ],
+      "after_T_support": 26,
+      "direct_term_checks": 275808
+    },
+    "54817": {
+      "F_T_right_r": [
+        [
+          26898,
+          -1162661068800
+        ],
+        [
+          38433,
+          1162661068800
+        ]
+      ],
+      "after_T_support": 35,
+      "direct_term_checks": 275808
+    },
+    "5737": {
+      "F_T_right_r": [
+        [
+          5739,
+          3197317939200
+        ],
+        [
+          10647,
+          3197317939200
+        ]
+      ],
+      "after_T_support": 4,
+      "direct_term_checks": 551616
+    },
+    "5864": {
+      "F_T_right_r": [],
+      "after_T_support": 14,
+      "direct_term_checks": 275808
+    },
+    "6169": {
+      "F_T_right_r": [],
+      "after_T_support": 48,
+      "direct_term_checks": 551616
+    }
+  },
+  "q1extra_split_payload_sha256": "04858626ebc980d11306a28ce113406025d5b6c5d4748619e573ab2721569295",
+  "q1extra_split_terms": 275808,
+  "q1extra_unit_terms": 275808,
+  "residual_by_branch": {
+    "minus": {
+      "source_vectors_in_13_columns": [
+        [
+          -4455,
+          0,
+          15741,
+          0,
+          -31977,
+          0,
+          531531,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -88160,
+          0,
+          -232560,
+          0,
+          -451440,
+          0,
+          0,
+          14573,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_rows": [
+        {
+          "q1extra_common_scale_target": -2325322137600,
+          "residual_V1_V2_target": [
+            -55071571230720,
+            -32782317531955200
+          ],
+          "unit_input_output": [
+            54817,
+            26898
+          ]
+        },
+        {
+          "q1extra_common_scale_target": -12789271756800,
+          "residual_V1_V2_target": [
+            -100316474818560,
+            -181368159849676800
+          ],
+          "unit_input_output": [
+            27031,
+            5739
+          ]
+        },
+        {
+          "q1extra_common_scale_target": 6394635878400,
+          "residual_V1_V2_target": [
+            50158237409280,
+            90684079924838400
+          ],
+          "unit_input_output": [
+            5737,
+            5739
+          ]
+        },
+        {
+          "q1extra_common_scale_target": 0,
+          "residual_V1_V2_target": [
+            0,
+            0
+          ],
+          "unit_input_output": [
+            46241,
+            45673
+          ]
+        }
+      ]
+    },
+    "plus": {
+      "source_vectors_in_13_columns": [
+        [
+          -4455,
+          0,
+          15741,
+          0,
+          -31977,
+          0,
+          531531,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          88160,
+          0,
+          232560,
+          0,
+          451440,
+          0,
+          0,
+          14573,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target_rows": [
+        {
+          "q1extra_common_scale_target": -2325322137600,
+          "residual_V1_V2_target": [
+            -55071571230720,
+            -34991521490534400
+          ],
+          "unit_input_output": [
+            54817,
+            26898
+          ]
+        },
+        {
+          "q1extra_common_scale_target": -12789271756800,
+          "residual_V1_V2_target": [
+            -100316474818560,
+            -191387954774016000
+          ],
+          "unit_input_output": [
+            27031,
+            5739
+          ]
+        },
+        {
+          "q1extra_common_scale_target": 6394635878400,
+          "residual_V1_V2_target": [
+            50158237409280,
+            95693977387008000
+          ],
+          "unit_input_output": [
+            5737,
+            5739
+          ]
+        },
+        {
+          "q1extra_common_scale_target": 0,
+          "residual_V1_V2_target": [
+            0,
+            0
+          ],
+          "unit_input_output": [
+            46241,
+            45673
+          ]
+        }
+      ]
+    }
+  },
+  "schema": "p06-grade16-h7-two-line-target-preflight-v1",
+  "scope": "Exact common-A' raw h7 target rows for both h5 residual source lines, including the large q1-extra theta18 channel at consistent scale. Complete h6=N6+sN4+s\u00b2N2+s\u00b3N0 correction quotient is untested.",
+  "valid_selector_inference": false
+}

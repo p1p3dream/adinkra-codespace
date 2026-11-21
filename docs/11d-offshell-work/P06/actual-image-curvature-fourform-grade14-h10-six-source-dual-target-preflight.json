@@ -1,0 +1,115 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-dual-options.bin": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-filtered-jets.json": "78eb3686a653619730e1af6d2b4af6297d4856c9b48c5a706c7679fe4a136e52",
+    "results/p06_grade14_filtered_rotor_generic": "4b66855566b17384549c7e700e83372a30be4ce2dafc1e0bf90aca14a5855305",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "method": "For each right-Q input and left-Fhat reverse row, enumerate connecting unit exterior masks at each source formal degree, apply the transpose rotor and radial-degree filter, then pair with exact split h10 source and divide by 2^(d/2).",
+  "passed": true,
+  "rows": [
+    {
+      "fhat_reverse_row": [
+        [
+          1641,
+          660
+        ],
+        [
+          2454,
+          -660
+        ]
+      ],
+      "input": 2452,
+      "output": 1641,
+      "right_charge_support": 1,
+      "source_values": {
+        "q2-theta18-00010": 55756800,
+        "q2-theta18-00010-copy1": -1378713600,
+        "q2-theta18-10100": 4082073600,
+        "q4-theta22-00010": -10222080,
+        "q6-theta26-00010": -908160,
+        "q8-theta30-00010": -5280
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          5739,
+          660
+        ],
+        [
+          10647,
+          660
+        ]
+      ],
+      "input": 27031,
+      "output": 5739,
+      "right_charge_support": 2,
+      "source_values": {
+        "q2-theta18-00010": -2319482880,
+        "q2-theta18-00010-copy1": 19626393600,
+        "q2-theta18-10100": -87426662400,
+        "q4-theta22-00010": -241612800,
+        "q6-theta26-00010": -6589440,
+        "q8-theta30-00010": -21120
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          26898,
+          660
+        ],
+        [
+          38433,
+          -660
+        ]
+      ],
+      "input": 54817,
+      "output": 26898,
+      "right_charge_support": 1,
+      "source_values": {
+        "q2-theta18-00010": 111513600,
+        "q2-theta18-00010-copy1": -2595225600,
+        "q2-theta18-10100": 9083289600,
+        "q4-theta22-00010": -20444160,
+        "q6-theta26-00010": -1816320,
+        "q8-theta30-00010": -10560
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          5739,
+          660
+        ],
+        [
+          10647,
+          660
+        ]
+      ],
+      "input": 5737,
+      "output": 5739,
+      "right_charge_support": 2,
+      "source_values": {
+        "q2-theta18-00010": -1159741440,
+        "q2-theta18-00010-copy1": 9813196800,
+        "q2-theta18-10100": -43713331200,
+        "q4-theta22-00010": -120806400,
+        "q6-theta26-00010": -3294720,
+        "q8-theta30-00010": -10560
+      }
+    }
+  ],
+  "schema": "p06-grade14-h10-six-source-dual-target-preflight-v1",
+  "scope": "Selected raw h10 target rows only, conditional on h8 selector reduction. Complete h9 ambient correction and h10 target rank remain open.",
+  "source_names": [
+    "q2-theta18-00010",
+    "q2-theta18-00010-copy1",
+    "q2-theta18-10100",
+    "q4-theta22-00010",
+    "q6-theta26-00010",
+    "q8-theta30-00010"
+  ]
+}

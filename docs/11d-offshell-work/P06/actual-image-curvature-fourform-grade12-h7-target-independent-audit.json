@@ -1,0 +1,134 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-geometric-scale-bridge.json": "e9c8cee3d8d376733272396515c2a876414764773bf87b0798315e46a3daba8e",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-geometric-scale-independent-audit.json": "4f83a77097e32d602922c68c7902278e2a97ab4301de58951338e06ffb50b448",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-twelve-source-dual-target-preflight.json": "73ae05b946969ab9b9b61e921eba3bd2dd3fa3f959e4627506b3a29e168118d3",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-twelve-source-manifest.json": "6df64237758b6584aa563e54cca9b36ea68d092a460375dfdbd082135cd08cc8",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "Fhat_reverse_row": [
+        [
+          26898,
+          660
+        ],
+        [
+          38433,
+          -660
+        ]
+      ],
+      "input_output": [
+        54817,
+        26898
+      ],
+      "source_values": {
+        "q2-theta16-00010": 356843520,
+        "q2-theta16-00010-extra": 7436943360,
+        "q2-theta16-10100": -36333158400,
+        "q4-theta20-00010": -7434240,
+        "q4-theta20-20010-copy1": -53222400,
+        "q4-theta20-20010-copy2": 0,
+        "q4-theta20-20010-copy3": 364953600,
+        "q4-theta20-30100": -60825600,
+        "q6-theta24-00010": -8448000,
+        "q6-theta24-20010-copy1": -1108800,
+        "q6-theta24-20010-copy2": 0,
+        "q8-theta28-00010": -211200
+      }
+    },
+    {
+      "Fhat_reverse_row": [
+        [
+          5739,
+          660
+        ],
+        [
+          10647,
+          660
+        ]
+      ],
+      "input_output": [
+        27031,
+        5739
+      ],
+      "source_values": {
+        "q2-theta16-00010": 4638965760,
+        "q2-theta16-00010-extra": -109640171520,
+        "q2-theta16-10100": 299748556800,
+        "q4-theta20-00010": 483225600,
+        "q4-theta20-20010-copy1": 0,
+        "q4-theta20-20010-copy2": 0,
+        "q4-theta20-20010-copy3": 0,
+        "q4-theta20-30100": 0,
+        "q6-theta24-00010": 13178880,
+        "q6-theta24-20010-copy1": 0,
+        "q6-theta24-20010-copy2": 0,
+        "q8-theta28-00010": 42240
+      }
+    },
+    {
+      "Fhat_reverse_row": [
+        [
+          5739,
+          660
+        ],
+        [
+          10647,
+          660
+        ]
+      ],
+      "input_output": [
+        5737,
+        5739
+      ],
+      "source_values": {
+        "q2-theta16-00010": -2319482880,
+        "q2-theta16-00010-extra": 54820085760,
+        "q2-theta16-10100": -149874278400,
+        "q4-theta20-00010": -241612800,
+        "q4-theta20-20010-copy1": 0,
+        "q4-theta20-20010-copy2": 0,
+        "q4-theta20-20010-copy3": 0,
+        "q4-theta20-30100": 0,
+        "q6-theta24-00010": -6589440,
+        "q6-theta24-20010-copy1": 0,
+        "q6-theta24-20010-copy2": 0,
+        "q8-theta28-00010": -21120
+      }
+    },
+    {
+      "Fhat_reverse_row": [
+        [
+          1641,
+          660
+        ],
+        [
+          2454,
+          -660
+        ]
+      ],
+      "input_output": [
+        2452,
+        1641
+      ],
+      "source_values": {
+        "q2-theta16-00010": -178421760,
+        "q2-theta16-00010-extra": -4042874880,
+        "q2-theta16-10100": 16328294400,
+        "q4-theta20-00010": 3717120,
+        "q4-theta20-20010-copy1": 10137600,
+        "q4-theta20-20010-copy2": 0,
+        "q4-theta20-20010-copy3": 0,
+        "q4-theta20-30100": 0,
+        "q6-theta24-00010": 4224000,
+        "q6-theta24-20010-copy1": 211200,
+        "q6-theta24-20010-copy2": 0,
+        "q8-theta28-00010": 105600
+      }
+    }
+  ],
+  "schema": "p06-grade12-h7-target-independent-audit-v1",
+  "scope": "Independent four selected/off-row h7 Fhat-right-Q targets across all twelve source columns by PBW reverse, unit Clifford action and Python dual exterior rotor. Both formal-only q2 sources and geometric q2 are also reconstructed from cyclic payloads and paired through a second inverse-transpose rotor, bypassing split bytes. No ambient h6 correction or selector rank inference."
+}

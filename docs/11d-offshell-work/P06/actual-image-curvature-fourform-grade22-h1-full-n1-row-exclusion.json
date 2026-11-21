@@ -1,0 +1,66 @@
+{
+  "basis_gap": "The 8-bit prime_act tensor basis was fed directly into OMEGAPB1 unit Fock states. The sealed null Spin rotor sends formal r0 to (g0-g16)/sqrt(2), so direct identification of the tensor and unit bases is unproved. The zero rows are raw diagnostics, not a correction-space exclusion.",
+  "common_parameter": "A'=w1 wedge B, i_p A'=B/2, P_G A'=p wedge B/2, p=v1+s w1, p\u00b2=s",
+  "decisive_target": {
+    "coefficient": 93265920,
+    "full_N1_source_row_zero": true,
+    "input_state": 54817,
+    "output_state": 26898
+  },
+  "h1_regular_correction_degrees": [
+    1
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-common-parameter-selector-preflight.json": "86a7f5eed17aed7ec586da5a8a96e3b127da60929669214aaaf5a89fc884eae4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-regular-relation-inventory.json": "69f4687f4dcd6d6ed85c423e997c38641852f6cdec0a4f097db0a4b5ee52e40a",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "nonvacuum_control": "At radial input105/output5739, active output22 and radical generator14 give exact Fhat coefficient660.",
+  "nonzero_source_basis_actions_per_selected_radial_column": 2048,
+  "passed": false,
+  "raw_arithmetic_passed": true,
+  "right_Q_order": "Fhat left times T times radical right",
+  "right_spectator_argument": "For X=a y^T tensor r, the selected full Fock input u tensor v gives scalar y(u) times Fhat(a tensor r(v)). The complete a tensor r row is zero at v=33 and output26898, so every spectator y and every constrained subsource is zero there.",
+  "rows": [
+    {
+      "input_state": 54817,
+      "nonzero_source_hits": [],
+      "output_state": 26898,
+      "radial_input": 33,
+      "source_basis_cells_tested": 2048
+    },
+    {
+      "input_state": 5864,
+      "nonzero_source_hits": [],
+      "output_state": 27070,
+      "radial_input": 232,
+      "source_basis_cells_tested": 2048
+    },
+    {
+      "input_state": 5992,
+      "nonzero_source_hits": [],
+      "output_state": 27543,
+      "radial_input": 104,
+      "source_basis_cells_tested": 2048
+    },
+    {
+      "input_state": 5737,
+      "nonzero_source_hits": [
+        [
+          22,
+          14,
+          660
+        ]
+      ],
+      "output_state": 5739,
+      "radial_input": 105,
+      "source_basis_cells_tested": 2048
+    }
+  ],
+  "schema": "p06-grade22-h1-full-n1-row-exclusion-v1",
+  "scope": "Raw one-cell row diagnostic only. No selector obstruction follows until the tensor-to-unit Fock adapter is certified and the complete correction row is rerun.",
+  "source_dimension": 4096,
+  "source_module_tested": "Full unconstrained reduced N1 source S_active(256) tensor Lambda1(Rad16). Every right-active spectator covector is allowed separately through rank-one inverse Morita.",
+  "status": "UNDER_REVIEW_UNIT_FOCK_ADAPTER",
+  "valid_selector_inference": false
+}

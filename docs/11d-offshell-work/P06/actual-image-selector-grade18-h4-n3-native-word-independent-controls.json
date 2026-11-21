@@ -1,0 +1,67 @@
+{
+  "entries": [
+    {
+      "direct_W3_row": [
+        "660",
+        "0"
+      ],
+      "left_physical": 4,
+      "metric_contraction_terms_in_W3": 1,
+      "nonzero_direct_terms": 2,
+      "radical_triple": [
+        0,
+        1,
+        14
+      ],
+      "right_physical": 52,
+      "unit_input_output": [
+        54817,
+        26898
+      ]
+    },
+    {
+      "direct_W3_row": [
+        "165",
+        "0"
+      ],
+      "left_physical": 9,
+      "metric_contraction_terms_in_W3": 0,
+      "nonzero_direct_terms": 1,
+      "radical_triple": [
+        0,
+        1,
+        2
+      ],
+      "right_physical": 52,
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "direct_W3_row": [
+        "1320",
+        "0"
+      ],
+      "left_physical": 128,
+      "metric_contraction_terms_in_W3": 1,
+      "nonzero_direct_terms": 1,
+      "radical_triple": [
+        0,
+        2,
+        15
+      ],
+      "right_physical": 160,
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    }
+  ],
+  "input_sha256": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "schema": "p06-selector-grade18-h4-n3-native-word-independent-controls-v1",
+  "scope": "Independent direct native-B8 Clifford word plus metric-contraction W3 controls for all three selected grade18 h4 rows. Checks U_phys, C_F J^-1 and exact two-term Fhat row values. Does not independently replay all 73,452 zero target-weight evaluations."
+}

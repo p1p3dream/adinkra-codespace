@@ -1,0 +1,42 @@
+{
+  "basis_definition": "U_raw(A,R)=product of r_(15-a) for occupied R bits a=7..0, then t_(15-a) for occupied A bits a=7..0, acting on 0xff00 with integer rotor H columns. U_cd=(-1)^(|A||R|+|R|(|R|+1)/2) U_raw.",
+  "eight_local_block_determinant": -16,
+  "exact_full_state_generator_checks": 2048,
+  "exact_sparse_inverse_tests": [
+    {
+      "maximum_denominator": 256,
+      "support": 32,
+      "unit_state": 54817
+    },
+    {
+      "maximum_denominator": 1024,
+      "support": 64,
+      "unit_state": 38433
+    },
+    {
+      "maximum_denominator": 4096,
+      "support": 128,
+      "unit_state": 27031
+    },
+    {
+      "maximum_denominator": 8192,
+      "support": 128,
+      "unit_state": 5737
+    }
+  ],
+  "formal_generator_normalization": "For each null creator use H column; for each null annihilator use H column/2. This asymmetric rational normalization matches the split Clifford metric and charge-dual prime_act convention; it is not yet a field/source scale certificate.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-unit-spin-rotor-bridge.json": "72060819d36a167745eb7463fa2766881ca0852ebcc86a71f176113dda7e421a",
+    "docs/11d-offshell-work/P06/actual-image-selector-unit-fock-adapter-countercanary.json": "4fafa1184eea9eb15f712343face96d871ae1eb6a32a0556411245f827c3e724",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/vector_grade14_transverse_scalar_coordinate_charge_dual.py": "2e5a2df8241b00f6baee5d822bb05af5dd7d77f581a1c2c97f1b5a3e8ea7bde3"
+  },
+  "intertwining": "r_a acts exactly as split.prime_act(a,R); t_a acts as (-1)^|R| split.g_act(a,A).",
+  "maximum_unit_support_among_samples": 256,
+  "passed": true,
+  "sampled_label_pairs": 64,
+  "schema": "p06-selector-split-to-unit-fock-adapter-v1",
+  "scope": "Exact sparse Fock-state intertwiner between the saved split 8+8 tensor representation and archived unit Cl32 Fock representation. A full Morita correction operator must transform both ket and bra and retain the physical source scale/right spectator; no selector verdict follows yet.",
+  "unit_split_vacuum": 65280,
+  "wrong_phase_mutation_detected": true
+}

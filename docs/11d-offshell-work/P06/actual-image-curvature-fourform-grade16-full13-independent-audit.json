@@ -1,0 +1,36 @@
+{
+  "branches": {
+    "minus": {
+      "constraint_rank": 3,
+      "constraint_rows": 60612,
+      "joint_rank_mod_2147483647": 7,
+      "joint_rows": 69658,
+      "kernel_dimension": 10
+    },
+    "plus": {
+      "constraint_rank": 3,
+      "constraint_rows": 60612,
+      "joint_rank_mod_2147483647": 7,
+      "joint_rows": 69658,
+      "kernel_dimension": 10
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc"
+  },
+  "passed": true,
+  "schema": "p06-grade16-full13-independent-audit-v1",
+  "scope": "Complete homogeneous grade16 strict regular-G4 source rank on nonnull longitudinal120, using the 13 typed target lines. Independent sparse parser, exact integer kernel residuals, modular rank lower bounds and all-row joint rank. No null selector, mixed-grade, image-only descent or off-shell inference.",
+  "source_columns": 13,
+  "source_completeness_inputs_bound": [
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-hook-cyclic.json",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-hook-sources.json",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-extra-mutants.json",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-geometric-stream-rank.json",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q1-theta18-00100-copies.json",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q3-theta22-20100-copies.json",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q5-20100-field-pairing.json",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-regular-manifest.json",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-koszul-finite-presentation.json"
+  ]
+}

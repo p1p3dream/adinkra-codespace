@@ -1,0 +1,47 @@
+{
+  "N9_raw_target_weight_columns_per_row": 477743,
+  "branches": {
+    "minus": {
+      "after_h8_dimension": 2,
+      "h10_selected_two_row_determinant": 1462529767162902596459238938757656739840000,
+      "necessary_remaining_dimension": 0
+    },
+    "plus": {
+      "after_h8_dimension": 2,
+      "h10_selected_two_row_determinant": 4387589301488707789377716816272970219520000,
+      "necessary_remaining_dimension": 0
+    }
+  },
+  "common_parameter": "A'=w1 wedge (v2 wedge v3 wedge v4), i_p A'=B/2",
+  "complete_h9_ambient_correction": "N9 + s*N7 + s\u00b2*N5 + s\u00b3*N3 + s\u2074*N1",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-conditional-preflight.json": "b4df107969ae601998649cc13d75b71b9da59f7f31b8710a360a3753ea2c4849",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-conditional-target-rank2.json": "af7d7a98b357f32f8a060d4dec6059a53dc998a39a6c58b9e11c8eda3a27ed5a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-dual-target-preflight.json": "397a4e1cd7ef6c056e496cdc9d9f16ef469f328cb7fdee619361b28723234dd8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-filtered-jets.json": "78eb3686a653619730e1af6d2b4af6297d4856c9b48c5a706c7679fe4a136e52",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-small-forward-dual-crosscheck.json": "c899610f1c2e7c031e6bd5b2a9e898cc5096fbaf8da15dd5ea6d1b3fb8c99533",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-source-regression.json": "9329d969fe06637f9529f733678e9d8477e6cc0e56bb55449f143a1e9fc7a5be",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-three-row-necessary-reduction.json": "8400956a2e5187363bec09d2c63c2d948592aabe1f1cbdeed0b786f8be271bef",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h10-n9-indexed-row6-early.json": "7b5ab139b6cab80f94d522f02cb92f88306a2230243452ca3b70a5085b9fe969",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h10-n9-indexed-row7-early.json": "b103e250d2c868d3d4210b6c654f5a9ca49fd117f4b381b07ac64abbff2bbcc3",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h10-n9-positive-controls.json": "59ae743e1e577f233dbb4adf1e3e7721e7b9fb1fbd86d95101d8dd2e0c215a1f",
+    "docs/11d-offshell-work/P06/actual-image-selector-n9-radial-wedge-audit.json": "acf2f8394039b3deb20f4f766e65200998b2ea3539c5fc94a21d89cab17a5b95"
+  },
+  "lower_h9_correction_reuse": "The same two literal rows were complete correction-zero at h8 for N7/N5/N3/N1; multiplying by s preserves zero at h10. Only N9 is new.",
+  "passed": true,
+  "schema": "p06-grade14-h10-two-row-necessary-obstruction-v1",
+  "scope": "Producer exact necessary selector obstruction for the complete homogeneous grade14 strict regular-G4 constrained source family on the common physical84 highest input. Requires independent full N9 row replay before promotion. Excludes neither mixed grades, image-only descent, singular/pole lifts, changed parents nor off-shell existence.",
+  "selected_rows": [
+    [
+      2452,
+      1641
+    ],
+    [
+      27031,
+      5739
+    ]
+  ],
+  "selector_height": 10,
+  "status": "producer_pending_independent_N9_audit",
+  "target_type": "Spin9 highest 768, weight (3,3,3,1)"
+}

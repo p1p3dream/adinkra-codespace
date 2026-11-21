@@ -1,0 +1,74 @@
+{
+  "binary_sha256": "c5feaf5df0763e2f53d392b3497791c695ad429e4bab879cb6d6569d4bba162d",
+  "exact_minor3": [
+    "-98478191856844800000",
+    "-98478191856844800000"
+  ],
+  "gpu": "RTX 4090",
+  "gpu_lock": "results/scalar_source_certificate_queue/queue.lock",
+  "host": "stonkbot",
+  "input_bindings": {
+    "cuda/p06_a3_q1_five_column_v1.cu": "595252d34ed94eeb8cd58f1860c3c99988b2919d0a4c0700b94186eeedadba85",
+    "cuda/p06_a3_rank120_gauge_highest_v1.cu": "8f3487312e1835a1b3b6e45f88c341382ff7ce83c05816e7a2c735520dc0c950",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "f48fc86df00d9e459d6848421e53014a74fc942b37c839823718d9dd0f9a1680",
+    "docs/11d-offshell-work/P06/actual-image-a3-gauge-highest-two-copy.bin": "8c1a25df77c2a8349dea0a1eb1e4e404447f81546a5bd52977f1d49353e4ad1b",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-constrained-source-candidates-20261031.md": "b80f30dd0a71a7926bf48be9f550f8630d7cbeaadd46ef1532442a2870513a64",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-fourform-transverse-two-copy.bin": "6583f48a7b1cb2cc53e38401e29c2ec3bea28aea9b9fb54c803a196b45735c87",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-hook-gauge-highest.bin": "fa24029f9eb5e3a358afc17415100a61ef9406cf9e4b1f0654e83cf6258a89f2",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-hook-gauge-pbw.json": "bfdd735b11d6b696ca62faa8ed5dca05e19cf9b405dd80ccdd6deff6e292bb77",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-hook-transverse-highest.bin": "d76aaef0a7bb17d27d1c40f678e87d7d1520606236e3149785cf45e284a42424",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-hook-transverse-pbw.json": "c84e3ceb49ef20bc7ce938f54862b0ca2e76d8e3c816a9ade3c9f48a5cbbcc4e",
+    "docs/11d-offshell-work/P06/actual-image-a3-transverse-highest-two-copy.bin": "76ba1377526add35443c97be88a08ca803b402d76609dbe58f0583e2e430c747",
+    "results/momentum_quartic_scalar_spectrum_v1/device.json.bin": "3458b4f558c1b1b3574b7c168b83446849e71e92f3c131cf2339564ab81c4d99",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "scripts/offshell11/p06_a3_q1_fourform_export.py": "76a505749d9bebfb5585fbf7baff7cbff75a896e281cf63a666a693c2b7428e9",
+    "scripts/offshell11/p06_a3_q1_hook_gauge_export.py": "673aa5756698717e7beddb97fd375732d83eb0f0b88f4ba68d300c888adb58ad",
+    "scripts/offshell11/p06_a3_q1_hook_pbw.py": "5a6887ae4dc9713acfb3d9de955c527006eb9246a618358224ef458d69396d31"
+  },
+  "null_checks": [
+    {
+      "cells": 6127584,
+      "maximum": [
+        0,
+        0,
+        0
+      ],
+      "nonzero": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cells": 4919880,
+      "maximum": [
+        0,
+        0,
+        836352000
+      ],
+      "nonzero": [
+        0,
+        0,
+        8
+      ]
+    }
+  ],
+  "passed": true,
+  "rank": [
+    3,
+    3
+  ],
+  "sanitizer_errors": {
+    "memcheck": 0,
+    "synccheck": 0
+  },
+  "schema": "p06-a3-q1-five-column-seal-v1",
+  "scope": "Mixed-grade theta16 plus one-momentum theta14 pointwise p=z diagnostic only, not an admissible homogeneous source-lift correction. Exact rank3 matrix and Fhat image at this reference momentum, both branches.",
+  "stages": {
+    "memcheck": "eee4dcf856c3754befd2a0de3c6e4420c7a7c6bf5245b9fa28c5cf052675c168",
+    "normal": "eee4dcf856c3754befd2a0de3c6e4420c7a7c6bf5245b9fa28c5cf052675c168",
+    "replay": "eee4dcf856c3754befd2a0de3c6e4420c7a7c6bf5245b9fa28c5cf052675c168",
+    "synccheck": "eee4dcf856c3754befd2a0de3c6e4420c7a7c6bf5245b9fa28c5cf052675c168"
+  }
+}

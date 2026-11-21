@@ -1,0 +1,89 @@
+{
+  "arithmetic_replay_passed": true,
+  "branches": {
+    "minus": {
+      "kernel_dimension": 3,
+      "q2_10100_row": [
+        "0",
+        "0",
+        "32226012",
+        "0",
+        "0"
+      ],
+      "q2_extra_mask_plus_one_mutation_delta": "-182614068",
+      "q2_extra_mask_projected_coefficient_basis2": "6445202400",
+      "q2_extra_row": [
+        "0",
+        "0",
+        "-182614068",
+        "0",
+        "0"
+      ],
+      "q2_geometric_row": [
+        "-946183",
+        "-2133341",
+        "-12030946837",
+        "2311211",
+        "-624211"
+      ],
+      "source_matrix_rank": 2,
+      "zero_high_hook_channels": [
+        "q4-theta20-20010-copy1",
+        "q4-theta20-20010-copy2",
+        "q4-theta20-20010-copy3",
+        "q4-theta20-30100",
+        "q6-theta24-20010-copy1",
+        "q6-theta24-20010-copy2"
+      ]
+    },
+    "plus": {
+      "kernel_dimension": 3,
+      "q2_10100_row": [
+        "0",
+        "0",
+        "1534572",
+        "0",
+        "0"
+      ],
+      "q2_extra_mask_plus_one_mutation_delta": "-8695908",
+      "q2_extra_mask_projected_coefficient_basis2": "306914400",
+      "q2_extra_row": [
+        "0",
+        "0",
+        "-8695908",
+        "0",
+        "0"
+      ],
+      "q2_geometric_row": [
+        "-946183",
+        "-671587",
+        "-573510017",
+        "68033",
+        "-624211"
+      ],
+      "source_matrix_rank": 2,
+      "zero_high_hook_channels": [
+        "q4-theta20-20010-copy1",
+        "q4-theta20-20010-copy2",
+        "q4-theta20-20010-copy3",
+        "q4-theta20-30100",
+        "q6-theta24-20010-copy1",
+        "q6-theta24-20010-copy2"
+      ]
+    }
+  },
+  "manifest_sha256": "65f4bbfa075ab499f8d26e7702b5c50950555c563c842cabb6b6d76039589422",
+  "passed": false,
+  "primary_sha256": "9169bace74eb403f406fab5975518717934c52ba604be57bdecf9371cc4fe37a",
+  "q2_extra_and_10100_mask_coefficients": [
+    -48,
+    -72
+  ],
+  "q2_extra_mask_absent_from_geometric": true,
+  "q2_extra_witness_mask": 66911616,
+  "schema": "p06-grade12-h15-source-jet-independent-audit-v1",
+  "scope": "Exact rank two/kernel three for the saved eleven-channel coordinate projection and formal-mask witness only. The actual h15 filtered split-radical source jet is not evaluated here; rotor cancellation may make it zero. No physical source-jet, selector, or later-height inference.",
+  "status": "RETRACTED_FOR_PHYSICAL_INFERENCE",
+  "valid_physical_source_jet_inference": false,
+  "valid_selector_inference": false
+}

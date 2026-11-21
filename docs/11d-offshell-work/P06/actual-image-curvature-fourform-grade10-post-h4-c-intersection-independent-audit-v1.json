@@ -1,0 +1,50 @@
+{
+  "branches": {
+    "minus": {
+      "C_kernel_dimension": 35,
+      "first_h0_h2_h4_relation_rank_on_C_kernel": 10,
+      "post_h4_constrained_dimension": 25
+    },
+    "plus": {
+      "C_kernel_dimension": 35,
+      "first_h0_h2_h4_relation_rank_on_C_kernel": 10,
+      "post_h4_constrained_dimension": 25
+    }
+  },
+  "constraint_supports": {
+    "h0": [
+      25
+    ],
+    "h2": [
+      19,
+      20,
+      21,
+      31
+    ],
+    "h4": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      26,
+      27,
+      28,
+      29,
+      34
+    ]
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-source-manifest.json": "1c4f616d2a8adcfb00a8ddc73112375a59e91674ab303813498c60b3a83e07b2",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-stream-independent-audit-v2.json": "a8a24e76a0e9310629e7f4c38a1b874699f6fe83adf5a3c3ecd987ede02667b1",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-stream-rank.json": "1381305c0fab8be504e7cc3c5f14144f2795f7f8c936660480a325163633e31a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h2-complete-four-source-necessary-gate-v2.json": "cc8055f316f4e9f6b1ff5ba66f4d9292e4f97d2039a71e1211984454bed8de22",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h4-eleven-source-dual-target-preflight.json": "d48672e85586a7abeae1fd8010de2d5a043f0c63fd1522ddd5654a15af1b9941",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h4-five-row-combined-binder-v2.json": "356c849fad8e9397dc82974590af00060c471fdb5e8c164f80df2d062d96ffb8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-h0-selector-gate.json": "60293535214a176bf7e9e3533780d3977eaa574017d26a64209fd2ff029dd671"
+  },
+  "passed": true,
+  "schema": "p06-grade10-post-h4-c-intersection-independent-audit-v1",
+  "scope": "Exact intersection of complete38 nonnull C kernel with previously independently checked first-height h0, h2 and h4 necessary rows. Source-only dimension bound, not a null selector or later-height result."
+}

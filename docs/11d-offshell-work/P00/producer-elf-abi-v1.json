@@ -1,0 +1,53 @@
+{
+  "families": [
+    {
+      "elf_class": 64,
+      "elf_endianness": "little",
+      "elf_machine": "x86-64",
+      "elf_type": "PIE",
+      "family": "component_boson_closure_gauge_homotopy_v1",
+      "probe_path": "results/component_boson_closure_gauge_homotopy_v1/probe",
+      "probe_sha256": "218c6a67c907bef35aa1251d14bcc1e2e680818cffe261d508a5184167193733"
+    },
+    {
+      "elf_class": 64,
+      "elf_endianness": "little",
+      "elf_machine": "x86-64",
+      "elf_type": "PIE",
+      "family": "component_fermion_closure_euler_homotopy_v1",
+      "probe_path": "results/component_fermion_closure_euler_homotopy_v1/probe",
+      "probe_sha256": "6ecc96838aa4b8da8ef38a13a5645b617d6ab3bd546463ce167742f5be39cb51"
+    },
+    {
+      "elf_class": 64,
+      "elf_endianness": "little",
+      "elf_machine": "x86-64",
+      "elf_type": "PIE",
+      "family": "component_reducibility_closure_homotopy_v1",
+      "probe_path": "results/component_reducibility_closure_homotopy_v1/probe",
+      "probe_sha256": "9c128ce523011b70abf3472160e3d7142ab677a7484c6b3f5b79945ff4967b8d"
+    },
+    {
+      "elf_class": 64,
+      "elf_endianness": "little",
+      "elf_machine": "x86-64",
+      "elf_type": "PIE",
+      "family": "component_susy_euler_polynomial_v1",
+      "probe_path": "results/component_susy_euler_polynomial_v1/probe",
+      "probe_sha256": "f4b615081404186e072b49368f9972e23f3341bdaf360cf615cf69056e8c3c52"
+    },
+    {
+      "elf_class": 64,
+      "elf_endianness": "little",
+      "elf_machine": "x86-64",
+      "elf_type": "PIE",
+      "family": "component_susy_gauge_polynomial_v1",
+      "probe_path": "results/component_susy_gauge_polynomial_v1/probe",
+      "probe_sha256": "02283327776cae48c8d92ceea7a630c99a3905916fc57972a3aaf9857dce2e4a"
+    }
+  ],
+  "producer_probes_checked": 5,
+  "runner_bindings_sha256": "2fea513934b74d34e8b21f3af72c64c87dff4ff9c1c0b9b6c01d78c997e3c582",
+  "schema": "offshell11-producer-elf-abi-v1",
+  "scope": "binary architecture/endianness only; C++ struct offsets still rely on source declarations and observed payload headers, and historical execution provenance is not proved"
+}

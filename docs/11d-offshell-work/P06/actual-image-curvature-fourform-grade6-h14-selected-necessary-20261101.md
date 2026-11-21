@@ -1,0 +1,13 @@
+# Grade-six selected height-fourteen gate
+
+The complete homogeneous strict regular-G4 grade-six family has 56 source channels. The previously sealed `C_sigma` and selected height-two through height-twelve necessary equations have joint rank 23, leaving 33 dimensions in either sign branch. No source channel has first height above twelve, but higher jets of existing channels remain relevant.
+
+At height fourteen, 17 first-height-six channels contribute third jets and ten first-height-ten channels contribute second jets. Two literal target rows, `2452→1641` and `27031→5739`, have archived independent complete preceding ambient height-thirteen zeros for `N13+sN11+s²N9+s³N7+s⁴N5+s⁵N3+s⁶N1`. The new N13 and N11 scans cover 24,484 and 186,679 raw type-768 target-weight columns per row; the same literal rows inherit complete lower-sector zeros through N9. Total coverage is **1,378,448 columns per row**.
+
+Direct-forward evaluation of both rows on all 27 source jets agrees with an independent formal-to-split rotor and reverse-PBW/right-Q/transpose-rotor dual calculation on all **54 exact integer numerators**. The independent source rotor again checks the degree-dependent sign `(-1)^(formal_degree/2)` against the pair rotor on every jet.
+
+The first height-fourteen source row is **exactly identical**, entry by entry, to its height-ten counterpart on all 27 contributing channels, so it adds no relation. The second row adds one independent necessary equation. The joint selected rank becomes **24/56**, leaving **32 dimensions** in both sign branches at three primes. The three `C_sigma` witnesses retain rank three on the seven first-height-twelve coordinates, where the prior selected target rows and the height-fourteen rows vanish; the rank gain does not depend on mixed column numerator conventions.
+
+This is a selected necessary gate, not a complete height-fourteen selector kernel, a grade-six parent exclusion, a mixed-grade result, off-shell closure or irreducibility. Heights sixteen and above require new ambient correction certificates rather than another automatic reuse of the existing rows.
+
+Evidence: [height-fourteen forward source screen](actual-image-curvature-fourform-grade6-h14-two-reuse-forward-preflight-v1.json) SHA `63fe88b0e452ce651f81fc3d35d411f8d921ce59c62959ac8e2b82e0016b7529`; [independent dual audit](actual-image-curvature-fourform-grade6-h14-two-reuse-dual-independent-v1.json) SHA `e751cfbbba221208051e4fa4471b08a1621b8b91def67e293eceb68437d9aa5b`; [rank and exact-repeat binder](actual-image-curvature-fourform-grade6-h14-two-row-necessary-binder-v1.json) SHA `a5bfefc248a0fb2621e681ddbd439ba45b2dae699d00cfec11d8fd4f2b7b1972`.

@@ -1,0 +1,108 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h3-hook-filtered-jets.json": "dc3e64fda657af638f5edf622d53eed66aac666517726adfae9ed2b80e01d0b9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h3-six-source-dual-target-preflight.json": "f5e38396c0985fc2f35537d495212e0bdae9886cf5e7236cc5faace1ee9f9079",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "input_output": [
+        54817,
+        26898
+      ],
+      "reverse_Fhat": [
+        [
+          26898,
+          660
+        ],
+        [
+          38433,
+          -660
+        ]
+      ],
+      "source_values": {
+        "q4-theta20-20010-copy1": 296524800,
+        "q4-theta20-20010-copy2": 0,
+        "q4-theta20-20010-copy3": -364953600,
+        "q4-theta20-30100": 60825600,
+        "q6-theta24-20010-copy1": 6177600,
+        "q6-theta24-20010-copy2": 0
+      }
+    },
+    {
+      "input_output": [
+        6169,
+        5739
+      ],
+      "reverse_Fhat": [
+        [
+          5739,
+          660
+        ],
+        [
+          10647,
+          660
+        ]
+      ],
+      "source_values": {
+        "q4-theta20-20010-copy1": 0,
+        "q4-theta20-20010-copy2": 633600,
+        "q4-theta20-20010-copy3": 17107200,
+        "q4-theta20-30100": 13305600,
+        "q6-theta24-20010-copy1": 0,
+        "q6-theta24-20010-copy2": -79200
+      }
+    },
+    {
+      "input_output": [
+        46241,
+        45673
+      ],
+      "reverse_Fhat": [
+        [
+          27058,
+          660
+        ],
+        [
+          45673,
+          660
+        ]
+      ],
+      "source_values": {
+        "q4-theta20-20010-copy1": -118609920,
+        "q4-theta20-20010-copy2": -18247680,
+        "q4-theta20-20010-copy3": -672883200,
+        "q4-theta20-30100": 98841600,
+        "q6-theta24-20010-copy1": -4942080,
+        "q6-theta24-20010-copy2": -332640
+      }
+    },
+    {
+      "input_output": [
+        32389,
+        28566
+      ],
+      "reverse_Fhat": [
+        [
+          28566,
+          660
+        ],
+        [
+          40809,
+          -660
+        ]
+      ],
+      "source_values": {
+        "q4-theta20-20010-copy1": 0,
+        "q4-theta20-20010-copy2": 29568000,
+        "q4-theta20-20010-copy3": 607495680,
+        "q4-theta20-30100": -72230400,
+        "q6-theta24-20010-copy1": 0,
+        "q6-theta24-20010-copy2": 290400
+      }
+    }
+  ],
+  "schema": "p06-grade12-h3-hook-target-independent-audit-v1",
+  "scope": "Independent four selected raw h3 target rows by PBW reverse Fhat, graded right-Q, direct unit Clifford monomial action, Python dual exterior rotor and split source pairing. No N2/sN0 correction or selector dimension inference."
+}

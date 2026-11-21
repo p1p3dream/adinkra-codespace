@@ -1,0 +1,69 @@
+{
+  "generic_h2_lower_bound_channels": 7,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-regular-hom-inventory.json": "6ae7105904d6a4781cff3319cede911b4a40d362ca82703fc44790ff1e6d4bf7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-first-hook-common-jets.json": "50205053edb77db97dea2c3a2dc1f7ae581e7356e115dac82a8eb0e3058e44b6"
+  },
+  "passed": true,
+  "remaining_possible_h2_multiplicity": 3,
+  "remaining_possible_h2_primitive_channels": [
+    {
+      "first_height_lower_bound": 2,
+      "hom_multiplicity": 2,
+      "irrep": "30010",
+      "momentum_degree": 5,
+      "primitive_momentum_degree": 5,
+      "s_power": 0,
+      "source_multiplicity": 1,
+      "target_multiplicity": 2,
+      "theta": 20
+    },
+    {
+      "first_height_lower_bound": 2,
+      "hom_multiplicity": 1,
+      "irrep": "40100",
+      "momentum_degree": 5,
+      "primitive_momentum_degree": 5,
+      "s_power": 0,
+      "source_multiplicity": 1,
+      "target_multiplicity": 1,
+      "theta": 20
+    }
+  ],
+  "s_dressed_channels_with_actual_first_height_h4": [
+    {
+      "grade10_first_radical_degree": 2,
+      "grade10_s_dressed_first_height": 4,
+      "grade14_source": "q4-theta22-20010-copy1",
+      "reused_split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-20010-copy1-common-h2-split.bin",
+      "reused_split_sha256": "56c60a727267f50adbeced104e6dc363326e8f1d2026b05b44f86b4b33478958",
+      "split_terms": 1530
+    },
+    {
+      "grade10_first_radical_degree": 2,
+      "grade10_s_dressed_first_height": 4,
+      "grade14_source": "q4-theta22-20010-copy2",
+      "reused_split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-20010-copy2-common-h2-split.bin",
+      "reused_split_sha256": "0bae8a346a4ce91d34523ec62d7f2c71dd19ab93462b2f7dd9759e6b43181748",
+      "split_terms": 4994
+    },
+    {
+      "grade10_first_radical_degree": 2,
+      "grade10_s_dressed_first_height": 4,
+      "grade14_source": "q4-theta22-20010-copy3",
+      "reused_split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-20010-copy3-common-h2-split.bin",
+      "reused_split_sha256": "c3064bad764dcaa110bb8c56bd92989ae6b8e333ad0947c72ccc7c8391e3ee0b",
+      "split_terms": 5949
+    },
+    {
+      "grade10_first_radical_degree": 2,
+      "grade10_s_dressed_first_height": 4,
+      "grade14_source": "q4-theta22-30100",
+      "reused_split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-30100-common-h2-split.bin",
+      "reused_split_sha256": "9f8545733c94facb62cef0f3f35d6787028e0833db0848f1435dd3437c779cfe",
+      "split_terms": 5527
+    }
+  ],
+  "schema": "p06-grade10-h2-filtered-height-inventory-v1",
+  "scope": "Exact height refinement for the four s-dressed q6 theta22 channels: their first actual jet is h4, not the generic h2 lower bound. The three primitive q5 theta20 channels remain possible h2 sources and require exact typed filtered jets. This is source-height bookkeeping, not C_sigma or selector inference."
+}

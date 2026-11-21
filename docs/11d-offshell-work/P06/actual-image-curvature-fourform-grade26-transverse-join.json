@@ -1,0 +1,58 @@
+{
+  "Fhat_first_nonzero": [
+    90876,
+    -570240
+  ],
+  "Fhat_nonzero_cells": 80,
+  "M_plus_minus_zero": true,
+  "N_old_exact_relation": "N_old(q0)=11 N_old(q2) on all 24128 nonzero sparse cells and all zero cells",
+  "all_even_degree_shift_cells": {
+    "-2": 0,
+    "-4": 0,
+    "-6": 0,
+    "0": 0,
+    "2": 1312584,
+    "4": 0,
+    "6": 0
+  },
+  "complete_weight_cells": 1312584,
+  "constrained_transverse_combination": "q0 - 11 q2",
+  "four_mode_byte_identical": true,
+  "input_sha256": {
+    "cuda/p06_curvature_fourform_raw_membership_v1.cu": "98020c7afc5c2a585678bd309c46ad392e8dddbf7be6f43f8bad01d8199d5ae6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-typed-gamma26-mutant.bin": "15bbf90ca6237b34566307587791faf80fe7844d67fbbcbc54294378bedf0fb7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-typed-gamma26-payload.bin": "74ab3b34fcaf7ffd3ed6340842246aca9f2db63f819bc39dbfb41f5c3576cded",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma26-memcheck.json": "2020d71e1122adacfe08d8bd4b65a16800d635f4942daa731016ab01073446b4",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma26-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma26-mutation.json": "ea62498f6e827ccc3fe583aed07499d1fd89b2831a419b955828fc4b31940f20",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma26-replay.json": "2020d71e1122adacfe08d8bd4b65a16800d635f4942daa731016ab01073446b4",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma26-synccheck.json": "2020d71e1122adacfe08d8bd4b65a16800d635f4942daa731016ab01073446b4",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma26-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/normal.bin": "dfde996f9388c2c7ff2771dbef1896cd21c6f6e537bcaa2d0952e916ffc5ed6b",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/normal.json": "d58e219aa5cb1f3d3ce8653bf1ad75fb1bee8fedcc6964fdaba4e5452f20f9c6",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/theta26.bin": "23990bc47e0a98ac67da16f778e53fc1a294d0852361ce7ff42d1972f0c28775",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/theta26.json": "2020d71e1122adacfe08d8bd4b65a16800d635f4942daa731016ab01073446b4",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "mutation": {
+    "N_old_first_value_after": -368160,
+    "N_old_first_value_before": -366080,
+    "coefficient_after": -15,
+    "coefficient_before": -16,
+    "theta_mask": 245763
+  },
+  "passed": true,
+  "sanitizer_errors": 0,
+  "schema": "p06-curvature-fourform-grade26-transverse-join-v1",
+  "scope": "Exact generic-nonnull transverse Spin10 210 constrained source and nonzero Fhat image for the grade26 two-channel combination. Complete weight coverage follows from all Fock degree shifts. Longitudinal Spin10 120, full A330 gauge/relations, generic-null physical84, and a global curvature-module map remain open.",
+  "source26_terms": 91,
+  "source_family": "grade26: q0 theta26 (L^2/2) wedge Z(A), q2 theta30 p^2 Z(A); at p=z, p^2=1",
+  "target_weight": [
+    2,
+    2,
+    2,
+    2,
+    0
+  ],
+  "test_input": "p=z, A=v1 wedge v2 wedge v3 wedge v4, transverse irreducible Spin10 210"
+}

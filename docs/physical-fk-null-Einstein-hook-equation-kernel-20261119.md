@@ -1,0 +1,31 @@
+# The Einstein solution survives the two hooks, but not the coupled physical equations
+
+19 November 2026. Scope: the matched typed \(H_{320}\oplus\Psi\) geometry at nonzero null momentum, the literal Eq. (25) metric, both frozen hooks \(X_2,X_5\), and the fixed strict three-form and gravitino readouts. No alternate source, restricted trial ansatz, or extrapolation from the 77-column minor is used.
+
+## Exact verdict
+
+On each minimal active Clifford column, the joint solution space of the two hook zero equations and the ordinary linearized Einstein equation, modulo the vector gauge, has **one** field-valued line. It lies entirely at the top exterior degree of the sixteen radical derivatives. Its metric coefficients span the 44 graviton polarizations; its strict three-form and gravitino outputs both vanish. The normalized graviton satisfies both full hooks, not merely one selected \(X_5\) row.
+
+The line fails the physical metric-gravitino coupling. Imposing the already verified gauge-invariant metric derivative selector makes the coupled physical equation kernel **zero modulo the vector gauge** at every nonzero null momentum. The distinction is important: imposing only the ordinary component Euler equations would give a nonzero but incomplete graviton-only answer.
+
+## Complete reduced Einstein calculation
+
+Fix \(p=e^0+e^1\). The ordinary Einstein symbol has a transverse trace-free representative for every physical metric class. For a homogeneous source grade, the earlier [all-grade gauge proof](physical-fk-full-null-hook-matter-obstruction-20261119.md) removes the \(H_{+3}\) and \(H_{+1}\) heads by genuine vector gauges. These shifts do not change the hooks or ordinary curvatures. The next coefficient is \(H_{-1}\) and possibly the scale. Fix the metric gauge to a literal transverse trace-free \(h\). The trace of Eq. (25) sets the scalar to zero. The transverse trace then follows from the exact gamma trace and the remaining literal metric conditions.
+
+The resulting common-field system has 144 frame coordinates on the 256-dimensional active Fock module. Sixteen independent parity and Clifford-tag sectors have 2,304 columns apiece. Fifteen exact modular minors have rank 2,304; the remaining sector has rank 2,303. Every determinant is reconstructed independently from the original metric and hook operands. The one rational kernel vector has 1,408 nonzero coordinate entries. It satisfies every one of its 44,240 field equations in characteristic zero. An independent comparison agrees with the normalized physical metric input on all 36,864 field coordinates, including zeros.
+
+The physical metric is the same \(H=-i\Gamma^0v/(2\sqrt i)\) and \(\Psi=0\) found in the ordinary curvature lift. All 16,896 literal metric cells agree with the known transverse Einstein metric, and all 154,880 \(X_2\) plus 1,300,992 \(X_5\) cells vanish. Its strict \(A_3\) vanishes before curling, as checked by the independent ordered-word replay. The gravitino is a linear projection of \(D A_3\), so it vanishes too.
+
+## Why no lower exterior degrees survive
+
+For each exterior degree, the one-dimensional \(H_{-1}\) head can have only a scalar exterior coefficient \(\alpha\). In the next degree, \(H_{-3}\) is the only remaining frame block. Its metric has external weight \(-2\), whereas a physical transverse Einstein metric has weight zero and an ordinary metric gradient at this momentum has weight at least zero. Thus this band's literal metric must be zero.
+
+The sixteen previously verified lowest-frame hook identities force the correction \(U_r\) uniquely for each radical derivative \(r\), because each isolates an invertible active \(D\). The degree-one metric residual then depends linearly on the sixteen \(\eta_r\wedge\alpha\). One original metric component, \(h_{02}\), supplies sixteen selected Fock rows giving a nonzero minor, **8935 modulo 65,537** after removing the common denominators and mapping \(i\) to 256. An uncollected Clifford-word implementation reconstructs all 256 exact Gaussian entries independently. Therefore every \(\eta_r\wedge\alpha\) must vanish. The common annihilator of the sixteen exterior multiplications is exactly the top line, so no lower exterior-degree metric class survives. In degree 16 there is no correction and the exact graviton above remains.
+
+This argument is coefficientwise in the multiplicity space of active Clifford columns. In the regular active algebra the line replicates across its 256 minimal columns; that multiplicity is not a count of physical polarizations. Lorentz transport gives the framed statement at every nonzero null momentum.
+
+## Verification in the coupled physical complex
+
+The zero strict matter outputs mean that the metric derivative selector reduces to \(D_\alpha\mathsf R(h)=0\). On the actual candidate, raw active label 0 at Fock state 1 gives normalized \(D_0h_{23}=-1\), whereas the right-hand side from \(\psi=0\) is zero. This transverse coefficient equals the corresponding chart Riemann coefficient with the two factors of \(p_0=1\), so no metric gauge can remove it. The witness is reevaluated from the pinned physical fields. More generally \(D_0\) is invertible on the active Clifford carrier, so a zero right-hand side forces the whole metric curvature to vanish. The vector-only kernel theorem then identifies the remaining source with a vector gauge.
+
+The [sealed equation-kernel receipt](../results/fk_eq40_20261031/physical-dual-typed-first-local-gauge-20261119/frozen-null-Einstein-and-hook-physical-equation-kernel-20261119.json) binds the independently verified Fock minors and basis, the full hook replay, the radical minor, and the direct selector witness. The [component Euler complex](physical-fk-ordinary-component-curvature-quotient-20261119.md) itself still has \(44+84\mid128\) polarizations, and the [lift without both hook zero equations](physical-fk-frozen-physical-A3-socle-20261119.md) still reaches them. This theorem diagnoses precisely the frozen hook-constrained realization. It does not assume that every formulation must impose these two hook zero equations, and it does not establish the missing exact map from the physical complex into the 77-column ansatz.

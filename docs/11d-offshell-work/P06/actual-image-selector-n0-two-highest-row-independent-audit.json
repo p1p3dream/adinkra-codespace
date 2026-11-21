@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "positive_control_first": [
+        192,
+        0,
+        "0",
+        "12288"
+      ],
+      "positive_control_split_input": [
+        61,
+        0
+      ],
+      "positive_control_split_ket_support": 1,
+      "producer_match": true,
+      "sector": "84x128",
+      "selected_input_split_ket_support": 0,
+      "typed_records": 272,
+      "unit_input_split_inverse_support": 32
+    },
+    {
+      "positive_control_first": [
+        128,
+        0,
+        "0",
+        "6144"
+      ],
+      "positive_control_split_input": [
+        39,
+        0
+      ],
+      "positive_control_split_ket_support": 1,
+      "producer_match": true,
+      "sector": "128x84",
+      "selected_input_split_ket_support": 0,
+      "typed_records": 272,
+      "unit_input_split_inverse_support": 32
+    }
+  ],
+  "geometric_target_row": 302016000,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-total768-highest-physical-sources.json": "b937e8e5bd55b24595d54f83f78d418d161ef20302a8126a62579a767e0b0aae",
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-two-highest-target-row.json": "03d79442005223f22319e2f850319604d92b0e3b6b523d95cdc4ea089c193a12",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "schema": "p06-selector-n0-two-highest-row-independent-audit-v1",
+  "scope": "Independent complex-pair C_F J^-1 contraction on literal unit input54817, native U_phys inverse, N0 radial identity. Both ambient type768 highest corrections have zero source ket before Fhat; positive split controls nonzero. Grade20 selector conclusion still requires exact height/Spin9 highest and target normalization audit."
+}

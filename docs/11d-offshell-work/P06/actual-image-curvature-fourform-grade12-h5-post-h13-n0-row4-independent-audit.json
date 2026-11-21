@@ -1,0 +1,41 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h5-post-h13-n0-row4.json": "b6523906f5259264094493a23da9090695f364a05195a5d66b72b9ba0e0f993e",
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-total768-highest-physical-sources.json": "b937e8e5bd55b24595d54f83f78d418d161ef20302a8126a62579a767e0b0aae",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "sectors": [
+        {
+          "nonzero_PBW_row_terms": 0,
+          "sector": "84x128",
+          "selected_Fhat_row": [
+            0,
+            0
+          ],
+          "split_ket_support": 9,
+          "unit_ket_support": 30
+        },
+        {
+          "nonzero_PBW_row_terms": 0,
+          "sector": "128x84",
+          "selected_Fhat_row": [
+            0,
+            0
+          ],
+          "split_ket_support": 8,
+          "unit_ket_support": 32
+        }
+      ],
+      "unit_input_output": [
+        4,
+        1641
+      ]
+    }
+  ],
+  "schema": "p06-grade12-h5-post-h13-n0-row4-independent-audit-v1",
+  "scope": "Independent physical U/Morita source contraction and archived complete PBW selected-row replay for both ambient N0 highest lines on the literal grade12 h5 row4. This covers only the s\u00b2N0 correction alternative."
+}

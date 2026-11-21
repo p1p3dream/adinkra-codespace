@@ -1,0 +1,94 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h2-n1-weight-row-shortcut.json": "4fe2087c3435e6bfc9f55f4690a1472bb479733842892816f11742ee2aeb5a13",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "fhat_input_support": {
+        "5739": 660,
+        "10647": 660
+      },
+      "input": 6169,
+      "inverse_split_support": 128,
+      "output": 5739,
+      "positive_control": [
+        "-330",
+        "0"
+      ],
+      "raw_weight_counts": [
+        24,
+        63,
+        63,
+        135,
+        351
+      ]
+    },
+    {
+      "fhat_input_support": {
+        "27058": 660,
+        "45673": 660
+      },
+      "input": 46241,
+      "inverse_split_support": 32,
+      "output": 27058,
+      "positive_control": [
+        "-1320",
+        "0"
+      ],
+      "raw_weight_counts": [
+        24,
+        63,
+        63,
+        135,
+        351
+      ]
+    },
+    {
+      "fhat_input_support": {
+        "26886": 660,
+        "38409": -660
+      },
+      "input": 32389,
+      "inverse_split_support": 2,
+      "output": 26886,
+      "positive_control": [
+        "-5280",
+        "0"
+      ],
+      "raw_weight_counts": [
+        24,
+        63,
+        63,
+        135,
+        351
+      ]
+    },
+    {
+      "fhat_input_support": {
+        "28566": 660,
+        "40809": -660
+      },
+      "input": 32389,
+      "inverse_split_support": 2,
+      "output": 28566,
+      "positive_control": [
+        "-1320",
+        "0"
+      ],
+      "raw_weight_counts": [
+        24,
+        63,
+        63,
+        135,
+        351
+      ]
+    }
+  ],
+  "schema": "p06-grade14-h2-n1-weight-row-independent-audit-v1",
+  "scope": "Independent U_phys/Morita/PBW selected-row replay on all 636 raw total-type768 N1 target-weight columns for each of four grade14 h2 rows, with nonzero unrestricted controls. The first h2 row was separately certified in the grade18 gate. This certifies ambient row vanishing without C_sigma or liftability assumptions; it does not test other grades or selector relations.",
+  "total_raw_target_weight_columns_per_row": 636
+}

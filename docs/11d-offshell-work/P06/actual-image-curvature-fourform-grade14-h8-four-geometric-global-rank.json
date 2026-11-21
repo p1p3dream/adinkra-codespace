@@ -1,0 +1,67 @@
+{
+  "all_fock_input_columns_scanned_per_source": 65536,
+  "distinct_nonzero_target_cells": 1022,
+  "global_raw_target_rank": 2,
+  "input_sha256": {
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "operator_order": "right radical on input, then T, then left Fhat",
+  "passed": true,
+  "schema": "p06-grade14-h8-four-geometric-global-rank-v1",
+  "scope": "Exact all-column target rank for the four first-h8 geometric lines only. The independent q1 extra line and complete h7 correction remain open.",
+  "selected_independent_rows": [
+    {
+      "input": 2452,
+      "output": 1641,
+      "values": [
+        -356843520,
+        7434240,
+        8448000,
+        211200
+      ]
+    },
+    {
+      "input": 5737,
+      "output": 5739,
+      "values": [
+        -4638965760,
+        -676515840,
+        -30750720,
+        -295680
+      ]
+    }
+  ],
+  "source_names": [
+    "q1-theta16-00100",
+    "q3-theta20-00100",
+    "q5-theta24-00100",
+    "q7-theta28-00100"
+  ],
+  "sources": [
+    {
+      "name": "q1-theta16-00100",
+      "nonzero_input_columns": 340,
+      "numerator_sha256": "411d467afe0487b857ecc90941e5b985d57646382ea4f46a59291e7483e13af6",
+      "unit_terms": 6864
+    },
+    {
+      "name": "q3-theta20-00100",
+      "nonzero_input_columns": 340,
+      "numerator_sha256": "f0aa355064fb99c6f82950d00bf0b929104a9b7b7c18c0e35304ea2e2ebcecc9",
+      "unit_terms": 4004
+    },
+    {
+      "name": "q5-theta24-00100",
+      "nonzero_input_columns": 340,
+      "numerator_sha256": "88f72f3778f926b1c197a89b7db0f16ed2065bf00d03b5d52672f3c68e956747",
+      "unit_terms": 728
+    },
+    {
+      "name": "q7-theta28-00100",
+      "nonzero_input_columns": 340,
+      "numerator_sha256": "123a64adb4ad172a57f650a9f161ee32d8fa60ae3ed2dba85626710c87df1756",
+      "unit_terms": 28
+    }
+  ]
+}

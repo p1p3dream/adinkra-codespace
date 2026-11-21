@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:off11:p06:complete-family-v1",
+  "title": "Bounded 11D full-32 auxiliary family contract",
+  "description": "Required declarations before claiming complete Hom bases or starting a full auxiliary closure solve. Presence of fields is not a certificate of correctness.",
+  "type": "object",
+  "required": ["family_id", "category", "base_ring_and_real_structure", "field_representations", "gauge_representations", "constraint_representations", "gauge_map_and_reducibility", "constraint_map_and_TG_witness", "generic_rank_certificates", "old_class_retention_map", "operator_degree_bounds", "frozen_and_variable_laws", "intertwiner_completeness_certificate", "field_redefinition_equivalences", "normalization_branches"],
+  "properties": {
+    "family_id": {"type": "string", "minLength": 1},
+    "category": {
+      "type": "object",
+      "required": ["manifest_supercharges", "strict_generic_closure", "local_polynomial", "finite_generic_quotient", "lorentz_group"],
+      "properties": {
+        "manifest_supercharges": {"const": 32},
+        "strict_generic_closure": {"const": true},
+        "local_polynomial": {"const": true},
+        "finite_generic_quotient": {"const": true},
+        "lorentz_group": {"const": "Spin(10,1)"}
+      }
+    },
+    "base_ring_and_real_structure": {
+      "type": "object",
+      "required": ["polynomial_ring", "momentum_signature", "real_structure_witness"],
+      "properties": {
+        "polynomial_ring": {"type": "string"},
+        "momentum_signature": {"type": "string"},
+        "real_structure_witness": {"type": "string"}
+      }
+    },
+    "field_representations": {"$ref": "#/$defs/reps"},
+    "gauge_representations": {"$ref": "#/$defs/reps"},
+    "constraint_representations": {"$ref": "#/$defs/reps"},
+    "gauge_map_and_reducibility": {"type": "object", "required": ["map_receipt", "reducibility_receipt"]},
+    "constraint_map_and_TG_witness": {"type": "object", "required": ["map_receipt", "TG_zero_receipt"]},
+    "generic_rank_certificates": {
+      "type": "object",
+      "required": ["raw_bosons", "raw_fermions", "constraint_rank_bosons", "constraint_rank_fermions", "gauge_rank_bosons", "gauge_rank_fermions", "rank_witness_receipts"],
+      "properties": {
+        "raw_bosons": {"type": "integer", "minimum": 0},
+        "raw_fermions": {"type": "integer", "minimum": 0},
+        "constraint_rank_bosons": {"type": "integer", "minimum": 0},
+        "constraint_rank_fermions": {"type": "integer", "minimum": 0},
+        "gauge_rank_bosons": {"type": "integer", "minimum": 0},
+        "gauge_rank_fermions": {"type": "integer", "minimum": 0},
+        "rank_witness_receipts": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      }
+    },
+    "old_class_retention_map": {"type": "object", "required": ["retains_original_175_320", "map_or_nonretention_receipt"]},
+    "operator_degree_bounds": {
+      "type": "object",
+      "required": ["old_old", "old_new", "new_old", "new_new", "gauge", "constraint", "field_redefinition"],
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    },
+    "frozen_and_variable_laws": {"type": "object", "required": ["old_old", "old_new", "new_old", "new_new"]},
+    "intertwiner_completeness_certificate": {"type": "object", "required": ["declared_Hom_dimensions", "constructed_basis_receipts", "independent_multiplicity_check"]},
+    "field_redefinition_equivalences": {"type": "object", "required": ["allowed_redefinitions", "quotient_witness"]},
+    "normalization_branches": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["name", "equation_branch"]}}
+  },
+  "$defs": {
+    "reps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "parity", "B5_highest_weight", "dimension", "multiplicity", "engineering_weight", "old_or_new"],
+        "properties": {
+          "name": {"type": "string"},
+          "parity": {"enum": ["boson", "fermion"]},
+          "B5_highest_weight": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"type": "integer", "minimum": 0}},
+          "dimension": {"type": "integer", "minimum": 1},
+          "multiplicity": {"type": "integer", "minimum": 1},
+          "engineering_weight": {"type": "string"},
+          "old_or_new": {"enum": ["old", "new"]}
+        }
+      }
+    }
+  }
+}

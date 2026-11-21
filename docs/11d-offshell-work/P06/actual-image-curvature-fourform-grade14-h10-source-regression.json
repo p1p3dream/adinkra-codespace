@@ -1,0 +1,56 @@
+{
+  "entries": [
+    {
+      "formal_sha256": "af16b2c3aa2bdb1d9a1a838fe9fc19ecc18573207b00a61031753469870e0252",
+      "h10_payload_sha256": "1965b976d8be025f9d73b4d73c62992f0af254319aa77292c5ab8bf5357ddd18",
+      "h6_payload_sha256": "084aa0bd23da58fdb02e287c2d8ceccde0b4e316dbfe107b3374aa2ad29effad",
+      "method": "byte-identical formal source to sealed q2 h6 stream",
+      "name": "q2-theta18-00010"
+    },
+    {
+      "formal_sha256": "3dc9f478a0c0846d49f034aed9d69b7ef5707bb3ca2fec60e1db7020a03dc810",
+      "h10_payload_sha256": "d87a96dc352c1e94c554a0d7db4cbc715e3e5bb3ba7f9e9cac4fc5673c79f86d",
+      "h6_payload_sha256": "81f14982bbd4f757a6e6355d2d7a16e891a95e5afa55980393f389be39a6ea80",
+      "method": "byte-identical formal source to sealed q2 h6 stream",
+      "name": "q2-theta18-00010-copy1"
+    },
+    {
+      "formal_sha256": "3e9e565ef341bd80eb769fb4d6314b9579cadc7cea03f70cfb5e7036153c8121",
+      "h10_payload_sha256": "69f48ca4e8a6917bbffeb1d11cacb4d32c0f62ff15af53d7c15f619e4df776aa",
+      "h6_payload_sha256": "ed93939c1bf656e0aa7b1b2168a2f406703031baf4c842e64a1ee4ee11710529",
+      "method": "byte-identical formal source to sealed q2 h6 stream",
+      "name": "q2-theta18-10100"
+    },
+    {
+      "formal_sha256": "ad9379b17d98afda4dd2d4bb740c13e32734480d8e3a00a36ef1605ddbbbb11c",
+      "h10_payload_sha256": "837960e28c462471748104ae10a140258656800a72ff082525b0732517fdc0c5",
+      "h6_payload_sha256": "67313a0e47e0a119f24316dca4b263a825d4c176bd4841f74e0af32a2baa19c3",
+      "method": "exact complete old-N filtered-rotor equality to sealed geometric h6 block",
+      "name": "q4-theta22-00010"
+    },
+    {
+      "formal_sha256": "050a88c8900b0d9c17f02519f01f883040a51d47440d2ac4d13c11cf82aff0b4",
+      "h10_payload_sha256": "4150627691234a9a6c93715db601cd361f19431baf2f84b95e11f128aadd6f98",
+      "h6_payload_sha256": "05b7b9719624edd00eb13f78953d3eb9fad6bb03fd7cd974820dee5e714eb8d8",
+      "method": "exact complete old-N filtered-rotor equality to sealed geometric h6 block",
+      "name": "q6-theta26-00010"
+    },
+    {
+      "formal_sha256": "22a31211fd42a55af42834d503b44cde6e8e6c3e982ce9d4ab6a9aac863f8c2f",
+      "h10_payload_sha256": "fabfdbd01f0b3fe2c6c54360df7e2a8cc4dabf95ba1aade5b888c2b3d70c5fcd",
+      "h6_payload_sha256": "c9a2006a022ca0b061144d140842a6e892d9fefb5e27d0feab596971017d34ae",
+      "method": "exact complete old-N filtered-rotor equality to sealed geometric h6 block",
+      "name": "q8-theta30-00010"
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-filtered-jets.json": "78eb3686a653619730e1af6d2b4af6297d4856c9b48c5a706c7679fe4a136e52",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-geometric-jets.json": "c34bf622c74f8717eb84585a2728daab0a69225099b633e99b50176cf1f7c5bf",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-h6-filtered-jets.json": "bff715ee8f2809379ceafb167b00c5f2282ad052881d460a1977b252c1fefaf9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-h6-inverse-rotor-options.bin": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70",
+    "results/p06_grade14_filtered_rotor_generic": "4b66855566b17384549c7e700e83372a30be4ce2dafc1e0bf90aca14a5855305"
+  },
+  "passed": true,
+  "schema": "p06-grade14-h10-source-regression-v1",
+  "scope": "Exact source normalization regression between h6 and h10 blocks. It does not validate h10 target or selector correction."
+}

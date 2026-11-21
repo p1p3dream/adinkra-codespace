@@ -1,0 +1,112 @@
+{
+  "branches": {
+    "minus": {
+      "first_row_zero_on_residual": true,
+      "post_h9_dimension": 12,
+      "second_row_first_nonzero": "-3080261667225600/6257",
+      "two_selected_h11_raw_row_rank": 1
+    },
+    "plus": {
+      "first_row_zero_on_residual": true,
+      "post_h9_dimension": 12,
+      "second_row_first_nonzero": "-3080261667225600/6257",
+      "two_selected_h11_raw_row_rank": 1
+    }
+  },
+  "independent_block_rotor_cpp_sha256": "86ae13694fb8154510eb1c686c11ac7af5d7d56e6f1cf1da8591c5f9231cf0e2",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-full29-stream-rank.json": "db6f7dc3a615befc57b4e5a6853c6d089f94ba10d779f53e107a3135daff63ff",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h11-twelve-formal-source-manifest.json": "9148ed5cbd7de55d2635413ed4a9f76a007180a710ce69f739ca9a2850b6e21e",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h11-twelve-source-dual-target-preflight.json": "80b5f730d7953b8e59895f226b10f6d9f2305e74f23d2a74e99a46cb2ac0a992",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h3-hook-target-independent-audit.json": "a1e874a508b229799a03f6dbe1b7408afcecd1f9ac7b01ec31f2c8ee6945965c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h5-target-independent-audit.json": "2e0cc15ebbb6a1ad236f5dcc1bbab5a24d9e1cb1c8a3b8966d9dd038321ec27e",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-target-independent-audit.json": "edc80660eb5f4f687248448b5ebc093d43579ea3db1989c2710f3d3a4820dd45",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h9-fourteen-target-independent-audit.json": "78dba717306960d48899853ddde703a757250e490979a900180ba82a0f768bf7"
+  },
+  "passed": true,
+  "primary_sha256": "80b5f730d7953b8e59895f226b10f6d9f2305e74f23d2a74e99a46cb2ac0a992",
+  "rows": [
+    {
+      "functional_dual_supports": {
+        "d12n7": [
+          2008,
+          3142,
+          19912
+        ],
+        "d16n9": [
+          3452,
+          7380,
+          46304
+        ],
+        "d4n3": [
+          14,
+          14,
+          56
+        ],
+        "d8n5": [
+          364,
+          354,
+          1936
+        ]
+      },
+      "input": 54817,
+      "output": 26898,
+      "source_values": {
+        "q2-theta16-00010": 356843520,
+        "q2-theta16-00010-extra": 7436943360,
+        "q2-theta16-10100": -36333158400,
+        "q4-theta20-00010": -7434240,
+        "q4-theta20-20010-copy1": -53222400,
+        "q4-theta20-20010-copy2": 0,
+        "q4-theta20-20010-copy3": 364953600,
+        "q4-theta20-30100": -60825600,
+        "q6-theta24-00010": -8448000,
+        "q6-theta24-20010-copy1": -1108800,
+        "q6-theta24-20010-copy2": 0,
+        "q8-theta28-00010": -211200
+      }
+    },
+    {
+      "functional_dual_supports": {
+        "d12n7": [
+          4004,
+          1287,
+          5148
+        ],
+        "d16n9": [
+          6868,
+          4623,
+          39376
+        ],
+        "d4n3": [
+          28,
+          13,
+          52
+        ],
+        "d8n5": [
+          728,
+          286,
+          1144
+        ]
+      },
+      "input": 27031,
+      "output": 5739,
+      "source_values": {
+        "q2-theta16-00010": 4638965760,
+        "q2-theta16-00010-extra": -109640171520,
+        "q2-theta16-10100": 299748556800,
+        "q4-theta20-00010": 869806080,
+        "q4-theta20-20010-copy1": 0,
+        "q4-theta20-20010-copy2": 0,
+        "q4-theta20-20010-copy3": 0,
+        "q4-theta20-30100": 0,
+        "q6-theta24-00010": 48322560,
+        "q6-theta24-20010-copy1": 0,
+        "q6-theta24-20010-copy2": 0,
+        "q8-theta28-00010": 549120
+      }
+    }
+  ],
+  "schema": "p06-grade12-h11-twelve-target-independent-audit-v1",
+  "scope": "Independent exact two-row h11 raw target on twelve recurring source channels, including full block-rotor dictionary equality and new q6 cyclic formal source checks. On post-h9 12D residual the tested rows have rank1. Ambient h10 correction and full selector remain open."
+}

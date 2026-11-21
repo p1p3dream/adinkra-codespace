@@ -1,0 +1,14 @@
+# Independent gravitino trace at nonzero null momentum
+
+19 November 2026. This is a test of a changed auxiliary source, not a repair of the frozen physical \(F,K\) or a statement that the full null target has been reached.
+
+At \(p=e^0+e^1\), write \(P=\Gamma(p)\) and use the doubled boost \(B=\Gamma^0\Gamma^1\). The [literal Clifford replay](../results/fk_eq40_20261031/physical-fk-pure-primitive-source-20261119/null-trace-completion-boost-and-section.json) verifies \(BP=P\), \(PB=-P\), and \(P^2=0\); its rank-16 image is the positive boost weight. The spinor-only correction therefore misses the complementary boost weight \(-1\). Momentum \(p\) has doubled weight \(+2\), and every nonradical derivative in the reduced null algebra has doubled weight \(+1\). The trace \((PT-I_p)\psi\) supplies one factor of \(p\). A source term reaching the missing weight through \(k\) active derivatives and \(j\) extra powers of \(p\) would have to start at weight \(-3-k-2j\). Neither spinors nor ordinary differential forms have such a weight. No regular polynomial Lorentz-equivariant correction built only from those source representations can fill the missing trace in the reduced null algebra.
+
+An independent gamma-traceless vector-spinor \(\Xi\) does supply this trace algebraically. In any chart \(p(n)=1,\ n^2=0\), put \(N=\Gamma(n)\), \(Y=PN\), and
+\[
+  \Xi=n\sigma-\tfrac1{11}W(N\sigma),\qquad
+  \sigma=-(I+Y/9)\tau .
+\]
+Here \(W\) is Clifford wedge, \(T\) is Clifford contraction, and \(I_p\) is ordinary contraction. Then \(T\Xi=0\), \(Y^2=2Y\), and \((PT-I_p)\Xi=\tau\). The executable checks all 32 section columns at five charts, and all 320 algebraic gamma-traceless columns against each of the eleven momentum axes. Replacing \(\psi\) by \(\psi+\Xi\) adds \(\tfrac14 p\wedge W^2\Xi\) to the descendant. This explicitly changes the descendant. The 320-dimensional summand is the smallest irreducible algebraic addition into a spinor one-form that can supply this trace; it is not a lower bound for new source representations used with derivatives.
+
+The compatible three-form at fixed bare connection is a separate condition. Its exact rational algebraic kernel has dimension 1,440 in the 1,760-component \(Z\) input. The [GPU replay](../results/fk_eq40_20261031/physical-fk-pure-primitive-source-20261119/trace-compensated-reduced-null-fixed-J-GPU.json) of the literal \(A_3\) on that kernel includes all 165 potential slots. The 32 independent blocks give rank **33,024 of 42,240** over \(\mathbb F_{257}\) on one simple active Clifford module. This supplies a characteristic-zero lower bound only. The nonsaturated blocks do not prove a characteristic-zero upper bound and cannot certify full null surjectivity. The test retains temporal potential components because their gauge tail contributes to the Rarita potential.

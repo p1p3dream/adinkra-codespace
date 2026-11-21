@@ -1,0 +1,249 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-psi-gauge-opposite-transport.json": "48d00d205cf175512e4d2656475d95fbc636b5d4ffb0639501a5bb5443db8b83",
+    "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-30001-gauge-sources.json": "2181b21050f5f45850bc39cceb2f00935805e72f9488790eacd797a3f341b7c4",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q0-1.bin": "36b37f61b742ce41bbe92177f94d8bb79fd57c920bea3f35b61490a3f3568760",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q0-2.bin": "28ccf3fed029e9674826ee2b42bf6e2a27f7458093e92b676891d8656c5c3753",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q0-3.bin": "d010e131f9fcbe3027e429b691f89b54f63f7bee5a42d51d3c231584bc035233",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q1-symmetric.bin": "e3ae49c89c7ef67e052e3547bf99614913204fc91cb6e2021ad80ba3b52adf7c",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1.bin": "9f544920375aa3ce8ce14aa045b2f1652d203b89898bfafe177165c820a00922",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2.bin": "a5a726c52eddc17a62c83c8f2baaa534cd60fbe8595bad3873698e85e9e98ba5",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-seven-column-rank.json": "3ac26888a7f587b5a784916a918554fc44f0bf7d68b334968ad5d589d271765d",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-spinor.bin": "25043a26d170b1cac965cbaf0cd46c95d3a60c907019318a80231421b7681843",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q0-1.bin": "7794a0d158ed1eba72032a794e56eabe83f3220498d88a26bf65c07fbeea74c7",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q0-2.bin": "b1100637514c87193ae30d8e8280d59cc1b7505fc4c1a5fa4460c6901524b74f",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q0-3.bin": "7d1a278b78af41f1cc159c402e1fa024604ec29f6a7fe370238f6be63b79df7a",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q1-symmetric.bin": "cc02457be0aed973c0ea1bf7b94266b58b3715d7fe50d12ac229aa82e1a5a91b",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1.bin": "b1d8c432b0b97b683a067aed210a274f0308a96f625e3fb1f6d2625751be3a94",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2.bin": "a1bf3d4162a06b9ef42a19d1d29f068a6b64434b5352f67fe032d6b21f430ed6",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/seven-column-rank.json": "55ff9c24c57591ba66a89d451c029c66c8f57454b3192fee2c7a346457ec8359",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/spinor.bin": "6d7026e3098d71e6feb3d32ab007da2cceba7ccfebf9aa0d12a984b761264b3e",
+    "scripts/offshell11/p06_psi_q2_trace16_stream_rank.py": "8c9d53b5a23db4ce8034d265a8e582c2be27b0ac22f3eb1d3c092fd38d718c7f"
+  },
+  "passed": true,
+  "results": {
+    "16_minus": {
+      "C_minus": {
+        "Fhat_first_cell": 225731,
+        "Fhat_first_value": -441817791600490905600,
+        "Fhat_image_nonzero": 360,
+        "Fhat_max_abs": 605454010711783833600,
+        "candidate_order": [
+          "gauge_active_kernel_1",
+          "gauge_active_kernel_2",
+          "q1_alternating_00001",
+          "q2_inert_00001"
+        ],
+        "integer_kernel": [
+          395390,
+          -25973,
+          390011597015040,
+          840162100377600
+        ],
+        "kernel_rows_verified": 58370,
+        "pivot_rows": [
+          {
+            "cell": 1373468,
+            "channel": 2,
+            "values": [
+              -6650624268288000,
+              -14185319436288000,
+              -19819800,
+              11891880
+            ]
+          },
+          {
+            "cell": 53806,
+            "channel": 3,
+            "values": [
+              -66145325875200,
+              -2969823707136000,
+              -135200,
+              2080
+            ]
+          },
+          {
+            "cell": 54464,
+            "channel": 3,
+            "values": [
+              167536248422400,
+              8074769360486400,
+              22880,
+              160160
+            ]
+          }
+        ],
+        "source_nullity": 1,
+        "source_rank": 3,
+        "source_rows_checked": 58370
+      },
+      "C_plus": {
+        "Fhat_first_cell": 225731,
+        "Fhat_first_value": 24804023604859699200,
+        "Fhat_image_nonzero": 360,
+        "Fhat_max_abs": 68495514725346508800,
+        "candidate_order": [
+          "gauge_active_kernel_1",
+          "gauge_active_kernel_2",
+          "q1_alternating_00001",
+          "q2_inert_00001"
+        ],
+        "integer_kernel": [
+          -2602430,
+          16853,
+          20485237893120,
+          52651536537600
+        ],
+        "kernel_rows_verified": 58370,
+        "pivot_rows": [
+          {
+            "cell": 1373468,
+            "channel": 1,
+            "values": [
+              1627494156288000,
+              264377384054784000,
+              19819800,
+              -11891880
+            ]
+          },
+          {
+            "cell": 53806,
+            "channel": 3,
+            "values": [
+              -3886188134400,
+              -442262126592000,
+              -135200,
+              2080
+            ]
+          },
+          {
+            "cell": 54464,
+            "channel": 3,
+            "values": [
+              10692816076800,
+              1123000831180800,
+              22880,
+              160160
+            ]
+          }
+        ],
+        "source_nullity": 1,
+        "source_rank": 3,
+        "source_rows_checked": 58370
+      }
+    },
+    "16_plus": {
+      "C_minus": {
+        "Fhat_first_cell": 61987,
+        "Fhat_first_value": -441817791600490905600,
+        "Fhat_image_nonzero": 360,
+        "Fhat_max_abs": 605454010711783833600,
+        "candidate_order": [
+          "gauge_active_kernel_1",
+          "gauge_active_kernel_2",
+          "q1_alternating_00001",
+          "q2_inert_00001"
+        ],
+        "integer_kernel": [
+          395390,
+          -25973,
+          390011597015040,
+          840162100377600
+        ],
+        "kernel_rows_verified": 58370,
+        "pivot_rows": [
+          {
+            "cell": 782990,
+            "channel": 2,
+            "values": [
+              6650624268288000,
+              14185319436288000,
+              19819800,
+              -11891880
+            ]
+          },
+          {
+            "cell": 8511,
+            "channel": 3,
+            "values": [
+              66145325875200,
+              2969823707136000,
+              135200,
+              -2080
+            ]
+          },
+          {
+            "cell": 10293,
+            "channel": 3,
+            "values": [
+              67014499368960,
+              3229907744194560,
+              9152,
+              64064
+            ]
+          }
+        ],
+        "source_nullity": 1,
+        "source_rank": 3,
+        "source_rows_checked": 58370
+      },
+      "C_plus": {
+        "Fhat_first_cell": 61987,
+        "Fhat_first_value": 24804023604859699200,
+        "Fhat_image_nonzero": 360,
+        "Fhat_max_abs": 68495514725346508800,
+        "candidate_order": [
+          "gauge_active_kernel_1",
+          "gauge_active_kernel_2",
+          "q1_alternating_00001",
+          "q2_inert_00001"
+        ],
+        "integer_kernel": [
+          -2602430,
+          16853,
+          20485237893120,
+          52651536537600
+        ],
+        "kernel_rows_verified": 58370,
+        "pivot_rows": [
+          {
+            "cell": 782990,
+            "channel": 1,
+            "values": [
+              1627494156288000,
+              264377384054784000,
+              19819800,
+              -11891880
+            ]
+          },
+          {
+            "cell": 8511,
+            "channel": 3,
+            "values": [
+              3886188134400,
+              442262126592000,
+              135200,
+              -2080
+            ]
+          },
+          {
+            "cell": 10293,
+            "channel": 3,
+            "values": [
+              4277126430720,
+              449200332472320,
+              9152,
+              64064
+            ]
+          }
+        ],
+        "source_nullity": 1,
+        "source_rank": 3,
+        "source_rows_checked": 58370
+      }
+    }
+  },
+  "schema": "p06-psi-q2-trace16-source-rank-v1",
+  "scope": "Exact necessary transverse trace16 source-membership and Fhat screen within the 2D gauge-active kernel plus q1 alternating and q2 inert spinor directions. Other irreps cannot carry trace16 by Spin10 branching. Full transverse144 source membership and off-shell closure remain.",
+  "trace_field_normalization": "Tperp0=T0-z e0; Tperp1=w5 Tperp0. Gauge-source ratios on 16+ are q0[-1,10,10], q2_30001[-1,-1]; on 16- they are the negatives. Inert L9/L10 source directions use plus scale1 and opposite scale-1."
+}

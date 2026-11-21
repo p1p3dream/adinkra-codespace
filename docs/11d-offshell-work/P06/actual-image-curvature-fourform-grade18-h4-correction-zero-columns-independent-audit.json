@@ -1,0 +1,71 @@
+{
+  "geometric_kernel_on_these_rows": [
+    -1176,
+    701,
+    888
+  ],
+  "geometric_two_row_minor": 217156397162928537600,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-geometric-h4-preflight.json": "e4d375b55fb0e48f1be747986c6445eb6f02680148b6a06a3b7cbc7507cec2ac",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-h3-n3-full-correction-kernel.json": "9e9b7536ed7ed6995276ef53054c5ce335daa25e9ac73647a722f63b35befc9a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-h3-type768-44-physical-source.json": "d681653f62d57f40f2cf582fc0dac8148f4e68d95880f8f4afd4602d783784d5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-h3-type768-highest.json": "8923e5b184a6754ead0de967e7567bdd2679b6386615447d6496965f30075478",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "literal_input_columns": [
+    {
+      "active_input": 214,
+      "corrections": [
+        {
+          "Fhat_output_support": 0,
+          "line": "84",
+          "source_support": 4
+        },
+        {
+          "Fhat_output_support": 0,
+          "line": "44",
+          "source_support": 3
+        }
+      ],
+      "geometric_h4_row": [
+        -12148899840,
+        -94206689280,
+        58279034880
+      ],
+      "input_state": 54817,
+      "radial_input": 33,
+      "target_state": 26898
+    },
+    {
+      "active_input": 22,
+      "corrections": [
+        {
+          "Fhat_output_support": 0,
+          "line": "84",
+          "source_support": 0
+        },
+        {
+          "Fhat_output_support": 0,
+          "line": "44",
+          "source_support": 0
+        }
+      ],
+      "geometric_h4_row": [
+        13073448960,
+        83501383680,
+        -48603709440
+      ],
+      "input_state": 5864,
+      "radial_input": 232,
+      "target_state": 27070
+    }
+  ],
+  "morita_column_contract": "For a fixed right-active spectator covector y, inverse Morita sends an even left multiplicity a to a y^T. On input active u and radial v, its column is y(u) times the reduced a/r(v) column. Both tested reduced-left type768 candidate columns have exact zero Fhat image here, for every y. Other reduced-left types are not tested.",
+  "passed": true,
+  "schema": "p06-grade18-h4-correction-zero-columns-independent-audit-v1",
+  "scope": "Two exact rows modulo the four-copy reduced-left type768 N3 correction ansatz. They are not necessary equations for the full total-type768 correction space because other reduced-left types can couple to the right-active spectator. No global selector conclusion.",
+  "status": "UNDER_REVIEW",
+  "valid_full_selector_inference": false
+}

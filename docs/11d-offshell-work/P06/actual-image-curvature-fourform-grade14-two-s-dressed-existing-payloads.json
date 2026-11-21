@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "formal_degree": 8,
+      "mutant_sha256": "b5b20a2a803d603dd20af6b3cde483565881445419000607300caef489e0f90a",
+      "name": "q5-theta24-20100-s1",
+      "new_payload": "actual-image-curvature-fourform-grade14-q5-theta24-20100-s1-longitudinal.bin",
+      "new_sha256": "793044c3342422a3d32edcf19a8659ac56e3449b8e2879bcf1ff87b6cf8f3529",
+      "old_payload": "actual-image-curvature-fourform-grade18-q3-20100-cyclic-gpu.bin",
+      "old_sha256": "793044c3342422a3d32edcf19a8659ac56e3449b8e2879bcf1ff87b6cf8f3529",
+      "terms": 8252
+    },
+    {
+      "formal_degree": 6,
+      "mutant_sha256": "d1107176d29c90484d1f261851458756cde857b10d17646dc188bc6386782ab9",
+      "name": "q6-theta26-20010-s1",
+      "new_payload": "actual-image-curvature-fourform-grade14-q6-theta26-20010-s1-longitudinal.bin",
+      "new_sha256": "6a405449e5fccbe0e2315cc12d3194d80457395a37a981cef28db9638db2ac48",
+      "old_payload": "actual-image-curvature-fourform-grade18-q4-theta26-20010-cyclic-gpu.bin",
+      "old_sha256": "6a405449e5fccbe0e2315cc12d3194d80457395a37a981cef28db9638db2ac48",
+      "terms": 1118
+    }
+  ],
+  "field_normalization": "At p=z, s=p\u00b2=1, so s times a lower-momentum regular E3 map has exactly the same target payload; free source Hom scales remain independent.",
+  "passed": true,
+  "schema": "p06-grade14-two-s-dressed-existing-payloads-v1",
+  "scope": "Exact target-side payload reuse for q5 theta24 20100 and q6 theta26 20010 only. No C_sigma or selector inference."
+}

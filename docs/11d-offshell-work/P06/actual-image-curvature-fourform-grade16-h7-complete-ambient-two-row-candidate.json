@@ -1,0 +1,52 @@
+{
+  "N6_raw_weight_columns_per_row": 335372,
+  "branch_results": {
+    "minus": {
+      "determinant": 6699623002957665229848182784000,
+      "remaining_source_after_necessary_h7_rows": 0,
+      "target_matrix": [
+        [
+          -55071571230720,
+          -32782317531955200
+        ],
+        [
+          -100316474818560,
+          -181368159849676800
+        ]
+      ]
+    },
+    "plus": {
+      "determinant": 7029809299570744809599533056000,
+      "remaining_source_after_necessary_h7_rows": 0,
+      "target_matrix": [
+        [
+          -55071571230720,
+          -34991521490534400
+        ],
+        [
+          -100316474818560,
+          -191387954774016000
+        ]
+      ]
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-complete-ambient-three-row-rank.json": "152d936164074884a2ad3f30771482117475a19d2af5a82f4cb30ecf02f2d3e0",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-27031-n2-independent-audit.json": "0e922115a287e3cf413ee7770fc005757e7fcb4c50eb0a9312fd674bfe694049",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-complete-ambient-three-row-rank.json": "9b5101d5e9f7b586e72a07e1058b2d33aeae5ece634a8c7f0e9d3eeb831413c4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-n0-correction-rows.json": "149dfe54c3fb2e4d77ca5f73be4fdbf726e7f667c313843b5a2bbd851f23b4b0",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-n4-indexed-row1.json": "72cc31cf7df6e1f45b9ca36566fce37b03e58f41f9ea9a4b6ed5078398ea8986",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-n4-indexed-row3.json": "8251cc9dd9460cf08e5fd3823e819c063036bce3bf52f2f42f03da45b45276f6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-n6-indexed-row1.json": "97fd6e10ff60b01a10b6180370284f0b2222295b404f6a0ad26d7af3ed148648",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-n6-indexed-row2.json": "1d9cdebfd89012b087999e887d2f077686fa5a9d7647e35dcb773463ab79f11b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-n6-weight-independent-audit.json": "434bbd48748ed3477f88d03456c4045faf32de09da9628b486e4f7880daa411a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-two-line-target-preflight.json": "d723df384a0f3dae93b3d2167d3a2fa4e6f13465ec3eb5c8cf25c549f6930816",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-weight-rows-independent-audit.json": "5948799c57a8083b5b66e67cbcdcd6265269fb8296cc922d749a842367196cc9",
+    "docs/11d-offshell-work/P06/actual-image-selector-n6-radial-wedge-independent-audit.json": "3afacfdbc2551e5568d787fb0b8ea89bf0d33865b7ad197f2c34e398fee4cac0"
+  },
+  "passed": true,
+  "promotion_pending_independent_N6_replay": true,
+  "schema": "p06-grade16-h7-complete-ambient-two-row-candidate-v1",
+  "scope": "Primary exact selected-row grade16 strict homogeneous regular-G4 selector candidate. Source C kernel10, h1/h3/h5 reductions leave two geometric lines; h7 target rank2 while complete ambient h6=N6+s*N4+s\u00b2*N2+s\u00b3*N0 correction rows vanish. If independent N6 row replay validates the indexed scans, no nonzero source line in this fixed grade16 category passes this necessary physical-null selector. No mixed-grade, image-only, pole, changed-parent or off-shell inference."
+}

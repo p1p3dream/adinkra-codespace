@@ -1,0 +1,52 @@
+{
+  "first_sparse_cells": [
+    [
+      2,
+      2160
+    ],
+    [
+      740788,
+      1441440
+    ],
+    [
+      740788,
+      -1441440
+    ],
+    [
+      13884,
+      33280
+    ]
+  ],
+  "four_mode_json_byte_equal": true,
+  "input_sha256": {
+    "cuda/p06_curvature_fourform_longitudinal_membership_grade10_allcharge_v2.cu": "a0b4a2e54b41830d32f557182f94ad0226761db608f98a38975f8ab678ef3f39",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-q1-theta8-00100-cyclic-canary-v1.json": "3d1a83ed582d53b916a872a10dfa6d8ec03570fd99086d6998ce73c75e39955d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-q1-theta8-00100-longitudinal-v1.bin": "e1e8bb41f3235d4ba095ae1b631ffc104e5ab92873e82f90356487b3a8120433",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade6-q1-canary-v1/q1-memcheck.json": "df6a820af521625e517696a82ecdd66f6482bdad1a0b8682d235dcdbcf02125b",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade6-q1-canary-v1/q1-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade6-q1-canary-v1/q1-replay.json": "df6a820af521625e517696a82ecdd66f6482bdad1a0b8682d235dcdbcf02125b",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade6-q1-canary-v1/q1-synccheck.json": "df6a820af521625e517696a82ecdd66f6482bdad1a0b8682d235dcdbcf02125b",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade6-q1-canary-v1/q1-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade6-q1-canary-v1/q1.bin": "f6ad2cc4f7d6ec159754aa29cd3bac2ce252c532c732d0853059d288cc230ac1",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade6-q1-canary-v1/q1.json": "df6a820af521625e517696a82ecdd66f6482bdad1a0b8682d235dcdbcf02125b"
+  },
+  "matrix_cells": 1639960,
+  "memcheck_and_synccheck_zero_errors": true,
+  "passed": true,
+  "remote_four_mode_binary_sha256": "f6ad2cc4f7d6ec159754aa29cd3bac2ce252c532c732d0853059d288cc230ac1",
+  "schema": "p06-grade6-q1-gpu-canary-binder-v1",
+  "scope": "One-column all-charge GPU format/capacity canary and exact sparse ABI check for grade-six q1 at p=z. Its nonzero membership residual excludes this single source alone, not combinations with the other 55 channels. No full source rank, selector or irreducibility claim.",
+  "source_grade": 24,
+  "sparse_maximum": [
+    1441440,
+    1441440,
+    1441440,
+    199680
+  ],
+  "sparse_nonzero": [
+    363234,
+    4,
+    4,
+    60608
+  ]
+}

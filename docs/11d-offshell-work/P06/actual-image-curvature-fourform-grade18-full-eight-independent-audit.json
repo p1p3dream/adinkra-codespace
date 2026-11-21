@@ -1,0 +1,41 @@
+{
+  "branches": {
+    "minus": {
+      "all_row_counts": [
+        4,
+        60608,
+        2276
+      ],
+      "all_row_null_orthogonality": true,
+      "combined_rank": 6,
+      "constrained_image_rank": 3,
+      "constraint_nullity": 5,
+      "constraint_rank": 3,
+      "image_minor": 2980395207015316586496000
+    },
+    "plus": {
+      "all_row_counts": [
+        4,
+        60608,
+        2276
+      ],
+      "all_row_null_orthogonality": true,
+      "combined_rank": 6,
+      "constrained_image_rank": 3,
+      "constraint_nullity": 5,
+      "constraint_rank": 3,
+      "image_minor": 2980395207015316586496000
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-full-eight-stream-rank.json": "7fe043d29ef143804fb565c49ec34fa79702018190b8beadaabcec7a5d3efe1c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-hook-regular-field-independent-audit.json": "829f11dfa3f119b5891703e02078cef3f26abfee8dbce8a5b48d318e731b7940",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q4-field-replay.json": "f0134bd7fb37da5c893b34c5e2dd37a40141a7985995ad9bb89d2fadd01938e8"
+  },
+  "passed": true,
+  "raw_gpu_row_arithmetic_passed": true,
+  "regular_source_typing_status": "q3 independent field pairing and q4 independent field replay both passed",
+  "schema": "p06-grade18-full-eight-independent-audit-v1",
+  "scope": "All-row exact rank on complete eight-channel strict regular grade18 source family at p=z longitudinal120. Free nonzero hook scales do not change ranks. Null selector, intrinsic unit and off-shell closure remain open.",
+  "source_channels_complete": true
+}

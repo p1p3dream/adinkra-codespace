@@ -1,0 +1,67 @@
+{
+  "common_parameter": "A'=w1 wedge B, i_p A'=B/2",
+  "entries": [
+    {
+      "first_cell": [
+        3222269952,
+        128
+      ],
+      "formal_degree": 10,
+      "gpu_sha256": "4fd8d0cd591209d3f987a26811cec399b9de5aae6b217e88b341e0b66712287b",
+      "height": 6,
+      "name": "q4-theta22-00010",
+      "normalization_check": "Exact all-mask inverse-rotor/cyclic reconstruction agrees with scaled direct L-power source",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-00010-common-h6-split.bin",
+      "payload_sha256": "67313a0e47e0a119f24316dca4b263a825d4c176bd4841f74e0af32a2baa19c3",
+      "physical_to_GPU_map_scale": -16,
+      "radical_degree": 4,
+      "s_order": 1,
+      "source_law": "s times grade18 geometric source, with A' factor 1/2",
+      "terms": 1001
+    },
+    {
+      "first_cell": [
+        3221471232,
+        -32
+      ],
+      "formal_degree": 6,
+      "gpu_sha256": "2cbbb2d2c93297e632386543bd51b4ba49fc7cb75ee5c7b1fe4d00f06d8535a4",
+      "height": 6,
+      "name": "q6-theta26-00010",
+      "normalization_check": "Exact all-mask inverse-rotor/cyclic reconstruction agrees with scaled direct L-power source",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q6-theta26-00010-common-h6-split.bin",
+      "payload_sha256": "05b7b9719624edd00eb13f78953d3eb9fad6bb03fd7cd974820dee5e714eb8d8",
+      "physical_to_GPU_map_scale": -4,
+      "radical_degree": 2,
+      "s_order": 2,
+      "source_law": "s times grade18 geometric source, with A' factor 1/2",
+      "terms": 91
+    },
+    {
+      "first_cell": [
+        3221225472,
+        8
+      ],
+      "formal_degree": 2,
+      "gpu_sha256": "132e15c5bb38daf17fe1e5d695de54d1efbf9f4d4bf84bd7ad81503507fa56b5",
+      "height": 6,
+      "name": "q8-theta30-00010",
+      "normalization_check": "Exact all-mask inverse-rotor/cyclic reconstruction agrees with scaled direct L-power source",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q8-theta30-00010-common-h6-split.bin",
+      "payload_sha256": "c9a2006a022ca0b061144d140842a6e892d9fefb5e27d0feab596971017d34ae",
+      "physical_to_GPU_map_scale": -1,
+      "radical_degree": 0,
+      "s_order": 3,
+      "source_law": "s times grade18 geometric source, with A' factor 1/2",
+      "terms": 1
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-regular-source-manifest.json": "a69c5a5d9bd0d2ba3fab9bde9590d74b3caa604a3bdc68504be05b3d20afe20b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-geometric-common-parameter-jets.json": "109c67445ce93d872dbd0826bb06a97cc626c6ad05254a45efddd874217d5858",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "schema": "p06-grade14-h6-geometric-jets-v1",
+  "scope": "Three exact small geometric h6 source blocks for grade14; q2 theta18 three-copy h6 hooks are separate. No Fhat selector or correction claim."
+}

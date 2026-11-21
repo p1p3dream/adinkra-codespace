@@ -1,0 +1,54 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n1-44-left576-128-source-screen.json": "b05fb82b53fe75ce87b6235cfce7a74f31102373ce69da3a72ec1fea17800826",
+    "docs/11d-offshell-work/P06/actual-image-selector-split-to-unit-physical-adapter-independent-audit.json": "bea269f080f9c9159e042749e1b273b2f9f7812f3b3f49c7b11b3f4e2be2d6d0",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "nonzero_unit_Fhat_duals": [
+    {
+      "Fhat_imag_support": 0,
+      "Fhat_real_support": 8,
+      "dual": 127,
+      "first_Fhat_real": [
+        27540,
+        675840
+      ],
+      "unit_source_support": 64
+    },
+    {
+      "Fhat_imag_support": 0,
+      "Fhat_real_support": 4,
+      "dual": 191,
+      "first_Fhat_real": [
+        27010,
+        2703360
+      ],
+      "unit_source_support": 64
+    },
+    {
+      "Fhat_imag_support": 0,
+      "Fhat_real_support": 4,
+      "dual": 223,
+      "first_Fhat_real": [
+        27012,
+        2703360
+      ],
+      "unit_source_support": 64
+    },
+    {
+      "Fhat_imag_support": 0,
+      "Fhat_real_support": 4,
+      "dual": 247,
+      "first_Fhat_real": [
+        27024,
+        -2703360
+      ],
+      "unit_source_support": 64
+    }
+  ],
+  "passed": true,
+  "radial_duals_checked": 256,
+  "schema": "p06-selector-n1-44-left576-physical-fhat-v1",
+  "scope": "Correct U_phys transported Fhat source image for the physical44 N1 left576 highest, across all 256 radial dual basis columns. Native M/N membership is separate and bound to the saved source receipt. Right-active spectator and total768 Clebsch are separate."
+}

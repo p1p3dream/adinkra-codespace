@@ -1,0 +1,60 @@
+{
+  "schema": "p06-grade24-h3-type768-radical-obstruction-v1",
+  "passed": true,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-unit-spin-rotor-bridge.bin": "08b25b7ab1ce630fff2f85aa2e05795890b214f813a078769270cb69ddbae857",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-unit-spin-rotor-bridge.json": "72060819d36a167745eb7463fa2766881ca0852ebcc86a71f176113dda7e421a",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "source_h3_scaled16_terms": 1512,
+  "paired_antisymmetry_direct_checks": 3024,
+  "selected_Fock_column": [
+    7694,
+    38632,
+    -6
+  ],
+  "P6_A_plus_660_support": [
+    [
+      7694,
+      38632,
+      660
+    ],
+    [
+      7748,
+      59542,
+      660
+    ]
+  ],
+  "F1_image_scaled16": [
+    [
+      5866,
+      10137600
+    ],
+    [
+      10390,
+      -113541120
+    ],
+    [
+      38635,
+      -28385280
+    ],
+    [
+      43159,
+      10137600
+    ]
+  ],
+  "radical_numerator": "g0-g16 = sqrt(2) times rotated formal highest r0",
+  "radical_F1_image_scaled16_sqrt2": [
+    [
+      38634,
+      46632960
+    ],
+    [
+      43158,
+      93265920
+    ]
+  ],
+  "type768_reason": "B=v2 wedge v3 wedge v4 is Spin9 highest 84; formal r0 is highest 16; their product has doubled highest weight (3,3,3,1), occurring only in 768 within 84 tensor 16.",
+  "scope": "Nonzero full-image type768 radical target at h3. The constrained correction-space exclusion is a separate exact N_old rank2 receipt. The selector obstruction requires combining both with the split-frame h grading."
+}

@@ -1,0 +1,77 @@
+{
+  "branches": {
+    "minus": {
+      "complete_21_channel_row": "0",
+      "complete_21_channel_row_zero_on_all11_basis_columns": true,
+      "counterexample_source_basis_column": 1,
+      "literal_row": [
+        0,
+        2
+      ],
+      "nine_channel_projection": "334098631184969830400000/743771309057",
+      "nonzero_omitted_contributors_on_column1": {
+        "13": "-223476454604889907200000/106253044151",
+        "16": "20408682888089600000/26241799",
+        "18": "160976352667852800000/183692593"
+      },
+      "omitted_channel_contribution": "-334098631184969830400000/743771309057",
+      "selected_source_dimension": 11
+    },
+    "plus": {
+      "complete_21_channel_row": "0",
+      "complete_21_channel_row_zero_on_all11_basis_columns": true,
+      "counterexample_source_basis_column": 1,
+      "literal_row": [
+        0,
+        2
+      ],
+      "nine_channel_projection": "334098631184969830400000/743771309057",
+      "nonzero_omitted_contributors_on_column1": {
+        "13": "-223476454604889907200000/106253044151",
+        "16": "20408682888089600000/26241799",
+        "18": "160976352667852800000/183692593"
+      },
+      "omitted_channel_contribution": "-334098631184969830400000/743771309057",
+      "selected_source_dimension": 11
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-full21-row0-2-dual-independent-v1.json": "50adfb531c955a7f67cb8a99c27b49c9a752dca9fb6587618dace5e1fbac8dde",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-input0-module-rank-v1.json": "da197994877ea69cd8a23da94a1f0fe0a93eece672e846b514415a1d75a784ce",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-two-row-necessary-binder-v1.json": "0490608ab2b5d894bca5db635db41eb61bce1c6daca28f0eccc2df773d467d92"
+  },
+  "invalid_source_claim_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-h14-selected11-joint-raw-independent-v1.json": "d97a3761ee1c53680aa5bfa64edca6e61feea13d9a34fedcf8f157758d66ac33",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-h14-selected11-joint-raw-injectivity-v1.json": "b423601c50c5f84902481e04c9a3cf22ef15650d0bbe1a0f3b09bc69addfcb95",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-image-factor-linear-algebra-independent-v1.json": "cf83788d6d5f046ed729f18d21397c307a83cbe8572083c26f3c2dee8acd4fe7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-image-factor-linear-algebra-v1.json": "f4c14c59c08273bc313fa4655d1fbda46c5fa23470a5cf2a9a6dc7e0f396cff9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-input0-global-rank-independent-v1.json": "b4deabc45fa9bca1fd1cbf0f0f8f8fbb0053d83aff7d99b7f091cecca82e0056"
+  },
+  "nine_pivot_indices": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12,
+    15,
+    17,
+    26
+  ],
+  "omitted_nonzero_row_indices": [
+    13,
+    14,
+    16,
+    18,
+    25,
+    28,
+    29,
+    30,
+    34,
+    35,
+    37
+  ],
+  "passed": true,
+  "schema": "p06-grade10-h12-nine-channel-projection-rejection-independent-v1",
+  "scope": "Exact contradiction to treating the nine selected h12 source-channel target columns as the full h12 map on selected11. The independently audited full21 row0 to2 vanishes on every selected11 source basis vector, while its nine-channel projection is nonzero and exactly canceled by omitted channel contributions. Nine-channel physical stream values and their target-only ambient scans remain arithmetic data, but h12 rank9, joint h12/h14 injectivity, and the nine-output image-factor source claim must not be cited. No corrected full h12 rank or selector conclusion follows."
+}

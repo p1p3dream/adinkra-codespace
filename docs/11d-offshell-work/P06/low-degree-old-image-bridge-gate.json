@@ -1,0 +1,44 @@
+{
+  "category": "momentum-polynomial, Lorentz-covariant or arbitrary coefficient maps from the original field presentation into a torsionfree target; gauge descent is required for every p; no inverse momentum or field equations",
+  "degree_one_metric_gauge_descending_hom_dimension_per_target_coordinate": 0,
+  "degree_one_metric_matrix": {
+    "columns": 726,
+    "nonzero_integer_entries": 1331,
+    "one_zeroed_column_control_rank": 725,
+    "ranks": [
+      {
+        "determinant_mod_prime": 55406,
+        "prime": 65521,
+        "rank": 726
+      },
+      {
+        "determinant_mod_prime": 32973,
+        "prime": 65519,
+        "rank": 726
+      }
+    ],
+    "row_major_int16_sha256": "a9b759f2a5c07eea8d0653ce3025d90ecb945ab618d7be06639fce3a00c02ef9",
+    "rows": 726
+  },
+  "degree_zero_gauge_descending_hom_dimension_per_target_coordinate": 0,
+  "degree_zero_gauge_span": {
+    "metric": 66,
+    "threeform": 165,
+    "vector_spinor": 352
+  },
+  "generic_field_gauge_quotient": {
+    "bosonic": 175,
+    "fermionic": 320
+  },
+  "minimum_degree_not_excluded_for_metric_retention": 2,
+  "p04_frozen_degree_one_fermion_defect_quotient_dimension": 20,
+  "p04_receipt_sha256": "6f36ad489dbfee304a87d9c3da494b289e02089d2794cbdcab80f2e24e1413a4",
+  "rank120_size_gate_receipt_sha256": "79862283245bddc427eb4aafc9b4a199161c18448371539461e2aec20333aeb9",
+  "schema": "offshell11-p06-low-degree-old-image-bridge-gate-v1",
+  "scope": "Excludes any forward old-field-quotient to rank120-image map of degree <=1 that retains the metric class. Does not exclude degree >=2 curvature bridges, maps from the image to old fields, derivative-mixing constructions, equation kernels, or nonlocal maps. The P04 20-coordinate fermion defect is independent and not canceled by this gate.",
+  "source_fields": {
+    "metric_symmetric2": 66,
+    "threeform": 165,
+    "vector_spinor": 352
+  }
+}

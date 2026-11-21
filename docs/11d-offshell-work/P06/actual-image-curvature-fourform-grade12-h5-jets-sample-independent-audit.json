@@ -1,0 +1,149 @@
+{
+  "common_parameter_factor": "one-half from i_p(w1 wedge B)=B/2",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h5-seven-source-manifest.json": "8fcf518ca41cef3a8ec3a1ddbcb8eb51944905a809dcc1a998c609f01fc008d4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q3-h5-filtered-jets.json": "375dfb90e08f1b3b74602c402d44c875eb9c01a42485c4e935f473ad537498ed",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "primitive_q3": [
+    {
+      "five_exact_reverse_minor_samples": [
+        [
+          134019072,
+          26880
+        ],
+        [
+          2057064840,
+          512
+        ],
+        [
+          3142877640,
+          1792
+        ],
+        [
+          3727959192,
+          6144
+        ],
+        [
+          4286578812,
+          -15360
+        ]
+      ],
+      "formal_sha256": "5e0500526421a83bbbf2c03e870aeb0429a1a1d534a796ddd74b21a90f037047",
+      "formal_support": 276000,
+      "name": "q3-theta18-10010",
+      "split_sha256": "53a400f04acc4b9fbd0650a31d3ce1a1c691ae37a5737511c0e994db02f1eeda",
+      "split_support": 91450
+    },
+    {
+      "five_exact_reverse_minor_samples": [
+        [
+          383711232,
+          2496
+        ],
+        [
+          2406597792,
+          416
+        ],
+        [
+          3449002128,
+          416
+        ],
+        [
+          3888269409,
+          -1248
+        ],
+        [
+          4286578917,
+          416
+        ]
+      ],
+      "formal_sha256": "d1c91fc2d7fb311c86c4fcbdabe5df8827c4eb4f01358d0eb5ac55d67cf36adc",
+      "formal_support": 135558,
+      "name": "q3-theta18-20100-copy1",
+      "split_sha256": "4bd2dcbd0037ac35949352d20a9ba141292e1fd2bab348d970429d435b6a6789",
+      "split_support": 49746
+    },
+    {
+      "five_exact_reverse_minor_samples": [
+        [
+          134019072,
+          -59280
+        ],
+        [
+          2096106312,
+          -15392
+        ],
+        [
+          3281900160,
+          11856
+        ],
+        [
+          3839638017,
+          -27040
+        ],
+        [
+          4286578917,
+          20800
+        ]
+      ],
+      "formal_sha256": "d0b4ed9eea77bb2e5dac6b57421f1e5e1a64e1476219acad03b41f398ecfbb63",
+      "formal_support": 276384,
+      "name": "q3-theta18-20100-copy2",
+      "split_sha256": "df1bb621807933ed522f7fb9299ec743513c01d189280254aa0047babe820dc6",
+      "split_support": 119582
+    },
+    {
+      "five_exact_reverse_minor_samples": [
+        [
+          134019072,
+          -17280
+        ],
+        [
+          2377741440,
+          -24864
+        ],
+        [
+          3420557640,
+          19776
+        ],
+        [
+          3869461584,
+          7584
+        ],
+        [
+          4286578917,
+          -2560
+        ]
+      ],
+      "formal_sha256": "69adf5476628c304fdb1b50fa55517c402c7526f91fa283b4aac3152e4dd00ad",
+      "formal_support": 324140,
+      "name": "q3-theta18-20100-copy3",
+      "split_sha256": "c10664bc75b3b19769a4f090f20b5bdf71ee5f8cd9be2d856ad010f2688c8566",
+      "split_support": 137072
+    }
+  ],
+  "s_dressed_q5_q7": [
+    {
+      "name": "q5-theta22-20100-copy1",
+      "radical_degree": 3,
+      "s_order": 1,
+      "source_sha256": "67582fa816db8a3649cb9861fefc170198e5eba0f4ed77a1da7f5686e4db8177"
+    },
+    {
+      "name": "q5-theta22-20100-copy3",
+      "radical_degree": 3,
+      "s_order": 1,
+      "source_sha256": "5751bde46b03330370fc99be55362683580cce3fb295548764f744cfb7d75102"
+    },
+    {
+      "name": "q7-theta26-20100-copy1",
+      "radical_degree": 1,
+      "s_order": 2,
+      "source_sha256": "1ce98d0c55ed5f9cde183940633cebe8ed87e36e05b1632c0782d24d797eee21"
+    }
+  ],
+  "schema": "p06-grade12-h5-jets-sample-independent-audit-v1",
+  "scope": "Twenty independent reverse-exterior exact coefficient samples across four huge q3 N5 jets, plus all three s-dressed payload/height bindings. This does not independently replay every split coefficient; selected h5 Fhat target rows have a separate full linear-functional audit."
+}

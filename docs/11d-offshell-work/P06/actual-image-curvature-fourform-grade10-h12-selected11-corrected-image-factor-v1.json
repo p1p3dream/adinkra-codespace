@@ -1,0 +1,154 @@
+{
+  "branches": {
+    "minus": {
+      "literal_input_output_rows": [
+        [
+          0,
+          296
+        ],
+        [
+          0,
+          386
+        ],
+        [
+          0,
+          872
+        ],
+        [
+          0,
+          920
+        ],
+        [
+          0,
+          962
+        ],
+        [
+          0,
+          1976
+        ],
+        [
+          0,
+          2018
+        ],
+        [
+          0,
+          32771
+        ],
+        [
+          1,
+          282
+        ]
+      ],
+      "nonnull_fhat_rank_on_selected_row_kernel": 2,
+      "primitive_integer_nonnull_fhat_witness_weights": [
+        0,
+        0,
+        68431129804800
+      ],
+      "primitive_integer_target_weights": [
+        -63342456211790325,
+        23874939415260810,
+        89843671290574080,
+        -776096669203322072,
+        30579772587062568,
+        -1493024016602148288,
+        143180406281813568,
+        532166475941100,
+        -3947239706144130
+      ],
+      "raw_rowspace_intersection_dimension": 1,
+      "selected11_source_row": [
+        "0",
+        "2009852742031749322669817856000000/26241799",
+        "157387283594638991683485696000000/26241799",
+        "-625252647017872521915531264000000/26241799",
+        "-525095254123490718712332288000000/26241799",
+        "-120977341736323759159689216000000/26241799",
+        "393580270720400662311469056000000/26241799",
+        "67039413997651616518373376000000/26241799",
+        "-2334428861356622070202466304000000/26241799",
+        "-393580270720400662311469056000000/26241799",
+        "12305667150660812499115776000000/26241799"
+      ]
+    },
+    "plus": {
+      "literal_input_output_rows": [
+        [
+          0,
+          296
+        ],
+        [
+          0,
+          386
+        ],
+        [
+          0,
+          872
+        ],
+        [
+          0,
+          920
+        ],
+        [
+          0,
+          962
+        ],
+        [
+          0,
+          1976
+        ],
+        [
+          0,
+          2018
+        ],
+        [
+          0,
+          32771
+        ],
+        [
+          1,
+          282
+        ]
+      ],
+      "nonnull_fhat_rank_on_selected_row_kernel": 2,
+      "primitive_integer_nonnull_fhat_witness_weights": [
+        -7536558942015008145408000,
+        48494984146730860806144000,
+        4771534132678749585408000
+      ],
+      "primitive_integer_target_weights": [
+        -66262793939675301006970504425,
+        25607831250514065280724297970,
+        94927410580210378472238393600,
+        -818853407156843414965929964344,
+        27421266918881189489781055176,
+        -1566184083404258414348593568960,
+        152576595289956138333790830400,
+        566468432775568745067145500,
+        -4006141246276440198631778250
+      ],
+      "raw_rowspace_intersection_dimension": 1,
+      "selected11_source_row": [
+        "0",
+        "1247516934325980550823999758714011648000000000/26241799",
+        "60094723847931478030589743197899980800000000/26241799",
+        "-213431803171869969917829617050693140480000000/26241799",
+        "-146171872722609120110299746427050393600000000/26241799",
+        "-31832516779374677269440400229715148800000000/26241799",
+        "172462602486538765138282460112821944320000000/26241799",
+        "39533587433413578237441717103409233920000000/26241799",
+        "-951109641159069459972833732268927221760000000/26241799",
+        "-172462602486538765138282460112821944320000000/26241799",
+        "5027744200639653242077062162605506560000000/26241799"
+      ]
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-full21-row1-282-dual-v1.json": "241616e03435283d13bac4ed1b9d42452f3dd310f0bd0130f102ed65cff561c5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-full21-input0-raw-rank-v2.json": "94f8ae6acea1082b92b76fd801c2e4e9e1d27a8c1dc2f4372e219779cdbda28a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected11-image-quotient-preflight-v1.json": "0b5b0885a39428da027e4e14f32f4a19ecc71cc5bcfc53013173d3a6d37c1fcd"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h12-selected11-corrected-image-factor-v1",
+  "scope": "Exact raw-target linear algebra after complete all21 source projection. One primitive nine-literal-row combination factors through the normalized-nonnull Fhat image on selected11 in each sign branch, conditionally reducing image rank3 to2 if the complete h11 ambient correction image vanishes under this same weighted functional. No correction-zero or selector claim is made here. Output282 requires its complete seven-state PBW reverse, not a diagonal-only shortcut."
+}

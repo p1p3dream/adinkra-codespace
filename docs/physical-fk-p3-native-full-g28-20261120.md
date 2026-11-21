@@ -1,0 +1,15 @@
+# Canonical cubic group 28 sealed and staged for zero-work adoption
+
+20 November 2026. The independent native-atomic GPU worker finished **group 28, columns 44 through 46**, at all three production primes. It consumed **752 words, 46,702 batches and 10,636,585,216 admitted raw source terms** over the three columns. The local replay of the persisted checkpoint, all **nine cubic artifacts**, all embedded leading row hashes and the two terminal transition events equals the remote proof. [Archive and SHA-256 receipts](../results/fk_eq40_20261031/physical-p3-native-full-g28-20261120/).
+
+The [combined canonical diagnostic](../results/fk_eq40_20261031/physical-p3-native-full-g28-20261120/covariant-prefix-0-26-plus-native-28-29.json) now has rank **45 of 45** in each of the leading, inner cubic, and stacked tests at all three primes. It covers ordinals \(0\) through \(40\) and \(44\) through \(47\). It is not yet a contiguous prefix past group 26: the live group 27 supplies ordinals 41 through 43. The separate [projected leading audit](../results/fk_eq40_20261031/physical-p3-tail-inputs-and-compact-parity-20261120/canonical-leading-projection/canonical-projected-49-rank.json) now has rank **49 of 49** at all three primes; it includes four additional ordinals from projected streams, 51, 52, 62 and 65.
+
+## Original-worker adoption
+
+The exact original executable accepted a private copy of the group-28 terminal bundle with **zero new words and zero new batches**. It regenerated all three job reports, matching every field except the fresh publication timestamp, and did not change any checkpoint or cubic bytes. Authentication preceded live installation.
+
+The verified checkpoint and nine immutable artifacts were installed without replacement into the canonical root while its original owner still held all three group-27 locks at word **722**. The worker was still at 722 after publication, and was never restarted or signaled. The group-28 lock phase lasted **99.54 ms**, with the explicit guard of at least 24 words remaining in the current group. No group-28 job reports were installed. The original executable is expected to generate them on reaching the next group; the installed bundle alone is not evidence that it has already reached that step.
+
+The first controller attempt failed at argument parsing and never ran an adoption or wrote into the live root. The corrected attempt used the same authenticated native publication. The [handoff seals](../results/fk_eq40_20261031/physical-p3-native-full-g28-20261120/handoff.sha256) bind the isolated staging, successful canary and live installation. Separately, the adoption-aware rank verifier requires an independent full-work parent before it accepts a zero-work terminal copy. Its dry-run control rejected both an absent parent and a wrong checkpoint digest.
+
+The queued compact GPU worker for **group 30, columns 48 through 50**, started after verifying group 28. The original group-27 computation continued. These are canonical axis-retaining diagnostics, not the completed outer cubic contraction or a physical gauge-descent certificate.

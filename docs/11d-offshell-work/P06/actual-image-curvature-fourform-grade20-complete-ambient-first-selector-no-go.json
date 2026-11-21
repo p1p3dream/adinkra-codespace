@@ -1,0 +1,76 @@
+{
+  "constrained_source_dimension": 3,
+  "first_height_k2": 1,
+  "h0_correction": "Only N0,ord_s0 is regular at h0; all two ambient highest768 lines have zero ket at the selected K2 input.",
+  "h2_correction": "Only N2,ord_s0 and N0,ord_s1. Both selected rows vanish on the complete N2 raw target-weight basis and on the complete two-line N0 highest space after Fhat.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-common-parameter-independent-audit.json": "124cf42511be966775b26544593a60c77f849a9eb01dc82d3c8cff02664346ed",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-common-parameter-selector.json": "de22cbc3a49e31f531de8831a70e522a5e048d2d9d6effe7053ac0fb4bf229f7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-k2-ambient-n0-selector-row.json": "ffcd9ed84858b7a446e33e83e4e4e16ed2a0ab340a2ad0edede1d457a6e74181",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-k2-combined-independent-audit.json": "479434e6b365868ddb41e980938d21300a22d3ad905d5101133b3004a5186b3b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-six-column-independent-audit.json": "eecc99c7084a948e24f104c338567a5904ca8f10319c5ce450920c7b3deb40a4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-six-column-join.json": "f2775b8da4b73716c3308138d189ac45ca84a8f3dea07549e3f6984f8c662bb0",
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-grade20-second-row-independent-audit.json": "2a7c58842f196d9ce794a020f4988f8de5df54dfdc1b2de7527028ef175d3105",
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-grade20-second-row.json": "ee66dff23b9337f03eeea19c508d9ccf208112e8aaa992d0de2a9cf5a8496a61",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-ambient-total768-independent-character.json": "86e823d8035907dc75eaa2b271fe5ddb9f509e4e54025507a0033b4a2fda189b",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-native-word-independent-controls.json": "d67b830bfc930fc80182e090a51e070de2553a12b97c6a0e6822161ce3e44860",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-radical-wedge-independent-audit.json": "f444af2c16c11a50e4e7846491c46b1968d17f49bd291538b0f0389583652c27",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-selected-fhat-row-independent-audit.json": "e882a218ef64b4b87952db97bbe7a55edc9039e576dc65f9bc30f00d3177ce64",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-weight-row-shortcut.json": "add38a0cf8112daeab47c07aa8a65678f69bd1f68be02199d50e1da4781f9437",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-weight-rows-independent-audit.json": "5948799c57a8083b5b66e67cbcdcd6265269fb8296cc922d749a842367196cc9"
+  },
+  "k2_eliminated": true,
+  "k2_target_row": [
+    54817,
+    31638,
+    302016000
+  ],
+  "n2_raw_target_weight_columns_per_row": [
+    836,
+    1733,
+    836,
+    1733
+  ],
+  "n2_target_weight_rows_checked": 10276,
+  "passed": true,
+  "remaining_h3_target_determinant": -7461169790976000,
+  "remaining_h3_target_two_by_two_rows": [
+    [
+      -10137600,
+      814387200
+    ],
+    [
+      14192640,
+      -404152320
+    ]
+  ],
+  "representation_argument": "The common-parameter right-Q targets are highest Spin9 type768. Spin9 semisimplicity and Fhat equivariance allow projecting any ambient preimage to its highest768 component. The complete ambient h0 and h2 correction spaces have zero on the selected rows, while the K2 h1 cell and K0/K1 h3 2x2 minor are nonzero. Hence no nonzero combination of the three tested homogeneous grade20 regular source lines satisfies the first selector equation.",
+  "schema": "p06-grade20-complete-ambient-first-selector-no-go-v1",
+  "scope": "Complete homogeneous grade20 strict polynomial regular-G4 constrained-source family only. No image-only descent, other grades, cross-grade mixing, changed parent, or off-shell irreducibility theorem.",
+  "source_kernel_basis": [
+    [
+      -3,
+      -10,
+      24,
+      154,
+      0,
+      0
+    ],
+    [
+      43,
+      -62,
+      52,
+      0,
+      22,
+      0
+    ],
+    [
+      -351,
+      -1368,
+      234,
+      0,
+      0,
+      440
+    ]
+  ]
+}

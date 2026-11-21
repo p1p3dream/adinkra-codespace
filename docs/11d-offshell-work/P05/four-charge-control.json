@@ -1,0 +1,170 @@
+{
+  "WZ_compensated_charge_basis_checks": 36,
+  "WZ_gauge_pivot_columns": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "WZ_uncompensated_low_nonzero_cells": 12,
+  "auxiliary_path_nonzero_cells": 8,
+  "checks": {
+    "D_Dbar_algebra": true,
+    "D_Q_anticommute": true,
+    "Q_Qbar_algebra": true,
+    "WZ_compensation": true,
+    "WZ_compensation_needed": true,
+    "WZ_gauge_invariant_strength": true,
+    "WZ_gauge_low_component_rank": true,
+    "antichiral_gauge_invariance": true,
+    "auxiliary_deletion_detected": true,
+    "auxiliary_path_exactly_repairs_closure": true,
+    "chiral_component_basis": true,
+    "chiral_gauge_invariance": true,
+    "chiral_projection": true,
+    "component_reconstruction": true,
+    "dropped_Dbar_detected": true,
+    "four_charge_chiral_closure": true,
+    "grassmann": true,
+    "gravitino_lambda_J_sign_mutation_detected": true,
+    "gravitino_lambda_Omega_invariant": true,
+    "same_chirality_nilpotence": true,
+    "source_A4a_D2_commutator": true,
+    "source_A4a_Dbar2_commutator": true,
+    "tensor_hierarchy_Upsilon_gauge": true,
+    "tensor_hierarchy_chiral_Lambda_gauge": true,
+    "tensor_hierarchy_sign_mutation_detected": true,
+    "tensor_hierarchy_u_cancellation": true,
+    "vector_fieldstrength_chiral": true
+  },
+  "chiral_component_basis_determinant": "-1",
+  "chiral_component_dimension_complex": 4,
+  "gravitino_lambda_gauge_matrix_checks": 4,
+  "gravitino_lambda_wrong_J_sign_nonzero_cells": 164,
+  "odd_superspace_basis": 16,
+  "q_matrices": [
+    [
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "qbar_matrices": [
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "2*I*p0 + 2*I*p3",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "2*I*p1 - 2*p2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "2*I*p1 - 2*p2",
+        "-2*I*p0 - 2*I*p3",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "2*I*p1 + 2*p2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "2*I*p0 - 2*I*p3",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "2*I*p0 - 2*I*p3",
+        "-2*I*p1 - 2*p2",
+        "0"
+      ]
+    ]
+  ],
+  "scope": "exact 4D N=1 chiral/vector subsectors in the paper's 4-of-32 manifest supersymmetries; not full 11D component reconstruction",
+  "source": "https://arxiv.org/pdf/2101.11671v3",
+  "source_pdf_sha256": "e910579e39907a281f07cd285524fc8b0bf1d60a4eaef1251fc8ac1c1644014d",
+  "tensor_hierarchy_u_matrix_checks": 4,
+  "tensor_hierarchy_wrong_sign_nonzero_cells": 164,
+  "translation_axes": 4,
+  "truncated_closure_nonzero_cells": 8,
+  "truncated_closure_witness": {
+    "a": 0,
+    "col": 1,
+    "dot": 0,
+    "polynomial": "2*I*p1 - 2*p2",
+    "row": 2
+  }
+}

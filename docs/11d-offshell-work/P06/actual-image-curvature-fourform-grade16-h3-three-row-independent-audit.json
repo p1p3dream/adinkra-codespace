@@ -1,0 +1,135 @@
+{
+  "N2_third_row_full_raw_weight_zero": true,
+  "branches": {
+    "minus": {
+      "determinant": -65901355687173466305331200000,
+      "minor_matrix": [
+        [
+          -180287078400,
+          998513049600,
+          -210862080
+        ],
+        [
+          0,
+          3467059200,
+          0
+        ],
+        [
+          135215308800,
+          790489497600,
+          263577600
+        ]
+      ],
+      "third_full_kernel_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        135215308800,
+        790489497600,
+        0,
+        0,
+        263577600
+      ]
+    },
+    "plus": {
+      "determinant": -65901355687173466305331200000,
+      "minor_matrix": [
+        [
+          -180287078400,
+          998513049600,
+          -210862080
+        ],
+        [
+          0,
+          3467059200,
+          0
+        ],
+        [
+          135215308800,
+          790489497600,
+          263577600
+        ]
+      ],
+      "third_full_kernel_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        135215308800,
+        790489497600,
+        0,
+        0,
+        263577600
+      ]
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-hook-common-jets.json": "662127012680c97406de9581eaa2f33678e7fdfd7572dd4f107cb8c00e666ebc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-46241-n2-independent-audit.json": "3ff5ad2a72051376f149b1823b4818fd7afd3fe08410383a1f5e6b2c012dc227",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-hook-necessary-independent-audit.json": "8c7d509d41c34b6af5c25f86fe5cf90726e6de60b66c7b285df891ff0061755c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q1-q3-common-parameter-jets.json": "25b25e5457167d172b2da2e05bea285901c1699112fcad10e3219fc37483806c",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "primary_sha256": "152d936164074884a2ad3f30771482117475a19d2af5a82f4cb30ecf02f2d3e0",
+  "schema": "p06-grade16-h3-three-row-independent-audit-v1",
+  "scope": "Separate exact h3 third-row rotor/right-Q\u2192T\u2192left-Fhat replay, plus exact determinant on the already independently audited first two rows. Complete ambient N2 third-row zero is bound to its separate independent receipt. This eliminates three hook kernel directions only as a necessary selector test; h5/h7 remain open.",
+  "third_target_source_reports": [
+    {
+      "after_T_support": 108,
+      "common_scale_target_row": 1779148800,
+      "copy": 1,
+      "full_Fhat_output": [
+        [
+          27058,
+          1779148800
+        ],
+        [
+          45673,
+          1779148800
+        ]
+      ],
+      "label": "q3",
+      "unit_terms": 105462
+    },
+    {
+      "after_T_support": 173,
+      "common_scale_target_row": 41604710400,
+      "copy": 3,
+      "full_Fhat_output": [
+        [
+          27058,
+          41604710400
+        ],
+        [
+          45673,
+          41604710400
+        ]
+      ],
+      "label": "q3",
+      "unit_terms": 194044
+    },
+    {
+      "after_T_support": 108,
+      "common_scale_target_row": 65894400,
+      "copy": 1,
+      "full_Fhat_output": [
+        [
+          27058,
+          4118400
+        ],
+        [
+          45673,
+          4118400
+        ]
+      ],
+      "label": "q5",
+      "unit_terms": 3676
+    }
+  ]
+}

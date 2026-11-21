@@ -1,0 +1,56 @@
+{
+  "ambient_h1_correction": "N1,j0 only; all 636 raw type768 weight columns vanish on each selected Fhat row. This is stronger than restricting to C_sigma or traceless highest sources.",
+  "common_parameter": "A'=w1 wedge B, B=v2 wedge v3 wedge v4, p=v1+s w1, i_p A'=B/2",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h2-filtered-height-inventory.json": "3e86a908f82dda7500ac750d855b2e5dc8658f60336bdd3f1bd4d1cdb6f26f0c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-h2-dual-target-preflight.json": "cbf1ba9cb4f8d67c8afd2d0f654a7d404223e453e4494b7e794424b20f641b2d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-h2-filtered-jets.json": "68c9c5797a2c2de35924b7e4326b108f909a305df63782f3a95de8d201b8bd0a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-h0-selector-gate.json": "60293535214a176bf7e9e3533780d3977eaa574017d26a64209fd2ff029dd671",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-regular-hom-inventory.json": "6ae7105904d6a4781cff3319cede911b4a40d362ca82703fc44790ff1e6d4bf7",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h2-n1-weight-row-independent-audit.json": "b8e6b8fd25f9de69f58605e1d266483f1472781e6c6aa128f461226644fcff51",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade18-h4-n1-weight-row-shortcut.json": "febc9561d75c643f147655f0757710b9dc27e24f0da66f1a2540ac2ba6305eec"
+  },
+  "necessary_coefficient_conclusion": "Given the prior h0 q6 coefficient zero, all three primitive q5 theta20 h2 coefficients must vanish in any selector-compatible grade10 source on this common parameter.",
+  "no_C_kernel_dimension_claim": true,
+  "passed": true,
+  "raw_target_determinant": 7377973508505600000000,
+  "schema": "p06-grade10-q5-h2-three-hook-necessary-gate-v1",
+  "scope": "Three primitive q5 theta20 coefficient eliminations at height2 only. Other grade10 channels, complete C_sigma kernel, later heights, mixed grades and off-shell conclusions remain open.",
+  "selected_rows": [
+    {
+      "ambient_N1_raw_type768_weight_columns_zero": 636,
+      "input": 54817,
+      "output": 26898,
+      "three_source_target_values": [
+        101376000,
+        0,
+        32313600
+      ]
+    },
+    {
+      "ambient_N1_raw_type768_weight_columns_zero": 636,
+      "input": 6169,
+      "output": 5739,
+      "three_source_target_values": [
+        14256000,
+        -4752000,
+        5385600
+      ]
+    },
+    {
+      "ambient_N1_raw_type768_weight_columns_zero": 636,
+      "input": 32389,
+      "output": 28566,
+      "three_source_target_values": [
+        -121968000,
+        -22176000,
+        -50265600
+      ]
+    }
+  ],
+  "source_names": [
+    "q5-theta20-30010-copy1",
+    "q5-theta20-30010-copy2",
+    "q5-theta20-40100"
+  ]
+}

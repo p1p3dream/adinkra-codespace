@@ -1,0 +1,28 @@
+{
+  "high_cap_channel": "q4-theta18-20010-copy4",
+  "high_cap_image_max_abs": 450793728000,
+  "high_cap_raw_max_abs": 683020800,
+  "high_cap_stream_sha256": "a40ba16b401916f5c73d36f2ea24b0937b8d88cb0648edac4ba41493a63c8fc9",
+  "input_sha256": {
+    "cuda/p06_curvature_fourform_longitudinal_membership_grade10_v1.cu": "65b9f48b6764f750bb415cf6182c2b7cd62a883109a89933e17eda54a33881a6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-i64-preflight.json": "808fed0b464515c4b6d095e94615f462c27f2375291daa7d8a0c3ae2af845767",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-source-manifest.json": "1c4f616d2a8adcfb00a8ddc73112375a59e91674ab303813498c60b3a83e07b2",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/high-cap-canary.bin": "a40ba16b401916f5c73d36f2ea24b0937b8d88cb0648edac4ba41493a63c8fc9",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/high-cap-canary.json": "d5eb82cc5448b569efa29206b3827b6dea9db672c9ac80dbec4b637b68d003a4",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/high-cap-canary.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/low-new.bin": "b94cc5331386f665817e65d69601ca28304a693248bd5b6fb78eeab781017c88",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/low-new.json": "2a6d63859b7b861cf625492634eaa457a61a7c3f2eb7561d3427de02627e4e76",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/low-new.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/low-old.bin": "b94cc5331386f665817e65d69601ca28304a693248bd5b6fb78eeab781017c88",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/low-old.json": "2a6d63859b7b861cf625492634eaa457a61a7c3f2eb7561d3427de02627e4e76",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/low-old.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade16-geometric-stream-v1/grade14.exe": "a65094aee03707be714793f939e0945bc24d0023e0ab55b4ea59a18e837eac9e"
+  },
+  "low_channel_old_new_byte_identical": true,
+  "low_channel_stream_sha256": "b94cc5331386f665817e65d69601ca28304a693248bd5b6fb78eeab781017c88",
+  "new_remote_grade14_executable_sha256": "d882d4d42e40025c0d1038c73621692bdc834c1dc539048a263bafbc407d10ec",
+  "old_remote_grade14_executable_sha256": "a65094aee03707be714793f939e0945bc24d0023e0ab55b4ea59a18e837eac9e",
+  "passed": true,
+  "schema": "p06-grade10-full38-gpu-preflight-canaries-v1",
+  "scope": "Remote byte-equal low-channel cap-only executable comparison and high-coefficient grade14 GPU canary. Full38 four-mode streams, C_sigma rank and selector separate."
+}

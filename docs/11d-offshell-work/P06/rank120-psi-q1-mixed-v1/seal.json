@@ -1,0 +1,38 @@
+{
+  "cuda_sha256": "0813c3ce1dea644ac3b8fb5f45041facaec59a34245adf6592b863335bf03f33",
+  "cuda_source": "cuda/p06_psi_q1_mixed_rank120_gauge_v1.cu",
+  "mode_sha256": {
+    "memcheck": "b904b85edeff4c6ce639b89bff7a5a6b9a474705480fac28d130dc2712554e59",
+    "normal": "b904b85edeff4c6ce639b89bff7a5a6b9a474705480fac28d130dc2712554e59",
+    "replay": "b904b85edeff4c6ce639b89bff7a5a6b9a474705480fac28d130dc2712554e59",
+    "synccheck": "b904b85edeff4c6ce639b89bff7a5a6b9a474705480fac28d130dc2712554e59"
+  },
+  "pbw_prerequisite_sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+  "q19_plus1_mutation": {
+    "image_nonzero": 360,
+    "payload_sha256": "2f89d07b44ba1cd703b55bd4eba1b6d6fae3a51b2e3f5644f9719e24af13cf49",
+    "report_sha256": "fc245ae81d16a1e72ebadd550af215782189e8a0f9708c648487c14d4780caf4"
+  },
+  "remote_binary_sha256": "c0b6fcceb84f5bcb2b3b36cacce9fc99cd0017ddc7b8aa7ba0ee31afb4188a7e",
+  "result": {
+    "first_nonzero": 4294967295,
+    "image_max_abs": 0,
+    "image_nonzero": 0,
+    "matrix_cells": 2400846,
+    "matrix_checks": 2400846,
+    "max_block": 222,
+    "old_pivot_cell_values": [
+      0,
+      0
+    ],
+    "passed": true,
+    "raw_max_abs": 192192000,
+    "raw_nonzero": 768710,
+    "schema": "p06-psi-q1-mixed-rank120-gauge-highest-v1",
+    "scope": "Ambient Fhat120 on one correctly graded theta17 plus p theta19 mixed psi gauge-highest candidate. No second chirality or constrained-source result."
+  },
+  "sanitizers_zero_errors": true,
+  "schema": "p06-psi-q1-rank120-image-seal-v1",
+  "source_payload": "actual-image-psi-q1-mixed-gauge-candidate.bin",
+  "source_sha256": "9f2f364cd1c5d4dce84fd46bc2fc52b7428611195d3e4d3115f633dc96fd84e5"
+}

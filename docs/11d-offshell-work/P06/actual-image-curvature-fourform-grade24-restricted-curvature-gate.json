@@ -1,0 +1,36 @@
+{
+  "fixed_null_input": "p=v1, B=v2 wedge v3 wedge v4, i_p(w1 wedge B)=B/2, P_G(w1 wedge B)=v1 wedge B/2",
+  "fixed_null_right_factor": [
+    [
+      48,
+      0,
+      9216
+    ],
+    [
+      95,
+      0,
+      9216
+    ],
+    [
+      118,
+      0,
+      9216
+    ]
+  ],
+  "fixed_null_scalar_source": "S_G(w1 wedge B)=T(v1 wedge B)/2, with first beta row [86,-576,0]",
+  "gauge_descent": "S_G kills ker P_G identically; for B in Lambda3, P_G(epsilon B)=p^2 epsilon B=0 in R",
+  "homogeneity": "T has n-2q=24 and common momentum scaling t^4; P_G adds two momentum factors, so S_G has n-2(q+2)=20 and scales t^6",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-full-hom-positive.json": "14e09030d0fc2867e1ce2139033cbe3c6ca6b4ecfcdad86cb7e7b72f69c2ca40",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-null84-scalar-gate.json": "8cc0a2fb03c2f43671ee11f0b3c928e67cae715850dc5139d9d41da2b091bb36",
+    "docs/adynkra-11d-fourform-polynomial-presentation-20260912.md": "fd4fdc25b50d4eb6dafe0ff2fab20ba396abb32106d197021a2aa0e88b6b82a8"
+  },
+  "intrinsic_nonzero": "The audited T(v1 wedge B) scalar-isotypic class is a unit in I_sigma/s I_sigma; multiplication by 1/2 preserves it. Therefore T|G4 is nonzero at this null fiber.",
+  "old_curvature_operator": "P_G=epsilon iota, epsilon=p wedge, iota=i_p, on R=k[p]/(p^2); G4=im P_G and ker P_G=im(epsilon,iota)",
+  "passed": true,
+  "physical84_retention": "G4 at nonzero null p is irreducible Spin9 84. Lorentz equivariance and one nonzero class make T|G4 injective on each such fiber.",
+  "restricted_map": "T|G4: G4 -> C_sigma; in parameter coordinates S_G=T composed with P_G",
+  "schema": "p06-grade24-restricted-curvature-precomposition-v1",
+  "scope": "This constructs a gauge-descending curvature-submodule map. It does not prove the full image satisfies the superspin selector, nor a 32-charge chain map, equation/gauge presentation, or off-shell extension.",
+  "source_map": "T: Lambda4 V -> C_sigma is the unique grade24 six-channel line [-3,-10,-2,26,0,154]"
+}

@@ -1,0 +1,110 @@
+{
+  "D5_path_count": 29,
+  "entries": [
+    {
+      "D5_divisor": 4,
+      "D5_support": 135558,
+      "archive_sha256": "6cf887f519484fb0e26c6a6cadd2f46ddaddbbc7e9f7d8d659b310be4f0adad5",
+      "copy": 1,
+      "cyclic_phase": [
+        -1
+      ],
+      "formal_degree": 14,
+      "highest_support": 7140,
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy1-longitudinal.bin",
+      "payload_sha256": "6aafbb3b25226f9b6e67fe587063f3ed8a5ce7ac23ad32a1896df1bd3c1939a9",
+      "positive_D5": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy1-positive-D5.bin",
+      "positive_D5_sha256": "439cb8dd0a911c7a719bddd401212a449ea7de2caf50a0af2c59c3c87be4b472"
+    },
+    {
+      "D5_divisor": 936,
+      "D5_support": 217584,
+      "archive_sha256": "bca943b65f13f60f372813b3c19c26bc4d9eb3567326e7419bec5749c9e117fe",
+      "copy": 2,
+      "cyclic_phase": [
+        -1
+      ],
+      "formal_degree": 14,
+      "highest_support": 30164,
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy2-longitudinal.bin",
+      "payload_sha256": "f989a34aa4a991bd829abd1882c6a4694ed6b2b235d25a65eed19d6d1ef0a614",
+      "positive_D5": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy2-positive-D5.bin",
+      "positive_D5_sha256": "26ccfe0eb9486698db2bd05639313debe82e6eda6c51378771e337c3f9acd7c7"
+    },
+    {
+      "D5_divisor": 24,
+      "D5_support": 338852,
+      "archive_sha256": "4aa8521805e558da435b5cacf813b69a53153675df8a04cebc20f78d1a4074b6",
+      "copy": 3,
+      "cyclic_phase": [
+        -1
+      ],
+      "formal_degree": 14,
+      "highest_support": 46086,
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy3-longitudinal.bin",
+      "payload_sha256": "e6eac6fc63a39c6d281e3938891d05861ba32c9262080195ceb9e5f2f4f7679d",
+      "positive_D5": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy3-positive-D5.bin",
+      "positive_D5_sha256": "4543d1c4429708bcd03429874046f792a114ee2deb63e528c81275c58efb580c"
+    },
+    {
+      "D5_divisor": 104,
+      "D5_support": 338852,
+      "archive_sha256": "5bc2967e91510f252b2785903d80cfc1661b4ff63860e6f66f37e0a47d6b9b50",
+      "copy": 4,
+      "cyclic_phase": [
+        -1
+      ],
+      "formal_degree": 14,
+      "highest_support": 46094,
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy4-longitudinal.bin",
+      "payload_sha256": "dfb6b4bfd592a6726177fb57c3126035371af1570670fc37f1b566c374fe2834",
+      "positive_D5": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy4-positive-D5.bin",
+      "positive_D5_sha256": "b54c2612422f98d7abcaa982d02697e8b8bdbca44c9139f52ace7e96f0da4897"
+    }
+  ],
+  "field_pairing": "21",
+  "independence_witness": {
+    "determinant": -44778700800,
+    "masks": [
+      16776966,
+      25149384,
+      25161576,
+      25165446
+    ],
+    "rows": [
+      [
+        50,
+        0,
+        1120,
+        -31200
+      ],
+      [
+        -52,
+        -4,
+        -572,
+        2052
+      ],
+      [
+        26,
+        12,
+        6292,
+        -22572
+      ],
+      [
+        -54,
+        12,
+        9972,
+        -14028
+      ]
+    ]
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-hook-regular-field-independent-audit.json": "829f11dfa3f119b5891703e02078cef3f26abfee8dbce8a5b48d318e731b7940",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q4-theta26-20010-longitudinal.json": "8efbe4433bdab1b7cc6c00782e823dd267a734f536241d1eb8a67c8c091fd8ad"
+  },
+  "passed": true,
+  "schema": "p06-grade10-q4-theta18-20010-four-copy-v1",
+  "scope": "Four exact primitive q4 theta18 20010 D5 and cyclic longitudinal lines. Common null jets, C_sigma, Fhat and selector remain open.",
+  "source_domain": "H3(V) tensor Lambda3(V), then U composed with i_p",
+  "weight_space_columns": 47096
+}

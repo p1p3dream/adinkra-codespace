@@ -1,0 +1,166 @@
+{
+  "columns": [
+    "q0-1",
+    "q0-2",
+    "q0-3",
+    "q1-symmetric",
+    "spinor",
+    "q2-30001-1",
+    "q2-30001-2"
+  ],
+  "passed": true,
+  "proof": "Each nonzero five-row minor gives rank at least five over characteristic zero; two independent integer kernel vectors annihilate every occupied row exactly, giving rank at most five.",
+  "same_integer_kernel_both_chiralities": true,
+  "schema": "p06-psi-seven-column-independent-full-row-audit-v1",
+  "scope": "Pure-gauge highest vectors at p=z only. Transverse source membership and image rank are not tested.",
+  "streams": {
+    "minus": {
+      "branches": {
+        "C_minus": {
+          "all_rows_annihilate_two_recorded_kernels": true,
+          "exact_nullity": 2,
+          "exact_rank": 5,
+          "first_five_pivot_minor": -22494230430350353028811325440000000,
+          "occupied_rows": 58730,
+          "pivot_channel_cells": [
+            [
+              0,
+              225731
+            ],
+            [
+              0,
+              335101
+            ],
+            [
+              2,
+              1373468
+            ],
+            [
+              3,
+              53806
+            ],
+            [
+              3,
+              54464
+            ]
+          ],
+          "rank_mod_2147483647": 5
+        },
+        "C_plus": {
+          "all_rows_annihilate_two_recorded_kernels": true,
+          "exact_nullity": 2,
+          "exact_rank": 5,
+          "first_five_pivot_minor": 15327926930415727285119221760000000,
+          "occupied_rows": 58730,
+          "pivot_channel_cells": [
+            [
+              0,
+              225731
+            ],
+            [
+              0,
+              335101
+            ],
+            [
+              1,
+              1373468
+            ],
+            [
+              3,
+              53806
+            ],
+            [
+              3,
+              54464
+            ]
+          ],
+          "rank_mod_2147483647": 5
+        }
+      },
+      "receipt_sha256": "3ac26888a7f587b5a784916a918554fc44f0bf7d68b334968ad5d589d271765d",
+      "stream_sha256": {
+        "opposite-q0-1.bin": "36b37f61b742ce41bbe92177f94d8bb79fd57c920bea3f35b61490a3f3568760",
+        "opposite-q0-2.bin": "28ccf3fed029e9674826ee2b42bf6e2a27f7458093e92b676891d8656c5c3753",
+        "opposite-q0-3.bin": "d010e131f9fcbe3027e429b691f89b54f63f7bee5a42d51d3c231584bc035233",
+        "opposite-q1-symmetric.bin": "e3ae49c89c7ef67e052e3547bf99614913204fc91cb6e2021ad80ba3b52adf7c",
+        "opposite-q2-30001-1.bin": "9f544920375aa3ce8ce14aa045b2f1652d203b89898bfafe177165c820a00922",
+        "opposite-q2-30001-2.bin": "a5a726c52eddc17a62c83c8f2baaa534cd60fbe8595bad3873698e85e9e98ba5",
+        "opposite-spinor.bin": "25043a26d170b1cac965cbaf0cd46c95d3a60c907019318a80231421b7681843"
+      }
+    },
+    "plus": {
+      "branches": {
+        "C_minus": {
+          "all_rows_annihilate_two_recorded_kernels": true,
+          "exact_nullity": 2,
+          "exact_rank": 5,
+          "first_five_pivot_minor": -8997692172140141211524530176000000,
+          "occupied_rows": 58730,
+          "pivot_channel_cells": [
+            [
+              0,
+              61987
+            ],
+            [
+              0,
+              820503
+            ],
+            [
+              2,
+              782990
+            ],
+            [
+              3,
+              8511
+            ],
+            [
+              3,
+              10293
+            ]
+          ],
+          "rank_mod_2147483647": 5
+        },
+        "C_plus": {
+          "all_rows_annihilate_two_recorded_kernels": true,
+          "exact_nullity": 2,
+          "exact_rank": 5,
+          "first_five_pivot_minor": -6131170772166290914047688704000000,
+          "occupied_rows": 58730,
+          "pivot_channel_cells": [
+            [
+              0,
+              61987
+            ],
+            [
+              0,
+              820503
+            ],
+            [
+              1,
+              782990
+            ],
+            [
+              3,
+              8511
+            ],
+            [
+              3,
+              10293
+            ]
+          ],
+          "rank_mod_2147483647": 5
+        }
+      },
+      "receipt_sha256": "55ff9c24c57591ba66a89d451c029c66c8f57454b3192fee2c7a346457ec8359",
+      "stream_sha256": {
+        "q0-1.bin": "7794a0d158ed1eba72032a794e56eabe83f3220498d88a26bf65c07fbeea74c7",
+        "q0-2.bin": "b1100637514c87193ae30d8e8280d59cc1b7505fc4c1a5fa4460c6901524b74f",
+        "q0-3.bin": "7d1a278b78af41f1cc159c402e1fa024604ec29f6a7fe370238f6be63b79df7a",
+        "q1-symmetric.bin": "cc02457be0aed973c0ea1bf7b94266b58b3715d7fe50d12ac229aa82e1a5a91b",
+        "q2-30001-1.bin": "b1d8c432b0b97b683a067aed210a274f0308a96f625e3fb1f6d2625751be3a94",
+        "q2-30001-2.bin": "a1bf3d4162a06b9ef42a19d1d29f068a6b64434b5352f67fe032d6b21f430ed6",
+        "spinor.bin": "6d7026e3098d71e6feb3d32ab007da2cceba7ccfebf9aa0d12a984b761264b3e"
+      }
+    }
+  }
+}

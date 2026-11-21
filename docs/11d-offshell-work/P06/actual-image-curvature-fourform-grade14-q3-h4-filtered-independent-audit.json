@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "complete_D5_lowering_and_cyclic_phase_masks": 79808,
+      "copy": 1,
+      "formal_terms": 79808,
+      "height": 4,
+      "independent_backward_output_masks": 40,
+      "independent_forward_input_masks": 64,
+      "parameter_factor": "1/2",
+      "split_h4_terms": 28884
+    },
+    {
+      "complete_D5_lowering_and_cyclic_phase_masks": 172412,
+      "copy": 3,
+      "formal_terms": 172412,
+      "height": 4,
+      "independent_backward_output_masks": 40,
+      "independent_forward_input_masks": 64,
+      "parameter_factor": "1/2",
+      "split_h4_terms": 70046
+    }
+  ],
+  "options_sha256": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70",
+  "passed": true,
+  "primary_sha256": "d7f71a511228aaeb1559c337785c74c79fe3ec39375ecd472a85291bcebe19e0",
+  "schema": "p06-grade14-q3-h4-filtered-independent-audit-v1",
+  "scope": "Independent exterior forward source canaries and backward full-payload coefficient canaries, complete ABI and cyclic mask-complement checks. Does not independently rederive the D5 lowering or scan every output coefficient."
+}

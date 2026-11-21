@@ -1,0 +1,77 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-q1-dual-target-probe.json": "cb22189333ae4182b33741bb2a15e83a847a570e36f6b65e502b7cb3227847a9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q1-h8-filtered-jets.json": "7b5f68b07e6b5c6be8e10a378de31f4e6dec3733cc293eb66c3b99a9ec54bb4c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q1-theta16-00100-common-h8-split.bin": "5c2b22824201dc8f0a495b823a33ca718f83419ca3d21b5179ae90fef4c088a0",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q1-theta16-00100-copy1-common-h8-split.bin": "ca6a4d2bec6ea994c4b9cea33acf62a6d5e0d039c6c9c287feb5415d9a5ad366",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/p06_grade14_h8_q1_dual_selected_independent.cpp": "831482a77d0d16d1782f185b24024afdcc0c77a6b9625c0dbccfd75d93974d29"
+  },
+  "method": "Independent right-Q and full PBW reverse-row construction, literal Clifford-word functional, and separate C++ 16-mode exterior transpose rotor with N8 filter; exact /256 division.",
+  "passed": true,
+  "rows": [
+    {
+      "functional_sha256": "ba5bf46389d966617a2dd6eb5b0a8d3461055453c3fa7787019e8c9608dd52fc",
+      "input": 2452,
+      "output": 1641,
+      "reverse_row": [
+        [
+          1641,
+          660
+        ],
+        [
+          2454,
+          -660
+        ]
+      ],
+      "unit_mask_functional_support": 3438,
+      "values": [
+        -356843520,
+        -17339351040
+      ]
+    },
+    {
+      "functional_sha256": "941b3f80753b1af5faebb482fd494f81b041e95414e95bbe593158e1ef6a59b4",
+      "input": 5737,
+      "output": 5739,
+      "reverse_row": [
+        [
+          5739,
+          660
+        ],
+        [
+          10647,
+          660
+        ]
+      ],
+      "unit_mask_functional_support": 6868,
+      "values": [
+        -4638965760,
+        -97596702720
+      ]
+    },
+    {
+      "functional_sha256": "f4d4c391db8da67865605ad219b1853136647687e27044179dce9a619a29de18",
+      "input": 54817,
+      "output": 26898,
+      "reverse_row": [
+        [
+          26898,
+          660
+        ],
+        [
+          38433,
+          -660
+        ]
+      ],
+      "unit_mask_functional_support": 3452,
+      "values": [
+        -713687040,
+        -35976314880
+      ]
+    }
+  ],
+  "schema": "p06-grade14-h8-q1-dual-selected-independent-audit-v1",
+  "scope": "Three selected q1 h8 target rows only. Geometric global rank and h7 correction require separate certificates."
+}

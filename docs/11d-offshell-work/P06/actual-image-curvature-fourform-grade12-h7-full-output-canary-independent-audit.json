@@ -1,0 +1,105 @@
+{
+  "combined_full_output_coefficient_common_256_scale": 83816391471267840,
+  "complete_fhat_reverse_row": [
+    [
+      32771,
+      660
+    ]
+  ],
+  "full_fhat_output": 32771,
+  "full_fhat_output_charge": -1,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-inverse-dual-options.bin": "2c35b7f2ba4ef8b03bb9dc21ef81e46b44b8393a88645edf98863059c131b0ef",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-post-h5-global-target-independent-audit.json": "58f12b75ece219ff460ac02a1d59f7c2b1b011cf7c8efc637a26481bbb9500d2",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-post-h9-full-output-countercanary.json": "662e29d16bff0ab41413586398c771020ea68f488cd146113ab1a2d605d155a1",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-twelve-source-manifest.json": "6df64237758b6584aa563e54cca9b36ea68d092a460375dfdbd082135cd08cc8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q2-theta16-00010-common-h7-split.bin": "e414a9da64fc2d1e06886809257643cb3edc4d83b5b3a7116a95cd087163522a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q4-theta20-00010-common-h7-split.bin": "be1a375333c011b0975dc0f464658dccbc5f7b22fe364e30047f2f0515425144",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q6-theta24-00010-common-h7-split.bin": "9cc7a8c9a45883a357c4d78f87775a09b140d7815d74ba1465c59a4a8eecdcf8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q8-theta28-00010-common-h7-split.bin": "4dc3edc428d5eb4beef9f851844b53fd2fc52d397d192554611e6b650abf0ab5",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "literal_unit_input": 0,
+  "one_unit_record_mutation_nonzero_delta": 1254088725626880,
+  "passed": true,
+  "per_source": [
+    {
+      "common_256_multiplier": -946183,
+      "fhat_row_factor": 660,
+      "first_contributing_unit_word": [
+        3229548033,
+        -131072,
+        2,
+        2
+      ],
+      "intermediate_support": 1,
+      "middle_coefficient": 5242880,
+      "middle_state": 32771,
+      "name": "q2-theta16-00010",
+      "nonzero_unit_word_actions": 6864,
+      "primitive_output_coefficient_before_right_q": 3460300800,
+      "split_support": 3432,
+      "unit_support": 13728
+    },
+    {
+      "common_256_multiplier": 77857344,
+      "fhat_row_factor": 660,
+      "first_contributing_unit_word": [
+        3223255041,
+        8192,
+        -2,
+        2
+      ],
+      "intermediate_support": 1,
+      "middle_coefficient": -245760,
+      "middle_state": 32771,
+      "name": "q4-theta20-00010",
+      "nonzero_unit_word_actions": 4004,
+      "primitive_output_coefficient_before_right_q": -162201600,
+      "split_support": 2002,
+      "unit_support": 8008
+    },
+    {
+      "common_256_multiplier": -6851446272,
+      "fhat_row_factor": 660,
+      "first_contributing_unit_word": [
+        3221676033,
+        512,
+        2,
+        2
+      ],
+      "intermediate_support": 1,
+      "middle_coefficient": 6144,
+      "middle_state": 32771,
+      "name": "q6-theta24-00010",
+      "nonzero_unit_word_actions": 728,
+      "primitive_output_coefficient_before_right_q": 4055040,
+      "split_support": 364,
+      "unit_support": 1456
+    },
+    {
+      "common_256_multiplier": 950067216384,
+      "fhat_row_factor": 660,
+      "first_contributing_unit_word": [
+        3221258241,
+        -32,
+        -2,
+        2
+      ],
+      "intermediate_support": 1,
+      "middle_coefficient": -64,
+      "middle_state": 32771,
+      "name": "q8-theta28-00010",
+      "nonzero_unit_word_actions": 28,
+      "primitive_output_coefficient_before_right_q": -42240,
+      "split_support": 14,
+      "unit_support": 56
+    }
+  ],
+  "right_q_result": {
+    "32768": -1
+  },
+  "schema": "p06-grade12-h7-full-output-canary-independent-audit-v1",
+  "scope": "Exact full-PBW output canary on one input/output. It disproves promotion of the charge-six projected h7 target identity to a full-Fhat identity. Ambient h6 correction and selector compatibility remain untested here.",
+  "source_basis": "post-h5 plus basis0"
+}

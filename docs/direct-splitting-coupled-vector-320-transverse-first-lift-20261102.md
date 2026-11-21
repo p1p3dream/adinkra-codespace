@@ -1,0 +1,11 @@
+# Transverse first lift of the coupled 320 scalar source
+
+The scalar-positive theta2 seed for the coupled four-form/vector equation was previously lifted through third momentum order at the fixed null momentum `p=v1`. That calculation alone cannot test the older intrinsic physical-image lattice, which is defined over a split generic-null DVR with a transverse momentum parameter. In the pinned Clifford frame, `v1^2=w1^2=0`, `{Gamma_v1,Gamma_w1}=1`, and `p(s)=v1+s w1` has `p(s)^2=s`.
+
+The same theta2 seed has `L330=2112`. Its first defect for momentum `w1` is canceled by an exact eight-term theta4 correction, including two vector-parent terms. The correction was solved over the rationals using a 28-by-28 minor of the complete invariant correction image and then checked on **all 16,832** real-and-imaginary target coordinate keys. The residual is zero. The two vector coefficients are `-7/8` and `+7/8`; their opposite signs distinguish this correction from the `v1` correction, which has `-7/8` twice.
+
+Because the first defect is linear in momentum and the ordinary derivative correction image is momentum-independent, the two checked corrections combine to give an exact first-order solution for every `p(s)=v1+s w1`. This is a genuine transverse first-lift calculation, not merely a character count.
+
+**Boundary.** This does not deform the previously certified second- and third-order fixed-null corrections through `s`. It does not prove that a complete source belongs to either `C_sigma`, that its `Fhat` scalar is primitive in the intrinsic image lattice, or that a gauge quotient or off-shell multiplet exists. The next physical gate is the mixed `s`-linear, second-momentum-order equation, followed by the `s^3` intrinsic scalar-image comparison. Pointwise data at `s=0` cannot substitute for that comparison.
+
+Evidence: [transverse first-lift receipt](../results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_transverse_first_lift_v1.json) SHA `5467304a0848af61bc6b4a42331fe3b5055ecc0fd80e17c9d168542aa8579ab5`; [fixed-null third-order lift](direct-splitting-coupled-vector-320-theta2-third-order-scalar-lift-20261102.md) SHA `6530f5aee87abbdc1cb41946ccfbb53845f2fd2d6486e35ba500352898234101`.

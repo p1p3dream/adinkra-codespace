@@ -1,0 +1,66 @@
+{
+  "basis_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "bilinear": "C (p0 Gamma^0 + ... + p10 Gamma^10), C=-Gamma^0",
+  "charge_orthogonal": true,
+  "clifford_vector_checks": 3872,
+  "generic_rank_argument": "slash(p)^2=p^2 I, C invertible; rank 32 on p^2 != 0",
+  "non_null_example": {
+    "p": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_squared": -1,
+    "rank": 32
+  },
+  "null_example": {
+    "anticommutator": "AD+DA=-4 I",
+    "nilpotence": "A^2=0",
+    "p": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_squared": 0,
+    "partner": "D=Gamma^0-Gamma^1",
+    "rank": 16
+  },
+  "null_rank_argument": "A^2=0 and AD+DA=-4I imply im A=ker A, rank 16",
+  "ring": "Q",
+  "schema": "offshell11-translation-bilinear-rank-v1",
+  "scope": "frozen internal charge bilinear only; not an off-shell quotient or a physical action",
+  "symmetric_C_gamma_axes": 11,
+  "wrong_null_control": {
+    "p": [
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "p_squared": 3,
+    "rank": 32
+  }
+}

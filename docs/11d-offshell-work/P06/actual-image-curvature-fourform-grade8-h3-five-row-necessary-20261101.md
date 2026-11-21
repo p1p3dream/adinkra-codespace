@@ -1,0 +1,11 @@
+# Grade-eight five-row height-three necessary gate
+
+For the complete 47-channel homogeneous strict regular-G4 common-parameter source at normalized nonnull momentum, `C_sigma` has rank three and kernel 44 in each sign branch. The independently sealed height-one row reduces the selected necessary source plane to 43. Eight channels first enter at height three: primitive indices 17–21 and dressed indices 34–36.
+
+Five literal full-output height-three rows, Fock input `0` to outputs `296`, `872`, `920`, `10646`, and `38507`, are correction-clean. Separate two-rotor full-PBW duals reproduce all eight source values for each row. A complete independent raw target-weight `N2` replay checks 5,138 columns per row in four physical sectors and finds zero. The complete relevant two-copy Spin9 type-768 `N0` module checks 24 complex columns per row and also finds zero. Each row has a positive unrestricted-raw-tensor and one-record mutation control, so these are not vacuous ambient checks.
+
+The first three rows have an exact nonzero determinant `-46815448997560320000` on the dressed indices 34–36. The last two have an exact nonzero determinant `-3951763200000000` on primitive indices 17 and 18. Joint exact ranks of `C_sigma`, the height-one row, and successive height-three rows are **3, 4, 5, 6, 7, 8, 9** in both sign branches. Selected necessary source dimensions are therefore **44→43→42→41→40→39→38**. The three remaining primitive first-height-three directions and later heights remain open.
+
+The all-271-output input-zero `N0`-only quotient has ambient rank 48 and joint source rank 56, so all eight raw first-height-three source directions survive `N0` on that slice. It does not include `N2` and is not a selector certificate for the remaining three directions. No grade-eight exclusion, common parent, off-shell closure, or irreducibility follows from this gate.
+
+Evidence: [five-row exact binder](actual-image-curvature-fourform-grade8-h3-five-row-necessary-binder-v1.json) SHA `8ddc47c66a7d80d598828fb384b995679ec81ddccabf4ff9231dd3fc61e62249`. It pins all five independently reproduced rows, their complete independent `N2` and `N0` checks, the source rank, and the all-output `N0` quotient by SHA. The earlier [three-row note](actual-image-curvature-fourform-grade8-h3-three-row-necessary-20261101.md) remains a historical milestone.

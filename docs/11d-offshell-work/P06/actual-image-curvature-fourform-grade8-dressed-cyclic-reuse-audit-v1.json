@@ -1,0 +1,57 @@
+{
+  "all_cell_records_checked": 19458,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-copy1-cyclic-gpu.bin": "ed23521b4bf0bfd4f04183d6e84363a9098f24f64895b538f9e8e3c1b650fe1b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-copy2-cyclic-gpu.bin": "d03faa8e2222405f7c7548a8580bf812a472d3397eed94ec46f68c89025940b8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-longitudinal-copy1.bin": "1584c748b379e3b485852ab0ce8e36806d26e4fb50625c1e99057f4bdbccbd3b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-longitudinal-copy2.bin": "9bcb13aae50a6763c968a5b6aca5c4582aba16ac69b6a4f953ece7d352e2a7b2",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20100-theta26-copy1-cyclic-gpu.bin": "ca874b35546d5eff1b9880c16340b693c739a2f96dd5223f6b461131d5810326",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20100-theta26-longitudinal-copy1.bin": "e3165791c1e7f2fc19714d316f8fc9fe4f888152d1339f328024b5952fba9281",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-hook-cyclic.json": "53a76d0658482e43f8d1508e82cef08742d20562a65b7d47fe89fb2b5612a905",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-payload-availability-v1.json": "ed6b5e68feb1cebb6a7f96ee4553d59c18a7793000756b4193089ec6fde7ec1e"
+  },
+  "passed": true,
+  "records": [
+    {
+      "copy": 1,
+      "cyclic_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-copy1-cyclic-gpu.bin",
+      "cyclic_phase": -1,
+      "first_cyclic_cell": [
+        468672,
+        39
+      ],
+      "irrep": "20010",
+      "positive_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-longitudinal-copy1.bin",
+      "records": 8252,
+      "theta": 24
+    },
+    {
+      "copy": 2,
+      "cyclic_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-copy2-cyclic-gpu.bin",
+      "cyclic_phase": -1,
+      "first_cyclic_cell": [
+        468672,
+        -3
+      ],
+      "irrep": "20010",
+      "positive_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20010-theta24-longitudinal-copy2.bin",
+      "records": 10088,
+      "theta": 24
+    },
+    {
+      "copy": 1,
+      "cyclic_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20100-theta26-copy1-cyclic-gpu.bin",
+      "cyclic_phase": -1,
+      "first_cyclic_cell": [
+        198336,
+        39
+      ],
+      "irrep": "20100",
+      "positive_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20100-theta26-longitudinal-copy1.bin",
+      "records": 1118,
+      "theta": 26
+    }
+  ],
+  "schema": "p06-grade8-dressed-cyclic-reuse-audit-v1",
+  "scope": "Independent all-record positive-to-cyclic sign/complement adapter check and byte identity for three higher-grade dressed spinor candidates. This settles payload ABI only; grade-eight field Clebsch, s dressing, physical normalization, primitive sources, i64/VRAM, GPU C/Fhat and selector remain open."
+}

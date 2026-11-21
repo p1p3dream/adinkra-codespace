@@ -1,0 +1,196 @@
+{
+  "Fourier_phase": {
+    "contract": "docs/11d-offshell-work/P00/internal-import-contract.md",
+    "external_bridge_open": "Resolve printed real-space derivative and spinor rephasing before claiming source-equation equivalence.",
+    "internal_import": "Formal p variables are imported as stored; no i or derivative substitution occurs.",
+    "status": "identity_not_applied_for_internal_import"
+  },
+  "antisymmetrization": {
+    "internal_three_form": "p_a Lambda_bc-p_b Lambda_ac+p_c Lambda_ab",
+    "remaining": "Antifield independent-coordinate projection and spinor-basis/real-structure conversion remain open.",
+    "source_primary": "arXiv:0901.3651 Part I section 2 PDF p.4; arXiv:0901.4860 Part IV Eqs.(6),(8) PDF p.2",
+    "source_rule": "independent antisymmetric/symmetric terms appear once, without overall normalization factors",
+    "source_status": "bound_unweighted"
+  },
+  "coefficient_ring": {
+    "internal_import": "Q[p0,...,p10], no quotient and no Fourier substitution",
+    "open": "The imported integer numerators and rational normalizations must be joined to one declared real/Fourier convention.",
+    "proposed": "Q[p_0,...,p_10] for the real component lane; Q(i) only after an explicit Fourier-phase adapter",
+    "source": "docs/11d-offshell-handoff-20261027/ROADMAP.md \u00a72.1",
+    "status": "internal_formal_import_bound_external_bridge_open",
+    "verified_for_import": true
+  },
+  "field_modules": {
+    "bosons": {
+      "blocks": [
+        {
+          "dimension": 66,
+          "name": "symmetric_metric"
+        },
+        {
+          "dimension": 165,
+          "name": "three_form"
+        }
+      ],
+      "dimension": 231
+    },
+    "fermions": {
+      "blocks": [
+        {
+          "dimension": 352,
+          "name": "vector_spinor",
+          "shape": [
+            11,
+            32
+          ]
+        }
+      ],
+      "dimension": 352
+    },
+    "gauge_parameters": {
+      "blocks": [
+        {
+          "dimension": 11,
+          "name": "vector"
+        },
+        {
+          "dimension": 55,
+          "name": "two_form"
+        },
+        {
+          "dimension": 32,
+          "name": "spinor"
+        }
+      ],
+      "dimension": 98
+    },
+    "padding": {
+      "boson_device_stride": 232,
+      "physical_field": false
+    },
+    "source": "docs/11d-offshell-handoff-20261027/ROADMAP.md \u00a73.1 and CUDA producer constants"
+  },
+  "flattening": {
+    "source": [
+      "cuda/physical_null_graviton_arrow.cu:null_arrow::sympair/symidx/triple",
+      "cuda/component_boson_closure_gauge_homotopy.cu:charges"
+    ],
+    "status": "source_extracted_not_independently_replayed",
+    "symmetric_metric": "upper triangle, 0<=a<=b<11, a-major then b; 66 slots",
+    "three_form": "a<b<c, lexicographic nested loops; 165 slots",
+    "unordered_charge_pairs": "0<=alpha<=beta<32, alpha-major then beta; 528 slots",
+    "vector_spinor": "11 vector slots, 32 spinor slots, spinor index fastest"
+  },
+  "gamma_and_charge": {
+    "open": [
+      "complete real Majorana and Grassmann-adjoint conversion for fields and parameters",
+      "Fourier and translation normalization in one physical convention",
+      "spinor similarity if comparing to a different numerical paper basis"
+    ],
+    "source": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin (H1760MJ1), arXiv:0901.3954 Part II section 2, and pinned CUDA producers",
+    "status": "chosen_complex_source_representation_and_dirac_bar_phase_checked; full_real_bridge_open",
+    "chosen_source_raised_gamma": "i times stored real raised gamma",
+    "chosen_source_dirac_bar_matrix": "-i times stored C_I",
+    "chosen_source_charge_conjugation_matrix": "+i times stored C_I, distinct from Dirac bar",
+    "verified_controls": {
+      "C_antisymmetric": true,
+      "C_gamma_symmetric": 11,
+      "C_orthogonal": true,
+      "ordered_clifford_pairs": 121
+    }
+  },
+  "internal_gauge_map": {
+    "external_bracket_weight": "unweighted, Part I section 2 PDF p.4",
+    "gravitino": "K_psi(epsilon)_a=p_a epsilon",
+    "metric": "K_h(xi)_ab=p_a xi_b+p_b xi_a",
+    "source": "docs/11d-offshell-work/P00/gauge-normalization.md",
+    "status": "formal_internal_bound",
+    "three_form": "K_A(Lambda)_abc=p_a Lambda_bc-p_b Lambda_ac+p_c Lambda_ab"
+  },
+  "legacy_homotopy_normalizations": {
+    "bosonic_form_lift_denominator": 54,
+    "bosonic_metric_lift_denominator": 72,
+    "fermionic_gauge_and_Euler_denominator": 54,
+    "reducibility_homotopy_denominators": [
+      2160,
+      23760
+    ],
+    "source": [
+      "docs/adynkra-11d-component-closure-homotopies-20260912.md",
+      "five legacy JSON reports"
+    ],
+    "status": "reported_not_independently_replayed"
+  },
+  "metric": {
+    "observed": "eta(0)=-1 and eta(a)=+1 for a=1,...,10",
+    "source": [
+      "cuda/component_susy_euler_polynomial.cu:euler_poly::eta",
+      "cuda/component_fermion_closure_euler_homotopy.cu:fermion_homotopy::eta"
+    ],
+    "source_metric": "sigma=(+,-,...,-), arXiv:0901.3651 Part I section 2 PDF p.4",
+    "status": "opposite_signatures_and_part_ii_compatible_complex_gamma_realization_bound; real_field_bridge_open",
+    "stored_metric": "eta=(-,+,...,+)"
+  },
+  "packet": "P00",
+  "physical_vs_prepotential": {
+    "component_vector_spinor": 352,
+    "gamma_traceless_semi_prepotential": 320,
+    "not_identical": true
+  },
+  "schema": "offshell11-conventions-v1",
+  "source_equations": {
+    "audit": "docs/11d-offshell-work/P00/source-equations.md",
+    "complex_signature_candidate": "docs/11d-offshell-work/P00/source-signature-adapter.md",
+    "free_action_operator_join": "docs/11d-offshell-work/P00/source-bosonic-hessian-join.md; all 3447290 metric, form and gravitino free operator coefficients checked in chosen complex gamma realization before Fourier/field conversion",
+    "labels": [
+      "fract",
+      "trans",
+      "s1hpsi",
+      "9",
+      "id6a",
+      "tr3fcurb",
+      "trfullmajcurb",
+      "solntr2"
+    ],
+    "linearized_first_order_labels": [
+      "s1hpsi",
+      "9"
+    ],
+    "linearized_hat_f_sources": [
+      "arXiv:0901.4860 Eq.(235), PDF p.38",
+      "arXiv:0901.3651 Eq.(130), PDF p.22"
+    ],
+    "longer_bracket_signature_source": "arXiv:0901.3651 Part I section 2, PDF p.4",
+    "longer_direct_component_source": "arXiv:0901.4860 Part IV Eqs.(236)-(238), PDF pp.39-40",
+    "part_ii_spinor_conventions": "arXiv:0901.3954 Part II section 2 Eqs.(3frs2)-(3frs7); source TeX SHA-256 216047199d2f21e42996ed113274f74f86ed5370a836de5a7582919e2469577a",
+    "official_pdf_sha256": "680550cb067d82106a09c91f7684557f646cf6d7520ed9f5d2dc158cd418b5ad",
+    "official_source_tex_sha256": "4283f8ad60d67994d42d68822934615f24e2eb8156660f600c479d4c58c4e528",
+    "official_source_version": "arXiv-0903.0259v1",
+    "open": "Full real field/parameter, Fourier, translation, gauge algebra and Euler/action conversion remains unbound despite a chosen Part II-compatible complex gamma and Dirac-bar realization.",
+    "pdf_locators": {
+      "9": "(12), p.4",
+      "fract": "(1), p.2",
+      "id6a": "(29), p.7",
+      "s1hpsi": "(11), p.4",
+      "solntr2": "(20), p.5",
+      "tr3fcurb": "(30), p.7",
+      "trans": "(2), p.2",
+      "trfullmajcurb": "(31), pp.7-8"
+    },
+    "source": "https://arxiv.org/abs/0903.0259",
+    "status": "primary_laws_signature_brackets_hat_f_part_ii_gamma_and_bar_bound_in_chosen_realization; real_adapter_open",
+    "structural_full_arrow_join": "docs/11d-offshell-work/P00/source-arrow-structural-join.md"
+  },
+  "status": "partial_not_accepted",
+  "supercharge_blocks": {
+    "BF": "QGAUGEP1 integer numerator, [32,231,352]",
+    "FB": "QGAUGEP1 stored as six_FB=6*FB, [11,32,352,231]",
+    "source": "docs/adynkra-11d-component-closure-homotopies-20260912.md",
+    "source_structural_receipts": [
+      "docs/11d-offshell-work/P00/source-bf-metric-fb-v1.json",
+      "docs/11d-offshell-work/P00/source-threeform-fb-v1.json"
+    ],
+    "status": "all_31223808_frozen_BF_six_FB_coefficients_match_conditional_source_tensor_patterns; physical_signature_adapter_open",
+    "translation": "{Q_alpha,Q_beta}=2(C Gamma^a)_{alpha beta}p_a modulo gauge/Euler in the legacy component convention"
+  }
+}

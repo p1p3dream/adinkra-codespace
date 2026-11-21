@@ -1,0 +1,105 @@
+{
+  "N2_second_row_full_weight_zero": true,
+  "full10_kernel_rows_by_branch": {
+    "minus": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -180287078400,
+        998513049600,
+        0,
+        0,
+        -210862080
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3467059200,
+        0,
+        0,
+        0
+      ]
+    ],
+    "plus": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -180287078400,
+        998513049600,
+        0,
+        0,
+        -210862080
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3467059200,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-hook-common-jets.json": "662127012680c97406de9581eaa2f33678e7fdfd7572dd4f107cb8c00e666ebc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-6169-n0-row-screen.json": "9d6fd8417215f1189e64ec371ce3993246bebe1e56a62670ddf038c322b5bb46",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-6169-n2-independent-audit.json": "fdbd1d5ed062c5b29ce6b8bb50283f5a0dd1c14b42791737d547c55e78094e37",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q1-q3-common-parameter-jets.json": "25b25e5457167d172b2da2e05bea285901c1699112fcad10e3219fc37483806c",
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-two-highest-target-row.json": "03d79442005223f22319e2f850319604d92b0e3b6b523d95cdc4ea089c193a12",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "primary_sha256": "442f0f5ccf2909d246455de54c4f2ab95092ff26a6f82c9b736f730fecfa686f",
+  "rank2_minor_K5_K6": -625065973807841280000,
+  "s_N0_second_row_full_Fhat_zero": true,
+  "schema": "p06-grade16-h3-hook-necessary-independent-audit-v1",
+  "scope": "Separate exact sparse-source, rotor, right-Q then T then left-Fhat replay of two h3 rows and independent kernel multiplication. The second N2 and sN0 correction zeros are bound to their separate receipts; first-row corrections and q4 h1 are bound in the primary. These are necessary grade16 conditions only, not a full selector verdict.",
+  "source_target_rows": [
+    {
+      "common_scale_factor": 1,
+      "copy": 1,
+      "label": "q3",
+      "target_rows": [
+        -2372198400,
+        0
+      ],
+      "unit_terms": 105462
+    },
+    {
+      "common_scale_factor": 1,
+      "copy": 3,
+      "label": "q3",
+      "target_rows": [
+        52553318400,
+        182476800
+      ],
+      "unit_terms": 194044
+    },
+    {
+      "common_scale_factor": 16,
+      "copy": 1,
+      "label": "q5",
+      "target_rows": [
+        -52715520,
+        0
+      ],
+      "unit_terms": 3676
+    }
+  ]
+}

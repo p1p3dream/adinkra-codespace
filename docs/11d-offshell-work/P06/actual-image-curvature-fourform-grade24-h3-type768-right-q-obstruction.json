@@ -1,0 +1,87 @@
+{
+  "B_highest_form_root_checks": 4,
+  "F_T_r_scaled16_sqrt2": [
+    [
+      26898,
+      -20275200
+    ],
+    [
+      38433,
+      20275200
+    ]
+  ],
+  "Q_F_T_scaled16_sqrt2": [
+    [
+      26898,
+      20275200
+    ],
+    [
+      38433,
+      -20275200
+    ]
+  ],
+  "after_T_scaled16": [
+    [
+      5664,
+      98304
+    ],
+    [
+      22050,
+      79872
+    ],
+    [
+      38433,
+      30720
+    ],
+    [
+      54819,
+      -24576
+    ]
+  ],
+  "constrained_correction_exclusion": "At h3 only N0 and N2 corrections are regular. N0 has no 768; the complete two-copy 768 N2 source is N_old-injective by the bound rank2 receipt. Hence the nonzero Q target has no constrained h3 preimage.",
+  "cyclic_law": "D_theta(Ce_i) Psi(X)=-Psi(g_i X); Q_i X=-alpha(X)g_i; even F and T give Q_r(F T)=-(F T)r.",
+  "formal_highest_radical_rotor_numerator": "g0-g16; omit common sqrt(2)",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-nold-rank.json": "2652bac94dd56d839a9a0e28e803e553690f9c16606beda7c5ee8e612ee3e9c7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-unit-spin-rotor-bridge.bin": "08b25b7ab1ce630fff2f85aa2e05795890b214f813a078769270cb69ddbae857",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-unit-spin-rotor-bridge.json": "72060819d36a167745eb7463fa2766881ca0852ebcc86a71f176113dda7e421a",
+    "docs/constrained-construction-regular-cyclic-source-bridge-proof-20260913.md": "4d4aa0562715fac4402df9f8094c92f043df104695f4c223559d78e28703b823",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "matrix_convention": "PBW assemble uses row=input, col=output. Archived H*A applies T then left F. Graded right Q applies r to the test input before T and F.",
+  "paired_antisymmetry_direct_checks": 1512,
+  "passed": false,
+  "projector_nonzero_row_uses": 2,
+  "raw_target_arithmetic_passed": true,
+  "right_radical_input": [
+    [
+      54816,
+      -2
+    ]
+  ],
+  "schema": "p06-grade24-h3-type768-right-q-obstruction-v1",
+  "scope": "Raw common-parameter F\u00b7T\u00b7right-Q target calculation only. The prior selector no-go claim is withdrawn pending full triple-factor correction classification.",
+  "source_coefficient_mutation": {
+    "F_T_r_delta": [
+      [
+        26898,
+        2640
+      ],
+      [
+        38433,
+        -2640
+      ]
+    ],
+    "new_coefficient": 3073,
+    "old_coefficient": 3072,
+    "record_index": 599
+  },
+  "source_h3_scaled16_terms": 1512,
+  "spectator_completeness_gap": "The correction argument classified type768 only in the first two Morita factors. The third 256-dimensional dual spectator carries Spin9 and can couple other reduced types to total type768; its complete C_sigma correction image was not tested.",
+  "status": "UNDER_REVIEW",
+  "supersedes_rejected_orientation_receipt_sha256": "fd5ccb04e5ff8d2f69503be67c035b734224e16ed52d8b70381476a63ef3d8bc",
+  "test_input_state": 54817,
+  "type768_reason": "The restricted input B=v2 wedge v3 wedge v4 is highest 84, formal r0 is highest 16, and weight (3,3,3,1) occurs only in the 768 top summand of 84 tensor 16.",
+  "unit_rotated_highest_charge_root_checks": 4,
+  "valid_selector_inference": false
+}

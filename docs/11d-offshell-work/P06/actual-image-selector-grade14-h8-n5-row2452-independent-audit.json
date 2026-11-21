@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 9560,
+      "sector": "44x44",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 18681,
+      "sector": "44x84",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 18681,
+      "sector": "84x44",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 35808,
+      "sector": "84x84",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 103949,
+      "sector": "128x128",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h8-n5-indexed-row6-early.json": "7f1c174dd799b6147b341d6102ace2b9f151a06d3ea4a2b3f99755bedca76080",
+    "docs/11d-offshell-work/P06/actual-image-selector-n7-wick-independent-audit.json": "f5db6ce7d5a7f814dc647ffc1be9c53277cf72badf046884fb2056d2b07bcca2",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-selector-grade14-h8-n5-row2452-independent-audit-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay of row2452 grade14 h8 ambient N5, using Chevalley Wick recurrence. Zero on the full raw tensor target-weight basis covers all type768 N5 corrections on this row. Other correction sectors are separate."
+}

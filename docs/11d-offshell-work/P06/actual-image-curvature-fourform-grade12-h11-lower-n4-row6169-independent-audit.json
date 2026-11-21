@@ -1,0 +1,64 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 13286,
+      "sector": "44x128",
+      "unit_input_output": [
+        6169,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 25932,
+      "sector": "84x128",
+      "unit_input_output": [
+        6169,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 13286,
+      "sector": "128x44",
+      "unit_input_output": [
+        6169,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 25932,
+      "sector": "128x84",
+      "unit_input_output": [
+        6169,
+        5739
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h11-lower-n4-indexed-row5.json": "6a57bad571ed47417de0bb6f32802af0a6c0248ca5874a2d8e72ca1fd782b6ea",
+    "docs/11d-offshell-work/P06/actual-image-selector-n4-radial-wedge-independent-audit.json": "8da19f09dcab6e0712c0f1772204d4ca0870c13b2c992da75c70570a07a20b19",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade12-h11-lower-n4-row5-independent-audit-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay of the row5 selected grade12 h11 row6169, using Chevalley Wick recurrence independently checked against direct 24-permutation action. Zero on the full raw tensor weight basis covers every highest type768 N4 correction for this row. Other h10 correction sectors and the full selector remain separate.",
+  "unrestricted_positive_control": {
+    "exact_row_imaginary": -330,
+    "left_physical": 128,
+    "quadruple": [
+      0,
+      1,
+      14,
+      15
+    ],
+    "right_physical": 13
+  }
+}

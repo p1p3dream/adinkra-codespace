@@ -1,0 +1,165 @@
+{
+  "cyclic_bridge": "formal mask=bit_reverse(complement(theta mask)); leading sign=(-1)^(sum formal indices+k(k+1)/2) product_i C_(i,31-i). After the CUDA bit-reversal/metric adapter, all 44 net phase products equal +1.",
+  "cyclic_bridge_phase_products": [
+    1
+  ],
+  "lefschetz_support_by_power": [
+    84,
+    462,
+    1540,
+    3465,
+    5544,
+    6468,
+    5544,
+    3465,
+    1540,
+    462,
+    84,
+    7
+  ],
+  "longest_weyl_transfer": "Each theta spinor index i maps to 31-i with charge sign C_(i,31-i); the 28-label wedge reversal is even. The transported vector is D5 lowest and matches the correctly raised Z4(A) contragredient source weight.",
+  "nonzero_field_projection": "In V tensor Lambda5(V), H(v,B)=v tensor B -(1/6)i(v wedge B) -(1/7)e wedge i_v B. With v=p=z, B=z wedge A and transverse A, its z tensor (z wedge A) coefficient is nonzero, so the unique 10002 Hom channel acts nontrivially on transverse210.",
+  "normalization": "The 10002 Hom coefficient is free; the primitive D5 highest descendant fixes an arbitrary exact source scale. Physical relative scale must be solved from source-constraint rows, not inferred from this seed.",
+  "passed": true,
+  "payload_sha256": "8dd769f6c479971590b857c1407a67da4654f3ed097affa30b88a8c639a21c8b",
+  "physical_source_weight": [
+    -2,
+    -2,
+    -2,
+    -2,
+    0
+  ],
+  "schema": "p06-curvature-fourform-grade24-10002-source-v1",
+  "scope": "Exact one-copy 10002 seed and transverse210 source. No M/N membership or Fhat claim.",
+  "source_irrep": "10002 dimension4290 at theta28, formal degree4, q2",
+  "theta28_seed_sha256": "834975be6dc538eac35c1dea15d899d181dd0ce0bec1b51ee5a477fb867a9daa",
+  "theta4_basis_columns": 7,
+  "theta4_highest_weight_doubled": [
+    4,
+    2,
+    2,
+    2,
+    2
+  ],
+  "theta4_kernel": [
+    -3,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "theta4_raising_rank": 6,
+  "transverse210_D5_highest_nullity": 1,
+  "transverse210_D5_raising_checks": 5,
+  "transverse210_D5_raising_rank": 8,
+  "transverse210_canary": [
+    536870907,
+    -3
+  ],
+  "transverse210_lowering_paths": [
+    [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        4
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        1,
+        2,
+        4,
+        3,
+        4
+      ],
+      4
+    ],
+    [
+      [
+        0,
+        1,
+        2,
+        4,
+        4,
+        3
+      ],
+      -4
+    ],
+    [
+      [
+        0,
+        1,
+        4,
+        3,
+        2,
+        4
+      ],
+      -3
+    ],
+    [
+      [
+        0,
+        1,
+        4,
+        4,
+        3,
+        2
+      ],
+      3
+    ],
+    [
+      [
+        0,
+        4,
+        3,
+        2,
+        1,
+        4
+      ],
+      2
+    ],
+    [
+      [
+        0,
+        4,
+        4,
+        3,
+        2,
+        1
+      ],
+      -2
+    ],
+    [
+      [
+        4,
+        3,
+        2,
+        1,
+        0,
+        4
+      ],
+      -1
+    ],
+    [
+      [
+        4,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      1
+    ]
+  ],
+  "transverse210_max_abs": 14,
+  "transverse210_path_rank": 9,
+  "transverse210_source_support": 44
+}

@@ -1,0 +1,138 @@
+{
+  "a3_canaries": [
+    {
+      "formal_radical_degree": 8,
+      "label": "A3_q0",
+      "theta_occupancy": [
+        8,
+        8
+      ]
+    },
+    {
+      "formal_radical_degree": 8,
+      "label": "A3_q1_constant",
+      "theta_occupancy": [
+        10,
+        8
+      ]
+    },
+    {
+      "formal_radical_degree": 6,
+      "label": "A3_q1_opposite_momentum",
+      "theta_occupancy": [
+        8,
+        10
+      ]
+    }
+  ],
+  "bridge_rule": "theta mask = complement(bit_reverse(formal mask)), with a nonzero signed phase. Formal radical E=im Gamma(v1) is labels0..15. Therefore formal N=16 minus theta second-half occupancy, not first-half occupancy.",
+  "gamma_v1_nonzero_block": "rows0..15, columns16..31, identity16",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-a3-grade16-null-selector-parity.json": "84e781c39e674d7429c4f87365e1592bb5eb8f6145c06b386276cdb2cabc97c8",
+    "docs/constrained-construction-polynomial-metric-retention-finite-no-go-proof-20260913.md": "d6487ed4f12fb3615fb7878e7367db9a723346aae730ffcf8d4be9f28199ba9a",
+    "docs/constrained-construction-regular-cyclic-source-bridge-independent-audit-20260913.md": "b2462e70434981b2edaa243f570d98613723199787ad4f8bcdbb709e70ad829e",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "src/eleven_dimensional_prepotential.rs": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+  },
+  "invalid_receipt": {
+    "path": "docs/11d-offshell-work/P06/actual-image-metric-grade16-corrected-low-n-inventory.json",
+    "sha256": "bb3eccb8991822030c9b1b541d724f7d25fd0cca82912b5348ed46b3c6fb1f40",
+    "status": "superseded and false: it used theta first-half complement as formal radical N and reported 8,6,4,2,0"
+  },
+  "low_n_scalar_boundary": "The only N<=3 Lorentz type is scalar at d2 theta30 and theta32, both proportional to p^a p^b h_ab and zero on transverse null h. This reproduces the prior low-N inventory; no new q3 theta22 unit channel exists at grade16 because its actual formal N is8.",
+  "metric_grade16": [
+    {
+      "formal_radical_degree": 8,
+      "momentum_degree": 0,
+      "theta_level": 16,
+      "theta_occupancy": [
+        8,
+        8
+      ]
+    },
+    {
+      "formal_radical_degree": 8,
+      "momentum_degree": 1,
+      "theta_level": 18,
+      "theta_occupancy": [
+        10,
+        8
+      ]
+    },
+    {
+      "formal_radical_degree": 8,
+      "momentum_degree": 2,
+      "theta_level": 20,
+      "theta_occupancy": [
+        12,
+        8
+      ]
+    },
+    {
+      "formal_radical_degree": 8,
+      "momentum_degree": 3,
+      "theta_level": 22,
+      "theta_occupancy": [
+        14,
+        8
+      ]
+    },
+    {
+      "formal_radical_degree": 8,
+      "momentum_degree": 4,
+      "theta_level": 24,
+      "theta_occupancy": [
+        16,
+        8
+      ]
+    },
+    {
+      "momentum_degree": 5,
+      "theta_level": 26,
+      "transverse_null_evaluation": "zero by boost bound"
+    },
+    {
+      "momentum_degree": 6,
+      "theta_level": 28,
+      "transverse_null_evaluation": "zero by boost bound"
+    },
+    {
+      "momentum_degree": 7,
+      "theta_level": 30,
+      "transverse_null_evaluation": "zero by boost bound"
+    },
+    {
+      "momentum_degree": 8,
+      "theta_level": 32,
+      "transverse_null_evaluation": "zero by boost bound"
+    }
+  ],
+  "metric_low_n_channels": [
+    {
+      "channels": {},
+      "momentum_degree": 0
+    },
+    {
+      "channels": {},
+      "momentum_degree": 1
+    },
+    {
+      "channels": {
+        "30": {
+          "00000": 1
+        },
+        "32": {
+          "00000": 1
+        }
+      },
+      "momentum_degree": 2
+    },
+    {
+      "channels": {},
+      "momentum_degree": 3
+    }
+  ],
+  "passed": true,
+  "schema": "p06-metric-grade16-cyclic-bridge-audit-v1",
+  "scope": "Exact 32-label variance and character audit of the disputed N formula. It restores the prior metric valuation premise, but is not a fresh independent replay of every scalar-image-row or source-constraint computation and does not assert a universal no-go outside the declared metric parent."
+}

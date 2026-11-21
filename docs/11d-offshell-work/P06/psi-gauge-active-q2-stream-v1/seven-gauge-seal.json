@@ -1,0 +1,112 @@
+{
+  "checks": {
+    "C_minus": {
+      "integer_kernel_basis": [
+        [
+          -35880,
+          -562744,
+          -73722880,
+          -71976960,
+          13685760,
+          11187,
+          0
+        ],
+        [
+          -4263792,
+          -41095600,
+          -3684567040,
+          -6105876480,
+          -821145600,
+          0,
+          55935
+        ]
+      ],
+      "nullity": 2,
+      "rank": 5
+    },
+    "C_plus": {
+      "integer_kernel_basis": [
+        [
+          -312,
+          -24232,
+          -4449280,
+          -5068800,
+          4561920,
+          1089,
+          0
+        ],
+        [
+          -605904,
+          -5833360,
+          -522311680,
+          -710645760,
+          -273715200,
+          0,
+          5445
+        ]
+      ],
+      "nullity": 2,
+      "rank": 5
+    }
+  },
+  "chiralities": [
+    "16_plus",
+    "16_minus"
+  ],
+  "input_sha256": {
+    "cuda/p06_psi_gauge_active_stream_v1.cu": "f2eec73f80fdc63cd2fba3a9fa7307b551b6ccecde0c54b0b0b48a5f32f4cd2c",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "ca13d749c9617b4d0bab9c8af4bb5964879fec56d5d7082d719677562fb5f966",
+    "docs/11d-offshell-work/P06/actual-image-psi-gauge-opposite-transport.json": "48d00d205cf175512e4d2656475d95fbc636b5d4ffb0639501a5bb5443db8b83",
+    "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-30001-gauge-sources.json": "2181b21050f5f45850bc39cceb2f00935805e72f9488790eacd797a3f341b7c4",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1-memcheck.bin": "9f544920375aa3ce8ce14aa045b2f1652d203b89898bfafe177165c820a00922",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1-memcheck.json": "a94e808cda1048f375cd1c635d61df0870a17d8968f983a64dbcd9eb2968571e",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1-replay.bin": "9f544920375aa3ce8ce14aa045b2f1652d203b89898bfafe177165c820a00922",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1-replay.json": "a94e808cda1048f375cd1c635d61df0870a17d8968f983a64dbcd9eb2968571e",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1-synccheck.bin": "9f544920375aa3ce8ce14aa045b2f1652d203b89898bfafe177165c820a00922",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1-synccheck.json": "a94e808cda1048f375cd1c635d61df0870a17d8968f983a64dbcd9eb2968571e",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1.bin": "9f544920375aa3ce8ce14aa045b2f1652d203b89898bfafe177165c820a00922",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-1.json": "a94e808cda1048f375cd1c635d61df0870a17d8968f983a64dbcd9eb2968571e",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2-memcheck.bin": "a5a726c52eddc17a62c83c8f2baaa534cd60fbe8595bad3873698e85e9e98ba5",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2-memcheck.json": "93de7635b4d089c0c74e1ecf95d1331be394363e8b5aa136e242c044e83a8fdf",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2-replay.bin": "a5a726c52eddc17a62c83c8f2baaa534cd60fbe8595bad3873698e85e9e98ba5",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2-replay.json": "93de7635b4d089c0c74e1ecf95d1331be394363e8b5aa136e242c044e83a8fdf",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2-synccheck.bin": "a5a726c52eddc17a62c83c8f2baaa534cd60fbe8595bad3873698e85e9e98ba5",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2-synccheck.json": "93de7635b4d089c0c74e1ecf95d1331be394363e8b5aa136e242c044e83a8fdf",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2.bin": "a5a726c52eddc17a62c83c8f2baaa534cd60fbe8595bad3873698e85e9e98ba5",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-q2-30001-2.json": "93de7635b4d089c0c74e1ecf95d1331be394363e8b5aa136e242c044e83a8fdf",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/opposite-seven-column-rank.json": "3ac26888a7f587b5a784916a918554fc44f0bf7d68b334968ad5d589d271765d",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1-memcheck.bin": "b1d8c432b0b97b683a067aed210a274f0308a96f625e3fb1f6d2625751be3a94",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1-memcheck.json": "301956aebd33350b3d560e54220ab51f89c1f18669bc74e3b6fa4b63a5d65863",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1-replay.bin": "b1d8c432b0b97b683a067aed210a274f0308a96f625e3fb1f6d2625751be3a94",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1-replay.json": "301956aebd33350b3d560e54220ab51f89c1f18669bc74e3b6fa4b63a5d65863",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1-synccheck.bin": "b1d8c432b0b97b683a067aed210a274f0308a96f625e3fb1f6d2625751be3a94",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1-synccheck.json": "301956aebd33350b3d560e54220ab51f89c1f18669bc74e3b6fa4b63a5d65863",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1.bin": "b1d8c432b0b97b683a067aed210a274f0308a96f625e3fb1f6d2625751be3a94",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-1.json": "301956aebd33350b3d560e54220ab51f89c1f18669bc74e3b6fa4b63a5d65863",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2-memcheck.bin": "a1bf3d4162a06b9ef42a19d1d29f068a6b64434b5352f67fe032d6b21f430ed6",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2-memcheck.json": "d5784acac404f6826949b011970875edf229634162edf4e9ad36fbc12f9c5d7c",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2-replay.bin": "a1bf3d4162a06b9ef42a19d1d29f068a6b64434b5352f67fe032d6b21f430ed6",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2-replay.json": "d5784acac404f6826949b011970875edf229634162edf4e9ad36fbc12f9c5d7c",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2-synccheck.bin": "a1bf3d4162a06b9ef42a19d1d29f068a6b64434b5352f67fe032d6b21f430ed6",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2-synccheck.json": "d5784acac404f6826949b011970875edf229634162edf4e9ad36fbc12f9c5d7c",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2.bin": "a1bf3d4162a06b9ef42a19d1d29f068a6b64434b5352f67fe032d6b21f430ed6",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/q2-30001-2.json": "d5784acac404f6826949b011970875edf229634162edf4e9ad36fbc12f9c5d7c",
+    "docs/11d-offshell-work/P06/psi-gauge-active-q2-stream-v1/seven-column-rank.json": "55ff9c24c57591ba66a89d451c029c66c8f57454b3192fee2c7a346457ec8359",
+    "scripts/offshell11/p06_psi_gauge_active_opposite_export.py": "7f02185bebd2bc945e2018384726a7765b58d59fb5df7b0b086f5182026cf4e4",
+    "scripts/offshell11/p06_psi_gauge_active_split_q0.py": "c4574ff0b5a4c23269c7a82be4e120263ac7ce7606912d8acadfca869da55a17",
+    "scripts/offshell11/p06_psi_gauge_active_stream_rank.py": "26f22fc41a9cf18e0055b9733ee490161123b0fee5da00bff58583728065764e"
+  },
+  "passed": true,
+  "q2_30001_gpu_modes": 4,
+  "q2_30001_sanitizer_errors": 0,
+  "schema": "p06-psi-q2-seven-gauge-kernel-seal-v1",
+  "scope": "Exact p=z pure-gauge Fhat/M_sigma/N_old kernel in all seven gauge-active q<=2 source columns, for both gauge chiralities. Full transverse field membership and complete q<=2 source-map retention remain separate."
+}

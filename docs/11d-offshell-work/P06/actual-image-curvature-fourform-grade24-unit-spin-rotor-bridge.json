@@ -1,0 +1,233 @@
+{
+  "archived_q_bivector_checks": 1024,
+  "charge_form_checks": 1024,
+  "full_gamma_covariance_checks": 11264,
+  "input_h_sizes": {
+    "3": 378,
+    "5": 184,
+    "7": 378
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-selector-weight-preflight.bin": "7768c2538abc64333934823393ab76b2e325b88bc697f12fea61672dd68c01a4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-selector-weight-preflight.json": "459e171bd00a7493b4bff3e4acbc194a7c16f2ee2ceae6b29ec4de4b8beaaaea",
+    "results/primitive_degree16_scalar_v1/device.json.bin": "dffe6228c64d5991aaa91e9c84db17c0c90507ef4c9e93580aaffae0209671fb",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "metric_congruence_checks": 1024,
+  "mutation": "Changing H[0,0] by +1 breaks the physical metric congruence",
+  "output_payload_sha256": "08b25b7ab1ce630fff2f85aa2e05795890b214f813a078769270cb69ddbae857",
+  "passed": true,
+  "primitive_scalar_canaries": [
+    [
+      16776960,
+      40,
+      10240,
+      65536
+    ],
+    [
+      25165440,
+      -32,
+      -8192,
+      65536
+    ],
+    [
+      29359488,
+      -4,
+      -1024,
+      4096
+    ],
+    [
+      29359680,
+      36,
+      9216,
+      65536
+    ],
+    [
+      31456128,
+      4,
+      1024,
+      4096
+    ],
+    [
+      31456800,
+      -36,
+      -9216,
+      65536
+    ],
+    [
+      32503680,
+      -4,
+      -1024,
+      4096
+    ],
+    [
+      32505360,
+      36,
+      9216,
+      65536
+    ],
+    [
+      33025920,
+      -4,
+      -1024,
+      4096
+    ],
+    [
+      33029640,
+      -36,
+      -9216,
+      65536
+    ],
+    [
+      33283968,
+      4,
+      1024,
+      4096
+    ],
+    [
+      33291780,
+      36,
+      9216,
+      65536
+    ],
+    [
+      33406848,
+      -4,
+      -1024,
+      4096
+    ],
+    [
+      33422850,
+      -36,
+      -9216,
+      65536
+    ],
+    [
+      33456000,
+      -32,
+      -8192,
+      4096
+    ],
+    [
+      33472320,
+      36,
+      9216,
+      4096
+    ],
+    [
+      32504640,
+      0,
+      0,
+      4096
+    ],
+    [
+      32505120,
+      0,
+      0,
+      4096
+    ],
+    [
+      33288000,
+      0,
+      0,
+      4096
+    ],
+    [
+      33291528,
+      0,
+      0,
+      4096
+    ],
+    [
+      33419040,
+      0,
+      0,
+      4096
+    ],
+    [
+      33422088,
+      0,
+      0,
+      4096
+    ],
+    [
+      48232320,
+      0,
+      0,
+      4096
+    ],
+    [
+      48234000,
+      0,
+      0,
+      4096
+    ],
+    [
+      49799040,
+      0,
+      0,
+      4096
+    ],
+    [
+      49806852,
+      0,
+      0,
+      4096
+    ],
+    [
+      50257680,
+      0,
+      0,
+      4096
+    ],
+    [
+      50263812,
+      0,
+      0,
+      4096
+    ],
+    [
+      58621632,
+      0,
+      0,
+      4096
+    ],
+    [
+      58646112,
+      0,
+      0,
+      1024
+    ],
+    [
+      58652232,
+      0,
+      0,
+      1024
+    ],
+    [
+      62766528,
+      0,
+      0,
+      4096
+    ]
+  ],
+  "primitive_scalar_invariance_reason": "H/sqrt(2) is a Spin(11) rotor by the full gamma and C identities; the archived theta16 primitive is the unique Lie-singlet with trivial connected Spin action. Sixteen nonzero and sixteen zero exterior-coordinate canaries confirm the positive orientation.",
+  "rotor": "S=(I+Gamma_z Gamma_(v1+w1))/sqrt(2), with integer numerator H",
+  "schema": "p06-grade24-unit-spin-rotor-bridge-v1",
+  "scope": "Exact formal split h-block exterior source to archived unit PBW labels at s=1. It does not apply F(1), solve an image preimage, prove C_sigma membership, or certify selector equations.",
+  "unit_h_max_abs_scaled16": {
+    "3": 3072,
+    "5": 19712,
+    "7": 3072
+  },
+  "unit_h_sha256_scaled16": {
+    "3": "ff0c07018a2a794514581ad26ae79a2f5c9563642f7e67e7c2c6335bc89f4e3f",
+    "5": "22ea245ccbd2c176173cb71f70639d7533d02c1a654679cb1f336e06be9b4679",
+    "7": "767c8c696dde216db266a5999d074c0850fe9f3d728421299557def6a630b649"
+  },
+  "unit_h_sizes": {
+    "3": 1512,
+    "5": 184,
+    "7": 1512
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "complementary_control": "For A'=w1 wedge B, 2 i_v1 A'=B and 2 P_G(A')=v1 wedge B, so A' is not the tested gauge relation.",
+  "exact_relation": "At p=v1, A=v1 wedge B lies in im epsilon and i_p A=0; for p(s)=v1+s w1, epsilon iota(epsilon B)=s epsilon B.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-complementary-old-input.json": "2adf5e68d5a62cea351728b459f8647968c6760436fdf6b88a414c4444c61128",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-full-hom-positive.json": "14e09030d0fc2867e1ce2139033cbe3c6ca6b4ecfcdad86cb7e7b72f69c2ca40",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-null84-scalar-gate.json": "8cc0a2fb03c2f43671ee11f0b3c928e67cae715850dc5139d9d41da2b091bb36",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-old-gauge-obstruction.json": "b94fe79026d1c1a4417e757253fb664b506ef14a11f3e8eb05b36901f8345177",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-restricted-curvature-gate.json": "916985f3b0c9544a23c74b0d4911291a5d2a3b4deaaf766d3a25b541a6f7fdb2",
+    "docs/adynkra-11d-fourform-polynomial-presentation-20260912.md": "fd4fdc25b50d4eb6dafe0ff2fab20ba396abb32106d197021a2aa0e88b6b82a8"
+  },
+  "nonzero_class": "The grade24 gauge input has only the q0 N3 source at s0. Its complete scalar beta coefficient at row86 is -1152, and the right-factor transform has three nonzero 84 entries. The scalar image line starts at ambient s3; N1 has no scalar projection and later N3/N5 jets start at s4/s5 in the N13 output. Thus the scalar component is nonzero in full I/sI and hence the constrained image class is nonzero in I_C/sI_C.",
+  "passed": true,
+  "restricted_curvature_fiber": "At nonzero null p the physical G4 fiber is irreducible Spin9 84. Equivariance and the nonzero image of v1 wedge B make T restricted to G4 injective on this 84 fiber. This is retention, not selector membership or a supersymmetry chain map.",
+  "restricted_curvature_map": "The physical curvature module G4=im P_G is a submodule of Omega4. Restricting the already polynomial constrained source map T to G4 is well-defined. In old parameter coordinates it is T composed with P_G, so ker P_G is killed identically. At p=v1, P_G(2 w1 wedge B)=v1 wedge B, whose T image has the nonzero intrinsic scalar component above.",
+  "schema": "p06-grade24-old-gauge-independent-audit-v1",
+  "scope": "Only this old relation and this bounded grade24 six-channel source family. No full selector membership, chain map, other grade, compensator, or off-shell construction is claimed.",
+  "typed_variance": "The pinned old four-form parameter and grade24 source both use the physical A in Lambda4 V. The gamma-source Z uses the metric-dual Gamma_upper adapter, which does not change the A parameter or epsilon input.",
+  "verdict": "T on the unrestricted parameter A does not factor through the old parameter quotient by ker P_G. This does not prohibit, and in fact supplies, the distinct restricted map T|G4 from the physical curvature submodule G4=im P_G."
+}

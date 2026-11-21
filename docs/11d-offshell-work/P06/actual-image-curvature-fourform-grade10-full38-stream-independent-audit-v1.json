@@ -1,0 +1,32 @@
+{
+  "branches": {
+    "minus": {
+      "C_exact_rank": 3,
+      "C_kernel_dimension": 35,
+      "C_rows_checked": 60612,
+      "joint_exact_rank": 6,
+      "joint_kernel_dimension": 32,
+      "joint_rows_checked": 62888,
+      "nonnull_longitudinal120_image_rank": 3
+    },
+    "plus": {
+      "C_exact_rank": 3,
+      "C_kernel_dimension": 35,
+      "C_rows_checked": 60612,
+      "joint_exact_rank": 6,
+      "joint_kernel_dimension": 32,
+      "joint_rows_checked": 62888,
+      "nonnull_longitudinal120_image_rank": 3
+    }
+  },
+  "columns": 38,
+  "four_mode_identity_checks": 114,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-gpu-run-manifest-v2.json": "770dc1b6e037fbe3ba830117614c907519449b8a2b2b5070b01f5c4ba32087c4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-source-manifest.json": "1c4f616d2a8adcfb00a8ddc73112375a59e91674ab303813498c60b3a83e07b2",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-stream-rank.json": "1381305c0fab8be504e7cc3c5f14144f2795f7f8c936660480a325163633e31a"
+  },
+  "passed": true,
+  "schema": "p06-grade10-full38-stream-independent-audit-v1",
+  "scope": "Independent complete38 sparse GPU binary parse, four-mode/mutation bindings, exact characteristic-zero C and joint ranks from full-row kernel annihilation plus witness lower bounds. Normalized nonnull p=z source-level longitudinal120 only; null selector, image-only descent, mixed grades, poles and off-shell existence open."
+}

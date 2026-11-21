@@ -1,0 +1,62 @@
+{
+  "complete_hom_dimensions": [
+    1,
+    1,
+    2,
+    0
+  ],
+  "determinant_minus": 11578858536960000,
+  "determinant_plus": -11578858536960000,
+  "four_mode_seal_sha256": "5fb2f500c68b81022385998a8a2f7a0284467c1840bb251a0bad2d580d9018be",
+  "inference": "The longitudinal120 restriction has rank three on q0, q1, and the common q2 longitudinal value. Its kernel is the q2-channel difference, whose transverse210 restriction is nonzero and fails N_old by the complete transverse join. Therefore the full four-channel grade26 source family has zero constrained-source kernel in either branch.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade26-full-hom-no-go.json": "5fb2f500c68b81022385998a8a2f7a0284467c1840bb251a0bad2d580d9018be",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade26-hom-independent.json": "68757fdd19b9bdc7ba1e24b1fb7af41d2ff70390c91df6160e9d711691bdddab",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade26-transverse-join.json": "d93040a53103cfcad65631bb4a3cb308f8acb498d89416d9aa95d53576ff3352",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-longitudinal-sources.json": "adb7fa0bcf2d7f24d5355fc6d314f916cee0d8691a4347077efa5ac5dda722c3",
+    "docs/11d-offshell-work/P06/curvature-fourform-longitudinal-stream-v1/q0-theta26.bin": "73f53654720b467366ee3c8d5cfab6e4ff64521c87a6293889ec5d1620a8df09",
+    "docs/11d-offshell-work/P06/curvature-fourform-longitudinal-stream-v1/q1-theta28.bin": "8835cb7b33e47e5028f70cff8e20976b3ae69518e0a26974c5903f716ca48998",
+    "docs/11d-offshell-work/P06/curvature-fourform-longitudinal-stream-v1/q2-theta30.bin": "b9ce435462afd886bc1aea612cfc8e1aa882dadb561673865373288e01776a8e",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "longitudinal_rows_minus": [
+    [
+      2882880,
+      -443520,
+      31680
+    ],
+    [
+      -16640,
+      66560,
+      -16640
+    ],
+    [
+      416000,
+      133120,
+      16640
+    ]
+  ],
+  "longitudinal_rows_plus": [
+    [
+      -2882880,
+      443520,
+      -31680
+    ],
+    [
+      -16640,
+      66560,
+      -16640
+    ],
+    [
+      416000,
+      133120,
+      16640
+    ]
+  ],
+  "nonzero_degree_shift_cells": {
+    "2": 1639960
+  },
+  "passed": true,
+  "schema": "p06-curvature-fourform-grade26-full-hom-independent-audit-v1",
+  "scope": "Only unrestricted homogeneous grade26 polynomial A330 source maps. This is not a theorem about other grades, constrained A domains, compensators, or an off-shell curvature map."
+}

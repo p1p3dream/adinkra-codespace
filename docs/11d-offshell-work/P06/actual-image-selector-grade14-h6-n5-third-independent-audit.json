@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 9560,
+      "sector": "44x44",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 18681,
+      "sector": "44x84",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 18681,
+      "sector": "84x44",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 35808,
+      "sector": "84x84",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 103949,
+      "sector": "128x128",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h6-n5-indexed-row3.json": "ec6d8d2f60da341cd1406e196b0d1c800f6cf0d033901883f6291a521d4dcc69",
+    "docs/11d-offshell-work/P06/actual-image-selector-n5-radial-wedge-independent-audit.json": "f50937ae2f7747b7ced4488e29677e058f27ed060d676e6003982b8952a954d8",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-selector-grade14-h6-n5-third-row-independent-audit-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay of the third selected grade14 h6 row, using W5 recurrence independently checked against direct 120-permutation action. Zero on the full raw tensor weight basis covers every highest type768 N5 correction for this row. Other h6 rows and lower correction sectors are separate."
+}

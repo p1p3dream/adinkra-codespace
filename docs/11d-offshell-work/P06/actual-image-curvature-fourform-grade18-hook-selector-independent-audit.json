@@ -1,0 +1,82 @@
+{
+  "common_parameter": "A\u2032=w1 wedge B, i_p A\u2032=B/2",
+  "hooks": {
+    "q3-20100": {
+      "after_T_support": 114,
+      "first_height": 2,
+      "right_Q_then_T_then_left_F": [
+        [
+          26898,
+          131788800
+        ],
+        [
+          31638,
+          -27456000
+        ],
+        [
+          38433,
+          -131788800
+        ],
+        [
+          46953,
+          27456000
+        ]
+      ],
+      "source_mutation": [
+        2148397056,
+        208,
+        209,
+        -2640
+      ],
+      "split_terms": 2660,
+      "unit_scale": "2^8 from forward rotor reassembly",
+      "unit_terms": 26768
+    },
+    "q4-20010": {
+      "after_T_support": 86,
+      "first_height": 0,
+      "right_Q_then_T_then_left_F": [
+        [
+          26898,
+          -2471040
+        ],
+        [
+          31638,
+          617760
+        ],
+        [
+          38433,
+          2471040
+        ],
+        [
+          46953,
+          -617760
+        ]
+      ],
+      "source_mutation": [
+        2148298752,
+        -234,
+        -233,
+        -2640
+      ],
+      "split_terms": 34,
+      "unit_scale": "2^6 from forward rotor reassembly",
+      "unit_terms": 2176
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-hook-common-parameter-jets.json": "18a927a0dbae2d573764b1cf0dae361ab1b0e1f4fb0ed360565014f610199e9f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-h1-type768-nold-independent-audit.json": "487fdfa81bdcf7d8b226f84e20df4d6b746b69e640dcd10c156155bb70e71726",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "q3_h2_correction": "The tested reduced-left type768 N1 source is N_old-nonzero. This is not a complete total-type768 correction inventory after restoring the right-active Morita spectator.",
+  "q4_h0_correction": "No negative-height regular preimage.",
+  "schema": "p06-grade18-hook-selector-independent-audit-v1",
+  "scope": "Exact nonzero h0/h2 raw right-Q targets on one common parameter. h0 has no negative-height correction; h2 selector exclusion is withdrawn because reduced-left type16 tensor right-active spectator84 supplies omitted total-type768 correction channels. No off-shell claim.",
+  "source_order": "right-Q on Fock input, then hook T, then archived left F",
+  "status": "UNDER_REVIEW",
+  "type768_reason": "B highest84 times formal radical r0 highest16 has top weight only in 768.",
+  "valid_selector_inference": false
+}

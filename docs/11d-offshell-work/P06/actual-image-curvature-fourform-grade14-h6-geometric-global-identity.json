@@ -1,0 +1,60 @@
+{
+  "Fhat_T_rightQ_nonzero_columns": 0,
+  "after_T_nonzero_columns": 36774,
+  "all_fock_columns_scanned": 65536,
+  "coefficients": [
+    -1,
+    36,
+    -1584,
+    192192
+  ],
+  "combined_unit_terms": 16384,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-six-source-target-rank.json": "b3262eaa089bab953597cfdc9230be9336aaff99529efe90df531a9bd5bec05f",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "inputs": [
+    {
+      "coefficient": -1,
+      "name": "q2-theta18-00010",
+      "numerator_sha256": "7fe4c287fa92f100f68337e8ae8f77c437532d42d998b188ae92ed97df2190a9",
+      "scale": 128
+    },
+    {
+      "coefficient": 36,
+      "name": "q4-theta22-00010",
+      "numerator_sha256": "6d8627fcf3802ec04e9f524d3a9943aa8b70166050e1c08c6bd997d034d1cc41",
+      "scale": 32
+    },
+    {
+      "coefficient": -1584,
+      "name": "q6-theta26-00010",
+      "numerator_sha256": "f1e9660478836070f3825c55d762e2c5dde0854250dba6361f6274254946f8bb",
+      "scale": 8
+    },
+    {
+      "coefficient": 192192,
+      "name": "q8-theta30-00010",
+      "numerator_sha256": "c4afd0323bb3c372f2f159dd8c66efd3499abf8ced468aad1954c4c1b0fb0162",
+      "scale": 2
+    }
+  ],
+  "max_after_T_support": 4,
+  "mutation_canary": {
+    "change": "q8 coefficient +1",
+    "input": 54817,
+    "observed_nonzero_value": -10560,
+    "output": 26898
+  },
+  "passed": true,
+  "right_Q_nonzero_columns": 49152,
+  "schema": "p06-grade14-h6-geometric-global-identity-v1",
+  "scope": "Exact all-65,536-column Fhat*T*right-Q identity for the four h6 geometric source blocks on common A'. It is a target identity only; it does not prove equality of source maps or selector compatibility of any surviving combination.",
+  "source_names": [
+    "q2-theta18-00010",
+    "q4-theta22-00010",
+    "q6-theta26-00010",
+    "q8-theta30-00010"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "B3Z3": 16,
+  "B4Z4": -16,
+  "field_input": "p=z, A=z wedge v1 wedge v2 wedge v3; i_p A=v1 wedge v2 wedge v3; p^2=1",
+  "input_sha256": {
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "outputs": {
+    "q0-theta26": {
+      "max_abs": 8,
+      "sha256": "2cbbb2d2c93297e632386543bd51b4ba49fc7cb75ee5c7b1fe4d00f06d8535a4",
+      "terms": 182
+    },
+    "q1-theta28": {
+      "max_abs": 8,
+      "sha256": "3256ebc3fbef1f05116147d20fd027288200724a7adcadbc19a9387c5893b08a",
+      "terms": 28
+    },
+    "q2-theta30": {
+      "max_abs": 8,
+      "sha256": "132e15c5bb38daf17fe1e5d695de54d1efbf9f4d4bf84bd7ad81503507fa56b5",
+      "terms": 2
+    }
+  },
+  "passed": true,
+  "q0_source": "(L^2/2) wedge Z4(A)",
+  "q1_source": "L wedge Z3(i_p A)",
+  "q2_source": "Z4(A), representing p^2 A at p=z; p wedge i_p A has the same value on this longitudinal input",
+  "schema": "p06-curvature-fourform-longitudinal-sources-v1",
+  "scope": "Exact three source-column exports for the longitudinal Spin10 120 highest. The q1 map scale is free until the four-column Hom solve; the q2 two maps coincide on this input. No constraint or image result yet."
+}

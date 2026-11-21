@@ -1,0 +1,47 @@
+{
+  "EQSUSYP1_sha256": "478137027af1a25e2582b7519317a6786700c3f84e45b12c4f3385320bd14b3e",
+  "checked_source_operator_coefficients": 3447290,
+  "complex_branches": [
+    {
+      "field_scale_squares": [
+        "1",
+        "-1/2",
+        "1/4"
+      ],
+      "formal_action_coefficients_metric_form_fermion": [
+        "-1/2",
+        "-1",
+        "-2"
+      ],
+      "ktilde_branch": 1
+    },
+    {
+      "field_scale_squares": [
+        "1",
+        "-1/2",
+        "1/4"
+      ],
+      "formal_action_coefficients_metric_form_fermion": [
+        "-1/2",
+        "-1",
+        "-2"
+      ],
+      "ktilde_branch": -1
+    }
+  ],
+  "conditional_common_half_factor": {
+    "fermion_prediction": "-1",
+    "form": "-1/2",
+    "metric": "-1/4",
+    "status": "chosen to match the two reported bosonic weights; not a measured fermion action weight or real normalization"
+  },
+  "historical_euler_report_sha256": "ad6bc18712dc0858738fa15a07623e5c60a02b15509ba77c697d1ac975b04404",
+  "schema": "offshell11-formal-free-action-pullback-v1",
+  "scope": "algebraic pullback of pinned free operators under the chosen complex field and Fourier phases; no real Majorana, BV, Euler homotopy, nonlinear action or off-shell claim",
+  "source_receipts": [
+    "source-scalar-adapter-v2.json",
+    "source-metric-hessian-v1.json",
+    "source-form-hessian-v1.json",
+    "source-gravitino-kinetic-v1.json"
+  ]
+}

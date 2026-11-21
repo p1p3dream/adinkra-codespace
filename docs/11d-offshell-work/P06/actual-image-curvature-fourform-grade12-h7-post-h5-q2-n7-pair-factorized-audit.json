@@ -1,0 +1,50 @@
+{
+  "actual_split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-post-h5-q2-n7-basis2-split-numerator.bin",
+  "actual_split_payload_sha256": "20397bcd94d69bdb61ca03d6f52412c9254e82d2111d375b80fb5691fae58bb5",
+  "combined_actual_n7_split_support": 340144,
+  "combined_actual_n7_split_zero": false,
+  "combined_formal_support": 411852,
+  "combined_n7_numerator": {
+    "dense_transform_slots": 1637080,
+    "input_terms": 411852,
+    "output_terms": 340144,
+    "pair_groups": 8620
+  },
+  "first_actual_split_cell": [
+    133627008,
+    -1571401728
+  ],
+  "geometric_bridge_all_cell_equal": true,
+  "geometric_bridge_support": 3432,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-source-inverse-options.bin": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-twelve-source-manifest.json": "6df64237758b6584aa563e54cca9b36ea68d092a460375dfdbd082135cd08cc8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q2-theta16-00010-common-formal-bridge.bin": "44203471ff3b08833176698d6c334f9d9f95554902a1c2386423f0c535da8b4a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q2-theta16-00010-extra-common-formal.bin": "4e574fe7795ea3465d5f836af7bcfc5eccccc63b57a1011549c2e15cafa001e1",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q2-theta16-10100-common-formal.bin": "bd2b8305eb033db8ac22ca2ea2057b619d5edebaf4133059fee7973b0b2a126c"
+  },
+  "passed": true,
+  "schema": "p06-grade12-h7-post-h5-q2-n7-pair-factorized-audit-v1",
+  "scope": "Exact pair-factorized q2 radical-N7 split source on one post-h5 basis vector. It does not test q4 N5, q6 N3, q8 N1, the full h7 target, or h6 corrections.",
+  "source_basis_vector": 2,
+  "source_reports": [
+    {
+      "coefficient": -573510017,
+      "formal_sha256": "44203471ff3b08833176698d6c334f9d9f95554902a1c2386423f0c535da8b4a",
+      "formal_support": 6864,
+      "name": "q2-theta16-00010"
+    },
+    {
+      "coefficient": -8695908,
+      "formal_sha256": "4e574fe7795ea3465d5f836af7bcfc5eccccc63b57a1011549c2e15cafa001e1",
+      "formal_support": 407152,
+      "name": "q2-theta16-00010-extra"
+    },
+    {
+      "coefficient": 1534572,
+      "formal_sha256": "bd2b8305eb033db8ac22ca2ea2057b619d5edebaf4133059fee7973b0b2a126c",
+      "formal_support": 409732,
+      "name": "q2-theta16-10100"
+    }
+  ]
+}

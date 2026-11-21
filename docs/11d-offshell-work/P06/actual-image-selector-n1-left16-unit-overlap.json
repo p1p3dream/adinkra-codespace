@@ -1,0 +1,64 @@
+{
+  "arbitrary_right_active_bra_overlap": 0,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n1-left16-unit-fhat-full256.json": "c4a0610ccfc75221e735730dac7376cf27d0340b76e0076189af55ce2c8e8af7",
+    "docs/11d-offshell-work/P06/actual-image-selector-split-to-unit-fock-adapter.json": "3463928b6921626d327b50dce3c3a2a82076f7d3df5e6de316cfde5dd4ee75b9"
+  },
+  "left16_highest_fhat_supporting_split_radial_duals": [
+    19
+  ],
+  "nonzero_control": {
+    "fhat_source_coefficient": 6082560,
+    "inverse_coefficient": "-1/4096",
+    "output": 26898,
+    "rank_one_coefficient_for_y237_1": -1485,
+    "split_active": 237,
+    "split_radial": 19,
+    "unit_input": 27031
+  },
+  "passed": false,
+  "rank_one_formula": "For split rank-one X=a y^T tensor r, Fhat U X U^-1 on unit input u has output-row coefficient sum_(A,R) (U^-1 u)_(A,R) y(A) Fhat U(a tensor r e_R). The only Fhat-supporting R is 19, absent from U^-1(54817); hence zero for every y.",
+  "schema": "p06-selector-n1-left16-unit-overlap-v1",
+  "scope": "Rejected U_cd tensor-convention diagnostic. Native physical Fhat joins require U_phys. No selector inference follows.",
+  "superseded_by": "actual-image-selector-split-to-unit-physical-adapter-audit.json",
+  "target_unit_input_output": [
+    54817,
+    26898
+  ],
+  "unit_input_inverse_radial_duals": [
+    0,
+    1,
+    4,
+    5,
+    16,
+    17,
+    20,
+    21,
+    32,
+    33,
+    36,
+    37,
+    48,
+    49,
+    52,
+    53,
+    128,
+    129,
+    132,
+    133,
+    144,
+    145,
+    148,
+    149,
+    160,
+    161,
+    164,
+    165,
+    176,
+    177,
+    180,
+    181
+  ],
+  "unit_input_inverse_split_support": 32,
+  "valid_physical_fock_inference": false
+}
