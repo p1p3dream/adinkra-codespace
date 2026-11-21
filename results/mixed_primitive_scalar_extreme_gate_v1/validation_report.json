@@ -1,0 +1,124 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.36780175496824086,
+      "report_sha256": "f7973a71bf5e3621fdf10b19bb0f7e538ddd00dedf18ee42de23278b30104100",
+      "log_sha256": "a368d60c6527c9bc581fcd590b7deb5664c6f749ab992985ea8c2173513b3d12",
+      "payload_sha256": "53b6506323b16867d93f942caf6cb25ea68c32521245df5a3631d0095e4753ab",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "matrix_checks": 3140062,
+        "odd_q_row_residuals": 0,
+        "odd_q_column_residuals": 0,
+        "anticommutator_residuals": 0,
+        "extreme_residuals": 0,
+        "extreme_entries": [
+          3960,
+          3960
+        ],
+        "extreme_square": 15681600,
+        "odd_root_polynomial_at_zero": 11025,
+        "odd_root_polynomial_at_eight": 2027025,
+        "forced_qzero_square_numerator": 78400,
+        "forced_qzero_square_denominator": 169,
+        "rational_integrality_obstruction": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.29112315899692476,
+      "report_sha256": "f7973a71bf5e3621fdf10b19bb0f7e538ddd00dedf18ee42de23278b30104100",
+      "log_sha256": "a368d60c6527c9bc581fcd590b7deb5664c6f749ab992985ea8c2173513b3d12",
+      "payload_sha256": "53b6506323b16867d93f942caf6cb25ea68c32521245df5a3631d0095e4753ab",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "matrix_checks": 3140062,
+        "odd_q_row_residuals": 0,
+        "odd_q_column_residuals": 0,
+        "anticommutator_residuals": 0,
+        "extreme_residuals": 0,
+        "extreme_entries": [
+          3960,
+          3960
+        ],
+        "extreme_square": 15681600,
+        "odd_root_polynomial_at_zero": 11025,
+        "odd_root_polynomial_at_eight": 2027025,
+        "forced_qzero_square_numerator": 78400,
+        "forced_qzero_square_denominator": 169,
+        "rational_integrality_obstruction": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.19671419594669715,
+      "report_sha256": "f7973a71bf5e3621fdf10b19bb0f7e538ddd00dedf18ee42de23278b30104100",
+      "log_sha256": "b877fbe1ff6107d46fd819dfd6a4d4230d7e36969566242e31e6d953131cdf8f",
+      "payload_sha256": "53b6506323b16867d93f942caf6cb25ea68c32521245df5a3631d0095e4753ab",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "matrix_checks": 3140062,
+        "odd_q_row_residuals": 0,
+        "odd_q_column_residuals": 0,
+        "anticommutator_residuals": 0,
+        "extreme_residuals": 0,
+        "extreme_entries": [
+          3960,
+          3960
+        ],
+        "extreme_square": 15681600,
+        "odd_root_polynomial_at_zero": 11025,
+        "odd_root_polynomial_at_eight": 2027025,
+        "forced_qzero_square_numerator": 78400,
+        "forced_qzero_square_denominator": 169,
+        "rational_integrality_obstruction": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.19469884101999924,
+      "report_sha256": "f7973a71bf5e3621fdf10b19bb0f7e538ddd00dedf18ee42de23278b30104100",
+      "log_sha256": "b877fbe1ff6107d46fd819dfd6a4d4230d7e36969566242e31e6d953131cdf8f",
+      "payload_sha256": "53b6506323b16867d93f942caf6cb25ea68c32521245df5a3631d0095e4753ab",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "matrix_checks": 3140062,
+        "odd_q_row_residuals": 0,
+        "odd_q_column_residuals": 0,
+        "anticommutator_residuals": 0,
+        "extreme_residuals": 0,
+        "extreme_entries": [
+          3960,
+          3960
+        ],
+        "extreme_square": 15681600,
+        "odd_root_polynomial_at_zero": 11025,
+        "odd_root_polynomial_at_eight": 2027025,
+        "forced_qzero_square_numerator": 78400,
+        "forced_qzero_square_denominator": 169,
+        "rational_integrality_obstruction": true,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/mixed_primitive_scalar_extreme_gate_v1.cu": "51c0a0b91e75657ddbf42e88df3e53ea155f5142d7313fd85bbafd63a9974e22",
+    "results/mixed_primitive_scalar_extreme_gate_v1/probe": "f39de6ec29e93a831dc104bcc5fe851297f9acf8239bc30a970825ca52b1e687",
+    "scripts/run_mixed_primitive_scalar_extreme_gate_v1.py": "423fd0eff2c735558356248b8535dad423d8185dd2ca10a2acb6c76ceda21551",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/published_leading_recursion_index_audit_v2/sealed_report.json": "0c422ad517083090fd9380ab57ed86346a3205ec6284f2ddf2b58877c918ba85",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "typed_source_gamma_dictionary_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

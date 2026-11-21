@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 4.655815908045042,
+      "report_sha256": "e08699065e301d47bc4b179183e3d0c0bdad948d3e43c13f1f5b509e6dabfddc",
+      "log_sha256": "e6fcdc2754cc40c15f5eff06a08c09f79d5b2331234226f4a0029e4332a42de0",
+      "payload_sha256": "24d598f34f982d08172ecf32df3fe1f2685ad8e126588739590e94bc58714f4a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "connection_dimension": 605,
+        "inverse_denominator": 18,
+        "torsion_denominator": 72,
+        "quartic_factor_denominator": 576,
+        "inverse_checks": 366025,
+        "inverse_residuals": 0,
+        "current_checks": 37374480,
+        "current_mismatches": 0,
+        "independent_dot_checks": 37559808,
+        "independent_dot_mismatches": 0,
+        "connection_equation_checks": 37374480,
+        "connection_equation_residuals": 0,
+        "max_H_W_J4_C72": [
+          1,
+          16,
+          2,
+          36
+        ],
+        "nonzero_current_torsion_controls": [
+          491040,
+          494560
+        ],
+        "full_quartic_susy_completion_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.671534631983377,
+      "report_sha256": "e08699065e301d47bc4b179183e3d0c0bdad948d3e43c13f1f5b509e6dabfddc",
+      "log_sha256": "e6fcdc2754cc40c15f5eff06a08c09f79d5b2331234226f4a0029e4332a42de0",
+      "payload_sha256": "24d598f34f982d08172ecf32df3fe1f2685ad8e126588739590e94bc58714f4a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "connection_dimension": 605,
+        "inverse_denominator": 18,
+        "torsion_denominator": 72,
+        "quartic_factor_denominator": 576,
+        "inverse_checks": 366025,
+        "inverse_residuals": 0,
+        "current_checks": 37374480,
+        "current_mismatches": 0,
+        "independent_dot_checks": 37559808,
+        "independent_dot_mismatches": 0,
+        "connection_equation_checks": 37374480,
+        "connection_equation_residuals": 0,
+        "max_H_W_J4_C72": [
+          1,
+          16,
+          2,
+          36
+        ],
+        "nonzero_current_torsion_controls": [
+          491040,
+          494560
+        ],
+        "full_quartic_susy_completion_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.5097306999959983,
+      "report_sha256": "e08699065e301d47bc4b179183e3d0c0bdad948d3e43c13f1f5b509e6dabfddc",
+      "log_sha256": "d0a21e3960debbd405dc88e472e870c99eaf330ac27c744f1d2852c790cd42f4",
+      "payload_sha256": "24d598f34f982d08172ecf32df3fe1f2685ad8e126588739590e94bc58714f4a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "connection_dimension": 605,
+        "inverse_denominator": 18,
+        "torsion_denominator": 72,
+        "quartic_factor_denominator": 576,
+        "inverse_checks": 366025,
+        "inverse_residuals": 0,
+        "current_checks": 37374480,
+        "current_mismatches": 0,
+        "independent_dot_checks": 37559808,
+        "independent_dot_mismatches": 0,
+        "connection_equation_checks": 37374480,
+        "connection_equation_residuals": 0,
+        "max_H_W_J4_C72": [
+          1,
+          16,
+          2,
+          36
+        ],
+        "nonzero_current_torsion_controls": [
+          491040,
+          494560
+        ],
+        "full_quartic_susy_completion_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.47867023199796677,
+      "report_sha256": "e08699065e301d47bc4b179183e3d0c0bdad948d3e43c13f1f5b509e6dabfddc",
+      "log_sha256": "d0a21e3960debbd405dc88e472e870c99eaf330ac27c744f1d2852c790cd42f4",
+      "payload_sha256": "24d598f34f982d08172ecf32df3fe1f2685ad8e126588739590e94bc58714f4a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "connection_dimension": 605,
+        "inverse_denominator": 18,
+        "torsion_denominator": 72,
+        "quartic_factor_denominator": 576,
+        "inverse_checks": 366025,
+        "inverse_residuals": 0,
+        "current_checks": 37374480,
+        "current_mismatches": 0,
+        "independent_dot_checks": 37559808,
+        "independent_dot_mismatches": 0,
+        "connection_equation_checks": 37374480,
+        "connection_equation_residuals": 0,
+        "max_H_W_J4_C72": [
+          1,
+          16,
+          2,
+          36
+        ],
+        "nonzero_current_torsion_controls": [
+          491040,
+          494560
+        ],
+        "full_quartic_susy_completion_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/palatini_torsion_elimination.cu": "749ded21f23426778f0b17e71612f637342b6491eb173e328bb732bf7addebe6",
+    "results/palatini_torsion_elimination_v1/probe": "ce763936d2a63f0897fad5c5a6a74e1a066e2dd3d0a8f4760350a300bd795809",
+    "scripts/run_palatini_torsion_elimination.py": "351aae12fd1f3a5127e41f4dd65a10eff5561fdcc36c27547e10e76b8caa9703",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/bosonic_background_local_noether_v1/report.json": "3714de79915ed5dffd59b376f616855afa7d48724e81a692db326a426b946f37",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1"
+  },
+  "algebraic_connection_elimination_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

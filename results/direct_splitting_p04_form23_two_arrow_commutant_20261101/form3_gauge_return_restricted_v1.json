@@ -1,0 +1,47 @@
+{
+  "aux_solution_sha256": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+  "aux_transverse_nonzero_cells": 320,
+  "boundary": "Other auxiliary gauge shifts, added fermionic gauge fields, altered return arrows and a full chain-map solve may cancel this restricted defect. This is not a full gauge-descent no-go.",
+  "consequence": "Old A3 return vanishes on this gauge mode, whereas the two auxiliary form3 return maps are linearly independent on two transverse old-gravitino cells. A gauge variation supported only on the old A3 plus these two auxiliary form3 copies cannot have any nonzero auxiliary form3 component and remain in the unchanged old-gravitino gauge image.",
+  "form3_chain_sha256": "3e28759121d4fc180b9937fa7e290f5df47c5c11c98231e87c75026f3343c2b2",
+  "gamma_source_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "legacy_source_sha256": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+  "old_gauge_mode": "Lambda_12=1 at p=e0, so old A3 raw input triple(0,1,2)=1",
+  "old_return_checked_cells": 11264,
+  "old_return_nonzero_cells": 0,
+  "one_cell_mutation": {
+    "aux_copy0_delta": 1,
+    "determinant_after_mutation": "45/2",
+    "row": 0
+  },
+  "passed": true,
+  "schema": "direct-splitting-p04-form3-gauge-return-restricted-v1",
+  "script_sha256": "fee376623c821797fafdd8a9cf1f5d1f4d07ee83eb2ab7b2daaf8f13e24543df",
+  "selected_rows": [
+    {
+      "aux_returns": [
+        "21/2",
+        "9/4"
+      ],
+      "cell": [
+        0,
+        1,
+        14
+      ],
+      "old_raw_six_FB": 0
+    },
+    {
+      "aux_returns": [
+        "3/2",
+        "9/4"
+      ],
+      "cell": [
+        0,
+        3,
+        16
+      ],
+      "old_raw_six_FB": 0
+    }
+  ],
+  "two_aux_return_determinant": "81/4"
+}

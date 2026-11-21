@@ -1,0 +1,136 @@
+{
+  "constant_source_dimension": 9,
+  "constant_source_labels": [
+    [
+      "form1",
+      0
+    ],
+    [
+      "form1",
+      1
+    ],
+    [
+      "form2",
+      0
+    ],
+    [
+      "form2",
+      1
+    ],
+    [
+      "form3",
+      0
+    ],
+    [
+      "form3",
+      1
+    ],
+    [
+      "hook1",
+      0
+    ],
+    [
+      "hook2",
+      0
+    ],
+    [
+      "hook3",
+      0
+    ]
+  ],
+  "covariance_sample_indices": {
+    "form1": [
+      0,
+      5
+    ],
+    "form2": [
+      0,
+      27
+    ],
+    "form3": [
+      0,
+      82
+    ],
+    "hook1": [
+      0,
+      33
+    ],
+    "hook2": [
+      0,
+      302
+    ],
+    "hook3": [
+      0,
+      907
+    ]
+  },
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "scripts/offshell11/direct_p04_w320_mixed_constant_source_basis_v1.py": "a8bd62b5ee579bff14184e4bb43c57736ea73656c02514e3b9248b989d5356ac",
+    "scripts/offshell11/p04_aux_hook_projector.py": "88ad40293148b4bca17400ecabd6dbb5f04ab4c41094aa1e394dde72c7daeaac",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "linear_outer_envelope_columns": 87,
+  "nonzero_projected_examples": [
+    {
+      "basis_index": 0,
+      "copy": 0,
+      "name": "form1",
+      "projected_nonzero_cells": 11
+    },
+    {
+      "basis_index": 0,
+      "copy": 1,
+      "name": "form1",
+      "projected_nonzero_cells": 11
+    },
+    {
+      "basis_index": 0,
+      "copy": 0,
+      "name": "form2",
+      "projected_nonzero_cells": 11
+    },
+    {
+      "basis_index": 0,
+      "copy": 1,
+      "name": "form2",
+      "projected_nonzero_cells": 11
+    },
+    {
+      "basis_index": 0,
+      "copy": 0,
+      "name": "form3",
+      "projected_nonzero_cells": 11
+    },
+    {
+      "basis_index": 0,
+      "copy": 1,
+      "name": "form3",
+      "projected_nonzero_cells": 11
+    },
+    {
+      "basis_index": 0,
+      "copy": 0,
+      "name": "hook1",
+      "projected_nonzero_cells": 11
+    },
+    {
+      "basis_index": 0,
+      "copy": 0,
+      "name": "hook2",
+      "projected_nonzero_cells": 10
+    },
+    {
+      "basis_index": 0,
+      "copy": 0,
+      "name": "hook3",
+      "projected_nonzero_cells": 9
+    }
+  ],
+  "passed": true,
+  "per_irrep_Hom_dimension": 1,
+  "schema": "direct-p04-w320-mixed-constant-source-basis-v1",
+  "scope": "Nine explicit constant auxiliary-to-W320 source maps, one per auxiliary copy/type, with sampled exact Lorentz covariance and nonzero P320 image. Together with two spatial return maps these supply the 18 new columns of the 87-column mixed-degree linear outer envelope. No joint gauge/reverse equation is solved.",
+  "source_covariance_checks": 1320,
+  "spatially_active_linear_return_dimension": 2
+}

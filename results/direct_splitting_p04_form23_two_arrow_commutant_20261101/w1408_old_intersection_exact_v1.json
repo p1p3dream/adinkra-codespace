@@ -1,0 +1,23 @@
+{
+  "W1408_constant_return_exact_rank": 1408,
+  "W1408_return_mod_old_BF_exact_dimension": 1120,
+  "combined_return_exact_rank": 1440,
+  "gamma_traceless_spatial_generators": 320,
+  "gamma_traceless_spatial_source_rank_exact": 288,
+  "identity": "For gamma-traceless spatial y, let W=P1408(Gamma wedge y). At p=e0 on every spatial A3 output, 9 R_const(W)=2 BF_old(y).",
+  "identity_cells_checked": 1228800,
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_constant_return_quotient_rank_v2.json": "148097bcc89b6207429522cb99420daea2f868f9059517184811bde9023e9da9",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_s32_old_copy_identity_v1.json": "67e39ef46cecb8fbf8b741906309f39ceeb0d0226b989e1f67772507eaadceb6",
+    "scripts/offshell11/direct_p04_w1408_old_intersection_exact_v1.py": "71e60b4e55533129a1f26d40ddf96f9276d4bab9100b655894779551e701e1d9"
+  },
+  "nonzero_witness_generators": 320,
+  "old_BF_W1408_intersection_exact_dimension": 288,
+  "old_BF_exact_rank": 320,
+  "one_cell_mutation_detected": true,
+  "output_support_sha256": "c80b44c19867f9cbde5a9dbf1e32d329ab6510db6b4950667d4b3c4364aa3b21",
+  "passed": true,
+  "rank_proof": "GF(7) and GF(11) give rank 1408 for W1408 and 1440 for the join. The W1408 domain has dimension 1408. The exact 288-dimensional old-BF subimage constructed here bounds the join by 320+1408-288=1440, so the modular lower bound is exact.",
+  "schema": "direct-p04-w1408-old-intersection-exact-v1",
+  "scope": "Complete spatial old-A3 return-image quotient at p=e0. This is a target-map theorem, not an auxiliary source-map, supersymmetry splitting, gauge-descent or off-shell construction."
+}

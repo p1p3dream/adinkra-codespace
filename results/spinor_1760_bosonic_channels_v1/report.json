@@ -1,0 +1,49 @@
+{
+  "schema": "spinor-1760-bosonic-channels-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.4150761580094695,
+  "sources": [
+    {
+      "path": "cuda/spinor_1760_bosonic_channels.cu",
+      "sha256": "62fb58dd65848edf091020a57d1b3490004f39296ed9fb77c728c5d8efc9f6c0"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/spinor_1760_bosonic_channels_v1/device_report.json",
+      "sha256": "820edd730d871dfc3ebf174255ae8e6749e57c3868221e4ae8afd620af7de017"
+    },
+    {
+      "path": "results/spinor_1760_bosonic_channels_v1/device_report.json.bin",
+      "sha256": "c0ae6184c7798882bf46be1fdd01e5a35e279118f029300c9d69d16ac8e31a48"
+    },
+    {
+      "path": "results/spinor_1760_bosonic_channels_v1/replay_report.json",
+      "sha256": "820edd730d871dfc3ebf174255ae8e6749e57c3868221e4ae8afd620af7de017"
+    },
+    {
+      "path": "results/spinor_1760_bosonic_channels_v1/replay_report.json.bin",
+      "sha256": "c0ae6184c7798882bf46be1fdd01e5a35e279118f029300c9d69d16ac8e31a48"
+    },
+    {
+      "path": "results/h_spinor_1760_projector_v1/report.json",
+      "sha256": "933ae246a4719b3aa4d4fd24a8180332d4dea43999ba82f73f22b7d77b13c204"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    }
+  ],
+  "binary_sha256": "8e0d1337c84da91918c84b0c8c59937934a139d020006d1312726ec5e31c4f5e",
+  "runner_path": "scripts/run_spinor_1760_channels.py",
+  "runner_sha256": "07b965a8e046a5df1a7c5dfa2a2da3bd5595c7d828d3b6c61e0d4689be7d4563",
+  "boundary": "Lorentz tensor maps and minuscule inventory. No auxiliary dynamics or SUSY closure inferred."
+}

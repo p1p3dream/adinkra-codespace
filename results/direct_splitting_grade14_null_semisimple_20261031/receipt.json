@@ -1,0 +1,98 @@
+{
+  "active_even_rows_columns": 128,
+  "active_fock_dimension": 256,
+  "boundary": "Only the null semisimple Cl16 projection of L14 is tested. Rank defect proves L14 is not surjective on U at the null fiber; it does not determine the intrinsic constrained F-image or its physical low types.",
+  "canonical_gamma_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+  "controls": {
+    "missing_D_transport_changes_exact_matrix": true,
+    "odd_block_mutation_rejected": true,
+    "sign_flip_changes_exact_matrix": true,
+    "term_removal_changes_exact_matrix": true
+  },
+  "even_block_determinants_mod_primes": {
+    "1000000007": {
+      "determinant": 351293359,
+      "rank": 128
+    },
+    "1000000009": {
+      "determinant": 481245270,
+      "rank": 128
+    },
+    "65521": {
+      "determinant": 8183,
+      "rank": 128
+    }
+  },
+  "fock_circuit_sha256": "e01bdb3cc7345f8abce12047b63fe8c4fbb60a104373dca195f60ee66110d96d",
+  "highest_matrix_nonzero_entries": 280,
+  "highest_matrix_sha256": "1f47b95ce07afee95a4b3ad5ddc6b55e2049a41867ec06682488bae9e9576e3f",
+  "horizontal_semisimple_rank": 128,
+  "normalized_highest_factor": 6,
+  "normalized_join_sha256": "ffb24d48cd7df8d0799a676bc65d116395b1095c71f8407337b867382b054e27",
+  "null_gamma_bilinear_checks": 1024,
+  "odd_rows_columns_exactly_zero": true,
+  "passed": true,
+  "polarizations": [
+    {
+      "semisimple_projection": "highest_198_terms",
+      "source_vector": 0,
+      "upper_d_labels": 8
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 1,
+      "upper_d_labels": 6
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 2,
+      "upper_d_labels": 7
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 3,
+      "upper_d_labels": 7
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 4,
+      "upper_d_labels": 7
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 5,
+      "upper_d_labels": 7
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 6,
+      "upper_d_labels": 7
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 7,
+      "upper_d_labels": 7
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 8,
+      "upper_d_labels": 7
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 9,
+      "upper_d_labels": 7
+    },
+    {
+      "semisimple_projection": "zero_by_weight",
+      "source_vector": 10,
+      "upper_d_labels": 7
+    }
+  ],
+  "ray": "highest Chevalley null p=+e1; active D labels 16..31",
+  "schema": "direct-splitting-grade14-null-semisimple-gate-v1",
+  "source_seed_max_abs": 7,
+  "source_seed_terms": 198,
+  "source_sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840",
+  "untransported_matrix_sha256": "07854d2fef297a06ba81685e660c332de36d5d18d546927d30daad6d7fda1541"
+}

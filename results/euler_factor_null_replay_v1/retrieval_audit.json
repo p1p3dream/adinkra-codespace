@@ -1,0 +1,65 @@
+{
+  "schema": "supersymmetry-certificate-retrieval-audit-v1",
+  "passed": true,
+  "report_sha256": "d312d10a643c267db8fe3aa9c3d90ea1cd29c06f129460e4196c74499f9e1159",
+  "binary_sha256": "8b34dfef785d49664263d824a67d6c9d6cd3b246279e94e41108789f5fd3ab70",
+  "verified_artifacts": [
+    {
+      "path": "cuda/euler_factor_null_replay.cu",
+      "sha256": "ab40324966a3ef5d7dc0bf5c5a7e23903b55d5625670d8ac337902aaa9729b99"
+    },
+    {
+      "path": "cuda/euler_factor_26.cu",
+      "sha256": "5723bafdc904863dc155158d0ee7a4ba8fa0ff7f574fbe303374c334ff9d431d"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "results/euler_factor_null_replay_v1/device_report.json",
+      "sha256": "83232915bbe6d97536da804ffd8d7c0830d16f2cbb4c7198e203873515283c3f"
+    },
+    {
+      "path": "results/euler_factor_null_replay_v1/replay_report.json",
+      "sha256": "83232915bbe6d97536da804ffd8d7c0830d16f2cbb4c7198e203873515283c3f"
+    },
+    {
+      "path": "results/euler_factor_null_replay_v1/memcheck_report.json",
+      "sha256": "83232915bbe6d97536da804ffd8d7c0830d16f2cbb4c7198e203873515283c3f"
+    },
+    {
+      "path": "results/euler_factor_null_replay_v1/memcheck.log",
+      "sha256": "0e951982f4d444b89037be320ce42d61175be396045278b0cb66f88a4821edb7"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/euler_factor_26_v1/report.json",
+      "sha256": "42eb2a69a1221a712719e3341abd0316655a0e2d040b04a45daee4427abb4964"
+    },
+    {
+      "path": "results/euler_factor_26_v1/device_report.json.bin",
+      "sha256": "96dc51f41fc2d3643830046c5288c4a4d3b31443e0cfcb414ffc2dc69311836b"
+    }
+  ],
+  "sanitizer": [
+    {
+      "tool": "memcheck",
+      "log_sha256": "0e951982f4d444b89037be320ce42d61175be396045278b0cb66f88a4821edb7",
+      "report_sha256": "83232915bbe6d97536da804ffd8d7c0830d16f2cbb4c7198e203873515283c3f",
+      "scope": "full replay"
+    }
+  ],
+  "boundary": "Integrity and exact-replay audit. Mathematical scope remains the scope of each receipt and its accompanying proof."
+}

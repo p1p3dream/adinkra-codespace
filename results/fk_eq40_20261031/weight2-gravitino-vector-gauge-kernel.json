@@ -1,0 +1,366 @@
+{
+  "boundary": "Four replacement operators have vector gauge descent at gravitino weight 2. No physical supersymmetry normalization or equations are certified, and the leading four-form obstruction remains. Full physical F, K and decisive physical 77-column solve remain open.",
+  "column_ids": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10,
+    27,
+    28,
+    30
+  ],
+  "column_order": "7 H_D2, 2 H_q, 1 (i/2) Psi_D; q=i*p/2",
+  "compiled_probe_sha256": "8b48f71ece4098d5007b86aa3b03d9bc42c57626cae74e22032a045a4f2c7733",
+  "complete_Hom_dimension": 10,
+  "complete_leading_vector_lift_in_free_matched_category": {
+    "H_D_vector_Hom_dimension": 1,
+    "Psi_D2_vector_Hom_dimension": 0,
+    "Psi_p_vector_Hom_dimension": 1,
+    "boundary": "Only the homogeneous weight-1 H and weight-2 independent-scale vector gauge lifts in the relative dual source category and fixed metric extraction. Not all possible physical K.",
+    "metric_descent_ratio": "a nonzero local vector lift reproducing the metric diffeomorphism must be proportional to P'dXi plus (p dot Xi)/11; changing the ratio gives a conformal term with nonzero Riemann",
+    "physical_weight3_closed_fourform_kernel_dimension_under_any_nonzero_metric_compatible_lift_here": 0
+  },
+  "contraction_templates": 31,
+  "coverage": "Polynomial (01) curl checked across every vector parameter, output spinor and formal momentum/PBW coefficient. Spatial rotations and time-space Lorentz boosts span the bivector index of the equivariant identity. The polynomial Koszul identity turns zero curl into gradient; its unique free degree-one spinor parameter from Xi is fixed using an independent Weyl-contraction evaluation. A pure gradient on the whole H,Psi input would require a weight-zero spinor extractor, which does not exist.",
+  "curl_kernel_dimension": 4,
+  "curl_response_rank": 6,
+  "curvature_kernel_classes_modulo_hook_descendants_lower_bound": 2,
+  "device": "RTX 4090 / sm_89",
+  "exact_formal_rows_per_column": 3728384,
+  "exact_gauge_gram": [
+    [
+      978176,
+      -4872960,
+      6624000,
+      27676416,
+      -5944320,
+      8395776,
+      11137536,
+      1152,
+      150912,
+      -128
+    ],
+    [
+      -4872960,
+      426638592,
+      400423680,
+      -201279744,
+      698452992,
+      353737728,
+      -170712576,
+      913536,
+      -1977984,
+      -19584
+    ],
+    [
+      6624000,
+      400423680,
+      2279165184,
+      1024471296,
+      1076990976,
+      2198799360,
+      1191218688,
+      4201344,
+      2945664,
+      65664
+    ],
+    [
+      27676416,
+      -201279744,
+      1024471296,
+      1700578560,
+      -321371136,
+      1368142848,
+      1793631744,
+      1008000,
+      10396800,
+      -9600
+    ],
+    [
+      -5944320,
+      698452992,
+      1076990976,
+      -321371136,
+      1604726784,
+      1250832384,
+      -336807936,
+      1912320,
+      -4953600,
+      -69120
+    ],
+    [
+      8395776,
+      353737728,
+      2198799360,
+      1368142848,
+      1250832384,
+      3309219840,
+      2012141568,
+      5248512,
+      6308352,
+      133632
+    ],
+    [
+      11137536,
+      -170712576,
+      1191218688,
+      1793631744,
+      -336807936,
+      2012141568,
+      2625328128,
+      1393920,
+      12291840,
+      -11520
+    ],
+    [
+      1152,
+      913536,
+      4201344,
+      1008000,
+      1912320,
+      5248512,
+      1393920,
+      78144,
+      14784,
+      7104
+    ],
+    [
+      150912,
+      -1977984,
+      2945664,
+      10396800,
+      -4953600,
+      6308352,
+      12291840,
+      14784,
+      78144,
+      1344
+    ],
+    [
+      -128,
+      -19584,
+      65664,
+      -9600,
+      -69120,
+      133632,
+      -11520,
+      7104,
+      1344,
+      704
+    ]
+  ],
+  "gauge_coefficient_peaks": [
+    40,
+    540,
+    936,
+    1720,
+    640,
+    1568,
+    2240,
+    11,
+    11,
+    1
+  ],
+  "hook_generated_gravitino_Hom_upper_bound": {
+    "2": [
+      0,
+      1
+    ],
+    "5": [
+      0,
+      1
+    ]
+  },
+  "identically_pure_output_gradient_subspace_on_all_source_jets_dimension": 0,
+  "input_sha256": {
+    "cuda/fk_weight2_gravitino_v1.cu": "739335894882478ff4077cefb3e397e6b1ad33d6e93c54a1a387f6420d94fd59",
+    "results/fk_eq40_20261031/eq40-vector-gradient-leading-obstruction.json": "faadafd1eccf0c8dfa204fed9d7073db096bdb7a126d90558220ce485baf6b70",
+    "results/fk_eq40_20261031/vector-hook-fourform-gate.json": "ecfa785e657749a6e04ddf3d779a4b0a6311333f9cb4f21c6ec226be7dc18d07",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/gauge-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/gauge-memcheck.txt": "04e2a20c9d0e49b0d9665d7e9e04d9bdbeefd044cbb02bd3d6c7f6387dd5ba57",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/gauge-mutant.txt": "25caa13c8878900efc358569bddd666ceaa4c24780e70036fb35865abee583d5",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/gauge-racecheck.log": "91dbb142f8feb8786cd6fde6ac035e816b67db14e4b7b400a01386ec106b75c4",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/gauge-racecheck.txt": "04e2a20c9d0e49b0d9665d7e9e04d9bdbeefd044cbb02bd3d6c7f6387dd5ba57",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/gauge-replay.txt": "04e2a20c9d0e49b0d9665d7e9e04d9bdbeefd044cbb02bd3d6c7f6387dd5ba57",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/gauge-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/gauge-synccheck.txt": "04e2a20c9d0e49b0d9665d7e9e04d9bdbeefd044cbb02bd3d6c7f6387dd5ba57",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/gauge.txt": "04e2a20c9d0e49b0d9665d7e9e04d9bdbeefd044cbb02bd3d6c7f6387dd5ba57",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/sketch-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/sketch-memcheck.txt": "e1cb75eeb5699444edae6d7fdd611dbbe063c9411acb6bff358532ad9c6dd340",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/sketch-replay.txt": "e1cb75eeb5699444edae6d7fdd611dbbe063c9411acb6bff358532ad9c6dd340",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/sketch.txt": "e1cb75eeb5699444edae6d7fdd611dbbe063c9411acb6bff358532ad9c6dd340",
+    "results/fk_eq40_20261031/weight2-gravitino-gpu/template-index.json": "214ade765ed912ee9b77058b61d1ce610f8f7428c5d034204ffa3098789b6a05",
+    "results/fk_eq40_20261031/weight5-hookdesc-and-eq25-gravlead.json": "30c733ab04d00ddbd4b104767b89028ad4f325b126e7c14ba2ec36bb2a7339f8",
+    "scripts/fk/seal_weight2_gravitino_gate.py": "8cbbeeee0ffe95edfce6f53c942b98e5b4a6b866014b5ae2df7380e8bb0dbb04",
+    "scripts/fk/weight2_gravitino_gradient_canary.py": "7b7b8e4802067274f00ee2a85a3d1d6c6ad7db45ce60300742d3f4cd364d5c9d",
+    "scripts/fk/weight2_gravitino_templates.py": "88dc18366ced0b4942029a3e7a1120ba0f6edf5807c23ae9e96e112e88ee29a4"
+  },
+  "old_component_spinor_gauge_induction": {
+    "definition": "psi(11 K Xi)_a = q_a times the coefficient times sum_b (Gamma_b C) D Xi^b",
+    "gradient_coefficients_on_displayed_kernel_basis": [
+      0,
+      64753920,
+      5886720,
+      6475392
+    ],
+    "gradient_response_rank": 1,
+    "independent_Weyl_contraction_canaries": [
+      {
+        "D": 0,
+        "canonical_gradient_coefficients": [
+          0,
+          64753920,
+          5886720,
+          6475392
+        ],
+        "frame": 1,
+        "input_row": [
+          -20,
+          -180,
+          180,
+          -1500,
+          -720,
+          720,
+          -1800,
+          -10,
+          -10,
+          -1
+        ],
+        "momentum": 1,
+        "upper_spinor": 0,
+        "vector_parameter": 1
+      },
+      {
+        "D": 0,
+        "canonical_gradient_coefficients": [
+          0,
+          64753920,
+          5886720,
+          6475392
+        ],
+        "frame": 0,
+        "input_row": [
+          -20,
+          -180,
+          180,
+          -1500,
+          -720,
+          720,
+          -1800,
+          -10,
+          -10,
+          -1
+        ],
+        "momentum": 0,
+        "upper_spinor": 0,
+        "vector_parameter": 0
+      },
+      {
+        "D": 0,
+        "canonical_gradient_coefficients": [
+          0,
+          64753920,
+          5886720,
+          6475392
+        ],
+        "frame": 1,
+        "input_row": [
+          -2,
+          -306,
+          1026,
+          -150,
+          -1080,
+          2088,
+          -180,
+          1,
+          1,
+          0
+        ],
+        "momentum": 1,
+        "upper_spinor": 0,
+        "vector_parameter": 0
+      },
+      {
+        "D": 0,
+        "canonical_gradient_coefficients": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "frame": 1,
+        "input_row": [
+          2,
+          18,
+          -18,
+          150,
+          72,
+          -72,
+          180,
+          -10,
+          -1,
+          -1
+        ],
+        "momentum": 0,
+        "upper_spinor": 0,
+        "vector_parameter": 0
+      }
+    ],
+    "strict_kernel_dimension": 3
+  },
+  "passed": true,
+  "primitive_curl_kernel_basis": [
+    [
+      5148,
+      -21,
+      60,
+      -249,
+      -4,
+      -35,
+      146,
+      0,
+      0,
+      0
+    ],
+    [
+      -537480,
+      -23261,
+      -7781,
+      27360,
+      29271,
+      -14289,
+      0,
+      588672,
+      0,
+      0
+    ],
+    [
+      -37566,
+      -3472,
+      65,
+      369,
+      3597,
+      -1650,
+      0,
+      0,
+      294336,
+      0
+    ],
+    [
+      -53748,
+      -2275,
+      -727,
+      2736,
+      2949,
+      -1407,
+      0,
+      0,
+      0,
+      588672
+    ]
+  ],
+  "schema": "fk-weight2-gravitino-vector-gauge-kernel-v1"
+}

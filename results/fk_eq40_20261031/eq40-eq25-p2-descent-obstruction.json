@@ -1,0 +1,84 @@
+{
+  "P40_and_QP40": "zero for every scalar c",
+  "all_nonzero_curl_cells": [
+    {
+      "quad": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "value": {
+        "imaginary": "-1/32",
+        "real": "0"
+      }
+    },
+    {
+      "quad": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "value": {
+        "imaginary": "-1/32",
+        "real": "0"
+      }
+    },
+    {
+      "quad": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "value": {
+        "imaginary": "-1/32",
+        "real": "0"
+      }
+    },
+    {
+      "quad": [
+        0,
+        1,
+        8,
+        9
+      ],
+      "value": {
+        "imaginary": "-1/32",
+        "real": "0"
+      }
+    }
+  ],
+  "basis_sha256": "7177015d342a70cdf56915817929d32db8eeff1ce0853e73a5d0e5974060e8e8",
+  "boundary": "Fails only A3=c*P40 with unquotiented raw Eq25 frame on the independent p2 derivative-Lorentz orbit. A gauge-fixed, gauge-compensated, or different physical extraction is not excluded.",
+  "clifford_payload_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "curl_nonzero_cells": 4,
+  "epsilon_spinor": 16,
+  "first_nonzero_curl_quad": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "first_nonzero_curl_value": {
+    "imaginary": "-1/32",
+    "real": "0"
+  },
+  "frame_nonzero_cells": 11,
+  "hypotheses": [
+    "A3=c*P40(H_hat)",
+    "psi=raw Eq25 frame",
+    "independent p2 derivative-Lorentz coordinate allowed"
+  ],
+  "independent_eq25_source_formula_matches_basis": true,
+  "input_H_hat": "zero",
+  "momentum_axis": 0,
+  "negated_p2_control_flips_all_cells": true,
+  "p2_coordinate": 0,
+  "p2_input_coefficient": "1",
+  "physical_bridge_excluded": false,
+  "schema": "fk-eq40-eq25-p2-unconditional-descent-obstruction-v1",
+  "unconditional_joint_ansatz_passes": false,
+  "zero_p2_control_residual_cells": 0
+}

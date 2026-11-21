@@ -1,0 +1,61 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_high_20261031/receipt.json": "1afee41a5e10f22499693c7deaa7ee163102dee1dd5aec056f2f5c671bc062d2",
+    "results/direct_splitting_fourform330_scalar_20261031/receipt.json": "b6fba71495d3a1347d671a3142f10b66b645fb7f1ae4ab32076d5a7961370239"
+  },
+  "complete_target_irreps": {
+    "Cartan_hook": "3003",
+    "p_contraction": "165",
+    "p_wedge": "462"
+  },
+  "hook_nonnnull_spin10_canaries": {
+    "longitudinal120": "7/8",
+    "transverse210": "4/5"
+  },
+  "i_p_high84_polynomial_lift_checks": 252,
+  "maps_are_degree_one_in_momentum": true,
+  "p_wedge_high84_checks": 252,
+  "p_wedge_scalar36_checks": 108,
+  "passed": true,
+  "ranks": {
+    "0": {
+      "65521": {
+        "i_p": 120,
+        "p_wedge": 210,
+        "stacked": 246
+      },
+      "65537": {
+        "i_p": 120,
+        "p_wedge": 210,
+        "stacked": 246
+      }
+    },
+    "1": {
+      "65521": {
+        "i_p": 120,
+        "p_wedge": 210,
+        "stacked": 330
+      },
+      "65537": {
+        "i_p": 120,
+        "p_wedge": 210,
+        "stacked": 330
+      }
+    },
+    "2": {
+      "65521": {
+        "i_p": 120,
+        "p_wedge": 210,
+        "stacked": 330
+      },
+      "65537": {
+        "i_p": 120,
+        "p_wedge": 210,
+        "stacked": 330
+      }
+    }
+  },
+  "schema": "direct-splitting-fourform330-p-linear-constraints-v1",
+  "scope": "Complete first-momentum form-only Lorentz constraint family on the strict 330 parent. A hook constraint has zero unrestricted-momentum polynomial kernel; p-wedge retains the audited scalar witness and a high rank2 probe; i_p retains an integral lift of both probed high lines. Intrinsic Fhat lattice transfer and the physical-head conclusion remain unproved. Correlated constraints involving scalar-source components or a changed parent are outside scope.",
+  "wrong_lift_mutation_detected": true
+}

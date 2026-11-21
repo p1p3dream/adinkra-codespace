@@ -1,0 +1,211 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.6586509789922275,
+      "report_sha256": "b44c4c659527147fa0c39a5a330f8a179404847d7d56496e858b4fd17ae8201e",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "7331fc2e0668ebd81a9298fb43d54e8eccb010082f37c8fcdb49545db7888e5a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "source_columns": 6,
+        "source_ranks": [
+          6,
+          6,
+          6
+        ],
+        "wedge_ranks": [
+          5,
+          5,
+          5
+        ],
+        "nullity": 1,
+        "ambient_rows": 3710216,
+        "wedge_rows": 1222472,
+        "exact_kernel_residual_checks": 1222472,
+        "redefinition_Y_projection_only": true,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.46478247200138867,
+      "report_sha256": "b44c4c659527147fa0c39a5a330f8a179404847d7d56496e858b4fd17ae8201e",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "7331fc2e0668ebd81a9298fb43d54e8eccb010082f37c8fcdb49545db7888e5a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "source_columns": 6,
+        "source_ranks": [
+          6,
+          6,
+          6
+        ],
+        "wedge_ranks": [
+          5,
+          5,
+          5
+        ],
+        "nullity": 1,
+        "ambient_rows": 3710216,
+        "wedge_rows": 1222472,
+        "exact_kernel_residual_checks": 1222472,
+        "redefinition_Y_projection_only": true,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.2877506799995899,
+      "report_sha256": "b44c4c659527147fa0c39a5a330f8a179404847d7d56496e858b4fd17ae8201e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "7331fc2e0668ebd81a9298fb43d54e8eccb010082f37c8fcdb49545db7888e5a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "source_columns": 6,
+        "source_ranks": [
+          6,
+          6,
+          6
+        ],
+        "wedge_ranks": [
+          5,
+          5,
+          5
+        ],
+        "nullity": 1,
+        "ambient_rows": 3710216,
+        "wedge_rows": 1222472,
+        "exact_kernel_residual_checks": 1222472,
+        "redefinition_Y_projection_only": true,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.2843969729728997,
+      "report_sha256": "b44c4c659527147fa0c39a5a330f8a179404847d7d56496e858b4fd17ae8201e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "7331fc2e0668ebd81a9298fb43d54e8eccb010082f37c8fcdb49545db7888e5a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "source_columns": 6,
+        "source_ranks": [
+          6,
+          6,
+          6
+        ],
+        "wedge_ranks": [
+          5,
+          5,
+          5
+        ],
+        "nullity": 1,
+        "ambient_rows": 3710216,
+        "wedge_rows": 1222472,
+        "exact_kernel_residual_checks": 1222472,
+        "redefinition_Y_projection_only": true,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "cuda/vector_parent_highest_support.cuh": "33bdb2cd51148b393b4315e77cd09f9ac3db549ebfe8c49fa1cd2c4e99f456fb",
+    "cuda/vector_parent_redefinition_y_wedge.cu": "922d1f143673eeb177eec7236848ad3e29287d5bdb84ac5b4b47c034ee1bb3f2",
+    "cuda/vector_parent_source_dag.cu": "f9dbe0770bea32722e2fefe905ebadb9379d6664199b2d457dc417d9fae00802",
+    "results/vector_parent_redefinition_highest_v1/00001_copy1_memcheck.json": "4b8ed237b387b5acbbc0efb58893489e168056a8fae28439f78fdb5d62ac9efe",
+    "results/vector_parent_redefinition_highest_v1/00001_copy1_memcheck.json.bin": "40742556a069305d3099f173d6e9e6140b730e7efa2d879834248cf80f81062e",
+    "results/vector_parent_redefinition_highest_v1/00001_copy2_memcheck.json": "2885930a901628cc89e4817525b8ec7293f29c186f22da4397b4fd2fee8cc0aa",
+    "results/vector_parent_redefinition_highest_v1/00001_copy2_memcheck.json.bin": "14b3a5352b075d22c344da7664e2648f58b05d41b2917f426dfa7ec746eaa1e0",
+    "results/vector_parent_redefinition_highest_v1/01001_copy1_memcheck.json": "660dc7f6402aa2f551662129dfe88c2571d6733e692016a50a9c711d570413ca",
+    "results/vector_parent_redefinition_highest_v1/01001_copy1_memcheck.json.bin": "46229344196269dfed97bee6ee06772be018bbd160e6359f9a91a8b8094bbd2e",
+    "results/vector_parent_redefinition_highest_v1/01001_copy2_memcheck.json": "4f4dc978b0b1a8c5c2a8f655782fe64c00890e9abcb4ab3072518557b247d922",
+    "results/vector_parent_redefinition_highest_v1/01001_copy2_memcheck.json.bin": "4ed7f03330cfd71da18fcba4763ac53c77ac6d72bdf80d7d56a8eb715ff19386",
+    "results/vector_parent_redefinition_highest_v1/10001_copy1_memcheck.json": "b148565808235df512bd8a9eb220fc8730b8656456f342b6c4dc09eb0c0a0062",
+    "results/vector_parent_redefinition_highest_v1/10001_copy1_memcheck.json.bin": "2c65b9e6d821e53b80e4ce35cfea5e2853b9a1e7b1308c30428e6b3e9c8e6f39",
+    "results/vector_parent_redefinition_highest_v1/20001_copy1_memcheck.json": "0f8f80a2528f09e5c034623763d21943279adcbc34565ba273133d7b4cfa1b4e",
+    "results/vector_parent_redefinition_highest_v1/20001_copy1_memcheck.json.bin": "4d95ab1ae768f0f9a54a961fecb02926f73e83175ebef323c7fd7a2425903ccf",
+    "results/vector_parent_redefinition_highest_v1/validation_report.json": "c3f866f27a421b5c551cd2d7f0a46835b2e31ef7378a2f98c35f752e7ebcaee0",
+    "results/vector_parent_redefinition_y_wedge_v1/probe": "266a1bcfa28f973cc09ee9d29d36fecab4aa4e2680486b14ffe7aef70744674d",
+    "scripts/run_vector_parent_redefinition_y_wedge.py": "a1c721df67b33d0dc5c684fc28b3faf86fe6b7cb03d1c7f43cdbab7530ac7efb"
+  },
+  "column_order": [
+    [
+      "00001",
+      1
+    ],
+    [
+      "00001",
+      2
+    ],
+    [
+      "10001",
+      1
+    ],
+    [
+      "01001",
+      1
+    ],
+    [
+      "01001",
+      2
+    ],
+    [
+      "20001",
+      1
+    ]
+  ],
+  "prototype_only": true,
+  "full_Bianchi_verified": false,
+  "boundary": "Exact Cartan Y-projection of six redefinition sources only. A matching rank is joined to the previous first-kernel result using explicit exterior-square-zero inclusion. The X component and full normalized redefinition chain remain separate gates."
+}

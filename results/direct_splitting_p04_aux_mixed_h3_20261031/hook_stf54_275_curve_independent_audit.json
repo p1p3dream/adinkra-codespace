@@ -1,0 +1,61 @@
+{
+  "all_78848_old_fermion_cells_zero": true,
+  "cases": [
+    {
+      "case": "timelike_e0",
+      "nonzero_old_return_cells": 64,
+      "p_squared": -1,
+      "source_hook_terms": 2,
+      "zero_cells": 11264
+    },
+    {
+      "case": "spacelike_e2",
+      "nonzero_old_return_cells": 64,
+      "p_squared": 1,
+      "source_hook_terms": 2,
+      "zero_cells": 11264
+    },
+    {
+      "case": "boost_transverse",
+      "nonzero_old_return_cells": 64,
+      "p_squared": -9,
+      "source_hook_terms": 4,
+      "zero_cells": 11264
+    },
+    {
+      "case": "boost_mixed",
+      "nonzero_old_return_cells": 96,
+      "p_squared": -9,
+      "source_hook_terms": 5,
+      "zero_cells": 11264
+    },
+    {
+      "case": "boost_diagonal",
+      "nonzero_old_return_cells": 96,
+      "p_squared": -9,
+      "source_hook_terms": 4,
+      "zero_cells": 11264
+    },
+    {
+      "case": "null_mixed",
+      "nonzero_old_return_cells": 0,
+      "p_squared": 0,
+      "source_hook_terms": 4,
+      "zero_cells": 11264
+    },
+    {
+      "case": "null_longitudinal",
+      "nonzero_old_return_cells": 0,
+      "p_squared": 0,
+      "source_hook_terms": 0,
+      "zero_cells": 11264
+    }
+  ],
+  "independent_boost_plane_sha256": "6784f72ee3774b3598025b62c3e25b8c93e4d829577ba9c13e257ea499918581",
+  "passed": true,
+  "primary_curve_sha256": "70a9ed305309c28f0a71d4c0efcda66eb628fe363bc829c40a095d1f729b00ec",
+  "schema": "p04-hook-stf54-275-curve-independent-audit-v1",
+  "scope": "Separate source/index assembly using the audited direct-gamma return primitive. It replays seven typed p,h controls including spacelike, mixed and null cases, all32 charges, with two metric mutations. The full boost-plane polynomial identity is separately bound. No full 275 Q action or off-shell closure is inferred.",
+  "wrong_return_metric_detected": true,
+  "wrong_vector_raise_detected": true
+}

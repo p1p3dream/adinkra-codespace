@@ -1,0 +1,464 @@
+{
+  "W1408_columns_tested_per_source_type": 3,
+  "elapsed_seconds": 33.67,
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/p04_global_full_v1.fixture.json": "d217fcd57017adef901ca268576ebcb222f443808aa93d8c4387e16cbc229807",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_full_firstjet_nonold_quotient_v1.json": "3fd1699768d8939b33a36747fd279cc90c9ac4d66a612bb771efa7d99be151a7",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_old_overlap_oldcopy_screen_v1.json": "cd8c3c43a6002eb1737ed03412d82d4c23914d0206d31cafb157c67e08f116e1",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_hom_span_v1.json": "78132c5689a317fb297929fd9aecd0b504ced80d879b8ecad53675d77ae7ab91",
+    "scripts/offshell11/direct_p04_w1408_full_quotient_kernel_oldcopy_v1.py": "74e134fb7fcb879f235e005ebf47a0303d6c60582d1681605422eef240478ddc"
+  },
+  "passed": true,
+  "per_source_type": {
+    "form2": {
+      "W1408_kernel_family_columns": [
+        "old_overlap_degree_one_source_constant_return",
+        "constant_source_pair_return_minus_matched_degree_one_source_constant_return",
+        "constant_source_momentum_contraction_return"
+      ],
+      "W320_firstjet_columns": 8,
+      "W320_selected_output_exact_rank": 4,
+      "coefficients_for_180_times_W1408_families": [
+        [
+          "-28/11",
+          "-28/11",
+          "4",
+          "0",
+          "0",
+          "0",
+          "72/11",
+          "0"
+        ],
+        [
+          "144/11",
+          "-16/11",
+          "-144/11",
+          "0",
+          "0",
+          "0",
+          "-32/11",
+          "0"
+        ],
+        [
+          "-296/11",
+          "64/11",
+          "280/11",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "joined_W320_W1408_exact_rank": 4,
+      "physical_generator_charge_rows": 1760,
+      "selected_exact_witness_rows": [
+        {
+          "physical_generator_index": 0,
+          "pivot": 0,
+          "row": [
+            6,
+            -12,
+            -6,
+            -6,
+            0,
+            0,
+            -6,
+            9,
+            -48,
+            192,
+            -384
+          ],
+          "source_charge": 14
+        },
+        {
+          "physical_generator_index": 2,
+          "pivot": 1,
+          "row": [
+            16,
+            -10,
+            -16,
+            6,
+            0,
+            0,
+            -5,
+            -9,
+            -112,
+            448,
+            -896
+          ],
+          "source_charge": 16
+        },
+        {
+          "physical_generator_index": 10,
+          "pivot": 2,
+          "row": [
+            18,
+            -12,
+            18,
+            6,
+            0,
+            0,
+            6,
+            2,
+            96,
+            0,
+            -96
+          ],
+          "source_charge": 17
+        },
+        {
+          "physical_generator_index": 11,
+          "pivot": 6,
+          "row": [
+            -4,
+            10,
+            -4,
+            6,
+            0,
+            0,
+            -5,
+            2,
+            -64,
+            0,
+            64
+          ],
+          "source_charge": 16
+        }
+      ]
+    },
+    "form3": {
+      "W1408_kernel_family_columns": [
+        "old_overlap_degree_one_source_constant_return",
+        "constant_source_pair_return_minus_matched_degree_one_source_constant_return",
+        "constant_source_momentum_contraction_return"
+      ],
+      "W320_firstjet_columns": 8,
+      "W320_selected_output_exact_rank": 4,
+      "coefficients_for_180_times_W1408_families": [
+        [
+          "20/11",
+          "20/11",
+          "4",
+          "0",
+          "0",
+          "0",
+          "-72/11",
+          "0"
+        ],
+        [
+          "8",
+          "-72/11",
+          "40/11",
+          "0",
+          "0",
+          "0",
+          "80/11",
+          "0"
+        ],
+        [
+          "-248/11",
+          "112/11",
+          "-200/11",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "joined_W320_W1408_exact_rank": 4,
+      "physical_generator_charge_rows": 5280,
+      "selected_exact_witness_rows": [
+        {
+          "physical_generator_index": 0,
+          "pivot": 0,
+          "row": [
+            12,
+            -18,
+            12,
+            -6,
+            0,
+            0,
+            -9,
+            8,
+            96,
+            192,
+            -672
+          ],
+          "source_charge": 0
+        },
+        {
+          "physical_generator_index": 1,
+          "pivot": 1,
+          "row": [
+            10,
+            -4,
+            10,
+            6,
+            0,
+            0,
+            -2,
+            -8,
+            64,
+            128,
+            -448
+          ],
+          "source_charge": 1
+        },
+        {
+          "physical_generator_index": 45,
+          "pivot": 2,
+          "row": [
+            -2,
+            -4,
+            2,
+            -6,
+            0,
+            0,
+            2,
+            -3,
+            -16,
+            32,
+            -32
+          ],
+          "source_charge": 30
+        },
+        {
+          "physical_generator_index": 48,
+          "pivot": 6,
+          "row": [
+            -24,
+            18,
+            24,
+            -6,
+            0,
+            0,
+            -9,
+            -3,
+            144,
+            -288,
+            288
+          ],
+          "source_charge": 21
+        }
+      ]
+    },
+    "hook2": {
+      "W1408_kernel_family_columns": [
+        "old_overlap_degree_one_source_constant_return",
+        "constant_source_pair_return_minus_matched_degree_one_source_constant_return",
+        "constant_source_momentum_contraction_return"
+      ],
+      "W320_firstjet_columns": 6,
+      "W320_selected_output_exact_rank": 4,
+      "coefficients_for_180_times_W1408_families": [
+        [
+          "0",
+          "0",
+          "-4",
+          "0",
+          "-12/55",
+          "0"
+        ],
+        [
+          "0",
+          "-80/11",
+          "-28/11",
+          "0",
+          "28/165",
+          "0"
+        ],
+        [
+          "0",
+          "180/11",
+          "140/11",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "joined_W320_W1408_exact_rank": 4,
+      "physical_generator_charge_rows": 19360,
+      "selected_exact_witness_rows": [
+        {
+          "physical_generator_index": 0,
+          "pivot": 0,
+          "row": [
+            648,
+            -450,
+            126,
+            -126,
+            -2970,
+            8910,
+            144,
+            2448,
+            -5760
+          ],
+          "source_charge": 31
+        },
+        {
+          "physical_generator_index": 2,
+          "pivot": 1,
+          "row": [
+            540,
+            -672,
+            -192,
+            192,
+            1980,
+            -8910,
+            336,
+            5712,
+            -13440
+          ],
+          "source_charge": 1
+        },
+        {
+          "physical_generator_index": 10,
+          "pivot": 2,
+          "row": [
+            -480,
+            480,
+            -240,
+            240,
+            0,
+            -6600,
+            960,
+            -2880,
+            4800
+          ],
+          "source_charge": 0
+        },
+        {
+          "physical_generator_index": 11,
+          "pivot": 4,
+          "row": [
+            -400,
+            180,
+            20,
+            -20,
+            -3300,
+            6600,
+            640,
+            -1920,
+            3200
+          ],
+          "source_charge": 1
+        }
+      ]
+    },
+    "hook3": {
+      "W1408_kernel_family_columns": [
+        "old_overlap_degree_one_source_constant_return",
+        "constant_source_pair_return_minus_matched_degree_one_source_constant_return",
+        "constant_source_momentum_contraction_return"
+      ],
+      "W320_firstjet_columns": 6,
+      "W320_selected_output_exact_rank": 4,
+      "coefficients_for_180_times_W1408_families": [
+        [
+          "0",
+          "0",
+          "-4",
+          "0",
+          "-2/11",
+          "0"
+        ],
+        [
+          "0",
+          "-80/11",
+          "20/11",
+          "0",
+          "-10/99",
+          "0"
+        ],
+        [
+          "0",
+          "180/11",
+          "-100/11",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "joined_W320_W1408_exact_rank": 4,
+      "physical_generator_charge_rows": 58080,
+      "selected_exact_witness_rows": [
+        {
+          "physical_generator_index": 0,
+          "pivot": 0,
+          "row": [
+            1152,
+            -888,
+            -120,
+            120,
+            4752,
+            -12672,
+            -384,
+            5760,
+            -13440
+          ],
+          "source_charge": 17
+        },
+        {
+          "physical_generator_index": 1,
+          "pivot": 1,
+          "row": [
+            -256,
+            432,
+            -208,
+            208,
+            3168,
+            -12672,
+            256,
+            -3840,
+            8960
+          ],
+          "source_charge": 16
+        },
+        {
+          "physical_generator_index": 45,
+          "pivot": 2,
+          "row": [
+            216,
+            -18,
+            126,
+            -126,
+            -3564,
+            10692,
+            144,
+            720,
+            -1440
+          ],
+          "source_charge": 15
+        },
+        {
+          "physical_generator_index": 48,
+          "pivot": 4,
+          "row": [
+            972,
+            -972,
+            -324,
+            324,
+            0,
+            -10692,
+            1296,
+            6480,
+            -12960
+          ],
+          "source_charge": 4
+        }
+      ]
+    }
+  },
+  "schema": "direct-p04-w1408-full-quotient-kernel-oldcopy-v1",
+  "scope": "Complete projected physical input comparison of the three W1408 first-jet non-old quotient-kernel families for each source type admitting a constant source, one copy per type, against the full W320 first-jet mixed-return envelope at p=e0 and one spatial old-A3 output. Form copies have identical source formulas. Exact equality at this output can be propagated to all spatial outputs using typed Spin10 covariance and cyclicity. S32, temporal outputs, other arrows, gauge cancellations and irreducibility remain outside scope.",
+  "selected_spatial_old_A3_output": [
+    [
+      3,
+      4,
+      5
+    ],
+    0
+  ]
+}

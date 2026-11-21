@@ -1,0 +1,2277 @@
+{
+  "schema": "complete-higher-susy-action-run-v1",
+  "passed": true,
+  "full_size_memcheck_and_synccheck": true,
+  "full_A3_exported": true,
+  "full_A4_exported": true,
+  "full_higher_susy_action_exported": true,
+  "constant_residuals_algebraically_deduced": true,
+  "quintic_sextic_arrays_materialized": false,
+  "full_11D_off_shell_irreducibility_proven": false,
+  "content_index": [
+    {
+      "family": "cubic_WF",
+      "level": 0,
+      "source_columns": 3025,
+      "bytes": 1493382468,
+      "sha256": "69562ce4e4cccaa2b30e123b9bd14e77c78f9342aea7d4569ef41754126b40a6"
+    },
+    {
+      "family": "cubic_WF",
+      "level": 1,
+      "source_columns": 9075,
+      "bytes": 3136107968,
+      "sha256": "af451cd49faea1141470f81d52cabea96e191bedfad592550e342e861b5acd31"
+    },
+    {
+      "family": "cubic_WF",
+      "level": 2,
+      "source_columns": 18150,
+      "bytes": 12312193176,
+      "sha256": "5a62706140944163681af0d3ae7e7ca5baa722ac4b39065ef1fedec28bd36293"
+    },
+    {
+      "family": "cubic_WF",
+      "level": 3,
+      "source_columns": 25410,
+      "bytes": 12504930388,
+      "sha256": "1ca4b33136fd90ba9a4f412e2affe20b9dd33073421bb07effd6cb5ac76fed93"
+    },
+    {
+      "family": "cubic_WF",
+      "level": 4,
+      "source_columns": 25410,
+      "bytes": 6272220388,
+      "sha256": "492ac575f55343131c57391e524067df67d347e783804e9c6d84a8aa691e723d"
+    },
+    {
+      "family": "cubic_WF",
+      "level": 5,
+      "source_columns": 18150,
+      "bytes": 1493387768,
+      "sha256": "d569e5ddba94c770e0f3592bf9554859dc78b48d7799d67043345cc0cad67884"
+    },
+    {
+      "family": "cubic_WF",
+      "level": 6,
+      "source_columns": 9075,
+      "bytes": 149341128,
+      "sha256": "dbddc0f159f2aae4a42b0a00359952d54df6081e316b9def5face519bc1c8a3f"
+    },
+    {
+      "family": "cubic_WF",
+      "level": 7,
+      "source_columns": 3025,
+      "bytes": 4526448,
+      "sha256": "c97d2749a99611e7251f95c08ec197b6e3c431ea6f224e09ac8cabfd09ca9f5b"
+    },
+    {
+      "family": "cubic_WF",
+      "level": 8,
+      "source_columns": 605,
+      "bytes": 88,
+      "sha256": "98580b88448c6162c552d7c77008573f93cd3197eea224995edd9edca38f3d91"
+    },
+    {
+      "family": "quartic_WG",
+      "level": 0,
+      "source_columns": 3025,
+      "bytes": 1543161860,
+      "sha256": "de667cdd77b699316c10b875c6d5b2f5e197677dc5bcd16b145a8fcac6b82d25"
+    },
+    {
+      "family": "quartic_WG",
+      "level": 1,
+      "source_columns": 9075,
+      "bytes": 2253653824,
+      "sha256": "1df3580bde2c29e47799a298213350edf15d46c9ea6442bdc95c0deecd10ff11"
+    },
+    {
+      "family": "quartic_WG",
+      "level": 2,
+      "source_columns": 18150,
+      "bytes": 1493391168,
+      "sha256": "fd9c6ac62c33bc1394ddab2a9ae636af4d91301d76f57ce31736777e7c56f585"
+    },
+    {
+      "family": "quartic_WG",
+      "level": 3,
+      "source_columns": 25410,
+      "bytes": 418159760,
+      "sha256": "bc1df8cd548967e490d624ce78e8efc97e620616a851f92cee5ef3595fcd8a32"
+    },
+    {
+      "family": "quartic_WG",
+      "level": 4,
+      "source_columns": 25410,
+      "bytes": 38026160,
+      "sha256": "3c48aba3f8bf4f7a4698c65a48956f8f076edbda8953647f648f88b61192412b"
+    },
+    {
+      "family": "quartic_WG",
+      "level": 5,
+      "source_columns": 18150,
+      "bytes": 80,
+      "sha256": "db251802f3286775c5def8731eb83166467d14471f56550e93bf8ab3b12813ac"
+    },
+    {
+      "family": "cubic_level1_join",
+      "bytes": 145240,
+      "sha256": "133f46743dbe4d70f40e088f45a965cd0c4cad553ce85ac239da874200083129"
+    },
+    {
+      "family": "weights",
+      "bytes": 82116904,
+      "sha256": "19b78a85ae93602406a33cf91bd2a1d9a73a147a5e2d0be8eca728d59de35beb"
+    },
+    {
+      "family": "deduction",
+      "bytes": 17364,
+      "sha256": "e4da6b1a2e203b980428cf91aa240cf95e9a5b94eeacffe26b6c984c785bc93c"
+    },
+    {
+      "family": "raw_spinor",
+      "bytes": 183,
+      "sha256": "1f0b5d013e96252d24874bea3b559a0c4860f62c66fa22c9f8ffba85b6dc5389"
+    }
+  ],
+  "input_audited_suites": 83,
+  "cubic_input_identity_joins": [
+    {
+      "level": 0,
+      "sha256": "69562ce4e4cccaa2b30e123b9bd14e77c78f9342aea7d4569ef41754126b40a6",
+      "comparison": "whole-file SHA256"
+    },
+    {
+      "level": 2,
+      "sha256": "5a62706140944163681af0d3ae7e7ca5baa722ac4b39065ef1fedec28bd36293",
+      "comparison": "whole-file SHA256"
+    },
+    {
+      "level": 3,
+      "sha256": "1ca4b33136fd90ba9a4f412e2affe20b9dd33073421bb07effd6cb5ac76fed93",
+      "comparison": "whole-file SHA256"
+    },
+    {
+      "level": 4,
+      "sha256": "492ac575f55343131c57391e524067df67d347e783804e9c6d84a8aa691e723d",
+      "comparison": "whole-file SHA256"
+    },
+    {
+      "level": 5,
+      "sha256": "d569e5ddba94c770e0f3592bf9554859dc78b48d7799d67043345cc0cad67884",
+      "comparison": "whole-file SHA256"
+    },
+    {
+      "level": 1,
+      "comparison": "Full GPU rational coefficient equality",
+      "coefficient_comparisons": 784025550
+    }
+  ],
+  "binary_sha256": "9c805d5070e7915add4792df8eeab72a39fd145afb86ee1f3d6e0c1b9af303a3",
+  "primary_binary_role": "Finite deduction checker; coefficient executables are individually bound in artifacts.",
+  "payload_format": "Content-addressed index. All actual coefficient payloads are separately included in artifacts.",
+  "sources": [
+    {
+      "path": "docs/adynkra-11d-complete-curved-resolution-proof-20260912.md",
+      "sha256": "9fc2ee55335c948bb379775a850595263fcad313729dd711810481c65535c0a3"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "cuda/cubic_level1_rational_join.cu",
+      "sha256": "9ea2df0b557f015b56e789897935b013f8697a89935265b4953cc557c266a0cc"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_curved_closure_deduction.cu",
+      "sha256": "85eab5955d5a029b4696328a3e8aa6531c0ca82056e68778192fe7c4a83ff918"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_section_generator_types.cuh",
+      "sha256": "41883085cd9c5c1719509d85aba523f51c912eac83568ce2e52361c93fae176c"
+    },
+    {
+      "path": "cuda/physical_susy_arity_bound.cu",
+      "sha256": "01742760878537373d898f6d1b0eca686cc28e79af1223666a697d85e223c35c"
+    },
+    {
+      "path": "cuda/quartic_charge_products.cuh",
+      "sha256": "5cf7ebe57abada3f56fe2a585582b0f28461cd6bb681df5a59b21d823b00138f"
+    },
+    {
+      "path": "cuda/quartic_charge_products_probe.cu",
+      "sha256": "3268db30c5e4dc43d4b687c41da63e7bfefe722f6f29ed6ca5788667abc7d121"
+    },
+    {
+      "path": "cuda/scalar_theta29_operator_library.cuh",
+      "sha256": "d6aa6d26ef491643f07d10db57fd4fcd562bfa9e474b4ecbc367f52e0b79c356"
+    },
+    {
+      "path": "cuda/weyl_fermion_cubic_bottom_stream.cu",
+      "sha256": "0fa7e7d7ebc717afc461b565d991789e2d810f2fa53bb6939c919c1b569cd9e1"
+    },
+    {
+      "path": "cuda/weyl_fermion_cubic_tensor_probe.cu",
+      "sha256": "ca2560dfd19fb0cc3e073a3a76f025ab5160898740c8b724cbebf75480c18c32"
+    },
+    {
+      "path": "cuda/weyl_fourform_quartic_bottom_stream.cu",
+      "sha256": "4697e38bdae10d14b3fcf2e863d80f035bb2c03905a8e950c5fd8100dd935c83"
+    },
+    {
+      "path": "cuda/weyl_fourform_quartic_raw_check.cu",
+      "sha256": "929b9d4abd0a0720d9a92e43a3aa546e659e225b7cd5a1b6b776c6e98a1d6d22"
+    },
+    {
+      "path": "cuda/weyl_fourform_quartic_tail_probe.cu",
+      "sha256": "0caeeb965e573052d1d91618137631deeaf07bcf75443639d0a27e3d53028a69"
+    },
+    {
+      "path": "cuda/weyl_fourform_quartic_terminal_probe.cu",
+      "sha256": "3824df59f7203c5c66aa1587dc0dc86e5abdac8d8967c6e0042cb74865ab97dc"
+    },
+    {
+      "path": "docs/adynkra-11d-1760-bosonic-channel-maps-20260911.md",
+      "sha256": "2b4267698983fc56545cf787abe2ab29531922ebcaf1e5e62c880e9aae083fe1"
+    },
+    {
+      "path": "docs/adynkra-11d-1760-target-extension-20260911.md",
+      "sha256": "5142c728eb58c7627fb7336a00d491ca5818edcb992ad1c924f24c12822718e1"
+    },
+    {
+      "path": "docs/adynkra-11d-all-level-two-derivative-comparison-20260912.md",
+      "sha256": "8e0ebc6276052ff492a345ccdb97b0598adfa92150839d9d9e3cd396bcddc05e"
+    },
+    {
+      "path": "docs/adynkra-11d-canonical-euler-factor-worknote-20260911.md",
+      "sha256": "af2c086dfa17384a589a8fc8eac84296536ce0d8e6630bdbe9562b0e882c2dea"
+    },
+    {
+      "path": "docs/adynkra-11d-complete-curved-resolution-proof-20260912.md",
+      "sha256": "9fc2ee55335c948bb379775a850595263fcad313729dd711810481c65535c0a3"
+    },
+    {
+      "path": "docs/adynkra-11d-covariant-derivative-dressing-contract-20260912.md",
+      "sha256": "9778dc37ae2d486c840be1d07ba753ac3bebc6da837629b0a342e77020425c67"
+    },
+    {
+      "path": "docs/adynkra-11d-euler-factor-identity-20260911.md",
+      "sha256": "441dd135b61a869efd9e43fb292208e3773a7d549aba39307bb9ef26c3e1f1c8"
+    },
+    {
+      "path": "docs/adynkra-11d-fermion-finite-gauge-resolution-20260912.md",
+      "sha256": "f67b6766fa53bd09991fe9aeffaaadbfa63876339440346d2d79ec347de678ba"
+    },
+    {
+      "path": "docs/adynkra-11d-fermion-fourform-cubic-homotopy-20260912.md",
+      "sha256": "7d8912b7dd2b6fdf81816ad5a9732247b5a097c0fb27d0a1279fdc2a079ceb03"
+    },
+    {
+      "path": "docs/adynkra-11d-fermion-fourform-supersymmetry-chain-20260912.md",
+      "sha256": "b1733b41ebb1cff70ba5f1dc122c5f91c07134229d8c6a1df0334a13405a7b6d"
+    },
+    {
+      "path": "docs/adynkra-11d-fermion-quadratic-closure-homotopy-20260912.md",
+      "sha256": "6dc2115a37d31faf701ce155294dd7e52e61e4ce63f0282c7772ac879a1a8e24"
+    },
+    {
+      "path": "docs/adynkra-11d-fermion-quadratic-lifting-inverses-20260912.md",
+      "sha256": "24b1f66319f6c439d547f6324a255ef818dfdfee9de89579750502e3dfe2c40e"
+    },
+    {
+      "path": "docs/adynkra-11d-fermion-weyl-supersymmetry-chain-20260912.md",
+      "sha256": "e199c1536a71b729a28f699944d4741df7839b57cba65f121007a3ffdcddde26"
+    },
+    {
+      "path": "docs/adynkra-11d-finite-supersymmetry-homotopy-bound-20260912.md",
+      "sha256": "2b6c1dafd8bb3bb06077d00affcb4ef57dae7a5b27f44e1f24ff2e9e53487d7d"
+    },
+    {
+      "path": "docs/adynkra-11d-fourform-fermion-supersymmetry-chain-20260912.md",
+      "sha256": "5963940a119f8efca23a0561110689d9d96a71c0b6ce9bb269e2dc94a876503f"
+    },
+    {
+      "path": "docs/adynkra-11d-fourform-finite-seed-homotopy-20260912.md",
+      "sha256": "71980036c0d6870f08a4703adfb61efb709b9d16808c2915f6e30e7291e96f26"
+    },
+    {
+      "path": "docs/adynkra-11d-fourform-higher-gauge-resolution-20260912.md",
+      "sha256": "afd3be6ce4739ef651b39d4850fb10c2b9b5f3208a2629c2bd3ba958dca08975"
+    },
+    {
+      "path": "docs/adynkra-11d-fourform-polynomial-presentation-20260912.md",
+      "sha256": "fd4fdc25b50d4eb6dafe0ff2fab20ba396abb32106d197021a2aa0e88b6b82a8"
+    },
+    {
+      "path": "docs/adynkra-11d-fourform-quadratic-closure-homotopy-20260912.md",
+      "sha256": "848d93b974f6d9f16bae8d15e427500b20f9b82e18d7d2fc23099d20542a6098"
+    },
+    {
+      "path": "docs/adynkra-11d-fourform-weyl-strict-closure-20260912.md",
+      "sha256": "f1d870198f01359fd9ee2c4e4e6d3dd6fe40f14b72e8473aa0206a7c97499a46"
+    },
+    {
+      "path": "docs/adynkra-11d-gamma-trace-auxiliary-obstruction-20260911.md",
+      "sha256": "94e551509e48f098e35ca735448a05537cb10dd8f6b0421362d6a7b65cd4b08e"
+    },
+    {
+      "path": "docs/adynkra-11d-generic-parent-obstruction-worknote-20260911.md",
+      "sha256": "648167e1d6c128edbf85f312486eb4461bebb47b4e8f92819534e084af214cc2"
+    },
+    {
+      "path": "docs/adynkra-11d-higher-charge-orbits-20260912.md",
+      "sha256": "3dbafeeaca4a8df2501d76a664256b68e352b0f0e278c81b8e7388987fb1fd93"
+    },
+    {
+      "path": "docs/adynkra-11d-local-versus-rational-splitting-20260911.md",
+      "sha256": "9eb05b08db0d3156a041ac7b21e995cbfda2dd515e7728dce2fb9208945917b6"
+    },
+    {
+      "path": "docs/adynkra-11d-massless-positive-control-20260911.md",
+      "sha256": "243d9b4eea554b5c3e7e2971ddaa42bb6770c57253c62a100259b602499f5205"
+    },
+    {
+      "path": "docs/adynkra-11d-null-boost-support-reduction-20260912.md",
+      "sha256": "f21cf71814d5d2000b830b354895d290ca3fea5e7e8763dd90a9f4e443ce37a3"
+    },
+    {
+      "path": "docs/adynkra-11d-null-physical-graviton-arrow-20260911.md",
+      "sha256": "303f0bf40068906519dbb170951da1d5df0d18c7934a8168c2747d3ce85113ca"
+    },
+    {
+      "path": "docs/adynkra-11d-physical-cartan-gauge-presentation-20260912.md",
+      "sha256": "dc435493ae1faf4d2d299a4b4b01623eb3621cf163a61c14e76434ef26135de6"
+    },
+    {
+      "path": "docs/adynkra-11d-physical-closure-and-auxiliary-defect-20260911.md",
+      "sha256": "7724790a85633fa393d1f98ddb582314e23ddf09b130cc203cf32739becd04fd"
+    },
+    {
+      "path": "docs/adynkra-11d-physical-module-regularity-20260912.md",
+      "sha256": "2487693af5bf492b91453de5cf691ec2778d280cc20d01ea9e9216f4958497fc"
+    },
+    {
+      "path": "docs/adynkra-11d-physical-parameter-supersymmetry-20260912.md",
+      "sha256": "42a50ad41ddba210698789242710206d1fa079fa199f913d498077ea5093477d"
+    },
+    {
+      "path": "docs/adynkra-11d-physical-polynomial-generation-20260912.md",
+      "sha256": "56170f93b456ffdbc8d14eeb40c6807ec057a619ae99aa561d0151646bcb265a"
+    },
+    {
+      "path": "docs/adynkra-11d-physical-quotient-global-scope-20260912.md",
+      "sha256": "4a8e586531d1f9c04539e7e69d2861795343af5814dc3ae0f6e8f67bc4fadcac"
+    },
+    {
+      "path": "docs/adynkra-11d-polynomial-curvature-chain-map-20260912.md",
+      "sha256": "e495ce13da1d37bb349433fe675bd5a6a0d6dfa899a31b08334148c3eb57b452"
+    },
+    {
+      "path": "docs/adynkra-11d-polynomial-gravitino-descendant-20260912.md",
+      "sha256": "946350fd12e17a83b7ebfd6c92bc1e5667d6eabc66ea0299c4cae3deed58d3a5"
+    },
+    {
+      "path": "docs/adynkra-11d-polynomial-graviton-descendant-20260912.md",
+      "sha256": "00ecc326ea7df2cb709601711666e701e0fd2cfbe6664c31aa273b209e90226e"
+    },
+    {
+      "path": "docs/adynkra-11d-polynomial-null-seed-contract-20260912.md",
+      "sha256": "be33ca8f42a705c722b13bf29cb58a71c6850a31efdcbb323d29dda406c726d2"
+    },
+    {
+      "path": "docs/adynkra-11d-quadric-saturation-refinement-20260912.md",
+      "sha256": "2f86ba5dc46414d86c05cd1230723cc5b8279abd73ce97d69658fb934f9ae8fc"
+    },
+    {
+      "path": "docs/adynkra-11d-quartic-charge-orbits-20260912.md",
+      "sha256": "4d3e5da05392e6137df4238b18310650098cf6e86f2af1cf529b293d39b0d49c"
+    },
+    {
+      "path": "docs/adynkra-11d-scalar-curvature-descent-proof-20260912.md",
+      "sha256": "5b9faaf292a2207c4f1d1bf2fddedabdae0eed67ad292fa322c7bf2600afb748"
+    },
+    {
+      "path": "docs/adynkra-11d-scalar-gauge-saturation-presentation-20260912.md",
+      "sha256": "55c94d8baeb16cc26e97dfcdf4d53314e4934d5322074c418d5497a43bec4c51"
+    },
+    {
+      "path": "docs/adynkra-11d-scalar-null-comparison-proof-20260912.md",
+      "sha256": "b3cc66abacd2159672ec729e7b45da94024509548e376e5039f59c6eb9ebe62f"
+    },
+    {
+      "path": "docs/adynkra-11d-scalar-source-saturation-bound-20260912.md",
+      "sha256": "c4859854c7f92a08c3eed39c806e68e186d0b2e5484ad4c8f551b38f394a2958"
+    },
+    {
+      "path": "docs/adynkra-11d-theta14-fourform-20260912.md",
+      "sha256": "72d53081920804edc95050c3346d0c371c687638b94ae61c71bb57e2036803c4"
+    },
+    {
+      "path": "docs/adynkra-11d-theta14-zero-weyl-20260912.md",
+      "sha256": "b87ae56172bbe1ebe11547f99549fbbb6e25e5f80f4078dfb681c13be67e27f7"
+    },
+    {
+      "path": "docs/adynkra-11d-theta15-two-derivative-fermion-20260912.md",
+      "sha256": "1905565cd3f50df014d4efe8f1ee04394ca6d8fd6fe682fe5aeb7ffc76996359"
+    },
+    {
+      "path": "docs/adynkra-11d-theta16-fourform-20260912.md",
+      "sha256": "9b2f1f28c261b65bfcfd9bfccdf510d219bcdb1aac713bad8cb87fbf3c04cb95"
+    },
+    {
+      "path": "docs/adynkra-11d-theta16-weyl-20260912.md",
+      "sha256": "3ce46b6afe6cc48e737528402f71397bccd239a758564806261f56881127b7c6"
+    },
+    {
+      "path": "docs/adynkra-11d-theta17-two-derivative-fermion-20260912.md",
+      "sha256": "043589e50d41dac08cf522bbb4d123f3cd3b36b409043311514af96f956c8326"
+    },
+    {
+      "path": "docs/adynkra-11d-theta18-fourform-20260912.md",
+      "sha256": "65d69ecd7cc39782f1924ae112ab9de2d6c23cb91f603cb54fde8868c9e244a2"
+    },
+    {
+      "path": "docs/adynkra-11d-theta18-weyl-20260912.md",
+      "sha256": "13141ec123a2af9383e9e64172cfec8672dc92cf0214c5901a106b903fac3873"
+    },
+    {
+      "path": "docs/adynkra-11d-theta19-two-derivative-fermion-20260912.md",
+      "sha256": "3807ca4f2b51c9d9bfb1728f8ded3a61d63c0a7c920ebcf7f941f40429b3c69f"
+    },
+    {
+      "path": "docs/adynkra-11d-theta20-fourform-20260912.md",
+      "sha256": "7028ebfcd52bfbf762bb2f6ca8319b0d069d519654c3ea36bb0af5af9d9edc5d"
+    },
+    {
+      "path": "docs/adynkra-11d-theta20-weyl-20260912.md",
+      "sha256": "5f12f6a62f8cc1489701419f2cccd228506180fa57bdd64de909848a0bf64d96"
+    },
+    {
+      "path": "docs/adynkra-11d-theta21-two-derivative-fermion-20260912.md",
+      "sha256": "9a8d3a840e4a24bcf1b1e7ff787d94b273cc6de42841e9ba40cb50c674e498f9"
+    },
+    {
+      "path": "docs/adynkra-11d-theta22-fourform-20260912.md",
+      "sha256": "1e18b19b46ba5cf33a9a56a42611b03cb73f3e36ab27da8efb39ba95255ec3e6"
+    },
+    {
+      "path": "docs/adynkra-11d-theta22-weyl-20260912.md",
+      "sha256": "c3790617549a33ad6c2eb1a0b2692ad577f11c559e30afd704b192a784c5a86a"
+    },
+    {
+      "path": "docs/adynkra-11d-theta23-two-derivative-fermion-20260912.md",
+      "sha256": "8b2c1505030fcf5d8ed191e26c02834d65ac7742017aee7ae2235799d5c994ed"
+    },
+    {
+      "path": "docs/adynkra-11d-theta24-character-inventory-20260912.md",
+      "sha256": "755a89c5fd4e67d61a7789212643a5831fc4d0e9f6f322dc318411183bfbd913"
+    },
+    {
+      "path": "docs/adynkra-11d-theta24-dressed-obstruction-20260912.md",
+      "sha256": "a63de4c37a94b63e70d176cd73f3a4515e77396b4c91b3fd7883399fb501c548"
+    },
+    {
+      "path": "docs/adynkra-11d-theta24-two-derivative-fourform-20260912.md",
+      "sha256": "1bd4a11662f2e43479516d1ceb5afbfa3fdb011f17a7458e02d0ce78375a62ec"
+    },
+    {
+      "path": "docs/adynkra-11d-theta24-two-derivative-weyl-20260912.md",
+      "sha256": "7cc39281959b4d68ddc1eb6a5ac64a2551b773269bb4cc2588c065615a0c1c19"
+    },
+    {
+      "path": "docs/adynkra-11d-theta25-two-derivative-fermion-20260912.md",
+      "sha256": "04280139574658ade5fc3ffe33f8b1444545555d5e7dc8aef0d26e6eae4a5b95"
+    },
+    {
+      "path": "docs/adynkra-11d-theta26-dressed-obstruction-20260912.md",
+      "sha256": "b095e5a8dfe8111fad545b26dee0e3fed9b86639d68359620f3753149fc59167"
+    },
+    {
+      "path": "docs/adynkra-11d-theta26-dressed-weyl-20260912.md",
+      "sha256": "ff7c2cc406e4357cf208385a30134038320ffed4d71bd43a5f67e7ac124f5e23"
+    },
+    {
+      "path": "docs/adynkra-11d-theta26-two-derivative-fourform-20260912.md",
+      "sha256": "9b75f8a5eadc0a9d148a2dba98564c07c5d6f7ccad83ee3ec8c4e8b744d0fb3f"
+    },
+    {
+      "path": "docs/adynkra-11d-theta27-ambient-obstruction-20260912.md",
+      "sha256": "1003ce30bdda2b9f54d298504da834cda181b9cc88c136567ea7cc3bb03e84b6"
+    },
+    {
+      "path": "docs/adynkra-11d-theta27-dressed-fermion-20260912.md",
+      "sha256": "9b7d82e1473c4c4e4d4925060e4ce26ae4487fa4b82b51e7815655b57c23a0ed"
+    },
+    {
+      "path": "docs/adynkra-11d-theta28-ambient-obstruction-20260912.md",
+      "sha256": "a107313325b9ff60a116c2dc58a0bb1ad88a5430710b976b2f9a3e7076f7faf5"
+    },
+    {
+      "path": "docs/adynkra-11d-theta28-dressed-fourform-20260912.md",
+      "sha256": "9fdf40247ff358f93c5cbd578763a2be5a9143e0346c5694a6f7033249d6702a"
+    },
+    {
+      "path": "docs/adynkra-11d-theta28-weyl-extension-20260912.md",
+      "sha256": "caf952d5fe66409544e7e500d8f3bc4fe18c145a960aeb096af5fb8a15eaf11c"
+    },
+    {
+      "path": "docs/adynkra-11d-theta29-curvature-extension-20260912.md",
+      "sha256": "6f1492afb03cfbff68cdc2f4027691fa86ea401e2f8b8c7c40dbe401fe4d3799"
+    },
+    {
+      "path": "docs/adynkra-11d-vector-spinor-finite-algebra-20260911.md",
+      "sha256": "26127ee597447285e0106ae829a0117029604e758bca090c9e27a7d1e3962dcc"
+    },
+    {
+      "path": "docs/adynkra-11d-weyl-constant-lifting-inverses-20260912.md",
+      "sha256": "aa5e827bc670899ceecda8a9cfa4f3021769e844972e4aedd2b2d9ab91cf4f98"
+    },
+    {
+      "path": "docs/adynkra-11d-weyl-fermion-supersymmetry-chain-20260912.md",
+      "sha256": "b3cb4cbfba35363a596bbb54bfb1414a9e54a3fdfba218e083e0a0f97a737be4"
+    },
+    {
+      "path": "docs/adynkra-11d-weyl-finite-gauge-resolution-20260912.md",
+      "sha256": "903a83b5a449d50d193034eaaf067f21a67031600a2e94c0f29ecdcf53ad4ca8"
+    },
+    {
+      "path": "docs/adynkra-11d-weyl-fourform-quadratic-homotopy-20260912.md",
+      "sha256": "da03323c2c91c3251a6653f42fe46a8e17edea8838bb69508d471f81528f8e8f"
+    },
+    {
+      "path": "docs/adynkra-11d-weyl-quadratic-closure-homotopy-20260912.md",
+      "sha256": "a366c0c7266a055cad42b8171ef75884327b6ba8e44e67e54481ab56ebe5190b"
+    },
+    {
+      "path": "docs/scalar-gauge-section-benchmark-20260912.md",
+      "sha256": "40105a7ca85cf67ff7995441420065c0a9897186a6007187c03e1623f376e1e5"
+    },
+    {
+      "path": "results/auxiliary_hook_image_probe_v1/report.json",
+      "sha256": "40a43fb87559159c5676c1cdb438114be5af32c205d4cfc1a5793749d5f51a0d"
+    },
+    {
+      "path": "results/auxiliary_hook_image_probe_v1/retrieval_audit.json",
+      "sha256": "6d4f473d02cf208f3edd26128a714778e594840b2e750afbf58759a23f77f5f7"
+    },
+    {
+      "path": "results/chiral_parent_boundary_control_v1/report.json",
+      "sha256": "ed4329aca1ae0e9aa48303e6e716d5e3eb5c09305b2312b8c504c132c57a1409"
+    },
+    {
+      "path": "results/chiral_parent_boundary_control_v1/retrieval_audit.json",
+      "sha256": "ddea9e2af79344d7570754ad00b88125184f69a0a8d44b66dd7de1be41a90079"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_device.json",
+      "sha256": "c727023d7cef0b097126dfee53b6c83cc07cae678f3f8cc1e9d86aa0efb55aca"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_device.json.bin",
+      "sha256": "133f46743dbe4d70f40e088f45a965cd0c4cad553ce85ac239da874200083129"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_device.log",
+      "sha256": "0089570c75723e0fa322f49361bd80a33378551d1429e77804e9e7f6e6fed840"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_memcheck.json",
+      "sha256": "c727023d7cef0b097126dfee53b6c83cc07cae678f3f8cc1e9d86aa0efb55aca"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_memcheck.json.bin",
+      "sha256": "133f46743dbe4d70f40e088f45a965cd0c4cad553ce85ac239da874200083129"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_memcheck.log",
+      "sha256": "97bebfd7f541df269f51244f6f944ff93ed09f225c51920dbdc0dd35c11ae597"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_replay.json",
+      "sha256": "c727023d7cef0b097126dfee53b6c83cc07cae678f3f8cc1e9d86aa0efb55aca"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_replay.json.bin",
+      "sha256": "133f46743dbe4d70f40e088f45a965cd0c4cad553ce85ac239da874200083129"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_replay.log",
+      "sha256": "0089570c75723e0fa322f49361bd80a33378551d1429e77804e9e7f6e6fed840"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_synccheck.json",
+      "sha256": "c727023d7cef0b097126dfee53b6c83cc07cae678f3f8cc1e9d86aa0efb55aca"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_synccheck.json.bin",
+      "sha256": "133f46743dbe4d70f40e088f45a965cd0c4cad553ce85ac239da874200083129"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/cubic_level1_join_synccheck.log",
+      "sha256": "97bebfd7f541df269f51244f6f944ff93ed09f225c51920dbdc0dd35c11ae597"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_device.json",
+      "sha256": "5fee878b5171a1378f5653481eb112d6166fab1e0508ea6d68dd5226b187834c"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_device.json.bin",
+      "sha256": "e4da6b1a2e203b980428cf91aa240cf95e9a5b94eeacffe26b6c984c785bc93c"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_device.log",
+      "sha256": "d5dcde5b54c8f5ecb3f7124043839c93d64939f949c3eba20701ab289d85d7c8"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_memcheck.json",
+      "sha256": "5fee878b5171a1378f5653481eb112d6166fab1e0508ea6d68dd5226b187834c"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_memcheck.json.bin",
+      "sha256": "e4da6b1a2e203b980428cf91aa240cf95e9a5b94eeacffe26b6c984c785bc93c"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_memcheck.log",
+      "sha256": "819a4c5ddec08083f6899621212dfd7512c03cd73fd33655fce949439c227607"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_replay.json",
+      "sha256": "5fee878b5171a1378f5653481eb112d6166fab1e0508ea6d68dd5226b187834c"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_replay.json.bin",
+      "sha256": "e4da6b1a2e203b980428cf91aa240cf95e9a5b94eeacffe26b6c984c785bc93c"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_replay.log",
+      "sha256": "d5dcde5b54c8f5ecb3f7124043839c93d64939f949c3eba20701ab289d85d7c8"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_synccheck.json",
+      "sha256": "5fee878b5171a1378f5653481eb112d6166fab1e0508ea6d68dd5226b187834c"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_synccheck.json.bin",
+      "sha256": "e4da6b1a2e203b980428cf91aa240cf95e9a5b94eeacffe26b6c984c785bc93c"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/deduction_synccheck.log",
+      "sha256": "819a4c5ddec08083f6899621212dfd7512c03cd73fd33655fce949439c227607"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/device_report.json",
+      "sha256": "a755761be224e131cca8afa00808c034597acc641d5f7b4cfd14dff86bb2cff4"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/device_report.json.bin",
+      "sha256": "2da1dd7d514c9230fe10ab3bba7d29b6929bc5fc1ad851e100522d83b1bc9ab7"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/device_report.log",
+      "sha256": "a82285ffc42e9303aeb9268fa23e394b086ea0b7996073e8bb18e1cb39b09de2"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/input_certificate_index.json",
+      "sha256": "8fc0496f685608bcf1c407396750363f4dc0115ebc7bd2a0a0f06d40d3f65bd6"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/memcheck.log",
+      "sha256": "02d30381e3f7258a1b4ac7383302c5c70ac9b7a18493a926a3e05375a8bb993b"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/memcheck_report.json",
+      "sha256": "a755761be224e131cca8afa00808c034597acc641d5f7b4cfd14dff86bb2cff4"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/memcheck_report.json.bin",
+      "sha256": "2da1dd7d514c9230fe10ab3bba7d29b6929bc5fc1ad851e100522d83b1bc9ab7"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/raw_spinor_device.json",
+      "sha256": "1f0b5d013e96252d24874bea3b559a0c4860f62c66fa22c9f8ffba85b6dc5389"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/raw_spinor_device.log",
+      "sha256": "bb347fe7812242eb3ee00060a0dadbbaa5f01a639353150ef2d0145fd24d7bf2"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/raw_spinor_memcheck.json",
+      "sha256": "1f0b5d013e96252d24874bea3b559a0c4860f62c66fa22c9f8ffba85b6dc5389"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/raw_spinor_memcheck.log",
+      "sha256": "e60141358685baff4b9383b1ee099aaa276118cba9f595d30dce7cf4fef0f1ef"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/raw_spinor_replay.json",
+      "sha256": "1f0b5d013e96252d24874bea3b559a0c4860f62c66fa22c9f8ffba85b6dc5389"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/raw_spinor_replay.log",
+      "sha256": "bb347fe7812242eb3ee00060a0dadbbaa5f01a639353150ef2d0145fd24d7bf2"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/raw_spinor_synccheck.json",
+      "sha256": "1f0b5d013e96252d24874bea3b559a0c4860f62c66fa22c9f8ffba85b6dc5389"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/raw_spinor_synccheck.log",
+      "sha256": "e60141358685baff4b9383b1ee099aaa276118cba9f595d30dce7cf4fef0f1ef"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/replay_report.json",
+      "sha256": "a755761be224e131cca8afa00808c034597acc641d5f7b4cfd14dff86bb2cff4"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/replay_report.json.bin",
+      "sha256": "2da1dd7d514c9230fe10ab3bba7d29b6929bc5fc1ad851e100522d83b1bc9ab7"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/replay_report.log",
+      "sha256": "d94457f877f33089086ec1cf7174e2a6633bb5e6a919f2114cfd23c14711f646"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/synccheck.log",
+      "sha256": "f27b335b4f4584d9030778c6e09c612de5adbc3a98312e27edc20188ec9c10fc"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/synccheck_report.json",
+      "sha256": "a755761be224e131cca8afa00808c034597acc641d5f7b4cfd14dff86bb2cff4"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/synccheck_report.json.bin",
+      "sha256": "2da1dd7d514c9230fe10ab3bba7d29b6929bc5fc1ad851e100522d83b1bc9ab7"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_device.json",
+      "sha256": "e6fffb9605e710e71605a7b4e6b5048b803aca4b2d878381664bbd06effa0db3"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_device.json.bin",
+      "sha256": "19b78a85ae93602406a33cf91bd2a1d9a73a147a5e2d0be8eca728d59de35beb"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_device.log",
+      "sha256": "9dbfe3bd20372c8f1992da8cd0d8c0f20f8ed0febb89109dd961d208b2ae35a7"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_memcheck.json",
+      "sha256": "e6fffb9605e710e71605a7b4e6b5048b803aca4b2d878381664bbd06effa0db3"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_memcheck.json.bin",
+      "sha256": "19b78a85ae93602406a33cf91bd2a1d9a73a147a5e2d0be8eca728d59de35beb"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_memcheck.log",
+      "sha256": "dbf3c6633e941179155470c41762ec0c8eb97869c7ad1e13d190c47ca8be1324"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_replay.json",
+      "sha256": "e6fffb9605e710e71605a7b4e6b5048b803aca4b2d878381664bbd06effa0db3"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_replay.json.bin",
+      "sha256": "19b78a85ae93602406a33cf91bd2a1d9a73a147a5e2d0be8eca728d59de35beb"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_replay.log",
+      "sha256": "9dbfe3bd20372c8f1992da8cd0d8c0f20f8ed0febb89109dd961d208b2ae35a7"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_synccheck.json",
+      "sha256": "e6fffb9605e710e71605a7b4e6b5048b803aca4b2d878381664bbd06effa0db3"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_synccheck.json.bin",
+      "sha256": "19b78a85ae93602406a33cf91bd2a1d9a73a147a5e2d0be8eca728d59de35beb"
+    },
+    {
+      "path": "results/complete_higher_susy_action_v1/weights_synccheck.log",
+      "sha256": "dbf3c6633e941179155470c41762ec0c8eb97869c7ad1e13d190c47ca8be1324"
+    },
+    {
+      "path": "results/cubic_level1_rational_join_v1/probe",
+      "sha256": "f924dd62dedc0e12b6e62f4f6833b3f8b637a4e84c6b0bf14b3084001cf41165"
+    },
+    {
+      "path": "results/euler_factor_26_v1/report.json",
+      "sha256": "42eb2a69a1221a712719e3341abd0316655a0e2d040b04a45daee4427abb4964"
+    },
+    {
+      "path": "results/euler_factor_26_v1/retrieval_audit.json",
+      "sha256": "245ac1d8d484c017f2ee3ae9bdcc9a6b01bde66e02ac296e8d1bbffc5b73167f"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/report.json",
+      "sha256": "5e4f5d26def2fb73806851ab82943595bc390f9ba1195e8c2c022fcb2b71f03b"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/retrieval_audit.json",
+      "sha256": "39fb54ffcaab9c59e3d18866b7eb76caef087251bca2a0cf7044663599f0e338"
+    },
+    {
+      "path": "results/euler_factor_null_replay_v1/report.json",
+      "sha256": "d312d10a643c267db8fe3aa9c3d90ea1cd29c06f129460e4196c74499f9e1159"
+    },
+    {
+      "path": "results/euler_factor_null_replay_v1/retrieval_audit.json",
+      "sha256": "b85c824ab736856d385b9f22658426387a642b702ace32a797c439ae2ff05794"
+    },
+    {
+      "path": "results/fermion_finite_gauge_resolution_v1/report.json",
+      "sha256": "42de114670ab71f333e094d99890f6bde33f2594dc0f7ebda88417e6097d4f8e"
+    },
+    {
+      "path": "results/fermion_finite_gauge_resolution_v1/retrieval_audit.json",
+      "sha256": "3255b04d0e164398fc23595764098cf8e6951239e77e3b106c834ed875b7024b"
+    },
+    {
+      "path": "results/fermion_fourform_cubic_homotopy_v1/report.json",
+      "sha256": "0b578ee5af18c352b1e47fec2f67e57e1dd37357a7c70b0a13933a900c19abf6"
+    },
+    {
+      "path": "results/fermion_fourform_cubic_homotopy_v1/retrieval_audit.json",
+      "sha256": "c9802030c39714ba4302f9e2c7dc8368102ae16e61e0f5077b782ff8c04821ff"
+    },
+    {
+      "path": "results/fermion_fourform_susy_chain_v1/report.json",
+      "sha256": "17a874d6569acee32f4c1c73d8cee19dd096b88c44f127f47f2c7b2b95572119"
+    },
+    {
+      "path": "results/fermion_fourform_susy_chain_v1/retrieval_audit.json",
+      "sha256": "f1733d90b9d59d3ea5f257c3cd9d2fb5e1364c1f9fdb04a576ff0c5ad4bbda29"
+    },
+    {
+      "path": "results/fermion_quadratic_closure_homotopy_v1/report.json",
+      "sha256": "4080d7b37907a63676f2d3e60336e1b295f48431c7577dcf8ff8aaa1f23a9bc5"
+    },
+    {
+      "path": "results/fermion_quadratic_closure_homotopy_v1/retrieval_audit.json",
+      "sha256": "3c790e38e731e1a8d786b7b9dae24b1361403c1e53171980a9c87608f413b5dc"
+    },
+    {
+      "path": "results/fermion_quadratic_lifting_inverse_v1/report.json",
+      "sha256": "88cbac879bfe339de25b1e3e02cac0e3e66bfa4e91e223d4eeb773d46de2cfbc"
+    },
+    {
+      "path": "results/fermion_quadratic_lifting_inverse_v1/retrieval_audit.json",
+      "sha256": "57388ac316e7f5655ac33ac178d74feb6f104fecfdc58c465ad3554068091bdc"
+    },
+    {
+      "path": "results/fermion_weyl_susy_chain_v1/report.json",
+      "sha256": "bc3840b42e261ffded52804ea0c3925187c365ea7767bcadcd79ba45e74520b4"
+    },
+    {
+      "path": "results/fermion_weyl_susy_chain_v1/retrieval_audit.json",
+      "sha256": "bfa13dc875788eeda03157e68c5eabf990e860463f39b5fb660e052e62bc16bd"
+    },
+    {
+      "path": "results/fourd_chiral_splitting_benchmark_v1/report.json",
+      "sha256": "5be7c839f36f8d16360e62a3f5042238e6e46ca93628e3261d842a56f434200b"
+    },
+    {
+      "path": "results/fourd_chiral_splitting_benchmark_v1/retrieval_audit.json",
+      "sha256": "fc0392b72b323351d8e1a1de125b19b041732dcea2ff98effd2b5f213f3a62a5"
+    },
+    {
+      "path": "results/fourd_supergravity_gauge_benchmark_v1/report.json",
+      "sha256": "44039f95105ac3d4c8143cb5b71ca4bf6d757b59ee2386e201e153417a13dda9"
+    },
+    {
+      "path": "results/fourd_supergravity_gauge_benchmark_v1/retrieval_audit.json",
+      "sha256": "29f6dc4db3ada2b6c5b2a4ca544860fcb4958e828c75bee92c4381d04ef7c958"
+    },
+    {
+      "path": "results/fourform_fermion_susy_chain_v1/report.json",
+      "sha256": "b80c92a0da640289f893599221ce78f9b23e134ee6a5ba25675390947bfd086a"
+    },
+    {
+      "path": "results/fourform_fermion_susy_chain_v1/retrieval_audit.json",
+      "sha256": "63d68a159420e38c27b7297f89b32357f7cb9a3cb1ab55700cfc8426943b93ef"
+    },
+    {
+      "path": "results/fourform_finite_seed_homotopy_v1/report.json",
+      "sha256": "22de4bcabb378f81f6be9c0e255da6b10b4c89d9bfd4f69275cc17be6a35b2de"
+    },
+    {
+      "path": "results/fourform_finite_seed_homotopy_v1/retrieval_audit.json",
+      "sha256": "0f688e3888a2e5c1c4fb3f64d29506d79010122267db3eeb5d92288c046283d8"
+    },
+    {
+      "path": "results/fourform_higher_gauge_resolution_v1/report.json",
+      "sha256": "65d31677df06b2bd0f9ec983475a6c8f2a1d25f9fc3a9604f0cd2523e2702114"
+    },
+    {
+      "path": "results/fourform_higher_gauge_resolution_v1/retrieval_audit.json",
+      "sha256": "e601f94502bf4f4639af38e125103c0d51f20fe3aa6b34a501dc552366f16b33"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/report.json",
+      "sha256": "c24dd3c1f18f3a850390108dad33ab8150c1b95635f119ca3122eabb6d0501cf"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/retrieval_audit.json",
+      "sha256": "2135725bb023d9b967ecc01ce51391e03b92097aebbe2cee99da9e5494c9e791"
+    },
+    {
+      "path": "results/fourform_quadratic_closure_homotopy_v1/report.json",
+      "sha256": "f495e7449a4f3973c5835898fb313c7f77949541ec19b3bcababae5d17bf6dfc"
+    },
+    {
+      "path": "results/fourform_quadratic_closure_homotopy_v1/retrieval_audit.json",
+      "sha256": "0ede8f80b030ae1edd2ece4a3574ba186fa166d8246160d20103f3e09897c3df"
+    },
+    {
+      "path": "results/fourform_weyl_strict_closure_v1/report.json",
+      "sha256": "8e2215ae4af08630dfafa6e0e67bd135ac772c91e5307175c603aa726da309a1"
+    },
+    {
+      "path": "results/fourform_weyl_strict_closure_v1/retrieval_audit.json",
+      "sha256": "f3075d69a5b96627de1cb27c09d93a699a35cd24790916d2b59cf87894c9ff72"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/retrieval_audit.json",
+      "sha256": "a961f1f92e166538aab7fc0a1c206c05e0c0847eb3207819ae78d690d96608d4"
+    },
+    {
+      "path": "results/higher_charge_orbits_v1/report.json",
+      "sha256": "03b4f9e18667cf43090f5a72c1ea7de8bd6693e0476df8e2e1d964d65236a537"
+    },
+    {
+      "path": "results/higher_charge_orbits_v1/retrieval_audit.json",
+      "sha256": "ec7fc3054700d8da9183e7f80547aa78220de8854de4fab4bd0efc8227a5033d"
+    },
+    {
+      "path": "results/massless_cl16_positive_control_v1/report.json",
+      "sha256": "dd164c77b9e720f1636e0c842a8c4f1e89d2464d303e3776b9dd7cdfbcd89dfe"
+    },
+    {
+      "path": "results/massless_cl16_positive_control_v1/retrieval_audit.json",
+      "sha256": "edca7d9a88128ca1b23a3920bfdc3553f84c93d255b22df191feaeb1cfd6d573"
+    },
+    {
+      "path": "results/null_offshell_closure_defect_v1/report.json",
+      "sha256": "59b6fae0fa877972474854a41a07bac14dd02d2d9938c948bdbbc3825af11f78"
+    },
+    {
+      "path": "results/null_offshell_closure_defect_v1/retrieval_audit.json",
+      "sha256": "81c672b6c07ee1528e53d023eb18ff886737fe412bf6a61354acff083385ca47"
+    },
+    {
+      "path": "results/physical_cartan_gauge_relations_v1/report.json",
+      "sha256": "0d5b470ed225239fc7dffd535ba8f1d0f08831a7d6bff98df9d795d81c2c5ad1"
+    },
+    {
+      "path": "results/physical_cartan_gauge_relations_v1/retrieval_audit.json",
+      "sha256": "66e48c18c501e58ed7927be069dc2cc90835a61188f1ebc81f990876c21cfaad"
+    },
+    {
+      "path": "results/physical_curvature_chain_map_v1/report.json",
+      "sha256": "66f896bade4acafccbedd8f1138b57a0878c1ee83ee5caab941155cd0c927911"
+    },
+    {
+      "path": "results/physical_curvature_chain_map_v1/retrieval_audit.json",
+      "sha256": "d605a057ed70bdf5d7644f28d1f1610dcea721b25b02e27d4806a2d1a46ab404"
+    },
+    {
+      "path": "results/physical_curved_closure_deduction_v1/probe",
+      "sha256": "9c805d5070e7915add4792df8eeab72a39fd145afb86ee1f3d6e0c1b9af303a3"
+    },
+    {
+      "path": "results/physical_module_regularity_v1/report.json",
+      "sha256": "2e92b44d7094c61e755c3aeb0952bdd91193a11452f8c019539cdff8f68fd139"
+    },
+    {
+      "path": "results/physical_module_regularity_v1/retrieval_audit.json",
+      "sha256": "e9b5157f8fe7e7d9c3cb4bdc252b41684ef4066cb378d456bcffc1973bc011bc"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/report.json",
+      "sha256": "b02930eb3ffdf9f2431f218b5320ba49933d718d377c8bf7df6f4b8a2bf5c9e6"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/retrieval_audit.json",
+      "sha256": "775e8b822b79000a416f80ece1b46300c8b016d0db72518107288716a3ba04b9"
+    },
+    {
+      "path": "results/physical_null_susy_closure_v1/report.json",
+      "sha256": "b7e8d361998bd0977cdfb4a5a3555ddbdca4b265858dbe7ab831b27ff1fefb60"
+    },
+    {
+      "path": "results/physical_null_susy_closure_v1/retrieval_audit.json",
+      "sha256": "44a47bf84a0ad5b20f941d1dff98b124be969320c2f5d687bf2f70e371aad434"
+    },
+    {
+      "path": "results/physical_parameter_susy_lifts_v1/report.json",
+      "sha256": "8e33fc3f3e669b9b2439e99bf30f03c648500812957e87870c3a5b8c33f3cec2"
+    },
+    {
+      "path": "results/physical_parameter_susy_lifts_v1/retrieval_audit.json",
+      "sha256": "5cd2fe61811035dae848fde3e9d4266959c5234ee21700f112a8abf645eb39d1"
+    },
+    {
+      "path": "results/physical_polynomial_section_generators_v1/report.json",
+      "sha256": "c87fde36d9b88a002b3a6ad7384b86e5cf00e3f8059c1d78af6ecd284ca8a4db"
+    },
+    {
+      "path": "results/physical_polynomial_section_generators_v1/retrieval_audit.json",
+      "sha256": "ae22ab3bc8c1742e63b740fcb1ab66d3d7d6cd5277f5975984c935469759f0ad"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/report.json",
+      "sha256": "543653f120c72274c61c8ad217c44b08512420a508d7076598752dd272f55775"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/retrieval_audit.json",
+      "sha256": "b7f7c27190a4b9ceb1a74235ee28c551cf396d1e56b8d75dce1993789c70bfe3"
+    },
+    {
+      "path": "results/physical_susy_arity_bound_v1/report.json",
+      "sha256": "a2b84877914574959900cd72840c8f0c3606a380c9cf110466a7251d6661b41e"
+    },
+    {
+      "path": "results/physical_susy_arity_bound_v1/retrieval_audit.json",
+      "sha256": "0824b8c114a55a8a8cee45de901bc30486eeca50ba73b22c497794f544d4f733"
+    },
+    {
+      "path": "results/quartic_charge_orbits_v1/report.json",
+      "sha256": "32a7d5f80750145fc5d6f010a746edfd0ac105e528a982a2f1a40d64ef9257c2"
+    },
+    {
+      "path": "results/quartic_charge_orbits_v1/retrieval_audit.json",
+      "sha256": "b7031e1adcfe125178eb12080824deb680066c1ea09fa3d3e8719c735baee626"
+    },
+    {
+      "path": "results/quartic_charge_products_probe_v1/probe",
+      "sha256": "bc37c3acbd4cea55e331124659067b22c487e5ef7f871427656abb37f7a3ee61"
+    },
+    {
+      "path": "results/quartic_charge_products_probe_v1/report.json.bin",
+      "sha256": "19b78a85ae93602406a33cf91bd2a1d9a73a147a5e2d0be8eca728d59de35beb"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/report.json",
+      "sha256": "9bfb1e11f6b040562bad74190f203273b4604c2eecd678517db88384b7ae0d4f"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/retrieval_audit.json",
+      "sha256": "47845e9b95b468ddbbb4408f9e91fc534457d5878d5126a2aab1312cac8ed99c"
+    },
+    {
+      "path": "results/scalar_gravitino_polynomial_lift_v1/report.json",
+      "sha256": "07ec51ea6125cd0efbfeb43be1d149aa4aaa479c4e2efec566debd1850e57daf"
+    },
+    {
+      "path": "results/scalar_gravitino_polynomial_lift_v1/retrieval_audit.json",
+      "sha256": "9828d038cf891e8ad9d21d91c2974f3d7a857e68ff56161755b8797126a0206e"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/report.json",
+      "sha256": "713a409e895fd865142025ea9aee363c4b372927e4ccfdf117dad4da70104214"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/retrieval_audit.json",
+      "sha256": "05d52d2d8bef15553b0433aa01b0c6b847f2a8ca8b4e29e883aa68c0609f9512"
+    },
+    {
+      "path": "results/scalar_null_covariant_seed_v1/report.json",
+      "sha256": "0d912d3c21bbfb7bf79e31254a4eb334325d573d3e71d2c99299695256e5d9a7"
+    },
+    {
+      "path": "results/scalar_null_covariant_seed_v1/retrieval_audit.json",
+      "sha256": "7f54689a0f461138bca75e5c5fca5e09ea709a07b63181f702c697379be4c74e"
+    },
+    {
+      "path": "results/scalar_null_subquotient_v1/report.json",
+      "sha256": "2f7d9740eb2d02a5ecabb3970d6e7af8b9e93125511d13b9d772648a6c3722ff"
+    },
+    {
+      "path": "results/scalar_null_subquotient_v1/retrieval_audit.json",
+      "sha256": "859861684d7aa55aae35eb82ee3d63573eb6fdafe19d7d8d53d1f38053e468ba"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/report.json",
+      "sha256": "b61331d0f9fa804622b56198cea7a5629cf14a8b9755e654c4d6b46545acb343"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/retrieval_audit.json",
+      "sha256": "c958b68c0ddc85d2704b5a1f424d5e18f6ae49d9740d7720c781289e378ff9db"
+    },
+    {
+      "path": "results/scalar_source_saturation_homotopy_v1/report.json",
+      "sha256": "6ce7c12b929dfd0598a52a3b0e4c1792c2f68e0b5d828b6a6436966374fb2335"
+    },
+    {
+      "path": "results/scalar_source_saturation_homotopy_v1/retrieval_audit.json",
+      "sha256": "10ce6b62d1f99348257be2aa1edc8d822ea9a9979b62cb5812f6ecab2cc85fcd"
+    },
+    {
+      "path": "results/scalar_theta14_fourform_v1/report.json",
+      "sha256": "d6d26572ab7fee48a3d5009eafe2f2193cbe6cbc5f41a3d1b0ef62b2c2e7b037"
+    },
+    {
+      "path": "results/scalar_theta14_fourform_v1/retrieval_audit.json",
+      "sha256": "0de4585920405fc7b08304a4592582ec22d5f9f6da074781eeb5b3fe9a515e59"
+    },
+    {
+      "path": "results/scalar_theta14_zero_weyl_v1/report.json",
+      "sha256": "8a022d87758f929d93d9d82c90876963dc87f005bb029e10d9fb20c27e480bff"
+    },
+    {
+      "path": "results/scalar_theta14_zero_weyl_v1/retrieval_audit.json",
+      "sha256": "071b78ea75a5cbec5b4ee5294265fc144ecae47483690fa81824a0c4e7cdc2b5"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/report.json",
+      "sha256": "6ebdc59d92bf8bb48b9ae90ff7bd7dce64e749dec525b1e6d429726f41b50208"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "71a255b070784fd7ce9506e509043b07ca8445c9a67c1c5c7b35bb0c24d589f5"
+    },
+    {
+      "path": "results/scalar_theta16_fourform_v1/report.json",
+      "sha256": "93bfd1313587b8dcaae87b09ebeb69897cb8c793342d072a52f0822bd235cfc0"
+    },
+    {
+      "path": "results/scalar_theta16_fourform_v1/retrieval_audit.json",
+      "sha256": "2bbbf4beafedb3d5bc5d7f8482f04e06a9c0e83830b2344b95da196f21141fa5"
+    },
+    {
+      "path": "results/scalar_theta16_weyl_v1/report.json",
+      "sha256": "69fedbb37d0f095f34a54098ca2760d7f580699091761c5c001aa70610c3dfa3"
+    },
+    {
+      "path": "results/scalar_theta16_weyl_v1/retrieval_audit.json",
+      "sha256": "c108e7c220d1b8d77a812eff3892a7bc3fb18bfcc5e2bbae9736cc860c6ec67e"
+    },
+    {
+      "path": "results/scalar_theta17_two_derivative_fermion_v1/report.json",
+      "sha256": "7c5442cd2245694c631172aeebeccbd241913f1c743eedd3e3ba0e95cdfc505b"
+    },
+    {
+      "path": "results/scalar_theta17_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "8b00e27f083e168425562637bde407285caa91dc6baa7976a3c7b9662e1570f3"
+    },
+    {
+      "path": "results/scalar_theta18_fourform_v1/report.json",
+      "sha256": "459e3e317f9152a490836860f077a86018d0ebfc140dea24bcfd27a4b4d810c3"
+    },
+    {
+      "path": "results/scalar_theta18_fourform_v1/retrieval_audit.json",
+      "sha256": "a26ec286162ab1641d18af24fd75441808c363945b32b6126f805fd06c1305e6"
+    },
+    {
+      "path": "results/scalar_theta18_weyl_v1/report.json",
+      "sha256": "1cde64fe8daa14c04cc47a0f00a7febe37e440e9ad4de4327a7545f46ecc9a66"
+    },
+    {
+      "path": "results/scalar_theta18_weyl_v1/retrieval_audit.json",
+      "sha256": "98601dd1a9ed99ae6429a1aa2438f9f28c29066b2518a7e71157fb638037c0f7"
+    },
+    {
+      "path": "results/scalar_theta19_two_derivative_fermion_v1/report.json",
+      "sha256": "399c8170d81b8db1629d65a8d6c9c12bb022afda818ee0766e80a9a91d20c132"
+    },
+    {
+      "path": "results/scalar_theta19_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "1538c935e9484ae916e612159186dcc8131f321c13b87a3dd5eabac30f3ddb0f"
+    },
+    {
+      "path": "results/scalar_theta20_fourform_v1/report.json",
+      "sha256": "ad30b7fc7896649fa8f5a3a4a802484709935119253c38ab0cfb999590781941"
+    },
+    {
+      "path": "results/scalar_theta20_fourform_v1/retrieval_audit.json",
+      "sha256": "05d439728c9761c34ffb4854e7fbef88b1c31cc457366732d0e364712c97507f"
+    },
+    {
+      "path": "results/scalar_theta20_weyl_v1/report.json",
+      "sha256": "a73b8b8215d82695ee183d5361036272aa431a593ea15530be9545b7297363a6"
+    },
+    {
+      "path": "results/scalar_theta20_weyl_v1/retrieval_audit.json",
+      "sha256": "b42b4243edce5b7f34cfa5fbfdbdd7f24d5bf64a29ca2f390f40c145986b9e83"
+    },
+    {
+      "path": "results/scalar_theta21_two_derivative_fermion_v1/report.json",
+      "sha256": "5051ebcad6f53c9012bcadd2940adf49e4ab6e02ceef42b7936aa39063788719"
+    },
+    {
+      "path": "results/scalar_theta21_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "bb5ed173355ff536cb565e455d178b554abc2f2dc517155e711fce38a1ecc2ce"
+    },
+    {
+      "path": "results/scalar_theta22_fourform_v1/report.json",
+      "sha256": "f3e74086dd559699e8f6eca9dc3c519f133682280f1875a564808326915e66ad"
+    },
+    {
+      "path": "results/scalar_theta22_fourform_v1/retrieval_audit.json",
+      "sha256": "12071c5c581a19bfabd0a4215390cf6d724fd5568557f71d31d9ad040ea92297"
+    },
+    {
+      "path": "results/scalar_theta22_weyl_v1/report.json",
+      "sha256": "94df2411f78d02c29d81a9e2179c6d1bfb76a5ca15422f871e772245db897837"
+    },
+    {
+      "path": "results/scalar_theta22_weyl_v1/retrieval_audit.json",
+      "sha256": "20d48acf8dbacc9881157bd6292e10c89812c969d480c66391e569870141eb55"
+    },
+    {
+      "path": "results/scalar_theta23_two_derivative_fermion_v1/report.json",
+      "sha256": "e759dbfdceb5219f72eb5b1b441c2709f5e63512e3546216ba99c0b282b19483"
+    },
+    {
+      "path": "results/scalar_theta23_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "31ebeaacb619cbf81882b967a208865c3e6e60b3fb1f325d9ccc20d94fd9018f"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/report.json",
+      "sha256": "bb50b39bae9bd21a555f490b1e8bb9414633c73457e2f12fca1bc9bb77ca324b"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/retrieval_audit.json",
+      "sha256": "0d5f35fd434c3e53f28768a65b40c4526722d6a6cd28ce7189aea789db32a6d3"
+    },
+    {
+      "path": "results/scalar_theta24_dressed_obstruction_v1/report.json",
+      "sha256": "ca7a2a003fd228ddcbf4cb0008323cc050a35299789706cbb6f470c49606b484"
+    },
+    {
+      "path": "results/scalar_theta24_dressed_obstruction_v1/retrieval_audit.json",
+      "sha256": "68199cb9917837e28f33303d5dbd301bb15ef17503bb740907ccaf1bbe37f3ab"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/report.json",
+      "sha256": "fb39592747e51da2e0399bdc0e52d463c8012f7d4c04e2004d7186c8c80452c8"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/retrieval_audit.json",
+      "sha256": "303d1cedfef73bd36789f21be7d132a2bb464e7d20560c298619c89051c45c73"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_weyl_v1/report.json",
+      "sha256": "33241122da50fded4dac4fcd5432afbcf29fe42582c1777e430e8e681f7bcc43"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_weyl_v1/retrieval_audit.json",
+      "sha256": "d1f8c4e80f969761db68e64b8c00c0986bf63e08bb7eb08bd211e79c74557001"
+    },
+    {
+      "path": "results/scalar_theta25_two_derivative_fermion_v1/report.json",
+      "sha256": "5928b54ad1fb5c9c212d0ece8c21f9e77361a249c8483ab778704b68a16f3c7c"
+    },
+    {
+      "path": "results/scalar_theta25_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "edfc862a4ab8b953dfab5ba0883ec88b8eebc86bb42794952b5c945d411b9a5f"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/report.json",
+      "sha256": "c01707d067fdeb2ede1c5587812fc2acb854eb5399844671ed9fd82ccf9da58f"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/retrieval_audit.json",
+      "sha256": "00c879befa35987ea472f6c84fc607682afd3dc59fd4e4cfa344eb6717becdea"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/report.json",
+      "sha256": "e48bb4a2e0f313cd7d0a40fe9c99ed24debfa8e05f0bdb1c169e29d343f9a49f"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/retrieval_audit.json",
+      "sha256": "2428b981a68028d5badb03527da05fd54b16576aa088599ba74e87999d7f5beb"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_weyl_v1/report.json",
+      "sha256": "9c3a72de9682005e80fde141a1832f4f932d98f369012d514d441f1d756c6f7a"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_weyl_v1/retrieval_audit.json",
+      "sha256": "29fcc359fbfbfd6498530c8d2268704a50bb693366b207602d7499ee9e5d17bf"
+    },
+    {
+      "path": "results/scalar_theta26_two_derivative_fourform_v1/report.json",
+      "sha256": "f1e211b112a6628f5de5875105ad3465b04ac977d3092041c877ac10da615a2d"
+    },
+    {
+      "path": "results/scalar_theta26_two_derivative_fourform_v1/retrieval_audit.json",
+      "sha256": "79f6c040719035ad2e97f0d285216a5fdf79eef4b0d3c7001c893e5bea900deb"
+    },
+    {
+      "path": "results/scalar_theta27_ambient_obstruction_v1/report.json",
+      "sha256": "a159d7b47da60acfbaed7c7018f5a466c61ceffc41ebb9d145fe7e702bb38cab"
+    },
+    {
+      "path": "results/scalar_theta27_ambient_obstruction_v1/retrieval_audit.json",
+      "sha256": "cafec209bf27982f1476bd9479361f4d90ad5a56bf7e7af89eabd3851322eb89"
+    },
+    {
+      "path": "results/scalar_theta27_character_inventory_v1/report.json",
+      "sha256": "0f538f19f713d946106986ba4cf9514b22240ec8699113f446cc2a687853051e"
+    },
+    {
+      "path": "results/scalar_theta27_character_inventory_v1/retrieval_audit.json",
+      "sha256": "9f6d49e6dc73b2d18e0635052c5ec8ed20c9c791114a3a445b6785e207523cb5"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/report.json",
+      "sha256": "096486a3d1c919d9d4ce37c14046755bed98f6ad1f4d1682cddbeddeadecb6c9"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/retrieval_audit.json",
+      "sha256": "029831b4e2911d905b65155badb22ac928d423ba9eb5ed90c8f5ab8dd3308590"
+    },
+    {
+      "path": "results/scalar_theta28_ambient_obstruction_v1/report.json",
+      "sha256": "d2d6810b7068361a49b4ef3d217bc0efedfbefcdc67bdc42fe25cbc530a01c15"
+    },
+    {
+      "path": "results/scalar_theta28_ambient_obstruction_v1/retrieval_audit.json",
+      "sha256": "265868ce8d6c0c78998277e606d88363029cd40da877274bd744d04b646f8ac6"
+    },
+    {
+      "path": "results/scalar_theta28_character_inventory_v1/report.json",
+      "sha256": "79a87f77bfc57a379ca0eb1b795641d66355d1d26549a9c123af08307aae50d2"
+    },
+    {
+      "path": "results/scalar_theta28_character_inventory_v1/retrieval_audit.json",
+      "sha256": "4fac105b78ade38e9ef7ca3d5b7d922cb7f04d39a9ad3d7a5fa824b8236f6b32"
+    },
+    {
+      "path": "results/scalar_theta28_dressed_fourform_v1/report.json",
+      "sha256": "8cca788264dcf8d48ef173599a89c2e2205be0ef44dda1f7e8f4972ebff1f856"
+    },
+    {
+      "path": "results/scalar_theta28_dressed_fourform_v1/retrieval_audit.json",
+      "sha256": "ecebed6689686a0e0b829aeae89f9de93233f12d00b09026c7ac26525d19f3d3"
+    },
+    {
+      "path": "results/scalar_theta28_dressed_inventory_v1/report.json",
+      "sha256": "3fcf9265ed6bf4c467cb1133bfc274bee2767bd3fb1094bd4f175302bda3dbf5"
+    },
+    {
+      "path": "results/scalar_theta28_dressed_inventory_v1/retrieval_audit.json",
+      "sha256": "43319125418f340405a2edd5eeeb7ca834a70f45bdc6242c3975ad7a498be6fa"
+    },
+    {
+      "path": "results/scalar_theta28_weyl_extension_v1/report.json",
+      "sha256": "d24db07e888afb541c85945cae9709ad17b2e8dfcb128a128e67e2a5b01b8ef3"
+    },
+    {
+      "path": "results/scalar_theta28_weyl_extension_v1/retrieval_audit.json",
+      "sha256": "428f38f567591965559420b3c8adc73d817de028a81f420e3d062b53a28295c6"
+    },
+    {
+      "path": "results/scalar_theta29_curvature_extension_v1/report.json",
+      "sha256": "4d3a63eaa36fd88a7fa9a0be2ac2f1c876b8934bff4a226bb685258a5d6e3768"
+    },
+    {
+      "path": "results/scalar_theta29_curvature_extension_v1/retrieval_audit.json",
+      "sha256": "5772ee41cdfdcc9dd71c6d6a69c709366cb47b7f52c4dff503d10e7d851cfa76"
+    },
+    {
+      "path": "results/scalar_two_derivative_assembly_v1/report.json",
+      "sha256": "336cfbde1343292113bde79ffa44c171f26b1d48887ad9a7dc4de4a5515d3401"
+    },
+    {
+      "path": "results/scalar_two_derivative_assembly_v1/retrieval_audit.json",
+      "sha256": "d95ae8f6954bf5dac007e35c771726985834eb60417747d6f414492604555159"
+    },
+    {
+      "path": "results/spinor_1760_bosonic_channels_v1/report.json",
+      "sha256": "660ec4570ca37cd34c0d845fd4ae3f446ac0657870f425d72cc7b16b76741bca"
+    },
+    {
+      "path": "results/spinor_1760_bosonic_channels_v1/retrieval_audit.json",
+      "sha256": "a4bbe77117e28c820c98083aa8e369d51a78aa1d3c366dd9209087f48d87c2ad"
+    },
+    {
+      "path": "results/supersymmetry_volume_projector_v1/report.json",
+      "sha256": "2cf755922dd31e7b14f6b460407cf889b09a6c14f3f924095635f8ef6613950c"
+    },
+    {
+      "path": "results/supersymmetry_volume_projector_v1/retrieval_audit.json",
+      "sha256": "3cf40757f18aa10c2ecf8fd2c0aa7ed8cb2754cbdd2d95fe83eca66bd57cb2f7"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/report.json",
+      "sha256": "d83950b4b663d1eebddf9fe1622e5599a3e4de106da27a242eda64a5d2f2703a"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/retrieval_audit.json",
+      "sha256": "fd13feb55fccb8b536d169271edbd33d72711d190041b3cc9cd729e9710d3dcb"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/report.json",
+      "sha256": "e4a0f35e0c59ea7f28a6f6c3cb1b048d51797d6829c08c63783201fe15897ff2"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/retrieval_audit.json",
+      "sha256": "fac4d7ea884f44a694c655913d78c19ebec78da380a4459337191d60d50c52c5"
+    },
+    {
+      "path": "results/weyl_constant_lifting_inverse_v1/report.json",
+      "sha256": "a0f9d0091a3244711ce028f9fd8673574c4145a449a6f774de20434f3b2ae6e0"
+    },
+    {
+      "path": "results/weyl_constant_lifting_inverse_v1/retrieval_audit.json",
+      "sha256": "ce5f15826c08f9ff1f69526dc1adbdb2592be3e66c10cdb15a5136322354ea7a"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_bottom_stream_v1/optimized_report.json.bin",
+      "sha256": "69562ce4e4cccaa2b30e123b9bd14e77c78f9342aea7d4569ef41754126b40a6"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_bottom_stream_v1/probe_optimized",
+      "sha256": "bbe499a32dea93267ee948dc4096875774d422dab11f35234975c1d24a7c1346"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_level1_probe_v1/full_report.json.bin",
+      "sha256": "4fb2619f3afcc470fe9d32246cba287b7f4c4d586c355516002e87c5a2a56380"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_tail_probe_v1/level2_full.json.bin",
+      "sha256": "5a62706140944163681af0d3ae7e7ca5baa722ac4b39065ef1fedec28bd36293"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_tail_probe_v1/level3_full.json.bin",
+      "sha256": "1ca4b33136fd90ba9a4f412e2affe20b9dd33073421bb07effd6cb5ac76fed93"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_tail_probe_v1/level4_full.json.bin",
+      "sha256": "492ac575f55343131c57391e524067df67d347e783804e9c6d84a8aa691e723d"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_tail_probe_v1/level5_full.json.bin",
+      "sha256": "d569e5ddba94c770e0f3592bf9554859dc78b48d7799d67043345cc0cad67884"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_tail_probe_v1/probe_tensor_final",
+      "sha256": "18501e394bc92d3219df84364fc3c8d186fa3767f182f9c6871d7860baf93bb2"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level0.json",
+      "sha256": "476a859cdf48dfa328a46b34ce9250e1b3525fc6f589835c4ea665c95b7f5649"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level0.json.bin",
+      "sha256": "69562ce4e4cccaa2b30e123b9bd14e77c78f9342aea7d4569ef41754126b40a6"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level0.log",
+      "sha256": "dd2208909dcdf7be2a4ee51669fff3b88e9fb6d1d6ad4960e2b7e9687fbe68ea"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level1.json",
+      "sha256": "5a19f95d1af20893555b23e4eedf9ff3cdb4ddb3e6c75c184aeb57b98d6c37a1"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level1.json.bin",
+      "sha256": "af451cd49faea1141470f81d52cabea96e191bedfad592550e342e861b5acd31"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level1.log",
+      "sha256": "dbea9ac327c9f666ffca7258018c48e9a1ad40a4ff5bb354bc9375252cab8028"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level2.json",
+      "sha256": "576d314553ff92e6af4786c3fdd2e487f90b06f5a64ed4fecc798ecdf2e0ed4e"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level2.json.bin",
+      "sha256": "5a62706140944163681af0d3ae7e7ca5baa722ac4b39065ef1fedec28bd36293"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level2.log",
+      "sha256": "804cfda6e398c149e52e745db1a480abf625487ae8634b4e3a6ca9885ca31549"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level3.json",
+      "sha256": "7be7154fa94e42ad6864bb4dcd5155b388e5db4a2ae0c55ffc3f63934b3ccd8e"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level3.json.bin",
+      "sha256": "1ca4b33136fd90ba9a4f412e2affe20b9dd33073421bb07effd6cb5ac76fed93"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level3.log",
+      "sha256": "5b2e15a6be2e1effc8c7086ad02e86af25a72eb5665e4e30f39cfe6187619815"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level4.json",
+      "sha256": "fea676e0555b8121ccfb8d23974dc4c0ebd7caa65549165788ae3d32c05a7514"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level4.json.bin",
+      "sha256": "492ac575f55343131c57391e524067df67d347e783804e9c6d84a8aa691e723d"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level4.log",
+      "sha256": "112679278fe9a1dd04574085f4f97e2b4ac7c251c650387db66e8d5f5787b69b"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level5.json",
+      "sha256": "044f13341a105ba36ebbff821b2fb21fbf1c48cce4a62043dd8cbd3be710c144"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level5.json.bin",
+      "sha256": "d569e5ddba94c770e0f3592bf9554859dc78b48d7799d67043345cc0cad67884"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level5.log",
+      "sha256": "ceb0f999e10e71015a26d38f052493bff2cbe47655f3a63493b74024cffd8b52"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level6.json",
+      "sha256": "d06d65bc2a8da9d6e5481b98e04a91288f58bce855259a1dff46f45c978514f5"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level6.json.bin",
+      "sha256": "dbddc0f159f2aae4a42b0a00359952d54df6081e316b9def5face519bc1c8a3f"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level6.log",
+      "sha256": "966787d1b107b307ef2e5e1378376b684146a7de8110fcbbe2f4f11a4e144f7f"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level7.json",
+      "sha256": "541f29269e993f972563b3e213854cfa4cbb19ddf22d54a0cb992a8084557192"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level7.json.bin",
+      "sha256": "c97d2749a99611e7251f95c08ec197b6e3c431ea6f224e09ac8cabfd09ca9f5b"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level7.log",
+      "sha256": "251cc8caaf955b823c64f810ff2e3eb20685b9d3776d04ff6a3c171418577538"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level8.json",
+      "sha256": "4f40fcf46499fddaa14563e2a2738bece83f80f5618e881daba159251c4f5e9d"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level8.json.bin",
+      "sha256": "98580b88448c6162c552d7c77008573f93cd3197eea224995edd9edca38f3d91"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/device_level8.log",
+      "sha256": "921c45a4e7971e82fd9e7799e7e367074b224247688daccb527d7eb69f4c288a"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/input_certificate_index.json",
+      "sha256": "8fc0496f685608bcf1c407396750363f4dc0115ebc7bd2a0a0f06d40d3f65bd6"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level0.json",
+      "sha256": "476a859cdf48dfa328a46b34ce9250e1b3525fc6f589835c4ea665c95b7f5649"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level0.json.bin",
+      "sha256": "69562ce4e4cccaa2b30e123b9bd14e77c78f9342aea7d4569ef41754126b40a6"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level0.log",
+      "sha256": "389efb5f292c4d7406c587670ef2013e66a755c5599178cf548b69ec5637bb01"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level1.json",
+      "sha256": "5a19f95d1af20893555b23e4eedf9ff3cdb4ddb3e6c75c184aeb57b98d6c37a1"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level1.json.bin",
+      "sha256": "af451cd49faea1141470f81d52cabea96e191bedfad592550e342e861b5acd31"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level1.log",
+      "sha256": "f5c5dda45b964e22fb6c9a44cd3b2bddbc455c1b31091f37f3fbc2f4e186db9b"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level2.json",
+      "sha256": "576d314553ff92e6af4786c3fdd2e487f90b06f5a64ed4fecc798ecdf2e0ed4e"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level2.json.bin",
+      "sha256": "5a62706140944163681af0d3ae7e7ca5baa722ac4b39065ef1fedec28bd36293"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level2.log",
+      "sha256": "902dad23f4c2688f124c1f9562cfb503b2c0469a4f24263affdb84b916b17ee3"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level3.json",
+      "sha256": "7be7154fa94e42ad6864bb4dcd5155b388e5db4a2ae0c55ffc3f63934b3ccd8e"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level3.json.bin",
+      "sha256": "1ca4b33136fd90ba9a4f412e2affe20b9dd33073421bb07effd6cb5ac76fed93"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level3.log",
+      "sha256": "2839c424688d5b3ea34d2e751e8aa0f3809c4450a432a65d115e21a28a9f3dd1"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level4.json",
+      "sha256": "fea676e0555b8121ccfb8d23974dc4c0ebd7caa65549165788ae3d32c05a7514"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level4.json.bin",
+      "sha256": "492ac575f55343131c57391e524067df67d347e783804e9c6d84a8aa691e723d"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level4.log",
+      "sha256": "0cbb9a7c97f8589ed4c99f83c6094b98a8ab2bd981a08b63c5c0fe00e175fe00"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level5.json",
+      "sha256": "044f13341a105ba36ebbff821b2fb21fbf1c48cce4a62043dd8cbd3be710c144"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level5.json.bin",
+      "sha256": "d569e5ddba94c770e0f3592bf9554859dc78b48d7799d67043345cc0cad67884"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level5.log",
+      "sha256": "f84e8a264b529a59387ded18c1b89354b215d37936fdf5cf26db77671c893b5a"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level6.json",
+      "sha256": "d06d65bc2a8da9d6e5481b98e04a91288f58bce855259a1dff46f45c978514f5"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level6.json.bin",
+      "sha256": "dbddc0f159f2aae4a42b0a00359952d54df6081e316b9def5face519bc1c8a3f"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level6.log",
+      "sha256": "61ede3d585edf407624d986eb389688888cf07831fb87e241c1ad6695a46e408"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level7.json",
+      "sha256": "541f29269e993f972563b3e213854cfa4cbb19ddf22d54a0cb992a8084557192"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level7.json.bin",
+      "sha256": "c97d2749a99611e7251f95c08ec197b6e3c431ea6f224e09ac8cabfd09ca9f5b"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level7.log",
+      "sha256": "63bc6145db847c7da68e5c70f2ee06905f5ca82423430a595236396e0ad64312"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level8.json",
+      "sha256": "4f40fcf46499fddaa14563e2a2738bece83f80f5618e881daba159251c4f5e9d"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level8.json.bin",
+      "sha256": "98580b88448c6162c552d7c77008573f93cd3197eea224995edd9edca38f3d91"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/memcheck_level8.log",
+      "sha256": "98bfce81e6757d9b9664c08192d1deab66afb18fa619ee0ff02fdebf364c9d74"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level0.json",
+      "sha256": "476a859cdf48dfa328a46b34ce9250e1b3525fc6f589835c4ea665c95b7f5649"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level0.json.bin",
+      "sha256": "69562ce4e4cccaa2b30e123b9bd14e77c78f9342aea7d4569ef41754126b40a6"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level0.log",
+      "sha256": "dd2208909dcdf7be2a4ee51669fff3b88e9fb6d1d6ad4960e2b7e9687fbe68ea"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level1.json",
+      "sha256": "5a19f95d1af20893555b23e4eedf9ff3cdb4ddb3e6c75c184aeb57b98d6c37a1"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level1.json.bin",
+      "sha256": "af451cd49faea1141470f81d52cabea96e191bedfad592550e342e861b5acd31"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level1.log",
+      "sha256": "33b42d55e99d360cdeb4dbceaa98be0bd92a5415882197e4b1ae6948eafd7aa7"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level2.json",
+      "sha256": "576d314553ff92e6af4786c3fdd2e487f90b06f5a64ed4fecc798ecdf2e0ed4e"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level2.json.bin",
+      "sha256": "5a62706140944163681af0d3ae7e7ca5baa722ac4b39065ef1fedec28bd36293"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level2.log",
+      "sha256": "357b5c47edc7fd7736ebfead1efa9f6dede49695758c884fca67800d26a66e7c"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level3.json",
+      "sha256": "7be7154fa94e42ad6864bb4dcd5155b388e5db4a2ae0c55ffc3f63934b3ccd8e"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level3.json.bin",
+      "sha256": "1ca4b33136fd90ba9a4f412e2affe20b9dd33073421bb07effd6cb5ac76fed93"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level3.log",
+      "sha256": "51a9eaa20a23ebc2902be8832dfe309c4463f4478c9c69b2ee4c4380db9027d1"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level4.json",
+      "sha256": "fea676e0555b8121ccfb8d23974dc4c0ebd7caa65549165788ae3d32c05a7514"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level4.json.bin",
+      "sha256": "492ac575f55343131c57391e524067df67d347e783804e9c6d84a8aa691e723d"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level4.log",
+      "sha256": "1a7e6309961194045efa4725f6a5198fce823e93144c9752dd22ce62ff53d4c7"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level5.json",
+      "sha256": "044f13341a105ba36ebbff821b2fb21fbf1c48cce4a62043dd8cbd3be710c144"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level5.json.bin",
+      "sha256": "d569e5ddba94c770e0f3592bf9554859dc78b48d7799d67043345cc0cad67884"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level5.log",
+      "sha256": "e5145ecf4a419cae22e6c3514de7cc35ef0e7ac50aeca359fa430c3172cbd5ae"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level6.json",
+      "sha256": "d06d65bc2a8da9d6e5481b98e04a91288f58bce855259a1dff46f45c978514f5"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level6.json.bin",
+      "sha256": "dbddc0f159f2aae4a42b0a00359952d54df6081e316b9def5face519bc1c8a3f"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level6.log",
+      "sha256": "c394c388c61039fa02464e314ce770d4f0c1391f17b378c70b826bb610ca4ffe"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level7.json",
+      "sha256": "541f29269e993f972563b3e213854cfa4cbb19ddf22d54a0cb992a8084557192"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level7.json.bin",
+      "sha256": "c97d2749a99611e7251f95c08ec197b6e3c431ea6f224e09ac8cabfd09ca9f5b"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level7.log",
+      "sha256": "e17555e797943ca9341944b6adac67758a3500c898eda1ed787c06b98de7bd95"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level8.json",
+      "sha256": "4f40fcf46499fddaa14563e2a2738bece83f80f5618e881daba159251c4f5e9d"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level8.json.bin",
+      "sha256": "98580b88448c6162c552d7c77008573f93cd3197eea224995edd9edca38f3d91"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/replay_level8.log",
+      "sha256": "c5cb436416d9bf8d26af9333e171bb49505ffa7cfbdd0c6ac35e9e784c179977"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level0.json",
+      "sha256": "476a859cdf48dfa328a46b34ce9250e1b3525fc6f589835c4ea665c95b7f5649"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level0.json.bin",
+      "sha256": "69562ce4e4cccaa2b30e123b9bd14e77c78f9342aea7d4569ef41754126b40a6"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level0.log",
+      "sha256": "389efb5f292c4d7406c587670ef2013e66a755c5599178cf548b69ec5637bb01"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level1.json",
+      "sha256": "5a19f95d1af20893555b23e4eedf9ff3cdb4ddb3e6c75c184aeb57b98d6c37a1"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level1.json.bin",
+      "sha256": "af451cd49faea1141470f81d52cabea96e191bedfad592550e342e861b5acd31"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level1.log",
+      "sha256": "c0952b86399d0dc8362a86ce3b99728b247dd9b11af5b009c5a8fabec2afa96a"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level2.json",
+      "sha256": "576d314553ff92e6af4786c3fdd2e487f90b06f5a64ed4fecc798ecdf2e0ed4e"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level2.json.bin",
+      "sha256": "5a62706140944163681af0d3ae7e7ca5baa722ac4b39065ef1fedec28bd36293"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level2.log",
+      "sha256": "8ae17dc45f1071698507814b07c3a4020f58ff9498d3021f16f12dc2dd2ccf6a"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level3.json",
+      "sha256": "7be7154fa94e42ad6864bb4dcd5155b388e5db4a2ae0c55ffc3f63934b3ccd8e"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level3.json.bin",
+      "sha256": "1ca4b33136fd90ba9a4f412e2affe20b9dd33073421bb07effd6cb5ac76fed93"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level3.log",
+      "sha256": "2a7a8d74ab35002c8fe8452ad5f103fc158c784858e37b990d808d3b53800957"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level4.json",
+      "sha256": "fea676e0555b8121ccfb8d23974dc4c0ebd7caa65549165788ae3d32c05a7514"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level4.json.bin",
+      "sha256": "492ac575f55343131c57391e524067df67d347e783804e9c6d84a8aa691e723d"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level4.log",
+      "sha256": "3fd4aa6ccc5818da8c45dd30379ed316cfedeafe1eaf4f6c10aaf8b99563643e"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level5.json",
+      "sha256": "044f13341a105ba36ebbff821b2fb21fbf1c48cce4a62043dd8cbd3be710c144"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level5.json.bin",
+      "sha256": "d569e5ddba94c770e0f3592bf9554859dc78b48d7799d67043345cc0cad67884"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level5.log",
+      "sha256": "65c9e1b0c102053992ce136a80153ce1112117eaaedc45b33c3316648da7837c"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level6.json",
+      "sha256": "d06d65bc2a8da9d6e5481b98e04a91288f58bce855259a1dff46f45c978514f5"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level6.json.bin",
+      "sha256": "dbddc0f159f2aae4a42b0a00359952d54df6081e316b9def5face519bc1c8a3f"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level6.log",
+      "sha256": "5d53e609abe964d55e24687c14417c05d609932d723c67cfbb0ce66dc2312b37"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level7.json",
+      "sha256": "541f29269e993f972563b3e213854cfa4cbb19ddf22d54a0cb992a8084557192"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level7.json.bin",
+      "sha256": "c97d2749a99611e7251f95c08ec197b6e3c431ea6f224e09ac8cabfd09ca9f5b"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level7.log",
+      "sha256": "b8b79464e61e898d75c5487aa6769df3f9307eafe10d8301145c28ad3a16aa56"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level8.json",
+      "sha256": "4f40fcf46499fddaa14563e2a2738bece83f80f5618e881daba159251c4f5e9d"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level8.json.bin",
+      "sha256": "98580b88448c6162c552d7c77008573f93cd3197eea224995edd9edca38f3d91"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/synccheck_level8.log",
+      "sha256": "784ab2088fc5d3a0081479d8a9d004c383dda03b45ead11a5f94feb4f8f425ae"
+    },
+    {
+      "path": "results/weyl_fermion_cubic_validation_v1/validation_report.json",
+      "sha256": "f00893e55b8e93d1fd37512f749b1c9592f9cfc02c6bfa35acebcbc14e88834d"
+    },
+    {
+      "path": "results/weyl_fermion_susy_chain_v1/report.json",
+      "sha256": "e0fab34a273755b35bd13f8f8d45c6c2e2f0b2fcab7740bb3bfa537f458cb92d"
+    },
+    {
+      "path": "results/weyl_fermion_susy_chain_v1/retrieval_audit.json",
+      "sha256": "7118395905869b73709dc9b1243a0993b38c2507f7b3f62a4095212393590921"
+    },
+    {
+      "path": "results/weyl_finite_gauge_resolution_v1/report.json",
+      "sha256": "63e7fb7916b56d6bb73319087d86d306c3c62b7584bdbd59ed47b493b48fed3f"
+    },
+    {
+      "path": "results/weyl_finite_gauge_resolution_v1/retrieval_audit.json",
+      "sha256": "671f2245e3466f6dbec3df09c1ddfed500d49bd41d940b21479694eddc43fc2a"
+    },
+    {
+      "path": "results/weyl_fourform_quadratic_homotopy_v1/report.json",
+      "sha256": "a66c653460563173842203899ac2124ecb1a87435d5d65d5b26852df1ec2c208"
+    },
+    {
+      "path": "results/weyl_fourform_quadratic_homotopy_v1/retrieval_audit.json",
+      "sha256": "8aad196d34f801074e4ac4fee2584263bca6600561a8efa18f3566c63a79b9b3"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_bottom_stream_v1/probe",
+      "sha256": "396f43acde0c6772bf54ec8cc73eb3d316814edb88282be3560a723b4c1c8d26"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_raw_check_v1/probe",
+      "sha256": "22f4f5c14d66989fbdf623ba31fc11330e548ae8bc85c7b76fb8f3e93b7c4c8d"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_tail_probe_v1/probe_level1",
+      "sha256": "306b16da3909710f0cdadd13e92d40ac6e4021701da749a9289cee05438dc7d2"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_tail_probe_v1/probe_level2",
+      "sha256": "d7b9ced249daed060618662715aaa0a27af2343cd19b16a9b7014335f99c7cb0"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_tail_probe_v1/probe_level3",
+      "sha256": "f8da5c51b12c4cf5e524383e1669912769222f8a97a30e78c5aa808b7999c535"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_tail_probe_v1/probe_level4",
+      "sha256": "57afacc13cd97d30d950630d8875cb0cd1e8c98e8415cf7826e3bafda51f2ff2"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_tail_probe_v1/probe_terminal",
+      "sha256": "4bd424a489dc35641d0b915f31c25a5d6ffb6a3706531f497cde9fd849c4b24b"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level0.json",
+      "sha256": "11fcc713b7b59fc06829c85f46541570393dd6f25fe0afbfce9b03a5bd9f1fc8"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level0.json.bin",
+      "sha256": "de667cdd77b699316c10b875c6d5b2f5e197677dc5bcd16b145a8fcac6b82d25"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level0.log",
+      "sha256": "d8c128c0999f0a4e61fad3c3bc16715b84864d7a74251040428bd0ba9e274193"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level1.json",
+      "sha256": "17cc95bc8cb5d56b77c6e4ae35126e7269b8eb6854968c2df5a3c9986c80a8ac"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level1.json.bin",
+      "sha256": "1df3580bde2c29e47799a298213350edf15d46c9ea6442bdc95c0deecd10ff11"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level1.log",
+      "sha256": "e1a8a5c2074a9283601a7abfebb581c1f39b33def3a73f106da7b86346c10bc2"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level2.json",
+      "sha256": "6a7b964f651a5535f54d1d8b257dfeb561c20f28c48e575a1e7b271993c147f7"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level2.json.bin",
+      "sha256": "fd9c6ac62c33bc1394ddab2a9ae636af4d91301d76f57ce31736777e7c56f585"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level2.log",
+      "sha256": "e241c5b81d980e7366f7e2ca6e67acd1c90f80915306c08b52ebb5faf36bfb5a"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level3.json",
+      "sha256": "78a54cdce726f1646038354c4cbae1473f749a989625fc437ef9019cc246db1a"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level3.json.bin",
+      "sha256": "bc1df8cd548967e490d624ce78e8efc97e620616a851f92cee5ef3595fcd8a32"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level3.log",
+      "sha256": "004df6b8b09e9b1260a82bbcf2131a868181345e7275e2f6b6588c32315281da"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level4.json",
+      "sha256": "2b6afb20f74bb4f665df8631bbf36a9ce78f30bc8063e577b256dbd003e77ac0"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level4.json.bin",
+      "sha256": "3c48aba3f8bf4f7a4698c65a48956f8f076edbda8953647f648f88b61192412b"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level4.log",
+      "sha256": "469d519a128d435d2a183f644d71d56923b5b26a9a9df271153435f170471c4c"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level5.json",
+      "sha256": "3c34ee80d42a6c4fad15e358ba30c52ff6cd1aebd1a1785f67d3195d71621675"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level5.json.bin",
+      "sha256": "db251802f3286775c5def8731eb83166467d14471f56550e93bf8ab3b12813ac"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/device_level5.log",
+      "sha256": "8552913971a40ad2c817ee6131a4d3f2841825fd797e0d5c038e4292dad99580"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/input_certificate_index.json",
+      "sha256": "8fc0496f685608bcf1c407396750363f4dc0115ebc7bd2a0a0f06d40d3f65bd6"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level0.json",
+      "sha256": "11fcc713b7b59fc06829c85f46541570393dd6f25fe0afbfce9b03a5bd9f1fc8"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level0.json.bin",
+      "sha256": "de667cdd77b699316c10b875c6d5b2f5e197677dc5bcd16b145a8fcac6b82d25"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level0.log",
+      "sha256": "7cbaf81f221d012d0900b52dd020a0962c8353b678ca041f8b06d26b08b0b09f"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level1.json",
+      "sha256": "17cc95bc8cb5d56b77c6e4ae35126e7269b8eb6854968c2df5a3c9986c80a8ac"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level1.json.bin",
+      "sha256": "1df3580bde2c29e47799a298213350edf15d46c9ea6442bdc95c0deecd10ff11"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level1.log",
+      "sha256": "dcf50b51cbdf09deae2470ac319c6080a32c9bff51dbaf3166f7df25eac9c392"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level2.json",
+      "sha256": "6a7b964f651a5535f54d1d8b257dfeb561c20f28c48e575a1e7b271993c147f7"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level2.json.bin",
+      "sha256": "fd9c6ac62c33bc1394ddab2a9ae636af4d91301d76f57ce31736777e7c56f585"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level2.log",
+      "sha256": "7555d468935f100086761ce39fdce44352bab84be16eedc26be63923ae2b8a87"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level3.json",
+      "sha256": "78a54cdce726f1646038354c4cbae1473f749a989625fc437ef9019cc246db1a"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level3.json.bin",
+      "sha256": "bc1df8cd548967e490d624ce78e8efc97e620616a851f92cee5ef3595fcd8a32"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level3.log",
+      "sha256": "fb43b9967ff2302014a17ea85ff57e4e6d2bab445e3e305a91b3e419ad4a557f"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level4.json",
+      "sha256": "2b6afb20f74bb4f665df8631bbf36a9ce78f30bc8063e577b256dbd003e77ac0"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level4.json.bin",
+      "sha256": "3c48aba3f8bf4f7a4698c65a48956f8f076edbda8953647f648f88b61192412b"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level4.log",
+      "sha256": "28e2c42d11e50ad619b4b02d17f82ee55d11f4caa52ecc517b31e86ce2d00732"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level5.json",
+      "sha256": "3c34ee80d42a6c4fad15e358ba30c52ff6cd1aebd1a1785f67d3195d71621675"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level5.json.bin",
+      "sha256": "db251802f3286775c5def8731eb83166467d14471f56550e93bf8ab3b12813ac"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/memcheck_level5.log",
+      "sha256": "e359e42b84d523e297abf53bc5e4d27a63e6a68a2d37c7e9cd83f6e620a056e7"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level0.json",
+      "sha256": "11fcc713b7b59fc06829c85f46541570393dd6f25fe0afbfce9b03a5bd9f1fc8"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level0.json.bin",
+      "sha256": "de667cdd77b699316c10b875c6d5b2f5e197677dc5bcd16b145a8fcac6b82d25"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level0.log",
+      "sha256": "d8c128c0999f0a4e61fad3c3bc16715b84864d7a74251040428bd0ba9e274193"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level1.json",
+      "sha256": "17cc95bc8cb5d56b77c6e4ae35126e7269b8eb6854968c2df5a3c9986c80a8ac"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level1.json.bin",
+      "sha256": "1df3580bde2c29e47799a298213350edf15d46c9ea6442bdc95c0deecd10ff11"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level1.log",
+      "sha256": "e1a8a5c2074a9283601a7abfebb581c1f39b33def3a73f106da7b86346c10bc2"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level2.json",
+      "sha256": "6a7b964f651a5535f54d1d8b257dfeb561c20f28c48e575a1e7b271993c147f7"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level2.json.bin",
+      "sha256": "fd9c6ac62c33bc1394ddab2a9ae636af4d91301d76f57ce31736777e7c56f585"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level2.log",
+      "sha256": "e241c5b81d980e7366f7e2ca6e67acd1c90f80915306c08b52ebb5faf36bfb5a"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level3.json",
+      "sha256": "78a54cdce726f1646038354c4cbae1473f749a989625fc437ef9019cc246db1a"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level3.json.bin",
+      "sha256": "bc1df8cd548967e490d624ce78e8efc97e620616a851f92cee5ef3595fcd8a32"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level3.log",
+      "sha256": "004df6b8b09e9b1260a82bbcf2131a868181345e7275e2f6b6588c32315281da"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level4.json",
+      "sha256": "2b6afb20f74bb4f665df8631bbf36a9ce78f30bc8063e577b256dbd003e77ac0"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level4.json.bin",
+      "sha256": "3c48aba3f8bf4f7a4698c65a48956f8f076edbda8953647f648f88b61192412b"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level4.log",
+      "sha256": "469d519a128d435d2a183f644d71d56923b5b26a9a9df271153435f170471c4c"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level5.json",
+      "sha256": "3c34ee80d42a6c4fad15e358ba30c52ff6cd1aebd1a1785f67d3195d71621675"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level5.json.bin",
+      "sha256": "db251802f3286775c5def8731eb83166467d14471f56550e93bf8ab3b12813ac"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/replay_level5.log",
+      "sha256": "8552913971a40ad2c817ee6131a4d3f2841825fd797e0d5c038e4292dad99580"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level0.json",
+      "sha256": "11fcc713b7b59fc06829c85f46541570393dd6f25fe0afbfce9b03a5bd9f1fc8"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level0.json.bin",
+      "sha256": "de667cdd77b699316c10b875c6d5b2f5e197677dc5bcd16b145a8fcac6b82d25"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level0.log",
+      "sha256": "7cbaf81f221d012d0900b52dd020a0962c8353b678ca041f8b06d26b08b0b09f"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level1.json",
+      "sha256": "17cc95bc8cb5d56b77c6e4ae35126e7269b8eb6854968c2df5a3c9986c80a8ac"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level1.json.bin",
+      "sha256": "1df3580bde2c29e47799a298213350edf15d46c9ea6442bdc95c0deecd10ff11"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level1.log",
+      "sha256": "dcf50b51cbdf09deae2470ac319c6080a32c9bff51dbaf3166f7df25eac9c392"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level2.json",
+      "sha256": "6a7b964f651a5535f54d1d8b257dfeb561c20f28c48e575a1e7b271993c147f7"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level2.json.bin",
+      "sha256": "fd9c6ac62c33bc1394ddab2a9ae636af4d91301d76f57ce31736777e7c56f585"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level2.log",
+      "sha256": "7555d468935f100086761ce39fdce44352bab84be16eedc26be63923ae2b8a87"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level3.json",
+      "sha256": "78a54cdce726f1646038354c4cbae1473f749a989625fc437ef9019cc246db1a"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level3.json.bin",
+      "sha256": "bc1df8cd548967e490d624ce78e8efc97e620616a851f92cee5ef3595fcd8a32"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level3.log",
+      "sha256": "fb43b9967ff2302014a17ea85ff57e4e6d2bab445e3e305a91b3e419ad4a557f"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level4.json",
+      "sha256": "2b6afb20f74bb4f665df8631bbf36a9ce78f30bc8063e577b256dbd003e77ac0"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level4.json.bin",
+      "sha256": "3c48aba3f8bf4f7a4698c65a48956f8f076edbda8953647f648f88b61192412b"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level4.log",
+      "sha256": "28e2c42d11e50ad619b4b02d17f82ee55d11f4caa52ecc517b31e86ce2d00732"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level5.json",
+      "sha256": "3c34ee80d42a6c4fad15e358ba30c52ff6cd1aebd1a1785f67d3195d71621675"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level5.json.bin",
+      "sha256": "db251802f3286775c5def8731eb83166467d14471f56550e93bf8ab3b12813ac"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/synccheck_level5.log",
+      "sha256": "e359e42b84d523e297abf53bc5e4d27a63e6a68a2d37c7e9cd83f6e620a056e7"
+    },
+    {
+      "path": "results/weyl_fourform_quartic_validation_v1/validation_report.json",
+      "sha256": "1782b54504f59a898a5b42f7462b69ebd630397e59387e81f0102463aa903eb3"
+    },
+    {
+      "path": "results/weyl_quadratic_closure_homotopy_v1/report.json",
+      "sha256": "d7e921cce27da77bdc9b6621af9940ffcacb54821552a9f6740fae1e6772e543"
+    },
+    {
+      "path": "results/weyl_quadratic_closure_homotopy_v1/retrieval_audit.json",
+      "sha256": "2a0303863c8b1798901a51826f9a128f279e1b2fd8fdbafc4b526128f24e0e1d"
+    },
+    {
+      "path": "scripts/run_weyl_fermion_cubic_validation.py",
+      "sha256": "93aa201f23d5b42b176961700827757c0cf1873769a3fe99885f14b12bb0248b"
+    },
+    {
+      "path": "scripts/run_weyl_fourform_quartic_validation.py",
+      "sha256": "06e640da557f8bc8c47d944553a01ac56efd049a8cff1f406acf7ae7645f0d1d"
+    }
+  ],
+  "runner_path": "scripts/seal_complete_higher_susy_action.py",
+  "runner_sha256": "75fa1b3ad7de80037eee0f0cd7613b0f96d92f83996799169a271a119efb2d75",
+  "boundary": "Complete curved polynomial action on the fixed on-shell resolution. No off-shell auxiliary completion or unrestricted irreducibility theorem."
+}

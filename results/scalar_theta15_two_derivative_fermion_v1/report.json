@@ -1,0 +1,231 @@
+{
+  "schema": "scalar-theta15-two-derivative-fermion-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.6433212389820255,
+  "sources": [
+    {
+      "path": "cuda/scalar_theta15_two_derivative_fermion.cu",
+      "sha256": "2778ea7fda038b69c1e82f9e58afa89ef51fbe5d521648f97875c98c991b036e"
+    },
+    {
+      "path": "cuda/scalar_theta29_operator_library.cuh",
+      "sha256": "d6aa6d26ef491643f07d10db57fd4fcd562bfa9e474b4ecbc367f52e0b79c356"
+    },
+    {
+      "path": "cuda/scalar_theta15_reduced_source_library.cuh",
+      "sha256": "8fcfcaed6ca992a3b3185d7b576bd608500023bdecc9e691f0992f6b3919d19f"
+    },
+    {
+      "path": "cuda/scalar_reduced_exterior_catalog.cuh",
+      "sha256": "196cf9a2905dbaba65388f417854df3066c3d5270629aab0f93ede551d2b8e14"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "scripts/run_scalar_theta15_two_derivative_fermion.sh",
+      "sha256": "7cf3a059b53c88f4ff067738e159ea14385e29b3408ee7baa448be75032e9ff7"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/device_report.json",
+      "sha256": "24a771a40ae186e29dbd448178ffccdad70df10cf831eb4541ff6a546833bc98"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/device_report.json.bin",
+      "sha256": "20246dd5a2df794ccfeabae86b9579a3660a7757a9c181e72c8bb5dbb4b372ff"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/replay_report.json",
+      "sha256": "24a771a40ae186e29dbd448178ffccdad70df10cf831eb4541ff6a546833bc98"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/replay_report.json.bin",
+      "sha256": "20246dd5a2df794ccfeabae86b9579a3660a7757a9c181e72c8bb5dbb4b372ff"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/memcheck_report.json",
+      "sha256": "24a771a40ae186e29dbd448178ffccdad70df10cf831eb4541ff6a546833bc98"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/memcheck.log",
+      "sha256": "383f172ca5d33dda755a1fb807f7ac7ada63f5dcf69d93ce83aa739eb52ba3d9"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/memcheck_report.json.bin",
+      "sha256": "20246dd5a2df794ccfeabae86b9579a3660a7757a9c181e72c8bb5dbb4b372ff"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/synccheck_report.json",
+      "sha256": "24a771a40ae186e29dbd448178ffccdad70df10cf831eb4541ff6a546833bc98"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/synccheck.log",
+      "sha256": "383f172ca5d33dda755a1fb807f7ac7ada63f5dcf69d93ce83aa739eb52ba3d9"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/synccheck_report.json.bin",
+      "sha256": "20246dd5a2df794ccfeabae86b9579a3660a7757a9c181e72c8bb5dbb4b372ff"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/device_report.json.bin",
+      "sha256": "b24311c31e16c738a7a2b2987a798881574b0da5060075b6d439f45ab1a947a1"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_probe_v1/order1_report.json.fit.bin",
+      "sha256": "bc050c8033fbecc61592eefc433d87d23839695a80f28b1205e123ff39c2eed2"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/report.json",
+      "sha256": "e2fd7d872a86cb07c67085d15ae504687e20575007c999450a8401b3a439c2b4"
+    },
+    {
+      "path": "results/scalar_theta15_frozen_crosscheck_v1/device_report.json",
+      "sha256": "2999476e3b988da56f87b56699f8edcfefd8f9c335781f3736b9adef8137f473"
+    },
+    {
+      "path": "results/scalar_theta15_frozen_crosscheck_v1/device_report.json.fit.bin",
+      "sha256": "bc050c8033fbecc61592eefc433d87d23839695a80f28b1205e123ff39c2eed2"
+    },
+    {
+      "path": "results/scalar_theta16_weyl_v1/report.json",
+      "sha256": "69fedbb37d0f095f34a54098ca2760d7f580699091761c5c001aa70610c3dfa3"
+    },
+    {
+      "path": "results/scalar_theta16_fourform_v1/report.json",
+      "sha256": "93bfd1313587b8dcaae87b09ebeb69897cb8c793342d072a52f0822bd235cfc0"
+    },
+    {
+      "path": "cuda/scalar_theta15_reduced_operator_export.cu",
+      "sha256": "9c4f21cf3086bd4f7ff393d754a26d1aee3c31c36bbfc8a232fea5275d7ee8dc"
+    },
+    {
+      "path": "cuda/scalar_reduced_exterior_catalog.cuh",
+      "sha256": "196cf9a2905dbaba65388f417854df3066c3d5270629aab0f93ede551d2b8e14"
+    },
+    {
+      "path": "scripts/run_scalar_theta15_reduced_operator_export.sh",
+      "sha256": "949fa63b0e709f8b8a3c7b46d352218ba39ebdbcaa0784999fa595b95b6a72b6"
+    },
+    {
+      "path": "cuda/scalar_theta29_operator_library.cuh",
+      "sha256": "d6aa6d26ef491643f07d10db57fd4fcd562bfa9e474b4ecbc367f52e0b79c356"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/physical_curvature_chain_map_v1/device_report.json.bin",
+      "sha256": "cadd22cd038fc7d235fed18b92d4d97ff66416526226f45f030b63a3173bdc9c"
+    },
+    {
+      "path": "results/scalar_gravitino_polynomial_lift_v1/device_report.json.bin",
+      "sha256": "eeb3246acc2874267b8f1ac1f1b626eb8ce4afe5ae168ce6f1ff63f816879f6e"
+    },
+    {
+      "path": "results/scalar_theta16_reduced_boson_export_v1/device_report.json.bin",
+      "sha256": "0f1c3417bca11069e213d49a561bda0e3a0122eb36f03842cd51778bb9abc31d"
+    },
+    {
+      "path": "results/scalar_theta16_reduced_boson_export_v1/report.json",
+      "sha256": "5318a7c52e3d101ed8370e7dbd4c5df5966d4f1a7e5e998c2757d40782a7f5fe"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/device_report.json.bin",
+      "sha256": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378"
+    },
+    {
+      "path": "docs/adynkra-11d-null-boost-support-reduction-20260912.md",
+      "sha256": "f21cf71814d5d2000b830b354895d290ca3fea5e7e8763dd90a9f4e443ce37a3"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/device_report.json",
+      "sha256": "52219b1a2a7ec5958af8585a4e8c3cbf8c3be4e68beab7c134a28ab379612409"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/synccheck.json",
+      "sha256": "52219b1a2a7ec5958af8585a4e8c3cbf8c3be4e68beab7c134a28ab379612409"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/device_report.log",
+      "sha256": "bdec10d65e4ee4c3ec90721cc76a0e7a48e3712bba6778ee715b8268cbfdb8d0"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/synccheck.log",
+      "sha256": "61c48c0af52d293dccaefde85b2dabd5e3b88c1f07540ac5502a75babab4da8c"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/synccheck.json.bin",
+      "sha256": "b24311c31e16c738a7a2b2987a798881574b0da5060075b6d439f45ab1a947a1"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/replay_report.json",
+      "sha256": "52219b1a2a7ec5958af8585a4e8c3cbf8c3be4e68beab7c134a28ab379612409"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/memcheck.json",
+      "sha256": "52219b1a2a7ec5958af8585a4e8c3cbf8c3be4e68beab7c134a28ab379612409"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/memcheck.json.bin",
+      "sha256": "b24311c31e16c738a7a2b2987a798881574b0da5060075b6d439f45ab1a947a1"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/replay_report.log",
+      "sha256": "bdec10d65e4ee4c3ec90721cc76a0e7a48e3712bba6778ee715b8268cbfdb8d0"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/memcheck.log",
+      "sha256": "61c48c0af52d293dccaefde85b2dabd5e3b88c1f07540ac5502a75babab4da8c"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/replay_report.json.bin",
+      "sha256": "b24311c31e16c738a7a2b2987a798881574b0da5060075b6d439f45ab1a947a1"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/operator_export",
+      "sha256": "8133999f4d1c8d256697ff9f639d82764ce7afd274424b361388852f6481da91"
+    },
+    {
+      "path": "results/scalar_theta15_reduced_operator_export_v1/device_report.json.bin",
+      "sha256": "b24311c31e16c738a7a2b2987a798881574b0da5060075b6d439f45ab1a947a1"
+    }
+  ],
+  "binary_sha256": "09bc6587cd1c7ac4f2c0a077d55165ee08e4396e14e597c8fb0552f75e1c4da5",
+  "runner_path": "scripts/run_scalar_theta15_two_derivative_fermion.py",
+  "runner_sha256": "75f120582d918c86a866692d507ea0e277067f218fe9c4157d2992374bfabd3a",
+  "concurrency_validation": "Every launched kernel is checked to use zero static shared memory; no dynamic shared allocation. Full replay of every reduced-sector source and coefficient under memcheck and synccheck, unique output-slot ownership and atomic counters, plus two exact replays. The accompanying boost lemma supplies the mathematical completeness of the reduction.",
+  "arithmetic": "Exact GPU integer construction on all 1920 radical-degree-two sources and all nine transverse curl coordinates with exact spinor-mask support. Seven-prime exact modular comparison, 118-bit frozen coefficients and device-gated 40-bit signed-64 seed payloads, integer residual bound below 2^186, and a device-checked product of distinct primes above 2^206, independent sorted exterior and direct mixed-action controls, and target/one-body mutations. Host orchestration and serialization only.",
+  "boundary": "Constructs a two-derivative polynomial ambient extension of the fixed theta-15 constrained fermion comparison. Other levels and full off-shell irreducibility are not proved by this receipt."
+}

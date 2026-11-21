@@ -1,0 +1,23 @@
+{
+  "all_joint_form_gauge_curvatures_zero": true,
+  "covariance_checks_on_physical_input": 55,
+  "d_squared_gauge_checks": 1815,
+  "form165_X0_joint_gauge_cells": 4320,
+  "index_variance": "p_cov=eta p_primal and A3 covariant; F4=p_cov wedge A3. The two contracted F4 slots are raised into Gamma^i Gamma^j, and the two output W slots are raised with eta_a eta_b. The return lowers W slots with eta_b eta_c before C Gamma_a cyclic projection.",
+  "joint_KA_generators_checked": 1024,
+  "nongauge_return_123": "-7/5",
+  "nonzero_form165_X0_joint_gauge_generators": 768,
+  "passed": true,
+  "producer_sha256": "9ee99f76eb53809c1f10a2f36615bc5de9990223e7f1d476d655bf5610ed7f44",
+  "projected_W_support": 55,
+  "projected_first_coordinate": [
+    0,
+    1,
+    1,
+    "7/15"
+  ],
+  "raw_source_support": 6,
+  "return_covariance_checks_on_physical_output": 55,
+  "schema": "p04-new-fermion1408-threeform-curvature-independent-audit-v1",
+  "scope": "Exact degree-one source gauge invariance, including every displayed joint K_A generator in the form165-X0 projection at p=e0, and a nonzero A3 gauge-quotient return for one charge pair. Other auxiliary copies are set to zero in this source map. Return gauge graph, cross cancellation, chain-map closure and off-shell completion remain open."
+}

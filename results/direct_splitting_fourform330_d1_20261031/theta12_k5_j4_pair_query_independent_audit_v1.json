@@ -1,0 +1,60 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta11_pair_j4_16.json": "44fe25dd18bf58137fb773771f224417e2b4252b0e0d778b404fa52707ff8fb1",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j4_two_j2_witnesses.json": "a4a249dd9012220a085e155c170a54c7a0b255312c047b46a18ef358ae4f2117",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_k5_exact_j4_two_row_separator.json": "b12a47d179bd40a643111bac2abb3fb33b574b37055987ac69d58f53a01e7177"
+  },
+  "branches": [
+    {
+      "distinct_query_keys_checked": 460,
+      "external_type": "36",
+      "original_query_terms": 33352,
+      "paired_target_occupancies": [
+        460,
+        460
+      ],
+      "physical_branch": "36",
+      "single_row_mutation_response": 1
+    },
+    {
+      "distinct_query_keys_checked": 1140,
+      "external_type": "84",
+      "original_query_terms": 261712,
+      "paired_target_occupancies": [
+        1140,
+        1140
+      ],
+      "physical_branch": "84p",
+      "single_row_mutation_response": 1
+    },
+    {
+      "distinct_query_keys_checked": 1140,
+      "external_type": "84",
+      "original_query_terms": 261712,
+      "paired_target_occupancies": [
+        1140,
+        1140
+      ],
+      "physical_branch": "84n",
+      "single_row_mutation_response": 1
+    },
+    {
+      "distinct_query_keys_checked": 1746,
+      "external_type": "126",
+      "original_query_terms": 250052,
+      "paired_target_occupancies": [
+        1746,
+        1746
+      ],
+      "physical_branch": "126",
+      "single_row_mutation_response": 1
+    }
+  ],
+  "fixed_response_determinant": [
+    596304185041599690590603685789696,
+    2825555119432818869
+  ],
+  "passed": true,
+  "schema": "theta12-k5-j4-pair-query-independent-audit-v1",
+  "scope": "Every pre-adjoint physical target-query key has exact row0=row36 and row1=row37 complex coefficients in all four external branches. Thus the differences annihilate every source weight column before highest projection. This separates only the two displayed correction residuals; other lower-correction variations remain open."
+}

@@ -1,0 +1,153 @@
+{
+  "all_five_degree2_first_s_bands_have_a_solution": true,
+  "boundary": "This closes only solvability of the first-s degree-two target band for the five displayed heads. Corrections can generate other bands. It is not a complete regular identity, scalar image, source admissibility test, or irreducibility result.",
+  "heads": [
+    {
+      "head_index": 0,
+      "hook_contraction": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "old_contraction": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "old_k1_column3_first_s_coefficient": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "total_cokernel": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "head_index": 1,
+      "hook_contraction": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "old_contraction": [
+        11088,
+        1,
+        0,
+        1
+      ],
+      "old_k1_column3_first_s_coefficient": [
+        -252,
+        1,
+        0,
+        1
+      ],
+      "total_cokernel": [
+        11088,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "head_index": 2,
+      "hook_contraction": [
+        -152460,
+        1,
+        0,
+        1
+      ],
+      "old_contraction": [
+        127116,
+        1,
+        0,
+        1
+      ],
+      "old_k1_column3_first_s_coefficient": [
+        576,
+        1,
+        0,
+        1
+      ],
+      "total_cokernel": [
+        -25344,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "head_index": 3,
+      "hook_contraction": [
+        -21780,
+        7,
+        0,
+        1
+      ],
+      "old_contraction": [
+        376596,
+        7,
+        0,
+        1
+      ],
+      "old_k1_column3_first_s_coefficient": [
+        -1152,
+        1,
+        0,
+        1
+      ],
+      "total_cokernel": [
+        50688,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "head_index": 4,
+      "hook_contraction": [
+        -32670,
+        7,
+        0,
+        1
+      ],
+      "old_contraction": [
+        32670,
+        7,
+        0,
+        1
+      ],
+      "old_k1_column3_first_s_coefficient": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "total_cokernel": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_contraction_k3_k2_v1.json": "768bbc660404ced28f649cbba6b9c249270b85cfea493cd13bcf34fdca36b0f6",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_scalar_row_normalization_k0_k5_v1.json": "f3d744052d9850c0f64646ba09f32408fe32c40dc59474b111331040b0a25892",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_full_active_wedge_injectivity_v1.json": "5646648a87005c3aa025593e66538a62a0f9c9cdf66176a1131a06ba7bfc30d4",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k2_first_s_lower_band_repair_v1.json": "394a5e86de3f7b1c5cf9165952df038b3a8b11a634ca01844516f89d5f81b6a8",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_parity_eligible_active_intersection_v1.json": "00841bd07048a905a0d2b7ca470d345f84393f9d909d886fc741c332cb785d5f",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_targeted_k2_contraction_v1.json": "03c7083826622dfae703120f6ff514108614eb332c65d5ad3afdeb5a552c1072",
+    "scripts/offshell11/certify_hook429_k3_five_heads_k2_cokernel_v1.py": "30b42c8a2981fcebc372d7776fbd468fad7acc219d9d0ddb58ad9171916dd0a3"
+  },
+  "passed": true,
+  "proof": "Every displayed parity-eligible k3 active-null head uses only the nine targeted hook columns whose full-tensor k3-to-k2 contractions are certified. Unit-highest normalization gives its exact degree-two active cokernel value. The old k1 column 3 wedges with coefficient 44 into that row, so the displayed first-s coefficient removes the cokernel. The previously certified 16-by-29 active block then spans all remaining target coordinates together with this k1 wedge.",
+  "schema": "hook429_k3_five_heads_k2_cokernel_v1"
+}

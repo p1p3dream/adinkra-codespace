@@ -1,0 +1,41 @@
+{
+  "actual_null_branch_checks": {
+    "-1": {
+      "joint_hook_gauge_rank": 108,
+      "nongauge_charge_pairs": 0,
+      "old_hook_gauge_rank": 55,
+      "raw_return_terms": 576,
+      "tested_charge_pairs": 1024
+    },
+    "1": {
+      "joint_hook_gauge_rank": 99,
+      "nongauge_charge_pairs": 0,
+      "old_hook_gauge_rank": 55,
+      "raw_return_terms": 576,
+      "tested_charge_pairs": 1024
+    }
+  },
+  "mutation_control": {
+    "second_row_first_value_plus_one_changes_determinant": true
+  },
+  "nonnull_conclusion": "The two natural momentum-linear 275-to-W1760 source channels have independent non-gauge hook returns under the unique constant W1760-to-hook map. For one W1760 copy, gauge descent with a nonzero hook-return coefficient forces both source coefficients zero on this 275 graph.",
+  "nonnull_e0_gauge_ranks": {
+    "old": 55,
+    "with_stf54": 109
+  },
+  "nonnull_exact_determinant": "31200",
+  "nonnull_two_source_gauge_rows": [
+    [
+      "-800/3",
+      "-560/3"
+    ],
+    [
+      "-90",
+      "-180"
+    ]
+  ],
+  "passed": true,
+  "scope": "Bounded one-copy W1760 graph compatibility with complete two-dimensional momentum-linear A275 source Hom and unique constant hook return, conditional on typed source/return maps. Extra fermion copies, other A sources, changed old laws and full Q closure remain open.",
+  "source_sha256": "45865c86fff478e00b56082674a5fdbfdec4cb94688e2aabfcc071a1d75f8139",
+  "supersedes": "Null quotient counts in w1760_275_low_slice.json used the e0 gauge basis and are not valid; actual-null membership is zero for both old Kpsi sign branches."
+}

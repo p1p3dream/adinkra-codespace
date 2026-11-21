@@ -1,0 +1,62 @@
+{
+  "cases": [
+    {
+      "case": "timelike_e0",
+      "nonzero_old_return_cells": 64,
+      "p_squared": -1,
+      "source_hook_terms": 2,
+      "zero_cells": 11264
+    },
+    {
+      "case": "spacelike_e2",
+      "nonzero_old_return_cells": 64,
+      "p_squared": 1,
+      "source_hook_terms": 2,
+      "zero_cells": 11264
+    },
+    {
+      "case": "boost_transverse",
+      "nonzero_old_return_cells": 64,
+      "p_squared": -9,
+      "source_hook_terms": 4,
+      "zero_cells": 11264
+    },
+    {
+      "case": "boost_mixed",
+      "nonzero_old_return_cells": 96,
+      "p_squared": -9,
+      "source_hook_terms": 5,
+      "zero_cells": 11264
+    },
+    {
+      "case": "boost_diagonal",
+      "nonzero_old_return_cells": 96,
+      "p_squared": -9,
+      "source_hook_terms": 4,
+      "zero_cells": 11264
+    },
+    {
+      "case": "null_mixed",
+      "nonzero_old_return_cells": 0,
+      "p_squared": 0,
+      "source_hook_terms": 4,
+      "zero_cells": 11264
+    },
+    {
+      "case": "null_longitudinal",
+      "nonzero_old_return_cells": 0,
+      "p_squared": 0,
+      "source_hook_terms": 0,
+      "zero_cells": 11264
+    }
+  ],
+  "passed": true,
+  "polynomial_identity_boundary": "Natural Spin11 tensor maps plus the complete e0 transverse STF54 equality imply the same polynomial identity on nonnull p. The rank11 contraction at both orbit representatives makes the 54-dimensional parameter kernel a vector bundle on p!=0, so its nonnull locus is dense and the identity extends to null. The listed null samples are direct holdouts. Global finite generators/syzygies over Q[p] are not supplied.",
+  "relative_coefficient": 5040,
+  "return_variance": "Frozen Y uses p^a Gamma_a; 275 uses h^{ub}=eta_u eta_b h_ub and s=p^2",
+  "source_sha256": "bbc7b51dbe6ecb000c9bdd790d7be0c53808797d7d2feae8476698aaece399ae",
+  "source_variance": "p_cov in hook two-form slot, h lower with explicit raised vector bridge; archived projector has its own vector metric",
+  "total_zero_old_fermion_cells": 78848,
+  "wrong_275_return_metric_mutation_detected": true,
+  "wrong_source_vector_metric_mutation_detected": true
+}

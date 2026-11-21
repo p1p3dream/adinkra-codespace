@@ -1,0 +1,21 @@
+{
+  "Spin9_branching": "At fixed momentum V11=9+1+1 and S32=16+16, so W320=(V11 tensor S32)-S32=4\u00b716+2\u00b7128.",
+  "consequence": "Any Spin9-equivariant theta4 correction map has image rank at most 28 in the theta3 W320 target; any theta6 correction map has rank at most 88 in the theta5 target. Previous raw ranks 30 and 105 prove their source or derivative adapter was non-equivariant, not injectivity.",
+  "passed": true,
+  "rows": {
+    "3": {
+      "W320_singlet_capacity": 28,
+      "exterior_dimension": 4960,
+      "spin128_multiplicity": 6,
+      "spin16_multiplicity": 4
+    },
+    "5": {
+      "W320_singlet_capacity": 88,
+      "exterior_dimension": 201376,
+      "spin128_multiplicity": 24,
+      "spin16_multiplicity": 10
+    }
+  },
+  "schema": "strict-fourform330-w320-target-capacity-independent-audit-v1",
+  "scope": "Character capacity only; it does not compute repaired image rank, defects, or liftability."
+}

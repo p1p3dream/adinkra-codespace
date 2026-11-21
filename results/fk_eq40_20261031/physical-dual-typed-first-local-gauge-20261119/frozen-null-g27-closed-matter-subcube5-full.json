@@ -1,0 +1,307 @@
+{
+  "schema": "11d-frozen-grade27-conditioned-subcube-rank-lower-v1",
+  "inputs": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "metric": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "A3_plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80"
+  },
+  "selected_omitted_labels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "additional_actual_U_rank_lower_bound": 504320,
+  "proofs": [
+    {
+      "modes": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "active_cube_states": 32,
+      "complement_pattern_copies": 8,
+      "pure_rank_per_active_state": 0,
+      "formal_kernel_sizes": {
+        "0": 642,
+        "1": 642,
+        "2": 652,
+        "3": 652,
+        "4": 652,
+        "5": 652,
+        "6": 640,
+        "7": 640,
+        "8": 652,
+        "9": 652,
+        "10": 640,
+        "11": 640,
+        "12": 640,
+        "13": 640,
+        "14": 652,
+        "15": 652
+      },
+      "verified_cube_quotient_rank": 63040,
+      "actual_U_lower_bound": 504320,
+      "Fock_sector_ranks": [
+        {
+          "sector": 0,
+          "parity": 0,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "0585119a7d140600cd26bb03ee73d33c3a5fa817ee1f8621d665d2e1acccaed6"
+        },
+        {
+          "sector": 0,
+          "parity": 1,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "6711d1331dda2c8a23a4f7f8bd75970af10f4b130a569248713c5f9af1cb3ab4"
+        },
+        {
+          "sector": 1,
+          "parity": 0,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "ed1dfdc19f9413b1a9cea05ce993f12c6c4dc2f4c75573a8471f978f7e9a8499"
+        },
+        {
+          "sector": 1,
+          "parity": 1,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "ce4f2562ccfe5c67e15c3fdca100cd63ce9a5009906a764bc38fa382c441280a"
+        },
+        {
+          "sector": 2,
+          "parity": 0,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "4f71b0f87fb0cf86adbd14475d1c490f82970897e75ccf198dd745f3b5612ec9"
+        },
+        {
+          "sector": 2,
+          "parity": 1,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "beee543262b8f4d8a6079dabb96a2c46b2270cad05d97f459d620db5fb498e49"
+        },
+        {
+          "sector": 3,
+          "parity": 0,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "4a8a10894b54023f7a84e5cc2679d297cfe7cb8c4d22988f20bb3690693d785f"
+        },
+        {
+          "sector": 3,
+          "parity": 1,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "fd7913ecc2465e0d209d200688d75221d9525ebd04adcf313746b8914e7970aa"
+        },
+        {
+          "sector": 4,
+          "parity": 0,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "408c925346edc7b540f93e41af80444eb2e10dd9223ca94a49c60685e12f52f5"
+        },
+        {
+          "sector": 4,
+          "parity": 1,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "999f02d2de9d6c871cfacca7064bfe21ae1321c10921404b6aad238e6317ba66"
+        },
+        {
+          "sector": 5,
+          "parity": 0,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "91a0f4f376b8f630de8ca1579cb07ee5b52696dcae58e52cc1876ff24cebc385"
+        },
+        {
+          "sector": 5,
+          "parity": 1,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "d1c01de719fd7975747585ae47a2eece1b72218931ee115721a43ba364227008"
+        },
+        {
+          "sector": 6,
+          "parity": 0,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "230c6c897bccba04044bda950629090c7e735d2712088b336c61e7416bee2bbf"
+        },
+        {
+          "sector": 6,
+          "parity": 1,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "2ebd05696de4ef41d911bee0260d65376a889485c79a16e24a1fa61199b81d11"
+        },
+        {
+          "sector": 7,
+          "parity": 0,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "e405f6fc492558e320df44f05c3ca3db96d8c2e7b00f2e65e6bc19e9facfc8b1"
+        },
+        {
+          "sector": 7,
+          "parity": 1,
+          "quotient_rows": 4608,
+          "columns": 20680,
+          "rank": 3940,
+          "operand_sha256_int32": "1d44f10631dedd6667f6b5dbd71e30213b0dab2ee66f932f77a18dcf883ee4f0"
+        }
+      ],
+      "prime": 65537,
+      "formal": [
+        {
+          "tag": 0,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 1,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 2,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 3,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 4,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 5,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 6,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 7,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 8,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 9,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 10,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 11,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 12,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 13,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 14,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        },
+        {
+          "tag": 15,
+          "rank": 1512,
+          "rows": 2397,
+          "cols": 1820,
+          "left_kernel_size": 885
+        }
+      ]
+    }
+  ],
+  "scope": "High-frame actual U at fixed preceding curvature packets, modular lower bound."
+}

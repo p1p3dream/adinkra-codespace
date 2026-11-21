@@ -1,0 +1,52 @@
+{
+  "schema": "q2-derivative-riemann-coupled-contract-v2",
+  "scientific_rank_launch_ready": false,
+  "current_operand_report": "results/q2_graviton_row_repair_v1/report.json",
+  "operand_report_sha256": "4b926832bb845cc3bb80404db1d5b7f6131b5ffc0258ead6cb58957859e24b8e",
+  "q1_blocks": {
+    "PH": 44,
+    "Ph": 14,
+    "PA": 30,
+    "Ppsi": 57
+  },
+  "q2_blocks": {
+    "PH": 77,
+    "Ph": 24,
+    "PA": 49,
+    "Ppsi": 109
+  },
+  "completed": [
+    "repaired q1 Ppsi Q_F image on 56 pinned degree-16 intervals at null momentum",
+    "Highest-weight triangular certificate forces the 20 nongauge q2 Ph coefficients to zero in the declared 147-parameter sector"
+  ],
+  "not_discharged": [
+    "remaining source rows and momentum grades",
+    "additional physical sections or explicit category restriction",
+    "global parent/construction existence",
+    "physical irreducibility"
+  ],
+  "omitted_unknown_maps_are_zero": false,
+  "coupled_rank": null,
+  "boundary": "Corrected graded sector specification, not a complete residual or universal parent exclusion.",
+  "superseded_equation": "A2 v - B1 u = 0",
+  "equation": "Fh(D_plus Ph_q2 + D_minus Ph_q1 - Q_hpsi Ppsi_q2) = 0",
+  "sector_columns": {
+    "Ph_q2": 24,
+    "Ph_q1": 14,
+    "Ppsi_q2": 109
+  },
+  "sector_width": 147,
+  "output_bidegree": {
+    "momentum": 4,
+    "exterior": 14
+  },
+  "repaired_operand_grade": "preceding q1 h/psi row, exterior degree 16",
+  "selected_sector_certificate": {
+    "rows": 20,
+    "columns": 147,
+    "rank": 20,
+    "report": "results/q2_ph24_highest_minor_v1/report.json",
+    "proof": "docs/adynkra-11d-ph24-triangular-minor-20260910.md",
+    "scope": "Highest-weight row restriction of the declared physical h/psi sector; full differential remains unexpanded"
+  }
+}

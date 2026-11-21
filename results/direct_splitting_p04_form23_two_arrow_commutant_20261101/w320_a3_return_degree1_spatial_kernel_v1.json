@@ -1,0 +1,38 @@
+{
+  "degree_zero_two_form_return_dimension": 1,
+  "group": "Spin(11) with nonnull momentum stabilizer Spin(10)",
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_a3_degree0_return_multiplicity_v1.json": "2b0bd750848d931dff92a20ca6844f37ec80f00f00a90a4961c4619bfe7aea75",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_a3_return_degree1_inventory_v1.json": "caaa9b4d787c32e8c8cabb3d97b2e8bf3518ddb8a5d54320aca0b614ecb85ab6",
+    "scripts/offshell11/direct_p04_w320_a3_return_degree1_spatial_kernel_v1.py": "2f2be1b38ea47c5f6b643aa49845a6d994c7771ac8749f3e9fed32936cdf3c3f"
+  },
+  "little_group_spatial_exterior_multiplicities_0_to_4": {
+    "0": [
+      2,
+      30
+    ],
+    "1": [
+      4,
+      19
+    ],
+    "2": [
+      4,
+      16
+    ],
+    "3": [
+      4,
+      11
+    ],
+    "4": [
+      4,
+      6
+    ]
+  },
+  "momentum_linear_covariant_return_dimension": 3,
+  "passed": true,
+  "proof": "For a covariant degree-one return T(p): S tensor W320 to Lambda3 V, vanishing of its spatial projection at one nonnull p implies by covariance vanishing at all nonnull p. Thus p wedge T(p)=0 as a polynomial identity. Exactness of the polynomial Koszul complex in momentum degree one gives T(p)=p wedge U for a constant equivariant U: S tensor W320 to Lambda2 V. The latter Hom space has dimension one, and wedge with p is injective on constant U. Hence the spatial-evaluation kernel has dimension one and the spatially active quotient has dimension 3-1=2. The Spin(10) character gives a four-dimensional ambient spatial intertwiner space, consistent with this injection.",
+  "pure_momentum_wedge_kernel_dimension": 1,
+  "schema": "direct-p04-w320-a3-return-degree1-spatial-kernel-v1",
+  "scope": "Representation-theoretic dimension of spatially active momentum-linear W320-to-A3 return maps at nonnull momentum. This does not construct the two maps, solve the auxiliary source or gauge equations, or prove closure.",
+  "spatially_active_momentum_linear_return_dimension": 2
+}

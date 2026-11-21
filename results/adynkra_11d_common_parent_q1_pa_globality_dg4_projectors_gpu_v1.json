@@ -1,0 +1,15 @@
+{
+ "schema":"adynkra-11d-pa-globality-dg4-pbw-projectors-gpu-v1",
+ "passed":true,
+ "device":"NVIDIA GeForce RTX 4090",
+ "target":"S tensor Lambda4(V)",
+ "target_dimension":10560,
+ "hom_branch_dimensions":{"pD16":430,"p2D14":932},
+ "sectors":[{"label":"00001","dimension":32,"highest_nonzero":75,"highest_gcd":1,"highest_candidates":75,"raising_residuals":0,"ranks":[32,32,32],"highest_mutation_residuals":1,"inclusion_sha256_device":"4ad5479c30841ea6a98200682c4e2dbcf0932ee60c0eb0c1f3beb868e7b88a85"},{"label":"00011","dimension":5280,"highest_nonzero":1,"highest_gcd":1,"highest_candidates":1,"raising_residuals":0,"ranks":[5280,5280,5280],"highest_mutation_residuals":1,"inclusion_sha256_device":"0c3dd278a8618047301b144d89791832543ef4775a8cbd4542209ff3c67311e8"},{"label":"00101","dimension":3520,"highest_nonzero":3,"highest_gcd":1,"highest_candidates":3,"raising_residuals":0,"ranks":[3520,3520,3520],"highest_mutation_residuals":1,"inclusion_sha256_device":"ad9bf79fd1a2899218724fc8d7e4e44f707217ab75cf351ace4834adead71a63"},{"label":"01001","dimension":1408,"highest_nonzero":9,"highest_gcd":1,"highest_candidates":9,"raising_residuals":0,"ranks":[1408,1408,1408],"highest_mutation_residuals":1,"inclusion_sha256_device":"c4723dee65c1fd1e4da3d1f5b43231e6c998a5cf20b51f83126ad058e54be13c"},{"label":"10001","dimension":320,"highest_nonzero":26,"highest_gcd":1,"highest_candidates":26,"raising_residuals":0,"ranks":[320,320,320],"highest_mutation_residuals":1,"inclusion_sha256_device":"7e5ded4c585a5f40f1b0e164d1202c22d82379e048facde79b5750128c5796a3"}],
+ "plan":{"path":"results/q2_stage/pa_globality_dg4_pbw_plan_v1.bin","bytes":213124,"state_records":10560,"highest_records":114,"sha256_device":"76325a4ff0cfac00b0ad12e77739a0d31e8f55e194529533ad0d6616ba02946d","records_sha256_device":"bd96b3e5861632c40a0cc395f99d6cbc4bd04b27420d238b1ff404f1d720f04d"},
+ "bindings":{"csr_sha256_device":"c8b470ac061937c1d54f523d52acc495af1e07c36f9bc9676eea7ae79e305440","cuda_source_sha256_device":"0fdcad3b40cefc79a4ddaeb4917abdb965a4a7b93c7abd087555e0a4cdc99ab9","binary_sha256_device":"f2b1344f1b55464b9bd4a4e4eb894ee744c7fa955fb0040036e60650225e793a"},
+ "peak_device_bytes":460037208,
+ "wall_seconds":38.4601,
+ "host_role_counters":{"bulk_read_calls":3,"bulk_write_calls":2,"coefficient_construction_calls":0,"matrix_construction_calls":0,"hash_calls":0},
+ "boundary":"All five target irreducible PBW carriers and their exact B5 weight-basis DG4 inclusions are device-built and exhaust rank10560. The source-copy Hom projectors, complete ambient-D emitter, and 1362x30 kernel remain separate gates."
+}

@@ -1,0 +1,58 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_return_six_row_v1.json": "8897e330d776726feb5185071799c5bb2d853425d30cf5ea6db34d9af64418ef",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_pair_return_secondjet_screen_v1.json": "00a79f4a65fd74b578fe66b5a221da955d79f61eb46573f64974a1d1ff801d6c",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_hom_span_v1.json": "78132c5689a317fb297929fd9aecd0b504ced80d879b8ecad53675d77ae7ab91",
+    "scripts/offshell11/direct_p04_w1408_pair_const_secondjet_relation_v1.py": "446432fc519fbb81860d016a4d1590ae0c2aceb02449bec25b52192be35ecf95"
+  },
+  "passed": true,
+  "physical_input_replay": {
+    "form2": {
+      "first_nonzero_row_scaled_180": [
+        10,
+        17,
+        -1440,
+        1440
+      ],
+      "first_recurrence_difference": null,
+      "nonzero_constant_return_rows": 6,
+      "physical_generator_charge_rows_checked": 1760
+    },
+    "form3": {
+      "first_nonzero_row_scaled_180": [
+        0,
+        0,
+        1440,
+        -1440
+      ],
+      "first_recurrence_difference": null,
+      "nonzero_constant_return_rows": 42,
+      "physical_generator_charge_rows_checked": 5280
+    },
+    "hook2": {
+      "first_nonzero_row_scaled_180": [
+        10,
+        0,
+        14400,
+        -14400
+      ],
+      "first_recurrence_difference": null,
+      "nonzero_constant_return_rows": 146,
+      "physical_generator_charge_rows_checked": 19360
+    },
+    "hook3": {
+      "first_nonzero_row_scaled_180": [
+        0,
+        17,
+        5760,
+        -5760
+      ],
+      "first_recurrence_difference": null,
+      "nonzero_constant_return_rows": 698,
+      "physical_generator_charge_rows_checked": 58080
+    }
+  },
+  "relation": "At p=e0 under the six-output non-old quotient dual, R_pair o S_linear_matched = - R_const o S_constant on every projected physical source generator and charge for each type with a constant W1408 source.",
+  "schema": "direct-p04-w1408-pair-const-secondjet-relation-v1",
+  "scope": "Exact fixed-momentum quotient-functional recurrence on the four source types admitting constant W1408 source maps, one copy per type. The Spin(10) orbit completeness certificate promotes these covariant source identities to the full non-old quotient at this momentum. It does not establish a global polynomial identity, factorized repair, gauge descent or off-shell closure."
+}

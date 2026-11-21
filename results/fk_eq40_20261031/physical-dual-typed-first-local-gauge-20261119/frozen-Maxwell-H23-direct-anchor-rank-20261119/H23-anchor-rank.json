@@ -1,0 +1,41 @@
+{
+  "shape": {
+    "rows": 2229000,
+    "columns": 881954,
+    "expected_nullity": 172,
+    "nonzero": 8691607,
+    "coo_sha256": "d4572a98e7cca438f92ed1f18dc3a1d07d63d4c24cb7fd228fc177924f4a8e21"
+  },
+  "sparse": {
+    "prime": 257,
+    "rows": 2229000,
+    "columns": 881954,
+    "sparse_rank": 869954,
+    "row_updates": 65005478,
+    "peak_nonzero": 209260865,
+    "tail_rows": 317411,
+    "tail_columns": 12000,
+    "tail_nonzero": 91316873,
+    "proportional_rows_removed": 526893,
+    "load_seconds": 0.955066,
+    "peel_seconds": 187.828,
+    "wall_seconds": 195.632
+  },
+  "gpu": {
+    "prime": 257,
+    "seed": 571321,
+    "lanes": 4,
+    "source_rows": 317411,
+    "columns": 12000,
+    "sketch_rows": 14048,
+    "input_nonzero": 91316873,
+    "rank_lower_bound": 11828,
+    "stop_rank": 11828,
+    "setup_seconds": 0.547048,
+    "sketch_event_seconds": 0.018928,
+    "rank_event_seconds": 1.136943,
+    "wall_seconds": 1.722605
+  },
+  "combined_rank": 881782,
+  "proved_extent": "direct anchor frame rank, not a basis or physical residual"
+}

@@ -1,0 +1,196 @@
+{
+  "schema": "11d-certified-local-gauge-alternative-curvature-replays-v1",
+  "input_spec_sha256": "ed9b85468420ed9b7d3af7bdc694943bf9262f216cbe05d04a2ff9d601ea4e00",
+  "source_basis_sha256": "08fa2404916b120ca467338640f46f59bdc9c0e7958989dcca9d870f485a5c9b",
+  "fixed_eq25_curl": {
+    "determinant_mod_prime": [
+      358873050,
+      776200837
+    ],
+    "prime": 1073741783,
+    "rank": 11,
+    "selected_rows_sha256": "5c9fb28cf6a7563edbb9256b8694016110d58a6f7a924206a0cf457d22616762"
+  },
+  "mode_byte_parity": [
+    "normal",
+    "replay",
+    "memcheck",
+    "racecheck",
+    "synccheck"
+  ],
+  "component_results": {
+    "weight2_gravitino": {
+      "columns": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10,
+        27,
+        28,
+        30
+      ],
+      "rows_tested": 3728384,
+      "peak_integer_coefficients": [
+        40,
+        660,
+        1458,
+        1720,
+        1368,
+        3432,
+        2240,
+        10,
+        10,
+        1
+      ],
+      "device_exact_gram_sha256": "f994c1caf065f61e864bbed2f32eb2df067e0d355aec0a5703db51074e05cab0",
+      "rank": 10,
+      "kernel_integer_basis": []
+    },
+    "weight5_fourform": {
+      "columns": [
+        0,
+        3,
+        4,
+        6,
+        51,
+        53,
+        54,
+        56
+      ],
+      "rows_tested": 1945482,
+      "peak_integer_coefficients": [
+        96,
+        1024,
+        19456,
+        39936,
+        0,
+        192,
+        384,
+        22
+      ],
+      "device_exact_gram_sha256": "6887d440d55c4de65e7bba839b8305b68b068672ac4b4d1a755ff84c8885b2d6",
+      "rank": 6,
+      "kernel_integer_basis": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          66,
+          -77,
+          -11,
+          0,
+          0,
+          0,
+          -352,
+          864
+        ]
+      ]
+    },
+    "weight5_spatial_fourform": {
+      "columns": [
+        0,
+        3,
+        4,
+        6,
+        51,
+        53,
+        54,
+        56
+      ],
+      "rows_tested": 1945482,
+      "peak_integer_coefficients": [
+        96,
+        160,
+        1216,
+        4368,
+        0,
+        120,
+        36,
+        22
+      ],
+      "device_exact_gram_sha256": "dab58daa97eb9ee4afc99a7428e48a5fd448f5b0351ab44c2571fc7f87ebbc66",
+      "rank": 5,
+      "kernel_integer_basis": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          21,
+          -20,
+          1,
+          0,
+          0,
+          0,
+          104,
+          0
+        ],
+        [
+          198,
+          -209,
+          -11,
+          0,
+          0,
+          0,
+          0,
+          1248
+        ]
+      ]
+    }
+  },
+  "joint_fourform_rank": 6,
+  "joint_fourform_potential_kernel": [
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      66,
+      -77,
+      -11,
+      0,
+      0,
+      0,
+      -352,
+      864
+    ]
+  ],
+  "potential_only_kernel_column": 51,
+  "nonzero_fourform_scalar_source_control": {
+    "component": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "momentum_axis": 0,
+    "ordered_D_pair": [
+      1,
+      0
+    ],
+    "scalar_gamma_exterior_coefficient_before_fixed_scalar_normalization": -2
+  },
+  "scope": "Constructive weight-five polynomial four-form in the fixed time rotation convention. No boost, gravitino, physical relative coefficients, or Euler spectrum claim."
+}

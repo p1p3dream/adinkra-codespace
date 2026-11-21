@@ -1,0 +1,70 @@
+{
+  "schema": "fixed-weight-null-spin-two-and-target-extension-index-v1",
+  "passed": true,
+  "reports": [
+    {
+      "path": "results/ph_null_bound_v1/report.json",
+      "sha256": "dfbb4ac49b30ed713f366cbd73a25c3d60fbcf0545e180dd3d6f3730de5fd4cd",
+      "memory_check_errors": 0
+    },
+    {
+      "path": "results/ph_leading_bound_v1/report.json",
+      "sha256": "61dacf9168ed2d603ec05a91a02ddd787f57b21b991ae1e73c0ff38fdee30c59",
+      "memory_check_errors": 0
+    },
+    {
+      "path": "results/ph_null_remainder_v1/report.json",
+      "sha256": "cc3ede15160ad3d0ba0a570019b8960325525a6f88630c1e98682675bcfe9ed9",
+      "memory_check_errors": 0
+    },
+    {
+      "path": "results/h_spinor_1760_projector_v1/report.json",
+      "sha256": "933ae246a4719b3aa4d4fd24a8180332d4dea43999ba82f73f22b7d77b13c204",
+      "memory_check_errors": 0
+    }
+  ],
+  "sources_and_proofs": [
+    {
+      "path": "cuda/ph_null_momentum_bound.cu",
+      "sha256": "b769e81b8eee21839acdb663941e5cd2f791bd1e61e13a338453dd1236e56137"
+    },
+    {
+      "path": "cuda/ph_leading_channel_bound.cu",
+      "sha256": "b762a7c08160fdb2d2160d323e21facaf237fe74950dd9a52e629ad577d8c998"
+    },
+    {
+      "path": "cuda/ph_null_remainder.cu",
+      "sha256": "5ed247546f95b57c86876f2386eea7910bc8aea4f8950517bec75ecd1c9895ca"
+    },
+    {
+      "path": "cuda/h_spinor_1760_projector.cu",
+      "sha256": "f0fccb190c4eb180a50b5d8bd419bbb98102a45b60210daa8ba6d115946ddc58"
+    },
+    {
+      "path": "scripts/run_ph_null_momentum_bound.py",
+      "sha256": "b8add5978e94f2b6eeea66c01089b06ce45855c4b01a71a379986f932f05609f"
+    },
+    {
+      "path": "scripts/run_ph_leading_channel_bound.py",
+      "sha256": "877affb4f17b44d63b37929399878dc08dbefe5378ccb520b21c8d35f8ed6cf4"
+    },
+    {
+      "path": "scripts/run_ph_null_remainder.py",
+      "sha256": "cb3ed8068928f9492bf56e71772ac68055771ef3a9a68979cd2e687fd96dd0e4"
+    },
+    {
+      "path": "scripts/run_h_spinor_1760_projector.py",
+      "sha256": "d4de9d5b1dbdc6d18e15b7ca1dbe00cea3ae8ed5784bc3a689674fd785c0f2d5"
+    },
+    {
+      "path": "docs/adynkra-11d-fixed-weight-null-bounds-20260911.md",
+      "sha256": "bcb7f065995003e6dfd208482e4780373d6f756ff9cc3d7366a2349887571aa3"
+    },
+    {
+      "path": "docs/adynkra-11d-1760-target-extension-20260911.md",
+      "sha256": "8461e19fbcda90daaea9cca2d09b46fb369bbbec9347da02abaee506941f818f"
+    }
+  ],
+  "boundary": "Inventory-bound physical-section obstruction plus a Lorentz target projector. Not an irreducibility theorem.",
+  "workload_state": "All four certificate suites completed; no background job is required to finish these results."
+}

@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.34549929201602936,
+      "report_sha256": "5065609040bafa1103364ec8e7fdb763daf62b7ed262f330f0b56540276ed1b5",
+      "log_sha256": "be4e5e2559a4752b147f41e65c974ba2ffefdfe638f5adeebb21baedb2182020",
+      "payload_sha256": "1a443b2c804b54639dad960b684d44c903e8293d5c236534d3b7c059e164dd0d",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "order_residuals": 0,
+        "direct_contraction_residuals": 0,
+        "direct_rhs_residuals": 0,
+        "direct_contraction_checks": 660,
+        "direct_rhs_checks": 330,
+        "shape_image_rank": 11,
+        "augmented_rank": 11,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.35268661205191165,
+      "report_sha256": "5065609040bafa1103364ec8e7fdb763daf62b7ed262f330f0b56540276ed1b5",
+      "log_sha256": "be4e5e2559a4752b147f41e65c974ba2ffefdfe638f5adeebb21baedb2182020",
+      "payload_sha256": "1a443b2c804b54639dad960b684d44c903e8293d5c236534d3b7c059e164dd0d",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "order_residuals": 0,
+        "direct_contraction_residuals": 0,
+        "direct_rhs_residuals": 0,
+        "direct_contraction_checks": 660,
+        "direct_rhs_checks": 330,
+        "shape_image_rank": 11,
+        "augmented_rank": 11,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.23168233601609245,
+      "report_sha256": "5065609040bafa1103364ec8e7fdb763daf62b7ed262f330f0b56540276ed1b5",
+      "log_sha256": "ac0f238063281806a6b5ad54323a1fb54f756af1fb861146d3dd3bf3ae47cc5b",
+      "payload_sha256": "1a443b2c804b54639dad960b684d44c903e8293d5c236534d3b7c059e164dd0d",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "order_residuals": 0,
+        "direct_contraction_residuals": 0,
+        "direct_rhs_residuals": 0,
+        "direct_contraction_checks": 660,
+        "direct_rhs_checks": 330,
+        "shape_image_rank": 11,
+        "augmented_rank": 11,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.2476776329567656,
+      "report_sha256": "5065609040bafa1103364ec8e7fdb763daf62b7ed262f330f0b56540276ed1b5",
+      "log_sha256": "ac0f238063281806a6b5ad54323a1fb54f756af1fb861146d3dd3bf3ae47cc5b",
+      "payload_sha256": "1a443b2c804b54639dad960b684d44c903e8293d5c236534d3b7c059e164dd0d",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "order_residuals": 0,
+        "direct_contraction_residuals": 0,
+        "direct_rhs_residuals": 0,
+        "direct_contraction_checks": 660,
+        "direct_rhs_checks": 330,
+        "shape_image_rank": 11,
+        "augmented_rank": 11,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/published_threeform_first_momentum_audit_v2.cu": "517e3005fa0b86d75ea56b15c36a2478b67f21e3382befc01a82b4ccb9b72f8a",
+    "results/published_threeform_first_momentum_audit_v2/probe": "e80d342533791294808e81db94c019aca30cc5470cae9f6caa926714a2d0fb6e",
+    "scripts/run_published_threeform_first_momentum_audit_v2.py": "f86c5cc39faef7c148b961c1af9de3c3b603fce354ebb382cfd83b3d151df08e",
+    "results/published_threeform_first_momentum_probe_v1/validation_report.json": "a6ff96fc9a2bf87f34df2ada570b675b4e115f3bbb45ec9c75317c2a35daedf2",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/first_momentum_bosonic_source_probe_v4/device.json.bin": "dcec203c8152e0418f539a9e8b981596cfeffdf4957e60124533c7f879bdad01",
+    "results/published_threeform_first_momentum_probe_v1/device.json.bin": "5791ac526298f8f16e98aa544818c6a9fee6c190c7f77115167714f1676b5bb4",
+    "results/first_momentum_metric_global_comparison_v1/sealed_report.json": "c704e9e14a03e85bffc475f9f574a75d7d3884d77b80163fd41970b0d997f42c",
+    "cuda/published_threeform_first_momentum_probe_shared_v1.cuh": "392a5c4bcdc82a385f5cb89e63bcf0cd114e2cf3f1eed2527e1ca575027e1aa8",
+    "cuda/first_momentum_bosonic_source_shared_v4.cuh": "84eac51a497b64637ea0ea5301151f803cec3396b5d9ac5a00079ac8af21b074",
+    "cuda/leading_source_global_comparison_shared_v1.cuh": "d3a0a344ced6325239234e4e13775e5d7e0109b3c1d9b067f2bacccbca22d8c6",
+    "cuda/leading_gauge_differential_shared_v2.cuh": "9e0b2d2327fe0ca09e8fed57dd7084c04c330bad7ecc4eff46f0786f569ca707",
+    "cuda/leading_gauge_tensor_basis_shared_v2.cuh": "0f273a5f536f544d5f24c601145d1bb77be82c80cb9826bf2d3390ef9f484e84",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1",
+    "cuda/leading_source_target_tensor_basis_shared_v2.cuh": "9d61077c2973b89ee2d713474c9585c635d6669678fb3b0227e08afc2c93aacd",
+    "cuda/metric_tensor_independent_minor_guard_shared_v1.cuh": "e622dae0374c765a66ad106ecf5dc866fe32514a81d0a4d7b488250c2e0cd3f5",
+    "cuda/first_momentum_metric_gauge_basis_shared_v2.cuh": "6b5cb76cac1de79b4d90aa97d725b7712c38e4d0fbf87d9aac244a107fa1944b",
+    "cuda/first_momentum_metric_target_basis_shared_v1.cuh": "3bccea67bdd4fa5a3d07ed775066d7bd32bf450d3d8582f1e16f8dc1b134ff80"
+  },
+  "threeform_diagnostic_audit_completed": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

@@ -1,0 +1,56 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta12_six_full_relaxed_complete_mod_v1.json": "d7af46a700e6d57541f305b3038d6efe87576d53f19fa5e51031107df95231c7",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k4_126.json": "c2a00b10ff2438497c8c5ff5aabeca2a3b4a2b54c9f39b6458820c6a245c735a",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k4_36.json": "45e54f5f4e4ce097eec70daf20d3658a8305508060c3907a69f125e99040a775",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k5_84.json": "152df93c7d58d5f1162d438fd44698b75a52382fe3a5ff612f2e86b23fd4247f",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_projected_actions.bin": "a4f8dd7342b1bf74719d151e80c466deb819971bec2492aae3616200d8460240",
+    "results/direct_splitting_fourform330_d1_20261031/theta9_w320_dual_pairing.json": "7acf0e6604eb349964c2babd910a85566de39f5485c1086fb24584d924ef11b4",
+    "scripts/offshell11/direct_theta12_missing159_allcopy_adjoint_audit_v1.py": "8ccd74266c0bad344a79912621da8fbfa11f8fc428b025f428ba9f635ed1fe69"
+  },
+  "branch_checks": {
+    "k7/84n": {
+      "copy_grade_checks": 47,
+      "matched_adjoint_words": 122700,
+      "source_copies": 47,
+      "source_mask_visits": 1404,
+      "target_grades": [
+        7
+      ]
+    },
+    "k7/84p": {
+      "copy_grade_checks": 47,
+      "matched_adjoint_words": 122700,
+      "source_copies": 47,
+      "source_mask_visits": 1404,
+      "target_grades": [
+        7
+      ]
+    },
+    "k8/126": {
+      "copy_grade_checks": 86,
+      "matched_adjoint_words": 804064,
+      "source_copies": 43,
+      "source_mask_visits": 2296,
+      "target_grades": [
+        7,
+        8
+      ]
+    },
+    "k8/36": {
+      "copy_grade_checks": 44,
+      "matched_adjoint_words": 63627,
+      "source_copies": 22,
+      "source_mask_visits": 2296,
+      "target_grades": [
+        7,
+        8
+      ]
+    }
+  },
+  "columns": 159,
+  "exact_real_imag_coefficient_checks": 71684,
+  "passed": true,
+  "schema": "strict330-missing159-allcopy-adjoint-physical-audit-v1",
+  "scope": "Every saved omitted theta12 k7/84p,84n and k8/36,126 correction coefficient on full invariant j7/j8 target is reconstructed from a separate physical gamma/Hodge/R-J target query and exact highest adjoint contraction. Copy0 original-forward physical canaries are separate. This is not an original-forward replay of all 159 copies and does not impose earlier target equations."
+}

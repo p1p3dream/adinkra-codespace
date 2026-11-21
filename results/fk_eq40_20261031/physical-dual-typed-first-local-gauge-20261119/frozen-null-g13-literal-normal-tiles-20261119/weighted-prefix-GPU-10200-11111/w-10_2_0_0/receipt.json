@@ -1,0 +1,165 @@
+{
+  "blocks_sha256": "51e9942b6403cd0757f8bf2a07a2e700a758911a21d9936a475aa8f36454b01b",
+  "calibration_through_order_one_sha256": null,
+  "doubled_weight": [
+    10,
+    2,
+    0,
+    0
+  ],
+  "exact_device_projections": {
+    "13": {
+      "device": {
+        "columns": 1328,
+        "graphs": 62,
+        "rows": 4126,
+        "seconds": 0.005335,
+        "simple_raising_residual": 0
+      },
+      "input_sha256": "20748203b4329dd7acdaeab0131f6717afdcb724253a28c2090db84f9d67b75e",
+      "plan_sha256": "8134b09ca8cca8313ffa749b960a9fd19b4ba5a46a1ef22fec5917b5074d549e",
+      "projected_sha256": "1dcf2c4eb282bbd5a20775d99683db21e26da4d7f9bf5e9dae3ca9a14fd321d6",
+      "verified_CPU_columns": [
+        0,
+        664,
+        1327
+      ]
+    },
+    "17": {
+      "device": {
+        "columns": 1328,
+        "graphs": 58,
+        "rows": 2756,
+        "seconds": 0.004458,
+        "simple_raising_residual": 0
+      },
+      "input_sha256": "f1b8d84026cdcf305dcf90f51137a63a9d89bd91f5daaa12d26f5d53ae8a9d37",
+      "plan_sha256": "b3a2fb438f58955131d21c3492c9f05023bb8db8bbb92226177948fbc3a69708",
+      "projected_sha256": "cebfa2c11c59e18d7c0207e057f93f3aa0df8763d5334a14f5bf298d20cfbb5e",
+      "verified_CPU_columns": [
+        0,
+        664,
+        1327
+      ]
+    },
+    "21": {
+      "device": {
+        "columns": 1328,
+        "graphs": 46,
+        "rows": 517,
+        "seconds": 0.003364,
+        "simple_raising_residual": 0
+      },
+      "input_sha256": "564b8489f749a0cbe6eeab3c63be96c7f75edb90196fdd97bc49d6c0f392018e",
+      "plan_sha256": "30aea57916fab63c97b5d47d1b473ee690bdbd0b7f79a1b49957c9119f8c44f0",
+      "projected_sha256": "f664bc1232ae38ef3ac5c3af0e8470bbd19b3f57f71a0c7da0825a2eeea40b18",
+      "verified_CPU_columns": [
+        0,
+        664,
+        1327
+      ]
+    },
+    "25": {
+      "device": {
+        "columns": 1328,
+        "graphs": 22,
+        "rows": 20,
+        "seconds": 0.000173,
+        "simple_raising_residual": 0
+      },
+      "input_sha256": "f6b45b3c61c327e46d979e2d82c3080d134c5031147f65e7916e89d8fa90e953",
+      "plan_sha256": "1d03131cb4ed286d445f34173e4af8e2da1b69af0ee1bba9662a57a2e8dd2e6b",
+      "projected_sha256": "568ece7468584648ad92ef0f8deccf7497edbb6d5a16b218e8ab1c4b5dd8a715",
+      "verified_CPU_columns": [
+        0,
+        664,
+        1327
+      ]
+    }
+  },
+  "input_sha256": {
+    "A3": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "metric": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c"
+  },
+  "prime": 257,
+  "rank_lower_bounds_by_receiving_and_source_grade": {
+    "13,13": 78,
+    "13,17": 135,
+    "13,21": 153,
+    "13,25": 155,
+    "17,13": 0,
+    "17,17": 56,
+    "17,21": 74,
+    "17,25": 76,
+    "21,13": 0,
+    "21,17": 0,
+    "21,21": 18,
+    "21,25": 20,
+    "25,13": 0,
+    "25,17": 0,
+    "25,21": 0,
+    "25,25": 2
+  },
+  "sample_per_boost": 120,
+  "scatter_native_sha256": "c8dd99d0cdb93b70bcb6d1b9760e2fca83b4f7566df08ca819b784979e8e3f00",
+  "schema": "11d-frozen-literal-weighted-reference-v1",
+  "source_candidates_by_grade_and_boost": {
+    "13": [
+      168,
+      2688,
+      1576,
+      20
+    ],
+    "17": [
+      68,
+      2688,
+      3160,
+      140
+    ],
+    "21": [
+      0,
+      636,
+      1576,
+      140
+    ],
+    "25": [
+      0,
+      20,
+      148,
+      20
+    ]
+  },
+  "source_columns_by_grade_and_boost": {
+    "13": [
+      120,
+      120,
+      120,
+      20
+    ],
+    "17": [
+      68,
+      120,
+      120,
+      120
+    ],
+    "21": [
+      0,
+      120,
+      120,
+      120
+    ],
+    "25": [
+      0,
+      20,
+      120,
+      20
+    ]
+  },
+  "target_rows_by_grade": {
+    "13": 4126,
+    "17": 2756,
+    "21": 517,
+    "25": 20
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "device_ranks": [
+    {
+      "columns": 121,
+      "degree": 1,
+      "operand_sha256": "440028d47f3b03641b03f04c5310c405c7c516e37e03397e5fa0e728c335588d",
+      "prime": 257,
+      "rank": 66,
+      "rows": 77
+    },
+    {
+      "columns": 121,
+      "degree": 1,
+      "operand_sha256": "9ce9ebc040f9c6d93ee76d9d1f7e5836c65dfc3c39e35b14d31348abcb6b3010",
+      "prime": 509,
+      "rank": 66,
+      "rows": 77
+    },
+    {
+      "columns": 726,
+      "degree": 2,
+      "operand_sha256": "8766efc1cf7734dd1f634cedb826c6a2dd51085c4c0193c7855e25893a7a7318",
+      "prime": 257,
+      "rank": 671,
+      "rows": 792
+    },
+    {
+      "columns": 726,
+      "degree": 2,
+      "operand_sha256": "a8e1cfff35c7af66eb1f61e767855af62e43ef82eb1ea074d1b1c0dfbf9cb437",
+      "prime": 509,
+      "rank": 671,
+      "rows": 792
+    },
+    {
+      "columns": 3146,
+      "degree": 3,
+      "operand_sha256": "7ce7ad3c5cbafb9dc3556a209259023465578d80d2454eca715e0b0003221f6a",
+      "prime": 257,
+      "rank": 3136,
+      "rows": 4642
+    },
+    {
+      "columns": 3146,
+      "degree": 3,
+      "operand_sha256": "6c08b84d6b51015308bf59a9c842492b87c741e9486db097992545c03446c8da",
+      "prime": 509,
+      "rank": 3136,
+      "rows": 4642
+    },
+    {
+      "columns": 11011,
+      "degree": 4,
+      "operand_sha256": "97f219addcc25cc6eb90355a0b0660e93901aaf958357555025dd72fda4f7dfc",
+      "prime": 257,
+      "rank": 11011,
+      "rows": 19877
+    },
+    {
+      "columns": 11011,
+      "degree": 4,
+      "operand_sha256": "e3e3adce1ee5ebc99399a6c00544460eba22b301f87eab78d24ea64a505d96ff",
+      "prime": 509,
+      "rank": 11011,
+      "rows": 19877
+    }
+  ],
+  "exact_clifford_checks": {
+    "all_spinor_two_form_clifford_identity_columns": 23232,
+    "central_translation_coefficient_rank": 11,
+    "translation_covariance_replay": {
+      "M_entries": 316800,
+      "covered_sectors": 32,
+      "gamma_cells": 1760,
+      "spin_rotation_axes": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "translation_cells": 56320
+    }
+  },
+  "fixture_sha256": "a53d22f86dad4833e72c30563a72b866610eb5cd0e58760b97a8bccf3c7c5be4",
+  "full_column_rank_at_degree": 4,
+  "input_sha256": {
+    "covariant-pR.json": "20f344fcdb1efa909611996cd33be11c5c78a964597bf1b13b896a7ee28ce043",
+    "linear-pR.json": "e51f59ced32b7a3edcef1970722947f9f26a19026ac4b129271cc612f8d3cdf2",
+    "qR-literal.json": "f6b4de01449900e5e178e45d1a9735daf54358c3525350c60f9a70b0decb6f5f",
+    "second.json": "ff92eb244107305ecd940f4ca2a54361a30c687a2653ea83e70d486bfd892b11"
+  },
+  "schema": "11d-unchanged-descendant-global-vertex-support-bound-v1",
+  "scope": "Exact consequences of the unchanged descendant and ordinary literal curls over any central coefficient module with the pinned derivative algebra. Does not prove that p^2 kills the unsaturated origin class.",
+  "vertex_ideal_annihilation": {
+    "p_squared_G_4": 3,
+    "p_squared_R_psi": 2,
+    "trace_free_TR": 4
+  }
+}

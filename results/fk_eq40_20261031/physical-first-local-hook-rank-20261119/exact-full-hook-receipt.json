@@ -1,0 +1,32 @@
+{
+  "schema": "11d-source-fixed-first-local-riemann-and-hooks-exact-kernel-v1",
+  "scope": "Frozen lower-spinor Eq. (25) Riemann and Eq. (40) X2/X5 only, at their first possible gauge order.",
+  "riemann_first_local_kernel_dimension": 528,
+  "independently_verified_hook_rank_lower_bound": 517,
+  "joint_riemann_x2_x5_kernel_dimension": 11,
+  "metric_gradient_projection": "identity in the emitted basis",
+  "complete_exact_integer_hook_checks": 31716399,
+  "device_build_sha256": "a2caec6bb26d3dae89fa6eac82e4e15e83dc832364022669500011180f136017",
+  "full_device_input_sha256": "0fbc5bca295783d632ddf3bf331eabc995d4aaebee2acc99bbd2a469ae4cc0d3",
+  "full_to_sample_csr_rows_cross_checked": 10240,
+  "full_modes_byte_identical": [
+    "normal",
+    "replay",
+    "memcheck",
+    "racecheck",
+    "synccheck"
+  ],
+  "mutation_nonzero_by_hook_degree": {
+    "2": 366,
+    "5": 4508
+  },
+  "conditional_holonomy_eq40_fourform": {
+    "scope": "Not a physical four-form identification",
+    "rank_on_eleven_lifts": 11,
+    "minor_det_mod_prime": 710944727,
+    "prime": 1073741783,
+    "certificate_sha256": "99a129062956395702aa0d8b8472042e3aeac33f7215d15970db6b59f7a1c730"
+  },
+  "exact_basis_sha256": "08fa2404916b120ca467338640f46f59bdc9c0e7958989dcca9d870f485a5c9b",
+  "conditional_eulers_or_complete_physical_K_verified": false
+}

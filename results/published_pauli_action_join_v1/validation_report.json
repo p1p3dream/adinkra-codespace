@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.4162359450128861,
+      "report_sha256": "e853b6e34759b30028475364ad74acef5a4c0e2cd3aa3644a3d8852e1326543b",
+      "log_sha256": "57f356f1c828469b572ed7e52f8df21a273a8b7e626b7830f11c3f986e1e61aa",
+      "payload_sha256": "965e57dcec78edbc2dd55c6205c9d0e1ea42912cd4bae7dc65a663681aad2df2",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pauli_coefficient_checks": 40888320,
+        "pauli_tensor_mismatches": 0,
+        "nonzero_controls": 570240,
+        "full_Noether_completion_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3226518000010401,
+      "report_sha256": "e853b6e34759b30028475364ad74acef5a4c0e2cd3aa3644a3d8852e1326543b",
+      "log_sha256": "57f356f1c828469b572ed7e52f8df21a273a8b7e626b7830f11c3f986e1e61aa",
+      "payload_sha256": "965e57dcec78edbc2dd55c6205c9d0e1ea42912cd4bae7dc65a663681aad2df2",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pauli_coefficient_checks": 40888320,
+        "pauli_tensor_mismatches": 0,
+        "nonzero_controls": 570240,
+        "full_Noether_completion_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.2397265059989877,
+      "report_sha256": "e853b6e34759b30028475364ad74acef5a4c0e2cd3aa3644a3d8852e1326543b",
+      "log_sha256": "b10aa3c9cd86ea4dd577f1bf9f516cc474a43c1bde30ca1b5b42c12c6146b371",
+      "payload_sha256": "965e57dcec78edbc2dd55c6205c9d0e1ea42912cd4bae7dc65a663681aad2df2",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pauli_coefficient_checks": 40888320,
+        "pauli_tensor_mismatches": 0,
+        "nonzero_controls": 570240,
+        "full_Noether_completion_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.24266926501877606,
+      "report_sha256": "e853b6e34759b30028475364ad74acef5a4c0e2cd3aa3644a3d8852e1326543b",
+      "log_sha256": "b10aa3c9cd86ea4dd577f1bf9f516cc474a43c1bde30ca1b5b42c12c6146b371",
+      "payload_sha256": "965e57dcec78edbc2dd55c6205c9d0e1ea42912cd4bae7dc65a663681aad2df2",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pauli_coefficient_checks": 40888320,
+        "pauli_tensor_mismatches": 0,
+        "nonzero_controls": 570240,
+        "full_Noether_completion_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/published_pauli_action_join.cu": "115fbfe409c63679bd106df0925b2d8cbc565ff2e19b91460bba1143e99ba964",
+    "results/published_pauli_action_join_v1/probe": "b5e65f0c2d17e326ba290c78510604129b7f360e821b0cc926ffccee278d4f46",
+    "scripts/run_published_pauli_action_join.py": "24d51cd9c49f4819206b901fe6937cb15515ea65df44d2e3230fdd8d3efefe06",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/offshell_f2_fermion_ward_v1/device.json.bin": "a04cabab5068628e9a46b0de36fd7968104da53e314dfdcf1efb4d344c6d8c77",
+    "results/unrestricted_three_fermion_noether_v1/sealed_report.json": "f6341e883e2cf437885dae91f01ebcb165339248ef9610124b42a40be10757a7",
+    "cuda/offshell_f2_shared_v1.cuh": "901ab11a91f72bc888e295c904feb9d705fc30b0997ba8380bb3b4a4c1320ca6",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1",
+    "cuda/palatini_torsion_shared_v1.cuh": "6c995645fd56d073e1a95150b03756e998424bef689b4827a8f640ddb7e231c1"
+  },
+  "published_pauli_tensor_join_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

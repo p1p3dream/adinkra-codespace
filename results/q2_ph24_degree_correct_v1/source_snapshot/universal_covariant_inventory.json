@@ -1,0 +1,3650 @@
+{
+  "admissible_source_category": {
+    "boundary": "This is the admissible direct unconstrained spinor-parent source category only. It does not assert that arbitrary prepotentials, quotients, nonlocal operators, or a broader source category are exhausted.",
+    "fixture_levels": 17,
+    "manifest_path": "results/universal_covariant_inventory/b5_direct_spinor_source_category_v1.json",
+    "manifest_sha256": "78c6e88cca92eb95ce7c7b64e8652156837c6858ad2356d877bb9ee6dac83f0a",
+    "name": "direct unconstrained Psi_alpha local PBW symbols only",
+    "payload_path": "results/universal_covariant_inventory/b5_direct_spinor_source_category_v1.bin",
+    "payload_sha256": "27c1c81c9fe0c8e6c4b896b099bf5b67e3c76b76228dbbec2e362ea5623e4e43",
+    "primary_source": "Appendix F of arXiv:2002.08502 as transcribed and independently dimension-checked by the frozen prepotential inventory",
+    "record_count": 757
+  },
+  "boundary": "This v1 certifies the complete direct unconstrained-spinor local PBW category at the four declared target weights: all harmonic dimensions, all 37 required bidegrees, q0 through q8/q9 Hom multiplicities, primitive engineering bounds, and q0/q1 physical embedding gates. It does not certify gauge quotients, nonlocal parents, arbitrary prepotential categories, or a broader universal source-category exhaustion theorem.",
+  "bounded_gpu_canary_passed": true,
+  "broader_source_category_exhaustion_ready": false,
+  "device_harmonic_inventory": [
+    {
+      "copies": 1,
+      "dimension": 1,
+      "distinct": 1,
+      "expected": 1,
+      "level": 0
+    },
+    {
+      "copies": 1,
+      "dimension": 32,
+      "distinct": 1,
+      "expected": 32,
+      "level": 1
+    },
+    {
+      "copies": 3,
+      "dimension": 496,
+      "distinct": 3,
+      "expected": 496,
+      "level": 2
+    },
+    {
+      "copies": 3,
+      "dimension": 4960,
+      "distinct": 3,
+      "expected": 4960,
+      "level": 3
+    },
+    {
+      "copies": 8,
+      "dimension": 35960,
+      "distinct": 8,
+      "expected": 35960,
+      "level": 4
+    },
+    {
+      "copies": 9,
+      "dimension": 201376,
+      "distinct": 9,
+      "expected": 201376,
+      "level": 5
+    },
+    {
+      "copies": 19,
+      "dimension": 906192,
+      "distinct": 18,
+      "expected": 906192,
+      "level": 6
+    },
+    {
+      "copies": 23,
+      "dimension": 3365856,
+      "distinct": 21,
+      "expected": 3365856,
+      "level": 7
+    },
+    {
+      "copies": 49,
+      "dimension": 10518300,
+      "distinct": 42,
+      "expected": 10518300,
+      "level": 8
+    },
+    {
+      "copies": 55,
+      "dimension": 28048800,
+      "distinct": 39,
+      "expected": 28048800,
+      "level": 9
+    },
+    {
+      "copies": 99,
+      "dimension": 64512240,
+      "distinct": 66,
+      "expected": 64512240,
+      "level": 10
+    },
+    {
+      "copies": 106,
+      "dimension": 129024480,
+      "distinct": 55,
+      "expected": 129024480,
+      "level": 11
+    },
+    {
+      "copies": 173,
+      "dimension": 225792840,
+      "distinct": 92,
+      "expected": 225792840,
+      "level": 12
+    },
+    {
+      "copies": 171,
+      "dimension": 347373600,
+      "distinct": 69,
+      "expected": 347373600,
+      "level": 13
+    },
+    {
+      "copies": 247,
+      "dimension": 471435600,
+      "distinct": 115,
+      "expected": 471435600,
+      "level": 14
+    },
+    {
+      "copies": 225,
+      "dimension": 565722720,
+      "distinct": 83,
+      "expected": 565722720,
+      "level": 15
+    },
+    {
+      "copies": 296,
+      "dimension": 601080390,
+      "distinct": 132,
+      "expected": 601080390,
+      "level": 16
+    }
+  ],
+  "device_hom_inventory_computed_orders": [
+    {
+      "block": 0,
+      "exterior_degree": 16,
+      "multiplicity": 12,
+      "nonzero_source_irreps": 8,
+      "q": 0,
+      "source_level": 16
+    },
+    {
+      "block": 0,
+      "exterior_degree": 14,
+      "multiplicity": 44,
+      "nonzero_source_irreps": 13,
+      "q": 1,
+      "source_level": 14
+    },
+    {
+      "block": 0,
+      "exterior_degree": 12,
+      "multiplicity": 77,
+      "nonzero_source_irreps": 19,
+      "q": 2,
+      "source_level": 12
+    },
+    {
+      "block": 0,
+      "exterior_degree": 10,
+      "multiplicity": 100,
+      "nonzero_source_irreps": 24,
+      "q": 3,
+      "source_level": 10
+    },
+    {
+      "block": 0,
+      "exterior_degree": 8,
+      "multiplicity": 81,
+      "nonzero_source_irreps": 20,
+      "q": 4,
+      "source_level": 8
+    },
+    {
+      "block": 0,
+      "exterior_degree": 6,
+      "multiplicity": 41,
+      "nonzero_source_irreps": 12,
+      "q": 5,
+      "source_level": 6
+    },
+    {
+      "block": 0,
+      "exterior_degree": 4,
+      "multiplicity": 21,
+      "nonzero_source_irreps": 7,
+      "q": 6,
+      "source_level": 4
+    },
+    {
+      "block": 0,
+      "exterior_degree": 2,
+      "multiplicity": 9,
+      "nonzero_source_irreps": 3,
+      "q": 7,
+      "source_level": 2
+    },
+    {
+      "block": 0,
+      "exterior_degree": 0,
+      "multiplicity": 1,
+      "nonzero_source_irreps": 1,
+      "q": 8,
+      "source_level": 0
+    },
+    {
+      "block": 1,
+      "exterior_degree": 17,
+      "multiplicity": 2,
+      "nonzero_source_irreps": 2,
+      "q": 0,
+      "source_level": 15
+    },
+    {
+      "block": 1,
+      "exterior_degree": 15,
+      "multiplicity": 14,
+      "nonzero_source_irreps": 6,
+      "q": 1,
+      "source_level": 15
+    },
+    {
+      "block": 1,
+      "exterior_degree": 13,
+      "multiplicity": 24,
+      "nonzero_source_irreps": 7,
+      "q": 2,
+      "source_level": 13
+    },
+    {
+      "block": 1,
+      "exterior_degree": 11,
+      "multiplicity": 31,
+      "nonzero_source_irreps": 9,
+      "q": 3,
+      "source_level": 11
+    },
+    {
+      "block": 1,
+      "exterior_degree": 9,
+      "multiplicity": 30,
+      "nonzero_source_irreps": 10,
+      "q": 4,
+      "source_level": 9
+    },
+    {
+      "block": 1,
+      "exterior_degree": 7,
+      "multiplicity": 17,
+      "nonzero_source_irreps": 7,
+      "q": 5,
+      "source_level": 7
+    },
+    {
+      "block": 1,
+      "exterior_degree": 5,
+      "multiplicity": 8,
+      "nonzero_source_irreps": 4,
+      "q": 6,
+      "source_level": 5
+    },
+    {
+      "block": 1,
+      "exterior_degree": 3,
+      "multiplicity": 4,
+      "nonzero_source_irreps": 2,
+      "q": 7,
+      "source_level": 3
+    },
+    {
+      "block": 1,
+      "exterior_degree": 1,
+      "multiplicity": 2,
+      "nonzero_source_irreps": 1,
+      "q": 8,
+      "source_level": 1
+    },
+    {
+      "block": 2,
+      "exterior_degree": 17,
+      "multiplicity": 8,
+      "nonzero_source_irreps": 4,
+      "q": 0,
+      "source_level": 15
+    },
+    {
+      "block": 2,
+      "exterior_degree": 15,
+      "multiplicity": 30,
+      "nonzero_source_irreps": 8,
+      "q": 1,
+      "source_level": 15
+    },
+    {
+      "block": 2,
+      "exterior_degree": 13,
+      "multiplicity": 49,
+      "nonzero_source_irreps": 9,
+      "q": 2,
+      "source_level": 13
+    },
+    {
+      "block": 2,
+      "exterior_degree": 11,
+      "multiplicity": 64,
+      "nonzero_source_irreps": 13,
+      "q": 3,
+      "source_level": 11
+    },
+    {
+      "block": 2,
+      "exterior_degree": 9,
+      "multiplicity": 58,
+      "nonzero_source_irreps": 14,
+      "q": 4,
+      "source_level": 9
+    },
+    {
+      "block": 2,
+      "exterior_degree": 7,
+      "multiplicity": 32,
+      "nonzero_source_irreps": 10,
+      "q": 5,
+      "source_level": 7
+    },
+    {
+      "block": 2,
+      "exterior_degree": 5,
+      "multiplicity": 16,
+      "nonzero_source_irreps": 5,
+      "q": 6,
+      "source_level": 5
+    },
+    {
+      "block": 2,
+      "exterior_degree": 3,
+      "multiplicity": 9,
+      "nonzero_source_irreps": 3,
+      "q": 7,
+      "source_level": 3
+    },
+    {
+      "block": 2,
+      "exterior_degree": 1,
+      "multiplicity": 2,
+      "nonzero_source_irreps": 1,
+      "q": 8,
+      "source_level": 1
+    },
+    {
+      "block": 3,
+      "exterior_degree": 18,
+      "multiplicity": 8,
+      "nonzero_source_irreps": 5,
+      "q": 0,
+      "source_level": 14
+    },
+    {
+      "block": 3,
+      "exterior_degree": 16,
+      "multiplicity": 57,
+      "nonzero_source_irreps": 17,
+      "q": 1,
+      "source_level": 16
+    },
+    {
+      "block": 3,
+      "exterior_degree": 14,
+      "multiplicity": 109,
+      "nonzero_source_irreps": 22,
+      "q": 2,
+      "source_level": 14
+    },
+    {
+      "block": 3,
+      "exterior_degree": 12,
+      "multiplicity": 136,
+      "nonzero_source_irreps": 26,
+      "q": 3,
+      "source_level": 12
+    },
+    {
+      "block": 3,
+      "exterior_degree": 10,
+      "multiplicity": 133,
+      "nonzero_source_irreps": 27,
+      "q": 4,
+      "source_level": 10
+    },
+    {
+      "block": 3,
+      "exterior_degree": 8,
+      "multiplicity": 85,
+      "nonzero_source_irreps": 20,
+      "q": 5,
+      "source_level": 8
+    },
+    {
+      "block": 3,
+      "exterior_degree": 6,
+      "multiplicity": 41,
+      "nonzero_source_irreps": 12,
+      "q": 6,
+      "source_level": 6
+    },
+    {
+      "block": 3,
+      "exterior_degree": 4,
+      "multiplicity": 21,
+      "nonzero_source_irreps": 7,
+      "q": 7,
+      "source_level": 4
+    },
+    {
+      "block": 3,
+      "exterior_degree": 2,
+      "multiplicity": 9,
+      "nonzero_source_irreps": 3,
+      "q": 8,
+      "source_level": 2
+    },
+    {
+      "block": 3,
+      "exterior_degree": 0,
+      "multiplicity": 1,
+      "nonzero_source_irreps": 1,
+      "q": 9,
+      "source_level": 0
+    }
+  ],
+  "device_nonzero_hom_channels": [
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "10000",
+      "source_record": 626
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "20000",
+      "source_record": 627
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 0,
+      "source_label": "00100",
+      "source_record": 628
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 0,
+      "source_label": "00010",
+      "source_record": 630
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "00002",
+      "source_record": 631
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "10100",
+      "source_record": 634
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "10010",
+      "source_record": 636
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 0,
+      "source_label": "10002",
+      "source_record": 637
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 1,
+      "source_label": "00000",
+      "source_record": 427
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 1,
+      "source_label": "00100",
+      "source_record": 428
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 1,
+      "source_label": "00010",
+      "source_record": 429
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "02000",
+      "source_record": 431
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "10100",
+      "source_record": 432
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "10010",
+      "source_record": 433
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 1,
+      "source_label": "10002",
+      "source_record": 434
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "01100",
+      "source_record": 435
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "20100",
+      "source_record": 436
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 1,
+      "source_label": "01010",
+      "source_record": 440
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 4,
+      "q": 1,
+      "source_label": "20010",
+      "source_record": 441
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 5,
+      "hom_contribution": 5,
+      "q": 1,
+      "source_label": "01002",
+      "source_record": 442
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "20002",
+      "source_record": 443
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "00000",
+      "source_record": 266
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "00100",
+      "source_record": 267
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "00010",
+      "source_record": 268
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "40000",
+      "source_record": 269
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "02000",
+      "source_record": 270
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 10,
+      "q": 2,
+      "source_label": "10002",
+      "source_record": 271
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "01100",
+      "source_record": 272
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 2,
+      "source_label": "20100",
+      "source_record": 273
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "12000",
+      "source_record": 274
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "31000",
+      "source_record": 275
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 9,
+      "q": 2,
+      "source_label": "20010",
+      "source_record": 277
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 8,
+      "q": 2,
+      "source_label": "01002",
+      "source_record": 278
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 2,
+      "source_label": "20002",
+      "source_record": 279
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "30100",
+      "source_record": 282
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 2,
+      "source_label": "11100",
+      "source_record": 285
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 2,
+      "source_label": "30010",
+      "source_record": 289
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "11010",
+      "source_record": 292
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 2,
+      "source_label": "30002",
+      "source_record": 294
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 5,
+      "hom_contribution": 5,
+      "q": 2,
+      "source_label": "11002",
+      "source_record": 297
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "00000",
+      "source_record": 145
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 3,
+      "source_label": "00100",
+      "source_record": 146
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 3,
+      "source_label": "00010",
+      "source_record": 147
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "40000",
+      "source_record": 148
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "02000",
+      "source_record": 149
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "10002",
+      "source_record": 150
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "01100",
+      "source_record": 151
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 10,
+      "q": 3,
+      "source_label": "20100",
+      "source_record": 152
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 3,
+      "source_label": "31000",
+      "source_record": 153
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 15,
+      "q": 3,
+      "source_label": "20010",
+      "source_record": 155
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "01002",
+      "source_record": 156
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 5,
+      "q": 3,
+      "source_label": "20002",
+      "source_record": 157
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 3,
+      "source_label": "30100",
+      "source_record": 160
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "22000",
+      "source_record": 162
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 3,
+      "source_label": "11100",
+      "source_record": 163
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "30010",
+      "source_record": 166
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "11010",
+      "source_record": 169
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "40100",
+      "source_record": 170
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "30002",
+      "source_record": 171
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "11002",
+      "source_record": 173
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "21100",
+      "source_record": 174
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "40010",
+      "source_record": 177
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "21010",
+      "source_record": 183
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 3,
+      "source_label": "21002",
+      "source_record": 187
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 4,
+      "source_label": "00000",
+      "source_record": 64
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "00100",
+      "source_record": 65
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "00010",
+      "source_record": 66
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "40000",
+      "source_record": 67
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "02000",
+      "source_record": 68
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "10002",
+      "source_record": 69
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "01100",
+      "source_record": 70
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "20100",
+      "source_record": 71
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 5,
+      "q": 4,
+      "source_label": "31000",
+      "source_record": 72
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 12,
+      "q": 4,
+      "source_label": "20010",
+      "source_record": 74
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "01002",
+      "source_record": 75
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "20002",
+      "source_record": 76
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "22000",
+      "source_record": 80
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "11100",
+      "source_record": 81
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 5,
+      "q": 4,
+      "source_label": "30010",
+      "source_record": 84
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "11010",
+      "source_record": 87
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 5,
+      "q": 4,
+      "source_label": "30002",
+      "source_record": 88
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "11002",
+      "source_record": 90
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "21010",
+      "source_record": 97
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "21002",
+      "source_record": 99
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 5,
+      "source_label": "00000",
+      "source_record": 25
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "00100",
+      "source_record": 26
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "00010",
+      "source_record": 27
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "02000",
+      "source_record": 28
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "10002",
+      "source_record": 29
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "01100",
+      "source_record": 30
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "20100",
+      "source_record": 31
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "20010",
+      "source_record": 33
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "01002",
+      "source_record": 34
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "11100",
+      "source_record": 36
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "11010",
+      "source_record": 39
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "11002",
+      "source_record": 40
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 6,
+      "source_label": "00000",
+      "source_record": 8
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 6,
+      "source_label": "00100",
+      "source_record": 9
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 6,
+      "source_label": "00010",
+      "source_record": 10
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "02000",
+      "source_record": 11
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 6,
+      "source_label": "10002",
+      "source_record": 12
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "01100",
+      "source_record": 13
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "01002",
+      "source_record": 15
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 7,
+      "source_label": "00000",
+      "source_record": 2
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 7,
+      "source_label": "00100",
+      "source_record": 3
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 7,
+      "source_label": "00010",
+      "source_record": 4
+    },
+    {
+      "block": 0,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 8,
+      "source_label": "00000",
+      "source_record": 0
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "10001",
+      "source_record": 543
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "20001",
+      "source_record": 545
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "00001",
+      "source_record": 542
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "10001",
+      "source_record": 543
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "01001",
+      "source_record": 544
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "20001",
+      "source_record": 545
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "30001",
+      "source_record": 549
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "11001",
+      "source_record": 550
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 2,
+      "source_label": "00001",
+      "source_record": 358
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "01001",
+      "source_record": 359
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "30001",
+      "source_record": 362
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 2,
+      "source_label": "11001",
+      "source_record": 363
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "40001",
+      "source_record": 364
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 2,
+      "source_label": "02001",
+      "source_record": 365
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "21001",
+      "source_record": 369
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "00001",
+      "source_record": 211
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "01001",
+      "source_record": 212
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "30001",
+      "source_record": 215
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "11001",
+      "source_record": 216
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "40001",
+      "source_record": 217
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "02001",
+      "source_record": 218
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "21001",
+      "source_record": 222
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 3,
+      "source_label": "12001",
+      "source_record": 227
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "31001",
+      "source_record": 228
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "00001",
+      "source_record": 106
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "01001",
+      "source_record": 107
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 8,
+      "q": 4,
+      "source_label": "30001",
+      "source_record": 110
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "11001",
+      "source_record": 111
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "40001",
+      "source_record": 112
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 4,
+      "source_label": "02001",
+      "source_record": 113
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "21001",
+      "source_record": 117
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "12001",
+      "source_record": 122
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "31001",
+      "source_record": 123
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 4,
+      "source_label": "22001",
+      "source_record": 132
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "00001",
+      "source_record": 43
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "01001",
+      "source_record": 44
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 5,
+      "q": 5,
+      "source_label": "30001",
+      "source_record": 47
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 5,
+      "source_label": "11001",
+      "source_record": 48
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 5,
+      "source_label": "02001",
+      "source_record": 49
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 5,
+      "source_label": "21001",
+      "source_record": 53
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 5,
+      "source_label": "12001",
+      "source_record": 57
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "00001",
+      "source_record": 16
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "01001",
+      "source_record": 17
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 6,
+      "source_label": "11001",
+      "source_record": 20
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 6,
+      "source_label": "02001",
+      "source_record": 21
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 7,
+      "source_label": "00001",
+      "source_record": 5
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 7,
+      "source_label": "01001",
+      "source_record": 6
+    },
+    {
+      "block": 1,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 8,
+      "source_label": "00001",
+      "source_record": 1
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 0,
+      "source_label": "00001",
+      "source_record": 542
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "10001",
+      "source_record": 543
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 0,
+      "source_label": "01001",
+      "source_record": 544
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 0,
+      "source_label": "00101",
+      "source_record": 546
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 1,
+      "source_label": "00001",
+      "source_record": 542
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "10001",
+      "source_record": 543
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 1,
+      "source_label": "01001",
+      "source_record": 544
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 1,
+      "source_label": "20001",
+      "source_record": 545
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 1,
+      "source_label": "00101",
+      "source_record": 546
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 1,
+      "source_label": "00011",
+      "source_record": 548
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "11001",
+      "source_record": 550
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 6,
+      "hom_contribution": 6,
+      "q": 1,
+      "source_label": "10101",
+      "source_record": 553
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 2,
+      "source_label": "00001",
+      "source_record": 358
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 8,
+      "q": 2,
+      "source_label": "01001",
+      "source_record": 359
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 2,
+      "source_label": "00101",
+      "source_record": 360
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 2,
+      "source_label": "30001",
+      "source_record": 362
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 9,
+      "q": 2,
+      "source_label": "11001",
+      "source_record": 363
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 5,
+      "hom_contribution": 10,
+      "q": 2,
+      "source_label": "10101",
+      "source_record": 366
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 2,
+      "source_label": "10011",
+      "source_record": 368
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "21001",
+      "source_record": 369
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 5,
+      "hom_contribution": 5,
+      "q": 2,
+      "source_label": "20101",
+      "source_record": 372
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "00001",
+      "source_record": 211
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 3,
+      "source_label": "01001",
+      "source_record": 212
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 3,
+      "source_label": "00101",
+      "source_record": 213
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "30001",
+      "source_record": 215
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 8,
+      "q": 3,
+      "source_label": "11001",
+      "source_record": 216
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "40001",
+      "source_record": 217
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 12,
+      "q": 3,
+      "source_label": "10101",
+      "source_record": 219
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "10011",
+      "source_record": 221
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 9,
+      "q": 3,
+      "source_label": "21001",
+      "source_record": 222
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 8,
+      "q": 3,
+      "source_label": "20101",
+      "source_record": 225
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "31001",
+      "source_record": 228
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 4,
+      "q": 3,
+      "source_label": "20011",
+      "source_record": 231
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 3,
+      "source_label": "30101",
+      "source_record": 237
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "00001",
+      "source_record": 106
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "01001",
+      "source_record": 107
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "00101",
+      "source_record": 108
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 8,
+      "q": 4,
+      "source_label": "30001",
+      "source_record": 110
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "11001",
+      "source_record": 111
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "40001",
+      "source_record": 112
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 9,
+      "q": 4,
+      "source_label": "10101",
+      "source_record": 114
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "10011",
+      "source_record": 116
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 8,
+      "q": 4,
+      "source_label": "21001",
+      "source_record": 117
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "20101",
+      "source_record": 120
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "31001",
+      "source_record": 123
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "20011",
+      "source_record": 126
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "30101",
+      "source_record": 131
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 4,
+      "source_label": "30011",
+      "source_record": 134
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "00001",
+      "source_record": 43
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "01001",
+      "source_record": 44
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 5,
+      "source_label": "00101",
+      "source_record": 45
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "30001",
+      "source_record": 47
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "11001",
+      "source_record": 48
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "10101",
+      "source_record": 50
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 5,
+      "source_label": "10011",
+      "source_record": 52
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "21001",
+      "source_record": 53
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 5,
+      "source_label": "20101",
+      "source_record": 55
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 5,
+      "source_label": "20011",
+      "source_record": 59
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "00001",
+      "source_record": 16
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 6,
+      "source_label": "01001",
+      "source_record": 17
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 6,
+      "source_label": "00101",
+      "source_record": 18
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 6,
+      "source_label": "11001",
+      "source_record": 20
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 6,
+      "source_label": "10101",
+      "source_record": 22
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 7,
+      "source_label": "00001",
+      "source_record": 5
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 7,
+      "source_label": "01001",
+      "source_record": 6
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 7,
+      "source_label": "00101",
+      "source_record": 7
+    },
+    {
+      "block": 2,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 8,
+      "source_label": "00001",
+      "source_record": 1
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 0,
+      "source_label": "00100",
+      "source_record": 428
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 0,
+      "source_label": "00010",
+      "source_record": 429
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "10100",
+      "source_record": 432
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 0,
+      "source_label": "10010",
+      "source_record": 433
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 0,
+      "source_label": "10002",
+      "source_record": 434
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "00000",
+      "source_record": 625
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "10000",
+      "source_record": 626
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "20000",
+      "source_record": 627
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 1,
+      "source_label": "00100",
+      "source_record": 628
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 1,
+      "source_label": "30000",
+      "source_record": 629
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 1,
+      "source_label": "00010",
+      "source_record": 630
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "00002",
+      "source_record": 631
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "02000",
+      "source_record": 633
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "10100",
+      "source_record": 634
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "10010",
+      "source_record": 636
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 9,
+      "q": 1,
+      "source_label": "10002",
+      "source_record": 637
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 1,
+      "source_label": "01100",
+      "source_record": 638
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "20100",
+      "source_record": 640
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 1,
+      "source_label": "01010",
+      "source_record": 644
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 4,
+      "q": 1,
+      "source_label": "20010",
+      "source_record": 645
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 5,
+      "hom_contribution": 5,
+      "q": 1,
+      "source_label": "01002",
+      "source_record": 647
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 1,
+      "source_label": "20002",
+      "source_record": 648
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "00000",
+      "source_record": 427
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 8,
+      "q": 2,
+      "source_label": "00100",
+      "source_record": 428
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 8,
+      "q": 2,
+      "source_label": "00010",
+      "source_record": 429
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "40000",
+      "source_record": 430
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "02000",
+      "source_record": 431
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 5,
+      "q": 2,
+      "source_label": "10100",
+      "source_record": 432
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 5,
+      "q": 2,
+      "source_label": "10010",
+      "source_record": 433
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 10,
+      "q": 2,
+      "source_label": "10002",
+      "source_record": 434
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 2,
+      "source_label": "01100",
+      "source_record": 435
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 9,
+      "q": 2,
+      "source_label": "20100",
+      "source_record": 436
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "12000",
+      "source_record": 437
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 2,
+      "source_label": "31000",
+      "source_record": 438
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 2,
+      "source_label": "01010",
+      "source_record": 440
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 12,
+      "q": 2,
+      "source_label": "20010",
+      "source_record": 441
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 5,
+      "hom_contribution": 10,
+      "q": 2,
+      "source_label": "01002",
+      "source_record": 442
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 2,
+      "source_label": "20002",
+      "source_record": 443
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 2,
+      "source_label": "30100",
+      "source_record": 446
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 2,
+      "source_label": "11100",
+      "source_record": 449
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 2,
+      "source_label": "30010",
+      "source_record": 453
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 5,
+      "hom_contribution": 5,
+      "q": 2,
+      "source_label": "11010",
+      "source_record": 456
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 2,
+      "source_label": "30002",
+      "source_record": 458
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 6,
+      "hom_contribution": 6,
+      "q": 2,
+      "source_label": "11002",
+      "source_record": 461
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "00000",
+      "source_record": 266
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 3,
+      "source_label": "00100",
+      "source_record": 267
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 3,
+      "source_label": "00010",
+      "source_record": 268
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "40000",
+      "source_record": 269
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 3,
+      "source_label": "02000",
+      "source_record": 270
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 12,
+      "q": 3,
+      "source_label": "10002",
+      "source_record": 271
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 3,
+      "source_label": "01100",
+      "source_record": 272
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 10,
+      "q": 3,
+      "source_label": "20100",
+      "source_record": 273
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "12000",
+      "source_record": 274
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 3,
+      "source_label": "31000",
+      "source_record": 275
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 15,
+      "q": 3,
+      "source_label": "20010",
+      "source_record": 277
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 8,
+      "q": 3,
+      "source_label": "01002",
+      "source_record": 278
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 10,
+      "q": 3,
+      "source_label": "20002",
+      "source_record": 279
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 3,
+      "source_label": "30100",
+      "source_record": 282
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "22000",
+      "source_record": 284
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "11100",
+      "source_record": 285
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 6,
+      "q": 3,
+      "source_label": "30010",
+      "source_record": 289
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 4,
+      "hom_contribution": 8,
+      "q": 3,
+      "source_label": "11010",
+      "source_record": 292
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "40100",
+      "source_record": 293
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 9,
+      "q": 3,
+      "source_label": "30002",
+      "source_record": 294
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 5,
+      "hom_contribution": 10,
+      "q": 3,
+      "source_label": "11002",
+      "source_record": 297
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 2,
+      "q": 3,
+      "source_label": "21100",
+      "source_record": 298
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "40010",
+      "source_record": 301
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 3,
+      "source_label": "40002",
+      "source_record": 307
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 3,
+      "q": 3,
+      "source_label": "21010",
+      "source_record": 310
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 5,
+      "hom_contribution": 5,
+      "q": 3,
+      "source_label": "21002",
+      "source_record": 314
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 4,
+      "source_label": "00000",
+      "source_record": 145
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "00100",
+      "source_record": 146
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "00010",
+      "source_record": 147
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "40000",
+      "source_record": 148
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "02000",
+      "source_record": 149
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "10002",
+      "source_record": 150
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "01100",
+      "source_record": 151
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 12,
+      "q": 4,
+      "source_label": "20100",
+      "source_record": 152
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 5,
+      "q": 4,
+      "source_label": "31000",
+      "source_record": 153
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 18,
+      "q": 4,
+      "source_label": "20010",
+      "source_record": 155
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "01002",
+      "source_record": 156
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "20002",
+      "source_record": 157
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 5,
+      "q": 4,
+      "source_label": "30100",
+      "source_record": 160
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "22000",
+      "source_record": 162
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "11100",
+      "source_record": 163
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 10,
+      "q": 4,
+      "source_label": "30010",
+      "source_record": 166
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "11010",
+      "source_record": 169
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "40100",
+      "source_record": 170
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 10,
+      "q": 4,
+      "source_label": "30002",
+      "source_record": 171
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "11002",
+      "source_record": 173
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 4,
+      "source_label": "21100",
+      "source_record": 174
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 3,
+      "q": 4,
+      "source_label": "40010",
+      "source_record": 177
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 4,
+      "source_label": "21010",
+      "source_record": 183
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 4,
+      "source_label": "31100",
+      "source_record": 186
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 3,
+      "hom_contribution": 6,
+      "q": 4,
+      "source_label": "21002",
+      "source_record": 187
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 4,
+      "source_label": "31010",
+      "source_record": 197
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 4,
+      "source_label": "31002",
+      "source_record": 202
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 5,
+      "source_label": "00000",
+      "source_record": 64
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "00100",
+      "source_record": 65
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "00010",
+      "source_record": 66
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "40000",
+      "source_record": 67
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "02000",
+      "source_record": 68
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "10002",
+      "source_record": 69
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "01100",
+      "source_record": 70
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "20100",
+      "source_record": 71
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "31000",
+      "source_record": 72
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 12,
+      "q": 5,
+      "source_label": "20010",
+      "source_record": 74
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "01002",
+      "source_record": 75
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "20002",
+      "source_record": 76
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "22000",
+      "source_record": 80
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "11100",
+      "source_record": 81
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "30010",
+      "source_record": 84
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "11010",
+      "source_record": 87
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 5,
+      "source_label": "30002",
+      "source_record": 88
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 5,
+      "source_label": "11002",
+      "source_record": 90
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "21010",
+      "source_record": 97
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 5,
+      "source_label": "21002",
+      "source_record": 99
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 6,
+      "source_label": "00000",
+      "source_record": 25
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 6,
+      "source_label": "00100",
+      "source_record": 26
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 6,
+      "source_label": "00010",
+      "source_record": 27
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "02000",
+      "source_record": 28
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 6,
+      "source_label": "10002",
+      "source_record": 29
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "01100",
+      "source_record": 30
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 6,
+      "source_label": "20100",
+      "source_record": 31
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 6,
+      "source_label": "20010",
+      "source_record": 33
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 2,
+      "hom_contribution": 4,
+      "q": 6,
+      "source_label": "01002",
+      "source_record": 34
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "11100",
+      "source_record": 36
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "11010",
+      "source_record": 39
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 6,
+      "source_label": "11002",
+      "source_record": 40
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 7,
+      "source_label": "00000",
+      "source_record": 8
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 7,
+      "source_label": "00100",
+      "source_record": 9
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 7,
+      "source_label": "00010",
+      "source_record": 10
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 7,
+      "source_label": "02000",
+      "source_record": 11
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 6,
+      "q": 7,
+      "source_label": "10002",
+      "source_record": 12
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 7,
+      "source_label": "01100",
+      "source_record": 13
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 2,
+      "q": 7,
+      "source_label": "01002",
+      "source_record": 15
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 8,
+      "source_label": "00000",
+      "source_record": 2
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 8,
+      "source_label": "00100",
+      "source_record": 3
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 4,
+      "q": 8,
+      "source_label": "00010",
+      "source_record": 4
+    },
+    {
+      "block": 3,
+      "fixture_multiplicity": 1,
+      "hom_contribution": 1,
+      "q": 9,
+      "source_label": "00000",
+      "source_record": 0
+    }
+  ],
+  "device_required_bidegrees": [
+    {
+      "block": 0,
+      "exterior_degree": 16,
+      "q": 0,
+      "source_level": 16
+    },
+    {
+      "block": 0,
+      "exterior_degree": 14,
+      "q": 1,
+      "source_level": 14
+    },
+    {
+      "block": 0,
+      "exterior_degree": 12,
+      "q": 2,
+      "source_level": 12
+    },
+    {
+      "block": 0,
+      "exterior_degree": 10,
+      "q": 3,
+      "source_level": 10
+    },
+    {
+      "block": 0,
+      "exterior_degree": 8,
+      "q": 4,
+      "source_level": 8
+    },
+    {
+      "block": 0,
+      "exterior_degree": 6,
+      "q": 5,
+      "source_level": 6
+    },
+    {
+      "block": 0,
+      "exterior_degree": 4,
+      "q": 6,
+      "source_level": 4
+    },
+    {
+      "block": 0,
+      "exterior_degree": 2,
+      "q": 7,
+      "source_level": 2
+    },
+    {
+      "block": 0,
+      "exterior_degree": 0,
+      "q": 8,
+      "source_level": 0
+    },
+    {
+      "block": 1,
+      "exterior_degree": 17,
+      "q": 0,
+      "source_level": 15
+    },
+    {
+      "block": 1,
+      "exterior_degree": 15,
+      "q": 1,
+      "source_level": 15
+    },
+    {
+      "block": 1,
+      "exterior_degree": 13,
+      "q": 2,
+      "source_level": 13
+    },
+    {
+      "block": 1,
+      "exterior_degree": 11,
+      "q": 3,
+      "source_level": 11
+    },
+    {
+      "block": 1,
+      "exterior_degree": 9,
+      "q": 4,
+      "source_level": 9
+    },
+    {
+      "block": 1,
+      "exterior_degree": 7,
+      "q": 5,
+      "source_level": 7
+    },
+    {
+      "block": 1,
+      "exterior_degree": 5,
+      "q": 6,
+      "source_level": 5
+    },
+    {
+      "block": 1,
+      "exterior_degree": 3,
+      "q": 7,
+      "source_level": 3
+    },
+    {
+      "block": 1,
+      "exterior_degree": 1,
+      "q": 8,
+      "source_level": 1
+    },
+    {
+      "block": 2,
+      "exterior_degree": 17,
+      "q": 0,
+      "source_level": 15
+    },
+    {
+      "block": 2,
+      "exterior_degree": 15,
+      "q": 1,
+      "source_level": 15
+    },
+    {
+      "block": 2,
+      "exterior_degree": 13,
+      "q": 2,
+      "source_level": 13
+    },
+    {
+      "block": 2,
+      "exterior_degree": 11,
+      "q": 3,
+      "source_level": 11
+    },
+    {
+      "block": 2,
+      "exterior_degree": 9,
+      "q": 4,
+      "source_level": 9
+    },
+    {
+      "block": 2,
+      "exterior_degree": 7,
+      "q": 5,
+      "source_level": 7
+    },
+    {
+      "block": 2,
+      "exterior_degree": 5,
+      "q": 6,
+      "source_level": 5
+    },
+    {
+      "block": 2,
+      "exterior_degree": 3,
+      "q": 7,
+      "source_level": 3
+    },
+    {
+      "block": 2,
+      "exterior_degree": 1,
+      "q": 8,
+      "source_level": 1
+    },
+    {
+      "block": 3,
+      "exterior_degree": 18,
+      "q": 0,
+      "source_level": 14
+    },
+    {
+      "block": 3,
+      "exterior_degree": 16,
+      "q": 1,
+      "source_level": 16
+    },
+    {
+      "block": 3,
+      "exterior_degree": 14,
+      "q": 2,
+      "source_level": 14
+    },
+    {
+      "block": 3,
+      "exterior_degree": 12,
+      "q": 3,
+      "source_level": 12
+    },
+    {
+      "block": 3,
+      "exterior_degree": 10,
+      "q": 4,
+      "source_level": 10
+    },
+    {
+      "block": 3,
+      "exterior_degree": 8,
+      "q": 5,
+      "source_level": 8
+    },
+    {
+      "block": 3,
+      "exterior_degree": 6,
+      "q": 6,
+      "source_level": 6
+    },
+    {
+      "block": 3,
+      "exterior_degree": 4,
+      "q": 7,
+      "source_level": 4
+    },
+    {
+      "block": 3,
+      "exterior_degree": 2,
+      "q": 8,
+      "source_level": 2
+    },
+    {
+      "block": 3,
+      "exterior_degree": 0,
+      "q": 9,
+      "source_level": 0
+    }
+  ],
+  "direct_spinor_universal_hom_inventory_ready": true,
+  "embedding_gates": {
+    "q0_16": {
+      "artifact": "results/adynkra_11d_common_parent_null_q0_full_support_gpu_screen.json",
+      "exact_rank": 16,
+      "ranks": [
+        16,
+        16,
+        16
+      ],
+      "sha256": "44855b8157af1690343d742670c279c811fd1b57e3f21353057dd464b6af070f"
+    },
+    "q1_PA30_Ppsi57": {
+      "artifact": "results/adynkra_11d_common_parent_q1_pa30_ppsi57_joint_authority.json",
+      "intersection": [
+        0,
+        0,
+        0
+      ],
+      "ranks": {
+        "PA": [
+          30,
+          30,
+          30
+        ],
+        "Ppsi": [
+          57,
+          57,
+          57
+        ],
+        "joint": [
+          87,
+          87,
+          87
+        ]
+      },
+      "sha256": "1e22376089d4b91118e705dd028bf201c7cf77ac204c18f7e8d071876ae45a99"
+    }
+  },
+  "execution": {
+    "binary_sha256": "ed80eb141f31b5a1faf0e54a7499a9a3a7b53d0eda21edf2c2444f135aa898ed",
+    "compile_log_sha256": "412ea20fa22628831dc2eec10376f06cb8d8d4c39f37c1b6c54a513150383c9f",
+    "cpu_role": "rehash immutable payloads, launch, monitor, validate compact receipt, serialize",
+    "cuda_source_sha256": "2f4991d07fb115d694234621b0282dc189d69fd8a234bc7304a940236626628d",
+    "device_receipt_sha256": "4556221b7a7e20f0f3313d88e6c575c69e9fd7069f208fa69a41ccc5f64986f3",
+    "invalid_device_records": 0,
+    "production_cpu_scientific_construction": false,
+    "ptxas_zero_spills": true,
+    "source_multiplicity_mutation_receipt_sha256": "bada4a99c8bb15d862ae34afa880dedd513aa0397dc0a330721d23639d366a50",
+    "source_multiplicity_mutation_rejected": true,
+    "timing_log_sha256": "34c3daa47cc4de76d47e1e74a97e4026da6719b21aad1c231228b54026daa39f",
+    "wall_seconds": 1.61
+  },
+  "next_fail_closed_blocker": "The admissible category is certified only for local polynomial maps from one direct unconstrained Psi_alpha parent. No primary-source-complete category of arbitrary prepotentials or nonlocal parents is available, so broader universal exhaustion remains fail closed.",
+  "passed": true,
+  "primitive_bound_meaning": "For fixed engineering weight w, torsion-normal PBW symbols are p^q D^(w-2q) Psi, so q is bounded by floor(w/2). This is not a source-category regularity or Groebner exhaustion theorem.",
+  "primitive_momentum_degree_bounds": [
+    8,
+    8,
+    8,
+    9
+  ],
+  "schema": "adynkra-11d-universal-covariant-inventory-gpu-direct-spinor-v1",
+  "target_blocks": [
+    {
+      "dimension": 320,
+      "name": "P_H",
+      "ordinal": 0,
+      "target": "10001",
+      "weight": 16
+    },
+    {
+      "dimension": 65,
+      "name": "P_h",
+      "ordinal": 1,
+      "target": "20000",
+      "weight": 17
+    },
+    {
+      "dimension": 165,
+      "name": "P_A",
+      "ordinal": 2,
+      "target": "00100",
+      "weight": 17
+    },
+    {
+      "dimension": 320,
+      "name": "P_psi",
+      "ordinal": 3,
+      "target": "10001",
+      "weight": 18
+    }
+  ]
+}

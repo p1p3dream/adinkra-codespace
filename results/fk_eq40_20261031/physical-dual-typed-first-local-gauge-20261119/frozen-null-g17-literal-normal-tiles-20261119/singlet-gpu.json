@@ -1,0 +1,66 @@
+{
+  "schema": "11d-frozen-null-literal-spin9-highest-GPU-v2",
+  "prime": 257,
+  "source_grade": 17,
+  "inputs": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "metric": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80"
+  },
+  "blocks": [
+    {
+      "doubled_highest_weight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "irrep_dimension": 1,
+      "highest_weight_joint_target_ceiling": 35,
+      "highest_weight_target_multiplicities": {
+        "head": 35,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 951747236,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 303,
+      "raw_target_with_redundant_U": 1418240,
+      "sampled_columns_by_boost": [
+        76,
+        76,
+        76,
+        75
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 152,
+      "input_sha256": "fd0ef2dcac2c8c8efab7c4876e1f2f5d3ff4c6dfa7ac33e2fc77de2070e18f5e",
+      "plan_sha256": "cc54412f8c4b4b857b95b65c352b25cce166ce91531043ae70cf2559fa06b78c",
+      "joint_rank_lower_bound": 35,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1418240,
+        "columns": 303,
+        "graphs": 152,
+        "seconds": 0.91193,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 303,
+        "columns": 1418240,
+        "prime": 257,
+        "rank": 35,
+        "solve_event_seconds": 47.821426,
+        "structural_rank_cap": 35,
+        "resident_input_bytes": 859453440,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 61.42767783300951
+    }
+  ]
+}

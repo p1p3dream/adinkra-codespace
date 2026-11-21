@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.5010521739604883,
+      "report_sha256": "af98c365e297628bd29e42c2e74491d035b6fb01d4ce626d5a38632cce84cb53",
+      "log_sha256": "e2580b690e411527f96cdb868d212843274c4ca06d956039e5595c91bb5d0e94",
+      "payload_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+      "result": {
+        "passed": true,
+        "scope": "Exact canonical charge/Clifford covariance join, primitive graviton and quartic leading-lift residual",
+        "bad": 0,
+        "clifford_checks": 123904,
+        "covariance_checks": 112640,
+        "charge_checks": 10240,
+        "primitive_checks": 283888,
+        "primitive_nonzero": 0,
+        "quartic_checks": 353120,
+        "quartic_nonzero": 176040,
+        "first_witness": [
+          0,
+          2560
+        ],
+        "unrestricted_scalar_reductions_excluded": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.4043818340287544,
+      "report_sha256": "af98c365e297628bd29e42c2e74491d035b6fb01d4ce626d5a38632cce84cb53",
+      "log_sha256": "e2580b690e411527f96cdb868d212843274c4ca06d956039e5595c91bb5d0e94",
+      "payload_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+      "result": {
+        "passed": true,
+        "scope": "Exact canonical charge/Clifford covariance join, primitive graviton and quartic leading-lift residual",
+        "bad": 0,
+        "clifford_checks": 123904,
+        "covariance_checks": 112640,
+        "charge_checks": 10240,
+        "primitive_checks": 283888,
+        "primitive_nonzero": 0,
+        "quartic_checks": 353120,
+        "quartic_nonzero": 176040,
+        "first_witness": [
+          0,
+          2560
+        ],
+        "unrestricted_scalar_reductions_excluded": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.18121866998262703,
+      "report_sha256": "af98c365e297628bd29e42c2e74491d035b6fb01d4ce626d5a38632cce84cb53",
+      "log_sha256": "e29b369c48ac8aaf5b44340d73989256f9ff7b60d8885146836a9a30c4494891",
+      "payload_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+      "result": {
+        "passed": true,
+        "scope": "Exact canonical charge/Clifford covariance join, primitive graviton and quartic leading-lift residual",
+        "bad": 0,
+        "clifford_checks": 123904,
+        "covariance_checks": 112640,
+        "charge_checks": 10240,
+        "primitive_checks": 283888,
+        "primitive_nonzero": 0,
+        "quartic_checks": 353120,
+        "quartic_nonzero": 176040,
+        "first_witness": [
+          0,
+          2560
+        ],
+        "unrestricted_scalar_reductions_excluded": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.20053480402566493,
+      "report_sha256": "af98c365e297628bd29e42c2e74491d035b6fb01d4ce626d5a38632cce84cb53",
+      "log_sha256": "e29b369c48ac8aaf5b44340d73989256f9ff7b60d8885146836a9a30c4494891",
+      "payload_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+      "result": {
+        "passed": true,
+        "scope": "Exact canonical charge/Clifford covariance join, primitive graviton and quartic leading-lift residual",
+        "bad": 0,
+        "clifford_checks": 123904,
+        "covariance_checks": 112640,
+        "charge_checks": 10240,
+        "primitive_checks": 283888,
+        "primitive_nonzero": 0,
+        "quartic_checks": 353120,
+        "quartic_nonzero": 176040,
+        "first_witness": [
+          0,
+          2560
+        ],
+        "unrestricted_scalar_reductions_excluded": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/scalar_quartic_primitive_graviton_gate.cu": "830d0b76d715c8f0f37d60e606fdf32b5d28b8e49c66e470af63ff0599c0a414",
+    "results/scalar_quartic_primitive_graviton_gate_v1/probe": "1e1b09bcb63ab8b3a3c402720546a2be24978af3a5ff9b181113a579b5c244cb",
+    "scripts/run_scalar_quartic_primitive_graviton_gate.py": "48b7586e730d94a78779262aa164e195b9b43a9459c80ffdc3702ce0210bd5dc",
+    "results/scalar_quartic_graviton_weight_probe_v1/device.json.bin": "4ea65c83b324744fb100dcc6cea098213e17e2e195ef2ef5da32141c10eb54a2",
+    "results/scalar_quartic_graviton_weight_probe_v1/validation_report.json": "5cfaa38e50dc91a2577425c710b0ae41afd3a878b1bf9cef1eaa0e2c21f252e9",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "primitive_graviton_gate_verified": true,
+  "unrestricted_scalar_reductions_excluded": false,
+  "irreducibility_proved": false
+}

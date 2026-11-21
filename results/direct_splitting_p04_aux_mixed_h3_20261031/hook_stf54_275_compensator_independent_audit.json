@@ -1,0 +1,54 @@
+{
+  "all_cancellations_exact": true,
+  "checked_old_fermion_cells": 3041280,
+  "common_transverse_STF9_basis_dimension": 44,
+  "e0_first_source_control": {
+    "new_support": [
+      [
+        79,
+        -1
+      ],
+      [
+        110,
+        1
+      ]
+    ],
+    "old_support": [
+      [
+        79,
+        5040
+      ],
+      [
+        110,
+        -5040
+      ]
+    ]
+  },
+  "momenta_covariant_contravariant": {
+    "frozen_Y_p_contra": [
+      "1",
+      "t"
+    ],
+    "source_minus_p_cov": [
+      "1",
+      "-t"
+    ]
+  },
+  "old_return_digest_sha256": "ca1e0005a51e79154580753c045934c924315b376682529b2d3eeec8ed052ae4",
+  "passed": true,
+  "primary_sha256": "6e9b86ebacdb15dd71504be0cbe9493102e1875d6b7836d0d6b4cafa92c9f495",
+  "schema": "p04-hook-stf54-275-compensator-independent-audit-v1",
+  "scope": "Independent direct-gamma old-Y assembly for complete 54-dimensional transverse STF parameter bases along p=e0+t e1, all 32 charges and t=-2,-1,0,1,2. The residual has polynomial degree at most four in t for every displayed parameter family, so five distinct exact zeros certify the identity along this entire boost plane. It raises the covariant STF first index into the hook source, uses -p_cov=(1,-t) versus frozen-Y p_contra=(1,t), and lowers both compensator-return indices. The complete e0 BF quotient check is in the primary receipt. This does not certify arbitrary momentum, all 275 components or a global action/Q complex.",
+  "tested_full_transverse_STF_basis_dimension_per_momentum": 54,
+  "tested_t": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "wrong_variance_mutation": {
+    "t": 1,
+    "wrong_covariant_sign_nonzero_cells": 2
+  }
+}

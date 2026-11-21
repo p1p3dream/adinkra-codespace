@@ -1,0 +1,73 @@
+{
+  "bindings": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/direct_splitting_grade14_h_screen_join_20261031/receipt.json": "f2098e579ef966cfabdc9592e76394dda8b9d11b5176b434af44f14285038a68",
+    "results/direct_splitting_grade14_physical_series_20261031/payload-s0.json": "9bac81f73553ec11ce10232cf559298379ad31b6e2e8e0b40c212732bc966de9",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "boundary": "Necessary leading low-type screen only. This is NOT a complete scalar-source kernel test: K1,N1 of the bare scalar superfield is zero, but external 330 tensor K_N1 may contain singlets. Other four-form polarizations and N grades can mix with the displayed channels. Higher-s corrections, complete ker T, and intrinsic Fhat image remain unclassified. No no-head or irreducibility theorem follows.",
+  "constraint": "T_alpha(C)=sum_abcd,beta (C Gamma_abcd)_{alpha beta} D_beta C_abcd",
+  "incoming_active_n2_rank2_witness": [
+    [
+      0,
+      967
+    ],
+    [
+      0,
+      1639
+    ],
+    [
+      746293616640000,
+      0
+    ]
+  ],
+  "incoming_active_n2_support": [
+    688,
+    701
+  ],
+  "interpretation": "The displayed two-dimensional scalar K36,N2 subspace has zero intersection with ker T at leading order when considered by itself. The two displayed incoming N2 maps also have independent nonzero T residuals at the tested faithful Fock column. Other external-four-form source channels, including N1 channels whose radical-D action enters N2, may cancel these residuals.",
+  "mutation_detected": true,
+  "null_frame": "p=v1, D labels charge-dual T, active 16 and radical 16",
+  "passed": true,
+  "scalar_active_n2_rank2_witness": [
+    [
+      [
+        0,
+        22,
+        8,
+        15
+      ],
+      [
+        288,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        11,
+        9,
+        11
+      ],
+      [
+        576,
+        0
+      ]
+    ]
+  ],
+  "scalar_active_n2_support": [
+    2944,
+    2560
+  ],
+  "scalar_radical_n3_support": [
+    10496,
+    24512
+  ],
+  "schema": "direct-splitting-fourform330-d1-lowtype-v1",
+  "tested_sources": [
+    "scalar 44xradical36 N2",
+    "scalar 84xradical84 N2",
+    "incoming y4 N2, alpha0",
+    "incoming y2 N2, alpha0"
+  ]
+}

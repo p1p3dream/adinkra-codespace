@@ -1,0 +1,27 @@
+{
+  "all_fourform_channels": 330,
+  "boundary": "Exact 330-channel Clifford identity. Does not solve the coupled equation, prove scalar image support, or establish an off-shell complex.",
+  "coupled_equation_rewrite": "P320(u(A)+D Uv)=0 iff 11(u_a+D Uv_a)=Gamma_a(4 B D A+Gamma^b D Uv_b)",
+  "exact_gamma_trace_checks": 330,
+  "exact_projected_axis_checks": 3630,
+  "first_channel_canary": {
+    "B_nonzero": 32,
+    "external_fourform_axes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "trace_nonzero": 32,
+    "wrong_five_coefficient_detected": true
+  },
+  "identity": "Gamma^a u_a(A)=4 B(A), B=C Gamma4; P320 u_a=11 u_a-4 Gamma_a B",
+  "input_sha256": {
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_gamma_trace_identity_v1.py": "14cf9be6429c4fd19d58a7b32a8cdef44a617a4e9d00bf065ac3554628b63009",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_jet_witness.py": "29fa56131dfa08be6bab80c772ed9aca7e42190012b4e29a48c670cc16d6099d",
+    "scripts/offshell11/direct_splitting_fourform330_scalar_gate.py": "d4dca89b55b33abc0483a3c89fe4f7b3fa9448fd4b5fc9882b6a6c2e8ef5feea"
+  },
+  "passed": true,
+  "schema": "coupled-vector-320-gamma-trace-identity-v1"
+}

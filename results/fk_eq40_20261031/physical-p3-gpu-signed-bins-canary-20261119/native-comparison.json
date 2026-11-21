@@ -1,0 +1,293 @@
+{
+  "schema": "adynkra-p3-signed-bins-resumed-canary-v1",
+  "workload": "p^3D^11 canonical group 20, columns 27 and 28, three primes, two resumed words",
+  "timing_conditions": "Main group-20 worker active concurrently on the same GPU; not an isolated speed comparison.",
+  "exact_replay_equal": true,
+  "cases": {
+    "snapshot": {
+      "checkpoint_file_sha256": "407069f9f19fefcd85444bf0af68f812fff651e5ec079612ddf09f4500e053fd",
+      "checkpoint_bundle_sha256": "2d67a1cd1999061e1ef98df3824ca01ec17116aaba3e3e84143250905c912f34",
+      "next_word_ordinal": 430,
+      "next_batch_ordinal": 17492,
+      "p3_files": [
+        {
+          "prime": 1073741783,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "6ecc8f16f1b6799e1bb823412ef57da16a46155b9f41c10e4d968e3fdbcea751"
+        },
+        {
+          "prime": 1073741783,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "97ed97c46f9c032fbc00367323effe9ca557a5a0adc4d920a6cb20c1ce3ae97d"
+        },
+        {
+          "prime": 1073741723,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "edbd45310cc50b6170ed20e36776bf53b7d73489b358ee27889155fd93d14b31"
+        },
+        {
+          "prime": 1073741723,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "be69e3b814895194da067ec762a3d56edb8f0dcba018d9259dac105560c68cae"
+        },
+        {
+          "prime": 1073741719,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "b77cd031f1d20f6adc04af50ff7d43109fda635c9c0d1aacfa1caa0b2941e86a"
+        },
+        {
+          "prime": 1073741719,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "2dc6bec1c6b948d0903cd3e88107d38a9dec3f8fdc6a660dba78a9c362de66bb"
+        }
+      ],
+      "p2_rows_per_prime_column": [
+        25344,
+        25344,
+        25344,
+        25344,
+        25344,
+        25344
+      ],
+      "p2_p3_lane_semantics_sha256": "31f7f32a449fc3dd2579f67060ed2336808b2ce1e1607356217bea2f3e27946e",
+      "snapshot_receipt": {
+        "generation": 430,
+        "word": 430,
+        "batch": 17492,
+        "bundle_sha256": "2d67a1cd1999061e1ef98df3824ca01ec17116aaba3e3e84143250905c912f34",
+        "checkpoint_raw_sha256": "407069f9f19fefcd85444bf0af68f812fff651e5ec079612ddf09f4500e053fd",
+        "candidate_count": 6
+      }
+    },
+    "old": {
+      "checkpoint_file_sha256": "120a1b745d20860674f40f907497a594eeec6216d99ae7a47e7443f19e631c5e",
+      "checkpoint_bundle_sha256": "64567f93ebdeb73ce137cea705cbc51dd02359c57fb9678e51be49f26cad9c85",
+      "next_word_ordinal": 432,
+      "next_batch_ordinal": 17530,
+      "p3_files": [
+        {
+          "prime": 1073741783,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "7df0cedec641bcfc57d42deae4390bc4d4c0807904a101c7ae6d0bafa9820fc7"
+        },
+        {
+          "prime": 1073741783,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "8d6ab0dd737270d902bb55a884be33086853f88efb9702fa9784751829223c99"
+        },
+        {
+          "prime": 1073741723,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "de30dc6bfa41930bad7497c3e9fa62d78ed27f1ffd282b991dc7208cb6840d4a"
+        },
+        {
+          "prime": 1073741723,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "8c9e01bb5d266d6bcaa9c733c54360318d10af986eee550a410b54c4b7600585"
+        },
+        {
+          "prime": 1073741719,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "80e271b3e17333d80bf690c06c2769bba1c444854ab941ff9fbc0e6ee5ead1d3"
+        },
+        {
+          "prime": 1073741719,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "24d0440d4901252168cbd0d2bb6bc9ec30a0500c8dd864fb3f0d3109cd0aeeaa"
+        }
+      ],
+      "p2_rows_per_prime_column": [
+        25344,
+        25344,
+        25344,
+        25344,
+        25344,
+        25344
+      ],
+      "p2_p3_lane_semantics_sha256": "7d5053df86f8e45872ee404dbc2e71ca9616a575ae573106766314a747249679",
+      "elapsed_worker_seconds": 38.942139369,
+      "cuda_event_seconds_between_checkpoints": 11.925612152099609,
+      "between_word_commits_seconds": 8.337
+    },
+    "native-1": {
+      "checkpoint_file_sha256": "cf388d41aa4f1164b2f8650cd2aa6f79f84c405ebdf7b230b6811ccfd8fb5cd9",
+      "checkpoint_bundle_sha256": "5a0ae98f1db731b303092adb4cb8d862dbcc7d6a4438daa8e62d078b09e7fd27",
+      "next_word_ordinal": 432,
+      "next_batch_ordinal": 17530,
+      "p3_files": [
+        {
+          "prime": 1073741783,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "7df0cedec641bcfc57d42deae4390bc4d4c0807904a101c7ae6d0bafa9820fc7"
+        },
+        {
+          "prime": 1073741783,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "8d6ab0dd737270d902bb55a884be33086853f88efb9702fa9784751829223c99"
+        },
+        {
+          "prime": 1073741723,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "de30dc6bfa41930bad7497c3e9fa62d78ed27f1ffd282b991dc7208cb6840d4a"
+        },
+        {
+          "prime": 1073741723,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "8c9e01bb5d266d6bcaa9c733c54360318d10af986eee550a410b54c4b7600585"
+        },
+        {
+          "prime": 1073741719,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "80e271b3e17333d80bf690c06c2769bba1c444854ab941ff9fbc0e6ee5ead1d3"
+        },
+        {
+          "prime": 1073741719,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "24d0440d4901252168cbd0d2bb6bc9ec30a0500c8dd864fb3f0d3109cd0aeeaa"
+        }
+      ],
+      "p2_rows_per_prime_column": [
+        25344,
+        25344,
+        25344,
+        25344,
+        25344,
+        25344
+      ],
+      "p2_p3_lane_semantics_sha256": "7d5053df86f8e45872ee404dbc2e71ca9616a575ae573106766314a747249679",
+      "elapsed_worker_seconds": 32.774370651,
+      "cuda_event_seconds_between_checkpoints": 5.145548400878906,
+      "between_word_commits_seconds": 5.331
+    },
+    "old-2": {
+      "checkpoint_file_sha256": "c08ceeeb723edfcfb222876f47c65f850fba6e7c29add390309ab86777fd84a7",
+      "checkpoint_bundle_sha256": "199c5f008c19e3a26c5245c6fae57c7ad383fc66efb0d85349bf209449e167b1",
+      "next_word_ordinal": 432,
+      "next_batch_ordinal": 17530,
+      "p3_files": [
+        {
+          "prime": 1073741783,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "7df0cedec641bcfc57d42deae4390bc4d4c0807904a101c7ae6d0bafa9820fc7"
+        },
+        {
+          "prime": 1073741783,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "8d6ab0dd737270d902bb55a884be33086853f88efb9702fa9784751829223c99"
+        },
+        {
+          "prime": 1073741723,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "de30dc6bfa41930bad7497c3e9fa62d78ed27f1ffd282b991dc7208cb6840d4a"
+        },
+        {
+          "prime": 1073741723,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "8c9e01bb5d266d6bcaa9c733c54360318d10af986eee550a410b54c4b7600585"
+        },
+        {
+          "prime": 1073741719,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "80e271b3e17333d80bf690c06c2769bba1c444854ab941ff9fbc0e6ee5ead1d3"
+        },
+        {
+          "prime": 1073741719,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "24d0440d4901252168cbd0d2bb6bc9ec30a0500c8dd864fb3f0d3109cd0aeeaa"
+        }
+      ],
+      "p2_rows_per_prime_column": [
+        25344,
+        25344,
+        25344,
+        25344,
+        25344,
+        25344
+      ],
+      "p2_p3_lane_semantics_sha256": "7d5053df86f8e45872ee404dbc2e71ca9616a575ae573106766314a747249679",
+      "elapsed_worker_seconds": 40.908607638,
+      "cuda_event_seconds_between_checkpoints": 12.867612045288086,
+      "between_word_commits_seconds": 9.605
+    },
+    "native-2": {
+      "checkpoint_file_sha256": "238cc3bc7cdde111f2be93f60ba04ff3f911b3dbbe0b85f526afad8ef9c5e8d5",
+      "checkpoint_bundle_sha256": "6730b8176b73c2973cf3d786ea3d0292ef9352380768cc35344e8e77c93254d1",
+      "next_word_ordinal": 432,
+      "next_batch_ordinal": 17530,
+      "p3_files": [
+        {
+          "prime": 1073741783,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "7df0cedec641bcfc57d42deae4390bc4d4c0807904a101c7ae6d0bafa9820fc7"
+        },
+        {
+          "prime": 1073741783,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "8d6ab0dd737270d902bb55a884be33086853f88efb9702fa9784751829223c99"
+        },
+        {
+          "prime": 1073741723,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "de30dc6bfa41930bad7497c3e9fa62d78ed27f1ffd282b991dc7208cb6840d4a"
+        },
+        {
+          "prime": 1073741723,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "8c9e01bb5d266d6bcaa9c733c54360318d10af986eee550a410b54c4b7600585"
+        },
+        {
+          "prime": 1073741719,
+          "column": 27,
+          "bytes": 2230428,
+          "sha256": "80e271b3e17333d80bf690c06c2769bba1c444854ab941ff9fbc0e6ee5ead1d3"
+        },
+        {
+          "prime": 1073741719,
+          "column": 28,
+          "bytes": 2230428,
+          "sha256": "24d0440d4901252168cbd0d2bb6bc9ec30a0500c8dd864fb3f0d3109cd0aeeaa"
+        }
+      ],
+      "p2_rows_per_prime_column": [
+        25344,
+        25344,
+        25344,
+        25344,
+        25344,
+        25344
+      ],
+      "p2_p3_lane_semantics_sha256": "7d5053df86f8e45872ee404dbc2e71ca9616a575ae573106766314a747249679",
+      "elapsed_worker_seconds": 33.583618692,
+      "cuda_event_seconds_between_checkpoints": 5.249646209716797,
+      "between_word_commits_seconds": 5.474
+    }
+  }
+}

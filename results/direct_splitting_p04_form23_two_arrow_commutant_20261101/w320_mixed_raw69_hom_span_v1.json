@@ -1,0 +1,383 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "scripts/offshell11/direct_p04_w320_mixed_raw69_hom_span_v1.py": "3bac54f556e17e4bc9d698a9eb7b4b778c4329e2597425a7b62599968e144d17",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "passed": true,
+  "per_type_span_minors": {
+    "form1": {
+      "Hom_dimension": 2,
+      "exact_minor": 360,
+      "exact_rank": 2,
+      "pivot_columns": [
+        0,
+        1
+      ],
+      "raw_orders": 6,
+      "two_prime_ranks": {
+        "1000000007": 2,
+        "1000000009": 2
+      },
+      "witness_descriptors": [
+        [
+          "direct",
+          0,
+          0,
+          17
+        ],
+        [
+          "direct",
+          1,
+          0,
+          17
+        ]
+      ],
+      "witness_rows": [
+        [
+          0,
+          -20,
+          0,
+          -20,
+          0,
+          0
+        ],
+        [
+          18,
+          2,
+          -18,
+          20,
+          0,
+          0
+        ]
+      ]
+    },
+    "form2": {
+      "Hom_dimension": 3,
+      "exact_minor": 12672,
+      "exact_rank": 3,
+      "pivot_columns": [
+        0,
+        1,
+        2
+      ],
+      "raw_orders": 6,
+      "two_prime_ranks": {
+        "1000000007": 3,
+        "1000000009": 3
+      },
+      "witness_descriptors": [
+        [
+          "direct",
+          0,
+          0,
+          0
+        ],
+        [
+          "direct",
+          0,
+          0,
+          32
+        ],
+        [
+          "direct",
+          10,
+          0,
+          31
+        ]
+      ],
+      "witness_rows": [
+        [
+          2,
+          18,
+          -2,
+          20,
+          0,
+          0
+        ],
+        [
+          -20,
+          18,
+          20,
+          -2,
+          0,
+          0
+        ],
+        [
+          16,
+          4,
+          16,
+          20,
+          0,
+          0
+        ]
+      ]
+    },
+    "form3": {
+      "Hom_dimension": 3,
+      "exact_minor": 9856,
+      "exact_rank": 3,
+      "pivot_columns": [
+        0,
+        1,
+        2
+      ],
+      "raw_orders": 6,
+      "two_prime_ranks": {
+        "1000000007": 3,
+        "1000000009": 3
+      },
+      "witness_descriptors": [
+        [
+          "direct",
+          0,
+          0,
+          14
+        ],
+        [
+          "direct",
+          0,
+          0,
+          46
+        ],
+        [
+          "direct",
+          45,
+          0,
+          16
+        ]
+      ],
+      "witness_rows": [
+        [
+          4,
+          16,
+          4,
+          20,
+          0,
+          0
+        ],
+        [
+          -18,
+          16,
+          -18,
+          -2,
+          0,
+          0
+        ],
+        [
+          -14,
+          -6,
+          14,
+          -20,
+          0,
+          0
+        ]
+      ]
+    },
+    "hook1": {
+      "Hom_dimension": 2,
+      "exact_minor": 113256,
+      "exact_rank": 2,
+      "pivot_columns": [
+        2,
+        3
+      ],
+      "raw_orders": 24,
+      "two_prime_ranks": {
+        "1000000007": 2,
+        "1000000009": 2
+      },
+      "witness_descriptors": [
+        [
+          "gauge",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "gauge",
+          0,
+          0,
+          0,
+          32
+        ]
+      ],
+      "witness_rows": [
+        [
+          0,
+          0,
+          844,
+          -162,
+          682,
+          162,
+          0,
+          0,
+          844,
+          -162,
+          682,
+          162,
+          0,
+          162,
+          0,
+          162,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -520,
+          234,
+          -286,
+          -234,
+          0,
+          0,
+          -520,
+          234,
+          -286,
+          -234,
+          0,
+          -234,
+          0,
+          -234,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "hook2": {
+      "Hom_dimension": 3,
+      "exact_minor": 27181440,
+      "exact_rank": 3,
+      "pivot_columns": [
+        0,
+        1,
+        2
+      ],
+      "raw_orders": 4,
+      "two_prime_ranks": {
+        "1000000007": 3,
+        "1000000009": 3
+      },
+      "witness_descriptors": [
+        [
+          "gauge",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "gauge",
+          0,
+          0,
+          0,
+          32
+        ],
+        [
+          "gauge",
+          0,
+          0,
+          0,
+          95
+        ]
+      ],
+      "witness_rows": [
+        [
+          -1132,
+          98,
+          -126,
+          126
+        ],
+        [
+          936,
+          -650,
+          182,
+          -182
+        ],
+        [
+          -56,
+          -10,
+          38,
+          -38
+        ]
+      ]
+    },
+    "hook3": {
+      "Hom_dimension": 3,
+      "exact_minor": 695844864,
+      "exact_rank": 3,
+      "pivot_columns": [
+        0,
+        1,
+        2
+      ],
+      "raw_orders": 4,
+      "two_prime_ranks": {
+        "1000000007": 3,
+        "1000000009": 3
+      },
+      "witness_descriptors": [
+        [
+          "gauge",
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          "gauge",
+          0,
+          0,
+          1,
+          33
+        ],
+        [
+          "gauge",
+          0,
+          0,
+          1,
+          94
+        ]
+      ],
+      "witness_rows": [
+        [
+          -5392,
+          200,
+          360,
+          -360
+        ],
+        [
+          4992,
+          -3848,
+          -520,
+          520
+        ],
+        [
+          -20,
+          -442,
+          14,
+          -14
+        ]
+      ]
+    }
+  },
+  "raw_degree_one_source_orders": 69,
+  "scalar_one_channel_nonzero": true,
+  "schema": "direct-p04-w320-mixed-raw69-hom-span-v1",
+  "scope": "Small exact nonzero minors on irreducible form inputs and actual projected-hook X0 images show that each raw Clifford-order family reaches its B5 Hom upper bound. With the typed Clifford covariance of these raw maps, the 69-order source envelope contains every degree-one Lorentz-equivariant auxiliary-to-W320 map in the specified auxiliary representation. This does not classify derivative-mixing across degrees or altered field content.",
+  "total_equivariant_source_Hom_dimension_across_auxiliary_copies": 25
+}

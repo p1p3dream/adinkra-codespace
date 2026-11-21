@@ -1,0 +1,129 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_pure_second_exact_v1.json": "08d93c8a7626652999f9a100af89bbee90c1ffc5bd2ed7c1b8243c82e071120c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s3_defect_v1.json": "d9b5b073983274cff0480ae97a490b67f1fb802e614f3ef11b057e40bcfb923c",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_image.json": "f85bb73e4170ac118af797192756ac49e4aa302fd635a33a069c8d4d4cee8e3b",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_intertwiners.json.gz": "66009129744df14b0f1079c7df5021cd066b042234ebe5c5378f5f0a2f6de7ca",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_theta2_third_source_integer_bound_v1.py": "985155e8c3d04bc59ceae12d8a6d62f231e1f2b9580319c6ddda14d9659bbe92",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_transverse_third_s3_integer_bound_v1.py": "0fd2bba778f6f0c089c14ee8d8c7b77a0df472e76f7b103af1b8fce989a66f88"
+  },
+  "boundary": "Certifies exact integer arithmetic of the selected s-cubed theta7 defect producer. It does not solve the theta8 correction image or the full third-order gate.",
+  "ieee754_exact_integer_limit": 9007199254740992,
+  "maximum_momentum_L1": 1,
+  "maximum_projected_action_L1": 7,
+  "passed": true,
+  "per_target_intermediate_L1_bound": 2314721439744,
+  "proof": "Every assembled source coefficient has an independently conservative dyadic assembly bound below 2^53. For a fixed theta7 target coordinate and a fixed theta6 source key, the target mask determines the added spinor bit uniquely; the opposite-null momentum has at most one nonzero entry per row and column. Thus that source key contributes at most once, and every intermediate target accumulator is bounded by the global weighted source L1 times the largest momentum and projected-action L1 norms.",
+  "schema": "direct-splitting-coupled-vector-320-transverse-third-s3-integer-bound-v1",
+  "source_terms": [
+    {
+      "assembly_L1_bound": 56082432,
+      "channel": [
+        "36",
+        5,
+        0
+      ],
+      "integer_factor": 5040,
+      "source_L1": 2950656,
+      "source_support": 59520,
+      "weighted_source_L1": 14871306240
+    },
+    {
+      "assembly_L1_bound": 79011840,
+      "channel": [
+        "36",
+        5,
+        1
+      ],
+      "integer_factor": 5040,
+      "source_L1": 4353024,
+      "source_support": 59904,
+      "weighted_source_L1": 21939240960
+    },
+    {
+      "assembly_L1_bound": 30990336,
+      "channel": [
+        "84p",
+        4,
+        0
+      ],
+      "integer_factor": 82446,
+      "source_L1": 1476096,
+      "source_support": 263296,
+      "weighted_source_L1": 121698210816
+    },
+    {
+      "assembly_L1_bound": 18882560,
+      "channel": [
+        "84p",
+        4,
+        1
+      ],
+      "integer_factor": 9684,
+      "source_L1": 1293824,
+      "source_support": 240576,
+      "weighted_source_L1": 12529391616
+    },
+    {
+      "assembly_L1_bound": 241238016,
+      "channel": [
+        "84p",
+        4,
+        2
+      ],
+      "integer_factor": -3570,
+      "source_L1": 7517184,
+      "source_support": 625280,
+      "weighted_source_L1": 26836346880
+    },
+    {
+      "assembly_L1_bound": 57688064,
+      "channel": [
+        "84p",
+        4,
+        3
+      ],
+      "integer_factor": -20664,
+      "source_L1": 2333184,
+      "source_support": 443200,
+      "weighted_source_L1": 48212914176
+    },
+    {
+      "assembly_L1_bound": 324108288,
+      "channel": [
+        "84p",
+        4,
+        4
+      ],
+      "integer_factor": 3738,
+      "source_L1": 8965632,
+      "source_support": 694784,
+      "weighted_source_L1": 33513532416
+    },
+    {
+      "assembly_L1_bound": 1498619904,
+      "channel": [
+        "84p",
+        4,
+        5
+      ],
+      "integer_factor": 1064,
+      "source_L1": 31847424,
+      "source_support": 911680,
+      "weighted_source_L1": 33885659136
+    },
+    {
+      "assembly_L1_bound": 526663680,
+      "channel": [
+        "84p",
+        4,
+        6
+      ],
+      "integer_factor": 1372,
+      "source_L1": 12527616,
+      "source_support": 784640,
+      "weighted_source_L1": 17187889152
+    }
+  ],
+  "weighted_source_global_L1": 330674491392
+}

@@ -1,0 +1,91 @@
+{
+  "batch_replay_gaussian_residues": 405504,
+  "groups": [
+    0,
+    1,
+    2
+  ],
+  "measurements": {
+    "0:cubic": {
+      "cuda_ms": 26.85539221763611,
+      "nonzero": 8937,
+      "source_terms": [
+        48048
+      ],
+      "wall_ms": 2351.2989169999996
+    },
+    "0:leading": {
+      "cuda_ms": 33.0162558555603,
+      "nonzero": 2787,
+      "source_terms": [
+        48048
+      ],
+      "wall_ms": 2345.726185
+    },
+    "1:cubic": {
+      "cuda_ms": 371.5527687072754,
+      "nonzero": 23532,
+      "source_terms": [
+        1069068
+      ],
+      "wall_ms": 18429.803670999998
+    },
+    "1:leading": {
+      "cuda_ms": 115.51535987854004,
+      "nonzero": 3231,
+      "source_terms": [
+        1069068
+      ],
+      "wall_ms": 18424.308048
+    },
+    "2:cubic": {
+      "cuda_ms": 362.4651231765747,
+      "nonzero": 23595,
+      "source_terms": [
+        1120416
+      ],
+      "wall_ms": 24227.888861
+    },
+    "2:leading": {
+      "cuda_ms": 107.08227300643921,
+      "nonzero": 3225,
+      "source_terms": [
+        1120416
+      ],
+      "wall_ms": 24221.012808
+    }
+  },
+  "physical_x5_readout_sha256": "365b01e6b2a207e18dac5aa53c7be5df014054cfdc6f235e39111d828bca2b42",
+  "primes": [
+    1073741783,
+    1073741723,
+    1073741719
+  ],
+  "reports": {
+    "0:cubic": {
+      "report_sha256": "44d6160170b88340e969e929be66787aaaf459784a035e4131b8d70acedd20e2",
+      "rows_sha256": "1ab7187bddbb8ba62c9df50f8fd2581e56514f4040bbe8aa0a11637f8a1f9228"
+    },
+    "0:leading": {
+      "report_sha256": "6ca8f131df90459ae7cc8f6da26e421380c261b1135da6fe8460df6a872e09a1",
+      "rows_sha256": "88749d850a1e99c92cdcdd0a750775b44de1b13159a06b820b9e97771d8704f7"
+    },
+    "1:cubic": {
+      "report_sha256": "fc950446c226f874c00e27f2c2e3595730e3a3c5ec6c847195ffe9c551201e27",
+      "rows_sha256": "b431dd0b4d7eb0aff5511c4ccdc111f6e5d6c4fd8890c03335f056c30afe3f9b"
+    },
+    "1:leading": {
+      "report_sha256": "5fceba13de3af272ec9f09ba7fb84b13063633633165b038ed0f781f50404782",
+      "rows_sha256": "9626b0a71607ceed9e0d12cd7162ce4b64115a126f8df8d89cb48c0f09f432e8"
+    },
+    "2:cubic": {
+      "report_sha256": "2754e132b421f3664f39abd9b6b746ff284610e5a694ed32691d979e6c7ba514",
+      "rows_sha256": "bba23fb7091c5411ad33112997165a11e05ca31a209ec2d9127797e56e5531b2"
+    },
+    "2:leading": {
+      "report_sha256": "f6ed49284564ae7ae6fbe9ac39b42821a3c995627acd19c6912f83ea5c46ed1f",
+      "rows_sha256": "c1bd94e2b7d0d6330609846617f650272e7474b06625131127ac98aab1cdbb34"
+    }
+  },
+  "schema": "11d-primal-physical-highest-x5-stream-pilot-v1"
+}

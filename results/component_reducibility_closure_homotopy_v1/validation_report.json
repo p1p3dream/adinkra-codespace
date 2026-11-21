@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "prototype_only": true,
+  "new_suite_sealed": false,
+  "source_and_binary_hashes": {
+    "results/component_fermion_closure_euler_homotopy_v1/device.json.bin": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "results/component_fermion_closure_euler_homotopy_v1/validation_report.json": "0cb071bb3801cf6606d96403ef131de923ebdb0162c93a933f18c08b23748025",
+    "cuda/component_reducibility_closure_homotopy.cu": "c5779b6f261f24bea36339e0e484d928834e62990c1fed74797608bc3a3bdf07",
+    "results/component_reducibility_closure_homotopy_v1/probe": "9c128ce523011b70abf3472160e3d7142ab677a7484c6b3f5b79945ff4967b8d",
+    "scripts/run_component_reducibility_closure_homotopy.py": "b604a9fb1a110fab1852b8fec32638557724da27b80e08bf9bc2e50755d0dc0f",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/component_boson_closure_gauge_homotopy_v1/device.json.bin": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "results/component_boson_closure_gauge_homotopy_v1/validation_report.json": "f04d2d23c5a5ab40a47526f5ad018be90ded8ab60481b17b6f2a5d1d0e13fafd",
+    "cuda/null_offshell_closure_defect.cu": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6",
+    "cuda/physical_null_susy_closure.cu": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6",
+    "cuda/physical_null_graviton_arrow.cu": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+  },
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.8723359429859556,
+      "report_sha256": "4a34ab73bfe39e095988a917c2bc752e2e2c01b00e09f564bbce75aed5b8484f",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.505403455987107,
+      "report_sha256": "4a34ab73bfe39e095988a917c2bc752e2e2c01b00e09f564bbce75aed5b8484f",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd"
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.3143839070107788,
+      "report_sha256": "4a34ab73bfe39e095988a917c2bc752e2e2c01b00e09f564bbce75aed5b8484f",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.3126831260160543,
+      "report_sha256": "4a34ab73bfe39e095988a917c2bc752e2e2c01b00e09f564bbce75aed5b8484f",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd"
+    }
+  ],
+  "boundary": "Left reducibility homotopies verified and central Euler homotopy symmetric. Ordinary-transpose dual extension follows. Physical BV sign conventions, higher charge coherence and off-shell completion remain unverified."
+}

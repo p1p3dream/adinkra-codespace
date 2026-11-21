@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.3853091659839265,
+      "report_sha256": "2afa690e0db8c94667b90beb0dc2cc74bb833d29ee1baeb4edfdc767f008a245",
+      "log_sha256": "6a64432438cafeb9b95e0c546e695dfae2a0c7ebace377faa50cec17b4a524d0",
+      "payload_sha256": "0a8fd3dbd67db44fd78ec986fba0677ed33db71b224baff6dd76a7e257a2f621",
+      "result": {
+        "passed": true,
+        "scope": "Global4D chirality conjugation and rank0..64 raw homotopy identity",
+        "bad": 0,
+        "overflow": 0,
+        "conjugation_coefficient_checks": 41472,
+        "inverse_coefficient_checks": 20736,
+        "homotopy_coefficient_checks": 411840,
+        "zero_denominator_inputs": 4,
+        "wrong_conjugation_controls": 40,
+        "wrong_homotopy_controls": 41856,
+        "all_rank_exactness_is_analytic_not_finite_sampling": true,
+        "eleven_dimensional_reduction_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3619369429652579,
+      "report_sha256": "2afa690e0db8c94667b90beb0dc2cc74bb833d29ee1baeb4edfdc767f008a245",
+      "log_sha256": "6a64432438cafeb9b95e0c546e695dfae2a0c7ebace377faa50cec17b4a524d0",
+      "payload_sha256": "0a8fd3dbd67db44fd78ec986fba0677ed33db71b224baff6dd76a7e257a2f621",
+      "result": {
+        "passed": true,
+        "scope": "Global4D chirality conjugation and rank0..64 raw homotopy identity",
+        "bad": 0,
+        "overflow": 0,
+        "conjugation_coefficient_checks": 41472,
+        "inverse_coefficient_checks": 20736,
+        "homotopy_coefficient_checks": 411840,
+        "zero_denominator_inputs": 4,
+        "wrong_conjugation_controls": 40,
+        "wrong_homotopy_controls": 41856,
+        "all_rank_exactness_is_analytic_not_finite_sampling": true,
+        "eleven_dimensional_reduction_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.18313472997397184,
+      "report_sha256": "2afa690e0db8c94667b90beb0dc2cc74bb833d29ee1baeb4edfdc767f008a245",
+      "log_sha256": "9dfb63c9001ec0040b7f3f340392002af0daa84c5f0b689624d735ade7577656",
+      "payload_sha256": "0a8fd3dbd67db44fd78ec986fba0677ed33db71b224baff6dd76a7e257a2f621",
+      "result": {
+        "passed": true,
+        "scope": "Global4D chirality conjugation and rank0..64 raw homotopy identity",
+        "bad": 0,
+        "overflow": 0,
+        "conjugation_coefficient_checks": 41472,
+        "inverse_coefficient_checks": 20736,
+        "homotopy_coefficient_checks": 411840,
+        "zero_denominator_inputs": 4,
+        "wrong_conjugation_controls": 40,
+        "wrong_homotopy_controls": 41856,
+        "all_rank_exactness_is_analytic_not_finite_sampling": true,
+        "eleven_dimensional_reduction_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.18042640900239348,
+      "report_sha256": "2afa690e0db8c94667b90beb0dc2cc74bb833d29ee1baeb4edfdc767f008a245",
+      "log_sha256": "9dfb63c9001ec0040b7f3f340392002af0daa84c5f0b689624d735ade7577656",
+      "payload_sha256": "0a8fd3dbd67db44fd78ec986fba0677ed33db71b224baff6dd76a7e257a2f621",
+      "result": {
+        "passed": true,
+        "scope": "Global4D chirality conjugation and rank0..64 raw homotopy identity",
+        "bad": 0,
+        "overflow": 0,
+        "conjugation_coefficient_checks": 41472,
+        "inverse_coefficient_checks": 20736,
+        "homotopy_coefficient_checks": 411840,
+        "zero_denominator_inputs": 4,
+        "wrong_conjugation_controls": 40,
+        "wrong_homotopy_controls": 41856,
+        "all_rank_exactness_is_analytic_not_finite_sampling": true,
+        "eleven_dimensional_reduction_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/fourd_chiral_resolution_benchmark.cu": "85eba6d9703a650afa857c74d91f0fb5e4b426735841f771f00c95860fb82991",
+    "results/fourd_chiral_resolution_benchmark_v1/probe": "0f381ad392a7acdf77364f494c8f0fcc65c69df02da2a39c54cddbd643ef0f7f",
+    "scripts/run_fourd_chiral_resolution_benchmark.py": "c1726ecc499babdb1abcf830ba88e04b95eddccb1a3cb1328bfcc01e919b34e0"
+  },
+  "global_four_dimensional_chirality_conjugation_verified": true,
+  "eleven_dimensional_reduction_proved": false
+}

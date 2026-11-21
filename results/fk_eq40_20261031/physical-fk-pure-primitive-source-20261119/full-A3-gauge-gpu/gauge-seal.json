@@ -1,0 +1,27 @@
+{
+  "schema": "11d-trace-compensated-all-A3-rows-gpu-gauge-seal-v1",
+  "plan_sha256": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+  "gauge_input_sha256": "dc119591b22cca07d21cc6fb2001f2c647a5455a64099dfe6b4a2644824e57be",
+  "native_PBW_gauge_receipt_sha256": "abf80123895f9d79f55c03498c7680b7582663d0ce9aad56a1ec4c7dec7c7578",
+  "strict_A3_components": 165,
+  "ordinary_vector_parameters": 11,
+  "all_exact_PBW_coefficients": 75289830,
+  "all_residuals_zero": true,
+  "checked_signed_accumulator_bound": 995175913881600,
+  "mutation_detected_in_components": 165,
+  "mutation_nonzero_coefficients": 29139,
+  "agreeing_modes": [
+    "normal",
+    "repeat",
+    "memcheck",
+    "synccheck"
+  ],
+  "mode_SHA256": {
+    "normal": "9333543c70ce0963087218caf60abebc4344eb0b793f9f308cb29130907c8046",
+    "repeat": "9333543c70ce0963087218caf60abebc4344eb0b793f9f308cb29130907c8046",
+    "memcheck": "f3902235c380372a5386618a26f8f69c043fed56e13fbee23dde5058baebf40a",
+    "synccheck": "f3902235c380372a5386618a26f8f69c043fed56e13fbee23dde5058baebf40a",
+    "mutation": "849ca584819c6c538883f876baa1f1ab11b75827cdbbe5dbc5d2bac34bc155f7"
+  },
+  "device_kernel_ms": 298.872
+}

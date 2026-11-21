@@ -1,0 +1,63 @@
+{
+  "schema": "scalar-gauge-section-benchmark-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.3846030170097947,
+  "sources": [
+    {
+      "path": "cuda/scalar_gauge_section_benchmark.cu",
+      "sha256": "2e7193911aa5e8c6870eb412002d5f0aaf8289ef338151711731b5ac163bfcfe"
+    },
+    {
+      "path": "scripts/run_scalar_gauge_section_benchmark.sh",
+      "sha256": "0d29ae88afd94a2c4ae5bb7ee594ac147df20f23f585fa8c22b9501dcd9e0d47"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/device_report.json",
+      "sha256": "3f141db0c151133ba4697f1e92cdf2b0bb6a09b4ef19aca9e27435c321b42247"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/device_report.json.bin",
+      "sha256": "cd0568d7f896129667cd5e1330bef8fb8e389154aac301b647aa7a8f0881f64d"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/replay_report.json",
+      "sha256": "3f141db0c151133ba4697f1e92cdf2b0bb6a09b4ef19aca9e27435c321b42247"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/replay_report.json.bin",
+      "sha256": "cd0568d7f896129667cd5e1330bef8fb8e389154aac301b647aa7a8f0881f64d"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/memcheck_report.json",
+      "sha256": "3f141db0c151133ba4697f1e92cdf2b0bb6a09b4ef19aca9e27435c321b42247"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/memcheck.log",
+      "sha256": "3287c6b1d8a991b5a3f06f02ff12de23b7928239ae0d6c0bcbebe3eac8bdd738"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/memcheck_report.json.bin",
+      "sha256": "cd0568d7f896129667cd5e1330bef8fb8e389154aac301b647aa7a8f0881f64d"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/solver_racecheck_report.json",
+      "sha256": "3f141db0c151133ba4697f1e92cdf2b0bb6a09b4ef19aca9e27435c321b42247"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/solver_racecheck.log",
+      "sha256": "117bcef5413af2f1a1b7f32332a1feeb9579da0bb260d088927797660cab3649"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/solver_racecheck_report.json.bin",
+      "sha256": "cd0568d7f896129667cd5e1330bef8fb8e389154aac301b647aa7a8f0881f64d"
+    }
+  ],
+  "binary_sha256": "694c68f45a4034c43593b8882e06f0b86430201354aa18911968d47723cbd82b",
+  "runner_path": "scripts/run_scalar_gauge_section_benchmark.py",
+  "runner_sha256": "ca7c8d4be37101719f9405681aaa707aef75206a82b94efe663bfeaa25e02a13",
+  "racecheck_scope": "Full replay of all custom kernels; no vendor algebra kernels.",
+  "arithmetic": "Exact GPU int64 Clifford traces and coefficient reductions; host orchestration and serialization only.",
+  "boundary": "Small Clifford/exterior gauge-generation and non-splitting benchmark. Not a full scalar gauge resolution or off-shell formulation."
+}

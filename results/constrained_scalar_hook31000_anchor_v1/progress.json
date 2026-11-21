@@ -1,0 +1,269 @@
+{
+  "state": "stage_passed",
+  "completed": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 29.397671867976896,
+      "report_sha256": "fbb55f7f6b1745a0720cdb8676aec2b0fc706ee43db58616ad200f352aec097d",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "439f1578ebace4a50d6186f9226c4e2fa573377f3b5400678f107d5e6e295b19",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "source_bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "lie_bad": 0,
+        "metric_bad": 0,
+        "weyl_bad": 0,
+        "tensor_highest_bad": 0,
+        "pair_bad": 0,
+        "pattern_bad": 0,
+        "lie_checks": 112640,
+        "metric_checks": 129954,
+        "weyl_checks": 43,
+        "controls": 480,
+        "max_raw": 69552,
+        "seed_norm": 137984,
+        "pair_num": -34496,
+        "pair_den": 5,
+        "branches": [
+          {
+            "dimension": 45,
+            "theta_norm": 496742400,
+            "tensor_norm": 72000,
+            "amplitude": 60,
+            "row_num": 1,
+            "row_den": 8279040
+          },
+          {
+            "dimension": 10,
+            "theta_norm": 10729635840,
+            "tensor_norm": 1555200,
+            "amplitude": 270,
+            "row_num": 1,
+            "row_den": 39739392
+          }
+        ],
+        "divisors": [
+          1,
+          2,
+          3,
+          2,
+          4,
+          -32,
+          1,
+          2,
+          3,
+          -1,
+          -2,
+          4,
+          46
+        ],
+        "matched_anchor_constructed": true,
+        "physical_basis_joined": false,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 4.644162977987435,
+      "report_sha256": "fbb55f7f6b1745a0720cdb8676aec2b0fc706ee43db58616ad200f352aec097d",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "439f1578ebace4a50d6186f9226c4e2fa573377f3b5400678f107d5e6e295b19",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "source_bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "lie_bad": 0,
+        "metric_bad": 0,
+        "weyl_bad": 0,
+        "tensor_highest_bad": 0,
+        "pair_bad": 0,
+        "pattern_bad": 0,
+        "lie_checks": 112640,
+        "metric_checks": 129954,
+        "weyl_checks": 43,
+        "controls": 480,
+        "max_raw": 69552,
+        "seed_norm": 137984,
+        "pair_num": -34496,
+        "pair_den": 5,
+        "branches": [
+          {
+            "dimension": 45,
+            "theta_norm": 496742400,
+            "tensor_norm": 72000,
+            "amplitude": 60,
+            "row_num": 1,
+            "row_den": 8279040
+          },
+          {
+            "dimension": 10,
+            "theta_norm": 10729635840,
+            "tensor_norm": 1555200,
+            "amplitude": 270,
+            "row_num": 1,
+            "row_den": 39739392
+          }
+        ],
+        "divisors": [
+          1,
+          2,
+          3,
+          2,
+          4,
+          -32,
+          1,
+          2,
+          3,
+          -1,
+          -2,
+          4,
+          46
+        ],
+        "matched_anchor_constructed": true,
+        "physical_basis_joined": false,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 2.8039194300072268,
+      "report_sha256": "fbb55f7f6b1745a0720cdb8676aec2b0fc706ee43db58616ad200f352aec097d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "439f1578ebace4a50d6186f9226c4e2fa573377f3b5400678f107d5e6e295b19",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "source_bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "lie_bad": 0,
+        "metric_bad": 0,
+        "weyl_bad": 0,
+        "tensor_highest_bad": 0,
+        "pair_bad": 0,
+        "pattern_bad": 0,
+        "lie_checks": 112640,
+        "metric_checks": 129954,
+        "weyl_checks": 43,
+        "controls": 480,
+        "max_raw": 69552,
+        "seed_norm": 137984,
+        "pair_num": -34496,
+        "pair_den": 5,
+        "branches": [
+          {
+            "dimension": 45,
+            "theta_norm": 496742400,
+            "tensor_norm": 72000,
+            "amplitude": 60,
+            "row_num": 1,
+            "row_den": 8279040
+          },
+          {
+            "dimension": 10,
+            "theta_norm": 10729635840,
+            "tensor_norm": 1555200,
+            "amplitude": 270,
+            "row_num": 1,
+            "row_den": 39739392
+          }
+        ],
+        "divisors": [
+          1,
+          2,
+          3,
+          2,
+          4,
+          -32,
+          1,
+          2,
+          3,
+          -1,
+          -2,
+          4,
+          46
+        ],
+        "matched_anchor_constructed": true,
+        "physical_basis_joined": false,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 2.802980766980909,
+      "report_sha256": "fbb55f7f6b1745a0720cdb8676aec2b0fc706ee43db58616ad200f352aec097d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "439f1578ebace4a50d6186f9226c4e2fa573377f3b5400678f107d5e6e295b19",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "source_bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "lie_bad": 0,
+        "metric_bad": 0,
+        "weyl_bad": 0,
+        "tensor_highest_bad": 0,
+        "pair_bad": 0,
+        "pattern_bad": 0,
+        "lie_checks": 112640,
+        "metric_checks": 129954,
+        "weyl_checks": 43,
+        "controls": 480,
+        "max_raw": 69552,
+        "seed_norm": 137984,
+        "pair_num": -34496,
+        "pair_den": 5,
+        "branches": [
+          {
+            "dimension": 45,
+            "theta_norm": 496742400,
+            "tensor_norm": 72000,
+            "amplitude": 60,
+            "row_num": 1,
+            "row_den": 8279040
+          },
+          {
+            "dimension": 10,
+            "theta_norm": 10729635840,
+            "tensor_norm": 1555200,
+            "amplitude": 270,
+            "row_num": 1,
+            "row_den": 39739392
+          }
+        ],
+        "divisors": [
+          1,
+          2,
+          3,
+          2,
+          4,
+          -32,
+          1,
+          2,
+          3,
+          -1,
+          -2,
+          4,
+          46
+        ],
+        "matched_anchor_constructed": true,
+        "physical_basis_joined": false,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ]
+}

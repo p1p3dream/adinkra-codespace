@@ -1,0 +1,51 @@
+{
+  "factorization_identity": "X_beta(f)=e_beta tensor f; Y_alpha(p)(e_beta tensor f)=16 T_alpha_beta(p)f; (Y_alpha X_beta+Y_beta X_alpha)/32=T_alpha_beta for symmetric T.",
+  "frozen_exact_kernel_reconstruction": true,
+  "frozen_q1_quotient_first_two_numerators": [
+    -648,
+    -162
+  ],
+  "full_gauge_descent_baseline_bad_cells": 0,
+  "input_sha256": {
+    "docs/11d-offshell-work/P04/charge-channels-20261030/final-degree1-quotient.json": "6f36ad489dbfee304a87d9c3da494b289e02089d2794cbdcab80f2e24e1413a4",
+    "docs/11d-offshell-work/P04/charge-channels-20261030/frozen-defect-multiplicity.json": "ca0c5870ad11782bdb5cde81d4fe58d8dc76af5d4008f206dd14b3de1de06e05",
+    "docs/11d-offshell-work/P04/charge-channels-20261030/p04-full-descent.json": "3c8148ab27f8073302fd0e896f4951a8bcaa53df1325317f03abaa0d2745987c"
+  },
+  "irreducible_dimensions": {
+    "five_form": 462,
+    "four_form": 330,
+    "hook_1": 65,
+    "hook_2": 429,
+    "hook_3": 1430,
+    "hook_4": 3003,
+    "hook_5": 4290,
+    "scalar": 1,
+    "three_form": 165,
+    "two_form": 55,
+    "vector": 11
+  },
+  "irreducible_multiplicities": {
+    "five_form": 2,
+    "four_form": 2,
+    "hook_1": 1,
+    "hook_2": 1,
+    "hook_3": 1,
+    "hook_4": 1,
+    "hook_5": 1,
+    "scalar": 1,
+    "three_form": 2,
+    "two_form": 2,
+    "vector": 2
+  },
+  "lambda_frozen": "-405/16",
+  "logical_consequence": "A universal lambda-zero identity across all degree-(0,1) bosonic auxiliary irreps is false for raw Lorentz-equivariant compositions. At least one irreducible summand contributes nonzero lambda before individual gauge-descent restrictions.",
+  "schema": "p04-universal-aux-degree01-factorization-preflight-v1",
+  "scope": "No assertion that X descends individually through old gauge, that this auxiliary meets size or locality requirements beyond degree zero/one, that all supercharges close, or that an off-shell action exists.",
+  "symmetric_charge_form_counts": {
+    "1": 11,
+    "2": 55,
+    "5": 462
+  },
+  "universal_aux_dimension": 11264,
+  "universal_aux_module": "A=S tensor F_old, F_old=V tensor S"
+}

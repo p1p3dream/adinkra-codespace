@@ -1,0 +1,52 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta11_target_highest_fast_j3_128.json": "8b0804dc0fbf3f325de942d0ddf09f5fbf734dee79cb4fc97babb7eb927e115e",
+    "results/direct_splitting_fourform330_d1_20261031/theta11_target_highest_fast_j3_16.json": "9deff9062f6895c2d3f39fd02538b3c6a67dd227120d2923f9ec329add1de9d8",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_lift_preflight.json": "076b40140fd9967d5a607bff15098fcf1d7b30aa3be191e357e20937cebe1279",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k3_126.json": "60d2081c5ea09f83e743165c6b64701224e2ae3663f6c85f24829d4897e06cf0",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k3_36.json": "306f2df458a3f6e3b79e5afbdb96a1971b0db2df50e9e3336b98ddecca668d81",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k3_84.json": "80ef30c1b20721fb1ac97b8a462d00927fd6bdf6a9230f55996e072fb9582856"
+  },
+  "boundary": "Character and signed exterior-factor-swap preflight only. No full swapped-basis raising audit, physical target pairing, correction image, joint lift rank or scalar survival claim.",
+  "existing_exact_basis_files": [
+    "results/direct_splitting_fourform330_d1_20261031/theta11_target_highest_fast_j3_16.json",
+    "results/direct_splitting_fourform330_d1_20261031/theta11_target_highest_fast_j3_128.json",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k3_36.json",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k3_84.json",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k3_126.json"
+  ],
+  "passed": true,
+  "schema": "direct-splitting-fourform330-theta11-j8-theta12-k9-preflight-v1",
+  "sectors": {
+    "theta11_j8": {
+      "128": {
+        "highest_multiplicity": 34,
+        "weight_columns": 24698
+      },
+      "16": {
+        "highest_multiplicity": 12,
+        "weight_columns": 41036
+      }
+    },
+    "theta12_k9": {
+      "126": {
+        "highest_multiplicity": 23,
+        "weight_columns": 16993
+      },
+      "36": {
+        "highest_multiplicity": 15,
+        "weight_columns": 28732
+      },
+      "84": {
+        "highest_multiplicity": 20,
+        "weight_columns": 22150
+      }
+    }
+  },
+  "signed_factor_swap": {
+    "j3_to_j8": 1,
+    "k3_to_k9": -1
+  },
+  "theta11_j8_physical_target_channels": 116,
+  "theta12_k9_physical_correction_channels": 78
+}

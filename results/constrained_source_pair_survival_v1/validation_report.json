@@ -1,0 +1,643 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 9.19800433301134,
+      "report_sha256": "a140b9de0e1d89510a7583f77209b3a0a07f14063fbc302f14d6bf6e6ed9bd4c",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "f2ae13e69721027ca94c1ae53e99d16add1e209d6d79851929066dd5550e2767",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pair_bad": 0,
+        "gather_bad": 0,
+        "control_bad": 0,
+        "primitive_bad": 0,
+        "pair_checks": 2258680,
+        "primitive_checks": 817472,
+        "pair_algebra_checks": 512,
+        "max_pair": 17600,
+        "max_term": 1233280,
+        "pair_nonzero": [
+          17943,
+          74308,
+          113502,
+          42366,
+          186604,
+          293208
+        ],
+        "gates": [
+          {
+            "fixture": 0,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 26,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 248520
+          },
+          {
+            "fixture": 0,
+            "total_word_length": 8,
+            "tail_words": 136,
+            "nonzero": 76,
+            "first_word_mask": 92160,
+            "controls": 118,
+            "piece_nonzero": [
+              76,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -400,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              11,
+              13,
+              14,
+              16
+            ],
+            "nonzero_terms": 3713600
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 25,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 471176
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 8,
+            "tail_words": 208,
+            "nonzero": 126,
+            "first_word_mask": 16957440,
+            "controls": 196,
+            "piece_nonzero": [
+              126,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -60,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              14,
+              15,
+              17,
+              24
+            ],
+            "nonzero_terms": 9252628
+          }
+        ],
+        "fixed_pairs": [
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            30
+          ]
+        ],
+        "source_row_denominator": 8279040,
+        "momentum_physical_axis": 10,
+        "both_560_pieces_retained": true,
+        "h10_included": false,
+        "constrained_source_560_witness": false,
+        "constrained_source_45_witness": true,
+        "both_sign_branches": true,
+        "physical_gauge_descent_proved": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.9118460390018299,
+      "report_sha256": "a140b9de0e1d89510a7583f77209b3a0a07f14063fbc302f14d6bf6e6ed9bd4c",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "f2ae13e69721027ca94c1ae53e99d16add1e209d6d79851929066dd5550e2767",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pair_bad": 0,
+        "gather_bad": 0,
+        "control_bad": 0,
+        "primitive_bad": 0,
+        "pair_checks": 2258680,
+        "primitive_checks": 817472,
+        "pair_algebra_checks": 512,
+        "max_pair": 17600,
+        "max_term": 1233280,
+        "pair_nonzero": [
+          17943,
+          74308,
+          113502,
+          42366,
+          186604,
+          293208
+        ],
+        "gates": [
+          {
+            "fixture": 0,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 26,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 248520
+          },
+          {
+            "fixture": 0,
+            "total_word_length": 8,
+            "tail_words": 136,
+            "nonzero": 76,
+            "first_word_mask": 92160,
+            "controls": 118,
+            "piece_nonzero": [
+              76,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -400,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              11,
+              13,
+              14,
+              16
+            ],
+            "nonzero_terms": 3713600
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 25,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 471176
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 8,
+            "tail_words": 208,
+            "nonzero": 126,
+            "first_word_mask": 16957440,
+            "controls": 196,
+            "piece_nonzero": [
+              126,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -60,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              14,
+              15,
+              17,
+              24
+            ],
+            "nonzero_terms": 9252628
+          }
+        ],
+        "fixed_pairs": [
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            30
+          ]
+        ],
+        "source_row_denominator": 8279040,
+        "momentum_physical_axis": 10,
+        "both_560_pieces_retained": true,
+        "h10_included": false,
+        "constrained_source_560_witness": false,
+        "constrained_source_45_witness": true,
+        "both_sign_branches": true,
+        "physical_gauge_descent_proved": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.7735120200086385,
+      "report_sha256": "a140b9de0e1d89510a7583f77209b3a0a07f14063fbc302f14d6bf6e6ed9bd4c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "f2ae13e69721027ca94c1ae53e99d16add1e209d6d79851929066dd5550e2767",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pair_bad": 0,
+        "gather_bad": 0,
+        "control_bad": 0,
+        "primitive_bad": 0,
+        "pair_checks": 2258680,
+        "primitive_checks": 817472,
+        "pair_algebra_checks": 512,
+        "max_pair": 17600,
+        "max_term": 1233280,
+        "pair_nonzero": [
+          17943,
+          74308,
+          113502,
+          42366,
+          186604,
+          293208
+        ],
+        "gates": [
+          {
+            "fixture": 0,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 26,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 248520
+          },
+          {
+            "fixture": 0,
+            "total_word_length": 8,
+            "tail_words": 136,
+            "nonzero": 76,
+            "first_word_mask": 92160,
+            "controls": 118,
+            "piece_nonzero": [
+              76,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -400,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              11,
+              13,
+              14,
+              16
+            ],
+            "nonzero_terms": 3713600
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 25,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 471176
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 8,
+            "tail_words": 208,
+            "nonzero": 126,
+            "first_word_mask": 16957440,
+            "controls": 196,
+            "piece_nonzero": [
+              126,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -60,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              14,
+              15,
+              17,
+              24
+            ],
+            "nonzero_terms": 9252628
+          }
+        ],
+        "fixed_pairs": [
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            30
+          ]
+        ],
+        "source_row_denominator": 8279040,
+        "momentum_physical_axis": 10,
+        "both_560_pieces_retained": true,
+        "h10_included": false,
+        "constrained_source_560_witness": false,
+        "constrained_source_45_witness": true,
+        "both_sign_branches": true,
+        "physical_gauge_descent_proved": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.778861369995866,
+      "report_sha256": "a140b9de0e1d89510a7583f77209b3a0a07f14063fbc302f14d6bf6e6ed9bd4c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "f2ae13e69721027ca94c1ae53e99d16add1e209d6d79851929066dd5550e2767",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pair_bad": 0,
+        "gather_bad": 0,
+        "control_bad": 0,
+        "primitive_bad": 0,
+        "pair_checks": 2258680,
+        "primitive_checks": 817472,
+        "pair_algebra_checks": 512,
+        "max_pair": 17600,
+        "max_term": 1233280,
+        "pair_nonzero": [
+          17943,
+          74308,
+          113502,
+          42366,
+          186604,
+          293208
+        ],
+        "gates": [
+          {
+            "fixture": 0,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 26,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 248520
+          },
+          {
+            "fixture": 0,
+            "total_word_length": 8,
+            "tail_words": 136,
+            "nonzero": 76,
+            "first_word_mask": 92160,
+            "controls": 118,
+            "piece_nonzero": [
+              76,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -400,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              11,
+              13,
+              14,
+              16
+            ],
+            "nonzero_terms": 3713600
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 25,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 471176
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 8,
+            "tail_words": 208,
+            "nonzero": 126,
+            "first_word_mask": 16957440,
+            "controls": 196,
+            "piece_nonzero": [
+              126,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -60,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              14,
+              15,
+              17,
+              24
+            ],
+            "nonzero_terms": 9252628
+          }
+        ],
+        "fixed_pairs": [
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            30
+          ]
+        ],
+        "source_row_denominator": 8279040,
+        "momentum_physical_axis": 10,
+        "both_560_pieces_retained": true,
+        "h10_included": false,
+        "constrained_source_560_witness": false,
+        "constrained_source_45_witness": true,
+        "both_sign_branches": true,
+        "physical_gauge_descent_proved": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/constrained_source_pair_survival_v1.cu": "2a18646a3de856feabc64c334aaf16c651fdf33540cc3ba4b32916559cde748c",
+    "results/constrained_source_pair_survival_v1/probe": "4a4238af701bf59f47bd8cb6c922da87542004bc664abfec330b79cd2727b4f5",
+    "scripts/run_constrained_source_pair_survival_v1.py": "c2ec142b53ff767249bdd1c290c28524fd5a92b38b6ea375f5ad05af5a40730a",
+    "results/constrained_source_survival_v1/sealed_report.json": "7ac894e5b7f4eec807cb6afe291809ee20e95c9349335c2321f29cb9b8785eb5",
+    "results/smaller_global_graviton_lift_v1/sealed_report.json": "78ad2b3503684571722086b1af5695d26a35f21a44146380450b113393389f4e",
+    "results/smaller_graviton_two_constraints_v1/sealed_report.json": "ad555d0c2c5cd212ac8d52f57ad95a82abb58ab30bedf33982aa77b575d67b78",
+    "results/constrained_source_descendant560_v1/sealed_report.json": "42ed2fd3ac1c3206fa257adec1837b874f98aab3297aac6996e3f8c75adadfcb",
+    "results/scalar_polynomial_graviton_descendants_v1/device.json.bin": "fe4f50543115ff9ff8ae10903c6411c06cf5bb7a6aa44141b4969b4bcc9ac6d9",
+    "results/constrained_source_descendant560_v1/normal.json.bin": "ff74cf46de35cd3c37e86b738a81417781c67e0d4bd3e2d06ab64c25ed262adf",
+    "results/constrained_scalar_hook31000_anchor_v1/normal.json.bin": "439f1578ebace4a50d6186f9226c4e2fa573377f3b5400678f107d5e6e295b19",
+    "docs/adynkra-11d-smaller-global-graviton-lift-proof-20260913.md": "8bffc9e395a210a9f60eb47cc8b95b9b83c284d035de1c516766df7fd20a38c9",
+    "docs/adynkra-11d-smaller-graviton-two-constraint-proof-20260913.md": "4062a2e7d8df13a09307577345099c6c1c383970e2f06f27cae9afda849ab981",
+    "docs/adynkra-11d-filtered-scalar-degree30-global-graviton-lift-proof-20260913.md": "630532af473cf9201907f50da827f3e93c7cd286682cdf1c158e6b28f0d207ca",
+    "docs/adynkra-11d-exterior-clifford-regular-bridge-proof-20260913.md": "afc6360b6027e412553c1345d5386b6ead138053a70988ddbbf29d254a8f6c88",
+    "cuda/primitive_scalar_exterior_clifford_bridge.cu": "c72aada110ae8479c833bede26206a8a071551abe1df45dc8ca3360c756c3f07",
+    "cuda/scalar_polynomial_graviton_descendants.cu": "16a26f912b8357097bfdfdc857d61eef9679a3dcfb7aa8248e6453c069834cd2",
+    "cuda/constrained_source_descendant560_v1.cu": "f22bbe65a5edcf491e12b67355b4907c70572fdda1b6faffc01eefe12b529d36",
+    "docs/constrained-construction-source-descendant560-contract-20260913.md": "be7b90155d5541975b19ac4dffb9c6d4cb05b3e8a00ac0d96cc3de06e1ab4dad",
+    "docs/constrained-construction-source-descendant560-proof-20260913.md": "4a57ceb1c28f19904bb95bb30187b64e57e814b7f126ab2cf4cb48e33921d0b3",
+    "docs/constrained-construction-source-pair-survival-contract-20260913.md": "4eb966272e6e112c7bc75c906d937349c9c273603d33b088649d3014f978e239",
+    "docs/adynkra-11d-scalar-quartic-graviton-lift-obstruction-20260913.md": "302040b741ba6e82e2c765af5c513085550323197598b4bebcc304d84bcdc8f1",
+    "cuda/scalar_quartic_primitive_graviton_gate.cu": "830d0b76d715c8f0f37d60e606fdf32b5d28b8e49c66e470af63ff0599c0a414",
+    "results/scalar_quartic_primitive_graviton_gate_v1/validation_report.json": "76aed0c43987a05d5edc089aadfec4f3771ff8f6310bcb1c53dbb657253696a9",
+    "cuda/constrained_source_survival_v1.cu": "43763827687076952678a2d296646b4d7792197f48a551a5cc46b2ae325c06d3",
+    "cuda/graviton_repair_little_group_54_shared_v2.cuh": "1e507be25ecb3fe44978eed10fcbbb1de9ecf045ccfa2c5fee62691c916e6887",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "parent_seals": {
+    "constrained_source_survival_v1": "7ac894e5b7f4eec807cb6afe291809ee20e95c9349335c2321f29cb9b8785eb5",
+    "smaller_global_graviton_lift_v1": "78ad2b3503684571722086b1af5695d26a35f21a44146380450b113393389f4e",
+    "smaller_graviton_two_constraints_v1": "ad555d0c2c5cd212ac8d52f57ad95a82abb58ab30bedf33982aa77b575d67b78",
+    "constrained_source_descendant560_v1": "42ed2fd3ac1c3206fa257adec1837b874f98aab3297aac6996e3f8c75adadfcb"
+  },
+  "constrained_source_560_witness": false,
+  "constrained_source_45_witness": true,
+  "susy_join_verified": false,
+  "irreducibility_proved": false
+}

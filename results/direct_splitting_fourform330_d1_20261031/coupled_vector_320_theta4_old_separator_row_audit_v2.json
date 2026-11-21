@@ -1,0 +1,221 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_theta4_highest_v1.json": "9d9ca1473fcd848090f848116196c3c21e0539c1c7a2f3ec26e8e8bfa25ca97a",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta4_old_separator_v2.json": "d87ffdb751aa6fc137f09d489bbd988b1c7ca666a574bd4520e6d5734b62f3cb",
+    "results/direct_splitting_fourform330_d1_20261031/theta4_image.json": "75780f58f44abfef7111ec553b66efb7ad1e9daf4b0dbedc0cdb05040dfa1dd8",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_theta4_separator_row_audit_v2.py": "0f09c5419299ed0687b95b5e68f6777209b1e7e774b6d38e95da2689d6013d44"
+  },
+  "boundary": "Direct row formula audits the previous selected-row screen, including positive cells outside the selected rows. It does not include vector-leading theta2 modes or prove the full coupled-parent first-lift rank.",
+  "columns": [
+    {
+      "exact_dual": [
+        0,
+        1
+      ],
+      "label": [
+        "vector9",
+        1,
+        0
+      ],
+      "off_selected_positive_canary": [
+        2,
+        0,
+        [
+          6,
+          16,
+          17
+        ],
+        [
+          -176,
+          0
+        ]
+      ],
+      "selected_nonzero_rows": 7
+    },
+    {
+      "exact_dual": [
+        0,
+        1
+      ],
+      "label": [
+        "vector9",
+        2,
+        0
+      ],
+      "off_selected_positive_canary": [
+        2,
+        0,
+        [
+          3,
+          4,
+          16
+        ],
+        [
+          -176,
+          0
+        ]
+      ],
+      "selected_nonzero_rows": 11
+    },
+    {
+      "exact_dual": [
+        0,
+        1
+      ],
+      "label": [
+        "vector9",
+        2,
+        1
+      ],
+      "off_selected_positive_canary": [
+        2,
+        0,
+        [
+          0,
+          7,
+          16
+        ],
+        [
+          176,
+          0
+        ]
+      ],
+      "selected_nonzero_rows": 11
+    },
+    {
+      "exact_dual": [
+        0,
+        1
+      ],
+      "label": [
+        "vector9",
+        3,
+        0
+      ],
+      "off_selected_positive_canary": [
+        2,
+        0,
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          -1056,
+          0
+        ]
+      ],
+      "selected_nonzero_rows": 6
+    },
+    {
+      "exact_dual": [
+        -76032,
+        1
+      ],
+      "label": [
+        "scalar",
+        2,
+        0,
+        0
+      ],
+      "off_selected_positive_canary": [
+        0,
+        0,
+        [
+          7,
+          8,
+          16
+        ],
+        [
+          -320,
+          0
+        ]
+      ],
+      "selected_nonzero_rows": 6
+    },
+    {
+      "exact_dual": [
+        -76032,
+        1
+      ],
+      "label": [
+        "scalar",
+        2,
+        0,
+        1
+      ],
+      "off_selected_positive_canary": [
+        0,
+        0,
+        [
+          7,
+          8,
+          16
+        ],
+        [
+          -32,
+          0
+        ]
+      ],
+      "selected_nonzero_rows": 6
+    },
+    {
+      "exact_dual": [
+        -50688,
+        1
+      ],
+      "label": [
+        "scalar",
+        2,
+        1,
+        0
+      ],
+      "off_selected_positive_canary": [
+        0,
+        0,
+        [
+          7,
+          8,
+          16
+        ],
+        [
+          320,
+          0
+        ]
+      ],
+      "selected_nonzero_rows": 4
+    },
+    {
+      "exact_dual": [
+        -50688,
+        1
+      ],
+      "label": [
+        "scalar",
+        2,
+        1,
+        1
+      ],
+      "off_selected_positive_canary": [
+        0,
+        0,
+        [
+          7,
+          8,
+          16
+        ],
+        [
+          32,
+          0
+        ]
+      ],
+      "selected_nonzero_rows": 4
+    }
+  ],
+  "new_vector_correction_columns": 8,
+  "off_selected_positive_canaries": 8,
+  "passed": true,
+  "scalar_leg_responses_nonzero": true,
+  "schema": "direct-splitting-coupled-vector-320-theta4-old-separator-row-audit-v2",
+  "selected_rows_per_column": 26
+}

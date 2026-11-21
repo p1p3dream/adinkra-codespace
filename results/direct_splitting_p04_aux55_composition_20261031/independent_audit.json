@@ -1,0 +1,42 @@
+{
+  "exact_ambient_coordinate_dimension": 37,
+  "exact_candidate_plus_gauge_rank": 14,
+  "exact_rank_with_frozen": 15,
+  "frozen_outside_candidate_plus_gauge_span": true,
+  "input_sha256": {
+    "docs/11d-offshell-work/P04/charge-channels-20261030/final-degree1-quotient.json": "6f36ad489dbfee304a87d9c3da494b289e02089d2794cbdcab80f2e24e1413a4",
+    "docs/11d-offshell-work/P04/charge-channels-20261030/frozen-defect-multiplicity.json": "ca0c5870ad11782bdb5cde81d4fe58d8dc76af5d4008f206dd14b3de1de06e05",
+    "results/direct_splitting_p04_aux55_composition_20261031/receipt.json": "cc948efec19c2b88a66f6bb9c45a9afb08f1b12b6f33b3a74e6e591ac1c27db3"
+  },
+  "left_null_on_frozen": "-405/16",
+  "modular_rank_checks": {
+    "65519": {
+      "candidate_plus_gauge_rank": 14,
+      "candidate_rank": 10,
+      "gauge_rank": 6,
+      "return_order_rank": 5,
+      "with_frozen_rank": 15
+    },
+    "65521": {
+      "candidate_plus_gauge_rank": 14,
+      "candidate_rank": 10,
+      "gauge_rank": 6,
+      "return_order_rank": 5,
+      "with_frozen_rank": 15
+    },
+    "65537": {
+      "candidate_plus_gauge_rank": 14,
+      "candidate_rank": 10,
+      "gauge_rank": 6,
+      "return_order_rank": 5,
+      "with_frozen_rank": 15
+    }
+  },
+  "passed": true,
+  "quotient_left_null_first_two_coordinates": [
+    1,
+    1
+  ],
+  "schema": "p04-aux55-direct-span-independent-audit-v1",
+  "scope": "Conditional on the saved 1500-row Hom reconstruction and complete 2-by-5 Lorentz Hom inventory, one free Lambda2(V)55 auxiliary with X degree0 and Y degree1 cannot cancel the frozen P04 defect. No broader auxiliary no-go."
+}

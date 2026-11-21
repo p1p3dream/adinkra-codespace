@@ -1,0 +1,118 @@
+{
+  "schema": "constrained-construction-charge-dual32-v1",
+  "passed": true,
+  "inputs": [
+    {
+      "path": "cuda/constrained_construction_charge_dual32_v1.cu",
+      "sha256": "4403b22a49baa8cfb14e5f42d6f34d316b56add992d682ca119ffed1c6035d6f"
+    },
+    {
+      "path": "cuda/graviton_repair_little_group_54_shared_v2.cuh",
+      "sha256": "1e507be25ecb3fe44978eed10fcbbb1de9ecf045ccfa2c5fee62691c916e6887"
+    },
+    {
+      "path": "cuda/graviton_repair_ray_pbw_shared_v2.cuh",
+      "sha256": "06f90935944ef7d9c6f8d852af598117b93ff27f5ebb2a5e332f01ce171740be"
+    },
+    {
+      "path": "cuda/momentum_quartic_scalar_seed_v1.cu",
+      "sha256": "2df7821ef66a8de14b011a88a6231c897b89b2689229dcbde96aeda8ed4091f3"
+    },
+    {
+      "path": "cuda/primitive_degree16_scalar.cu",
+      "sha256": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050"
+    },
+    {
+      "path": "cuda/scalar_constraint_weight_basis.cuh",
+      "sha256": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+    },
+    {
+      "path": "docs/adynkra-11d-exterior-clifford-regular-bridge-proof-20260913.md",
+      "sha256": "afc6360b6027e412553c1345d5386b6ead138053a70988ddbbf29d254a8f6c88"
+    },
+    {
+      "path": "docs/constrained-construction-charge-dual32-frozen-gate-20260913.md",
+      "sha256": "9321ce71b9c12e4f2c0728dd95f3d721252d472ffaa4762c290b9eb12c4bfdfe"
+    },
+    {
+      "path": "results/constrained_construction_fock256_join_v1/sealed_report.json",
+      "sha256": "755fb426995529bc33fb01eb413f52a7660929f7b8c25968467078ccdc0e9014"
+    },
+    {
+      "path": "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin",
+      "sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+    },
+    {
+      "path": "scripts/run_constrained_construction_charge_dual32_v1.py",
+      "sha256": "f5fdd30da1e57fc18840651d3a00ba7d0bc7fd7ffb6d0a87b5651d2d322d387d"
+    },
+    {
+      "path": "src/eleven_dimensional_prepotential.rs",
+      "sha256": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/input_bindings.json",
+      "sha256": "dc6f514d41d0a9443ccb595b7babd1c06d56859339145389a5fa4303203b15bd"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/memcheck.json",
+      "sha256": "a381ac831ef991bf12308932437c9cbcf729569617d25d5d80894cbe019ae986"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/memcheck.json.bin",
+      "sha256": "d10f0f88760951c7a9a027794472e9b77c5ea442beb04bbf48d3e86d481d60bb"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/memcheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/normal.json",
+      "sha256": "a381ac831ef991bf12308932437c9cbcf729569617d25d5d80894cbe019ae986"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/normal.json.bin",
+      "sha256": "d10f0f88760951c7a9a027794472e9b77c5ea442beb04bbf48d3e86d481d60bb"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/normal.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/preflight.json",
+      "sha256": "a381ac831ef991bf12308932437c9cbcf729569617d25d5d80894cbe019ae986"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/preflight.json.bin",
+      "sha256": "d10f0f88760951c7a9a027794472e9b77c5ea442beb04bbf48d3e86d481d60bb"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/replay.json",
+      "sha256": "a381ac831ef991bf12308932437c9cbcf729569617d25d5d80894cbe019ae986"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/replay.json.bin",
+      "sha256": "d10f0f88760951c7a9a027794472e9b77c5ea442beb04bbf48d3e86d481d60bb"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/replay.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/synccheck.json",
+      "sha256": "a381ac831ef991bf12308932437c9cbcf729569617d25d5d80894cbe019ae986"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/synccheck.json.bin",
+      "sha256": "d10f0f88760951c7a9a027794472e9b77c5ea442beb04bbf48d3e86d481d60bb"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/synccheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    }
+  ],
+  "binary_sha256": "48023fb54d7f2c81f97955945f51a8b841c664341058a4d07f9a69bc0c805c6a",
+  "boundary": "Exact candidate32-label and actual55-source-generator identities; complete fixed-momentum source bridge remains unproved."
+}

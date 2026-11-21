@@ -1,0 +1,56 @@
+{
+  "Frobenius_offdiagonal_nonzero": 0,
+  "X_Kpsi_exact_image_rank": 352,
+  "X_Kpsi_joint_charge_gauge_domain_dimension": 1024,
+  "auxiliary_dimension": 2386,
+  "displayed_auxiliary_copies": 9,
+  "exact_Frobenius_Gram": "32 I_352",
+  "hook1_nonzero_coefficients": [
+    -20,
+    -11
+  ],
+  "hook1_pivot_checks": 352,
+  "hook_pivots": {
+    "2": {
+      "exact_spinor_entry_checks": 1760,
+      "input_k_form_dimension": 55,
+      "nonzero_diagonal_coefficients": [
+        -27,
+        -20
+      ]
+    },
+    "3": {
+      "exact_spinor_entry_checks": 5280,
+      "input_k_form_dimension": 165,
+      "nonzero_diagonal_coefficients": [
+        -32,
+        -27
+      ]
+    }
+  },
+  "independent_gamma_channels": {
+    "degree0": 1,
+    "degree1": 11,
+    "degree2": 55,
+    "degree3": 165,
+    "degree4_with_e0": 120
+  },
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/solution_receipt.json": "c12738e2a9949015e5cee73e094fffb02de15a786cf78f49897db670feb49fe4",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "scripts/offshell11/p04_aux_hook_projector.py": "88ad40293148b4bca17400ecabd6dbb5f04ab4c41094aa1e394dde72c7daeaac"
+  },
+  "little_group_Spin10_image": "2*1 + 2*10 + 2*45 + 2*120",
+  "momentum": "e0 nonnull",
+  "necessary_auxiliary_gauge_image_rank_if_Q_descends": 352,
+  "no_auxiliary_gauge_descent_passes": false,
+  "old_fermion_gauge_map": "K_psi(e0): epsilon_s -> psi_(v=0,s)",
+  "passed": true,
+  "scalar_nonzero_canary": {
+    "C_entry": 1,
+    "charge_beta": 0,
+    "form1_X0_output_e0": -1,
+    "gauge_spinor": 17
+  },
+  "scope": "Joint image over all 32 Q charges at fixed nonnull momentum for the displayed X-basis factorization. Rank352 is a necessary auxiliary gauge/quotient image, not a sufficient full gauge complex or closure."
+}

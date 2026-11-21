@@ -1,0 +1,72 @@
+{
+  "fixed_frame_maximum_Weyl_degrees": {
+    "A3": 15,
+    "H": 12,
+    "metric": 13
+  },
+  "grade_controls": [
+    {
+      "G4_possible_momentum_degree_before_uncurled_test": 1,
+      "gravitino_last_polynomial_gauge_degree": 0,
+      "metric_last_polynomial_gauge_degree": -1,
+      "order": 2
+    },
+    {
+      "G4_possible_momentum_degree_before_uncurled_test": 2,
+      "gravitino_last_polynomial_gauge_degree": 1,
+      "metric_last_polynomial_gauge_degree": 0,
+      "order": 3
+    },
+    {
+      "G4_possible_momentum_degree_before_uncurled_test": 3,
+      "gravitino_last_polynomial_gauge_degree": 2,
+      "metric_last_polynomial_gauge_degree": 1,
+      "order": 4
+    },
+    {
+      "G4_possible_momentum_degree_before_uncurled_test": 4,
+      "gravitino_last_polynomial_gauge_degree": 3,
+      "metric_last_polynomial_gauge_degree": 2,
+      "order": 5
+    },
+    {
+      "G4_possible_momentum_degree_before_uncurled_test": 9,
+      "gravitino_last_polynomial_gauge_degree": 8,
+      "metric_last_polynomial_gauge_degree": 7,
+      "order": 10
+    },
+    {
+      "G4_possible_momentum_degree_before_uncurled_test": 40,
+      "gravitino_last_polynomial_gauge_degree": 39,
+      "metric_last_polynomial_gauge_degree": 38,
+      "order": 41
+    }
+  ],
+  "independent_scale_restriction": "none",
+  "input_sha256": {
+    "cubic_controls": "131381a817567b3601be43e836e3c76f2f11ac419e69daa653b439950d1c4158",
+    "earlier_uniform_euler": "93824d5c38f2fb7588c27b642af090189699642e3e0412fe95b6d787623b39b9",
+    "fixed77": "04f6caa348096c355ddb46f0f58f7a6add4cceeddf8e5ebbe195c6a013eb7c50",
+    "metric_response": "50ded3838f39c33b0906951e3f6d00115e7dc1f2d02d0f23d6b5d265a6b68ee1",
+    "ordinary": "3b418ffaa50d8158facc9c89b1dd292b003db8a023c0f430dcb9002e7870b6ea",
+    "plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+    "plan_layout": "21b3370bf50feb8ac50369ea87ff26b9e985cbd27db1559e1d5b8927c55c8c3a",
+    "weights": "53d918ea15faa8ac95dee294e30dad8b976e4b3a76a4d49d9d989b596e58e385"
+  },
+  "no_curvature_on_all_uniform_origin_jets": true,
+  "scale_PBW_parity_requirement": "none",
+  "schema": "11d-corrected-fixed77-mixed-uniform-origin-no-curvature-v1",
+  "scope": "Fixed 77 columns, arbitrary central coefficients and independent scale, ordinary Euler, unchanged descendant and first uncurled metric gauge-image law; uniform momentum ideals m^N. Does not identify flat potential classes, nonuniform mixed origin solutions, or construct frozen K.",
+  "top_G4_scale_routes": [
+    {
+      "contractions": 0,
+      "input_PBW_degree": 30,
+      "minimum_extra_momentum": 1
+    },
+    {
+      "contractions": 1,
+      "input_PBW_degree": 32,
+      "minimum_extra_momentum": 2
+    }
+  ]
+}

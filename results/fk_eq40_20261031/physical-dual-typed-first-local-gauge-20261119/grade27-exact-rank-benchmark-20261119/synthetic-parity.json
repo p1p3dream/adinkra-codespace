@@ -1,0 +1,82 @@
+[
+  {
+    "name": "zero",
+    "cpu_rank": 0,
+    "gpu": {
+      "rows": 20,
+      "columns": 64,
+      "prime": 257,
+      "rank": 0,
+      "iteration": 0,
+      "load_seconds": 2.5e-05,
+      "setup_seconds": 0.129582,
+      "upload_seconds": 9e-06,
+      "solve_event_seconds": 0.002735,
+      "upload_and_solve_wall_seconds": 0.004318
+    }
+  },
+  {
+    "name": "swap-tall",
+    "cpu_rank": 30,
+    "gpu": {
+      "rows": 73,
+      "columns": 39,
+      "prime": 257,
+      "rank": 30,
+      "iteration": 0,
+      "load_seconds": 2.9e-05,
+      "setup_seconds": 0.106175,
+      "upload_seconds": 8e-06,
+      "solve_event_seconds": 0.080243,
+      "upload_and_solve_wall_seconds": 0.082374
+    }
+  },
+  {
+    "name": "partial-panels",
+    "cpu_rank": 112,
+    "gpu": {
+      "rows": 169,
+      "columns": 209,
+      "prime": 257,
+      "rank": 112,
+      "iteration": 0,
+      "load_seconds": 9.8e-05,
+      "setup_seconds": 0.111987,
+      "upload_seconds": 1.6e-05,
+      "solve_event_seconds": 0.089459,
+      "upload_and_solve_wall_seconds": 0.0895
+    }
+  },
+  {
+    "name": "wide",
+    "cpu_rank": 103,
+    "gpu": {
+      "rows": 131,
+      "columns": 519,
+      "prime": 257,
+      "rank": 103,
+      "iteration": 0,
+      "load_seconds": 0.000189,
+      "setup_seconds": 0.153735,
+      "upload_seconds": 1.3e-05,
+      "solve_event_seconds": 0.116513,
+      "upload_and_solve_wall_seconds": 0.116553
+    }
+  },
+  {
+    "name": "full",
+    "cpu_rank": 348,
+    "gpu": {
+      "rows": 348,
+      "columns": 578,
+      "prime": 257,
+      "rank": 348,
+      "iteration": 0,
+      "load_seconds": 0.000424,
+      "setup_seconds": 0.148726,
+      "upload_seconds": 3e-05,
+      "solve_event_seconds": 0.064968,
+      "upload_and_solve_wall_seconds": 0.065031
+    }
+  }
+]

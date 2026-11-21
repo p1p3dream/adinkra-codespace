@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "prototype_only": true,
+  "new_suite_sealed": false,
+  "source_and_binary_hashes": {
+    "results/fourd_adynkrafield_polynomial_join_v1/blocks.bin": "e2495091a15c57aeb633091a6fca207d0bb486f4ef27f83fd74d4ce2e192ea23",
+    "results/fourd_chiral_polynomial_coordinates_v1/device.json.bin": "bc18ef00bd41f444d8ecfd3d3a894e488489064a9cf136a689002f7ba8aff1c1",
+    "results/fourd_adynkrafield_polynomial_join_v1/input_manifest.json": "f3b0e0a44662900c8e755f88d9ef633d92f829416c1c671bf2d103d335a5987c",
+    "results/fourd_chiral_polynomial_coordinates_v1/validation_report.json": "473ddde6d75aeaf9fa275b2c37ed07749c75c5e5f5178a2c97e97c584397c683",
+    "results/fourd_old_minimal_polynomial_probe_v1/validation_report.json": "6d1a7eacd86bf5af10c571b0dfcbbd33b30505963c566c63cfb18c48e63b9aa3",
+    "cuda/fourd_adynkrafield_polynomial_join.cu": "cf374cbab42e07eafa52a76fa8678222d10a6cc03bbd79b903c10c76fffdb8f6",
+    "results/fourd_adynkrafield_polynomial_join_v1/probe": "d5c5b13a59177fbcc0f667372f2da8876e34ec025a8ba896e1ee9c0a834a7b6b",
+    "scripts/run_fourd_adynkrafield_polynomial_join.py": "fd0b6fa1b3011bcd4429db251decc84b86ddd82f88181d671f4e245abe63e7f6",
+    "cuda/fourd_old_minimal_polynomial_probe.cu": "28ec5f45812212ae35a0cc0f8ffc8e527f7fe1c3509d617d23b1738d1dec871e",
+    "results/fourd_old_minimal_polynomial_probe_v1/device.json.bin": "0766bc4490a4b3cca32110407a3d6cf884942a45444fc099bf889c156e7f6a0a"
+  },
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.6771572420257144,
+      "report_sha256": "5d737d52d4b9828d32d1616fcc6cd564376b22feda72da5990bb6c5c75260a02",
+      "log_sha256": "6c6961747fe77be9c76c63306d1978cca3a629e90d966af62d97348a6f6cbe49",
+      "payload_sha256": "10d8bc3346763ac0b9d6eecf69b71c3d30f4f9a88dd44bb4b8f60d160172deb0"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.4628287859959528,
+      "report_sha256": "5d737d52d4b9828d32d1616fcc6cd564376b22feda72da5990bb6c5c75260a02",
+      "log_sha256": "6c6961747fe77be9c76c63306d1978cca3a629e90d966af62d97348a6f6cbe49",
+      "payload_sha256": "10d8bc3346763ac0b9d6eecf69b71c3d30f4f9a88dd44bb4b8f60d160172deb0"
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.35332501301309094,
+      "report_sha256": "5d737d52d4b9828d32d1616fcc6cd564376b22feda72da5990bb6c5c75260a02",
+      "log_sha256": "be08b6f8ccd83ad1f007418c46e8b1c730c56955bc5de432cb052ccc1d296bc9",
+      "payload_sha256": "10d8bc3346763ac0b9d6eecf69b71c3d30f4f9a88dd44bb4b8f60d160172deb0"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.3430271520046517,
+      "report_sha256": "5d737d52d4b9828d32d1616fcc6cd564376b22feda72da5990bb6c5c75260a02",
+      "log_sha256": "be08b6f8ccd83ad1f007418c46e8b1c730c56955bc5de432cb052ccc1d296bc9",
+      "payload_sha256": "10d8bc3346763ac0b9d6eecf69b71c3d30f4f9a88dd44bb4b8f60d160172deb0"
+    }
+  ],
+  "boundary": "Global polynomial coordinate transport of the translated 4D Euler and gauge operators only. Action variation, independent historical operator replay and 11D equation remain unverified."
+}

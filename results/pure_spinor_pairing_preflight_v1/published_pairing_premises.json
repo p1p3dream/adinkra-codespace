@@ -1,0 +1,25 @@
+{
+  "schema": "minimal-source-pairing-premises-v1",
+  "references": [
+    {
+      "path": "results/pure_spinor_pairing_preflight_v1/avramov_golod_publisher.html",
+      "url": "https://www.mathnet.ru/eng/mzm9641",
+      "sha256": "c4e5b6b7e388e4c88e81a0b988d16fd34824f00bececd226b08e6a8c34c665cd"
+    },
+    {
+      "path": "results/pure_spinor_pairing_preflight_v1/cederwall_1001.0112v1.pdf",
+      "url": "https://arxiv.org/pdf/1001.0112v1",
+      "sha256": "da008f693dea7ef80c1e75e0f6c3ff9ce29e87efab7f09fb35e03934f0f05826"
+    }
+  ],
+  "duality_theorem": "Avramov and Golod: Koszul homology of a local Gorenstein ring is a Poincare duality algebra",
+  "duality_primary_location": "Publisher abstract and cited original theorem, Mathematical Notes 9 (1971), 30-32, DOI 10.1007/BF01405047",
+  "original_full_text_replayed": false,
+  "source_trace_degree": {
+    "lambda": 7,
+    "theta": 9
+  },
+  "normalization": "tau(Phi of terminal scalar)= -1 in the stated right-parity-shift convention",
+  "nonminimal_measure_regulator_evaluated": false,
+  "gorenstein_justification": "Certified self-dual free resolution plus standard local Gorenstein criterion; not projective Gorensteinness alone"
+}

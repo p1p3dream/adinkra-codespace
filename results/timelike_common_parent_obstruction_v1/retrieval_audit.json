@@ -1,0 +1,83 @@
+{
+  "schema": "supersymmetry-certificate-retrieval-audit-v1",
+  "passed": true,
+  "report_sha256": "d83950b4b663d1eebddf9fe1622e5599a3e4de106da27a242eda64a5d2f2703a",
+  "binary_sha256": "a5c2992add68cf8b08fce861be42cc877588c80ea6f19b501d72d717dca041a0",
+  "verified_artifacts": [
+    {
+      "path": "cuda/timelike_common_parent_obstruction.cu",
+      "sha256": "b5c453976357de3ecd0155227987551c39936dd562fde1bf2a57cc048104acb8"
+    },
+    {
+      "path": "cuda/euler_factor_26.cu",
+      "sha256": "5723bafdc904863dc155158d0ee7a4ba8fa0ff7f574fbe303374c334ff9d431d"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/device_report.json",
+      "sha256": "b3fe3be5542c3fc053f58fb826ae84f9e9253f3f52790b686ca1a61360256145"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/device_report.json.bin",
+      "sha256": "59302cce8b853bc9201e601c06867fa11c070e6973898bede2bd923097df05e9"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/replay_report.json",
+      "sha256": "b3fe3be5542c3fc053f58fb826ae84f9e9253f3f52790b686ca1a61360256145"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/replay_report.json.bin",
+      "sha256": "59302cce8b853bc9201e601c06867fa11c070e6973898bede2bd923097df05e9"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/memcheck_report.json",
+      "sha256": "b3fe3be5542c3fc053f58fb826ae84f9e9253f3f52790b686ca1a61360256145"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/memcheck.log",
+      "sha256": "ec94d5de0cac14ddb4daa056214d8c4d98ce758a53486e8236a65dc8d166e557"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/solver_racecheck_report.json",
+      "sha256": "b3fe3be5542c3fc053f58fb826ae84f9e9253f3f52790b686ca1a61360256145"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/solver_racecheck.log",
+      "sha256": "2ab352a05f2dad68b0ea1b0102eb8f354a41e70912dfd1f7210cc783f6ca0cb8"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    }
+  ],
+  "sanitizer": [
+    {
+      "tool": "memcheck",
+      "log_sha256": "ec94d5de0cac14ddb4daa056214d8c4d98ce758a53486e8236a65dc8d166e557",
+      "report_sha256": "b3fe3be5542c3fc053f58fb826ae84f9e9253f3f52790b686ca1a61360256145",
+      "scope": "full replay"
+    },
+    {
+      "tool": "solver_racecheck",
+      "log_sha256": "2ab352a05f2dad68b0ea1b0102eb8f354a41e70912dfd1f7210cc783f6ca0cb8",
+      "report_sha256": "b3fe3be5542c3fc053f58fb826ae84f9e9253f3f52790b686ca1a61360256145",
+      "scope": "Only defect::rank, all rank calls. Not all kernels."
+    }
+  ],
+  "boundary": "Integrity and exact-replay audit. Mathematical scope remains the scope of each receipt and its accompanying proof."
+}

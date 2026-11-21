@@ -1,0 +1,37 @@
+{
+  "boundary": "Necessary unit-momentum support of the Fhat L330 readout only. Omitted source charges can still cancel coupled-equation rows. This is not a closed source-kernel truncation, augmented-rank result, near-null lattice, or off-shell theorem.",
+  "coupled_source_coordinates_at_readout_relevant_charges": 1323762,
+  "fourform_direct_readout_coordinates": 1281060,
+  "fourform_plus_vector_external_dimension": 341,
+  "full_Fhat_output_charges": [
+    -6,
+    6
+  ],
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fhat_unit_filter_audit_v1.json": "aace1f4df210680fbf841a19d44e4e8ca17f926acbd9cf9c8b9ea08de5210758",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_unit_charge_preflight_v1.py": "96e3530e1acb1a8c0bc6876eb2d1dffc8fbf3e013f7a3d342965b05f55cc55be",
+    "scripts/offshell11/p06_grade24_h3_f1_probe.py": "a16b2f44dbef2ea3209f4edd26093aff427c806a3606f3ae65841d6d674c524f"
+  },
+  "necessary_source_charges_for_nonzero_Fhat_L330": [
+    -8,
+    -6,
+    -4,
+    4,
+    6,
+    8
+  ],
+  "one_generator_charge_shift_counts": {
+    "-1": 524288,
+    "1": 524288
+  },
+  "passed": true,
+  "relevant_fock_states": 3882,
+  "schema": "coupled-vector-320-unit-charge-preflight-v1",
+  "two_D_L330_possible_charge_shifts": [
+    -2,
+    0,
+    2
+  ],
+  "unit_fock_generator_actions_checked": 1048576,
+  "wrong_one_D_shift_mutation_detected": true
+}

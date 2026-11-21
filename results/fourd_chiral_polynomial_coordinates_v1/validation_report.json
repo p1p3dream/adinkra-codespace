@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "prototype_only": true,
+  "new_suite_sealed": false,
+  "source_and_binary_hashes": {
+    "cuda/fourd_chiral_polynomial_coordinates.cu": "92d331b4c80cf9c5ff65cf2e2b3eff4c079625e82af59248b910fd27723e5b87",
+    "results/fourd_chiral_polynomial_coordinates_v1/probe": "897f4e10d4881a2b5bfcdf79d3cc4905a1705e458865e129fa284fb42516502f",
+    "scripts/run_fourd_chiral_polynomial_coordinates.py": "758861aa4510e7edb289ae423881a663d82e8de49623e88c9391754a24a81058"
+  },
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.387245500984136,
+      "report_sha256": "975c3eec3891cf45cf965c31dea992ac5dde9028748da7859bc4211da0ead03c",
+      "log_sha256": "e906e1df98c20cd706bfc601ecfb67d6b9ddc5b77822306ff29eb8e99c682e20",
+      "payload_sha256": "bc18ef00bd41f444d8ecfd3d3a894e488489064a9cf136a689002f7ba8aff1c1"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.37875723000615835,
+      "report_sha256": "975c3eec3891cf45cf965c31dea992ac5dde9028748da7859bc4211da0ead03c",
+      "log_sha256": "e906e1df98c20cd706bfc601ecfb67d6b9ddc5b77822306ff29eb8e99c682e20",
+      "payload_sha256": "bc18ef00bd41f444d8ecfd3d3a894e488489064a9cf136a689002f7ba8aff1c1"
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.18959664495196193,
+      "report_sha256": "975c3eec3891cf45cf965c31dea992ac5dde9028748da7859bc4211da0ead03c",
+      "log_sha256": "a0a92defa84db8923f96fe7b1dc37694470cafa855ac3316f274dcbe0323fab6",
+      "payload_sha256": "bc18ef00bd41f444d8ecfd3d3a894e488489064a9cf136a689002f7ba8aff1c1"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.19049938197713345,
+      "report_sha256": "975c3eec3891cf45cf965c31dea992ac5dde9028748da7859bc4211da0ead03c",
+      "log_sha256": "a0a92defa84db8923f96fe7b1dc37694470cafa855ac3316f274dcbe0323fab6",
+      "payload_sha256": "bc18ef00bd41f444d8ecfd3d3a894e488489064a9cf136a689002f7ba8aff1c1"
+    }
+  ],
+  "boundary": "Global polynomial chiral-coordinate identities only. No full old-minimal equation join or 11D theorem."
+}

@@ -1,0 +1,199 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 11.655777550011408,
+      "report_sha256": "74677865ec65e3d4a5a508bf2f42fb47e9723f958f014e021f9921ee8ea0b5e6",
+      "log_sha256": "db62ec5c3f3b8e3ab22c524594aca3a12ca3a2b0d458bf4ea2cf3ade32263abf",
+      "payload_sha256": "9aabb639759081e592dcc789b362cb904aec38ed299d0a6daa4904a2d3a0ab84",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gauge_slice_rows": 63258624,
+        "independent_raw_dot_checks": 507510784,
+        "independent_raw_dot_mismatches": 0,
+        "exact_solution_kernel_row_checks": 63258624,
+        "exact_kernel_residuals": 0,
+        "exact_particular_residuals": 0,
+        "rational_reconstruction_failures": 0,
+        "candidate_column_rank": 3,
+        "candidate_space_consistent": true,
+        "affine_kernel_dimension": 0,
+        "nonzero_augmented_minor": 0,
+        "nonzero_rhs_rows": 805632,
+        "nonzero_contact_column_rows": [
+          1061120,
+          253440,
+          735808
+        ],
+        "max_column_rhs": [
+          864,
+          180
+        ],
+        "particular_and_kernel_vectors": [
+          {
+            "denominator": 2,
+            "numerators": [
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "unrestricted_offshell_three_fermion_Noether_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.9307548620272428,
+      "report_sha256": "74677865ec65e3d4a5a508bf2f42fb47e9723f958f014e021f9921ee8ea0b5e6",
+      "log_sha256": "db62ec5c3f3b8e3ab22c524594aca3a12ca3a2b0d458bf4ea2cf3ade32263abf",
+      "payload_sha256": "9aabb639759081e592dcc789b362cb904aec38ed299d0a6daa4904a2d3a0ab84",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gauge_slice_rows": 63258624,
+        "independent_raw_dot_checks": 507510784,
+        "independent_raw_dot_mismatches": 0,
+        "exact_solution_kernel_row_checks": 63258624,
+        "exact_kernel_residuals": 0,
+        "exact_particular_residuals": 0,
+        "rational_reconstruction_failures": 0,
+        "candidate_column_rank": 3,
+        "candidate_space_consistent": true,
+        "affine_kernel_dimension": 0,
+        "nonzero_augmented_minor": 0,
+        "nonzero_rhs_rows": 805632,
+        "nonzero_contact_column_rows": [
+          1061120,
+          253440,
+          735808
+        ],
+        "max_column_rhs": [
+          864,
+          180
+        ],
+        "particular_and_kernel_vectors": [
+          {
+            "denominator": 2,
+            "numerators": [
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "unrestricted_offshell_three_fermion_Noether_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.6531065789749846,
+      "report_sha256": "74677865ec65e3d4a5a508bf2f42fb47e9723f958f014e021f9921ee8ea0b5e6",
+      "log_sha256": "dac2966744f4a744409c76daf06ba6f9e93fd552d18b22ced42cee01c19f9087",
+      "payload_sha256": "9aabb639759081e592dcc789b362cb904aec38ed299d0a6daa4904a2d3a0ab84",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gauge_slice_rows": 63258624,
+        "independent_raw_dot_checks": 507510784,
+        "independent_raw_dot_mismatches": 0,
+        "exact_solution_kernel_row_checks": 63258624,
+        "exact_kernel_residuals": 0,
+        "exact_particular_residuals": 0,
+        "rational_reconstruction_failures": 0,
+        "candidate_column_rank": 3,
+        "candidate_space_consistent": true,
+        "affine_kernel_dimension": 0,
+        "nonzero_augmented_minor": 0,
+        "nonzero_rhs_rows": 805632,
+        "nonzero_contact_column_rows": [
+          1061120,
+          253440,
+          735808
+        ],
+        "max_column_rhs": [
+          864,
+          180
+        ],
+        "particular_and_kernel_vectors": [
+          {
+            "denominator": 2,
+            "numerators": [
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "unrestricted_offshell_three_fermion_Noether_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.6528785779955797,
+      "report_sha256": "74677865ec65e3d4a5a508bf2f42fb47e9723f958f014e021f9921ee8ea0b5e6",
+      "log_sha256": "dac2966744f4a744409c76daf06ba6f9e93fd552d18b22ced42cee01c19f9087",
+      "payload_sha256": "9aabb639759081e592dcc789b362cb904aec38ed299d0a6daa4904a2d3a0ab84",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gauge_slice_rows": 63258624,
+        "independent_raw_dot_checks": 507510784,
+        "independent_raw_dot_mismatches": 0,
+        "exact_solution_kernel_row_checks": 63258624,
+        "exact_kernel_residuals": 0,
+        "exact_particular_residuals": 0,
+        "rational_reconstruction_failures": 0,
+        "candidate_column_rank": 3,
+        "candidate_space_consistent": true,
+        "affine_kernel_dimension": 0,
+        "nonzero_augmented_minor": 0,
+        "nonzero_rhs_rows": 805632,
+        "nonzero_contact_column_rows": [
+          1061120,
+          253440,
+          735808
+        ],
+        "max_column_rhs": [
+          864,
+          180
+        ],
+        "particular_and_kernel_vectors": [
+          {
+            "denominator": 2,
+            "numerators": [
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "unrestricted_offshell_three_fermion_Noether_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/quartic_fermion_gauge_slice.cu": "24e52a7dca638f034b18a8bfc70e06aa6b13b0d6297d4a237db53c98d665d884",
+    "results/quartic_fermion_gauge_slice_v1/probe": "e4d99b52074b2fc8e28f478bb7b216c704d26f21e19e41d665b2222b3e4db842",
+    "scripts/run_quartic_fermion_gauge_slice.py": "3c25037b3727ae454fbe5576074364a06ca63b770ade2515061c6f4f72ca3fad",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/palatini_torsion_elimination_v1/device.json.bin": "24d598f34f982d08172ecf32df3fe1f2685ad8e126588739590e94bc58714f4a",
+    "results/supercovariant_bilinears_v1/device.json.bin": "a456c8ed72641f42d5abe0834c80b246df39cd6dd0ce37aaad9db75d0eb39075",
+    "results/offshell_f2_fermion_ward_v1/device.json.bin": "a04cabab5068628e9a46b0de36fd7968104da53e314dfdcf1efb4d344c6d8c77",
+    "results/supercovariant_bilinears_v1/sealed_report.json": "b3855d4a4389dd862705bf1d35c6bd515fe329d4aa4daabee71c1e5fa9ea7a49",
+    "cuda/supercovariant_bilinears_shared_v1.cuh": "84aed61ffce1fa8eb39d444b3e5302514ffa894390e55784ae04b4868fb89756",
+    "cuda/palatini_torsion_shared_v1.cuh": "6c995645fd56d073e1a95150b03756e998424bef689b4827a8f640ddb7e231c1",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1",
+    "cuda/offshell_f2_shared_v1.cuh": "901ab11a91f72bc888e295c904feb9d705fc30b0997ba8380bb3b4a4c1320ca6"
+  },
+  "quartic_contact_gauge_slice_diagnostic_completed": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

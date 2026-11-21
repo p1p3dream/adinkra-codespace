@@ -1,0 +1,36 @@
+{
+  "boundary": "Exact degree-two symbol and scalar normalization adapter only. These sources need higher theta corrections at nonzero momentum and are not full coupled-kernel or image-lattice witnesses.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_regular_dvr_derivatives_v1.json": "d7715361c5e5816368a8ad13558dab288febe32afa6b9967e4bdc5a577f74729",
+    "results/direct_splitting_fourform330_d1_20261031/null320_lowtype.json": "437e7c13e147434202c8daf325c0c80117017a2b35ce4672d0967ccb0c1193fd",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_regular_theta2_adapter_v1.py": "fab9fe1bacac1bf594dc2b4015056c1b7c1d22dbf2695c9c7371d32e4cb9d415",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_jet_witness.py": "29fa56131dfa08be6bab80c772ed9aca7e42190012b4e29a48c670cc16d6099d",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_null_lowtype.py": "fa2f353fe4dc1d222f6cb11cae6f001bc5061e62376b01a3fc7f4d894bb06664",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_p_lift_obstruction.py": "ab200a450ff7bcc6ecb56930306aed9ee401f242fe29ec38ad67c7e241dc7a90",
+    "scripts/offshell11/direct_splitting_fourform330_scalar_gate.py": "d4dca89b55b33abc0483a3c89fe4f7b3fa9448fd4b5fc9882b6a6c2e8ef5feea"
+  },
+  "passed": true,
+  "schema": "coupled-vector-320-regular-theta2-adapter-v1",
+  "second_jet_to_regular_coefficient": "f_ij=-J_ij for i<j",
+  "source_kernel_lines": [
+    {
+      "L330_constant": [
+        2112,
+        0
+      ],
+      "P320_partial_source_nonzero_cells": 0,
+      "regular_theta2_terms": 3264,
+      "source_form_axes": 204
+    },
+    {
+      "L330_constant": [
+        6336,
+        0
+      ],
+      "P320_partial_source_nonzero_cells": 0,
+      "regular_theta2_terms": 2592,
+      "source_form_axes": 162
+    }
+  ],
+  "wrong_jet_as_coefficient_sign_detected": true
+}

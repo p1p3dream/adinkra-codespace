@@ -1,0 +1,19 @@
+{
+  "schema": "11d-strict-typed-A3-formal-coefficient-plan-v1",
+  "source_sha256": {
+    "spec.json": "2ee4781d532842f7d00416563a1b8a529841368a2600c99a5f1a7c54d6a9f8e1",
+    "terms.bin": "dc119591b22cca07d21cc6fb2001f2c647a5455a64099dfe6b4a2644824e57be",
+    "strict-dual-gauge-receipt.json": "910273459c2527e414b1eb29432a7966e42e79ae332fdb5236f67e429e0a2b94",
+    "full-component-jet-reachability-receipt.json": "f69da995f3633c198605b2e04525a3ef370d9fe3d37d96329a44b9c7cf406819"
+  },
+  "plan_sha256": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+  "all_A3_rows": 165,
+  "records": 45705,
+  "record_layout": "seven signed little endian i32: output mask, kind, K mask, L mask, input-vector axis, p axis, coefficient",
+  "operator_words": [
+    "(Gamma_K C)_{d e} (Gamma_L C)_{f s} D_d D_e D_f H_dual[v,s]",
+    "(i/2) p_axis (Gamma_L C)_{f s} D_f H_dual[v,s]",
+    "(Gamma_K C)_{d s} D_d D_s Psi"
+  ],
+  "scope": "Certified strict potential on the typed auxiliary-extended source; not the uncorrected descendant."
+}

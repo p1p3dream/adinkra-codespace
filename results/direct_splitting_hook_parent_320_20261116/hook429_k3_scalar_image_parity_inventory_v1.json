@@ -1,0 +1,162 @@
+{
+  "boundary": "Necessary channel inventory only. It does not assert that any of the eight columns belongs to the coupled projected-constraint kernel, passes C_sigma, has nonzero Fhat overlap, or extends to an off-shell irreducible module. Companion hook degree-three scalar basis and full neighboring bands remain uncomputed.",
+  "channels": [
+    {
+      "abstract_external_null_legs": 0,
+      "kind": "form",
+      "old_column": 20,
+      "primitive_records": 65152,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": 1,
+      "kind": "form",
+      "old_column": 21,
+      "primitive_records": 44192,
+      "scalar_image_parity_allowed": true
+    },
+    {
+      "abstract_external_null_legs": 1,
+      "kind": "form",
+      "old_column": 22,
+      "primitive_records": 44192,
+      "scalar_image_parity_allowed": true
+    },
+    {
+      "abstract_external_null_legs": 2,
+      "kind": "form",
+      "old_column": 23,
+      "primitive_records": 23264,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": 0,
+      "kind": "form",
+      "old_column": 24,
+      "primitive_records": 69440,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": 1,
+      "kind": "form",
+      "old_column": 25,
+      "primitive_records": 49280,
+      "scalar_image_parity_allowed": true
+    },
+    {
+      "abstract_external_null_legs": 1,
+      "kind": "form",
+      "old_column": 26,
+      "primitive_records": 49280,
+      "scalar_image_parity_allowed": true
+    },
+    {
+      "abstract_external_null_legs": 2,
+      "kind": "form",
+      "old_column": 27,
+      "primitive_records": 24928,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": null,
+      "kind": "vector",
+      "old_column": 28,
+      "primitive_records": 8288,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": null,
+      "kind": "vector",
+      "old_column": 29,
+      "primitive_records": 1248,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": null,
+      "kind": "vector",
+      "old_column": 30,
+      "primitive_records": 1248,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": 0,
+      "kind": "form",
+      "old_column": 31,
+      "primitive_records": 69472,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": 1,
+      "kind": "form",
+      "old_column": 32,
+      "primitive_records": 47360,
+      "scalar_image_parity_allowed": true
+    },
+    {
+      "abstract_external_null_legs": 1,
+      "kind": "form",
+      "old_column": 33,
+      "primitive_records": 47360,
+      "scalar_image_parity_allowed": true
+    },
+    {
+      "abstract_external_null_legs": 0,
+      "kind": "form",
+      "old_column": 34,
+      "primitive_records": 70592,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": 1,
+      "kind": "form",
+      "old_column": 35,
+      "primitive_records": 52352,
+      "scalar_image_parity_allowed": true
+    },
+    {
+      "abstract_external_null_legs": 1,
+      "kind": "form",
+      "old_column": 36,
+      "primitive_records": 52352,
+      "scalar_image_parity_allowed": true
+    },
+    {
+      "abstract_external_null_legs": 2,
+      "kind": "form",
+      "old_column": 37,
+      "primitive_records": 26368,
+      "scalar_image_parity_allowed": false
+    },
+    {
+      "abstract_external_null_legs": null,
+      "kind": "vector",
+      "old_column": 38,
+      "primitive_records": 7680,
+      "scalar_image_parity_allowed": false
+    }
+  ],
+  "fourform_parity_allowed_channels": [
+    21,
+    22,
+    25,
+    26,
+    32,
+    33,
+    35,
+    36
+  ],
+  "fourform_parity_allowed_count": 8,
+  "fourform_source_channels": 15,
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k3_v1.json": "4871445da38286577ad223e7fa83e110b59cd12a7870b76a46468256ef6274b4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k3_v1.json.gz": "64c6c03ec6ad7f63cb10dd8c3aa6f6f1ac74097f134b90abc5324a9333746328",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_degree02_kernel_scalar_image_zero_v1.json": "3758c30664a68a4e292c20fe33382a3c368717becd60eb787fc143074b6d63d6",
+    "scripts/offshell11/certify_hook429_k3_scalar_image_parity_inventory_v1.py": "be8f419d29a6b2ed92896addde07c04d9e53863f7e74c638ef1fe723b5c0c2f6"
+  },
+  "passed": true,
+  "proof": "Every archived degree-three invariant old source is read from the hash-bound compressed payload. One-null external four-form C Gamma4 blocks are diagonal and retain odd radical parity; zero/two-null blocks are mixed and flip odd source parity to even. The sealed scalar Fhat image is odd and preserves parity. Vector columns have no L330 readout. Exactly eight of the nineteen old degree-three source columns are not eliminated by this necessary parity test.",
+  "radical_degree": 3,
+  "schema": "hook429_k3_scalar_image_parity_inventory_v1",
+  "total_old_scalar_source_channels": 19,
+  "vector_source_channels": 4
+}

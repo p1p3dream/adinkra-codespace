@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.9396024330053478,
+      "report_sha256": "40e0f3661104d329b026c43ace06d6ca14d543f6bf7e68d192a63391c8f0c909",
+      "log_sha256": "8beccc449bd63821d3c3958a6deef046deccdd247dbf2c8cd4b9f84d03c0b17a",
+      "payload_sha256": "84bb712bee6cfb1694a326d75f0df0ca1df362755f5ec9955c2f7cd1da276461",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "tuple_checks": 1023,
+        "tuple_controls": 2024,
+        "source_gamma_word_checks": 709632,
+        "source_gamma_word_mismatches": 0,
+        "bosonic_transformation_checks": 2601984,
+        "bosonic_transformation_mismatches": 0,
+        "fermionic_first_jet_checks": 28621824,
+        "fermionic_first_jet_mismatches": 0,
+        "nonzero_bf_fb_controls": [
+          19712,
+          503360
+        ],
+        "full_superfield_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.4504266790463589,
+      "report_sha256": "40e0f3661104d329b026c43ace06d6ca14d543f6bf7e68d192a63391c8f0c909",
+      "log_sha256": "8beccc449bd63821d3c3958a6deef046deccdd247dbf2c8cd4b9f84d03c0b17a",
+      "payload_sha256": "84bb712bee6cfb1694a326d75f0df0ca1df362755f5ec9955c2f7cd1da276461",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "tuple_checks": 1023,
+        "tuple_controls": 2024,
+        "source_gamma_word_checks": 709632,
+        "source_gamma_word_mismatches": 0,
+        "bosonic_transformation_checks": 2601984,
+        "bosonic_transformation_mismatches": 0,
+        "fermionic_first_jet_checks": 28621824,
+        "fermionic_first_jet_mismatches": 0,
+        "nonzero_bf_fb_controls": [
+          19712,
+          503360
+        ],
+        "full_superfield_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.29561867302982137,
+      "report_sha256": "40e0f3661104d329b026c43ace06d6ca14d543f6bf7e68d192a63391c8f0c909",
+      "log_sha256": "c41e2a80271a3561372d3c51e3cb0ac53cc2e6abfcf8ad399f67ad2a3ed089c5",
+      "payload_sha256": "84bb712bee6cfb1694a326d75f0df0ca1df362755f5ec9955c2f7cd1da276461",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "tuple_checks": 1023,
+        "tuple_controls": 2024,
+        "source_gamma_word_checks": 709632,
+        "source_gamma_word_mismatches": 0,
+        "bosonic_transformation_checks": 2601984,
+        "bosonic_transformation_mismatches": 0,
+        "fermionic_first_jet_checks": 28621824,
+        "fermionic_first_jet_mismatches": 0,
+        "nonzero_bf_fb_controls": [
+          19712,
+          503360
+        ],
+        "full_superfield_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.27028976305155084,
+      "report_sha256": "40e0f3661104d329b026c43ace06d6ca14d543f6bf7e68d192a63391c8f0c909",
+      "log_sha256": "c41e2a80271a3561372d3c51e3cb0ac53cc2e6abfcf8ad399f67ad2a3ed089c5",
+      "payload_sha256": "84bb712bee6cfb1694a326d75f0df0ca1df362755f5ec9955c2f7cd1da276461",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "tuple_checks": 1023,
+        "tuple_controls": 2024,
+        "source_gamma_word_checks": 709632,
+        "source_gamma_word_mismatches": 0,
+        "bosonic_transformation_checks": 2601984,
+        "bosonic_transformation_mismatches": 0,
+        "fermionic_first_jet_checks": 28621824,
+        "fermionic_first_jet_mismatches": 0,
+        "nonzero_bf_fb_controls": [
+          19712,
+          503360
+        ],
+        "full_superfield_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/published_source_first_jet_join_v2.cu": "66863c6f5d9b41bd0b4e8b46a197faf8591cf6187536de27985cfed6aac0e931",
+    "results/published_source_first_jet_join_v2/probe": "9c24d00b269f41377eeb6ddff331c1bc617ae03d5f4bdc095ad9fa81ad4ac256",
+    "scripts/run_published_source_first_jet_join_v2.py": "c8407bfb9b46029b9f25c9e68b31ee01b3b392e9685aced4a0dd6b0038c3b12f",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/published_source_clifford_join_v2/device.json.bin": "601fa0a4d2eb44778e211d8485b48654f18f5ce748e2f6e9984fe992ac76b01f",
+    "results/published_source_clifford_join_v2/sealed_report.json": "4d6d1739104f8e1bda566dbe8351aca7d9318b77c5dceba5cda3efc66957de32",
+    "cuda/published_source_clifford_join_shared_v2.cuh": "dbf8bb4a8bb3afa78154b6804dd3f462076b56f57826261d26388697fcf58f71",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1"
+  },
+  "published_source_first_jet_join_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

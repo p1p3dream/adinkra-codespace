@@ -1,0 +1,25 @@
+{
+  "candidate": "A_hook429 -> W1408 via P1408(p^i A_{i,ab}epsilon) -> A_hook429 via C Gamma_i and integral Young projector",
+  "deduction": "This single source/return channel does not descend to A/K_A: one true joint-gauge generator maps to a class with nonzero lambda. Other A-to-W1408 channels or compensators could cancel this residual.",
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_hook429_probe.json": "712682d0978456f22167aafb6ebd21eb895632a4d81b30eb01c6004e993c62eb",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_hook429_quotient_probe.json": "21e4c7685acff02b9497161352cf07be4286191d3b7765b5c4c32ce53e51e6ba",
+    "scripts/offshell11/p04_aux429_projector.py": "bd58fd365f3b8cf56c49bcd92d8d468c8a93f5c4a504e93a127e08c59ac45a06"
+  },
+  "joint_KA_generator": {
+    "X_charge": 14,
+    "hook429_i0_component": {
+      "(0, 2)": -27,
+      "(1, 2)": -20
+    },
+    "old_gauge_spinor": 0
+  },
+  "momentum": "e0 nonnull",
+  "new_charge": 0,
+  "passed": true,
+  "projected_W1408_nonzero_terms": 55,
+  "return_charge": 0,
+  "scope": "Candidate-specific gauge obstruction, not a no-go for the full 20-dimensional A-to-W1408 degree-one Hom family or for 1408 as an auxiliary fermion.",
+  "target_lambda_value": "-3856/9",
+  "target_separator": "lambda=H_429(0;12)-20 form165_X0(0,1,2), exactly zero on joint K_A"
+}

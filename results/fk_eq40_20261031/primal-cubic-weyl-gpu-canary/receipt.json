@@ -1,0 +1,32 @@
+{
+  "claim": "CUDA reproduces complete one-contraction cubic hook sketch for four selected keys, three coefficient columns, three pinned primes.",
+  "cuda_parity": {
+    "columns": 3,
+    "compared_gaussians": 988416,
+    "entries": 7981056,
+    "kernel_ms": 3.32902,
+    "nonzero": 49785,
+    "rows_per_column": 109824,
+    "source_keys": 4,
+    "status": "matched"
+  },
+  "device": "Stonkbot RTX 4090 sm_89",
+  "not_claimed": [
+    "production source replay",
+    "full 77-column matrix",
+    "physical gauge quotient",
+    "kernel"
+  ],
+  "schema": "primal-bounded-cubic-weyl-cuda-canary-v1",
+  "sha256": {
+    "cuda/fk_cubic_hook_canary.cu": "3e7b9c584edf20af799da9542e376332dfa2c7f54dcc190ef7f8d5405b8f12f2",
+    "cuda/fk_cubic_hook_kernel.cuh": "d938acdd2cb8aa4591e1dcac4b29b1db08bbfa0cd34154300d33fc3c82626f1c",
+    "results/fk_eq40_20261031/primal-cubic-weyl-gpu-canary/cubic-memcheck.log": "a4720318a2d9d478b935260fffe0a5155cdb57bb0addad6acc37c60036377e7d",
+    "results/fk_eq40_20261031/primal-cubic-weyl-gpu-canary/cubic-racecheck.log": "a62b3342bce66216144910990322ac21285553e09ded110e56a8d541c15863ea",
+    "results/fk_eq40_20261031/primal-cubic-weyl-gpu-canary/cubic-synccheck.log": "988df58eb33c12b70265c6541b087714d5f7143c84b3a85ae1468629019f63cc",
+    "results/fk_eq40_20261031/primal-cubic-weyl-gpu-canary/cuda-parity.json": "2d1a6246a21b1071e7f9522836c27bc3808ec7eea8da41a24cf997075f6636cc",
+    "results/fk_eq40_20261031/primal-cubic-weyl-gpu-canary/remote-fixture.txt": "607aefa346ba95d186d31fbc9f9c21c744698fd7f0a5e878da358803f0607892",
+    "src/p3_weyl_hook_response.rs": "f769b1e56117e12c2f1f2f854e3eeacd932e5fb879daafada2cee79252629a90"
+  },
+  "source_is_real_corrected_tables_with_synthetic_packed_keys": true
+}

@@ -1,0 +1,88 @@
+{
+  "bilinear": "B(t_a,t_b)=-c_a delta_(a+b,15); B(r_a,r_b)=s c_a delta_(a+b,15); B(r_a,t_b)=0",
+  "bilinear_gamma_entry_checks": 2048,
+  "bound_reason": "Exterior coefficient order k<=3 plus at most floor(r/2)<=4 radical pair contractions; each radical contraction contributes one s and reduces radical PBW degree by two.",
+  "boundary": "Exact gamma and W2/W3 controls only; no full W8 reduction, source constraints, Fhat or intrinsic low-type result.",
+  "canaries": {
+    "active_W2": [
+      {
+        "denominator": 1,
+        "numerator": 1,
+        "ordered_D": [],
+        "s_power": 0
+      },
+      {
+        "denominator": 1,
+        "numerator": 1,
+        "ordered_D": [
+          16,
+          31
+        ],
+        "s_power": 0
+      }
+    ],
+    "active_radical_W3": [
+      {
+        "denominator": 1,
+        "numerator": 1,
+        "ordered_D": [
+          0
+        ],
+        "s_power": 0
+      },
+      {
+        "denominator": 1,
+        "numerator": 1,
+        "ordered_D": [
+          0,
+          16,
+          31
+        ],
+        "s_power": 0
+      }
+    ],
+    "radical_W2": [
+      {
+        "denominator": 1,
+        "numerator": -1,
+        "ordered_D": [],
+        "s_power": 1
+      },
+      {
+        "denominator": 1,
+        "numerator": 1,
+        "ordered_D": [
+          0,
+          15
+        ],
+        "s_power": 0
+      }
+    ],
+    "radical_active_W3": [
+      {
+        "denominator": 1,
+        "numerator": 1,
+        "ordered_D": [
+          0,
+          15,
+          16
+        ],
+        "s_power": 0
+      },
+      {
+        "denominator": 1,
+        "numerator": -1,
+        "ordered_D": [
+          16
+        ],
+        "s_power": 1
+      }
+    ]
+  },
+  "frame_receipt_sha256": "c7ed51f46e0abed88ce536a21259881e36e5bd31fa2a9b8526e85c351ea62d26",
+  "gamma_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+  "passed": true,
+  "radical_pair_sign_mutation_detected": true,
+  "s_degree_upper_bound": 7,
+  "schema": "direct-splitting-grade14-weyl-controls-v1"
+}

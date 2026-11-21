@@ -1,0 +1,106 @@
+{
+  "deduction": "If the unique constant W320-to-this-form11-copy coefficient is zero, no new path reaches the frozen -1 cross cell. If it is nonzero, gauge descent requires all three metric B-to-W Clebsch coefficients to lie in the kernel of this invertible 3x3 minor, hence all vanish and again cannot cancel the -1 cell. W1408 has no constant form11 return channel.",
+  "exact_determinant": 11,
+  "exact_gauge_minor": [
+    [
+      -1,
+      -1,
+      -1
+    ],
+    [
+      10,
+      0,
+      11
+    ],
+    [
+      -1,
+      0,
+      0
+    ]
+  ],
+  "frozen_nongauge_cross_witness": {
+    "auxiliary_copy": "form11-X0 transverse e1",
+    "charge_pair": [
+      0,
+      0
+    ],
+    "old_boson": "h_(1,10)",
+    "old_cross_coefficient": "-1"
+  },
+  "gauge_probes": [
+    {
+      "Q_charge": 0,
+      "X_charge": 17,
+      "auxiliary_vector": 1,
+      "metric_axes": [
+        0,
+        0
+      ],
+      "row": [
+        -1,
+        -1,
+        -1
+      ],
+      "spinor_coordinate": 0
+    },
+    {
+      "Q_charge": 0,
+      "X_charge": 17,
+      "auxiliary_vector": 1,
+      "metric_axes": [
+        0,
+        1
+      ],
+      "row": [
+        10,
+        0,
+        11
+      ],
+      "spinor_coordinate": 0
+    },
+    {
+      "Q_charge": 0,
+      "X_charge": 14,
+      "auxiliary_vector": 2,
+      "metric_axes": [
+        0,
+        1
+      ],
+      "row": [
+        -1,
+        0,
+        0
+      ],
+      "spinor_coordinate": 31
+    }
+  ],
+  "gauge_row_convention": "Rows act on the three metric Clebsch coefficients. P320 is multiplied by 11 to clear its denominator. X0 charge/vector signs are included.",
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_six_clebsch.json": "381d1c7f64e6b52a989b8da109145dfb6ff5b286ee7ed42be5109092f2fcf061",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/old_boson_cross_gate.json": "79ab76fbd84c0b340d8787be7528c81490eeb65abda8185313fa9fda6c52ba84"
+  },
+  "metric_Clebsch_basis": [
+    "P320((h dot p)^u epsilon)",
+    "P320((tr h) p^u epsilon)",
+    "P320(h^{ua} Gamma_a Gamma(p) epsilon)"
+  ],
+  "momentum": "p=e0 nonnull",
+  "passed": true,
+  "rank_at_two_primes": {
+    "65519": 3,
+    "65521": 3
+  },
+  "scope": "No solution using W=320 plus any number of 1408 copies, one-p degree-one old-metric-to-W maps, degree-zero W-to-form11 maps, fixed ten-copy auxiliary gauge, frozen old laws, and no compensator/other cross path. Other W representations, changed gauge/equation complexes, higher degrees, and changed old laws remain open.",
+  "source_gauge_seeds": [
+    "h00",
+    "h01"
+  ],
+  "source_metric_Hom_dimension": 3,
+  "source_mutation_detected": "Setting the h01 second-probe third-Clebsch entry 11 to zero makes determinant zero.",
+  "target_Hom_dimension": {
+    "W1408_to_form11_constant": 0,
+    "W320_to_form11_constant": 1
+  },
+  "target_auxiliary_coordinate": "transverse form11-X0; identically zero on joint K_A=span_{beta,epsilon} X_beta Kpsi(e0)epsilon"
+}

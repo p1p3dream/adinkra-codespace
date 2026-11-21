@@ -1,0 +1,21 @@
+{
+  "charge_momentum_vector_spinor_samples_per_generator": 12,
+  "checks": {
+    "contraction": 660,
+    "interior": 660
+  },
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_a3_return_degree1_explicit_basis_v1.json": "16d57ef10be5907e5857480dc41edb02b3a9aa50705e3dbf81061bee396ee66e",
+    "scripts/offshell11/direct_p04_w320_a3_derivative_return_covariance_v1.py": "3e4ec39ae8ac10c2c65848b474477119740830245a9d61e4816d89e8d2d69fb3",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "lorentz_generators": 55,
+  "passed": true,
+  "relation_to_explicit_basis_at_e0": "The interior map matches the explicit-basis response; the covariant contraction map is its negative, an immaterial basis rescaling.",
+  "return_conventions": {
+    "contraction": "eta[momentum] Kronecker(vector,momentum) times C Gamma_threeform",
+    "interior": "eta[vector] exterior-interior sign times C Gamma_remainder Gamma_momentum"
+  },
+  "schema": "direct-p04-w320-a3-return-degree1-covariance-v1",
+  "scope": "Deterministic exact Lorentz-generator canary for both explicit degree-one return tensors, not a proof of off-shell closure or gauge descent."
+}

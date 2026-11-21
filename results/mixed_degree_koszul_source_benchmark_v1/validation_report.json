@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.44844152801670134,
+      "report_sha256": "c69382dc36bd44e1352368372de830f067a9f0910be370ce87e5b63a5b5a0bd3",
+      "log_sha256": "3396b82f32fc8aa3d69268d7d9838fd9a40560d6fa212ffe0b08e4c6e7f548bf",
+      "payload_sha256": "83b4a5dff1fa08557736bee0454d8d904a9073d59e338e1741cf15171941788d",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "checks": 65536,
+        "path_factor_checks": 2,
+        "wrong_denominator_controls": 671,
+        "wrong_super_sign_controls": 512,
+        "full_11d_coefficient_expansion_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3066590889939107,
+      "report_sha256": "c69382dc36bd44e1352368372de830f067a9f0910be370ce87e5b63a5b5a0bd3",
+      "log_sha256": "3396b82f32fc8aa3d69268d7d9838fd9a40560d6fa212ffe0b08e4c6e7f548bf",
+      "payload_sha256": "83b4a5dff1fa08557736bee0454d8d904a9073d59e338e1741cf15171941788d",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "checks": 65536,
+        "path_factor_checks": 2,
+        "wrong_denominator_controls": 671,
+        "wrong_super_sign_controls": 512,
+        "full_11d_coefficient_expansion_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.18205946701345965,
+      "report_sha256": "c69382dc36bd44e1352368372de830f067a9f0910be370ce87e5b63a5b5a0bd3",
+      "log_sha256": "6ea4bfd1c667721e5b8994cc1aff115072ec99257295f7efea3b96c648354da3",
+      "payload_sha256": "83b4a5dff1fa08557736bee0454d8d904a9073d59e338e1741cf15171941788d",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "checks": 65536,
+        "path_factor_checks": 2,
+        "wrong_denominator_controls": 671,
+        "wrong_super_sign_controls": 512,
+        "full_11d_coefficient_expansion_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.18799100298201665,
+      "report_sha256": "c69382dc36bd44e1352368372de830f067a9f0910be370ce87e5b63a5b5a0bd3",
+      "log_sha256": "6ea4bfd1c667721e5b8994cc1aff115072ec99257295f7efea3b96c648354da3",
+      "payload_sha256": "83b4a5dff1fa08557736bee0454d8d904a9073d59e338e1741cf15171941788d",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "checks": 65536,
+        "path_factor_checks": 2,
+        "wrong_denominator_controls": 671,
+        "wrong_super_sign_controls": 512,
+        "full_11d_coefficient_expansion_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/mixed_degree_koszul_source_benchmark.cu": "bc5267ed6449ea7e6d1e9b0f6aaa954e3627399390dec36ee0c50b422769e166",
+    "results/mixed_degree_koszul_source_benchmark_v1/probe": "2bdec01212a146ece34ab9784123b3e4b1ede93e4f7f36d82b3ea21ac8cb9211",
+    "scripts/run_mixed_degree_koszul_source_benchmark.py": "8db7963d20d739b7779db1a766f463b346c6c151d44321ad63cbfe33f32e81ec",
+    "results/component_gravitino_source_descent_v1/sealed_report.json": "e617be5aff8c204989f9d32857c891388f6378b5c7a7da2d00306063fbec9d01"
+  },
+  "mixed_degree_koszul_benchmark_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

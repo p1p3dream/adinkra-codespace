@@ -1,0 +1,125 @@
+{
+  "all_exact_diagonal_equivalences": true,
+  "bands_checked": 9,
+  "boundary": "Independent Hodge-basis cross-check of nine upper scalar offdiagonal bands. Diagonal equivalence accounts for primitive versus unit-highest source and target normalizations. This does not independently reconstruct the entire 496x393 operator or prove irreducibility.",
+  "checks": [
+    {
+      "diagonal_equivalence_components": 2,
+      "kind": "contraction",
+      "matched_nonzero_entries": 3,
+      "modular_rank": 2,
+      "shape": [
+        8,
+        2
+      ],
+      "source_degree": 16,
+      "target_degree": 15
+    },
+    {
+      "diagonal_equivalence_components": 3,
+      "kind": "contraction",
+      "matched_nonzero_entries": 26,
+      "modular_rank": 5,
+      "shape": [
+        16,
+        5
+      ],
+      "source_degree": 15,
+      "target_degree": 14
+    },
+    {
+      "diagonal_equivalence_components": 6,
+      "kind": "contraction",
+      "matched_nonzero_entries": 54,
+      "modular_rank": 12,
+      "shape": [
+        24,
+        13
+      ],
+      "source_degree": 14,
+      "target_degree": 13
+    },
+    {
+      "diagonal_equivalence_components": 3,
+      "kind": "contraction",
+      "matched_nonzero_entries": 165,
+      "modular_rank": 18,
+      "shape": [
+        32,
+        19
+      ],
+      "source_degree": 13,
+      "target_degree": 12
+    },
+    {
+      "diagonal_equivalence_components": 6,
+      "kind": "contraction",
+      "matched_nonzero_entries": 126,
+      "modular_rank": 22,
+      "shape": [
+        38,
+        25
+      ],
+      "source_degree": 12,
+      "target_degree": 11
+    },
+    {
+      "diagonal_equivalence_components": 2,
+      "kind": "wedge",
+      "matched_nonzero_entries": 4,
+      "modular_rank": 2,
+      "shape": [
+        2,
+        5
+      ],
+      "source_degree": 15,
+      "target_degree": 16
+    },
+    {
+      "diagonal_equivalence_components": 5,
+      "kind": "wedge",
+      "matched_nonzero_entries": 19,
+      "modular_rank": 7,
+      "shape": [
+        8,
+        13
+      ],
+      "source_degree": 14,
+      "target_degree": 15
+    },
+    {
+      "diagonal_equivalence_components": 3,
+      "kind": "wedge",
+      "matched_nonzero_entries": 91,
+      "modular_rank": 13,
+      "shape": [
+        16,
+        19
+      ],
+      "source_degree": 13,
+      "target_degree": 14
+    },
+    {
+      "diagonal_equivalence_components": 6,
+      "kind": "wedge",
+      "matched_nonzero_entries": 88,
+      "modular_rank": 19,
+      "shape": [
+        24,
+        25
+      ],
+      "source_degree": 12,
+      "target_degree": 13
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_band_index_v1.json": "0d85d3fbe76a18b0006f3e92635fe7c5212ea4f5cd25ca2a241347ec622d5538",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_hodge_upper_scalar_bands_v1.json": "a4e10aa425e181c0ec0589d4ced6ca9d40945840fabc7feff5082ba888ca40f3",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_normalized_scalar_full_v1.json": "068e2f823f8f60b4638c09dbef5153007d530b8758597acd85f95023ca3a68f5",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_full_scalar_hodge_upper_audit_v1.py": "c49181f093bfe5ee137ede1447b19cffd7220827a02cad682f59da10baef072b"
+  },
+  "one_entry_mutation_detected": true,
+  "passed": true,
+  "schema": "coupled-vector-320-full-scalar-hodge-upper-audit-v1",
+  "total_matched_nonzero_entries": 576
+}

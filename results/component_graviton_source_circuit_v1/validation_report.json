@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.48049969400744885,
+      "report_sha256": "3e93f5e9aa8d842d76a9cbc77943e4bf452f635e054ec045e5d20fc7d713ffb8",
+      "log_sha256": "bfe55454a1a9a7449ffe03f5419de91b6655d927be0fe6fe43d9efd75e7bd505",
+      "payload_sha256": "0ff840cf87654fc4e0ff257cb267bfec117924d45568820fce2bd16678d0fa7b",
+      "result": {
+        "passed": true,
+        "scope": "Free exterior coefficient check of12Phi(h)=-3T(h) after exact descent-tensor identification",
+        "bad": 0,
+        "checks": 199650,
+        "nonzero_coefficients": 1100,
+        "wrong_factor_controls": 1100,
+        "published_source_normalization_join_complete": false,
+        "source_cubic_interaction_verified": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3652034179540351,
+      "report_sha256": "3e93f5e9aa8d842d76a9cbc77943e4bf452f635e054ec045e5d20fc7d713ffb8",
+      "log_sha256": "bfe55454a1a9a7449ffe03f5419de91b6655d927be0fe6fe43d9efd75e7bd505",
+      "payload_sha256": "0ff840cf87654fc4e0ff257cb267bfec117924d45568820fce2bd16678d0fa7b",
+      "result": {
+        "passed": true,
+        "scope": "Free exterior coefficient check of12Phi(h)=-3T(h) after exact descent-tensor identification",
+        "bad": 0,
+        "checks": 199650,
+        "nonzero_coefficients": 1100,
+        "wrong_factor_controls": 1100,
+        "published_source_normalization_join_complete": false,
+        "source_cubic_interaction_verified": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.18563922599423677,
+      "report_sha256": "3e93f5e9aa8d842d76a9cbc77943e4bf452f635e054ec045e5d20fc7d713ffb8",
+      "log_sha256": "24c7201721d47da803bcf8d8fadde16a1e72837d2d4b190ac7c3ba5a1c96678d",
+      "payload_sha256": "0ff840cf87654fc4e0ff257cb267bfec117924d45568820fce2bd16678d0fa7b",
+      "result": {
+        "passed": true,
+        "scope": "Free exterior coefficient check of12Phi(h)=-3T(h) after exact descent-tensor identification",
+        "bad": 0,
+        "checks": 199650,
+        "nonzero_coefficients": 1100,
+        "wrong_factor_controls": 1100,
+        "published_source_normalization_join_complete": false,
+        "source_cubic_interaction_verified": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.1771464310004376,
+      "report_sha256": "3e93f5e9aa8d842d76a9cbc77943e4bf452f635e054ec045e5d20fc7d713ffb8",
+      "log_sha256": "24c7201721d47da803bcf8d8fadde16a1e72837d2d4b190ac7c3ba5a1c96678d",
+      "payload_sha256": "0ff840cf87654fc4e0ff257cb267bfec117924d45568820fce2bd16678d0fa7b",
+      "result": {
+        "passed": true,
+        "scope": "Free exterior coefficient check of12Phi(h)=-3T(h) after exact descent-tensor identification",
+        "bad": 0,
+        "checks": 199650,
+        "nonzero_coefficients": 1100,
+        "wrong_factor_controls": 1100,
+        "published_source_normalization_join_complete": false,
+        "source_cubic_interaction_verified": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/component_graviton_source_circuit.cu": "7c5120e75663e3d2b8bdebbefc9d8c3384fe990170a1ef08ac187cb5533c9840",
+    "results/component_graviton_source_circuit_v1/probe": "592938f1c97f7f3bf7874fb1097df6592c1c52da904c13cb522c60af295b9ef0",
+    "scripts/run_component_graviton_source_circuit.py": "897ca9430ad27670e17a0b5ed82aa502dfbf2cd6207c07cad802485513ee8fda",
+    "results/component_graviton_source_descent_v1/validation_report.json": "0cf8f6483a7e968796b1906119a2ad95d09ddf269a776fef9cb3cf729e48cbcf"
+  },
+  "leading_graviton_source_circuit_verified": true,
+  "published_source_normalization_join_complete": false,
+  "source_cubic_interaction_verified": false
+}

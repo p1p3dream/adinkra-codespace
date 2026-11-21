@@ -1,0 +1,33 @@
+{
+  "abstract_seed_support": 1584,
+  "allowed_source_masks": 158,
+  "any_nonzero_response": false,
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s4_old_joint_nogo_v1.json": "3e99f159e7c32804f034e2cb689b9ade6f4147a8c24e21b6e2a7b51f57c0969d",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_scalar_target_theta10_j9_swap_v1.bin": "63632dc630d1c28181e5c12e761aef132d242f0f5b414ebf5ca2947395b4e47c",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_scalar_target_theta10_j9_swap_v1.json": "cc6c7467e6062a01a0184a279080763de38a944c53ade038bbb4563c7faecfea",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s4_scalar_k9_dual_v1.py": "d1c08d39db0a595c355f46c4f86a700709d7a6de3e69a8baae55adffb9796505"
+  },
+  "boundary": "The two scalar null-leg vector-parent theta-ten k9 columns are tested only on the old-only 29-row dual. A nonzero response removes this particular old-only obstruction, not the complete fourth-order defect or irreducibility. Other vector source channels remain untested.",
+  "dual_rows": 29,
+  "passed": true,
+  "results": [
+    {
+      "exact_dual_response": 0,
+      "filtered_source_support": 8,
+      "null_leg": 0,
+      "selected_image_support": 0,
+      "target_intermediate_L1_bound": 3200
+    },
+    {
+      "exact_dual_response": 0,
+      "filtered_source_support": 8,
+      "null_leg": 1,
+      "selected_image_support": 0,
+      "target_intermediate_L1_bound": 3200
+    }
+  ],
+  "schema": "coupled-vector-320-t4-s4-scalar-k9-dual-v1",
+  "source_radical_grade": 9
+}

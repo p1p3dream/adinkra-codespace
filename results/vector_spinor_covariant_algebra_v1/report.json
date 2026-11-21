@@ -1,0 +1,71 @@
+{
+  "schema": "vector-spinor-covariant-algebra-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.605146566987969,
+  "sources": [
+    {
+      "path": "cuda/vector_spinor_covariant_algebra.cu",
+      "sha256": "df426851e6914db502d0e4488a1211dbcab3e2e10703e76933404b3c47734f7b"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/device_report.json",
+      "sha256": "19e035a3a2f8847a8705d980ef61050d2ddf52eb1d2520847e173e6255a36535"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/device_report.json.bin",
+      "sha256": "2520ccd3d6b53902305210dc17f0fc3a34bdad16008d72f35602a5eabd62228a"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/replay_report.json",
+      "sha256": "19e035a3a2f8847a8705d980ef61050d2ddf52eb1d2520847e173e6255a36535"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/replay_report.json.bin",
+      "sha256": "2520ccd3d6b53902305210dc17f0fc3a34bdad16008d72f35602a5eabd62228a"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/memcheck_report.json",
+      "sha256": "19e035a3a2f8847a8705d980ef61050d2ddf52eb1d2520847e173e6255a36535"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/memcheck.log",
+      "sha256": "e7712479de5d888cacd1d7977b96b1422682ea9916bbaef9a0f58372bc3a986f"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/solver_racecheck_report.json",
+      "sha256": "19e035a3a2f8847a8705d980ef61050d2ddf52eb1d2520847e173e6255a36535"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/solver_racecheck.log",
+      "sha256": "b4749df9316864389044a227f26d2d836e7eb37eeebb00b7f1f9999c55797cbc"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    }
+  ],
+  "binary_sha256": "ba0f1acce5ceaa81ca72ccc7e8d718d0b4c967a4981cb2eaed47f8a46e08b945",
+  "runner_path": "scripts/run_vector_spinor_covariant_algebra.py",
+  "runner_sha256": "6ac690667faa041b43b42cf4a9440d6db0f5741967b20a0d03770d2c10a111b4",
+  "racecheck_scope": "Only defect::rank, all rank calls. Not all kernels.",
+  "arithmetic": "Exact CUDA integer products, Gram matrices and three-prime ranks. No CPU coefficient arithmetic.",
+  "boundary": "Finite polynomial Lorentz-covariant vector-spinor gauge-quotient algebra only. Not a SUSY parent presentation or physical null Euler cohomology."
+}

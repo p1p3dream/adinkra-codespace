@@ -1,0 +1,215 @@
+{
+  "schema": "11d-trace-compensated-compatible-minimum-metric-extension-v1",
+  "inputs": {
+    "old_metric": "5b4de1806a219db3a7716d35dd5cfc0e40956105b4efe91ec836747353e72157",
+    "actual_compatible_matter_image": "4f70b671473502945152215bdd1e64ab340445a439d9e4b814a4e1310eb3f68b",
+    "combined_vector_gauge": "abf80123895f9d79f55c03498c7680b7582663d0ce9aad56a1ec4c7dec7c7578",
+    "combined_matter_gauge": "6cb0ebbe61a735895aac0aa1afd498d2451a8df5807a0ccca9ca7ec4e0a1631c"
+  },
+  "fundamental_B5_dimensions": [
+    11,
+    55,
+    165,
+    330,
+    32
+  ],
+  "pairs_of_possible_small_fundamental_weights": [
+    {
+      "fundamental_ordinals": [
+        1,
+        1
+      ],
+      "doubled_weight": [
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dimension": 65
+    },
+    {
+      "fundamental_ordinals": [
+        1,
+        2
+      ],
+      "doubled_weight": [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "dimension": 429
+    },
+    {
+      "fundamental_ordinals": [
+        1,
+        5
+      ],
+      "doubled_weight": [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "dimension": 320
+    },
+    {
+      "fundamental_ordinals": [
+        2,
+        2
+      ],
+      "doubled_weight": [
+        4,
+        4,
+        0,
+        0,
+        0
+      ],
+      "dimension": 1144
+    },
+    {
+      "fundamental_ordinals": [
+        2,
+        5
+      ],
+      "doubled_weight": [
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      "dimension": 1408
+    },
+    {
+      "fundamental_ordinals": [
+        5,
+        5
+      ],
+      "doubled_weight": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "dimension": 462
+    }
+  ],
+  "all_irreducibles_below_65": [
+    {
+      "name": "scalar",
+      "dimension": 1,
+      "doubled_maximum_spatial_weight_coordinate": 0
+    },
+    {
+      "name": "vector",
+      "dimension": 11,
+      "doubled_maximum_spatial_weight_coordinate": 2
+    },
+    {
+      "name": "spinor",
+      "dimension": 32,
+      "doubled_maximum_spatial_weight_coordinate": 1
+    },
+    {
+      "name": "two-form",
+      "dimension": 55,
+      "doubled_maximum_spatial_weight_coordinate": 2
+    }
+  ],
+  "old_doubled_harmonic_sextic_cokernel_weight": [
+    12,
+    0,
+    0,
+    0,
+    0
+  ],
+  "Fock_doubled_first_weight_ceiling": 8,
+  "spinor_twoform_doubled_first_weight_ceiling": 3,
+  "minimum_free_components_for_metric_completion": 65,
+  "completion": "Add an even traceless symmetric Lorentz tensor algebraically to h, with zero new variation under the old gauge operators and zero contribution to the other potentials.",
+  "metric_chart_checks": [
+    {
+      "p": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "chart_coordinate": 0,
+      "traceless_metric_curvature_rank": 55,
+      "all_metric_curvature_columns_recovered": 66
+    },
+    {
+      "p": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "chart_coordinate": 0,
+      "traceless_metric_curvature_rank": 55,
+      "all_metric_curvature_columns_recovered": 66
+    },
+    {
+      "p": [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "chart_coordinate": 1,
+      "traceless_metric_curvature_rank": 55,
+      "all_metric_curvature_columns_recovered": 66
+    },
+    {
+      "p": [
+        0,
+        0,
+        -3,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "chart_coordinate": 2,
+      "traceless_metric_curvature_rank": 55,
+      "all_metric_curvature_columns_recovered": 66
+    }
+  ],
+  "new_metric_curvature_coefficients": 6600,
+  "metric_extension_operator_sha256": "0380f2ecdf91ca3612dc07345e8f8b938f4bbb9c79d648f859ac609fed8d95c8",
+  "new_ordinary_compatible_potential_image_per_minimal_module": 36110336,
+  "new_ordinary_compatible_curvature_image_on_regular_PBW_module": 1988569858048,
+  "independent_off_shell_target_cokernel_on_regular_PBW_module": 137438953472,
+  "scope": "Metric completion within a changed source with the two-band compatible matter graph, not a lift of the full independent ordinary target or a positive frozen source. Generic nonnull reachability for the coupled image; metric-only completion on every nonzero chart."
+}

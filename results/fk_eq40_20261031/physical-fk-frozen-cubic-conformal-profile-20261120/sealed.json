@@ -1,0 +1,75 @@
+{
+  "controls": {
+    "diagonal": {
+      "domain": 132,
+      "rank": 132,
+      "rows": 726,
+      "trace": [
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "trace_norm": 9
+    },
+    "diagonal_null_trace": {
+      "domain": 132,
+      "rank": 132,
+      "rows": 726,
+      "trace": [
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "trace_norm": 0
+    },
+    "exceptional": {
+      "domain": 132,
+      "rank": 131,
+      "rows": 726,
+      "trace": [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trace_norm": -81
+    }
+  },
+  "global_profile_classification": {
+    "canonical_cubic_up_to_scale": "c(e,e,e)=lambda*g(e,e)/2; c(e,y,z)=-lambda*g(y,z)/2; c(e,e,y)=c(y,z,t)=0 on e-perp",
+    "nonzero_profile_is_nonnull": true,
+    "nonzero_profile_spans_quadratic_element_q": true,
+    "number_independent_profiles_at_most": 1
+  },
+  "input_sha256": {
+    "cubic_operator": "c46fd9065fa1b245edd5148aacff3909acea33c5a803f2870c1920529c1c7007",
+    "origin_boundaries": "7f0e2c463d0ace005c507a45496e15e6e295437cf22b7fd4fd7b2a5654ae85b0",
+    "top_scale": "5941c1ae193ce5e12b2fc4139bd53a97cdb201148e7bbb27caa75636c27909c4"
+  },
+  "polarized_identity_cells": 1331,
+  "schema": "11d-cubic-origin-conformal-gradient-profile-classification-v1",
+  "scope": "Full-catalecticant graded cubic Gorenstein origin quotients. Classifies existence of a nonzero pure-scale curvature operator with arbitrary PBW parity, Einstein and the first uncurled law. Explicit odd operators also obey the reverse law and unchanged descendant. Homogeneous parity-preserving pure scale has no such curvature; mixed grades and frames are not classified."
+}

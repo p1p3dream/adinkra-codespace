@@ -1,0 +1,38 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/theta10_momentum_pullback_k3_84n_j3_128.json": "ddaeabf08573905a0d58d0c0f155451f8c6b0d09cd243af7d86bbb6f359c0d9d",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_momentum_pullback_k3_84n_j3_16.json": "4c1202e154b54f2c2000c58f2984bbc4f98f9ffbfea9c8f8cb9326d7fbf96e91",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_scalar_j01_rowspace.json": "7a103336b5abb8a924140d3aa9db0187bcd32e74c09c75c58e88299fe1fb7f5e",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_adjoint_k3_84n_j3_128.json": "d3342521c61d52f10fae8e659fee11926ffd32b7448b056195c2695a21e6c98d",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_adjoint_k3_84n_j3_16.json": "277d783edc01b61762b9ec47a55cf80ec80a10b5a6e200e6064ca5431c6eb35c",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j012_42term_correction_solution.json": "c225f74e3b08e23890ee7d662ecc793ab73d96748d9b42bd1113423be1666c61",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j3_42term_spill.json": "264772d3116856d227978eee3109fbdc0c7788d26913abeab66a34eec4d23e5f"
+  },
+  "passed": true,
+  "schema": "direct-splitting-fourform330-theta12-j3-spill-independent-audit-v1",
+  "scope": "All116 complex j3 target rows independently contracted from 42-term theta10 leading and 29-term theta12 correction adjoint receipts. Displayed correction has nonzero spill in type16, but k4 sources or alternative k3 correction may repair it. No first-lift obstruction.",
+  "sectors": {
+    "128": {
+      "dimension": 68,
+      "first_nonzero": null,
+      "nonzero": 0
+    },
+    "16": {
+      "dimension": 48,
+      "first_nonzero": [
+        0,
+        [
+          [
+            506409985213,
+            234831852450
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "nonzero": 24
+    }
+  }
+}

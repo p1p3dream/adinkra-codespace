@@ -1,0 +1,71 @@
+{
+  "schema": "momentum-quartic-935-independent-normalization-validation-v1",
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 7.645310138002969,
+      "report_sha256": "30a9091b286adc6795d5863a5afb7c89120ee4084e19aaa8e5ce69cc97ae7591",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "d6d8a177c27739500dfcc6a1128df6dea169952b2c630c43293dd08c0185eb7c"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.6762308449833654,
+      "report_sha256": "30a9091b286adc6795d5863a5afb7c89120ee4084e19aaa8e5ce69cc97ae7591",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "d6d8a177c27739500dfcc6a1128df6dea169952b2c630c43293dd08c0185eb7c"
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.3995944610214792,
+      "report_sha256": "30a9091b286adc6795d5863a5afb7c89120ee4084e19aaa8e5ce69cc97ae7591",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "d6d8a177c27739500dfcc6a1128df6dea169952b2c630c43293dd08c0185eb7c"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.4035326180164702,
+      "report_sha256": "30a9091b286adc6795d5863a5afb7c89120ee4084e19aaa8e5ce69cc97ae7591",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "d6d8a177c27739500dfcc6a1128df6dea169952b2c630c43293dd08c0185eb7c"
+    }
+  ],
+  "source_and_dependency_hashes": {
+    "cuda/momentum_quartic_935_independent_normalization_v1.cu": "697d88d1100373600ffb2aa419b357976d476c2454e17727d3e92ffb7a9ff472",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61",
+    "docs/adynkra-11d-graviton-repair-target-seeds-proof-20260913.md": "ed58aaa5a198a2fc610ef1c93aa8527420254ecdef2771f57f0ab3954305fd9f",
+    "docs/constrained-construction-momentum-quartic-935-independent-normalization-contract-20260914.md": "f9915f8e7f8f52b4b85a004614d2c60901f1ca97ae589fc6cbc10a079cdcb618",
+    "docs/constrained-construction-momentum-quartic-935-source-target-frozen-gate-20260913.md": "dc4fa7032ad7bfae2aeedc43c4ed9dd62ebae02a183e0fc0853e76f06c5221e3",
+    "results/graviton_repair_target_seeds_v1/sealed_report.json": "5df6a9fc11ede5946b76706a2095b3473609a0671a4ee74bf5a36b0acade12bc",
+    "results/momentum_quartic_935_source_action_gpu_v2/normal.json.bin": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930",
+    "results/momentum_quartic_935_source_action_gpu_v2/sealed_report.json": "e5e326ee8f2004d8966b4396c9ab72ba471197a13ba055e9cda69a36c1a666e0",
+    "results/momentum_quartic_scalar_seed_v1/device.json.bin": "d43090ac2d0bbdebe513b932ed9ac53acbdb61694ac932244f959d0683aa212c",
+    "results/momentum_quartic_scalar_seed_v1/validation_report.json": "53d330ee6f70200e46f12d1e8f58c9752cd468385185f736feb2b2a151ae2a97",
+    "results/smaller_graviton_two_constraints_v1/sealed_report.json": "ad555d0c2c5cd212ac8d52f57ad95a82abb58ab30bedf33982aa77b575d67b78",
+    "scripts/run_momentum_quartic_935_independent_normalization_v1.py": "b3c0f38dc1414844d6c7c392f4681ddf9511a2b285d32255b7297102278042ed"
+  },
+  "source_pin": "primitive(q^2+26*q*z^2+65*z^4)",
+  "target_route": "direct 222-column raising kernel, four compact descents, then Casimir factors (C-20)(C-48)",
+  "bad": 0,
+  "highest_kernel_rank": 221,
+  "highest_weight_columns": 222,
+  "source_stf_nnz": 21,
+  "source_stf_max_abs": 12,
+  "source_trace_checks": 66,
+  "independent_highest_nnz": 198,
+  "independent_highest_max_abs": 7,
+  "target_raising_checks": 464,
+  "independent_scalar_nnz": 13520,
+  "independent_scalar_max_abs": 90,
+  "reference_route_checks": 27640,
+  "trace_mutation_checks": 66,
+  "scalar_mutation_checks": 27640,
+  "sign_mutation_checks": 27640,
+  "trace_mutation_detected": true,
+  "scalar_mutation_detected": true,
+  "sign_mutation_detected": true,
+  "reads_ID5_coefficients": false,
+  "reads_SCALP4S1_only_for_final_comparison": true,
+  "source_target_joined": false
+}

@@ -1,0 +1,129 @@
+{
+  "block_ranks": [
+    [
+      [
+        2,
+        2,
+        0,
+        0
+      ],
+      8,
+      8
+    ],
+    [
+      [
+        2,
+        2,
+        2,
+        0
+      ],
+      8,
+      7
+    ],
+    [
+      [
+        4,
+        2,
+        0,
+        0
+      ],
+      8,
+      8
+    ],
+    [
+      [
+        4,
+        2,
+        2,
+        0
+      ],
+      8,
+      8
+    ],
+    [
+      [
+        4,
+        2,
+        2,
+        2
+      ],
+      8,
+      7
+    ],
+    [
+      [
+        4,
+        4,
+        2,
+        2
+      ],
+      2,
+      2
+    ],
+    [
+      [
+        6,
+        2,
+        0,
+        0
+      ],
+      2,
+      2
+    ],
+    [
+      [
+        6,
+        2,
+        2,
+        0
+      ],
+      2,
+      2
+    ]
+  ],
+  "boundary": "A necessary two-row degree-six gate, not the wedge residual or a degree-six lift decision. The fixed degree-five correction is one particular solution and may be adjusted within its active kernel.",
+  "degree5_hook_wedge_available": false,
+  "degree5_old_wedge_available": true,
+  "exact_rank": 44,
+  "hook_source_columns": 48,
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_factorized_scalar_k5_bands_v1.json": "45923b5e99cc421e2ecc04a25237b215a7076da3f465f6043af54b8bcd1d0d21",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_active_diagonal_v1.json": "8b7def03f7451395d0193cdf5b5562c38d7773bb368d50c806f49b17b5c88ae3",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_band_index_v1.json": "0d85d3fbe76a18b0006f3e92635fe7c5212ea4f5cd25ca2a241347ec622d5538",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k5_second_symbol_lift_v1.json": "c958b87c259329b057737c221e0685b8c1500d27cdfe58b6d3d2f86e51f7cb03",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k6_active_factor_v1.json": "b00a4d5eb4848b1eadd605d9643eaa696749664fa24ddf25b12274344bccfa7e",
+    "scripts/offshell11/certify_hook429_k6_active_cokernel_v1.py": "b6a3c9ee820d5b45908b0102de0711d39f73cd027b5be9e8499b8236df8289f8"
+  },
+  "left_cokernel_duals": [
+    [
+      [
+        12,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        36,
+        1,
+        0
+      ]
+    ]
+  ],
+  "matrix_shape": [
+    46,
+    85
+  ],
+  "modular_ranks": {
+    "65521": 44,
+    "65537": 44
+  },
+  "necessary_degree6_wedge_rows": [
+    12,
+    36
+  ],
+  "old_source_columns": 37,
+  "passed": true,
+  "proof": "The complete old and hook degree-six active-factor matrices join to rank 44 on 46 target rows over Gaussian rationals and two independent Gaussian primes. Rows 12 and 36 are identically zero. They span the exact active cokernel and lie in the [2,2,2,0] and [4,2,2,2] weight channels. A degree-five wedge can only be canceled by a degree-six active correction if both rows vanish. The old degree-five wedge is archived; the hook degree-five wedge is the missing computation.",
+  "schema": "hook429_k6_active_cokernel_v1"
+}

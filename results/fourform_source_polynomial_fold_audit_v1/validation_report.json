@@ -1,0 +1,96 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 1.3805632089497522,
+      "report_sha256": "9954bad5d1d53c35ff098aa0ed3416152fe0b986b0be87345a88245c4d39089b",
+      "log_sha256": "4ca20e19b4d95cfd2a9bf9ba82c7b9c0807fac5aa8f9773372dd155c2ad87b17",
+      "payload_sha256": "96e24a338578b032b853b9cc270d7d8786e80cb0b84924f77baa85c4191a1ee5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fold_checks": 7260,
+        "fold_residuals": 0,
+        "valid_query_rows": 488,
+        "mutated_coefficient_residuals": 1,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.440688876027707,
+      "report_sha256": "9954bad5d1d53c35ff098aa0ed3416152fe0b986b0be87345a88245c4d39089b",
+      "log_sha256": "4ca20e19b4d95cfd2a9bf9ba82c7b9c0807fac5aa8f9773372dd155c2ad87b17",
+      "payload_sha256": "96e24a338578b032b853b9cc270d7d8786e80cb0b84924f77baa85c4191a1ee5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fold_checks": 7260,
+        "fold_residuals": 0,
+        "valid_query_rows": 488,
+        "mutated_coefficient_residuals": 1,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.2535914329928346,
+      "report_sha256": "9954bad5d1d53c35ff098aa0ed3416152fe0b986b0be87345a88245c4d39089b",
+      "log_sha256": "50d20c758e04a552ff4ecf800d548882936e8608dca0b998ab668a65c1cdc806",
+      "payload_sha256": "96e24a338578b032b853b9cc270d7d8786e80cb0b84924f77baa85c4191a1ee5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fold_checks": 7260,
+        "fold_residuals": 0,
+        "valid_query_rows": 488,
+        "mutated_coefficient_residuals": 1,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.24772007495630533,
+      "report_sha256": "9954bad5d1d53c35ff098aa0ed3416152fe0b986b0be87345a88245c4d39089b",
+      "log_sha256": "50d20c758e04a552ff4ecf800d548882936e8608dca0b998ab668a65c1cdc806",
+      "payload_sha256": "96e24a338578b032b853b9cc270d7d8786e80cb0b84924f77baa85c4191a1ee5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fold_checks": 7260,
+        "fold_residuals": 0,
+        "valid_query_rows": 488,
+        "mutated_coefficient_residuals": 1,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/fourform_source_polynomial_fold_audit_v1.cu": "d7a97bb2bbcb6534d20824a7f9875910f8548361dc5c58537e268ade386dcb8f",
+    "results/fourform_source_polynomial_fold_audit_v1/probe": "b2ee7a967b3a0e947a8edf961dc9a0d3eadc7917deabd35841ddf9b0f4068c55",
+    "scripts/run_fourform_source_polynomial_fold_audit_v1.py": "49df5cefbb4884ed65751511b1f9079c713ac8d58d5199115f9ef47ab487ff2c",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/first_momentum_bosonic_source_probe_v4/device.json.bin": "dcec203c8152e0418f539a9e8b981596cfeffdf4957e60124533c7f879bdad01",
+    "results/published_threeform_first_momentum_probe_v1/device.json.bin": "5791ac526298f8f16e98aa544818c6a9fee6c190c7f77115167714f1676b5bb4",
+    "results/first_momentum_form_normalization_audit_v1/sealed_report.json": "3635359a5070f44b7c1f94baef3c0103bc8baf4947cdc7c86b8332bce9eb86df",
+    "cuda/fourform_recurrence_candidate_global_comparison_shared_v1.cuh": "f8705b76acb05aa109d9f00b57910511a2a80f8e1d45fe7ac4feebd7e38f9be1",
+    "cuda/first_momentum_fourform_gauge_differential_shared_v1.cuh": "db8d14905f023126eaf0dde6acd22bfda6b4402be01f5c9dee40a2bacaad7a07",
+    "cuda/first_momentum_fourform_gauge_basis_shared_v1.cuh": "0017dc8958149bfdc5d0cfe9f7d0a67e266640a9cff8328458a734f89f7788e7",
+    "cuda/metric_tensor_independent_minor_guard_shared_v1.cuh": "e622dae0374c765a66ad106ecf5dc866fe32514a81d0a4d7b488250c2e0cd3f5",
+    "cuda/first_momentum_metric_gauge_basis_shared_v2.cuh": "6b5cb76cac1de79b4d90aa97d725b7712c38e4d0fbf87d9aac244a107fa1944b",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1",
+    "cuda/first_momentum_metric_target_basis_shared_v1.cuh": "3bccea67bdd4fa5a3d07ed775066d7bd32bf450d3d8582f1e16f8dc1b134ff80",
+    "cuda/first_momentum_fourform_target_basis_shared_v1.cuh": "bdbf6e03059c551daf51c2a02763b70e0e0ecea4c7ccc50a6806d45d8b4dc653",
+    "cuda/published_threeform_first_momentum_probe_shared_v1.cuh": "392a5c4bcdc82a385f5cb89e63bcf0cd114e2cf3f1eed2527e1ca575027e1aa8",
+    "cuda/first_momentum_bosonic_source_shared_v4.cuh": "84eac51a497b64637ea0ea5301151f803cec3396b5d9ac5a00079ac8af21b074",
+    "cuda/leading_source_global_comparison_shared_v1.cuh": "d3a0a344ced6325239234e4e13775e5d7e0109b3c1d9b067f2bacccbca22d8c6",
+    "cuda/leading_gauge_differential_shared_v2.cuh": "9e0b2d2327fe0ca09e8fed57dd7084c04c330bad7ecc4eff46f0786f569ca707",
+    "cuda/leading_gauge_tensor_basis_shared_v2.cuh": "0f273a5f536f544d5f24c601145d1bb77be82c80cb9826bf2d3390ef9f484e84",
+    "cuda/leading_source_target_tensor_basis_shared_v2.cuh": "9d61077c2973b89ee2d713474c9585c635d6669678fb3b0227e08afc2c93aacd"
+  },
+  "threeform_diagnostic_audit_completed": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

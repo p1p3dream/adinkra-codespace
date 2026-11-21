@@ -1,0 +1,41 @@
+{
+  "boundary": "No claim that the candidate scalar/twoform auxiliary gauge parameters are admitted, that other auxiliary irreps descend, that gauge-for-gauge is exact, or that full supersymmetry closes.",
+  "candidate_solution_sha256": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+  "checked_cells": 247808,
+  "consequence": "A gauge-inert auxiliary vector fails descent, but a candidate lift using a scalar gradient on copy0 and contraction of an antisymmetric two-form parameter on copy1 satisfies this X K_psi interface identically. This only constructs the required image, not a complete gauge complex.",
+  "first_copy0": [
+    0,
+    0,
+    0,
+    17,
+    1
+  ],
+  "first_copy1": [
+    0,
+    0,
+    1,
+    17,
+    1
+  ],
+  "gamma_source_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "identity_copy0": "X0 K_psi(p) at vector j = p_j(lower) lambda_0, where lambda_0[beta,s]=C[beta,s]",
+  "identity_copy1": "X1 K_psi(p) at vector j = sum_v p_v lambda_2[v,j], where lambda_2[v,j;beta,s]=(C Gamma_v Gamma_j)[beta,s] for v != j and is antisymmetric",
+  "mismatches": 0,
+  "nonzero_cells": 3872,
+  "one_cell_mutation": {
+    "cell": [
+      0,
+      0,
+      1,
+      17
+    ],
+    "copy": 1,
+    "delta": 1,
+    "mismatches_after_mutation": 1
+  },
+  "passed": true,
+  "schema": "direct-splitting-p04-aux-form1-gauge-factorization-v1",
+  "script_sha256": "0fd73983926ff0ffc77dfff30089512c0aaf094fb7e537042bbffa6405e67121",
+  "twoform_antisymmetry_checks": 3520,
+  "twoform_antisymmetry_mismatches": 0
+}

@@ -1,0 +1,27 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta10_j3_scalar_46d_v1.json": "457b0e9aee75153ef62ffb06634c0fa3b2ce778e571c224f95a893e64c8880d7",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_whole50_full_j4_gate_v3.json": "59a00d290d8661af06f0f18736f6b6749556607160089ffbf9ad4a879b612582",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_lift_preflight.json": "076b40140fd9967d5a607bff15098fcf1d7b30aa3be191e357e20937cebe1279"
+  },
+  "boundary": "Exact B4 character and radical support only. No j5 target Clebsch, correction image, first-lift membership, or scalar exclusion is claimed.",
+  "correction_channels_k0_to6_total": 633,
+  "leading_necessary_space_dimension": 46,
+  "new_correction_k6_channels": 201,
+  "old_correction_k5_channels": 183,
+  "passed": true,
+  "schema": "direct-splitting-fourform330-theta12-j5-preflight-v1",
+  "source_guided_support": {
+    "correction_j5": "Only theta12 source radical degrees k5 and k6 contribute because projected ordinary D maps k to k or k-1.",
+    "momentum_defect_j5": "Only theta10 leading radical degree k5 contributes because the exact C\u0393p action preserves radical degree.",
+    "prior_corrections": "Any change in k0..5 coefficients must preserve the earlier j0..4 equations; screening j5 in isolation is not sufficient."
+  },
+  "target_complex_singlets_j0_to5_total": 600,
+  "target_j5": {
+    "128": 65,
+    "16": 24,
+    "W320_singlets": 226
+  },
+  "target_j5_complex_singlets": 226,
+  "target_j5_real_rows": 452
+}

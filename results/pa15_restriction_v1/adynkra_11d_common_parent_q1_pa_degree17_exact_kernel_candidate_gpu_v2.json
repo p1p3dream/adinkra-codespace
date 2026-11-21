@@ -1,0 +1,22 @@
+{
+ "schema":"adynkra-11d-q1-pa-degree17-exact-kernel-candidate-gpu-v2",
+ "passed":true,
+ "scientific_scope":"characteristic-zero candidate reconstruction; exact factor replay pending",
+ "device":"NVIDIA GeForce RTX 4090",
+ "input_payload_sha256_device":"0dbe7db4fd0a2d98abf166a276fa3a264228bc350041c8b7639120ac78ec9ceb",
+ "ranks":[15,15,15],
+ "nullities":[15,15,15],
+ "trivial_basis_vectors":2,
+ "nontrivial_basis_vectors":13,
+ "reconstruction_failures":0,
+ "maximum_denominator":10296,
+ "maximum_abs_primitive_coefficient":634737660040,
+ "modular_replay_residuals":[0,0,0],
+ "basis_mutation_residuals":[138645,138645,138645],
+ "coefficient_payload_layout":"header, rational numerators i64[900], rational denominators u64[900], primitive Gaussian i64[900]",
+ "output":{"path":"results/q1_pa_degree17_predecessors_02ffff00_0/degree17_exact_kernel_candidate_v2.bin","bytes":21704,"sha256_device":"2f008f49e78fa0e0f7615d60948e1ab31a5a11e38653d81fbfdc419309034707"},
+ "implementation":{"source_sha256_device":"1430667f9b6a03d65b23d6a866197188d596bc158fb55e60ccd5e92151baed31","binary_sha256_device":"d7d5ec976e375f1e3475b3df5d7be572f4b53c1e2631f78133360255188b51e4"},
+ "host_role_counters":{"bulk_read_calls":3,"bulk_upload_calls":3,"coefficient_parse_calls":0,"matrix_construction_calls":0,"rank_calls":0,"hash_calls":0},
+ "wall_seconds":2.85488,
+ "boundary":"The device reconstructed and three-prime replayed a rational and primitive Q(i) candidate basis. Exact 17-predecessor factor replay and curl-section forward replay remain mandatory, so this artifact is not yet the exact image-compatible kernel authority."
+}

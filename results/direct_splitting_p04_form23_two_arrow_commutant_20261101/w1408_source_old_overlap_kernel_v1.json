@@ -1,0 +1,71 @@
+{
+  "first_failure": null,
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_source_screen_v1.json": "63e5ba6cc8c5d106356126799c3a0b164a4f44df975d7e9811a3ad4fe2a19a4e",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_old_intersection_exact_v1.json": "640f8b4e9cde98c7fe9a0df8f9a657c5f6e7ac42bebd84788ee1f9244eaae023",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_hom_span_v1.json": "78132c5689a317fb297929fd9aecd0b504ced80d879b8ecad53675d77ae7ab91",
+    "scripts/offshell11/direct_p04_w1408_source_old_overlap_kernel_v1.py": "5d1b15cbba6d0858b5f371e1a69ca8362054545dbc1c8e5466fadbd68572f36e"
+  },
+  "old_overlap_characterization_cells_checked": 116800,
+  "passed": true,
+  "physical_source_tests": {
+    "form1": {
+      "max_projected_support": 55,
+      "max_raw_support": 45,
+      "physical_generator_charge_rows_checked": 352,
+      "source_kernel_coefficients": [
+        1
+      ]
+    },
+    "form2": {
+      "max_projected_support": 55,
+      "max_raw_support": 10,
+      "physical_generator_charge_rows_checked": 1760,
+      "source_kernel_coefficients": [
+        1,
+        1
+      ]
+    },
+    "form3": {
+      "max_projected_support": 55,
+      "max_raw_support": 10,
+      "physical_generator_charge_rows_checked": 5280,
+      "source_kernel_coefficients": [
+        1,
+        1,
+        0
+      ]
+    },
+    "hook1": {
+      "max_projected_support": 55,
+      "max_raw_support": 55,
+      "physical_generator_charge_rows_checked": 2112,
+      "source_kernel_coefficients": [
+        1
+      ]
+    },
+    "hook2": {
+      "max_projected_support": 55,
+      "max_raw_support": 10,
+      "physical_generator_charge_rows_checked": 19360,
+      "source_kernel_coefficients": [
+        1,
+        1,
+        0
+      ]
+    },
+    "hook3": {
+      "max_projected_support": 55,
+      "max_raw_support": 9,
+      "physical_generator_charge_rows_checked": 58080,
+      "source_kernel_coefficients": [
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "schema": "direct-p04-w1408-source-old-overlap-kernel-v1",
+  "scope": "At p=e0, tests the one-dimensional kernel of the six-row non-old functional in each complete W1408 degree-one source Hom block against the exact 288-dimensional old-overlap subspace on every projected physical auxiliary generator and source spinor charge. This excludes constant-source derivative returns and other arrows."
+}

@@ -1,0 +1,75 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_grade012_joint_full_v1.json": "99c2a8846c8518f35780a1c2079bc20c56a8580647e591cf2cb6f6025b5e426f",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_grade012_joint_full_v1.json.gz": "f4f0217d87b501d08cd727c5a8ac1d5c7b6cb1d1265ff810ad88090c4b7841c1",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k0_84_0_1_v1.json": "918bc2f3127f8dafd06db932fbef1f766f5b22cbf44e4fc97ae7ceaf5804194c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k0_84_0_1_v1.json.gz": "700d480334f7855b84fe35f18867e30d368738d30be9e4b803143c732d58f93f",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k1_126_0_4_v1.json": "d18f995f2495e2abaf709efe72574b4328d59af850fb141c676579a8e53c2035",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k1_126_0_4_v1.json.gz": "30a99ed4bacf8c02ba64b80f3ff164c597754360b366dc0bf9a6755cc247834b",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k1_36_0_3_v1.json": "60d7edf8492e558a2bed7b6d707252e643e8ef1fe73c9ed3cc937b6f34955cbc",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k1_36_0_3_v1.json.gz": "184bb4726c5218a63ac425dc44c7895da2293db0191a883fc34c949d580e7c4d",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k2_84_0_13_v1.json": "f95c9eb11dfecbd09d07116c9915155f958ce3bdc6b0313d717756c6b666df9c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k2_84_0_13_v1.json.gz": "76408d6ace1eb3392050ef9c2f08a7bcf823214885ed692a0a2e326744abc28d",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_vector_k1_joint_exact_v1.json": "f163140f7f714e6f6c9d6cfce6301e290b1dee71ac4f792bc5833b322b875aec",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_vector_descent_k1_v1.json": "4509db9cfbd8edce946b0514354f0d8a3078fe3baff7ff7d12c2943510eb954e",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_vector_descent_k1_v1.json.gz": "60566fffe51e1a92ed25d653e8395590e1e6e749d2e58803284ee51ee614f499",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s0_vector_k1_full_replay_v1.py": "7225e40ae9c1c2736ae734899734c2ea7832843e0fdfb55eb3926b722c51d561"
+  },
+  "boundary": "Full projected t4s0 coordinate replay for one fixed lower-order representative. Other fourth coefficients, source constraints, physical quotient, off-shell equations and irreducibility remain open.",
+  "exact_integer_source_and_target": true,
+  "forward_records": 715628320,
+  "full_nonzero_residual_by_grade": {},
+  "full_residual_zero": true,
+  "integer_scale_multiplier_of_original_defect": 609000,
+  "merged_groups": 5,
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_vector_k1_full_replay_v1.json.gz",
+  "payload_sha256": "6ff9733d2972c718cb48ebeed93497a72430570b95552826da326ff33f9e8925",
+  "schema": "coupled-vector-320-t4-s0-vector-k1-full-replay-v1",
+  "source_keys": 6505712,
+  "source_terms": 19,
+  "stats": [
+    {
+      "branch": "84p",
+      "grade": 0,
+      "kind": "old",
+      "merged_terms": 1,
+      "source_assembly_L1_bound": 700296481299824640,
+      "source_keys": 35904
+    },
+    {
+      "branch": "126",
+      "grade": 1,
+      "kind": "old",
+      "merged_terms": 4,
+      "source_assembly_L1_bound": 99451589233625948160,
+      "source_keys": 667264
+    },
+    {
+      "branch": "36",
+      "grade": 1,
+      "kind": "old",
+      "merged_terms": 3,
+      "source_assembly_L1_bound": 13711662578538086400,
+      "source_keys": 139520
+    },
+    {
+      "branch": "84n",
+      "grade": 2,
+      "kind": "old",
+      "merged_terms": 10,
+      "source_assembly_L1_bound": 190000271708440657920,
+      "source_keys": 5648768
+    },
+    {
+      "branch": 0,
+      "grade": 1,
+      "kind": "vector9",
+      "merged_terms": 1,
+      "source_assembly_L1_bound": 61844932821934080000,
+      "source_keys": 14256
+    }
+  ],
+  "visited_full_target_keys": 11444224
+}

@@ -1,0 +1,24 @@
+{
+  "P6_scalar_image_coordinates": {
+    "12": "4240817629744251388175066024376672431999181735244367945898393600",
+    "13": "353401469145354282347922168698056035999931811270363995491532800"
+  },
+  "P6_scalar_image_support": [
+    12,
+    13
+  ],
+  "boundary": "Exact scalar14 unit-momentum spectral screen. No global polynomial equation kernel, off-shell action, or irreducibility claim.",
+  "consequence": "At s=1 the scalar image is itself a nonzero q^2=36 eigenvector, as are the two incoming high16 lines. Any polynomial f(q^2,1) that annihilates this scalar also vanishes at 36 and cannot detect those incoming lines at the same momentum. This excludes the q^2-only equation-kernel shortcut at this slice, not arbitrary local equation maps.",
+  "input_sha256": {
+    "qN": "edf1c8037ddedd85a6e98a59544d5200b63d5a8dea9f572f4dce98416a06c6da",
+    "scalar_image": "023d7fe36314d8dbb2c588bd3f9916acf4c39f3e6460a7ea5022e4bbf8b31ef8"
+  },
+  "passed": true,
+  "q6_eigen_residual": 0,
+  "q_denominator": 1296,
+  "q_entry_mutation_detected": true,
+  "scalar_image_at_s1_numerator_denominator": 64,
+  "scalar_image_q_squared_eigenvalue": 36,
+  "schema": "scalar14-q6-equation-kernel-first-gate-v1",
+  "unnormalized_P6_definition": "product_(m=0..8,m!=6)(Qnum^2-m^2*qden^2 I)"
+}

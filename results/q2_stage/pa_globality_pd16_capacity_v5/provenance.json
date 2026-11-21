@@ -1,0 +1,22 @@
+{
+  "reason": "Final source shard required more VRAM than available beside the 4 GiB exact replay table.",
+  "binary_sha256": "c63dcb1c7f143bc9ca32f607a4b6be49fd0ce0a7855c2c638e87f6164bf6b4d6",
+  "compile_definitions": [
+    "PA_PROJECTOR_MAX_DOMAIN=40000",
+    "PA_ENDPOINT_SHARD_SIZE=2",
+    "PA_STREAM_SKETCH_SLABS=1",
+    "PA_PARK_REPLAY_TABLE=1"
+  ],
+  "changes": [
+    "Replay hash keys and values are parked unchanged in 4 GiB pinned host memory before source-shard construction.",
+    "The same full-size table is restored before GPU replay accumulation; no table entries or residual checks are discarded.",
+    "Added cumulative replay staging time to heartbeats and final report.",
+    "Rank computation and coefficient arithmetic remain on GPU."
+  ],
+  "validation": "Targeted final-shard memory test and mathematical header/payload comparisons to validated v4 fixtures for ordinals 1,2,36.",
+  "source_hashes": {
+    "results/q2_stage/pa_globality_pd16_capacity_v5/common_parent_q1_pa_globality_streamed_source_projectors_cuda.cu": "087e4d961b14e951de491989859592399e8d8a0a7e952a0cb413a331c8938fe2",
+    "results/q2_stage/pa_globality_pd16_capacity_v5/source_support/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "results/q2_stage/pa_globality_pd16_capacity_v5/source_support/common_parent_q1_source_spinor_dag_cuda.cu": "87bc7b70fab3f7965b917c76a12af4142920079cb55e6fb1a24742e206b39c1c"
+  }
+}

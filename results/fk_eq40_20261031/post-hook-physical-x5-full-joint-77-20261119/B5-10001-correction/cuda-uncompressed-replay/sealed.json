@@ -1,0 +1,246 @@
+{
+  "common_denominator": 80,
+  "independent_audit_sha256": "b49e81797fb7fd88b8207a0bdcede9d1fdf5df4401bdbc562b9e77521bf5a802",
+  "normalized_tables_sha256": "0032c48bb8c76ff4aa6f43faebf2c54c05f80fb02b7bd18bf60f4113892c0aa9",
+  "prime_product": "1237939754513789092862975371",
+  "raw_terms": 13713726,
+  "runs": {
+    "mutate.jsonl": {
+      "fields": [
+        {
+          "cubic_residual": 1,
+          "device_ms": 32.087,
+          "errors": 0,
+          "leading_residual": 1,
+          "multiplier_support": 10010,
+          "mutated": true,
+          "prime": 1073741783,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        },
+        {
+          "cubic_residual": 1,
+          "device_ms": 29.821,
+          "errors": 0,
+          "leading_residual": 1,
+          "multiplier_support": 10010,
+          "mutated": true,
+          "prime": 1073741723,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        },
+        {
+          "cubic_residual": 1,
+          "device_ms": 29.824,
+          "errors": 0,
+          "leading_residual": 1,
+          "multiplier_support": 10010,
+          "mutated": true,
+          "prime": 1073741719,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        }
+      ],
+      "sha256": "9edda2533cb0ebbc9d19df857ca3a65a74ae964c4800ca16a887ba21738d5478",
+      "timing": {
+        "multiplier_capacity": 4194304,
+        "residual_capacity": 33554432,
+        "wall_ms": 396.99
+      }
+    },
+    "normal.jsonl": {
+      "fields": [
+        {
+          "cubic_residual": 0,
+          "device_ms": 32.092,
+          "errors": 0,
+          "leading_residual": 0,
+          "multiplier_support": 10010,
+          "mutated": false,
+          "prime": 1073741783,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        },
+        {
+          "cubic_residual": 0,
+          "device_ms": 29.851,
+          "errors": 0,
+          "leading_residual": 0,
+          "multiplier_support": 10010,
+          "mutated": false,
+          "prime": 1073741723,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        },
+        {
+          "cubic_residual": 0,
+          "device_ms": 29.842,
+          "errors": 0,
+          "leading_residual": 0,
+          "multiplier_support": 10010,
+          "mutated": false,
+          "prime": 1073741719,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        }
+      ],
+      "sha256": "451b69d25ef8115751988899d42b33e62c426744730f166bfa98e1f50cf727a5",
+      "timing": {
+        "multiplier_capacity": 4194304,
+        "residual_capacity": 33554432,
+        "wall_ms": 388.287
+      }
+    },
+    "tuned-19-23.jsonl": {
+      "fields": [
+        {
+          "cubic_residual": 0,
+          "device_ms": 28.36,
+          "errors": 0,
+          "leading_residual": 0,
+          "multiplier_support": 10010,
+          "mutated": false,
+          "prime": 1073741783,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        },
+        {
+          "cubic_residual": 0,
+          "device_ms": 26.094,
+          "errors": 0,
+          "leading_residual": 0,
+          "multiplier_support": 10010,
+          "mutated": false,
+          "prime": 1073741723,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        },
+        {
+          "cubic_residual": 0,
+          "device_ms": 26.094,
+          "errors": 0,
+          "leading_residual": 0,
+          "multiplier_support": 10010,
+          "mutated": false,
+          "prime": 1073741719,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        }
+      ],
+      "sha256": "578f55c1761a809ecad41dfeb607136e196906b1514634c36820b75ed0b8a720",
+      "timing": {
+        "multiplier_capacity": 524288,
+        "residual_capacity": 8388608,
+        "wall_ms": 362.247
+      }
+    },
+    "tuned-19-24.jsonl": {
+      "fields": [
+        {
+          "cubic_residual": 0,
+          "device_ms": 31.356,
+          "errors": 0,
+          "leading_residual": 0,
+          "multiplier_support": 10010,
+          "mutated": false,
+          "prime": 1073741783,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        },
+        {
+          "cubic_residual": 0,
+          "device_ms": 29.075,
+          "errors": 0,
+          "leading_residual": 0,
+          "multiplier_support": 10010,
+          "mutated": false,
+          "prime": 1073741723,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        },
+        {
+          "cubic_residual": 0,
+          "device_ms": 29.069,
+          "errors": 0,
+          "leading_residual": 0,
+          "multiplier_support": 10010,
+          "mutated": false,
+          "prime": 1073741719,
+          "raw_terms": 13713726,
+          "used_multiplier_slots": 96635,
+          "used_residual_slots": 4395248
+        }
+      ],
+      "sha256": "79281b0ab0ea327d72c793b54d8d7a50d1ac664db19c408fa67e481d587e9fbe",
+      "timing": {
+        "multiplier_capacity": 524288,
+        "residual_capacity": 16777216,
+        "wall_ms": 369.966
+      }
+    }
+  },
+  "schema": "11d-x5-uncompressed-cuda-replay-sealed-v1",
+  "scope": "Actual highest X5 row, both uncompressed PBW bands; no ordinary physical Euler claim.",
+  "signed_numerator_bound": "4214404626432",
+  "sources": [
+    {
+      "coefficient": 8,
+      "column": 1,
+      "raw_sha256": "82f6e6862133ccc75d44605ac4d474491c66d51eabe6fcbbc726d1847839728e",
+      "source_label": "00100",
+      "source_sha256": "f52c7963ee90177ac5406c3a83930084541343bda850b320b56b37da03940ac5",
+      "terms": 1069068
+    },
+    {
+      "coefficient": -4,
+      "column": 2,
+      "raw_sha256": "a28fc695be3ba7d3353925895e02229b180cd30a462011dacfa4d7a6b4b4d586",
+      "source_label": "00010",
+      "source_sha256": "6a7fe54232d8e2a90a89b5cdc40382bfdbd138c16a9865995f451a9407ebfa4d",
+      "terms": 1120416
+    },
+    {
+      "coefficient": -1,
+      "column": 15,
+      "raw_sha256": "0dc849a7c56c07e4624fbbe193bb8249ec3b0bae80efbe700ef17d51034844da",
+      "source_label": "00100",
+      "source_sha256": "a528f869461b702d9b867b6ecd8a969bf66f9ffbd1c70486c2a88365c4f7f65f",
+      "terms": 396396
+    },
+    {
+      "coefficient": 1,
+      "column": 16,
+      "raw_sha256": "0a351a7e4a0de75d954ac69b09e1ad2630093782b7f1df319bbd2d06204c680c",
+      "source_label": "00100",
+      "source_sha256": "5932cf9578ebd391dbed0804c8f757bd020049aadf4c130891fc77909b87d6cd",
+      "terms": 5009074
+    },
+    {
+      "coefficient": 1,
+      "column": 17,
+      "raw_sha256": "a40af5be030c8410cdc589aa19902fe2ab038bfaafbcc70f583288c6aa20af37",
+      "source_label": "00010",
+      "source_sha256": "7d6def4bdc702b6be638806f2dbd08b7be8307249d4c0336c894832582ed439c",
+      "terms": 444444
+    },
+    {
+      "coefficient": -1,
+      "column": 18,
+      "raw_sha256": "393d5e519a180dbb66cee3f67c7d6daa9d9d7a58f52fa503dc5da803d496cb0e",
+      "source_label": "00010",
+      "source_sha256": "670ab2453b8a360110acd6d06866ff61c6f73f92213ad848a6dc439e5544e38b",
+      "terms": 5674328
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_hom_span_v1.json": "78132c5689a317fb297929fd9aecd0b504ced80d879b8ecad53675d77ae7ab91",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_source_old_overlap_kernel_v1.json": "5299180b22f9bada282f278d0a0c7fd32aa8dd5b62a71027b25f6c3271d5b14a",
+    "scripts/offshell11/direct_p04_w1408_old_overlap_gauge_selected_v1.py": "dcb035b3694b842d1d2247d76c56c4ffa95e2d8c9240173cfde7e29bc3dbe486"
+  },
+  "nonzero_coordinate_rows_screened": 15455,
+  "old_overlap_source_maps": [
+    [
+      "form1",
+      0
+    ],
+    [
+      "form1",
+      1
+    ],
+    [
+      "form2",
+      0
+    ],
+    [
+      "form2",
+      1
+    ],
+    [
+      "form3",
+      0
+    ],
+    [
+      "form3",
+      1
+    ],
+    [
+      "hook1",
+      0
+    ],
+    [
+      "hook2",
+      0
+    ],
+    [
+      "hook3",
+      0
+    ]
+  ],
+  "passed": true,
+  "sampled_old_gauge_charge_triples": 300,
+  "schema": "direct-p04-w1408-old-overlap-gauge-selected-v1",
+  "scope": "Three hundred deterministic old-gauge charge triples at p=e0, each evaluated on all nonzero W1408 coordinates of nine old-overlap source maps. Rank six is an exact selected lower bound; the three-dimensional kernel is only a sampled survivor until all 32,768 gauge triples are checked or a completeness theorem is supplied.",
+  "selected_exact_rank": 6,
+  "selected_kernel_basis": [
+    [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-11",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-3",
+      "0",
+      "0",
+      "10",
+      "0",
+      "0",
+      "1",
+      "0"
+    ]
+  ],
+  "selected_pivot_columns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+  ],
+  "selected_rows": [
+    {
+      "W1408_coordinate": [
+        0,
+        1,
+        18
+      ],
+      "gauge_input": [
+        28,
+        9,
+        22
+      ],
+      "pivot": 2,
+      "row": [
+        "0",
+        "0",
+        "-16/45",
+        "-128/45",
+        "32/45",
+        "112/45",
+        "-176/45",
+        "-64/9",
+        "944/45"
+      ],
+      "sample": 0
+    },
+    {
+      "W1408_coordinate": [
+        0,
+        2,
+        13
+      ],
+      "gauge_input": [
+        28,
+        9,
+        22
+      ],
+      "pivot": 3,
+      "row": [
+        "0",
+        "0",
+        "-16/5",
+        "128/45",
+        "128/45",
+        "-112/45",
+        "-176/5",
+        "-256/9",
+        "-944/45"
+      ],
+      "sample": 0
+    },
+    {
+      "W1408_coordinate": [
+        0,
+        3,
+        12
+      ],
+      "gauge_input": [
+        28,
+        9,
+        22
+      ],
+      "pivot": 4,
+      "row": [
+        "0",
+        "0",
+        "16/45",
+        "-32/45",
+        "-32/45",
+        "16/15",
+        "176/45",
+        "64/9",
+        "1136/45"
+      ],
+      "sample": 0
+    },
+    {
+      "W1408_coordinate": [
+        0,
+        6,
+        7
+      ],
+      "gauge_input": [
+        28,
+        9,
+        22
+      ],
+      "pivot": 8,
+      "row": [
+        "0",
+        "0",
+        "16/45",
+        "-32/45",
+        "-32/45",
+        "16/15",
+        "176/45",
+        "64/9",
+        "-4624/45"
+      ],
+      "sample": 0
+    },
+    {
+      "W1408_coordinate": [
+        0,
+        1,
+        8
+      ],
+      "gauge_input": [
+        30,
+        28,
+        27
+      ],
+      "pivot": 5,
+      "row": [
+        "0",
+        "0",
+        "0",
+        "-64/45",
+        "0",
+        "-32/15",
+        "0",
+        "0",
+        "-352/9"
+      ],
+      "sample": 1
+    },
+    {
+      "W1408_coordinate": [
+        0,
+        1,
+        1
+      ],
+      "gauge_input": [
+        30,
+        9,
+        7
+      ],
+      "pivot": 1,
+      "row": [
+        "0",
+        "-16/45",
+        "0",
+        "32/45",
+        "128/45",
+        "-16/15",
+        "0",
+        "-1328/45",
+        "-1136/45"
+      ],
+      "sample": 5
+    }
+  ]
+}

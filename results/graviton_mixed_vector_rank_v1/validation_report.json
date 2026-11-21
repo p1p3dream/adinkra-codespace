@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 3.7983067539753392,
+      "report_sha256": "4ec74117a4157b7edb46219cfc6597266bbd3d578dcd6c85891a13fbe9dd3c40",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "cdb410c7696416c44930ccc601ae11a2374f633129430545efa261f9a0c4561a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "even_sector_nonzero": 0,
+        "odd_states": 32768,
+        "modular_rank": 31424,
+        "lowering_checks": 5260160,
+        "matrix_checks": 11979400,
+        "max_coefficient": 9240,
+        "max_matrix": 4730880,
+        "entire_odd_sector_spanned": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.8924016660312191,
+      "report_sha256": "4ec74117a4157b7edb46219cfc6597266bbd3d578dcd6c85891a13fbe9dd3c40",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "cdb410c7696416c44930ccc601ae11a2374f633129430545efa261f9a0c4561a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "even_sector_nonzero": 0,
+        "odd_states": 32768,
+        "modular_rank": 31424,
+        "lowering_checks": 5260160,
+        "matrix_checks": 11979400,
+        "max_coefficient": 9240,
+        "max_matrix": 4730880,
+        "entire_odd_sector_spanned": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.7260532910004258,
+      "report_sha256": "4ec74117a4157b7edb46219cfc6597266bbd3d578dcd6c85891a13fbe9dd3c40",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "cdb410c7696416c44930ccc601ae11a2374f633129430545efa261f9a0c4561a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "even_sector_nonzero": 0,
+        "odd_states": 32768,
+        "modular_rank": 31424,
+        "lowering_checks": 5260160,
+        "matrix_checks": 11979400,
+        "max_coefficient": 9240,
+        "max_matrix": 4730880,
+        "entire_odd_sector_spanned": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.6886684750206769,
+      "report_sha256": "4ec74117a4157b7edb46219cfc6597266bbd3d578dcd6c85891a13fbe9dd3c40",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "cdb410c7696416c44930ccc601ae11a2374f633129430545efa261f9a0c4561a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "even_sector_nonzero": 0,
+        "odd_states": 32768,
+        "modular_rank": 31424,
+        "lowering_checks": 5260160,
+        "matrix_checks": 11979400,
+        "max_coefficient": 9240,
+        "max_matrix": 4730880,
+        "entire_odd_sector_spanned": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/graviton_mixed_vector_rank_v1.cu": "080755b8c84bd943e61a43faa8b4a4dd7f364907091d6a400ee6071c8bd5ad3f",
+    "results/graviton_mixed_vector_rank_v1/probe": "ff17699974815f7a6def9cd4f29b894df6c9d82ed1733bbde9d41493cf72b1a6",
+    "scripts/run_graviton_mixed_vector_rank_v1.py": "8120424a90f83183f01eab83ef5e7311cdcf72d4a62afa94141a1a8a36d1d768",
+    "results/scalar_polynomial_graviton_descendants_v1/device.json.bin": "fe4f50543115ff9ff8ae10903c6411c06cf5bb7a6aa44141b4969b4bcc9ac6d9",
+    "results/graviton_repair_little_group_54_v2/sealed_report.json": "f6ca4431f62e78a653ba426fc4e99782000be921a8ff66557067bda46375da6a",
+    "cuda/graviton_repair_little_group_54_shared_v2.cuh": "1e507be25ecb3fe44978eed10fcbbb1de9ecf045ccfa2c5fee62691c916e6887",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "d91bd660195fbdd3a9b67d4d8acf212341be07d39fc35de860107045d3ef17fa",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050"
+  },
+  "graviton_mixed_vector_rank_verified": true,
+  "constraint_kernel_conditions_solved": false,
+  "irreducibility_proved": false
+}

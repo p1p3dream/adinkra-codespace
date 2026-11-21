@@ -1,0 +1,38 @@
+{
+  "BF_j_equals_minus_3_CGammaA_cells": 122880,
+  "embedding": "iota(w,s)=w-(1/3)j(s), j(s)_u=eta_u Gamma_u s. The W320+S32 old-A3 return is BF_old composed with iota.",
+  "first_longitudinal_numerator": {
+    "kind": "reverse",
+    "record": 0,
+    "spinor_nonzero": [
+      [
+        0,
+        6415200
+      ]
+    ]
+  },
+  "gauge_records_checked": 32768,
+  "input_binary_sha256": "89956d0fec1d843a98033ad962f4788a515e28d038e2e4723f3e99f56b41130f",
+  "input_records_checked": 127136,
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/p04_global_full_v1.fixture.json": "d217fcd57017adef901ca268576ebcb222f443808aa93d8c4387e16cbc229807",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_s32_global_spatial_a3_gpu_seal_v1.json": "024d0efa4ced3a6f06423cb1d9d55020eb7a206edf4b33708668ed2ae6cf1a0a",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_s32_new_gauge_graph_v1.json": "d1e9b22afe13dc06dba94ccb0bb7349f63227fac00dcd181c677dfddb9302c7b",
+    "scripts/offshell11/direct_p04_w320_s32_old_copy_identity_v1.py": "8ea28ccdd959406816b2531424ed3db09a894739750576fb3a7edb01e4abdeb6",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "longitudinal_numerator_nonzero_records": 42560,
+  "max_abs_longitudinal_numerator": 12997920,
+  "new_gauge_graph_under_iota": "The new gauge graph ((11P320)(p tensor chi), -3 Gamma_p chi) maps to 11 p tensor chi at p=e0.",
+  "old_copy_identity": "For every input record, iota(M_new)+Y_old is longitudinal at p=e0; the exact integer test is 3*(Y_old+W320_new)-j(S32_new)=0 on all 320 spatial vector-spinor coordinates.",
+  "old_spatial_A3_BF_exact_rank": 320,
+  "old_spatial_A3_BF_kernel": "The 32 time-vector-spinor coordinates, which are p tensor spinor at p=e0.",
+  "old_spatial_A3_BF_rank_mod_prime": 320,
+  "one_spatial_cell_mutation_detected": true,
+  "output_support_sha256": "c80b44c19867f9cbde5a9dbf1e32d329ab6510db6b4950667d4b3c4364aa3b21",
+  "passed": true,
+  "reverse_records_checked": 94368,
+  "schema": "direct-p04-w320-s32-old-copy-identity-v1",
+  "scope": "Exact old-three-form return factorization, BF spatial rank, and direct old-copy modulo-longitudinal identity for the tested P04 input family at p=e0. This proves the displayed repair is an old-gravitino duplicate on this interface, not that the entire enlarged multiplet is contractible or irreducible.",
+  "spatial_old_copy_identity_cells": 40683520
+}

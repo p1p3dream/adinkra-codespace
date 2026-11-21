@@ -1,0 +1,73 @@
+{
+  "b8_integer_terms": 45805,
+  "boundary": "Exact one-coordinate row. Promotion to full N intertwiner row relies on Spin9 equivariance, odd-radical parity and multiplicity-one of Hom(16,V9 tensor 672 tensor 84). Full source kernel at other radical grades remains separate.",
+  "exact_mixed_q3_control": {
+    "input_fock_state": 59294,
+    "nonzero_672_branch_support": 74,
+    "nonzero_complement_branch_support": 76,
+    "polynomial": "(B8_num-15360)(B8_num+84480)=0 on the mixed control",
+    "q3_support": 16
+  },
+  "first_two_fock_anchor": [
+    3,
+    188
+  ],
+  "old_B8_normalization": "B8_old=(L_v1+L_w1)*65/8=B8_Weyl_integer_numerator/16",
+  "passed": true,
+  "q3_projector": "product_(m=0..8,m!=3)((2q)^2-4m^2)",
+  "rows": [
+    {
+      "b8_numerator_anchor": [
+        -56535464118583296000,
+        0
+      ],
+      "n_old_residual_numerator_anchor": [
+        -75219892558626816000,
+        0
+      ],
+      "q3_anchor": [
+        1216434143232000,
+        0
+      ],
+      "q3_support": 204,
+      "source_support": 32
+    },
+    {
+      "b8_numerator_anchor": [
+        -56535464118583296000,
+        0
+      ],
+      "n_old_residual_numerator_anchor": [
+        -75219892558626816000,
+        0
+      ],
+      "q3_anchor": [
+        1216434143232000,
+        0
+      ],
+      "q3_support": 184,
+      "source_support": 30
+    },
+    {
+      "b8_numerator_anchor": [
+        -27122557412966400000,
+        0
+      ],
+      "n_old_residual_numerator_anchor": [
+        0,
+        0
+      ],
+      "q3_anchor": [
+        -1765791498240000,
+        0
+      ],
+      "q3_support": 204,
+      "source_support": 29
+    }
+  ],
+  "schema": "direct-splitting-grade14-strict-source-N-row-exact-v1",
+  "source_residual_row": "N X4=N X2 !=0; N X44=0",
+  "source_spinor": 0,
+  "third_fock_column": 63,
+  "vector_component": 0
+}

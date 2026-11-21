@@ -1,0 +1,63 @@
+{
+  "schema": "ph-null-bound-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.44988379601272754,
+  "input_frame": {
+    "path": "results/q2_ph24_degree_correct_v1/system297_sym2_frobenius_v2.bin",
+    "sha256": "dda8f6d7215ffc2487f219cfd183cf1c1b09e917edda9b8ce0b844306798ba63"
+  },
+  "factor_manifest_sha256": "624e6d002960cc8e3110dab1ff21f5ec97efe154ad21ba8a1e352987d972c606",
+  "binary_sha256": "e5e63d98f71f2b60b5e81a8882a1cf2a504354f99fbfcc3ef32e829b4f03526e",
+  "sources": [
+    {
+      "path": "cuda/ph_null_momentum_bound.cu",
+      "sha256": "b769e81b8eee21839acdb663941e5cd2f791bd1e61e13a338453dd1236e56137"
+    },
+    {
+      "path": "cuda/q2_ph24_physical_join.cu",
+      "sha256": "6a8e397715cdbb0d9e48698f6c2184f7f6ace87d5bef6088601afe17950ae101"
+    },
+    {
+      "path": "cuda/q2_ph24_sym2_highest.cu",
+      "sha256": "1cacfa489d95efc0016a119e9247cd3f5112e36d61d99c5850ce06a95cd98209"
+    },
+    {
+      "path": "cuda/common_parent_q2_dense_basis_cuda.cu",
+      "sha256": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13"
+    },
+    {
+      "path": "cuda/common_parent_q2_recoupler_sparse_solver_cuda.cu",
+      "sha256": "fcc6c7e1915f2aa893fb0129cc88c763a5f1a72e8923afd8be48cd84bb4e9e0f"
+    },
+    {
+      "path": "cuda/common_parent_q2_recoupler_sparse_solver.cuh",
+      "sha256": "65d88a6179426d7e36c60c806f91a3b3a6e01d21303504606545fb59b1c6371d"
+    },
+    {
+      "path": "scripts/run_ph_null_momentum_bound.py",
+      "sha256": "b8add5978e94f2b6eeea66c01089b06ce45855c4b01a71a379986f932f05609f"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/ph_null_bound_v1/device_report.json",
+      "sha256": "8f6a5d5f289bb6cbf379567b4ea5bcb16236c7b09431c19faff460981c1b067d"
+    },
+    {
+      "path": "results/ph_null_bound_v1/replay_report.json",
+      "sha256": "bf2f83f7a799de0ccc9d00bb06d82b7dd9352b9e08279b9db5f90994e19a7835"
+    }
+  ],
+  "null_zero_momentum_orders": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "does_not_assert": [
+    "global curvature vanishing",
+    "whole-complex exactness",
+    "unrestricted parent nonexistence",
+    "irreducibility"
+  ]
+}

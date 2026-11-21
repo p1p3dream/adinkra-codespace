@@ -1,0 +1,51 @@
+{
+  "schema": "11d-frozen-grade25-literal-spin9-highest-GPU-v1",
+  "prime": 257,
+  "inputs": {
+    "synthetic_control": true
+  },
+  "blocks": [
+    {
+      "doubled_highest_weight": [
+        6,
+        4,
+        2,
+        0
+      ],
+      "raw_target_with_redundant_U": 777,
+      "sampled_source_count": 65,
+      "input_sha256": "98e4f19f753514e248149833658e7d9b84c92a0b7e9005b6b49b9c2c750fa9b1",
+      "plan_sha256": "d12e1a63c647c3ee856a64870961b9958a56eace9f5c281b80ed9e8b384d832a",
+      "highest_weight_joint_target_ceiling": 65,
+      "highest_weight_target_multiplicities": {
+        "head": 65,
+        "T_b": 0,
+        "U": 0
+      },
+      "joint_rank_lower_bound": 51,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 777,
+        "columns": 65,
+        "graphs": 48,
+        "seconds": 0.007298,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 65,
+        "columns": 777,
+        "prime": 257,
+        "rank": 51,
+        "iteration": 0,
+        "load_seconds": 0.000125,
+        "setup_seconds": 0.143616,
+        "upload_seconds": 1.4e-05,
+        "solve_event_seconds": 0.080859,
+        "upload_and_solve_wall_seconds": 0.0809
+      },
+      "projected_u16_sha256": "bed24e47bedeb2374f504a8b1febb208407300479a0ef6b5bef824a9d8d04646"
+    }
+  ]
+}

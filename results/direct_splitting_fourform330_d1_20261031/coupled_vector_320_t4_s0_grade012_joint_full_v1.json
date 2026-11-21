@@ -1,0 +1,56 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_defect_full_v1.json": "0ac089969a24e0b80c1399e3fd1b29bd0a68ac8fdf6a3e74d40ab03aafa3d7f7",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_defect_full_v1.json.gz": "bf83e2828a8d6a0667c8e19d7115fea048856a55a8e8bac9ce124b7568f5f14d",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_grade01_joint_exact_v1.json": "441125d7ce3e8feda5036678d97ef03fc79ed0134dee17cd751b8aaf50ef8994",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_grade01_old_full_v1.json": "f6a9f499ce914147e7b96015d667110a07a04f75d0b5e70d4f17231ca9d5c5f4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_grade01_old_full_v1.json.gz": "721e76cca0312b7bff883bca53ec1d14205a181ec3889bc47f41e8f738c2d66c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k1_126_0_4_v1.json": "d18f995f2495e2abaf709efe72574b4328d59af850fb141c676579a8e53c2035",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k1_126_0_4_v1.json.gz": "30a99ed4bacf8c02ba64b80f3ff164c597754360b366dc0bf9a6755cc247834b",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k1_36_0_3_v1.json": "60d7edf8492e558a2bed7b6d707252e643e8ef1fe73c9ed3cc937b6f34955cbc",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k1_36_0_3_v1.json.gz": "184bb4726c5218a63ac425dc44c7895da2293db0191a883fc34c949d580e7c4d",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k2_84_0_13_v1.json": "f95c9eb11dfecbd09d07116c9915155f958ce3bdc6b0313d717756c6b666df9c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k2_84_0_13_v1.json.gz": "76408d6ace1eb3392050ef9c2f08a7bcf823214885ed692a0a2e326744abc28d",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s0_grade012_joint_full_v1.py": "f38464a1c6e5086257bea36cf89392a51e1a8b95cd1faf99e3f67f66af48b2f2"
+  },
+  "boundary": "Full-coordinate replay of the selected-derived second old correction. A nonzero grade-two residual is not a no-go; vector and higher-grade old channels remain available.",
+  "exact_integer_source_and_target": true,
+  "forward_records": 537306880,
+  "full_grade01_zero": true,
+  "full_nonzero_residual_by_grade": {
+    "2": 294400
+  },
+  "integer_scale_multiplier_of_original_defect": 1624,
+  "merged_groups": 3,
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_grade012_joint_full_v1.json.gz",
+  "payload_sha256": "f4f0217d87b501d08cd727c5a8ac1d5c7b6cb1d1265ff810ad88090c4b7841c1",
+  "schema": "coupled-vector-320-t4-s0-grade012-joint-full-v1",
+  "source_keys": 4884608,
+  "source_terms": 12,
+  "stats": [
+    {
+      "branch": "126",
+      "grade": 1,
+      "merged_terms": 4,
+      "source_assembly_L1_bound": 9767519614476288,
+      "source_keys": 667264
+    },
+    {
+      "branch": "36",
+      "grade": 1,
+      "merged_terms": 3,
+      "source_assembly_L1_bound": 7089699017834496,
+      "source_keys": 139520
+    },
+    {
+      "branch": "84n",
+      "grade": 2,
+      "merged_terms": 5,
+      "source_assembly_L1_bound": 72546458506149888,
+      "source_keys": 4077824
+    }
+  ],
+  "visited_full_target_keys": 10921856
+}

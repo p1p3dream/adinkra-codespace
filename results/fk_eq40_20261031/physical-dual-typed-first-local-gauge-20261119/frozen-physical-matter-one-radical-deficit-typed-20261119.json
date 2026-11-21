@@ -1,0 +1,114 @@
+{
+  "schema": "11d-frozen-physical-A3-socle-head-v1",
+  "input_sha256": {
+    "seed": "30c6484f474c59b4f8c4bcd27faa84c541c2b5d39874872dd4050e691f5f0868",
+    "descendant": "7c662f07ad9ba81912057b40f974af1280e89e7f3ae12201c4a4ac9d0802fb3b",
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "physical": "9e2e779c76293c87deddc7c8a23351b3033d0badb4870fdb4334e65a7f4f9372",
+    "verified": "e89f2cef5ea778064852bdab19de7722de299eaacff0e924bda4f35aa8910fa3",
+    "null_gauge": "691759fc9475fa129294c27adcb65daebbde77543df6cde7f404d5215c1d50ce",
+    "geometry": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c"
+  },
+  "Spin9_gamma_intertwiner_cells": 5184,
+  "target_transverse_A246_Fock3": [
+    "0",
+    "-1"
+  ],
+  "socle_only_physical_A3_preimage_excluded": true,
+  "first_radical_deficit_trial": {
+    "target_grade": 29,
+    "comparison_columns": [
+      "Gamma^j h_ij",
+      "Gamma^[jk] A_ijk",
+      "Gamma^[ijkl] A_jkl"
+    ],
+    "present_source_radical_degree": 15,
+    "literal_metric_shape_at_degree15": [
+      66,
+      16,
+      256,
+      3,
+      2
+    ],
+    "literal_metric_shape_at_degree16": [
+      66,
+      256,
+      3,
+      2
+    ],
+    "integer_input_scale": 6,
+    "integer_metric_scale": 16,
+    "metric_class_rank_phase_Qi_degree15": 1,
+    "metric_class_rank_phase_Qi_degree16": 0,
+    "combined_metric_class_rank_Qi": 1,
+    "combined_metric_and_top_A3_rank_Qi": 2,
+    "top_matter_replay": {
+      "strict_plan_sha256": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+      "all_transverse_target_checks": 64512,
+      "raw_single_radical_terms": 18837504,
+      "canonical_terms": 939456,
+      "accumulation_bound": 67505356800,
+      "transverse_A3_output_ratios_after_removing_common_phase": [
+        [
+          "-349184",
+          "0"
+        ],
+        [
+          "6269952",
+          "0"
+        ],
+        [
+          "-8835072",
+          "0"
+        ]
+      ]
+    },
+    "top_Rarita_replay": {
+      "Rarita_output_selector": {
+        "Fock_state": 1,
+        "vector_axis": 2,
+        "spinor": 30
+      },
+      "selector_Fock_coordinates_checked": 768,
+      "canonical_terms": 80018,
+      "strict_Rarita_output_ratios_after_removing_common_phase": [
+        [
+          "-258104/3",
+          "0"
+        ],
+        [
+          "4068400",
+          "0"
+        ],
+        [
+          "-6778352",
+          "0"
+        ]
+      ],
+      "normalization": "Shared A factor i/2 removed; d_raw/sqrt(i); strict Rarita projection is (-15 I+WT)T2/540; compare psi_raw/sqrt(i)=-2 v.",
+      "signed_accumulation_bound": 547069722624
+    },
+    "relative_normalization_test": {
+      "normalized_simultaneous_matter_lift": true,
+      "exact_rank_realification_augmented": 6,
+      "exact_rank_realification": 6,
+      "remaining_complex_parameters": 0,
+      "witness_input_coefficients_with_shared_phase_removed": [
+        [
+          "2263/5733955584",
+          "0"
+        ],
+        [
+          "-3733/17201866752",
+          "0"
+        ],
+        [
+          "-1081/3822637056",
+          "0"
+        ]
+      ]
+    },
+    "selected_whole_scope": "Three Spin(9) invariant source choices at grade 29 with radical degree at least 15, for the fixed strict weight-three A3 branch."
+  },
+  "scope": "Reduced or radical-annihilated heads are excluded for all regular vector-compatible three-form maps. The degree-15 trial uses the fixed homogeneous strict extraction; degrees 13 and 14 are not checked."
+}

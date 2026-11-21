@@ -1,0 +1,51 @@
+{
+  "all_tail_RHS_entries_match": true,
+  "backward_replay": {
+    "free_variables": 64,
+    "mode": "backward",
+    "prime": 257,
+    "rhs_width": 2,
+    "sparse_pivots": 84,
+    "variables": 148,
+    "wall_seconds": 6.941e-05
+  },
+  "comparison_scope": "Actual signed root matrix reduced at this field; nonhomogeneous RHS with known free values.",
+  "forward_replay": {
+    "mode": "forward",
+    "original_rows": 418,
+    "prime": 257,
+    "rhs_width": 2,
+    "row_updates": 618,
+    "sparse_pivots": 84,
+    "tail_rows": 98,
+    "wall_seconds": 9.8211e-05
+  },
+  "full_original_equations_verified": true,
+  "input_sha256": {
+    "basis.plan": "a0c324602a813f95c58110ec3af2cda538d7738e478dafe9ab3bdd4c9c021694",
+    "original-rhs.bin": "f92f3b7fa108a5bcd639bdc42d501ab9914c7c2fdf28952131466a32f565d1d3",
+    "original.coo": "afd8beff7c150835801d17d14562be196c487a0f1f91e7c050c403b6f35981db",
+    "reference-tail.coo": "f0aa4450da3bb086653288c53f30b92490f75ef5e5790c3fc9b3bc1fd018fd2f",
+    "rhs.trace": "e55b53378b5827ef0d936a70d728ede5f2af6b01fb0495c477f73df5039a800c",
+    "solution.bin": "c93f36911e2bffd0fa63a221e149972e51fa7108a001f2b0871f27fe0d1c4b73"
+  },
+  "mutated_pivot_RHS_detected_rows": 14,
+  "plan_bytes_identical": true,
+  "recovered_planted_solution": true,
+  "sparse_peel": {
+    "columns": 148,
+    "load_seconds": 0.000120261,
+    "peak_nonzero": 1244,
+    "peel_seconds": 0.000114321,
+    "prime": 257,
+    "proportional_rows_removed": 130,
+    "row_updates": 618,
+    "rows": 418,
+    "sparse_rank": 84,
+    "tail_columns": 64,
+    "tail_nonzero": 374,
+    "tail_rows": 98,
+    "wall_seconds": 0.000331883
+  },
+  "tail_bytes_identical": true
+}

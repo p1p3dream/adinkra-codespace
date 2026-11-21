@@ -1,0 +1,46 @@
+{
+  "BF_nonzero_cells_on_all_spatial_A3_rows": 11520,
+  "boundary": "Time-containing old A3 outputs, other auxiliary copies, new-W320 gauge descent, full momentum polynomial, auxiliary-auxiliary closure and other new fermion irreps remain open.",
+  "checked_cells_per_copy": 696960,
+  "consequence": "The entire symmetrized form1-to-spatial-old-A3 reverse cross is reachable by one explicit W320 auxiliary source at p=e0. This is a quotient-projected reverse-block identity, not a gauge-compatible or full old-A3 closure solution.",
+  "exact_copy0_identity": "BF_old Y_form1_copy0 = 0 on the spatial old-A3 quotient",
+  "exact_copy1_identity": "BF_old Y_form1_copy1 = (297/40) BF_old P320 M0 on the spatial old-A3 quotient",
+  "first_nonzero_scaled_cell": [
+    0,
+    0,
+    2,
+    175,
+    [
+      0,
+      -78408,
+      -24
+    ]
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_reverse_spatial_separator_v1_invalidation.json": "e02ea84cdca33fde5d2b03bd1a20893152e4f0ad2ad67897fcd8e119913be138",
+    "scripts/offshell11/direct_splitting_p04_w320_reverse_spatial_full_v2.py": "9060565227fffb460ce40bff37bb088e56537a111f16f5c65f26e0139af869cb",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa",
+    "scripts/offshell11/p04_w320_form_multiblock_gauge.py": "f0f900e605bf3f3e9b36b807b368ef9ca256002240130b75be4b4b8de5fa9572"
+  },
+  "mismatches": [
+    0,
+    0
+  ],
+  "momentum": "e0",
+  "mutation": "Increasing one old copy1 target cell by +1 after the 4840 scaling breaks its exact ratio to the W320 column.",
+  "nonzero_cells_old_copy0_old_copy1_W320_source": [
+    0,
+    14336,
+    14336
+  ],
+  "normalization": "Archived form1 Y coefficients have common denominator 4840; P320 map is accumulated as 11 P320. Exact rational divisors are restored before equality.",
+  "passed": true,
+  "schema": "direct-splitting-p04-w320-reverse-spatial-full-v2",
+  "source_map": "P320 of raw Clifford order (A,p,u) from the six form1-to-W320 order family",
+  "supersedes": "The one-order W320 spatial separator v1 was invalid because it omitted the second charge ordering; see the immutable invalidation sidecar.",
+  "symmetric_two_orderings": "BF_beta Y_alpha plus BF_alpha Y_beta, including alpha=beta doubled",
+  "target": "all 120 spatial old-A3 quotient triples, both auxiliary form1 copies, all 528 unordered charge pairs and 11 form1 axes"
+}

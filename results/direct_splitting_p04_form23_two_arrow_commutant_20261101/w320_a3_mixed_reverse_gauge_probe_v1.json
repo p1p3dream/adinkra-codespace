@@ -1,0 +1,54 @@
+{
+  "archived_old_path_gauge_contributions": {
+    "form1": "-81/10",
+    "form2": "-3",
+    "form3": "9/2",
+    "hook1": "0",
+    "hook2": "18/5",
+    "hook3": "3"
+  },
+  "archived_old_path_gauge_residual": "0",
+  "consequence": "The displayed particular mixed reverse-only identity does not preserve this fixed old gauge seed. This does not exclude other points in the reverse-solution affine space or contributions from other auxiliary irreps.",
+  "copy_contributions": [
+    {
+      "copy": 0,
+      "degree_one_return_times_degree_zero_source": "27/44",
+      "degree_zero_return_times_degree_one_source": "171/44",
+      "sum": "9/2"
+    },
+    {
+      "copy": 1,
+      "degree_one_return_times_degree_zero_source": "-567/22",
+      "degree_zero_return_times_degree_one_source": "567/22",
+      "sum": "0"
+    }
+  ],
+  "gauge_seed": {
+    "new_source_charge": 0,
+    "old_auxiliary_charge": 0,
+    "old_gauge_spinor": 14
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_a3_mixed_reverse_form3_copy0_slice_v1.json": "4a85b608ab770e4197de46fef022c45ab1a3ef3d423d69277472395f4f94bfa9",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_a3_mixed_reverse_form3_copy1_slice_v1.json": "e453844ff1c53220740ac30acd1cb43156e3700350c2f0f6cb979e4120660ccb",
+    "scripts/offshell11/direct_p04_w320_a3_mixed_reverse_gauge_probe_v1.py": "7c60a92c09b2511f9b676bb9e88060d0df019d48da26704872daa5280b890825",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "momentum": "e0",
+  "particular_reverse_only_solution_gauge_residual": "9/2",
+  "passed": true,
+  "return_charge": 0,
+  "schema": "direct-p04-w320-a3-mixed-reverse-gauge-probe-v1",
+  "scope": "One selected old-gauge seed and one particular reverse-only mixed solution, not a full joint gauge/reverse feasibility test.",
+  "spatial_old_A3_output": {
+    "boson": 175,
+    "triple": [
+      3,
+      4,
+      5
+    ]
+  }
+}

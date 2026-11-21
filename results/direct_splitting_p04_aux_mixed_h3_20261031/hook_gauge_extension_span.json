@@ -1,0 +1,223 @@
+{
+  "charge_pair": [
+    0,
+    0
+  ],
+  "columns": [
+    "frozen_old",
+    "U",
+    "M",
+    "V",
+    "negative_identity"
+  ],
+  "dependency_sha256": {
+    "scripts/offshell11/p04_hook_gauge_extension_rank.py": "71e2d365a905a252af8d06f86e20d09d47984c36572024aee7656504a4417d24",
+    "scripts/offshell11/p04_new_fermion1408_gamma2_aa_span.py": "e00ee2fc7f0602fba9c199c35004eb44ff87e1921c63feeca4f9afdf67799faa",
+    "scripts/offshell11/p04_new_fermion1408_hook3_form1_gauge_rank.py": "440b35b605cc481320d0cb6388fc4fbd162695152bfc9a945b12efec577a975f",
+    "scripts/offshell11/p04_new_fermion1408_hook_fixed_rank.py": "dfc8488274a8fbd6cb184b28200bce01674093d1428349abe55b4e7f4355ad1e"
+  },
+  "momentum": "e0",
+  "passed": true,
+  "scope": "Complete 605 pure-hook source-coordinate fixed-pair response. Fixed frozen-old and negative-identity coefficients must BOTH equal one. STF54 has a rank-drop but fails that endpoint condition; spatial-hook320 passes it. Neither is a Q-stable gauge complex or full closure.",
+  "source_sha256": "96551500954b5d5778f01a8f6b39e378f347d375c212141968f6a6dcb743b0a5",
+  "spatial_hook320_direct_gauge_stability_witness": {
+    "charge": 0,
+    "coefficient_denominator": 160,
+    "conclusion": "Not in unchanged old gravitino gauge K_psi(e0)=e0 tensor S32; a direct gauge extension requires additional fermion gauge or altered Y.",
+    "first_transverse_cells": [
+      [
+        46,
+        -1008
+      ],
+      [
+        112,
+        -72
+      ],
+      [
+        151,
+        -72
+      ],
+      [
+        182,
+        -72
+      ],
+      [
+        219,
+        72
+      ],
+      [
+        250,
+        72
+      ],
+      [
+        285,
+        -72
+      ],
+      [
+        316,
+        -72
+      ],
+      [
+        351,
+        72
+      ]
+    ],
+    "transverse_nonzero_count": 9
+  },
+  "spatial_hook320_extension": {
+    "endpoint_pairs_for_kernel_basis": [
+      [
+        "-80/243",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "exact_all_row_relation_checks": 1408,
+    "fixed_old_coefficient_one_and_negative_identity_one_compatible": true,
+    "gauge_rank": 375,
+    "kernel": [
+      [
+        "-80/243",
+        "-19/126",
+        "-145/21",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "3/560",
+        "27/56",
+        "0",
+        "1"
+      ]
+    ],
+    "one_cell_old_mutation_detected": true,
+    "response_rank": 3,
+    "scanned_nonzero_rows": 704,
+    "some_relation_has_nonzero_old_column": true,
+    "witnesses": [
+      [
+        0,
+        55,
+        [
+          "729/10",
+          "0",
+          "0",
+          "24",
+          "0"
+        ]
+      ],
+      [
+        55,
+        55,
+        [
+          "-1701/2",
+          "-1440",
+          "72",
+          "0",
+          "-27"
+        ]
+      ],
+      [
+        65,
+        56,
+        [
+          "-189/2",
+          "400",
+          "-40/9",
+          "-40/27",
+          "0"
+        ]
+      ]
+    ]
+  },
+  "stf54_direct_gauge_stability_witness": {
+    "charge": 0,
+    "coefficient_denominator": 160,
+    "conclusion": "Not in unchanged old gravitino gauge K_psi(e0)=e0 tensor S32; a direct gauge extension requires additional fermion gauge or altered Y.",
+    "first_transverse_cells": [
+      [
+        46,
+        -5040
+      ],
+      [
+        81,
+        -5040
+      ]
+    ],
+    "transverse_nonzero_count": 2
+  },
+  "stf54_extension": {
+    "endpoint_pairs_for_kernel_basis": [
+      [
+        "-8/1377",
+        "1"
+      ]
+    ],
+    "exact_all_row_relation_checks": 8082,
+    "fixed_old_coefficient_one_and_negative_identity_one_compatible": false,
+    "gauge_rank": 109,
+    "kernel": [
+      [
+        "-8/1377",
+        "-11/510",
+        "2/17",
+        "123/1360",
+        "1"
+      ]
+    ],
+    "one_cell_old_mutation_detected": true,
+    "response_rank": 4,
+    "scanned_nonzero_rows": 8082,
+    "some_relation_has_nonzero_old_column": true,
+    "witnesses": [
+      [
+        10,
+        65,
+        [
+          "320",
+          "0",
+          "560/243",
+          "12800/729",
+          "0"
+        ]
+      ],
+      [
+        56,
+        65,
+        [
+          "-580",
+          "800/9",
+          "-1360/243",
+          "-6400/729",
+          "0"
+        ]
+      ],
+      [
+        65,
+        65,
+        [
+          "-180",
+          "-800",
+          "640/9",
+          "0",
+          "-80/3"
+        ]
+      ],
+      [
+        74,
+        89,
+        [
+          "-90",
+          "0",
+          "-40/9",
+          "0",
+          "0"
+        ]
+      ]
+    ]
+  }
+}

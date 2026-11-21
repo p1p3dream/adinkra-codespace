@@ -1,0 +1,26 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/theta9_target_highest_j4_128.json": "1471a78349650857f8c66298025f9a23267d6e9a3a31bf4b041db537feda18c0",
+    "results/direct_splitting_fourform330_d1_20261031/theta9_target_highest_j4_16.json": "f8b7d6f34848f51f8219c9c64c95999980653b20ec9f83670b9dab6303e63a02",
+    "results/direct_splitting_fourform330_d1_20261031/theta9_target_highest_j5_128.json": "8346fae11c3481a953fdd5000bd11c4d37740ca03020340e09f3be787dd7bdc1",
+    "results/direct_splitting_fourform330_d1_20261031/theta9_target_highest_j5_16.json": "939f31f1582fe114102ca6447052f72627a023a788f0a3665e81235cd753e2c4",
+    "results/direct_splitting_fourform330_d1_20261031/theta9_target_j4_j5_swap_independent_audit.json": "db9fe77634b03e5adabb38198bc903f1b1f9ad8c31de458cc570300ea61c02ac"
+  },
+  "passed": true,
+  "schema": "direct-splitting-fourform330-theta9-j5-seed-swap-independent-audit-v1",
+  "scope": "All j5 highest seed coefficients exactly equal signed +1 factor swaps of independently audited j4 seeds; the complete raising-operator permutation is separately audited. Physical W320 pairing and theta10 lift remain separate.",
+  "types": [
+    {
+      "highest_copies": 16,
+      "seed_terms_exactly_swapped": 557054,
+      "signed_swap_coefficient": 1,
+      "type": "16"
+    },
+    {
+      "highest_copies": 36,
+      "seed_terms_exactly_swapped": 715610,
+      "signed_swap_coefficient": 1,
+      "type": "128"
+    }
+  ]
+}

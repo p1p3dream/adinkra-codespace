@@ -1,0 +1,41 @@
+{
+  "exact_receiver_support": 964706,
+  "literal_D25_row_zero_readout": [
+    "-6267051885/137984",
+    "0"
+  ],
+  "new_rank_with_top_normalization": 55,
+  "old_constraint_rows_independent": 54,
+  "old_normalization_relation_residual": [
+    "-417803459/45816399616801297863278592",
+    "0"
+  ],
+  "proof": "The new column has zero top and upper entries by grade. Only D25 row 0 has nonzero coefficient among the six D25 rows of the certified normalization relation, and that entry is nonzero. Hence the old constraints plus normalization have full row rank in the enlarged source.",
+  "receiver_denominator": 62114532480000,
+  "schema": "11d-frozen-Maxwell-D25-old-obstruction-broken-v1",
+  "scope": "This removes the old six-probe obstruction, not the whole degree-25 band or lower physical equations.",
+  "upper_witness_unchanged_before_degree25": true,
+  "verified_full_device_vectors": [
+    {
+      "D25_entry": 112,
+      "i": 16,
+      "nonzero_projected_coordinates": 959058,
+      "p": 257,
+      "projected_vector_sha256": "f81db4afb6166e1e18f51dbe84b7822dfbe867bdb123f412efbe18690910279c"
+    },
+    {
+      "D25_entry": 112,
+      "i": 241,
+      "nonzero_projected_coordinates": 959058,
+      "p": 257,
+      "projected_vector_sha256": "f81db4afb6166e1e18f51dbe84b7822dfbe867bdb123f412efbe18690910279c"
+    },
+    {
+      "D25_entry": 227,
+      "i": 64,
+      "nonzero_projected_coordinates": 960576,
+      "p": 241,
+      "projected_vector_sha256": "e536660568f6e7c18f236abbb2b2b0403d06373e0cecc01fb6f9244e3c693ad6"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.37590018997434527,
+      "report_sha256": "d91829bf7bfb0ee1f6a6d89c69f29607f37a1e61009a72c47f3c5cdae4d8e6a4",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "ae79a789831d838fe76a19e5d3491dda0ef276c75461f96dcc55ffa396b439bd",
+      "result": {
+        "passed": true,
+        "tensor_bad": 0,
+        "contraction_bad": 0,
+        "tensor_checks": 35577630,
+        "contraction_checks": 3025,
+        "negative_controls": 3025,
+        "rows": 55,
+        "columns": 55,
+        "right_inverse_scale": 10,
+        "null_fiber_rank": 55,
+        "uniform_polynomial_right_inverse_constructed": false,
+        "source_normalization_joined": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3210255310405046,
+      "report_sha256": "d91829bf7bfb0ee1f6a6d89c69f29607f37a1e61009a72c47f3c5cdae4d8e6a4",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "ae79a789831d838fe76a19e5d3491dda0ef276c75461f96dcc55ffa396b439bd",
+      "result": {
+        "passed": true,
+        "tensor_bad": 0,
+        "contraction_bad": 0,
+        "tensor_checks": 35577630,
+        "contraction_checks": 3025,
+        "negative_controls": 3025,
+        "rows": 55,
+        "columns": 55,
+        "right_inverse_scale": 10,
+        "null_fiber_rank": 55,
+        "uniform_polynomial_right_inverse_constructed": false,
+        "source_normalization_joined": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.1936949259834364,
+      "report_sha256": "d91829bf7bfb0ee1f6a6d89c69f29607f37a1e61009a72c47f3c5cdae4d8e6a4",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "ae79a789831d838fe76a19e5d3491dda0ef276c75461f96dcc55ffa396b439bd",
+      "result": {
+        "passed": true,
+        "tensor_bad": 0,
+        "contraction_bad": 0,
+        "tensor_checks": 35577630,
+        "contraction_checks": 3025,
+        "negative_controls": 3025,
+        "rows": 55,
+        "columns": 55,
+        "right_inverse_scale": 10,
+        "null_fiber_rank": 55,
+        "uniform_polynomial_right_inverse_constructed": false,
+        "source_normalization_joined": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.1809676419943571,
+      "report_sha256": "d91829bf7bfb0ee1f6a6d89c69f29607f37a1e61009a72c47f3c5cdae4d8e6a4",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "ae79a789831d838fe76a19e5d3491dda0ef276c75461f96dcc55ffa396b439bd",
+      "result": {
+        "passed": true,
+        "tensor_bad": 0,
+        "contraction_bad": 0,
+        "tensor_checks": 35577630,
+        "contraction_checks": 3025,
+        "negative_controls": 3025,
+        "rows": 55,
+        "columns": 55,
+        "right_inverse_scale": 10,
+        "null_fiber_rank": 55,
+        "uniform_polynomial_right_inverse_constructed": false,
+        "source_normalization_joined": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/constrained_scalar_hook31000_null_v1.cu": "c8dcab4ce5eb442526fb700a8ec7369fd9eea6029d70f6120851d9b1fc7ab875",
+    "results/constrained_scalar_hook31000_null_v1/probe": "504324e8e33cab73054b40e891e5f7ae79c966ddd28210927e8fd05e6db58256",
+    "scripts/run_constrained_scalar_hook31000_null_v1.py": "8ada57d4eaaaa53f3f86717a420b09ece8420d3ea46414fb93f71d0554d86fff",
+    "docs/constrained-construction-hook31000-null-frozen-gate-20260913.md": "6a9afca54ad4f8c22e15e108a3a291d4c89d490d2705480bd4d1391d0099990a",
+    "cuda/constrained_scalar_hook31000_seed_v2.cu": "f9ec3b1071a13e474d44899a3ceb3e62bb87cfef63f0b606e538b438161f0866",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "abstract_null_fiber_rank_verified": true,
+  "uniform_polynomial_right_inverse_constructed": false,
+  "source_normalization_joined": false,
+  "irreducibility_proved": false
+}

@@ -1,0 +1,145 @@
+{
+  "archived_ranks_retained_as_diagnostic_only": true,
+  "archived_translation_chevalley_failures": 304,
+  "boundary": "The profile repairs identified convention defects and supplies a vector-gauge-invariant hook response. The p3 half is the inner contraction only, not the combined total p3 D12 curvature symbol; at that bidegree the outer derivative contracting the inner wedge also contributes. The embedded p2 half is the leading wedge-wedge response for this fixed homogeneous source block. Neither the prefix rank nor this receipt settles the 77-column kernel or completes F/K.",
+  "canary_columns": [
+    0
+  ],
+  "canary_p3_and_embedded_p2_all_three_primes_byte_repeat": true,
+  "corrected_full_77_calculation_in_progress_at_capture": true,
+  "corrected_p2_gpu_rank_first_three_only": 3,
+  "corrected_translation_chevalley_failures": 0,
+  "hook_gauge_pbw_counts_mode_degree_checked_wedge_momentum_trace_first": [
+    [
+      0,
+      2,
+      212960,
+      18880,
+      0,
+      0,
+      352
+    ],
+    [
+      0,
+      5,
+      1788864,
+      215040,
+      0,
+      0,
+      352
+    ],
+    [
+      1,
+      2,
+      212960,
+      0,
+      0,
+      0,
+      18446744073709551615
+    ],
+    [
+      1,
+      5,
+      1788864,
+      0,
+      0,
+      0,
+      18446744073709551615
+    ],
+    [
+      2,
+      2,
+      212960,
+      0,
+      0,
+      0,
+      18446744073709551615
+    ],
+    [
+      2,
+      5,
+      1788864,
+      0,
+      0,
+      0,
+      18446744073709551615
+    ]
+  ],
+  "hook_scope": "C Gamma_I in the primal stream has the correct raw spinor transport before projection; it is a candidate geometric invariant, not the completed physical F.",
+  "independent_Rust_old_hook_witnesses": [
+    {
+      "D_descending": [
+        17,
+        0
+      ],
+      "X": 2,
+      "Xi": 1,
+      "coordinate": [
+        [
+          0,
+          1
+        ],
+        0
+      ],
+      "value": "9/440"
+    },
+    {
+      "D_descending": [
+        24,
+        0
+      ],
+      "X": 5,
+      "Xi": 1,
+      "coordinate": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        0
+      ],
+      "value": "3i/154"
+    }
+  ],
+  "input_sha256": {
+    "cuda/fk_p2_gaussian_rank_v1.cu": "6c7fdfd5146a3f2ca2ee5998dd1ebaf67440ac4d424e605659becd825e93d730",
+    "cuda/fk_primal_hook_gauge_pbw_v1.cu": "7579cad9db6613c568227208a135bfbb670095d7a0581d8db8beaa19b8e22de6",
+    "cuda/fk_vector_gradient_hook_variance_v1.cu": "18b8e3f4ad3ca418c7e5c9cc758263d837925d1526cef54902bc997850312fce",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/canary/checkpoint.json.gz": "7de7335895d7252dd1c43c6de1fdb6296fd2f9c0e37db1775320520f41aae53a",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/canary/manifest.json": "69e105d5c01168c871a28d5940037c0f37dba5f86ee50ec428f37ad45c5e61a3",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/canary/replay-reports.json": "12b01172471fd1408cc3f5f828bb84130800e470d5198d0883b93185c6aceb08",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/canary/reports.json": "5a43929e03e0723bb3118421b42a2fc62bb6bebed3da4e60c5d942e938f1c228",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/canary/run.txt": "84f9bd9af95070b30ededb57b4d725c38cf476a76ecc44086eee12f86b8acc52",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/compile-inputs.txt": "74b8f5981dafc7e9825625ec1190394bcc430d16639301cb65b2b5b3bf26823c",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/hook-gpu/memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/hook-gpu/memcheck.txt": "fcdca9dd9fe58cc907bee07bad0db4f7cad8af7d1eca637f1277d5e95b3e16e0",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/hook-gpu/normal.txt": "fcdca9dd9fe58cc907bee07bad0db4f7cad8af7d1eca637f1277d5e95b3e16e0",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/hook-gpu/racecheck.log": "91dbb142f8feb8786cd6fde6ac035e816b67db14e4b7b400a01386ec106b75c4",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/hook-gpu/racecheck.txt": "fcdca9dd9fe58cc907bee07bad0db4f7cad8af7d1eca637f1277d5e95b3e16e0",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/hook-gpu/replay.txt": "fcdca9dd9fe58cc907bee07bad0db4f7cad8af7d1eca637f1277d5e95b3e16e0",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/hook-gpu/synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/hook-gpu/synccheck.txt": "fcdca9dd9fe58cc907bee07bad0db4f7cad8af7d1eca637f1277d5e95b3e16e0",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/profile.patch": "aebbd0f9ac876cb677116162e1913ed4cdc79b7adc7eba6b64165e700b1ddad7",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/rank-gpu/dependent.txt": "ae5c93e7943f009475049b51bc09669547d369abce8438fe38d46f5f4ecd9888",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/rank-gpu/prefix-index.json": "646d0259fb9c3409353f945207b0eb11de721315ca097b5c2c1d1b580f56a1b6",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/rank-gpu/prefix.txt": "cce0347531210ee9922ba61ed8678e2cbd60a51ff6ad2e95cac44788cbbd7b28",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/rank-gpu/single.txt": "93fd35d71588eac35c871ebc4f6ece6a37d1f9c1d4ae8de3d56debdb5b31d27e",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/run-remaining.sh": "75ebc0f297268622d448857061ac26c7cfa717253e3b7e3132d29b78689c8ba0",
+    "results/fk_eq40_20261031/primal-p3-variance-audit/translation.json": "581a3790f1a9c86c0ea074182237f06bad69a059a3962a794b20382135df1a14",
+    "scripts/fk/export_primal_p2_rank_rows.py": "c3b4e2bf1a7dd0aba8522e4eebecb0638469cb662bb02a63062cbabe95118847",
+    "scripts/fk/seal_primal_p3_variance_preflight.py": "6e5d0232b732a511b02159ddc0e2186678181864f2ca0995c7d8ebdb50a092df"
+  },
+  "passed": true,
+  "primal_hook_annihilates_vector_gauge_and_gamma_trace": true,
+  "profile": {
+    "base_commit": "9aba1e8",
+    "column_magic": "ADFXP3P1",
+    "gpu_binary_sha256": "1384b3e69c05bffc3838e4a1755d722e5e1d182e0b1446458c4436f3e6474d18",
+    "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4"
+  },
+  "remaining_group_runner": "stonkbot:~/adynkra-runs/primal-p3-preflight.rvmCoJ",
+  "schema": "fk-primal-p3-variance-preflight-v1",
+  "translation_entries_checked_per_table": 112640
+}

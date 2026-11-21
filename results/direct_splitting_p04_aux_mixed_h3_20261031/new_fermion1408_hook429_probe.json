@@ -1,0 +1,30 @@
+{
+  "gamma_trace": "tau(W)_b=sum_a Gamma_a W_ab",
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "scripts/offshell11/p04_aux429_projector.py": "bd58fd365f3b8cf56c49bcd92d8d468c8a93f5c4a504e93a127e08c59ac45a06"
+  },
+  "operator_identity": "tau i = 9 I + j t, t j=11 I; eigenvalues 9 on W320 and 20 on S32",
+  "passed": true,
+  "projected_Lambda2S_basis_checks": 1760,
+  "projected_source_nonzero_terms": 55,
+  "projector": "P1408 = I - (1/9)i tau + (1/180)i j t tau",
+  "projector_exact_trace": "1408",
+  "projector_rank": 1408,
+  "representation": "W1408=ker tau in Lambda2 V tensor S",
+  "return": "C Gamma_i contraction followed by integral hook429 Young/trace projector",
+  "return_charge": 0,
+  "return_exact_value": "256/9",
+  "return_hook_coordinate": "(i,a,b)=(0,1,2)",
+  "right_inclusion": "i(phi)_ab=eta_a Gamma_a phi_b - eta_b Gamma_b phi_a",
+  "scope": "Explicit nonzero hook429-to-W1408-to-hook429 matrix element at p=e0 with exact gamma-trace projection. It is not an A/K_A quotient rank, gauge descent, simultaneous P04 correction, or full closure witness.",
+  "source_hook429": {
+    "A_0_12": 2,
+    "A_1_02": 1,
+    "A_2_01": -1,
+    "charge_spinor": 0,
+    "momentum": "e0"
+  },
+  "tau_i_basis_checks": 352,
+  "unprojected_mutation_value": "40"
+}

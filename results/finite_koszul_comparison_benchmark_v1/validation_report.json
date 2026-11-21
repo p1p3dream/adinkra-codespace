@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.4224639539606869,
+      "report_sha256": "bc11ba4bfa5f24a7063fba80e4bd3e27ac93892ffe02a14f90e8be45d1ac6f6a",
+      "log_sha256": "c8eb2f05ea946ed11c3f0eedee593a757f8fa97e7f3cd6bf9c66132a7da83365",
+      "payload_sha256": "77672c7de2d4306925e7f57e5a2a627487d882e23034e83e204f80d658407048",
+      "result": {
+        "passed": true,
+        "scope": "Two-generator complete-intersection sign and finite-circuit benchmark only",
+        "prime": 65521,
+        "coefficient_checks": 197568,
+        "expected_checks": 197568,
+        "overflow": 0,
+        "chain_bad": 0,
+        "source_bad": 0,
+        "tail_bad": 0,
+        "normalization_bad": 0,
+        "square_bad": 0,
+        "wrong_sign_controls": 8,
+        "eleven_dimensional_coefficient_replay": false,
+        "source_pairing_transport": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3242671309853904,
+      "report_sha256": "bc11ba4bfa5f24a7063fba80e4bd3e27ac93892ffe02a14f90e8be45d1ac6f6a",
+      "log_sha256": "c8eb2f05ea946ed11c3f0eedee593a757f8fa97e7f3cd6bf9c66132a7da83365",
+      "payload_sha256": "77672c7de2d4306925e7f57e5a2a627487d882e23034e83e204f80d658407048",
+      "result": {
+        "passed": true,
+        "scope": "Two-generator complete-intersection sign and finite-circuit benchmark only",
+        "prime": 65521,
+        "coefficient_checks": 197568,
+        "expected_checks": 197568,
+        "overflow": 0,
+        "chain_bad": 0,
+        "source_bad": 0,
+        "tail_bad": 0,
+        "normalization_bad": 0,
+        "square_bad": 0,
+        "wrong_sign_controls": 8,
+        "eleven_dimensional_coefficient_replay": false,
+        "source_pairing_transport": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.18095364701002836,
+      "report_sha256": "bc11ba4bfa5f24a7063fba80e4bd3e27ac93892ffe02a14f90e8be45d1ac6f6a",
+      "log_sha256": "055d23271e9918c072b1b97de177f38be185f0325ecdb35f9b3577997f91f241",
+      "payload_sha256": "77672c7de2d4306925e7f57e5a2a627487d882e23034e83e204f80d658407048",
+      "result": {
+        "passed": true,
+        "scope": "Two-generator complete-intersection sign and finite-circuit benchmark only",
+        "prime": 65521,
+        "coefficient_checks": 197568,
+        "expected_checks": 197568,
+        "overflow": 0,
+        "chain_bad": 0,
+        "source_bad": 0,
+        "tail_bad": 0,
+        "normalization_bad": 0,
+        "square_bad": 0,
+        "wrong_sign_controls": 8,
+        "eleven_dimensional_coefficient_replay": false,
+        "source_pairing_transport": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.18195811100304127,
+      "report_sha256": "bc11ba4bfa5f24a7063fba80e4bd3e27ac93892ffe02a14f90e8be45d1ac6f6a",
+      "log_sha256": "055d23271e9918c072b1b97de177f38be185f0325ecdb35f9b3577997f91f241",
+      "payload_sha256": "77672c7de2d4306925e7f57e5a2a627487d882e23034e83e204f80d658407048",
+      "result": {
+        "passed": true,
+        "scope": "Two-generator complete-intersection sign and finite-circuit benchmark only",
+        "prime": 65521,
+        "coefficient_checks": 197568,
+        "expected_checks": 197568,
+        "overflow": 0,
+        "chain_bad": 0,
+        "source_bad": 0,
+        "tail_bad": 0,
+        "normalization_bad": 0,
+        "square_bad": 0,
+        "wrong_sign_controls": 8,
+        "eleven_dimensional_coefficient_replay": false,
+        "source_pairing_transport": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/finite_koszul_comparison_benchmark.cu": "6697e9de502bfe0e7bcd08354c3c08fb1b008d03a3ab1628257e9031d4a40135",
+    "results/finite_koszul_comparison_benchmark_v1/probe": "1df6326191e7fbf602a9c78d1d05a1afb5e5709a55ccd2e4d51c90afd2bb5742",
+    "scripts/run_finite_koszul_comparison_benchmark.py": "18cb33d190f7ad8b67df60bcb09c31a2b4c935541f450f86bc1a0aa7920f5889"
+  },
+  "eleven_dimensional_coefficient_replay": false,
+  "source_pairing_transport": false
+}

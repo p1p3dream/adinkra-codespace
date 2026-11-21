@@ -1,0 +1,169 @@
+{
+  "all_spatial_A3_gauge_return_basis_cells_zero": 122880,
+  "exact_graph": "At p=e0, W320 component = (11 P320)(e0 tensor chi), S32 component = -3 Gamma0 chi, with chi reconstructed as W320 time-component divided by 10.",
+  "first_nonzero": {
+    "alpha_beta_epsilon": [
+      0,
+      0,
+      0
+    ],
+    "gauge_flat_index": 0,
+    "parameter_nonzero": [
+      [
+        0,
+        197328
+      ]
+    ]
+  },
+  "first_rank_basis_rows": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      12,
+      12
+    ],
+    [
+      13,
+      13
+    ],
+    [
+      14,
+      14
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      19,
+      19
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      21,
+      21
+    ],
+    [
+      22,
+      22
+    ],
+    [
+      23,
+      23
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      25,
+      25
+    ],
+    [
+      26,
+      26
+    ],
+    [
+      27,
+      27
+    ],
+    [
+      28,
+      28
+    ],
+    [
+      29,
+      29
+    ],
+    [
+      30,
+      30
+    ],
+    [
+      31,
+      31
+    ]
+  ],
+  "gauge_coordinate_rows_checked": 32768,
+  "input_binary_sha256": "89956d0fec1d843a98033ad962f4788a515e28d038e2e4723f3e99f56b41130f",
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_full_e0.json": "cef9b1e8d38c51d90175a1721aab35a5c4aa9dabed4d50c4b5e683cd7a49d8aa",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/p04_global_full_v1.fixture.json": "d217fcd57017adef901ca268576ebcb222f443808aa93d8c4387e16cbc229807",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_s32_global_spatial_a3_gpu_seal_v1.json": "024d0efa4ced3a6f06423cb1d9d55020eb7a206edf4b33708668ed2ae6cf1a0a",
+    "scripts/offshell11/direct_p04_w320_s32_new_gauge_graph_v1.py": "39c31927a5082da60940b36fc8fe8b63e3e52252fd0601564c03d6828b4559a7",
+    "scripts/offshell11/direct_splitting_p04_w320_projected_gauge_rank_search.py": "5bc36237df61cb0bcf68a59b269a1fb8b70aabd241180ae33d5d9c4f1ed88c09",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "joint_new_fermion_gauge_image_rank": 32,
+  "max_abs_new_gauge_parameter": 469248,
+  "new_S32_image_rank": 32,
+  "new_W320_image_rank": 32,
+  "new_gauge_parameter_rank_mod_prime": 32,
+  "nonzero_new_gauge_image_rows": 27392,
+  "one_cell_S32_mutation_detected": true,
+  "output_support_sha256": "c80b44c19867f9cbde5a9dbf1e32d329ab6510db6b4950667d4b3c4364aa3b21",
+  "passed": true,
+  "schema": "direct-p04-w320-s32-new-gauge-graph-v1",
+  "scope": "Exact gauge-image graph at p=e0 for all 32768 minimal old-gauge coordinate triples, plus a separate 122880-cell check that its 32-spinor basis lies in the kernel of the complete spatial old-A3 return. It identifies a possible new-fermion gauge module, not a complete gauge complex or supersymmetry closure."
+}

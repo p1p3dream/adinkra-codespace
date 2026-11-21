@@ -1,0 +1,53 @@
+{
+  "P1760_squared_equals_13P_cases": 6,
+  "all55_Lie_return_covariance_checks": 220,
+  "case_source_return_support": [
+    {
+      "case": "nonnull_transverse",
+      "channels": [
+        {
+          "projected_W_nonzero_cells": 40,
+          "return_hook_nonzero_cells": 12
+        },
+        {
+          "projected_W_nonzero_cells": 40,
+          "return_hook_nonzero_cells": 12
+        }
+      ]
+    },
+    {
+      "case": "null_transverse",
+      "channels": [
+        {
+          "projected_W_nonzero_cells": 0,
+          "return_hook_nonzero_cells": 0
+        },
+        {
+          "projected_W_nonzero_cells": 8,
+          "return_hook_nonzero_cells": 4
+        }
+      ]
+    },
+    {
+      "case": "null_mixed",
+      "channels": [
+        {
+          "projected_W_nonzero_cells": 0,
+          "return_hook_nonzero_cells": 0
+        },
+        {
+          "projected_W_nonzero_cells": 4,
+          "return_hook_nonzero_cells": 4
+        }
+      ]
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/w1760_275_low_slice.json": "0d8b8844bc0740843fa0bf33a5e2674a60b94044d37b2d7c11e56a63afff4f9a"
+  },
+  "null_quotient_inference_valid": false,
+  "passed": true,
+  "primary_sha256": "0d8b8844bc0740843fa0bf33a5e2674a60b94044d37b2d7c11e56a63afff4f9a",
+  "schema": "p04-w1760-275-low-slice-independent-audit-v1",
+  "scope": "Checks six projected source supports, P\u00b2=13P, and all55 Lorentz Lie generators on four nonzero W sources with dual symmetric slots and covariant hook return. The producer null quotient comparison used an e0 gauge basis, not the actual null K_A(p), so no null quotient incompatibility is inferred. A\u2192W gauge descent, full Hom basis and Q closure are not certified."
+}

@@ -1,0 +1,70 @@
+{
+  "executables": {
+    "gpu_sketch257": "ec98b39c977b7958f8de84b4cd9e0894746961595048c3b06ade680228de6b4f",
+    "peel": "b4623fdd4879fd99767626417d32b7f4360c7e2b47013aee2369df60fd333385"
+  },
+  "layout_sha256": "e4d4f257a1de464691c55974d1ed17dca3eb352802b58c81518102c83057319a",
+  "results": {
+    "H25": {
+      "columns": 167056,
+      "gpu": {
+        "columns": 12000,
+        "input_nonzero": 5501484,
+        "lanes": 4,
+        "prime": 257,
+        "rank_event_seconds": 1.073849,
+        "rank_lower_bound": 11589,
+        "seed": 709825,
+        "setup_seconds": 0.131906,
+        "sketch_event_seconds": 0.008585,
+        "sketch_rows": 12128,
+        "source_rows": 162709,
+        "stop_rank": 11589,
+        "wall_seconds": 1.235364
+      },
+      "input_sha256": "8b0e960c64668473ea03278660f89af4c1aee1ad5fbfd0682628d30d88a217f7",
+      "peel": {
+        "columns": 167056,
+        "load_seconds": 0.243151,
+        "peak_nonzero": 10571521,
+        "peel_seconds": 5.29217,
+        "prime": 257,
+        "proportional_rows_removed": 189463,
+        "row_updates": 6445812,
+        "rows": 727628,
+        "sparse_rank": 155056,
+        "tail_columns": 12000,
+        "tail_nonzero": 5501484,
+        "tail_rows": 162709,
+        "wall_seconds": 6.03069
+      },
+      "prime": 257,
+      "rank": 166645,
+      "rows": 727628,
+      "tail_sha256": "cc8b10e537960dd4c56172fb15147c4111b6fb541a3ddb10b2feafcf00c123cf"
+    },
+    "scale26": {
+      "columns": 112,
+      "input_sha256": "36e8c6721bf312c6b89b78b12d8db5e613249b5ce3acd2d81e7c4d4dff521e7b",
+      "peel": {
+        "columns": 112,
+        "load_seconds": 0.00010722,
+        "peak_nonzero": 898,
+        "peel_seconds": 0.000108421,
+        "prime": 257,
+        "proportional_rows_removed": 0,
+        "row_updates": 945,
+        "rows": 322,
+        "sparse_rank": 108,
+        "tail_columns": 0,
+        "tail_nonzero": 0,
+        "tail_rows": 0,
+        "wall_seconds": 0.000277141
+      },
+      "prime": 257,
+      "rank": 108,
+      "rows": 322,
+      "tail_sha256": "c21ac436d099fb24ca32b539103ce52f404aac8f48f869d19e6b2d17c1af268b"
+    }
+  }
+}

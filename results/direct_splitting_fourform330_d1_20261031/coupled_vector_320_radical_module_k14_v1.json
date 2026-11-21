@@ -1,0 +1,57 @@
+{
+  "boundary": "Exact lowered modules and weightwise Gram inverses at radical degree 14. This supplies factorized band inputs, not the scalar operator, readout or DVR result.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k14_v1.json": "29edd9868d6d1708575f534c91d354fd5f9fb71a799a5bef54378f3e7ba05b3c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_hodge_band_duality_v1.json": "920eda40a030cedd4fa1c4c34f4aab8954b83613a820eb1fc96b4653443b6075",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_fk_degree2_84_survivor_grade4_scalar_basis_v1.py": "0751b8e3508181ff2cb7d8fa2cd64dbb4b61ab2383238ec154bf26afdce23a53",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_morita_source_scalar_n0_v1.py": "05b1559f3125449f8ee107eb5efc59e3cf0fd451e35084c8f2bebac32c898433",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_radical_module_upper_v1.py": "6f182222e791e2090e9eb1b21706c0979f9fde7749882ff11a5ace0aa3790ff5",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_source_scalar_n1_v1.py": "0f9f7d46682efa00ab67a45db4dab6249c908936cbfc78efec535261a8678cda",
+    "scripts/offshell11/p06_grade24_h3_type768_highest_gate.py": "3e6e611bddeac4225762422212355601aee70934bf8932dbed14c89b449f3fad"
+  },
+  "passed": true,
+  "radical_degree": 14,
+  "schema": "coupled-vector-320-radical-module-k14-v1",
+  "shards": [
+    {
+      "dependent_lowering_paths": 21,
+      "dimension": 36,
+      "gram_inverse_nonzero_cells": 48,
+      "gram_nonzero_cells": 42,
+      "highest_weight": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "maximum_weight_space_dimension": 4,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k14_irrep0_v1.json.gz",
+      "payload_sha256": "55ff95af5b92c9d26303c3533ce9faa31da6f773513afead5d1dfb915d8135d2",
+      "radical_irrep_index": 0,
+      "uncompressed_payload_bytes": 5992,
+      "uncompressed_payload_sha256": "ba02b427aa88634aedf91f9373b371bb3c4557b9dbb0b2cbb6e4f78b9fd251a9",
+      "weight_spaces": 33,
+      "zero_lowering_paths": 88
+    },
+    {
+      "dependent_lowering_paths": 86,
+      "dimension": 84,
+      "gram_inverse_nonzero_cells": 140,
+      "gram_nonzero_cells": 124,
+      "highest_weight": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "maximum_weight_space_dimension": 4,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k14_irrep1_v1.json.gz",
+      "payload_sha256": "eb9f13fe8eb2def6d8083670d25a9e8c4e8ceaf90d771f3211c6be7cf28cf32e",
+      "radical_irrep_index": 1,
+      "uncompressed_payload_bytes": 11631,
+      "uncompressed_payload_sha256": "67b21ed89baa48334731c3bf7498a7612dea6ab03825349dcd7f87580503e7af",
+      "weight_spaces": 65,
+      "zero_lowering_paths": 167
+    }
+  ]
+}

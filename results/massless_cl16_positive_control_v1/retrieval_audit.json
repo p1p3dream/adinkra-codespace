@@ -1,0 +1,43 @@
+{
+  "schema": "supersymmetry-certificate-retrieval-audit-v1",
+  "passed": true,
+  "report_sha256": "dd164c77b9e720f1636e0c842a8c4f1e89d2464d303e3776b9dd7cdfbcd89dfe",
+  "binary_sha256": "f73ce9a5688a4e13043574a4a70b5759351dcbb4603992fa66ca0ec5a5632122",
+  "verified_artifacts": [
+    {
+      "path": "cuda/massless_cl16_positive_control.cu",
+      "sha256": "a7aa92731842fa903f09693da9ac54d9e99e3dcca82ac2727f56a9981a8f695a"
+    },
+    {
+      "path": "results/massless_cl16_positive_control_v1/device_report.json",
+      "sha256": "fd3df64b76fec9a253256ee9b448914be916312660995944083c3f90035aebfd"
+    },
+    {
+      "path": "results/massless_cl16_positive_control_v1/replay_report.json",
+      "sha256": "fd3df64b76fec9a253256ee9b448914be916312660995944083c3f90035aebfd"
+    },
+    {
+      "path": "results/massless_cl16_positive_control_v1/device_report.json.bin",
+      "sha256": "3584a86b48d85b54612b9fd4e3be4c620efcbd56c2e922db47b3640031ebca85"
+    },
+    {
+      "path": "results/massless_cl16_positive_control_v1/replay_report.json.bin",
+      "sha256": "3584a86b48d85b54612b9fd4e3be4c620efcbd56c2e922db47b3640031ebca85"
+    }
+  ],
+  "sanitizer": [
+    {
+      "tool": "memcheck",
+      "log_sha256": "f0a10220be1f5c5f20fd450ce33838ee7b6a01c612abd13dce2b537f1968e991",
+      "report_sha256": "fd3df64b76fec9a253256ee9b448914be916312660995944083c3f90035aebfd",
+      "scope": "full replay"
+    },
+    {
+      "tool": "racecheck",
+      "log_sha256": "8668198b354813a0ffba34fa8abffe33894178195b86894de43e99bf6d972f75",
+      "report_sha256": "fd3df64b76fec9a253256ee9b448914be916312660995944083c3f90035aebfd",
+      "scope": "full replay"
+    }
+  ],
+  "boundary": "Integrity and exact-replay audit. Mathematical scope remains the scope of each receipt and its accompanying proof."
+}

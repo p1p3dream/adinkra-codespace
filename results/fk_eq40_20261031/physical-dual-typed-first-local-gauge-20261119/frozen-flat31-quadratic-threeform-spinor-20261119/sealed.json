@@ -1,0 +1,40 @@
+{
+  "PBW_degree": 31,
+  "exact_lifts": {
+    "32": {
+      "input_sha256": {
+        "band-stage.json": "c0f0f3309ffac9d3f4ba2a9e882ebf360a5da2fdf49ea6b0b2fa98d80a79a69c",
+        "operands.npz": "ddf80b6a3aa94aa52c654e99aac11c9e8b60a94e9f710caa3dc5915c4ce55534",
+        "spinor-exact-witness.json": "df5eb52eb2249950b7e799e578b9b6eb42abbba135f1c06c7007a6de9749fb29"
+      },
+      "lift_coefficients": 5,
+      "metric_quotient_rows": 10872,
+      "source_covariants": 25,
+      "three_form_rows": 9544
+    },
+    "3520": {
+      "input_sha256": {
+        "band-stage.json": "7358e595d44f4879fbf0cb94bdc91af01f642958f7e242bf7b0d9644d2f1f435",
+        "operands.npz": "72479c92e79af2f56fc4751a27e206de125bbb6a4b1c9ca372141146791db2a6",
+        "spinor-exact-witness.json": "c4b1d735570caf750c018b23bedd17d266d338dab294a04ef38fa39816bf37d9"
+      },
+      "lift_coefficients": 58,
+      "metric_quotient_rows": 47646,
+      "source_covariants": 92,
+      "three_form_rows": 46044
+    }
+  },
+  "momentum_degrees_covered": [
+    0,
+    1,
+    2
+  ],
+  "schema": "frozen-flat-pbw31-quadratic-image-complete-v1",
+  "scope": "Pure PBW31 only, on the full reduced shell. No assertion for other grades, mixed PBW outputs, or independent off-shell K.",
+  "target_and_image_dimensions": [
+    0,
+    0,
+    3552
+  ],
+  "target_classification_sha256": "8768dd3a143ed111152d95f8867865888914fd393e8bdd840b9bcc224754987b"
+}

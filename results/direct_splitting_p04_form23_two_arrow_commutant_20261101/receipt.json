@@ -1,0 +1,298 @@
+{
+  "blocks": [
+    {
+      "P_A_trace": [
+        [
+          "2/11",
+          "-2/11"
+        ],
+        [
+          "-9/11",
+          "9/11"
+        ]
+      ],
+      "XY_exact_rank": 5,
+      "XY_kernel_vector": [
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "1"
+      ],
+      "X_exact_rank": 4,
+      "X_independent_rows": [
+        {
+          "input": [
+            0,
+            0
+          ],
+          "output": [
+            0,
+            0,
+            0
+          ],
+          "row": [
+            "2/11",
+            "9/11",
+            "-1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "input": [
+            0,
+            0
+          ],
+          "output": [
+            1,
+            0,
+            0
+          ],
+          "row": [
+            "-9/11",
+            "9/11",
+            "0",
+            "0",
+            "-1",
+            "0"
+          ]
+        },
+        {
+          "input": [
+            0,
+            0
+          ],
+          "output": [
+            0,
+            10,
+            31
+          ],
+          "row": [
+            "2/11",
+            "-2/11",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "input": [
+            0,
+            0
+          ],
+          "output": [
+            1,
+            10,
+            31
+          ],
+          "row": [
+            "-9/11",
+            "-2/11",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "X_kernel_vectors": [
+        [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "2/11",
+          "-2/11",
+          "-9/11",
+          "9/11"
+        ]
+      ],
+      "Y_first_independent_row": {
+        "P32Y": "387/2662",
+        "YPA": "1233/121",
+        "charge": 0,
+        "copy": 0,
+        "difference": "-26739/2662",
+        "input_form_axes": [
+          0,
+          1
+        ],
+        "output_spinor": 0,
+        "output_vector": 0,
+        "six_variable_row": [
+          "387/2662",
+          "-32067/2662",
+          "1440/121",
+          "0",
+          "1827/121",
+          "0"
+        ]
+      },
+      "all_X_intertwining_checked_cells": 38720,
+      "form_rank": 2,
+      "target_dimension": 110
+    },
+    {
+      "P_A_trace": [
+        [
+          "3/11",
+          "-3/11"
+        ],
+        [
+          "-8/11",
+          "8/11"
+        ]
+      ],
+      "XY_exact_rank": 5,
+      "XY_kernel_vector": [
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "1"
+      ],
+      "X_exact_rank": 4,
+      "X_independent_rows": [
+        {
+          "input": [
+            0,
+            0
+          ],
+          "output": [
+            0,
+            0,
+            14
+          ],
+          "row": [
+            "3/11",
+            "8/11",
+            "-1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "input": [
+            0,
+            0
+          ],
+          "output": [
+            1,
+            0,
+            14
+          ],
+          "row": [
+            "-8/11",
+            "8/11",
+            "0",
+            "0",
+            "-1",
+            "0"
+          ]
+        },
+        {
+          "input": [
+            0,
+            0
+          ],
+          "output": [
+            0,
+            45,
+            16
+          ],
+          "row": [
+            "-3/11",
+            "3/11",
+            "0",
+            "-1",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "input": [
+            0,
+            0
+          ],
+          "output": [
+            1,
+            45,
+            16
+          ],
+          "row": [
+            "8/11",
+            "3/11",
+            "0",
+            "0",
+            "0",
+            "-1"
+          ]
+        }
+      ],
+      "X_kernel_vectors": [
+        [
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "3/11",
+          "-3/11",
+          "-8/11",
+          "8/11"
+        ]
+      ],
+      "Y_first_independent_row": {
+        "P32Y": "-3/22",
+        "YPA": "-27/22",
+        "charge": 0,
+        "copy": 0,
+        "difference": "12/11",
+        "input_form_axes": [
+          0,
+          1,
+          2
+        ],
+        "output_spinor": 14,
+        "output_vector": 0,
+        "six_variable_row": [
+          "-3/22",
+          "-114/11",
+          "21/2",
+          "0",
+          "9/4",
+          "0"
+        ]
+      },
+      "all_X_intertwining_checked_cells": 116160,
+      "form_rank": 3,
+      "target_dimension": 330
+    }
+  ],
+  "common_consequence": "Each form55/form165 two-copy X-only commutant has rank4 on six unknowns and admits an old trace32/traceless320 split. One direct Y first-jet row raises rank to5, leaving only common scalar identity. The frozen form11 block independently does the same. Thus no zero-momentum Lorentz-equivariant projector on the old fermion can separate 32 from320 while commuting with these frozen arrows.",
+  "derivative_mixing_boundary": "Y has momentum degree1 and no degree0 return term in the frozen P04 candidate. Hence its degree1 commutator uses only zero-momentum projector blocks; positive momentum-degree projector corrections enter at degree2 or higher. Changed arrows, extra fermions, gauge quotients and full auxiliary closure remain untested.",
+  "gamma_source_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "passed": true,
+  "schema": "direct-splitting-p04-form23-two-arrow-first-jet-commutant-v1",
+  "script_sha256": "54337a34e37600f4c4de072a9072e1c8fb831a06f484e9b592c2e7d304091f3c",
+  "source_isotypic_bridge": "Constant Lorentz-equivariant X maps each source W-isotypic summand into only the matching auxiliary W^2; independently certified full target ranks110/330 make those restrictions surjective. Off-block auxiliary derivative mixing therefore cannot cancel their degree-zero X equations.",
+  "source_sha256": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+  "x_gate_sha256": "c617cbbe60a7e649362313ce29d5d7aa956582c799bd33d4a11c1af60d20e898"
+}

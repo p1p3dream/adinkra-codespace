@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 4.123518617008813,
+      "report_sha256": "7dbc56100fc82dd4a35e78082391fe0483b9a91f561a6e1ee4751c14d4269270",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "e0efe94aa0eede3b0e0b0dc75d7166c2cd2ce1d1d4671f5d016ec00c19073299",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 6,
+        "ambient_rows": 1101762,
+        "PBW_nodes": 16,
+        "wedge_terms": 36690056,
+        "max_abs": 1890000,
+        "full_Bianchi_verified": false,
+        "abstract_redefinition_chain_verified": true,
+        "Cartesian_normalization_joined": false,
+        "chain_bad": 0,
+        "chain_controls": 2589122,
+        "chain_checks": 6610572,
+        "ratio_numerator": -5,
+        "ratio_denominator": 1
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 1.3926732639665715,
+      "report_sha256": "7dbc56100fc82dd4a35e78082391fe0483b9a91f561a6e1ee4751c14d4269270",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "e0efe94aa0eede3b0e0b0dc75d7166c2cd2ce1d1d4671f5d016ec00c19073299",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 6,
+        "ambient_rows": 1101762,
+        "PBW_nodes": 16,
+        "wedge_terms": 36690056,
+        "max_abs": 1890000,
+        "full_Bianchi_verified": false,
+        "abstract_redefinition_chain_verified": true,
+        "Cartesian_normalization_joined": false,
+        "chain_bad": 0,
+        "chain_controls": 2589122,
+        "chain_checks": 6610572,
+        "ratio_numerator": -5,
+        "ratio_denominator": 1
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.5649966720375232,
+      "report_sha256": "7dbc56100fc82dd4a35e78082391fe0483b9a91f561a6e1ee4751c14d4269270",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "e0efe94aa0eede3b0e0b0dc75d7166c2cd2ce1d1d4671f5d016ec00c19073299",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 6,
+        "ambient_rows": 1101762,
+        "PBW_nodes": 16,
+        "wedge_terms": 36690056,
+        "max_abs": 1890000,
+        "full_Bianchi_verified": false,
+        "abstract_redefinition_chain_verified": true,
+        "Cartesian_normalization_joined": false,
+        "chain_bad": 0,
+        "chain_controls": 2589122,
+        "chain_checks": 6610572,
+        "ratio_numerator": -5,
+        "ratio_denominator": 1
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.5489780450006947,
+      "report_sha256": "7dbc56100fc82dd4a35e78082391fe0483b9a91f561a6e1ee4751c14d4269270",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "e0efe94aa0eede3b0e0b0dc75d7166c2cd2ce1d1d4671f5d016ec00c19073299",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 6,
+        "ambient_rows": 1101762,
+        "PBW_nodes": 16,
+        "wedge_terms": 36690056,
+        "max_abs": 1890000,
+        "full_Bianchi_verified": false,
+        "abstract_redefinition_chain_verified": true,
+        "Cartesian_normalization_joined": false,
+        "chain_bad": 0,
+        "chain_controls": 2589122,
+        "chain_checks": 6610572,
+        "ratio_numerator": -5,
+        "ratio_denominator": 1
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "cuda/vector_parent_highest_support.cuh": "33bdb2cd51148b393b4315e77cd09f9ac3db549ebfe8c49fa1cd2c4e99f456fb",
+    "cuda/vector_parent_redefinition_chain.cu": "8328d12a49a7262ae29f535f39b11ad5a26467df73c4bbd7aa602388153e1b0e",
+    "cuda/vector_parent_source_dag.cu": "f9dbe0770bea32722e2fefe905ebadb9379d6664199b2d457dc417d9fae00802",
+    "results/spinor_y_noncartan_highest_v1/10002_copy1_memcheck.json.plan.bin": "c88904d200e1df5948e83987925be311b2dbabab92af0123089b3c239ddf4e6c",
+    "results/spinor_y_noncartan_highest_v1/validation_report.json": "d64b807e02a021f60e384f7394d99c758364cfb7b1a72c34418249cd6386fc8a",
+    "results/vector_parent_redefinition_chain_v1/probe": "06f0e569bf4bdd179d628858517c496f952521482ae9432fdd5432b0b60a2e34",
+    "results/vector_parent_redefinition_highest_v1/00001_copy1_memcheck.json.bin": "40742556a069305d3099f173d6e9e6140b730e7efa2d879834248cf80f81062e",
+    "results/vector_parent_redefinition_highest_v1/00001_copy2_memcheck.json.bin": "14b3a5352b075d22c344da7664e2648f58b05d41b2917f426dfa7ec746eaa1e0",
+    "results/vector_parent_redefinition_highest_v1/01001_copy1_memcheck.json.bin": "46229344196269dfed97bee6ee06772be018bbd160e6359f9a91a8b8094bbd2e",
+    "results/vector_parent_redefinition_highest_v1/01001_copy2_memcheck.json.bin": "4ed7f03330cfd71da18fcba4763ac53c77ac6d72bdf80d7d56a8eb715ff19386",
+    "results/vector_parent_redefinition_highest_v1/10001_copy1_memcheck.json.bin": "2c65b9e6d821e53b80e4ce35cfea5e2853b9a1e7b1308c30428e6b3e9c8e6f39",
+    "results/vector_parent_redefinition_highest_v1/20001_copy1_memcheck.json.bin": "4d95ab1ae768f0f9a54a961fecb02926f73e83175ebef323c7fd7a2425903ccf",
+    "results/vector_parent_redefinition_highest_v1/validation_report.json": "c3f866f27a421b5c551cd2d7f0a46835b2e31ef7378a2f98c35f752e7ebcaee0",
+    "results/vector_parent_redefinition_x_images_v1/memcheck.json.bin": "1c7335f1597c4618c3d44932330cac1bf6d3f3d31639ee61e8a1240a43ccb4da",
+    "results/vector_parent_redefinition_x_images_v1/validation_report.json": "b447a3d30406e4a59aa27878bbfc05f48c759bcfa5cbc868821a90b5a9eacb49",
+    "scripts/run_vector_parent_redefinition_chain.py": "df4e226d8d65cb499917f94683bd171a85717035bf6ef34513a75203c6f361fd"
+  },
+  "source_column_order": [
+    [
+      "00001",
+      1
+    ],
+    [
+      "00001",
+      2
+    ],
+    [
+      "10001",
+      1
+    ],
+    [
+      "01001",
+      1
+    ],
+    [
+      "01001",
+      2
+    ],
+    [
+      "20001",
+      1
+    ]
+  ],
+  "prototype_only": true,
+  "full_Bianchi_verified": false,
+  "boundary": "Normalized abstract zero-momentum redefinition chain on the six selected source maps only. The physical Cartesian coefficient conversion, momentum-dependent completion and unrestricted deformation cohomology are not certified."
+}

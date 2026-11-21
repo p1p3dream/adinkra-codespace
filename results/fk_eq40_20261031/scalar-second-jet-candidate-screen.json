@@ -1,0 +1,47 @@
+{
+  "boundary": "Excludes adding a scalar-only, momentum-degree-zero, antisymmetric two-D three-form to A3=cP40 against the p2-compensated Eq25 frame for the full independent scalar source. Does not identify physical A3 or gravitino; higher derivatives, momentum-dependent maps and different extraction are outside the test.",
+  "candidate": "sum_{gamma<delta} (Gamma_[abc] C)_{gamma delta} D_[gamma D_delta] Psi",
+  "candidate_dQ_curl_cells_checked": 10560,
+  "candidate_dQ_curl_nonzero_epsilon_rows": 30,
+  "candidate_nonzero_control": {
+    "epsilon": 16,
+    "fourform": [
+      0,
+      2,
+      3,
+      10
+    ],
+    "imaginary": "-1/2"
+  },
+  "candidate_p_e2_positive_control": {
+    "epsilon": 0,
+    "nonzero_fourform_cells": 7
+  },
+  "candidate_same_cell": {
+    "epsilon": 16,
+    "fourform": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "imaginary": "0"
+  },
+  "clifford_payload_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "derivative_convention": "D=partial_theta+(i/2)(C Gamma(p))theta; Q=partial_theta-(i/2)(C Gamma(p))theta",
+  "eq25_basis_sha256": "7177015d342a70cdf56915817929d32db8eeff1ce0853e73a5d0e5974060e8e8",
+  "eq25_scalar_frame_first_witness": {
+    "epsilon": 16,
+    "fourform": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "imaginary": "-3/32"
+  },
+  "eq25_scalar_frame_nonzero_epsilon_rows": 30,
+  "momentum_for_obstruction": "e0",
+  "schema": "fk-scalar-second-jet-candidate-screen-v1",
+  "source_scalar_first_jet": "Psi=theta_0, with D_0 Psi at theta=0 equal to 1"
+}

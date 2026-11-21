@@ -1,0 +1,103 @@
+{
+  "all_five_regular_sections_fhat_l330_identically_zero": true,
+  "all_old_fourform_l330_outputs_even_radical_parity": true,
+  "boundary": "No scalar image through the specified Fhat L330 readout in the fixed physical-factor old-vector/four-form plus hook429 scalar source degrees at most two. This is not a theorem about higher source degrees, another curvature readout, derivative-mixing parents outside this module, C_sigma source membership, or irreducibility.",
+  "complete_gamma_four_external_coordinates_checked": 330,
+  "diagonal_gamma_four_coordinates": 168,
+  "input_sha256": {
+    "docs/constrained-construction-scalar14-primitive-sign-result-20260913.md": "8629eea6a50cff08c217098f52c1355de006dba166f31e66dff484f36c1e50b7",
+    "docs/constrained-construction-scalar14-sl2-compression-audit-20260913.md": "871cc52b31f4ebfd5bfea8b1cc7c674883ebeda5af452b0fe8d1bfb40b08ed38",
+    "results/constrained_construction_scalar14_image_generator_v1/normal.json": "023d7fe36314d8dbb2c588bd3f9916acf4c39f3e6460a7ea5022e4bbf8b31ef8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k2_v1.json": "b6f8e9539522722d40c3fb8a0de922389a9cfa0607c5012089fdf92f0d791e08",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_morita_source_scalar_n0_v1.json": "d02bf8a533eec6c25b43a3047ce15d651c1e33d7772cd3021ac9b4c2d3f2a1bf",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_source_scalar_n1_v1.json": "1b735834ef0d6773574cef69bbd490b6a57d1ce73894996bc90eddfd098b8123",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_degree02_form_head_full_scalar_image_zero_v1.json": "23972e0ff3c84f4190bf2977b3cb51e482600bca12b9a9dc49ef17cb7904c469",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_degree02_mixed_regular_screen_v1.json": "d25c828f3e2d6fe938ced11b1bf1452bf00cbf7b44fea2585f6bcb6a9980f762",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_degree02_polynomial_lifts_v1.json": "c6cbeb43ffdea4ac9e9611950a0b5460518e7d14bdea74feb4a8c624c17cdabc",
+    "scripts/offshell11/certify_hook429_degree02_kernel_scalar_image_zero_v1.py": "712f2be0edd3febbb32a5cc5fb97308c7d9f85e5817bff79013aee690e985d53",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_gamma_trace_identity_v1.py": "14cf9be6429c4fd19d58a7b32a8cdef44a617a4e9d00bf065ac3554628b63009",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_source_spinor_factor_physical_v1.py": "5ca2a55cab2397a7a53f1214f113c23bc1633ac63ef8bca7d43fe4f5803a8941",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_jet_witness.py": "29fa56131dfa08be6bab80c772ed9aca7e42190012b4e29a48c670cc16d6099d"
+  },
+  "mixed_gamma_four_coordinates": 162,
+  "old_fourform_columns": [
+    {
+      "external_coordinates": 168,
+      "external_null_legs": 1,
+      "gamma_four_block": "diagonal",
+      "old_column": 0,
+      "output_radical_parity": "even",
+      "source_radical_degree": 0
+    },
+    {
+      "external_coordinates": 168,
+      "external_null_legs": 1,
+      "gamma_four_block": "diagonal",
+      "old_column": 1,
+      "output_radical_parity": "even",
+      "source_radical_degree": 0
+    },
+    {
+      "external_coordinates": 126,
+      "external_null_legs": 0,
+      "gamma_four_block": "mixed",
+      "old_column": 2,
+      "output_radical_parity": "even",
+      "source_radical_degree": 1
+    },
+    {
+      "external_coordinates": 36,
+      "external_null_legs": 2,
+      "gamma_four_block": "mixed",
+      "old_column": 5,
+      "output_radical_parity": "even",
+      "source_radical_degree": 1
+    },
+    {
+      "external_coordinates": 168,
+      "external_null_legs": 1,
+      "gamma_four_block": "diagonal",
+      "old_column": 7,
+      "output_radical_parity": "even",
+      "source_radical_degree": 2
+    },
+    {
+      "external_coordinates": 168,
+      "external_null_legs": 1,
+      "gamma_four_block": "diagonal",
+      "old_column": 13,
+      "output_radical_parity": "even",
+      "source_radical_degree": 2
+    },
+    {
+      "external_coordinates": 168,
+      "external_null_legs": 1,
+      "gamma_four_block": "diagonal",
+      "old_column": 14,
+      "output_radical_parity": "even",
+      "source_radical_degree": 2
+    },
+    {
+      "external_coordinates": 168,
+      "external_null_legs": 1,
+      "gamma_four_block": "diagonal",
+      "old_column": 16,
+      "output_radical_parity": "even",
+      "source_radical_degree": 2
+    }
+  ],
+  "old_fourform_columns_used": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    13,
+    14,
+    16
+  ],
+  "passed": true,
+  "proof": "Every old four-form coefficient in the five certified polynomial sections belongs to one of the eight listed columns. Direct physical-frame expansion and all 330 exact C Gamma4 matrices show: one external null leg gives two same-half derivative slots, while zero or two null legs give one derivative in each half. The source radical degrees are respectively even for the one-null columns and odd for the zero/two-null columns. At every s, a radical derivative changes PBW degree by an odd amount, whereas an active derivative preserves it. Thus every L330 output has even radical parity. The exact scalar Fhat image is odd and Fhat commutes with radical parity. Therefore Fhat L330 vanishes identically on the five polynomial sections and their O-span. Their reductions form a basis of the null-fibre kernel, so they generate the restricted regular kernel over the near-null local ring.",
+  "regular_kernel_rank": 5,
+  "schema": "hook429_degree02_kernel_scalar_image_zero_v1"
+}

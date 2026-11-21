@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 1.09158559597563,
+      "report_sha256": "3d4218845a19c2115d2382665f51d296cb688ef5c3271187a9a0d9f6548ce3e7",
+      "log_sha256": "2dbcf0cb1993442e48a8374c67a277ffa5f95896db9927c5adb5b2024cc90f1c",
+      "payload_sha256": "9404e6d79ff71b876d2e1e75889551355211ebf754b51bc2d1380e3bad07d72c",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fb_factorization_checks": 20444160,
+        "fb_factorization_residuals": 0,
+        "repeated_derivative_checks": 5575680,
+        "repeated_derivative_residuals": 0,
+        "vector_ghost_threeform_checks": 958320,
+        "vector_ghost_threeform_residuals": 0,
+        "nonzero_fb_coefficients": 464640,
+        "broken_fb_residuals": 1,
+        "broken_hb_residuals": 1,
+        "first_momentum_threeform_factors_through_field_strength": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3997917849919759,
+      "report_sha256": "3d4218845a19c2115d2382665f51d296cb688ef5c3271187a9a0d9f6548ce3e7",
+      "log_sha256": "2dbcf0cb1993442e48a8374c67a277ffa5f95896db9927c5adb5b2024cc90f1c",
+      "payload_sha256": "9404e6d79ff71b876d2e1e75889551355211ebf754b51bc2d1380e3bad07d72c",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fb_factorization_checks": 20444160,
+        "fb_factorization_residuals": 0,
+        "repeated_derivative_checks": 5575680,
+        "repeated_derivative_residuals": 0,
+        "vector_ghost_threeform_checks": 958320,
+        "vector_ghost_threeform_residuals": 0,
+        "nonzero_fb_coefficients": 464640,
+        "broken_fb_residuals": 1,
+        "broken_hb_residuals": 1,
+        "first_momentum_threeform_factors_through_field_strength": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.30116692796582356,
+      "report_sha256": "3d4218845a19c2115d2382665f51d296cb688ef5c3271187a9a0d9f6548ce3e7",
+      "log_sha256": "9ed3525a232b2415f2280e3ea1e35f060d0e7ed2cfef01197ffb5cbfeac85e59",
+      "payload_sha256": "9404e6d79ff71b876d2e1e75889551355211ebf754b51bc2d1380e3bad07d72c",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fb_factorization_checks": 20444160,
+        "fb_factorization_residuals": 0,
+        "repeated_derivative_checks": 5575680,
+        "repeated_derivative_residuals": 0,
+        "vector_ghost_threeform_checks": 958320,
+        "vector_ghost_threeform_residuals": 0,
+        "nonzero_fb_coefficients": 464640,
+        "broken_fb_residuals": 1,
+        "broken_hb_residuals": 1,
+        "first_momentum_threeform_factors_through_field_strength": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.34095700399484485,
+      "report_sha256": "3d4218845a19c2115d2382665f51d296cb688ef5c3271187a9a0d9f6548ce3e7",
+      "log_sha256": "9ed3525a232b2415f2280e3ea1e35f060d0e7ed2cfef01197ffb5cbfeac85e59",
+      "payload_sha256": "9404e6d79ff71b876d2e1e75889551355211ebf754b51bc2d1380e3bad07d72c",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fb_factorization_checks": 20444160,
+        "fb_factorization_residuals": 0,
+        "repeated_derivative_checks": 5575680,
+        "repeated_derivative_residuals": 0,
+        "vector_ghost_threeform_checks": 958320,
+        "vector_ghost_threeform_residuals": 0,
+        "nonzero_fb_coefficients": 464640,
+        "broken_fb_residuals": 1,
+        "broken_hb_residuals": 1,
+        "first_momentum_threeform_factors_through_field_strength": true,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/threeform_first_momentum_factorization_v1.cu": "4739392487239a91dc02d226e8c7dda1c7dcdc0f0a08a717eaf2db436be761e8",
+    "results/threeform_first_momentum_factorization_v1/probe": "3dd9dd4ec636c3f5ffb524e6363061de22a027eb88325bfc817410fa31b67386",
+    "scripts/run_threeform_first_momentum_factorization_v1.py": "36b8556fb754ffd9cc2fcc81b8ff15137e0e2d6db77db50142a8bdf8f705d3ae",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/component_boson_closure_gauge_homotopy_v1/device.json.bin": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "results/first_momentum_fourform_gauge_differential_v1/sealed_report.json": "a0a93effbf367c9da8ed3e68cd0c3722d6ace41ff21533e1f43b03a4322e9705",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1"
+  },
+  "actual_metric_gauge_differential_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

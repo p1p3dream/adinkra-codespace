@@ -1,0 +1,146 @@
+{
+  "candidate": {
+    "A_to_A_rank_gap_from_previous_gate": 1715,
+    "claim": "Representation and dimension screen only; not a map, rank or closure witness",
+    "constant_coupling_to_A_hooks_1_2_3": true,
+    "constant_coupling_to_nontrace_metric_and_threeform": true,
+    "constant_coupling_to_scalar_old_metric": false,
+    "dimension": 1728,
+    "dimension_slack": 13,
+    "momentum_linear_coupling_to_A_scalar": true,
+    "old_boson_irrep_channels": [
+      "scalar1",
+      "hook1",
+      "form165"
+    ],
+    "representation": "320 + 1408"
+  },
+  "fermion_representations": [
+    {
+      "dimension": 32,
+      "highest_weight": "00001",
+      "name": "S32"
+    },
+    {
+      "dimension": 320,
+      "highest_weight": "10001",
+      "name": "gamma_traceless_vector_spinor320"
+    },
+    {
+      "dimension": 1408,
+      "highest_weight": "01001",
+      "name": "gamma_traceless_twoform_spinor1408"
+    }
+  ],
+  "group": "complexified Spin(11), B5",
+  "identity": "S tensor S = sum Lambda^k V (k=0..5); W320=V tensor S - S; W1408=Lambda2 V tensor S - V tensor S",
+  "passed": true,
+  "rows": [
+    {
+      "constant_Hom": {
+        "S32": 1,
+        "gamma_traceless_twoform_spinor1408": 0,
+        "gamma_traceless_vector_spinor320": 0
+      },
+      "dimension": 1,
+      "momentum_linear_Hom": {
+        "S32": 1,
+        "gamma_traceless_twoform_spinor1408": 0,
+        "gamma_traceless_vector_spinor320": 1
+      },
+      "target": "scalar1"
+    },
+    {
+      "constant_Hom": {
+        "S32": 1,
+        "gamma_traceless_twoform_spinor1408": 0,
+        "gamma_traceless_vector_spinor320": 1
+      },
+      "dimension": 11,
+      "momentum_linear_Hom": {
+        "S32": 2,
+        "gamma_traceless_twoform_spinor1408": 1,
+        "gamma_traceless_vector_spinor320": 2
+      },
+      "target": "form11"
+    },
+    {
+      "constant_Hom": {
+        "S32": 1,
+        "gamma_traceless_twoform_spinor1408": 1,
+        "gamma_traceless_vector_spinor320": 1
+      },
+      "dimension": 55,
+      "momentum_linear_Hom": {
+        "S32": 2,
+        "gamma_traceless_twoform_spinor1408": 2,
+        "gamma_traceless_vector_spinor320": 3
+      },
+      "target": "form55"
+    },
+    {
+      "constant_Hom": {
+        "S32": 1,
+        "gamma_traceless_twoform_spinor1408": 1,
+        "gamma_traceless_vector_spinor320": 1
+      },
+      "dimension": 165,
+      "momentum_linear_Hom": {
+        "S32": 2,
+        "gamma_traceless_twoform_spinor1408": 3,
+        "gamma_traceless_vector_spinor320": 3
+      },
+      "target": "form165"
+    },
+    {
+      "constant_Hom": {
+        "S32": 0,
+        "gamma_traceless_twoform_spinor1408": 0,
+        "gamma_traceless_vector_spinor320": 1
+      },
+      "dimension": 65,
+      "momentum_linear_Hom": {
+        "S32": 1,
+        "gamma_traceless_twoform_spinor1408": 1,
+        "gamma_traceless_vector_spinor320": 2
+      },
+      "target": "hook1"
+    },
+    {
+      "constant_Hom": {
+        "S32": 0,
+        "gamma_traceless_twoform_spinor1408": 1,
+        "gamma_traceless_vector_spinor320": 1
+      },
+      "dimension": 429,
+      "momentum_linear_Hom": {
+        "S32": 1,
+        "gamma_traceless_twoform_spinor1408": 3,
+        "gamma_traceless_vector_spinor320": 3
+      },
+      "target": "hook2"
+    },
+    {
+      "constant_Hom": {
+        "S32": 0,
+        "gamma_traceless_twoform_spinor1408": 1,
+        "gamma_traceless_vector_spinor320": 1
+      },
+      "dimension": 1430,
+      "momentum_linear_Hom": {
+        "S32": 1,
+        "gamma_traceless_twoform_spinor1408": 4,
+        "gamma_traceless_vector_spinor320": 3
+      },
+      "target": "hook3"
+    }
+  ],
+  "same_grade_degree_contract": {
+    "A_to_W": 1,
+    "W_to_A": 0,
+    "W_to_old_boson": 0,
+    "old_boson_to_W": 1
+  },
+  "scope": "Exact Hom multiplicities and dimensions. Nonzero channels do not imply sufficient simultaneous Clebsch ranks, gauge compatibility, or full Q closure.",
+  "source_sha256": "ce44667a2b19e73c848dacfc8a91a4a1249337c3f441da041900b3b38b6629f2"
+}

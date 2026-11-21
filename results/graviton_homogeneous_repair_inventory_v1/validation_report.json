@@ -1,0 +1,167 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 2.5962241860106587,
+      "report_sha256": "7015a4f4ab4b728c8633c337e445fcff60143d283470c25d042610a0037a1d2a",
+      "log_sha256": "192bdaac66b75e6d9a3d2b97184c0f226e101f3b003c2bb39c9ceab36b50ca24",
+      "payload_sha256": "b9d75f9ab95cbb4b4e712a8e54fd2ed753b15684e2512a15ebd157c5f9dc5b2f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "independent_exterior_weight_checks": 4767633,
+        "source_dimension_and_duality_checks": 9350757,
+        "momentum_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "homogeneous_map_dimensions": [
+          1,
+          0,
+          4,
+          1,
+          5,
+          0,
+          2,
+          0,
+          1
+        ],
+        "constraint_kernel_conditions_solved": false,
+        "lower_rank_graviton_lift_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.5363581819692627,
+      "report_sha256": "7015a4f4ab4b728c8633c337e445fcff60143d283470c25d042610a0037a1d2a",
+      "log_sha256": "192bdaac66b75e6d9a3d2b97184c0f226e101f3b003c2bb39c9ceab36b50ca24",
+      "payload_sha256": "b9d75f9ab95cbb4b4e712a8e54fd2ed753b15684e2512a15ebd157c5f9dc5b2f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "independent_exterior_weight_checks": 4767633,
+        "source_dimension_and_duality_checks": 9350757,
+        "momentum_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "homogeneous_map_dimensions": [
+          1,
+          0,
+          4,
+          1,
+          5,
+          0,
+          2,
+          0,
+          1
+        ],
+        "constraint_kernel_conditions_solved": false,
+        "lower_rank_graviton_lift_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.21022819099016488,
+      "report_sha256": "7015a4f4ab4b728c8633c337e445fcff60143d283470c25d042610a0037a1d2a",
+      "log_sha256": "553e71e685b895d8981e5113ca37be142f650ffb44b5a75620a71632dccd97fe",
+      "payload_sha256": "b9d75f9ab95cbb4b4e712a8e54fd2ed753b15684e2512a15ebd157c5f9dc5b2f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "independent_exterior_weight_checks": 4767633,
+        "source_dimension_and_duality_checks": 9350757,
+        "momentum_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "homogeneous_map_dimensions": [
+          1,
+          0,
+          4,
+          1,
+          5,
+          0,
+          2,
+          0,
+          1
+        ],
+        "constraint_kernel_conditions_solved": false,
+        "lower_rank_graviton_lift_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.21812696300912648,
+      "report_sha256": "7015a4f4ab4b728c8633c337e445fcff60143d283470c25d042610a0037a1d2a",
+      "log_sha256": "553e71e685b895d8981e5113ca37be142f650ffb44b5a75620a71632dccd97fe",
+      "payload_sha256": "b9d75f9ab95cbb4b4e712a8e54fd2ed753b15684e2512a15ebd157c5f9dc5b2f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "independent_exterior_weight_checks": 4767633,
+        "source_dimension_and_duality_checks": 9350757,
+        "momentum_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "homogeneous_map_dimensions": [
+          1,
+          0,
+          4,
+          1,
+          5,
+          0,
+          2,
+          0,
+          1
+        ],
+        "constraint_kernel_conditions_solved": false,
+        "lower_rank_graviton_lift_constructed": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/graviton_homogeneous_repair_inventory_v1.cu": "2c965ef9be8c9e87cd769a467558fa531adcadc558690978631742301353c9ea",
+    "results/graviton_homogeneous_repair_inventory_v1/probe": "06057d51f4ace2010780e5d769583048fc781bbff00f294f50ae922de4db79d0",
+    "scripts/run_graviton_homogeneous_repair_inventory_v1.py": "19addee16299aca118fb3715a663329f3e96174638dc29e28805a7e80acd4102",
+    "results/full_component_local_noether_v1/sealed_report.json": "ee56c7441a1006617d0f3cfe3f471141b63a593110ce568c057405081b1f45e3",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "homogeneous_graviton_repair_channel_inventory_verified": true,
+  "constraint_kernel_conditions_solved": false,
+  "irreducibility_proved": false
+}

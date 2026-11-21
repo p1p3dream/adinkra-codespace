@@ -1,0 +1,150 @@
+{
+  "W32_covariance_checks": {
+    "all55_sampled": 880,
+    "full_J01": 46464
+  },
+  "W32_exact_source_minor": [
+    [
+      -1,
+      -1
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "W32_form11_return": "Z_beta(chi)_a=(C Gamma_a)_{beta,s}chi_s=X0_beta(j chi)_a",
+  "W32_metric_maps": [
+    "(tr h) Gamma(p) epsilon",
+    "Gamma(h dot p) epsilon"
+  ],
+  "W32_source_rank_two_primes": {
+    "65519": 2,
+    "65521": 2
+  },
+  "augmented_gauge_plus_cross_rank_two_primes": {
+    "65519": 4,
+    "65521": 4
+  },
+  "coefficient_convention": "First three columns are 11 P320 U_metric; last two are 11 U_spinor; output is X0 for W320 and C Gamma_a for W32. Divide each row by 11 for one ordered product; at charge pair (0,0), the anticommutator has two identical orders.",
+  "coefficient_vector": [
+    "1/2",
+    "1/2",
+    "-1/2",
+    "0",
+    "1/22"
+  ],
+  "exact_cells": 123904,
+  "exact_longitudinal_nonzero_after_solution": 352,
+  "exact_transverse_cells": 112640,
+  "exact_transverse_nonzero_after_solution": 0,
+  "fermion": "W32 plus W320; W1408 remains optional for later A-to-A rank",
+  "first_longitudinal_residual_numerator": [
+    [
+      0,
+      0
+    ],
+    0,
+    17,
+    "-11/2"
+  ],
+  "frozen_cross_row": [
+    0,
+    0,
+    -11,
+    0,
+    0
+  ],
+  "frozen_old_cross_coefficient": "-1",
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_metric_gauge_minor.json": "dfd516ff813875302d4ae2bfc0272c4aca83e3713a7ab6b237b236f13fe99419",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_six_clebsch.json": "381d1c7f64e6b52a989b8da109145dfb6ff5b286ee7ed42be5109092f2fcf061",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "scripts/offshell11/p04_new_fermion320_six_clebsch.py": "0fa7edb59731c48e136b4bdc54b22eb9588780ee4a4264650b1bf8b3b0423efb"
+  },
+  "joint_gauge_pivots": [
+    [
+      [
+        0,
+        0
+      ],
+      0,
+      1,
+      17,
+      [
+        -1,
+        -1,
+        -1,
+        11,
+        11
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      0,
+      1,
+      17,
+      [
+        10,
+        0,
+        11,
+        0,
+        11
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      0,
+      2,
+      14,
+      [
+        -1,
+        0,
+        0,
+        0,
+        11
+      ]
+    ]
+  ],
+  "joint_gauge_rows": [
+    [
+      -1,
+      -1,
+      -1,
+      11,
+      11
+    ],
+    [
+      10,
+      0,
+      11,
+      0,
+      11
+    ],
+    [
+      -1,
+      0,
+      0,
+      0,
+      11
+    ]
+  ],
+  "joint_transverse_gauge_rank_two_primes": {
+    "65519": 3,
+    "65521": 3
+  },
+  "new_cross_one_order_coefficient": "1/2",
+  "new_cross_two_order_coefficient": "1",
+  "passed": true,
+  "same_grade_degrees": {
+    "W_to_form11_auxiliary": 0,
+    "old_boson_to_W": 1
+  },
+  "scope": "Exact positive transverse-form11 gauge projection and one cross cell at p=e0. Longitudinal form11 residual remains and full membership in joint K_A across all auxiliary copies is not proved. Other A copies, old boson return, W gauge, A-to-A rank and full Q closure remain open."
+}

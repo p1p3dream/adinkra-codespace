@@ -1,0 +1,179 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.40624738100450486,
+      "report_sha256": "53a50dc32ebc7a840a24fed0f2f5cc6f205321f0a09ef66e40b15ea3e2d25d31",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "ca77f285f6d24655bfdc52753f8eb100f9baac70fc4643b418a2d48471af6a0e",
+      "result": {
+        "stage_nonzero": [
+          152,
+          1216,
+          4256
+        ],
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "tensor_bad": 0,
+        "degrees": [
+          8,
+          10,
+          12
+        ],
+        "dimensions": [
+          152,
+          1616,
+          7048
+        ],
+        "wedge_checks": 8664,
+        "highest_checks": 20020,
+        "tensor_checks": 646987,
+        "nonzero": 5472,
+        "raising_contributions": 41400,
+        "max_abs": 14,
+        "longitudinal_nonzero": 2,
+        "transverse_nonzero": 2,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.36960823996923864,
+      "report_sha256": "53a50dc32ebc7a840a24fed0f2f5cc6f205321f0a09ef66e40b15ea3e2d25d31",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "ca77f285f6d24655bfdc52753f8eb100f9baac70fc4643b418a2d48471af6a0e",
+      "result": {
+        "stage_nonzero": [
+          152,
+          1216,
+          4256
+        ],
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "tensor_bad": 0,
+        "degrees": [
+          8,
+          10,
+          12
+        ],
+        "dimensions": [
+          152,
+          1616,
+          7048
+        ],
+        "wedge_checks": 8664,
+        "highest_checks": 20020,
+        "tensor_checks": 646987,
+        "nonzero": 5472,
+        "raising_contributions": 41400,
+        "max_abs": 14,
+        "longitudinal_nonzero": 2,
+        "transverse_nonzero": 2,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.18642038002144545,
+      "report_sha256": "53a50dc32ebc7a840a24fed0f2f5cc6f205321f0a09ef66e40b15ea3e2d25d31",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "ca77f285f6d24655bfdc52753f8eb100f9baac70fc4643b418a2d48471af6a0e",
+      "result": {
+        "stage_nonzero": [
+          152,
+          1216,
+          4256
+        ],
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "tensor_bad": 0,
+        "degrees": [
+          8,
+          10,
+          12
+        ],
+        "dimensions": [
+          152,
+          1616,
+          7048
+        ],
+        "wedge_checks": 8664,
+        "highest_checks": 20020,
+        "tensor_checks": 646987,
+        "nonzero": 5472,
+        "raising_contributions": 41400,
+        "max_abs": 14,
+        "longitudinal_nonzero": 2,
+        "transverse_nonzero": 2,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.18015032797120512,
+      "report_sha256": "53a50dc32ebc7a840a24fed0f2f5cc6f205321f0a09ef66e40b15ea3e2d25d31",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "ca77f285f6d24655bfdc52753f8eb100f9baac70fc4643b418a2d48471af6a0e",
+      "result": {
+        "stage_nonzero": [
+          152,
+          1216,
+          4256
+        ],
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "tensor_bad": 0,
+        "degrees": [
+          8,
+          10,
+          12
+        ],
+        "dimensions": [
+          152,
+          1616,
+          7048
+        ],
+        "wedge_checks": 8664,
+        "highest_checks": 20020,
+        "tensor_checks": 646987,
+        "nonzero": 5472,
+        "raising_contributions": 41400,
+        "max_abs": 14,
+        "longitudinal_nonzero": 2,
+        "transverse_nonzero": 2,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/constrained_scalar_hook31000_lift_v2.cu": "41765cd8138e701316808bcb6a669c10a50e163cf7693156c525e4b453e41974",
+    "results/constrained_scalar_hook31000_lift_v2/probe": "3d78f9c58c95c0c706dd876500a239b1209e89450d42c28dcba70659cbb29c2e",
+    "scripts/run_constrained_scalar_hook31000_lift_v2.py": "7caec0625b12e1b5c5c284c4b99fed4e170de6d24dad95e5e6f9775c9249acfa",
+    "results/constrained_scalar_hook31000_seed_v2/normal.json.bin": "36c5ff3dd1574b5229a6214865192f0bcfd33f09c2987170c619071d144a1aee",
+    "results/constrained_scalar_hook31000_seed_v2/sealed_report.json": "d963e9b1cc55c484be0d82f87ac285c006dbba8db45d897881911b239faaf373",
+    "docs/constrained-construction-hook31000-frozen-gate-20260913.md": "91144eb8ac6ead914b6d6817f6b733e78bd87595d87b7675eaf670bd348374eb",
+    "cuda/constrained_scalar_hook31000_seed_v2.cu": "f9ec3b1071a13e474d44899a3ceb3e62bb87cfef63f0b606e538b438161f0866",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "hook_highest_lift_and_abstract_cubic_verified": true,
+  "general_trace_functional_constructed": false,
+  "source_trace_normalization_joined": false,
+  "irreducibility_proved": false
+}

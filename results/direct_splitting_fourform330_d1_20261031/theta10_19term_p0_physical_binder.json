@@ -1,0 +1,52 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_gpu_independent_audit.json": "4fcd12ba9bc88f5afd3ebdba086a9d26d6fb73d5e336aadf576cef5574db43c5",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_gpu_output_validate.json": "b643bf4d5d290488c00c34f3639d66e8140f568c5adcd8a60ec28c9a60fcd635",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_gpu_preflight.json": "0a4ba4bde252503253b4a67a0ad8fa51026099a94e11c00a7b95344c415455c8",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_gpu_selected_cpu_check.json": "7abd153f7710451f994da7999c01d3b9eabd34da6b32b9390f47d85d1cf70b8f",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_scalar_physical_independent_audit.json": "776056add7d310eb001b5f39313221032fb78e1aa946d669728d8084473dece0",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_source_abi_independent_audit.json": "cc6fa6c6ffa77ca4ed4c16a8a758c3eb9405b9788b382f0da2a500bc44ce647a",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_full_symbol_independent_audit.json": "09d72fe1669d32f2c1643e523b9adabad8d59a1dc5fefb481c56ec34bfcd0d48",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_full_symbol_rank.json": "2d62c07897018a36d67659289961ffde0528835a454a4d935adef03b20d6a16c",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_gpu_remote_input.sha256": "6eea533715c0bf2142be302cfd676439adfb54f00e2b5564fba73610f3fdd5c1",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_gpu_runner.log": "f18698db4289d2ae26eacfb4737142842b64206051729a35379b8ec7ac09a061",
+    "scripts/offshell11/theta10_19term_full_symbol_cuda.cu": "701ed64ba1ee3d0732e35239a6878ee95c71f392dc56d2779bab1405c9aadbb5",
+    "scripts/offshell11/theta10_19term_gpu_runner.sh": "c8c8083c3bcac48f610fe1a349aafe0dc0fce5ef5a0a61a1c8493126dca233e6"
+  },
+  "boundary": "No nonzero-momentum lift, C_sigma membership, Fhat valuation, odd16 head, or physical quotient is inferred. CUDA synccheck/racecheck/memcheck cover 1000-record prefixes only. The sync flag changes logging, since every batch synchronizes.",
+  "claim": "The displayed 19-term Spin9-invariant degree-ten source has P320 d_theta=0 on every physical target key at p=0 and nonzero L330 scalar.",
+  "passed": true,
+  "proof": {
+    "absolute_i64_bounds": {
+      "0": 5669062705152000,
+      "1": 99026241218150400,
+      "2": 45683154955468800
+    },
+    "invariant_matrix": [
+      "results/direct_splitting_fourform330_d1_20261031/theta10_full_symbol_rank.json",
+      "2d62c07897018a36d67659289961ffde0528835a454a4d935adef03b20d6a16c",
+      650,
+      1320,
+      597,
+      598
+    ],
+    "mutation_nonzero_keys": {
+      "0": 110,
+      "1": 99,
+      "2": 88
+    },
+    "physical_nonzero_keys": [
+      0,
+      0,
+      0
+    ],
+    "physical_target_keys": [
+      104896,
+      1655808,
+      9683520
+    ],
+    "scalar_j0": 95800320,
+    "source_records": 37414272
+  },
+  "schema": "direct-splitting-fourform330-theta10-p0-physical-binder-v1"
+}

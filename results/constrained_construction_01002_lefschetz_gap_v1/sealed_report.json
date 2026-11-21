@@ -1,0 +1,127 @@
+{
+  "schema": "constrained-construction-lefschetz-gap-v1",
+  "passed": true,
+  "fixture_join_passed": true,
+  "inputs": [
+    {
+      "path": "cuda/constrained_construction_01001_target15_v1.cu",
+      "sha256": "c7781527c099e5d6cb74eb6b0535410425fd63b5b1afadc689c607c2ccadda80"
+    },
+    {
+      "path": "cuda/constrained_construction_01002_lefschetz_gap_v1.cu",
+      "sha256": "87dc05ab0f5c20fdc3de704ad4b8c217993b1322086586bef6e1da7e6fd8697d"
+    },
+    {
+      "path": "cuda/scalar_constraint_weight_basis.cuh",
+      "sha256": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+    },
+    {
+      "path": "data/eleven_dimensional_spinor_bridge/level14_01002_highest_weight_kernel_1.i16le",
+      "sha256": "8047315778f96d1e326d27978b5c1ca6c389bfdfd0a4b8fcbcd22d4e78ce1d8b"
+    },
+    {
+      "path": "data/eleven_dimensional_spinor_bridge/level14_01002_highest_weight_kernel_2.i16le",
+      "sha256": "eccba687624bc8e3d02abaf9b2f0e6c8fcf5b5f1b7d44d8a2ff3f7d460cea646"
+    },
+    {
+      "path": "data/eleven_dimensional_spinor_bridge/level14_01002_highest_weight_kernel_3.i16le",
+      "sha256": "c4c78cefb59cae5bb8f0815261cd593e5c0f96af3e15a9bdfa979e90617039eb"
+    },
+    {
+      "path": "data/eleven_dimensional_spinor_bridge/level14_01002_highest_weight_kernel_4.i16le",
+      "sha256": "8b70f6d1c5218a6b593b016514fed88f40234640d1725b2d67de2f2681a8a333"
+    },
+    {
+      "path": "data/eleven_dimensional_spinor_bridge/level14_01002_highest_weight_kernel_5.i16le",
+      "sha256": "90a29709987f0e816dc40e24d888abce2e7dfa6a1e94878fc4582fdc15987939"
+    },
+    {
+      "path": "docs/constrained-construction-01002-lefschetz-gap-frozen-gate-20260914.md",
+      "sha256": "80c5b6bd7d9e1fab1dd5d7a860fdb1548709e9b61dee7d514be1ea7b036317f7"
+    },
+    {
+      "path": "results/constrained_construction_01002_incoming_loops_v1/normal.json",
+      "sha256": "9b4e1271e208ab0f9f6be84077c79b3dd262e1d12cee019f0de3db03d644d4fc"
+    },
+    {
+      "path": "results/constrained_construction_01002_incoming_loops_v1/sealed_report.json",
+      "sha256": "7b6ac6d0337e5d2caf6e3da3d5695e29f1f0292c85b0e95fe8840aa765dfbadc"
+    },
+    {
+      "path": "scripts/run_constrained_construction_01002_lefschetz_gap_v1.py",
+      "sha256": "b6588efddab91f196921c350550dca784370436c68a9bad1ceeb7e848a9b2a33"
+    },
+    {
+      "path": "src/eleven_dimensional_prepotential.rs",
+      "sha256": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/input_bindings.json",
+      "sha256": "d314e8bb28ac554ebd6e588bddf3ec9a70137a3f2bba63bfc7dae03a253b8a66"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/memcheck.json",
+      "sha256": "83c82319db8656f7bbca762cd215a78ccaac32d7ad4c84380681dd178cbb8256"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/memcheck.json.bin",
+      "sha256": "c45dad3311b02da1db6d84d6d8c46126711a20ce43f96a03c5534c3488bbd7ff"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/memcheck.log",
+      "sha256": "b374dc8199afffd732842f343bde064d25d4e757b7e5bbe9cb44f7517b1afaf5"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/normal.json",
+      "sha256": "83c82319db8656f7bbca762cd215a78ccaac32d7ad4c84380681dd178cbb8256"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/normal.json.bin",
+      "sha256": "c45dad3311b02da1db6d84d6d8c46126711a20ce43f96a03c5534c3488bbd7ff"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/normal.log",
+      "sha256": "efad06733b6bc9d60bb2031d1438ca29f7474b3a96be365e7dcf008807391179"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/preflight.json",
+      "sha256": "83c82319db8656f7bbca762cd215a78ccaac32d7ad4c84380681dd178cbb8256"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/preflight.json.bin",
+      "sha256": "c45dad3311b02da1db6d84d6d8c46126711a20ce43f96a03c5534c3488bbd7ff"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/preflight.log",
+      "sha256": "efad06733b6bc9d60bb2031d1438ca29f7474b3a96be365e7dcf008807391179"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/replay.json",
+      "sha256": "83c82319db8656f7bbca762cd215a78ccaac32d7ad4c84380681dd178cbb8256"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/replay.json.bin",
+      "sha256": "c45dad3311b02da1db6d84d6d8c46126711a20ce43f96a03c5534c3488bbd7ff"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/replay.log",
+      "sha256": "efad06733b6bc9d60bb2031d1438ca29f7474b3a96be365e7dcf008807391179"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/synccheck.json",
+      "sha256": "83c82319db8656f7bbca762cd215a78ccaac32d7ad4c84380681dd178cbb8256"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/synccheck.json.bin",
+      "sha256": "c45dad3311b02da1db6d84d6d8c46126711a20ce43f96a03c5534c3488bbd7ff"
+    },
+    {
+      "path": "results/constrained_construction_01002_lefschetz_gap_v1/synccheck.log",
+      "sha256": "b374dc8199afffd732842f343bde064d25d4e757b7e5bbe9cb44f7517b1afaf5"
+    }
+  ],
+  "binary_sha256": "533b7590a8cbb6471159748e76fc3f08e9975bda2c1556b9232ded47b93b76fd",
+  "boundary": "Fixture-level primitive-degree grouping only. The six-arrow projector is not a full supermultiplet splitting."
+}

@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.3740139339934103,
+      "report_sha256": "de45897f8eebec7847e5a441ce3c9dae6a3217c7ae2300fe09ac2854f1801c81",
+      "log_sha256": "8bec699583e46a0910c7f86ec83dad488cca980ec990e40126b52fad4464a28f",
+      "payload_sha256": "a8ff9ed2ee129251e05c90e726ec3c9e7f7ced5ecf63d38b4c41006c3a59a6e0",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "generator_transpose_intertwiner_checks": 2097152,
+        "matrix_transpose_similarity_checks": 3140062,
+        "nonzero_matrix_controls": 747372,
+        "payload_is_input_major": true,
+        "original_column_kernel_is_J_times_exported_N": true,
+        "q_sign_reversed_by_J": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3737576510175131,
+      "report_sha256": "de45897f8eebec7847e5a441ce3c9dae6a3217c7ae2300fe09ac2854f1801c81",
+      "log_sha256": "8bec699583e46a0910c7f86ec83dad488cca980ec990e40126b52fad4464a28f",
+      "payload_sha256": "a8ff9ed2ee129251e05c90e726ec3c9e7f7ced5ecf63d38b4c41006c3a59a6e0",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "generator_transpose_intertwiner_checks": 2097152,
+        "matrix_transpose_similarity_checks": 3140062,
+        "nonzero_matrix_controls": 747372,
+        "payload_is_input_major": true,
+        "original_column_kernel_is_J_times_exported_N": true,
+        "q_sign_reversed_by_J": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.20050426898524165,
+      "report_sha256": "de45897f8eebec7847e5a441ce3c9dae6a3217c7ae2300fe09ac2854f1801c81",
+      "log_sha256": "e7138a74dfbe35013e083eee73cde9e9693bcc6e82bbdf2bc8ac957733bc1695",
+      "payload_sha256": "a8ff9ed2ee129251e05c90e726ec3c9e7f7ced5ecf63d38b4c41006c3a59a6e0",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "generator_transpose_intertwiner_checks": 2097152,
+        "matrix_transpose_similarity_checks": 3140062,
+        "nonzero_matrix_controls": 747372,
+        "payload_is_input_major": true,
+        "original_column_kernel_is_J_times_exported_N": true,
+        "q_sign_reversed_by_J": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.22195656201802194,
+      "report_sha256": "de45897f8eebec7847e5a441ce3c9dae6a3217c7ae2300fe09ac2854f1801c81",
+      "log_sha256": "e7138a74dfbe35013e083eee73cde9e9693bcc6e82bbdf2bc8ac957733bc1695",
+      "payload_sha256": "a8ff9ed2ee129251e05c90e726ec3c9e7f7ced5ecf63d38b4c41006c3a59a6e0",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "generator_transpose_intertwiner_checks": 2097152,
+        "matrix_transpose_similarity_checks": 3140062,
+        "nonzero_matrix_controls": 747372,
+        "payload_is_input_major": true,
+        "original_column_kernel_is_J_times_exported_N": true,
+        "q_sign_reversed_by_J": true,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/primitive_scalar_clifford_orientation.cu": "55f50ea0bd987eb3e8336be87309a27939df7654c662cc1cc992a3ce3f54d35b",
+    "results/primitive_scalar_clifford_orientation_v1/probe": "d7f86ae263079a1067cad9687817aba4acf7084ba06487ada30ebf182f4d98df",
+    "scripts/run_primitive_scalar_clifford_orientation.py": "29937bc6cde4f368977798e790ee8c306b9ae78e0e4a78ccca2b21a26d7f5cd2",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/primitive_scalar_exterior_clifford_bridge_v1/validation_report.json": "66c71b6447abef73b289743c7c60ba1b7831bfc0be682bd8f85f17258480d750",
+    "results/primitive_scalar_kernel_and_gravitino_cubic_v1/report.json": "8325d892719376e632a82e9b33e287b44b34db9088e31bb21ee91cbf65732d20",
+    "cuda/primitive_scalar_q_support_shared_v1.cuh": "9cc3798d1ddf4037e28452028b6f7b471f50cb5ceeebc8ea7f7bb4880666919d",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "Clifford_orientation_join": true,
+  "irreducibility_proved": false
+}

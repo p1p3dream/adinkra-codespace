@@ -1,0 +1,176 @@
+{
+  "determinantal_divisor_toy_controls": 120,
+  "full_source_largest_finite_normal_exponent_upper_bound": 10,
+  "input_sha256": {
+    "physical-dual-typed-first-local-gauge-20261119/frozen-full-source-normal-factorization.json": "55b2d95ac8accec516fd17834f4202cec5e14b92ad2f4ec16389172dfcb2e05a",
+    "physical-dual-typed-first-local-gauge-20261119/frozen-null-full-source-high-grades.json": "e12c5c995909ba98ea4932c782987476a027213dc287be9e1a185ce33c3038f8"
+  },
+  "nonzero_toy_factors_checked": 250,
+  "normal_coordinate": "q=tau^4",
+  "prefix_rank_grids": [
+    {
+      "column_weights_descending": [
+        0,
+        -4,
+        -8,
+        -12,
+        -16,
+        -20,
+        -24,
+        -28,
+        -32,
+        -36
+      ],
+      "maximum_finite_normal_exponent": 10,
+      "row_weights_ascending": [
+        -32,
+        -28,
+        -24,
+        -20,
+        -16,
+        -12,
+        -8,
+        -4,
+        0,
+        4
+      ],
+      "tau_exponent_mod_4": 0
+    },
+    {
+      "column_weights_descending": [
+        2,
+        -2,
+        -6,
+        -10,
+        -14,
+        -18,
+        -22,
+        -26,
+        -30,
+        -34
+      ],
+      "maximum_finite_normal_exponent": 10,
+      "row_weights_ascending": [
+        -30,
+        -26,
+        -22,
+        -18,
+        -14,
+        -10,
+        -6,
+        -2,
+        2,
+        6
+      ],
+      "tau_exponent_mod_4": 2
+    }
+  ],
+  "quotient_target_counts_by_tau_weight": {
+    "ordinary_fourform": {
+      "-30": 5505024,
+      "-28": 90439680,
+      "-26": 698351616,
+      "-24": 3365928960,
+      "-22": 11340349440,
+      "-20": 28339863552,
+      "-18": 54389637120,
+      "-16": 81870716928,
+      "-14": 97840005120,
+      "-12": 93341614080,
+      "-10": 71074578432,
+      "-8": 42939187200,
+      "-6": 20324548608,
+      "-4": 7376732160,
+      "-2": 1981808640,
+      "0": 371195904,
+      "2": 43253760,
+      "4": 2359296
+    },
+    "ordinary_metric": {
+      "-32": 2949120,
+      "-30": 47775744,
+      "-28": 363397120,
+      "-26": 1723334656,
+      "-24": 5705564160,
+      "-22": 13991936000,
+      "-20": 26312179712,
+      "-18": 38747504640,
+      "-16": 45227573248,
+      "-14": 42078699520,
+      "-12": 31207587840,
+      "-10": 18354798592,
+      "-8": 8468561920,
+      "-6": 3011248128,
+      "-4": 803471360,
+      "-2": 154664960,
+      "0": 20250624,
+      "2": 1638400,
+      "4": 65536
+    },
+    "ordinary_rarita": {
+      "-30": 9437184,
+      "-28": 161480704,
+      "-26": 1301282816,
+      "-24": 6559891456,
+      "-22": 23173529600,
+      "-20": 60892905472,
+      "-18": 123283177472,
+      "-16": 196511531008,
+      "-14": 249810649088,
+      "-12": 254908825600,
+      "-10": 209025236992,
+      "-8": 137187295232,
+      "-6": 71374471168,
+      "-4": 28949086208,
+      "-2": 8912896000,
+      "0": 1996488704,
+      "2": 303038464,
+      "4": 27262976,
+      "6": 1048576
+    }
+  },
+  "scalar_and_frame_source_counts_by_tau_weight": {
+    "-36": 1048576,
+    "-34": 26214400,
+    "-32": 286326784,
+    "-30": 1872756736,
+    "-28": 8350334976,
+    "-26": 27203207168,
+    "-24": 67500769280,
+    "-22": 130984968192,
+    "-20": 202134519808,
+    "-18": 250560380928,
+    "-16": 250654097408,
+    "-14": 202359439360,
+    "-12": 131223519232,
+    "-10": 67667755008,
+    "-8": 27285782528,
+    "-6": 8379170816,
+    "-4": 1879572480,
+    "-2": 287309824,
+    "0": 26279936,
+    "2": 1048576
+  },
+  "schema": "11d-frozen-source-weighted-normal-rank-profile-v1",
+  "scope": "Full ordinary curvature source symbol on the smooth mass-shell divisor; no extra hook or nonlinear equations.",
+  "verified_unit_diagonal_packet_matches": [
+    {
+      "exact_unit_pivots": 2949120,
+      "null_source_grade": 31,
+      "regular_source_columns": 286326784,
+      "tau_weight": -32
+    },
+    {
+      "exact_unit_pivots": 0,
+      "null_source_grade": 33,
+      "regular_source_columns": 26214400,
+      "tau_weight": -34
+    },
+    {
+      "exact_unit_pivots": 0,
+      "null_source_grade": 35,
+      "regular_source_columns": 1048576,
+      "tau_weight": -36
+    }
+  ]
+}

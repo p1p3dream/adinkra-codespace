@@ -1,0 +1,202 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.7619880360434763,
+      "report_sha256": "a4b3c5296862c1f80ed24a683057819280f354995c98b68782edd7d2b8a81d83",
+      "log_sha256": "31eb6ac4997c01eae1ad2873e10068b2ee2a4a935de424fd29237cfabc7bbe7d",
+      "payload_sha256": "103959eeac23a18a95d880952b698875367ee24543803cc676963dd80f08b10c",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "checks": 5947392,
+        "bilinear_checks": 278784,
+        "residuals": 0,
+        "wrong_sign_controls": 78048,
+        "max_tensor": 28,
+        "max_hf": 108,
+        "max_support": 32,
+        "coefficients": [
+          [
+            -729,
+            8
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            81,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "full_gravitino_source_representative_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3345251730061136,
+      "report_sha256": "a4b3c5296862c1f80ed24a683057819280f354995c98b68782edd7d2b8a81d83",
+      "log_sha256": "31eb6ac4997c01eae1ad2873e10068b2ee2a4a935de424fd29237cfabc7bbe7d",
+      "payload_sha256": "103959eeac23a18a95d880952b698875367ee24543803cc676963dd80f08b10c",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "checks": 5947392,
+        "bilinear_checks": 278784,
+        "residuals": 0,
+        "wrong_sign_controls": 78048,
+        "max_tensor": 28,
+        "max_hf": 108,
+        "max_support": 32,
+        "coefficients": [
+          [
+            -729,
+            8
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            81,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "full_gravitino_source_representative_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.23868120898259804,
+      "report_sha256": "a4b3c5296862c1f80ed24a683057819280f354995c98b68782edd7d2b8a81d83",
+      "log_sha256": "8bb587e1df9d5708b52dca19608978f3c5e4216076fb2a98aaeb04d7ff12fcc8",
+      "payload_sha256": "103959eeac23a18a95d880952b698875367ee24543803cc676963dd80f08b10c",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "checks": 5947392,
+        "bilinear_checks": 278784,
+        "residuals": 0,
+        "wrong_sign_controls": 78048,
+        "max_tensor": 28,
+        "max_hf": 108,
+        "max_support": 32,
+        "coefficients": [
+          [
+            -729,
+            8
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            81,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "full_gravitino_source_representative_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.24240743700647727,
+      "report_sha256": "a4b3c5296862c1f80ed24a683057819280f354995c98b68782edd7d2b8a81d83",
+      "log_sha256": "8bb587e1df9d5708b52dca19608978f3c5e4216076fb2a98aaeb04d7ff12fcc8",
+      "payload_sha256": "103959eeac23a18a95d880952b698875367ee24543803cc676963dd80f08b10c",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "checks": 5947392,
+        "bilinear_checks": 278784,
+        "residuals": 0,
+        "wrong_sign_controls": 78048,
+        "max_tensor": 28,
+        "max_hf": 108,
+        "max_support": 32,
+        "coefficients": [
+          [
+            -729,
+            8
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            81,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "full_gravitino_source_representative_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/component_gravitino_source_descent.cu": "40f79c70ed75f6b9afbf6df6112c664e87db6adface450078137775cd368bd51",
+    "results/component_gravitino_source_descent_v1/probe": "34850d2b39abda5bec8671133589b5893064da19cb8372b461d607117160a71d",
+    "scripts/run_component_gravitino_source_descent.py": "3864e0150f14187df2fcb8e03a97790effbf5ec8da308b7eee717fd5721816aa",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/component_fermion_closure_euler_homotopy_v1/device.json.bin": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "results/published_source_first_jet_join_v2/sealed_report.json": "2033d340fa7f6e0ac6f60473019f937910338c6b75beea92711ecef6bf7cec16",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1"
+  },
+  "gravitino_hf_covariant_tensor_fit_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

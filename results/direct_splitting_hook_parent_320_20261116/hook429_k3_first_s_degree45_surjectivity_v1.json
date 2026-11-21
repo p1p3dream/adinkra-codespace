@@ -1,0 +1,32 @@
+{
+  "boundary": "Existence of first-order s corrections in target bands four and five for the displayed head, not explicit coefficients, not all first-order target bands, and not a complete regular polynomial identity. New corrections can affect target degree six and above. Componentwise source constraints, gauge descent and irreducibility remain open.",
+  "degree4_active_null_wedge_cokernel_response": [
+    1029105,
+    1
+  ],
+  "degree4_active_rank": 32,
+  "degree5_active_rank": 37,
+  "first_s_target_degree2_and3_previously_canceled": true,
+  "first_s_target_degree4_and5_soluble_for_arbitrary_rhs": true,
+  "input_sha256": {
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k4_first_s_two_band_repair_v2.json": "6bff3199959d0338251021040c4ab151dd9eed0401af1f01b3f5bd487297d742",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k4_first_symbol_lift_v1.json": "2367a914a091bcb8e24c960a5239247166fc482c0daad88d01cd3f0609bab4e0",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k5_second_symbol_lift_v1.json": "c958b87c259329b057737c221e0685b8c1500d27cdfe58b6d3d2f86e51f7cb03",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k6_full_symbol_lift_v1.json": "22745e6ece167b5cae6bd78e833c19b35627410e6f0fa83d35b98fd84fb707f3",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k7_full_symbol_lift_v1.json": "8ffd4eb058939cbe292aa18dc4128a3eb52cc352a0bd69277492e1926fc81c82",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k4_k5_cokernel_adjusted_lift_v1.json": "a947dc3bfd7b30c5d9eff873e27bdcb663b5dd96acc31828c7a9d643ea5a402b",
+    "scripts/offshell11/certify_hook429_k3_first_s_degree45_surjectivity_v1.py": "3216568ee288a4170719271e0358d2f602ffa8365ee515d5c1b357e962f31c81"
+  },
+  "passed": true,
+  "proof": "At first order in s, new degree-four and degree-five source coefficients act through the s=0 triangular block [A4,0; W4,A5] on target degrees four and five. The complete A4 is onto rank 32. A displayed A4-null vector in the restricted 31-column subfamily has nonzero pairing 1029105 with the unique A5 cokernel functional 21*row6+11*row7. Therefore W4 maps ker A4 onto coker A5. Since A5 has rank 37 on 38 rows, the joined triangular map is onto all 70 target rows for every right-hand side. These source corrections do not alter already canceled first-s target degrees two and three. The rank increment is independently checked at two Gaussian primes in the source receipts.",
+  "schema": "hook429_k3_first_s_degree45_surjectivity_v1",
+  "source_correction_column_dimensions": [
+    57,
+    71
+  ],
+  "target_band_dimensions": [
+    32,
+    38
+  ],
+  "triangular_first_s_join_rank": 70
+}

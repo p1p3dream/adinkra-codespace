@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "prototype_only": true,
+  "new_suite_sealed": false,
+  "source_and_binary_hashes": {
+    "cuda/fourd_old_minimal_polynomial_probe.cu": "28ec5f45812212ae35a0cc0f8ffc8e527f7fe1c3509d617d23b1738d1dec871e",
+    "results/fourd_old_minimal_polynomial_probe_v1/probe": "5721fcae1f2616787957c7f17b3eec561b1e2a602b78cbe09709e3f6d482cdc4",
+    "scripts/run_fourd_old_minimal_polynomial_probe.py": "a1a8467597e69eab63caf2fa3ca687b4281863194ebb5fdc914b8961bf25f6b7"
+  },
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.47031459299614653,
+      "report_sha256": "9ea3e65d762a9a925bf95299c75d7d7e7071b15f4a9666af6bcd89e9ebd12f73",
+      "log_sha256": "35b95959381b5c8ea6f05c511435b70849567dc837a807bcd96a78d0ebb169dd",
+      "payload_sha256": "0766bc4490a4b3cca32110407a3d6cf884942a45444fc099bf889c156e7f6a0a"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.45301387598738074,
+      "report_sha256": "9ea3e65d762a9a925bf95299c75d7d7e7071b15f4a9666af6bcd89e9ebd12f73",
+      "log_sha256": "35b95959381b5c8ea6f05c511435b70849567dc837a807bcd96a78d0ebb169dd",
+      "payload_sha256": "0766bc4490a4b3cca32110407a3d6cf884942a45444fc099bf889c156e7f6a0a"
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.3066010620095767,
+      "report_sha256": "9ea3e65d762a9a925bf95299c75d7d7e7071b15f4a9666af6bcd89e9ebd12f73",
+      "log_sha256": "fb466682c811cafdce0ecba14c57e5ec7fac22dba1dbbe20a544a02f69830d24",
+      "payload_sha256": "0766bc4490a4b3cca32110407a3d6cf884942a45444fc099bf889c156e7f6a0a"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.2808873010217212,
+      "report_sha256": "9ea3e65d762a9a925bf95299c75d7d7e7071b15f4a9666af6bcd89e9ebd12f73",
+      "log_sha256": "fb466682c811cafdce0ecba14c57e5ec7fac22dba1dbbe20a544a02f69830d24",
+      "payload_sha256": "0766bc4490a4b3cca32110407a3d6cf884942a45444fc099bf889c156e7f6a0a"
+    }
+  ],
+  "boundary": "Old-minimal polynomial E K identity and degree census only. Legacy operator comparison, action variation and 11D equation remain unverified."
+}

@@ -1,0 +1,90 @@
+{
+  "all_45_separator_gauge_rows_annihilated_by_kernel": true,
+  "charges": [
+    0,
+    0
+  ],
+  "deduction": "The four-channel necessary gauge screen has rank three and unique kernel H1-H2+H3. It kills the selected pure-hook lambda12 output but has a distinct exact nonzero quotient lambda_1_10 matrix element. Full A/K_A descent remains untested.",
+  "determinant_columns_H1_H2_F1": "5120000/9",
+  "exact_four_row_witness": [
+    {
+      "X_charge": 0,
+      "gauge_spinor": 0,
+      "separator_axes": [
+        1,
+        10
+      ],
+      "values": [
+        "-5360/9",
+        "-800",
+        "-1840/9",
+        "-160/9"
+      ]
+    },
+    {
+      "X_charge": 16,
+      "gauge_spinor": 0,
+      "separator_axes": [
+        2,
+        3
+      ],
+      "values": [
+        "-3200/9",
+        "-400",
+        "-400/9",
+        "-160/9"
+      ]
+    },
+    {
+      "X_charge": 18,
+      "gauge_spinor": 0,
+      "separator_axes": [
+        9,
+        10
+      ],
+      "values": [
+        "-3200/9",
+        "-1600/3",
+        "-1600/9",
+        "-160/9"
+      ]
+    }
+  ],
+  "first_entry_mutation_changes_determinant": true,
+  "gauge_kernel": [
+    "1",
+    "-1",
+    "1",
+    "0"
+  ],
+  "gauge_separator_rows_examined": 46080,
+  "hook3_Hom_dimension": 3,
+  "hook3_independence_minor": "920/243",
+  "input_sha256": {
+    "third_channel_probe": "929ab74304dcd85ab822a267b4c0eca9046ec063b30ac872fe8c172fd83f5bd1",
+    "three_source_holdout": "f7782f27e06389863a7801281ec605008f0619f2ce28dd4f6632e0684ae1b84c"
+  },
+  "kernel_W1408_coordinate_0_4_spin8": "-10/3",
+  "kernel_W1408_support": 18,
+  "kernel_nongauge_source": "hook429 tensor H(i,a,b,v=1,s=0) restricted to coefficient beta=0",
+  "kernel_return_lambda_1_10": "-800",
+  "lambda_1_10_annihilates_joint_KA": true,
+  "momentum": "e0",
+  "nonzero_rows": 1440,
+  "passed": true,
+  "pure_hook_kernel_lambda12": "0",
+  "pure_hook_lambda12_four_channel_values": [
+    "320/9",
+    "160/3",
+    "160/9",
+    "0"
+  ],
+  "rank": 3,
+  "scope": "Necessary 45-separator gauge screen for a four-channel subset, not the complete 20D source or 6D return Hom space, and not full A/K_A descent.",
+  "source_channels": [
+    "hook H1",
+    "hook H2",
+    "hook H3",
+    "form165-X0 F1"
+  ]
+}

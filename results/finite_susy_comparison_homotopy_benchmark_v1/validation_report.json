@@ -1,0 +1,122 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.5280898400233127,
+      "report_sha256": "d5f7abee6a7ff5f8610577bc2f7548f797e91fc281361f9bf2a9d5ecfa6905d3",
+      "log_sha256": "378f95578dce25b686e9e96a14e5829cb6065225625430935552c0d4047ffb9a",
+      "payload_sha256": "6a3e4d91c75997112cb0841279d2a03e1f0120241167e5d761d3845c98701b9f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "overflow": 0,
+        "coefficient_checks": 7676928,
+        "expected_checks": 7676928,
+        "tail_residuals": 0,
+        "chain_residuals": 0,
+        "square_residuals": 0,
+        "transfer_residuals": 0,
+        "homotopy_residuals": 0,
+        "supercharge_algebra_residuals": 0,
+        "wrong_charge_sign_controls": 48,
+        "wrong_homotopy_sign_controls": 112,
+        "nonzero_homotopy_coefficients": 32,
+        "nonzero_transferred_charge_coefficients": 16,
+        "eleven_dimensional_coefficient_replay": false,
+        "full_higher_coherence_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.37424956395989284,
+      "report_sha256": "d5f7abee6a7ff5f8610577bc2f7548f797e91fc281361f9bf2a9d5ecfa6905d3",
+      "log_sha256": "378f95578dce25b686e9e96a14e5829cb6065225625430935552c0d4047ffb9a",
+      "payload_sha256": "6a3e4d91c75997112cb0841279d2a03e1f0120241167e5d761d3845c98701b9f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "overflow": 0,
+        "coefficient_checks": 7676928,
+        "expected_checks": 7676928,
+        "tail_residuals": 0,
+        "chain_residuals": 0,
+        "square_residuals": 0,
+        "transfer_residuals": 0,
+        "homotopy_residuals": 0,
+        "supercharge_algebra_residuals": 0,
+        "wrong_charge_sign_controls": 48,
+        "wrong_homotopy_sign_controls": 112,
+        "nonzero_homotopy_coefficients": 32,
+        "nonzero_transferred_charge_coefficients": 16,
+        "eleven_dimensional_coefficient_replay": false,
+        "full_higher_coherence_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.18564689601771533,
+      "report_sha256": "d5f7abee6a7ff5f8610577bc2f7548f797e91fc281361f9bf2a9d5ecfa6905d3",
+      "log_sha256": "96be3b0521fd891865f03758e98c7f649c3d13908f682cb7a3a3f8243bac0464",
+      "payload_sha256": "6a3e4d91c75997112cb0841279d2a03e1f0120241167e5d761d3845c98701b9f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "overflow": 0,
+        "coefficient_checks": 7676928,
+        "expected_checks": 7676928,
+        "tail_residuals": 0,
+        "chain_residuals": 0,
+        "square_residuals": 0,
+        "transfer_residuals": 0,
+        "homotopy_residuals": 0,
+        "supercharge_algebra_residuals": 0,
+        "wrong_charge_sign_controls": 48,
+        "wrong_homotopy_sign_controls": 112,
+        "nonzero_homotopy_coefficients": 32,
+        "nonzero_transferred_charge_coefficients": 16,
+        "eleven_dimensional_coefficient_replay": false,
+        "full_higher_coherence_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.19671027001459152,
+      "report_sha256": "d5f7abee6a7ff5f8610577bc2f7548f797e91fc281361f9bf2a9d5ecfa6905d3",
+      "log_sha256": "96be3b0521fd891865f03758e98c7f649c3d13908f682cb7a3a3f8243bac0464",
+      "payload_sha256": "6a3e4d91c75997112cb0841279d2a03e1f0120241167e5d761d3845c98701b9f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "overflow": 0,
+        "coefficient_checks": 7676928,
+        "expected_checks": 7676928,
+        "tail_residuals": 0,
+        "chain_residuals": 0,
+        "square_residuals": 0,
+        "transfer_residuals": 0,
+        "homotopy_residuals": 0,
+        "supercharge_algebra_residuals": 0,
+        "wrong_charge_sign_controls": 48,
+        "wrong_homotopy_sign_controls": 112,
+        "nonzero_homotopy_coefficients": 32,
+        "nonzero_transferred_charge_coefficients": 16,
+        "eleven_dimensional_coefficient_replay": false,
+        "full_higher_coherence_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/finite_susy_comparison_homotopy_benchmark.cu": "6d7ae059efb4ffabd48863f96cf5c3566ee34c9678a90016e3c6ee07531c7de7",
+    "results/finite_susy_comparison_homotopy_benchmark_v1/probe": "21d6cfbf7adedb62d7ac8ebb435cacc0761cde874eb2a74ff8c16b50971b747d",
+    "scripts/run_finite_susy_comparison_homotopy_benchmark.py": "4571d68eb5af0d021c6b2adbd658b73b5e9ee4023bf108cd99cdddb7b61a4ae1",
+    "results/leading_source_global_comparison_v1/sealed_report.json": "9b877e56d6f60d4685c593efc4f9814d02b06437fd79882aa18e2604010227a5"
+  },
+  "finite_susy_comparison_homotopy_benchmark_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

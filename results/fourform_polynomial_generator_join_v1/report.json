@@ -1,0 +1,795 @@
+{
+  "schema": "fourform-polynomial-generator-join-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.41485520696733147,
+  "sources": [
+    {
+      "path": "cuda/fourform_polynomial_generator_join.cu",
+      "sha256": "1bea7e112b9fd5c6e5301bb27d6e21064087c1de5a6771b9b859b2e55042a2d0"
+    },
+    {
+      "path": "scripts/run_fourform_polynomial_generator_join.sh",
+      "sha256": "913787d9e3a7bcd72aef2f1a4b3a69d04be86390600a5052dfa039c132c20a04"
+    },
+    {
+      "path": "docs/adynkra-11d-fourform-polynomial-presentation-20260912.md",
+      "sha256": "fd4fdc25b50d4eb6dafe0ff2fab20ba396abb32106d197021a2aa0e88b6b82a8"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/retrieval_audit.json",
+      "sha256": "a961f1f92e166538aab7fc0a1c206c05e0c0847eb3207819ae78d690d96608d4"
+    },
+    {
+      "path": "results/fourd_chiral_splitting_benchmark_v1/report.json",
+      "sha256": "5be7c839f36f8d16360e62a3f5042238e6e46ca93628e3261d842a56f434200b"
+    },
+    {
+      "path": "results/fourd_chiral_splitting_benchmark_v1/retrieval_audit.json",
+      "sha256": "fc0392b72b323351d8e1a1de125b19b041732dcea2ff98effd2b5f213f3a62a5"
+    },
+    {
+      "path": "results/fourd_supergravity_gauge_benchmark_v1/report.json",
+      "sha256": "44039f95105ac3d4c8143cb5b71ca4bf6d757b59ee2386e201e153417a13dda9"
+    },
+    {
+      "path": "results/fourd_supergravity_gauge_benchmark_v1/retrieval_audit.json",
+      "sha256": "29f6dc4db3ada2b6c5b2a4ca544860fcb4958e828c75bee92c4381d04ef7c958"
+    },
+    {
+      "path": "results/supersymmetry_volume_projector_v1/report.json",
+      "sha256": "2cf755922dd31e7b14f6b460407cf889b09a6c14f3f924095635f8ef6613950c"
+    },
+    {
+      "path": "results/supersymmetry_volume_projector_v1/retrieval_audit.json",
+      "sha256": "3cf40757f18aa10c2ecf8fd2c0aa7ed8cb2754cbdd2d95fe83eca66bd57cb2f7"
+    },
+    {
+      "path": "results/massless_cl16_positive_control_v1/report.json",
+      "sha256": "dd164c77b9e720f1636e0c842a8c4f1e89d2464d303e3776b9dd7cdfbcd89dfe"
+    },
+    {
+      "path": "results/massless_cl16_positive_control_v1/retrieval_audit.json",
+      "sha256": "edca7d9a88128ca1b23a3920bfdc3553f84c93d255b22df191feaeb1cfd6d573"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/report.json",
+      "sha256": "b02930eb3ffdf9f2431f218b5320ba49933d718d377c8bf7df6f4b8a2bf5c9e6"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/retrieval_audit.json",
+      "sha256": "775e8b822b79000a416f80ece1b46300c8b016d0db72518107288716a3ba04b9"
+    },
+    {
+      "path": "results/physical_null_susy_closure_v1/report.json",
+      "sha256": "b7e8d361998bd0977cdfb4a5a3555ddbdca4b265858dbe7ab831b27ff1fefb60"
+    },
+    {
+      "path": "results/physical_null_susy_closure_v1/retrieval_audit.json",
+      "sha256": "44a47bf84a0ad5b20f941d1dff98b124be969320c2f5d687bf2f70e371aad434"
+    },
+    {
+      "path": "results/null_offshell_closure_defect_v1/report.json",
+      "sha256": "59b6fae0fa877972474854a41a07bac14dd02d2d9938c948bdbbc3825af11f78"
+    },
+    {
+      "path": "results/null_offshell_closure_defect_v1/retrieval_audit.json",
+      "sha256": "81c672b6c07ee1528e53d023eb18ff886737fe412bf6a61354acff083385ca47"
+    },
+    {
+      "path": "results/spinor_1760_bosonic_channels_v1/report.json",
+      "sha256": "660ec4570ca37cd34c0d845fd4ae3f446ac0657870f425d72cc7b16b76741bca"
+    },
+    {
+      "path": "results/spinor_1760_bosonic_channels_v1/retrieval_audit.json",
+      "sha256": "a4bbe77117e28c820c98083aa8e369d51a78aa1d3c366dd9209087f48d87c2ad"
+    },
+    {
+      "path": "results/auxiliary_hook_image_probe_v1/report.json",
+      "sha256": "40a43fb87559159c5676c1cdb438114be5af32c205d4cfc1a5793749d5f51a0d"
+    },
+    {
+      "path": "results/auxiliary_hook_image_probe_v1/retrieval_audit.json",
+      "sha256": "6d4f473d02cf208f3edd26128a714778e594840b2e750afbf58759a23f77f5f7"
+    },
+    {
+      "path": "results/euler_factor_26_v1/report.json",
+      "sha256": "42eb2a69a1221a712719e3341abd0316655a0e2d040b04a45daee4427abb4964"
+    },
+    {
+      "path": "results/euler_factor_26_v1/retrieval_audit.json",
+      "sha256": "245ac1d8d484c017f2ee3ae9bdcc9a6b01bde66e02ac296e8d1bbffc5b73167f"
+    },
+    {
+      "path": "results/euler_factor_null_replay_v1/report.json",
+      "sha256": "d312d10a643c267db8fe3aa9c3d90ea1cd29c06f129460e4196c74499f9e1159"
+    },
+    {
+      "path": "results/euler_factor_null_replay_v1/retrieval_audit.json",
+      "sha256": "b85c824ab736856d385b9f22658426387a642b702ace32a797c439ae2ff05794"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/report.json",
+      "sha256": "5e4f5d26def2fb73806851ab82943595bc390f9ba1195e8c2c022fcb2b71f03b"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/retrieval_audit.json",
+      "sha256": "39fb54ffcaab9c59e3d18866b7eb76caef087251bca2a0cf7044663599f0e338"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/report.json",
+      "sha256": "e4a0f35e0c59ea7f28a6f6c3cb1b048d51797d6829c08c63783201fe15897ff2"
+    },
+    {
+      "path": "results/vector_spinor_covariant_algebra_v1/retrieval_audit.json",
+      "sha256": "fac4d7ea884f44a694c655913d78c19ebec78da380a4459337191d60d50c52c5"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/report.json",
+      "sha256": "d83950b4b663d1eebddf9fe1622e5599a3e4de106da27a242eda64a5d2f2703a"
+    },
+    {
+      "path": "results/timelike_common_parent_obstruction_v1/retrieval_audit.json",
+      "sha256": "fd13feb55fccb8b536d169271edbd33d72711d190041b3cc9cd729e9710d3dcb"
+    },
+    {
+      "path": "results/chiral_parent_boundary_control_v1/report.json",
+      "sha256": "ed4329aca1ae0e9aa48303e6e716d5e3eb5c09305b2312b8c504c132c57a1409"
+    },
+    {
+      "path": "results/chiral_parent_boundary_control_v1/retrieval_audit.json",
+      "sha256": "ddea9e2af79344d7570754ad00b88125184f69a0a8d44b66dd7de1be41a90079"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/report.json",
+      "sha256": "543653f120c72274c61c8ad217c44b08512420a508d7076598752dd272f55775"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/retrieval_audit.json",
+      "sha256": "b7f7c27190a4b9ceb1a74235ee28c551cf396d1e56b8d75dce1993789c70bfe3"
+    },
+    {
+      "path": "results/scalar_null_subquotient_v1/report.json",
+      "sha256": "2f7d9740eb2d02a5ecabb3970d6e7af8b9e93125511d13b9d772648a6c3722ff"
+    },
+    {
+      "path": "results/scalar_null_subquotient_v1/retrieval_audit.json",
+      "sha256": "859861684d7aa55aae35eb82ee3d63573eb6fdafe19d7d8d53d1f38053e468ba"
+    },
+    {
+      "path": "results/scalar_null_covariant_seed_v1/report.json",
+      "sha256": "0d912d3c21bbfb7bf79e31254a4eb334325d573d3e71d2c99299695256e5d9a7"
+    },
+    {
+      "path": "results/scalar_null_covariant_seed_v1/retrieval_audit.json",
+      "sha256": "7f54689a0f461138bca75e5c5fca5e09ea709a07b63181f702c697379be4c74e"
+    },
+    {
+      "path": "results/physical_curvature_chain_map_v1/report.json",
+      "sha256": "66f896bade4acafccbedd8f1138b57a0878c1ee83ee5caab941155cd0c927911"
+    },
+    {
+      "path": "results/physical_curvature_chain_map_v1/retrieval_audit.json",
+      "sha256": "d605a057ed70bdf5d7644f28d1f1610dcea721b25b02e27d4806a2d1a46ab404"
+    },
+    {
+      "path": "results/scalar_gravitino_polynomial_lift_v1/report.json",
+      "sha256": "07ec51ea6125cd0efbfeb43be1d149aa4aaa479c4e2efec566debd1850e57daf"
+    },
+    {
+      "path": "results/scalar_gravitino_polynomial_lift_v1/retrieval_audit.json",
+      "sha256": "9828d038cf891e8ad9d21d91c2974f3d7a857e68ff56161755b8797126a0206e"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/report.json",
+      "sha256": "713a409e895fd865142025ea9aee363c4b372927e4ccfdf117dad4da70104214"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/retrieval_audit.json",
+      "sha256": "05d52d2d8bef15553b0433aa01b0c6b847f2a8ca8b4e29e883aa68c0609f9512"
+    },
+    {
+      "path": "results/scalar_source_saturation_homotopy_v1/report.json",
+      "sha256": "6ce7c12b929dfd0598a52a3b0e4c1792c2f68e0b5d828b6a6436966374fb2335"
+    },
+    {
+      "path": "results/scalar_source_saturation_homotopy_v1/retrieval_audit.json",
+      "sha256": "10ce6b62d1f99348257be2aa1edc8d822ea9a9979b62cb5812f6ecab2cc85fcd"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/report.json",
+      "sha256": "b61331d0f9fa804622b56198cea7a5629cf14a8b9755e654c4d6b46545acb343"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/retrieval_audit.json",
+      "sha256": "c958b68c0ddc85d2704b5a1f424d5e18f6ae49d9740d7720c781289e378ff9db"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/report.json",
+      "sha256": "9bfb1e11f6b040562bad74190f203273b4604c2eecd678517db88384b7ae0d4f"
+    },
+    {
+      "path": "results/scalar_gauge_section_benchmark_v1/retrieval_audit.json",
+      "sha256": "47845e9b95b468ddbbb4408f9e91fc534457d5878d5126a2aab1312cac8ed99c"
+    },
+    {
+      "path": "results/scalar_theta29_curvature_extension_v1/report.json",
+      "sha256": "4d3a63eaa36fd88a7fa9a0be2ac2f1c876b8934bff4a226bb685258a5d6e3768"
+    },
+    {
+      "path": "results/scalar_theta29_curvature_extension_v1/retrieval_audit.json",
+      "sha256": "5772ee41cdfdcc9dd71c6d6a69c709366cb47b7f52c4dff503d10e7d851cfa76"
+    },
+    {
+      "path": "results/scalar_theta28_character_inventory_v1/report.json",
+      "sha256": "79a87f77bfc57a379ca0eb1b795641d66355d1d26549a9c123af08307aae50d2"
+    },
+    {
+      "path": "results/scalar_theta28_character_inventory_v1/retrieval_audit.json",
+      "sha256": "4fac105b78ade38e9ef7ca3d5b7d922cb7f04d39a9ad3d7a5fa824b8236f6b32"
+    },
+    {
+      "path": "results/scalar_theta28_ambient_obstruction_v1/report.json",
+      "sha256": "d2d6810b7068361a49b4ef3d217bc0efedfbefcdc67bdc42fe25cbc530a01c15"
+    },
+    {
+      "path": "results/scalar_theta28_ambient_obstruction_v1/retrieval_audit.json",
+      "sha256": "265868ce8d6c0c78998277e606d88363029cd40da877274bd744d04b646f8ac6"
+    },
+    {
+      "path": "results/scalar_theta28_dressed_inventory_v1/report.json",
+      "sha256": "3fcf9265ed6bf4c467cb1133bfc274bee2767bd3fb1094bd4f175302bda3dbf5"
+    },
+    {
+      "path": "results/scalar_theta28_dressed_inventory_v1/retrieval_audit.json",
+      "sha256": "43319125418f340405a2edd5eeeb7ca834a70f45bdc6242c3975ad7a498be6fa"
+    },
+    {
+      "path": "results/scalar_theta28_dressed_fourform_v1/report.json",
+      "sha256": "8cca788264dcf8d48ef173599a89c2e2205be0ef44dda1f7e8f4972ebff1f856"
+    },
+    {
+      "path": "results/scalar_theta28_dressed_fourform_v1/retrieval_audit.json",
+      "sha256": "ecebed6689686a0e0b829aeae89f9de93233f12d00b09026c7ac26525d19f3d3"
+    },
+    {
+      "path": "results/scalar_theta28_weyl_extension_v1/report.json",
+      "sha256": "d24db07e888afb541c85945cae9709ad17b2e8dfcb128a128e67e2a5b01b8ef3"
+    },
+    {
+      "path": "results/scalar_theta28_weyl_extension_v1/retrieval_audit.json",
+      "sha256": "428f38f567591965559420b3c8adc73d817de028a81f420e3d062b53a28295c6"
+    },
+    {
+      "path": "results/scalar_theta27_character_inventory_v1/report.json",
+      "sha256": "0f538f19f713d946106986ba4cf9514b22240ec8699113f446cc2a687853051e"
+    },
+    {
+      "path": "results/scalar_theta27_character_inventory_v1/retrieval_audit.json",
+      "sha256": "9f6d49e6dc73b2d18e0635052c5ec8ed20c9c791114a3a445b6785e207523cb5"
+    },
+    {
+      "path": "results/scalar_theta27_ambient_obstruction_v1/report.json",
+      "sha256": "a159d7b47da60acfbaed7c7018f5a466c61ceffc41ebb9d145fe7e702bb38cab"
+    },
+    {
+      "path": "results/scalar_theta27_ambient_obstruction_v1/retrieval_audit.json",
+      "sha256": "cafec209bf27982f1476bd9479361f4d90ad5a56bf7e7af89eabd3851322eb89"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/report.json",
+      "sha256": "096486a3d1c919d9d4ce37c14046755bed98f6ad1f4d1682cddbeddeadecb6c9"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/retrieval_audit.json",
+      "sha256": "029831b4e2911d905b65155badb22ac928d423ba9eb5ed90c8f5ab8dd3308590"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/report.json",
+      "sha256": "c01707d067fdeb2ede1c5587812fc2acb854eb5399844671ed9fd82ccf9da58f"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/retrieval_audit.json",
+      "sha256": "00c879befa35987ea472f6c84fc607682afd3dc59fd4e4cfa344eb6717becdea"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/report.json",
+      "sha256": "e48bb4a2e0f313cd7d0a40fe9c99ed24debfa8e05f0bdb1c169e29d343f9a49f"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/retrieval_audit.json",
+      "sha256": "2428b981a68028d5badb03527da05fd54b16576aa088599ba74e87999d7f5beb"
+    },
+    {
+      "path": "results/scalar_theta26_two_derivative_fourform_v1/report.json",
+      "sha256": "f1e211b112a6628f5de5875105ad3465b04ac977d3092041c877ac10da615a2d"
+    },
+    {
+      "path": "results/scalar_theta26_two_derivative_fourform_v1/retrieval_audit.json",
+      "sha256": "79f6c040719035ad2e97f0d285216a5fdf79eef4b0d3c7001c893e5bea900deb"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_weyl_v1/report.json",
+      "sha256": "9c3a72de9682005e80fde141a1832f4f932d98f369012d514d441f1d756c6f7a"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_weyl_v1/retrieval_audit.json",
+      "sha256": "29fcc359fbfbfd6498530c8d2268704a50bb693366b207602d7499ee9e5d17bf"
+    },
+    {
+      "path": "results/scalar_theta25_two_derivative_fermion_v1/report.json",
+      "sha256": "5928b54ad1fb5c9c212d0ece8c21f9e77361a249c8483ab778704b68a16f3c7c"
+    },
+    {
+      "path": "results/scalar_theta25_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "edfc862a4ab8b953dfab5ba0883ec88b8eebc86bb42794952b5c945d411b9a5f"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/report.json",
+      "sha256": "fb39592747e51da2e0399bdc0e52d463c8012f7d4c04e2004d7186c8c80452c8"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/retrieval_audit.json",
+      "sha256": "303d1cedfef73bd36789f21be7d132a2bb464e7d20560c298619c89051c45c73"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/report.json",
+      "sha256": "bb50b39bae9bd21a555f490b1e8bb9414633c73457e2f12fca1bc9bb77ca324b"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/retrieval_audit.json",
+      "sha256": "0d5f35fd434c3e53f28768a65b40c4526722d6a6cd28ce7189aea789db32a6d3"
+    },
+    {
+      "path": "results/scalar_theta24_dressed_obstruction_v1/report.json",
+      "sha256": "ca7a2a003fd228ddcbf4cb0008323cc050a35299789706cbb6f470c49606b484"
+    },
+    {
+      "path": "results/scalar_theta24_dressed_obstruction_v1/retrieval_audit.json",
+      "sha256": "68199cb9917837e28f33303d5dbd301bb15ef17503bb740907ccaf1bbe37f3ab"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_weyl_v1/report.json",
+      "sha256": "33241122da50fded4dac4fcd5432afbcf29fe42582c1777e430e8e681f7bcc43"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_weyl_v1/retrieval_audit.json",
+      "sha256": "d1f8c4e80f969761db68e64b8c00c0986bf63e08bb7eb08bd211e79c74557001"
+    },
+    {
+      "path": "results/scalar_theta23_two_derivative_fermion_v1/report.json",
+      "sha256": "e759dbfdceb5219f72eb5b1b441c2709f5e63512e3546216ba99c0b282b19483"
+    },
+    {
+      "path": "results/scalar_theta23_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "31ebeaacb619cbf81882b967a208865c3e6e60b3fb1f325d9ccc20d94fd9018f"
+    },
+    {
+      "path": "results/scalar_theta22_weyl_v1/report.json",
+      "sha256": "94df2411f78d02c29d81a9e2179c6d1bfb76a5ca15422f871e772245db897837"
+    },
+    {
+      "path": "results/scalar_theta22_weyl_v1/retrieval_audit.json",
+      "sha256": "20d48acf8dbacc9881157bd6292e10c89812c969d480c66391e569870141eb55"
+    },
+    {
+      "path": "results/scalar_theta22_fourform_v1/report.json",
+      "sha256": "f3e74086dd559699e8f6eca9dc3c519f133682280f1875a564808326915e66ad"
+    },
+    {
+      "path": "results/scalar_theta22_fourform_v1/retrieval_audit.json",
+      "sha256": "12071c5c581a19bfabd0a4215390cf6d724fd5568557f71d31d9ad040ea92297"
+    },
+    {
+      "path": "results/scalar_theta21_two_derivative_fermion_v1/report.json",
+      "sha256": "5051ebcad6f53c9012bcadd2940adf49e4ab6e02ceef42b7936aa39063788719"
+    },
+    {
+      "path": "results/scalar_theta21_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "bb5ed173355ff536cb565e455d178b554abc2f2dc517155e711fce38a1ecc2ce"
+    },
+    {
+      "path": "results/scalar_theta20_weyl_v1/report.json",
+      "sha256": "a73b8b8215d82695ee183d5361036272aa431a593ea15530be9545b7297363a6"
+    },
+    {
+      "path": "results/scalar_theta20_weyl_v1/retrieval_audit.json",
+      "sha256": "b42b4243edce5b7f34cfa5fbfdbdd7f24d5bf64a29ca2f390f40c145986b9e83"
+    },
+    {
+      "path": "results/scalar_theta20_fourform_v1/report.json",
+      "sha256": "ad30b7fc7896649fa8f5a3a4a802484709935119253c38ab0cfb999590781941"
+    },
+    {
+      "path": "results/scalar_theta20_fourform_v1/retrieval_audit.json",
+      "sha256": "05d439728c9761c34ffb4854e7fbef88b1c31cc457366732d0e364712c97507f"
+    },
+    {
+      "path": "results/scalar_theta19_two_derivative_fermion_v1/report.json",
+      "sha256": "399c8170d81b8db1629d65a8d6c9c12bb022afda818ee0766e80a9a91d20c132"
+    },
+    {
+      "path": "results/scalar_theta19_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "1538c935e9484ae916e612159186dcc8131f321c13b87a3dd5eabac30f3ddb0f"
+    },
+    {
+      "path": "results/scalar_theta18_weyl_v1/report.json",
+      "sha256": "1cde64fe8daa14c04cc47a0f00a7febe37e440e9ad4de4327a7545f46ecc9a66"
+    },
+    {
+      "path": "results/scalar_theta18_weyl_v1/retrieval_audit.json",
+      "sha256": "98601dd1a9ed99ae6429a1aa2438f9f28c29066b2518a7e71157fb638037c0f7"
+    },
+    {
+      "path": "results/scalar_theta18_fourform_v1/report.json",
+      "sha256": "459e3e317f9152a490836860f077a86018d0ebfc140dea24bcfd27a4b4d810c3"
+    },
+    {
+      "path": "results/scalar_theta18_fourform_v1/retrieval_audit.json",
+      "sha256": "a26ec286162ab1641d18af24fd75441808c363945b32b6126f805fd06c1305e6"
+    },
+    {
+      "path": "results/scalar_theta17_two_derivative_fermion_v1/report.json",
+      "sha256": "7c5442cd2245694c631172aeebeccbd241913f1c743eedd3e3ba0e95cdfc505b"
+    },
+    {
+      "path": "results/scalar_theta17_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "8b00e27f083e168425562637bde407285caa91dc6baa7976a3c7b9662e1570f3"
+    },
+    {
+      "path": "results/scalar_theta16_weyl_v1/report.json",
+      "sha256": "69fedbb37d0f095f34a54098ca2760d7f580699091761c5c001aa70610c3dfa3"
+    },
+    {
+      "path": "results/scalar_theta16_weyl_v1/retrieval_audit.json",
+      "sha256": "c108e7c220d1b8d77a812eff3892a7bc3fb18bfcc5e2bbae9736cc860c6ec67e"
+    },
+    {
+      "path": "results/scalar_theta16_fourform_v1/report.json",
+      "sha256": "93bfd1313587b8dcaae87b09ebeb69897cb8c793342d072a52f0822bd235cfc0"
+    },
+    {
+      "path": "results/scalar_theta16_fourform_v1/retrieval_audit.json",
+      "sha256": "2bbbf4beafedb3d5bc5d7f8482f04e06a9c0e83830b2344b95da196f21141fa5"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/report.json",
+      "sha256": "6ebdc59d92bf8bb48b9ae90ff7bd7dce64e749dec525b1e6d429726f41b50208"
+    },
+    {
+      "path": "results/scalar_theta15_two_derivative_fermion_v1/retrieval_audit.json",
+      "sha256": "71a255b070784fd7ce9506e509043b07ca8445c9a67c1c5c7b35bb0c24d589f5"
+    },
+    {
+      "path": "results/scalar_theta14_zero_weyl_v1/report.json",
+      "sha256": "8a022d87758f929d93d9d82c90876963dc87f005bb029e10d9fb20c27e480bff"
+    },
+    {
+      "path": "results/scalar_theta14_zero_weyl_v1/retrieval_audit.json",
+      "sha256": "071b78ea75a5cbec5b4ee5294265fc144ecae47483690fa81824a0c4e7cdc2b5"
+    },
+    {
+      "path": "results/scalar_theta14_fourform_v1/report.json",
+      "sha256": "d6d26572ab7fee48a3d5009eafe2f2193cbe6cbc5f41a3d1b0ef62b2c2e7b037"
+    },
+    {
+      "path": "results/scalar_theta14_fourform_v1/retrieval_audit.json",
+      "sha256": "0de4585920405fc7b08304a4592582ec22d5f9f6da074781eeb5b3fe9a515e59"
+    },
+    {
+      "path": "results/scalar_two_derivative_assembly_v1/report.json",
+      "sha256": "336cfbde1343292113bde79ffa44c171f26b1d48887ad9a7dc4de4a5515d3401"
+    },
+    {
+      "path": "results/scalar_two_derivative_assembly_v1/retrieval_audit.json",
+      "sha256": "d95ae8f6954bf5dac007e35c771726985834eb60417747d6f414492604555159"
+    },
+    {
+      "path": "docs/adynkra-11d-1760-target-extension-20260911.md",
+      "sha256": "5142c728eb58c7627fb7336a00d491ca5818edcb992ad1c924f24c12822718e1"
+    },
+    {
+      "path": "docs/adynkra-11d-local-versus-rational-splitting-20260911.md",
+      "sha256": "9eb05b08db0d3156a041ac7b21e995cbfda2dd515e7728dce2fb9208945917b6"
+    },
+    {
+      "path": "docs/adynkra-11d-massless-positive-control-20260911.md",
+      "sha256": "243d9b4eea554b5c3e7e2971ddaa42bb6770c57253c62a100259b602499f5205"
+    },
+    {
+      "path": "docs/adynkra-11d-null-physical-graviton-arrow-20260911.md",
+      "sha256": "303f0bf40068906519dbb170951da1d5df0d18c7934a8168c2747d3ce85113ca"
+    },
+    {
+      "path": "docs/adynkra-11d-physical-closure-and-auxiliary-defect-20260911.md",
+      "sha256": "7724790a85633fa393d1f98ddb582314e23ddf09b130cc203cf32739becd04fd"
+    },
+    {
+      "path": "docs/adynkra-11d-1760-bosonic-channel-maps-20260911.md",
+      "sha256": "2b4267698983fc56545cf787abe2ab29531922ebcaf1e5e62c880e9aae083fe1"
+    },
+    {
+      "path": "docs/adynkra-11d-gamma-trace-auxiliary-obstruction-20260911.md",
+      "sha256": "94e551509e48f098e35ca735448a05537cb10dd8f6b0421362d6a7b65cd4b08e"
+    },
+    {
+      "path": "docs/adynkra-11d-euler-factor-identity-20260911.md",
+      "sha256": "441dd135b61a869efd9e43fb292208e3773a7d549aba39307bb9ef26c3e1f1c8"
+    },
+    {
+      "path": "docs/adynkra-11d-canonical-euler-factor-worknote-20260911.md",
+      "sha256": "af2c086dfa17384a589a8fc8eac84296536ce0d8e6630bdbe9562b0e882c2dea"
+    },
+    {
+      "path": "docs/adynkra-11d-vector-spinor-finite-algebra-20260911.md",
+      "sha256": "26127ee597447285e0106ae829a0117029604e758bca090c9e27a7d1e3962dcc"
+    },
+    {
+      "path": "docs/adynkra-11d-generic-parent-obstruction-worknote-20260911.md",
+      "sha256": "648167e1d6c128edbf85f312486eb4461bebb47b4e8f92819534e084af214cc2"
+    },
+    {
+      "path": "docs/adynkra-11d-scalar-null-comparison-proof-20260912.md",
+      "sha256": "b3cc66abacd2159672ec729e7b45da94024509548e376e5039f59c6eb9ebe62f"
+    },
+    {
+      "path": "docs/adynkra-11d-polynomial-null-seed-contract-20260912.md",
+      "sha256": "be33ca8f42a705c722b13bf29cb58a71c6850a31efdcbb323d29dda406c726d2"
+    },
+    {
+      "path": "docs/adynkra-11d-polynomial-curvature-chain-map-20260912.md",
+      "sha256": "e495ce13da1d37bb349433fe675bd5a6a0d6dfa899a31b08334148c3eb57b452"
+    },
+    {
+      "path": "docs/adynkra-11d-polynomial-gravitino-descendant-20260912.md",
+      "sha256": "946350fd12e17a83b7ebfd6c92bc1e5667d6eabc66ea0299c4cae3deed58d3a5"
+    },
+    {
+      "path": "docs/adynkra-11d-polynomial-graviton-descendant-20260912.md",
+      "sha256": "00ecc326ea7df2cb709601711666e701e0fd2cfbe6664c31aa273b209e90226e"
+    },
+    {
+      "path": "docs/adynkra-11d-scalar-source-saturation-bound-20260912.md",
+      "sha256": "c4859854c7f92a08c3eed39c806e68e186d0b2e5484ad4c8f551b38f394a2958"
+    },
+    {
+      "path": "docs/adynkra-11d-scalar-curvature-descent-proof-20260912.md",
+      "sha256": "5b9faaf292a2207c4f1d1bf2fddedabdae0eed67ad292fa322c7bf2600afb748"
+    },
+    {
+      "path": "docs/adynkra-11d-scalar-gauge-saturation-presentation-20260912.md",
+      "sha256": "55c94d8baeb16cc26e97dfcdf4d53314e4934d5322074c418d5497a43bec4c51"
+    },
+    {
+      "path": "docs/adynkra-11d-quadric-saturation-refinement-20260912.md",
+      "sha256": "2f86ba5dc46414d86c05cd1230723cc5b8279abd73ce97d69658fb934f9ae8fc"
+    },
+    {
+      "path": "docs/scalar-gauge-section-benchmark-20260912.md",
+      "sha256": "40105a7ca85cf67ff7995441420065c0a9897186a6007187c03e1623f376e1e5"
+    },
+    {
+      "path": "docs/adynkra-11d-theta29-curvature-extension-20260912.md",
+      "sha256": "6f1492afb03cfbff68cdc2f4027691fa86ea401e2f8b8c7c40dbe401fe4d3799"
+    },
+    {
+      "path": "docs/adynkra-11d-theta28-ambient-obstruction-20260912.md",
+      "sha256": "a107313325b9ff60a116c2dc58a0bb1ad88a5430710b976b2f9a3e7076f7faf5"
+    },
+    {
+      "path": "docs/adynkra-11d-physical-quotient-global-scope-20260912.md",
+      "sha256": "4a8e586531d1f9c04539e7e69d2861795343af5814dc3ae0f6e8f67bc4fadcac"
+    },
+    {
+      "path": "docs/adynkra-11d-theta28-dressed-fourform-20260912.md",
+      "sha256": "9fdf40247ff358f93c5cbd578763a2be5a9143e0346c5694a6f7033249d6702a"
+    },
+    {
+      "path": "docs/adynkra-11d-covariant-derivative-dressing-contract-20260912.md",
+      "sha256": "9778dc37ae2d486c840be1d07ba753ac3bebc6da837629b0a342e77020425c67"
+    },
+    {
+      "path": "docs/adynkra-11d-theta28-weyl-extension-20260912.md",
+      "sha256": "caf952d5fe66409544e7e500d8f3bc4fe18c145a960aeb096af5fb8a15eaf11c"
+    },
+    {
+      "path": "docs/adynkra-11d-theta27-ambient-obstruction-20260912.md",
+      "sha256": "1003ce30bdda2b9f54d298504da834cda181b9cc88c136567ea7cc3bb03e84b6"
+    },
+    {
+      "path": "docs/adynkra-11d-theta27-dressed-fermion-20260912.md",
+      "sha256": "9b7d82e1473c4c4e4d4925060e4ce26ae4487fa4b82b51e7815655b57c23a0ed"
+    },
+    {
+      "path": "docs/adynkra-11d-theta26-dressed-obstruction-20260912.md",
+      "sha256": "b095e5a8dfe8111fad545b26dee0e3fed9b86639d68359620f3753149fc59167"
+    },
+    {
+      "path": "docs/adynkra-11d-theta26-two-derivative-fourform-20260912.md",
+      "sha256": "9b75f8a5eadc0a9d148a2dba98564c07c5d6f7ccad83ee3ec8c4e8b744d0fb3f"
+    },
+    {
+      "path": "docs/adynkra-11d-theta26-dressed-weyl-20260912.md",
+      "sha256": "ff7c2cc406e4357cf208385a30134038320ffed4d71bd43a5f67e7ac124f5e23"
+    },
+    {
+      "path": "docs/adynkra-11d-theta25-two-derivative-fermion-20260912.md",
+      "sha256": "04280139574658ade5fc3ffe33f8b1444545555d5e7dc8aef0d26e6eae4a5b95"
+    },
+    {
+      "path": "docs/adynkra-11d-theta24-two-derivative-fourform-20260912.md",
+      "sha256": "1bd4a11662f2e43479516d1ceb5afbfa3fdb011f17a7458e02d0ce78375a62ec"
+    },
+    {
+      "path": "docs/adynkra-11d-theta24-character-inventory-20260912.md",
+      "sha256": "755a89c5fd4e67d61a7789212643a5831fc4d0e9f6f322dc318411183bfbd913"
+    },
+    {
+      "path": "docs/adynkra-11d-theta24-dressed-obstruction-20260912.md",
+      "sha256": "a63de4c37a94b63e70d176cd73f3a4515e77396b4c91b3fd7883399fb501c548"
+    },
+    {
+      "path": "docs/adynkra-11d-theta24-two-derivative-weyl-20260912.md",
+      "sha256": "7cc39281959b4d68ddc1eb6a5ac64a2551b773269bb4cc2588c065615a0c1c19"
+    },
+    {
+      "path": "docs/adynkra-11d-null-boost-support-reduction-20260912.md",
+      "sha256": "f21cf71814d5d2000b830b354895d290ca3fea5e7e8763dd90a9f4e443ce37a3"
+    },
+    {
+      "path": "docs/adynkra-11d-theta23-two-derivative-fermion-20260912.md",
+      "sha256": "8b2c1505030fcf5d8ed191e26c02834d65ac7742017aee7ae2235799d5c994ed"
+    },
+    {
+      "path": "docs/adynkra-11d-theta22-weyl-20260912.md",
+      "sha256": "c3790617549a33ad6c2eb1a0b2692ad577f11c559e30afd704b192a784c5a86a"
+    },
+    {
+      "path": "docs/adynkra-11d-theta22-fourform-20260912.md",
+      "sha256": "1e18b19b46ba5cf33a9a56a42611b03cb73f3e36ab27da8efb39ba95255ec3e6"
+    },
+    {
+      "path": "docs/adynkra-11d-theta21-two-derivative-fermion-20260912.md",
+      "sha256": "9a8d3a840e4a24bcf1b1e7ff787d94b273cc6de42841e9ba40cb50c674e498f9"
+    },
+    {
+      "path": "docs/adynkra-11d-theta20-weyl-20260912.md",
+      "sha256": "5f12f6a62f8cc1489701419f2cccd228506180fa57bdd64de909848a0bf64d96"
+    },
+    {
+      "path": "docs/adynkra-11d-theta20-fourform-20260912.md",
+      "sha256": "7028ebfcd52bfbf762bb2f6ca8319b0d069d519654c3ea36bb0af5af9d9edc5d"
+    },
+    {
+      "path": "docs/adynkra-11d-theta19-two-derivative-fermion-20260912.md",
+      "sha256": "3807ca4f2b51c9d9bfb1728f8ded3a61d63c0a7c920ebcf7f941f40429b3c69f"
+    },
+    {
+      "path": "docs/adynkra-11d-theta18-weyl-20260912.md",
+      "sha256": "13141ec123a2af9383e9e64172cfec8672dc92cf0214c5901a106b903fac3873"
+    },
+    {
+      "path": "docs/adynkra-11d-theta18-fourform-20260912.md",
+      "sha256": "65d69ecd7cc39782f1924ae112ab9de2d6c23cb91f603cb54fde8868c9e244a2"
+    },
+    {
+      "path": "docs/adynkra-11d-theta17-two-derivative-fermion-20260912.md",
+      "sha256": "043589e50d41dac08cf522bbb4d123f3cd3b36b409043311514af96f956c8326"
+    },
+    {
+      "path": "docs/adynkra-11d-theta16-weyl-20260912.md",
+      "sha256": "3ce46b6afe6cc48e737528402f71397bccd239a758564806261f56881127b7c6"
+    },
+    {
+      "path": "docs/adynkra-11d-theta16-fourform-20260912.md",
+      "sha256": "9b2f1f28c261b65bfcfd9bfccdf510d219bcdb1aac713bad8cb87fbf3c04cb95"
+    },
+    {
+      "path": "docs/adynkra-11d-theta15-two-derivative-fermion-20260912.md",
+      "sha256": "1905565cd3f50df014d4efe8f1ee04394ca6d8fd6fe682fe5aeb7ffc76996359"
+    },
+    {
+      "path": "docs/adynkra-11d-theta14-zero-weyl-20260912.md",
+      "sha256": "b87ae56172bbe1ebe11547f99549fbbb6e25e5f80f4078dfb681c13be67e27f7"
+    },
+    {
+      "path": "docs/adynkra-11d-theta14-fourform-20260912.md",
+      "sha256": "72d53081920804edc95050c3346d0c371c687638b94ae61c71bb57e2036803c4"
+    },
+    {
+      "path": "docs/adynkra-11d-all-level-two-derivative-comparison-20260912.md",
+      "sha256": "8e0ebc6276052ff492a345ccdb97b0598adfa92150839d9d9e3cd396bcddc05e"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/input_certificate_index.json",
+      "sha256": "9dbb1dc0bfb536da3691ab31a8b056dbe092b42816ce9b4e96bde7431a6a0219"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/memcheck_report.json",
+      "sha256": "beeaab084dfb271ded72ca2333102487b8c8d2a99254aa063528bd3224d894ef"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/memcheck_report.json.bin",
+      "sha256": "9f55e74cd7e64f57c68eb7aa9768a5980fb51bec4ca16c9783dfd77928d2627f"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/memcheck.log",
+      "sha256": "3476341841747c61f08cf33af4a4cf11bff6646e0d6384938681a555c2f60689"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/synccheck_report.json",
+      "sha256": "beeaab084dfb271ded72ca2333102487b8c8d2a99254aa063528bd3224d894ef"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/synccheck_report.json.bin",
+      "sha256": "9f55e74cd7e64f57c68eb7aa9768a5980fb51bec4ca16c9783dfd77928d2627f"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/synccheck.log",
+      "sha256": "3476341841747c61f08cf33af4a4cf11bff6646e0d6384938681a555c2f60689"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/device_report.json",
+      "sha256": "beeaab084dfb271ded72ca2333102487b8c8d2a99254aa063528bd3224d894ef"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/device_report.json.bin",
+      "sha256": "9f55e74cd7e64f57c68eb7aa9768a5980fb51bec4ca16c9783dfd77928d2627f"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/device_report.log",
+      "sha256": "810547ee3841968cc872df284148ee19c19a48406315c5532fe6aa96f188500c"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/replay_report.json",
+      "sha256": "beeaab084dfb271ded72ca2333102487b8c8d2a99254aa063528bd3224d894ef"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/replay_report.json.bin",
+      "sha256": "9f55e74cd7e64f57c68eb7aa9768a5980fb51bec4ca16c9783dfd77928d2627f"
+    },
+    {
+      "path": "results/fourform_polynomial_generator_join_v1/replay_report.log",
+      "sha256": "810547ee3841968cc872df284148ee19c19a48406315c5532fe6aa96f188500c"
+    },
+    {
+      "path": "cuda/fourform_polynomial_generator_join.cu",
+      "sha256": "1bea7e112b9fd5c6e5301bb27d6e21064087c1de5a6771b9b859b2e55042a2d0"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/scalar_theta29_operator_library.cuh",
+      "sha256": "d6aa6d26ef491643f07d10db57fd4fcd562bfa9e474b4ecbc367f52e0b79c356"
+    }
+  ],
+  "binary_sha256": "96be6a72dbdc7598b8aae44d42b32efa1a897c66c8638841dafb893fd127970d",
+  "runner_path": "scripts/run_fourform_polynomial_generator_join.py",
+  "runner_sha256": "2b354b288e4a47b3d82ae6d64b3e334928b3dddb2acf5b19480d8f99728b6681",
+  "input_audited_suites": 59,
+  "fourform_minimal_generators": 330,
+  "fourform_minimal_first_relations": 627,
+  "full_11D_off_shell_irreducibility_proven": false,
+  "concurrency_validation": "All launched kernels have checked zero shared memory, atomic counters or unique output ownership. Full memcheck, synccheck, and identical ordinary replays.",
+  "arithmetic": "Exact GPU Clifford bilinears and covariant dual contraction, exterior Clifford coefficient checks, complete fibre presentation and composition, signed-unit minors, rank factorization, and mutations. The accompanying Koszul proof establishes global module completeness; fibre ranks alone do not.",
+  "boundary": "Complete first free presentation of the on-shell polynomial four-form module and a scalar radical-pair lift for every section. The pure four-form origin defect vanishes. Full scalar gauge generators, the Weyl/fermion origin defect, and off-shell completion remain open."
+}

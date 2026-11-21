@@ -1,0 +1,83 @@
+{
+  "schema": "11d-ordinary-null-Euler-little-translation-extensions-v1",
+  "inputs": {
+    "gamma_fixture_sha256": "a53d22f86dad4833e72c30563a72b866610eb5cd0e58760b97a8bccf3c7c5be4",
+    "independent_component_chart_sha256": "3b418ffaa50d8158facc9c89b1dd292b003db8a023c0f430dcb9002e7870b6ea"
+  },
+  "momentum": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "translation_generators": 9,
+  "Lorentz_spin_commutator_checks": 3168,
+  "sectors": [
+    {
+      "sector": "Einstein",
+      "Euler_kernel_dimension": 55,
+      "gauge_dimension": 11,
+      "physical_quotient_dimension": 44,
+      "little_translation_invariants": 1,
+      "gauge_invariants": 1,
+      "physical_classes_with_invariant_representatives_dimension": 0,
+      "successive_translation_image_dimensions": [
+        10,
+        1,
+        0
+      ],
+      "span_of_first_physical_shifts": 9,
+      "translation_stable_gauge_directions_required_for_a_section": 10,
+      "Euler_potential_basis_sha256": "3cf499f63c3377fab905afcef2e11a4fdc3903e8314eff2f74a14a18a46341a5",
+      "little_action_sha256": "4adaeea613ee0a20f8e736eb2187315029b2e2986188ac93ecf6522c8cfae4fe",
+      "all_ordinary_Euler_equations_verified": true,
+      "all_translations_commute_and_act_as_gauge_on_Euler_kernel": true
+    },
+    {
+      "sector": "Maxwell-three-form",
+      "Euler_kernel_dimension": 129,
+      "gauge_dimension": 45,
+      "physical_quotient_dimension": 84,
+      "little_translation_invariants": 36,
+      "gauge_invariants": 36,
+      "physical_classes_with_invariant_representatives_dimension": 0,
+      "successive_translation_image_dimensions": [
+        36,
+        0
+      ],
+      "span_of_first_physical_shifts": 36,
+      "translation_stable_gauge_directions_required_for_a_section": 36,
+      "Euler_potential_basis_sha256": "05c8c348a3d406059f501a527ebb15bd4dfa7ac4dead042e20bdcb50c6ec4ebf",
+      "little_action_sha256": "8531d27fcdd9cb741009da7a5bd458ca92d595e77c5f812e445b7af72ddca7dc",
+      "all_ordinary_Euler_equations_verified": true,
+      "all_translations_commute_and_act_as_gauge_on_Euler_kernel": true
+    },
+    {
+      "sector": "Rarita-Schwinger",
+      "Euler_kernel_dimension": 160,
+      "gauge_dimension": 32,
+      "physical_quotient_dimension": 128,
+      "little_translation_invariants": 16,
+      "gauge_invariants": 16,
+      "physical_classes_with_invariant_representatives_dimension": 0,
+      "successive_translation_image_dimensions": [
+        16,
+        0
+      ],
+      "span_of_first_physical_shifts": 16,
+      "translation_stable_gauge_directions_required_for_a_section": 16,
+      "Euler_potential_basis_sha256": "861707b571d4b00a6d7c12e0a21a514012079149ca3ec7906eee699dac90856b",
+      "little_action_sha256": "0becc33c41589b294c3654667fe81ef89100a3fd7f7792da8b4c16a7698b1ac2",
+      "all_ordinary_Euler_equations_verified": true,
+      "all_translations_commute_and_act_as_gauge_on_Euler_kernel": true
+    }
+  ],
+  "scope": "At every nonzero null momentum by Lorentz covariance. Euler quotient exists but no equivariant choice of representatives or equivariant right inverse on any nonzero class; not a new field equation or an off-shell lift."
+}

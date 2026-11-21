@@ -1,0 +1,126 @@
+{
+  "schema": "constrained-construction-01001-target15-v1",
+  "passed": true,
+  "inputs": [
+    {
+      "path": "data/eleven_dimensional_spinor_bridge/level17_01001_highest_weight_kernel_1.i16le",
+      "sha256": "657319b79038b678e2dc00433ee96d8aa586d35665b8f9ae65c0cf3b949cb12a"
+    },
+    {
+      "path": "data/eleven_dimensional_spinor_bridge/level17_01001_highest_weight_kernel_2.i16le",
+      "sha256": "c93fe55ee353e298eed86695475350970dc6b38f9edfacbac2572097bf55d41a"
+    },
+    {
+      "path": "results/adynkra_11d_spinor_bridge_kernel_validation.json",
+      "sha256": "c1f8b7d63aff1bc2bd4a66a227493473f5f9edab93e49bb2b963cc57e8190ce3"
+    },
+    {
+      "path": "results/adynkra_11d_prepotential_inventory_validation.json",
+      "sha256": "f000732f083d9b85c15e5934b03833cd51caf50a4eadf9ccb10d1c46ca661ba8"
+    },
+    {
+      "path": "scripts/run_constrained_construction_01001_target15_v1.py",
+      "sha256": "388cb85a25f8b7ee56bfe1911986be4841c6a7a8f9cb12ae5945c2f886cb4258"
+    },
+    {
+      "path": "cuda/constrained_construction_01001_target15_v1.cu",
+      "sha256": "c7781527c099e5d6cb74eb6b0535410425fd63b5b1afadc689c607c2ccadda80"
+    },
+    {
+      "path": "cuda/scalar_constraint_weight_basis.cuh",
+      "sha256": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+    },
+    {
+      "path": "src/eleven_dimensional_prepotential.rs",
+      "sha256": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+    },
+    {
+      "path": "src/eleven_dimensional_spinor_bridge_kernels.rs",
+      "sha256": "bfa8ed09ab06333543b67ad6ae07aff769d1b537c1c05ce99358116f7849a273"
+    },
+    {
+      "path": "docs/constrained-construction-01001-target15-frozen-gate-20260913.md",
+      "sha256": "67711c0eead566fe38981cde5a54c06cb785211288125336d2f99214ea1ad614"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/constrained_construction_01001_target15_v1/input_bindings.json",
+      "sha256": "0aa13492c6294af08b3562bf92beaafc779545977ed6bc1de059537176a848c6"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/memcheck.json",
+      "sha256": "96ea3c6581900aa9c289bfdeceffacda21fd1c1539fe122d08f1decb8f2d05b1"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/memcheck.json.bin",
+      "sha256": "e11608c06d09b9b7c7a50f57a15c5f2e2ea39ce0ca32d7347c82b158892f034a"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/memcheck.log",
+      "sha256": "88e420626b0630a8a6eee14b3554369f730446b52ac2699c1faccfa7cd93cd7c"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/normal.json",
+      "sha256": "96ea3c6581900aa9c289bfdeceffacda21fd1c1539fe122d08f1decb8f2d05b1"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/normal.json.bin",
+      "sha256": "e11608c06d09b9b7c7a50f57a15c5f2e2ea39ce0ca32d7347c82b158892f034a"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/normal.log",
+      "sha256": "d6db03d936371c4695a862778e1b64de19aa93d481a4d7baa06b0bcda5d42742"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/preflight.json",
+      "sha256": "96ea3c6581900aa9c289bfdeceffacda21fd1c1539fe122d08f1decb8f2d05b1"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/preflight.json.bin",
+      "sha256": "e11608c06d09b9b7c7a50f57a15c5f2e2ea39ce0ca32d7347c82b158892f034a"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/preflight.log",
+      "sha256": "d6db03d936371c4695a862778e1b64de19aa93d481a4d7baa06b0bcda5d42742"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/preflight_mutation.json",
+      "sha256": "96ea3c6581900aa9c289bfdeceffacda21fd1c1539fe122d08f1decb8f2d05b1"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/preflight_mutation.json.bin",
+      "sha256": "e11608c06d09b9b7c7a50f57a15c5f2e2ea39ce0ca32d7347c82b158892f034a"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/preflight_mutation.log",
+      "sha256": "d6db03d936371c4695a862778e1b64de19aa93d481a4d7baa06b0bcda5d42742"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/replay.json",
+      "sha256": "96ea3c6581900aa9c289bfdeceffacda21fd1c1539fe122d08f1decb8f2d05b1"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/replay.json.bin",
+      "sha256": "e11608c06d09b9b7c7a50f57a15c5f2e2ea39ce0ca32d7347c82b158892f034a"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/replay.log",
+      "sha256": "d6db03d936371c4695a862778e1b64de19aa93d481a4d7baa06b0bcda5d42742"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/synccheck.json",
+      "sha256": "96ea3c6581900aa9c289bfdeceffacda21fd1c1539fe122d08f1decb8f2d05b1"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/synccheck.json.bin",
+      "sha256": "e11608c06d09b9b7c7a50f57a15c5f2e2ea39ce0ca32d7347c82b158892f034a"
+    },
+    {
+      "path": "results/constrained_construction_01001_target15_v1/synccheck.log",
+      "sha256": "88e420626b0630a8a6eee14b3554369f730446b52ac2699c1faccfa7cd93cd7c"
+    }
+  ],
+  "binary_sha256": "d746ffeab7b3d7f28880dc223b4530c8cefa8ad16979b15cf32d0988580fd602",
+  "boundary": "Complete normalized degree15 01001 exterior highest basis only; no Q or wedge multiplicity matrix exported."
+}

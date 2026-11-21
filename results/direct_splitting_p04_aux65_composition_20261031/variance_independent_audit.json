@@ -1,0 +1,132 @@
+{
+  "boost": [
+    0,
+    1
+  ],
+  "diagonal_dense_witness": [
+    0,
+    0,
+    4,
+    8
+  ],
+  "diagonal_input": [
+    0,
+    [
+      0,
+      0
+    ],
+    0,
+    [
+      "a",
+      "p",
+      "b",
+      "u"
+    ]
+  ],
+  "input_sha256": {
+    "results/direct_splitting_p04_aux65_composition_20261031/variance_canary.json": "88bc123cd9914ed410d1441cf25ffa61643221a11d5d139014af414fd1ef2026",
+    "scripts/offshell11/p04_aux65_composition_screen.py": "624d1a661d38ed4e9485fbefa7085e07da1512bcacd84e65e76faf81f47e88c3"
+  },
+  "naive_sorted_pair_mutation_detected": true,
+  "offdiagonal_dense_witness": [
+    0,
+    0,
+    8,
+    4
+  ],
+  "offdiagonal_input": [
+    0,
+    [
+      0,
+      1
+    ],
+    0,
+    [
+      "a",
+      "p",
+      "b",
+      "u"
+    ]
+  ],
+  "order13_dense_boost_checks": [
+    [
+      0,
+      [
+        0,
+        1
+      ],
+      0,
+      [
+        "p",
+        "a",
+        "u",
+        "b"
+      ],
+      [
+        0,
+        0,
+        8,
+        4
+      ]
+    ],
+    [
+      7,
+      [
+        0,
+        0
+      ],
+      1,
+      [
+        "p",
+        "a",
+        "u",
+        "b"
+      ],
+      [
+        0,
+        7,
+        4,
+        8
+      ]
+    ],
+    [
+      13,
+      [
+        1,
+        2
+      ],
+      0,
+      [
+        "p",
+        "a",
+        "u",
+        "b"
+      ],
+      null
+    ],
+    [
+      21,
+      [
+        0,
+        1
+      ],
+      3,
+      [
+        "p",
+        "a",
+        "u",
+        "b"
+      ],
+      [
+        0,
+        11,
+        -8,
+        -4
+      ]
+    ]
+  ],
+  "passed": true,
+  "schema": "p04-aux65-variance-independent-audit-v1",
+  "scope": "Independent dense-gamma Y covariance check for J01 and symmetric-pair orbit normalization. Full J01 and all-generator source canary remains separately bound.",
+  "symmetric_pair_action": "S01 -> -4 S00 -4 S11; S00 -> -2 S01"
+}

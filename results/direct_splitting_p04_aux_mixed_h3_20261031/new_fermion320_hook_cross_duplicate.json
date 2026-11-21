@@ -1,0 +1,49 @@
+{
+  "auxiliary": "original frozen ten-copy A",
+  "charge_pair": [
+    0,
+    0
+  ],
+  "gauge_reason": "The sealed old gauge cycle has Y_old K_A subset Kpsi and X_hook Kpsi subset K_A; therefore this duplicate cancellation preserves the composite hook quotient gauge condition at all charges.",
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_hook_duplicate_identity.json": "3d3cb06448632df0ddd1585f6f9128c46ec6fc4ca7fec7b06cea0da96244aaed"
+  },
+  "momentum": "e0",
+  "operator_identity": "X_hook P320=X_hook, so -P320 Y_old cancels X_hook Y_old on any source copy",
+  "passed": true,
+  "scope": "Two distinct offdiagonal A-to-hook quotient witnesses and exact duplicate cancellation in the old-F operator span. No full block basis change, W gauge graph, or off-shell closure is established.",
+  "two_distinct_source_irrep_cross_witnesses": [
+    {
+      "W320_duplicate_coefficient": "729",
+      "complete_target_cancellation_by_minus_P320_Y_old": true,
+      "hook_target": [
+        1,
+        0,
+        1
+      ],
+      "old_quotient_coefficient": "-729",
+      "old_quotient_support": 10,
+      "source_axes": [
+        1
+      ],
+      "source_copy": "form1-X0"
+    },
+    {
+      "W320_duplicate_coefficient": "-45",
+      "complete_target_cancellation_by_minus_P320_Y_old": true,
+      "hook_target": [
+        1,
+        2,
+        10
+      ],
+      "old_quotient_coefficient": "45",
+      "old_quotient_support": 5,
+      "source_axes": [
+        1,
+        2
+      ],
+      "source_copy": "form2-X0"
+    }
+  ]
+}

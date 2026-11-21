@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.7261629069689661,
+      "report_sha256": "f4429df2e1fd47aa48949886c1e73dd72b6fd54c4de5c770bc0ca38ed3eaa819",
+      "log_sha256": "53ed34c21efee90c84392b1ada5ff935d5d50f73be2c286dc95e34855e30e2d4",
+      "payload_sha256": "9c27bbecc937cd9178071446978be3228cc1ab345344ffd632941f4a7a0e65f3",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "weyl_residuals": 0,
+        "independent_dp_residuals": 0,
+        "catalog_residuals": 0,
+        "independent_dp_checks": 12411,
+        "multiplicities": [
+          67,
+          37,
+          60,
+          10,
+          25,
+          4,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "target_quotient_dimension": 30,
+        "gauge_quotient_dimension": 50,
+        "predicted_gauge_image_rank": 27,
+        "gauge_space_spinor_homology_channels": 2,
+        "global_gauge_witness_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.48062450194265693,
+      "report_sha256": "f4429df2e1fd47aa48949886c1e73dd72b6fd54c4de5c770bc0ca38ed3eaa819",
+      "log_sha256": "53ed34c21efee90c84392b1ada5ff935d5d50f73be2c286dc95e34855e30e2d4",
+      "payload_sha256": "9c27bbecc937cd9178071446978be3228cc1ab345344ffd632941f4a7a0e65f3",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "weyl_residuals": 0,
+        "independent_dp_residuals": 0,
+        "catalog_residuals": 0,
+        "independent_dp_checks": 12411,
+        "multiplicities": [
+          67,
+          37,
+          60,
+          10,
+          25,
+          4,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "target_quotient_dimension": 30,
+        "gauge_quotient_dimension": 50,
+        "predicted_gauge_image_rank": 27,
+        "gauge_space_spinor_homology_channels": 2,
+        "global_gauge_witness_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.20237555296625942,
+      "report_sha256": "f4429df2e1fd47aa48949886c1e73dd72b6fd54c4de5c770bc0ca38ed3eaa819",
+      "log_sha256": "90eb0c5ef1adf84ba3d34022df10769ca8c71878d32a58d158acb50513151833",
+      "payload_sha256": "9c27bbecc937cd9178071446978be3228cc1ab345344ffd632941f4a7a0e65f3",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "weyl_residuals": 0,
+        "independent_dp_residuals": 0,
+        "catalog_residuals": 0,
+        "independent_dp_checks": 12411,
+        "multiplicities": [
+          67,
+          37,
+          60,
+          10,
+          25,
+          4,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "target_quotient_dimension": 30,
+        "gauge_quotient_dimension": 50,
+        "predicted_gauge_image_rank": 27,
+        "gauge_space_spinor_homology_channels": 2,
+        "global_gauge_witness_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.1925406870432198,
+      "report_sha256": "f4429df2e1fd47aa48949886c1e73dd72b6fd54c4de5c770bc0ca38ed3eaa819",
+      "log_sha256": "90eb0c5ef1adf84ba3d34022df10769ca8c71878d32a58d158acb50513151833",
+      "payload_sha256": "9c27bbecc937cd9178071446978be3228cc1ab345344ffd632941f4a7a0e65f3",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "weyl_residuals": 0,
+        "independent_dp_residuals": 0,
+        "catalog_residuals": 0,
+        "independent_dp_checks": 12411,
+        "multiplicities": [
+          67,
+          37,
+          60,
+          10,
+          25,
+          4,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "target_quotient_dimension": 30,
+        "gauge_quotient_dimension": 50,
+        "predicted_gauge_image_rank": 27,
+        "gauge_space_spinor_homology_channels": 2,
+        "global_gauge_witness_constructed": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/leading_boson_coaction_inventory_v1.cu": "103b8ad6d35a4c3299017b51f844e100bdc69bddbb9996b468c018d8626d242e",
+    "results/leading_boson_coaction_inventory_v1/probe": "9da6080a595dc65d34dde60fd324c19addf11d4d79626ad8cf500b6845f2d4b8",
+    "scripts/run_leading_boson_coaction_inventory_v1.py": "4e3a4e2ed3d38cc1ce194e0ebf92ce4703ab4aec07d5d67d29b81348a1921f9a",
+    "results/leading_susy_coaction_solve_v1/sealed_report.json": "3416a45dd91936f5357174c923dd32ee43cb463246d68164db0149e2838c6fe4"
+  },
+  "finite_fourform_homotopy_channel_inventory_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

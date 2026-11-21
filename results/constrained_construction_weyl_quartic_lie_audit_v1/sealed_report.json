@@ -1,0 +1,110 @@
+{
+  "schema": "constrained-construction-weyl-quartic-lie-audit-v1",
+  "passed": true,
+  "inputs": [
+    {
+      "path": "cuda/constrained_construction_weyl_quartic_lie_audit_v1.cu",
+      "sha256": "4563102299866aa84be6a2d6c178f9162747741a6189c330e109ec1270c0f969"
+    },
+    {
+      "path": "cuda/primitive_degree16_scalar.cu",
+      "sha256": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050"
+    },
+    {
+      "path": "cuda/scalar_constraint_weight_basis.cuh",
+      "sha256": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+    },
+    {
+      "path": "docs/constrained-construction-weyl-quartic-lie-audit-frozen-gate-20260913.md",
+      "sha256": "b6c2afcf24042ca71cd4c72457d0c20bbb4ff72c36c84f15fd372f912433fc27"
+    },
+    {
+      "path": "results/constrained_construction_fock256_join_v1/normal.json.bin",
+      "sha256": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+    },
+    {
+      "path": "results/constrained_construction_fock256_join_v1/sealed_report.json",
+      "sha256": "755fb426995529bc33fb01eb413f52a7660929f7b8c25968467078ccdc0e9014"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/normal.json.bin",
+      "sha256": "54f8e5025a7defb1003bed790952a055ab272cbddc5172e8500185a2e209f6fa"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/sealed_report.json",
+      "sha256": "eb55d633ee0cd202b35ac7b0674024928e469540eb6cb596cd6ccec12e96ef03"
+    },
+    {
+      "path": "scripts/run_constrained_construction_weyl_quartic_lie_audit_v1.py",
+      "sha256": "3f0d4f4b8c14e8c84390888805a01e60184963a4d1b14b041240d5e3cee7ab3a"
+    },
+    {
+      "path": "src/eleven_dimensional_prepotential.rs",
+      "sha256": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/input_bindings.json",
+      "sha256": "f5e5242dd87a75351de39de5bab427eae9df7750e3897bc514b52ff15b76f4ce"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/memcheck.json",
+      "sha256": "1b85403f7d2c806b762e846e5ba95f011e99c18790e3536dd917f550dfb97e84"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/memcheck.json.bin",
+      "sha256": "bf15048a2181e4bc9b378db7f9f5815eb080f810dadb7b73fc34297a6a844437"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/memcheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/normal.json",
+      "sha256": "1b85403f7d2c806b762e846e5ba95f011e99c18790e3536dd917f550dfb97e84"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/normal.json.bin",
+      "sha256": "bf15048a2181e4bc9b378db7f9f5815eb080f810dadb7b73fc34297a6a844437"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/normal.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/preflight.json",
+      "sha256": "1b85403f7d2c806b762e846e5ba95f011e99c18790e3536dd917f550dfb97e84"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/preflight.json.bin",
+      "sha256": "bf15048a2181e4bc9b378db7f9f5815eb080f810dadb7b73fc34297a6a844437"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/replay.json",
+      "sha256": "1b85403f7d2c806b762e846e5ba95f011e99c18790e3536dd917f550dfb97e84"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/replay.json.bin",
+      "sha256": "bf15048a2181e4bc9b378db7f9f5815eb080f810dadb7b73fc34297a6a844437"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/replay.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/synccheck.json",
+      "sha256": "1b85403f7d2c806b762e846e5ba95f011e99c18790e3536dd917f550dfb97e84"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/synccheck.json.bin",
+      "sha256": "bf15048a2181e4bc9b378db7f9f5815eb080f810dadb7b73fc34297a6a844437"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_lie_audit_v1/synccheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    }
+  ],
+  "binary_sha256": "71ee190b989af68b154971cfa18c0bb1efe284108028d5d8066432c5cac1c876",
+  "boundary": "Exact negative convention audit: intended Weyl quartic polarization fails the saved coefficient Lie action."
+}

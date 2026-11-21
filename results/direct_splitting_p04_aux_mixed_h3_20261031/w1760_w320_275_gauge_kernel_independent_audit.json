@@ -1,0 +1,43 @@
+{
+  "W320_minus_one_mutation_detected": true,
+  "all_2048_charge_pair_returns_gauge_valued": true,
+  "cases": [
+    {
+      "charge_pairs": 1024,
+      "source": "offdiagonal_h12",
+      "two_rows": [
+        [
+          "-800/3",
+          "-560/3",
+          "-80/3"
+        ],
+        [
+          "-90",
+          "-180",
+          "30"
+        ]
+      ]
+    },
+    {
+      "charge_pairs": 1024,
+      "source": "diagonal_h11_minus_h1010",
+      "two_rows": []
+    }
+  ],
+  "combined_raw_return_terms": 3584,
+  "gauge_rank_e0": 109,
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/w1760_w320_275_gauge_kernel.json": "a2dc93805d114422cf9607e44f2caf89f0e4230097403dd546b4a891d1b7cf51"
+  },
+  "passed": true,
+  "previous_one_copy_minor_sha256": "03827fd0165ed6c23f3c695624c7f9db5d6e7799f8467ebf4f20c892797842fd",
+  "primary_sha256": "a2dc93805d114422cf9607e44f2caf89f0e4230097403dd546b4a891d1b7cf51",
+  "schema": "p04-w1760-w320-275-gauge-kernel-independent-audit-v1",
+  "scope": "Independent W320 gamma-traceless source and hook return assembly, Fraction quotient reduction on all2048 charge pairs for two STF54 controls, exact 2x3 quotient kernel and mutation. Spin10 irreducibility extends the e0 result only if each displayed source/return and the graph gauge module are equivariant. Full fermion-gauge descent, A-A and Q closure remain open.",
+  "two_source_minor": "31200",
+  "unique_displayed_kernel_coefficients": [
+    1,
+    -1,
+    -3
+  ]
+}

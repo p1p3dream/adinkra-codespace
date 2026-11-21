@@ -1,0 +1,120 @@
+{
+  "action_max_abs": [
+    4,
+    4,
+    4,
+    4,
+    8,
+    4,
+    4,
+    4,
+    4,
+    8
+  ],
+  "action_nnz": [
+    572,
+    572,
+    572,
+    572,
+    572,
+    572,
+    572,
+    572,
+    572,
+    572
+  ],
+  "basis_order": "lexicographic nondecreasing tuples in vector order (+e1,-e1,...,+e5,-e5,0)",
+  "chevalley_action_order": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "chevalley_commutator_checks": 25025,
+  "corrected_source_D_transport_available": false,
+  "harmonic_kernel_dimension": 935,
+  "passed": true,
+  "payload_bytes": 66333,
+  "payload_path": "results/momentum_quartic_935_source_action_v1/source_action.bin",
+  "payload_sha256": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930",
+  "reference_path": "src/eleven_dimensional_second_momentum_remaining_recouplings.rs",
+  "reference_sha256": "5ad56c0c2f1e74598f914f20e2219e8d872791ea2cd53f076a955c5d4ae1ff27",
+  "schema": "momentum-quartic-935-source-action-v1",
+  "scope": "source Sym^4 action and harmonic trace only; no target or source-target join",
+  "serre_checks": 40040,
+  "source_raw_dimension": 1001,
+  "source_target_joined": false,
+  "target_action_available": false,
+  "trace_equivariance_checks": 10010,
+  "trace_max_abs": 12,
+  "trace_nnz": 396,
+  "trace_ranks_mod_prime": {
+    "1000000007": 66,
+    "1000000009": 66
+  },
+  "trace_target_dimension": 66,
+  "vector_metric_invariance_checks": 1210,
+  "vector_metric_nonzero": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      2,
+      3,
+      -1
+    ],
+    [
+      3,
+      2,
+      -1
+    ],
+    [
+      4,
+      5,
+      1
+    ],
+    [
+      5,
+      4,
+      1
+    ],
+    [
+      6,
+      7,
+      -1
+    ],
+    [
+      7,
+      6,
+      -1
+    ],
+    [
+      8,
+      9,
+      1
+    ],
+    [
+      9,
+      8,
+      1
+    ],
+    [
+      10,
+      10,
+      -2
+    ]
+  ]
+}

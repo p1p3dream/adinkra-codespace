@@ -1,0 +1,5844 @@
+{
+  "schema": "11d-frozen-null-literal-spin9-highest-GPU-v2",
+  "prime": 257,
+  "source_grade": 17,
+  "inputs": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "metric": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80"
+  },
+  "blocks": [
+    {
+      "doubled_highest_weight": [
+        12,
+        4,
+        4,
+        0
+      ],
+      "irrep_dimension": 311220,
+      "highest_weight_joint_target_ceiling": 2,
+      "highest_weight_target_multiplicities": {
+        "head": 2,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140661412,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 10,
+      "raw_target_with_redundant_U": 3,
+      "sampled_columns_by_boost": [
+        0,
+        4,
+        6,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 2,
+      "input_sha256": "bb37e66a8bd7035183021ec66ff21dd7dbd4cf706b0c89ca9db711ff7390c5a8",
+      "plan_sha256": "66fffde0d445bc1f76edb1e1ee6986956a3cf4cd300c832affe324e48f1aa986",
+      "joint_rank_lower_bound": 2,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 3,
+        "columns": 10,
+        "graphs": 2,
+        "seconds": 0.000521,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 10,
+        "columns": 3,
+        "prime": 257,
+        "rank": 2,
+        "solve_event_seconds": 4.5e-05,
+        "structural_rank_cap": 2,
+        "resident_input_bytes": 60,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.42329900001641363
+    },
+    {
+      "doubled_highest_weight": [
+        11,
+        5,
+        3,
+        3
+      ],
+      "irrep_dimension": 620928,
+      "highest_weight_joint_target_ceiling": 2,
+      "highest_weight_target_multiplicities": {
+        "head": 2,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140667556,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 21,
+      "raw_target_with_redundant_U": 4,
+      "sampled_columns_by_boost": [
+        0,
+        10,
+        11,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 2,
+      "input_sha256": "e3e5ee35078292dbe7e449ba62bdd41a5870970060fd8e2606aebb74e54c9bca",
+      "plan_sha256": "a0049b9df406f077ac34a526b6b76e0c5a4881e21fcfd3b922cb029d1508b560",
+      "joint_rank_lower_bound": 2,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 4,
+        "columns": 21,
+        "graphs": 2,
+        "seconds": 0.002606,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 21,
+        "columns": 4,
+        "prime": 257,
+        "rank": 2,
+        "solve_event_seconds": 4.1e-05,
+        "structural_rank_cap": 2,
+        "resident_input_bytes": 168,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.36562558298464864
+    },
+    {
+      "doubled_highest_weight": [
+        14,
+        2,
+        0,
+        0
+      ],
+      "irrep_dimension": 33957,
+      "highest_weight_joint_target_ceiling": 1,
+      "highest_weight_target_multiplicities": {
+        "head": 1,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140664484,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 8,
+      "raw_target_with_redundant_U": 4,
+      "sampled_columns_by_boost": [
+        0,
+        4,
+        4,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 8,
+      "input_sha256": "1eb18609997e541582d6d4b565c989c22b3f452a69ceba28302af4437039a1c6",
+      "plan_sha256": "6645283978bcc7b1d97b69c93caf5bde1e14e3a8f40adc8a64b4e881fda0e550",
+      "joint_rank_lower_bound": 1,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 4,
+        "columns": 8,
+        "graphs": 8,
+        "seconds": 0.00013,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 8,
+        "columns": 4,
+        "prime": 257,
+        "rank": 1,
+        "solve_event_seconds": 4.6e-05,
+        "structural_rank_cap": 1,
+        "resident_input_bytes": 64,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.32432137499563396
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        6,
+        6,
+        4
+      ],
+      "irrep_dimension": 321750,
+      "highest_weight_joint_target_ceiling": 2,
+      "highest_weight_target_multiplicities": {
+        "head": 2,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140676772,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 25,
+      "raw_target_with_redundant_U": 5,
+      "sampled_columns_by_boost": [
+        0,
+        11,
+        14,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 6,
+      "input_sha256": "c4382751ae1d6e95f7ee5ba42ec30cc1a49593699d5725afb80fd5c1e5229906",
+      "plan_sha256": "6fc5a126455f8a2e3c7663367d429b6d91bc77316cc9db0e7f4343b334cb93ba",
+      "joint_rank_lower_bound": 2,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 5,
+        "columns": 25,
+        "graphs": 6,
+        "seconds": 0.000122,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 25,
+        "columns": 5,
+        "prime": 257,
+        "rank": 2,
+        "solve_event_seconds": 5.8e-05,
+        "structural_rank_cap": 2,
+        "resident_input_bytes": 250,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.30570262495893985
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        7,
+        5,
+        1
+      ],
+      "irrep_dimension": 752640,
+      "highest_weight_joint_target_ceiling": 4,
+      "highest_weight_target_multiplicities": {
+        "head": 4,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140687524,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 23,
+      "raw_target_with_redundant_U": 7,
+      "sampled_columns_by_boost": [
+        0,
+        9,
+        14,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 4,
+      "input_sha256": "6dd20ba9ae408434591bd74653bfa6d540bc956b13386ea30b0ef2577fecd1e3",
+      "plan_sha256": "b257915030bdead433003ba2afd8cf9cb05a7c7ff29da149556d236188e62f3e",
+      "joint_rank_lower_bound": 4,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 7,
+        "columns": 23,
+        "graphs": 4,
+        "seconds": 0.002301,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 23,
+        "columns": 7,
+        "prime": 257,
+        "rank": 4,
+        "solve_event_seconds": 5.9e-05,
+        "structural_rank_cap": 4,
+        "resident_input_bytes": 322,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.3601029999554157
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        7,
+        5,
+        5
+      ],
+      "irrep_dimension": 144144,
+      "highest_weight_joint_target_ceiling": 2,
+      "highest_weight_target_multiplicities": {
+        "head": 2,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140695204,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 36,
+      "raw_target_with_redundant_U": 8,
+      "sampled_columns_by_boost": [
+        0,
+        16,
+        20,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 12,
+      "input_sha256": "d09acb7b02b778c9dac5e8c10a8d0e9a2e1736fc3211e8c89b682b6e76337643",
+      "plan_sha256": "12fd6b1e877f40b93dfd9b4354480a38c62b5d436a639d7d77aa376f2a80e574",
+      "joint_rank_lower_bound": 2,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 8,
+        "columns": 36,
+        "graphs": 12,
+        "seconds": 0.002332,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 36,
+        "columns": 8,
+        "prime": 257,
+        "rank": 2,
+        "solve_event_seconds": 7.7e-05,
+        "structural_rank_cap": 2,
+        "resident_input_bytes": 576,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4343119580298662
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        6,
+        4,
+        2
+      ],
+      "irrep_dimension": 962115,
+      "highest_weight_joint_target_ceiling": 6,
+      "highest_weight_target_multiplicities": {
+        "head": 6,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140692132,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 31,
+      "raw_target_with_redundant_U": 8,
+      "sampled_columns_by_boost": [
+        0,
+        13,
+        18,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 4,
+      "input_sha256": "d1600a4141331a2eb2bb63c19c75f07a0ae539cbb08cc03a99a1f9df6e471688",
+      "plan_sha256": "aeeba5f2d81cb85694e74a0b169df2bf980657deafde6df686e54ed3d17ba03c",
+      "joint_rank_lower_bound": 6,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 8,
+        "columns": 31,
+        "graphs": 4,
+        "seconds": 0.000137,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 31,
+        "columns": 8,
+        "prime": 257,
+        "rank": 6,
+        "solve_event_seconds": 7.9e-05,
+        "structural_rank_cap": 6,
+        "resident_input_bytes": 496,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.36006166704464704
+    },
+    {
+      "doubled_highest_weight": [
+        14,
+        0,
+        0,
+        0
+      ],
+      "irrep_dimension": 5148,
+      "highest_weight_joint_target_ceiling": 1,
+      "highest_weight_target_multiplicities": {
+        "head": 1,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140682916,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 16,
+      "raw_target_with_redundant_U": 8,
+      "sampled_columns_by_boost": [
+        0,
+        8,
+        8,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 18,
+      "input_sha256": "b1bb546dd6aae67c3e0d331d4c37dd3504436a705d8bddd33a735c6c03cdee7e",
+      "plan_sha256": "25f743c67dd8a2fd1e6ccd2147d34f4fb2602607595db4cc35e947830ec0ea0e",
+      "joint_rank_lower_bound": 1,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 8,
+        "columns": 16,
+        "graphs": 18,
+        "seconds": 0.000166,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 16,
+        "columns": 8,
+        "prime": 257,
+        "rank": 1,
+        "solve_event_seconds": 0.000111,
+        "structural_rank_cap": 1,
+        "resident_input_bytes": 256,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.2936599589884281
+    },
+    {
+      "doubled_highest_weight": [
+        13,
+        3,
+        1,
+        1
+      ],
+      "irrep_dimension": 152064,
+      "highest_weight_joint_target_ceiling": 5,
+      "highest_weight_target_multiplicities": {
+        "head": 5,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140684836,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 23,
+      "raw_target_with_redundant_U": 10,
+      "sampled_columns_by_boost": [
+        0,
+        9,
+        14,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 8,
+      "input_sha256": "fa228321a89101cffdcad445fe0b1835a54834c587fc2083287878453e70bf67",
+      "plan_sha256": "1f2fe33ab2f26ad7a33fb7f40eaa267ac4fdc2e755a2cfad66631d9a0f54e50a",
+      "joint_rank_lower_bound": 5,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 10,
+        "columns": 23,
+        "graphs": 8,
+        "seconds": 0.002321,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 23,
+        "columns": 10,
+        "prime": 257,
+        "rank": 5,
+        "solve_event_seconds": 8e-05,
+        "structural_rank_cap": 5,
+        "resident_input_bytes": 460,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4087808330077678
+    },
+    {
+      "doubled_highest_weight": [
+        12,
+        4,
+        2,
+        2
+      ],
+      "irrep_dimension": 368676,
+      "highest_weight_joint_target_ceiling": 6,
+      "highest_weight_target_multiplicities": {
+        "head": 6,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140692516,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 31,
+      "raw_target_with_redundant_U": 11,
+      "sampled_columns_by_boost": [
+        0,
+        13,
+        18,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 8,
+      "input_sha256": "b145096c836ea07d755ceb11c095ac3b86f19b7b5a4b25c8f69dbbc0e40e17fa",
+      "plan_sha256": "34a5d59f12fbbb37aba758922e12da47fe3339b1b49e7022fac50fabfaca91ee",
+      "joint_rank_lower_bound": 6,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 11,
+        "columns": 31,
+        "graphs": 8,
+        "seconds": 0.00013,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 31,
+        "columns": 11,
+        "prime": 257,
+        "rank": 6,
+        "solve_event_seconds": 0.000135,
+        "structural_rank_cap": 6,
+        "resident_input_bytes": 682,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.32890433399006724
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "irrep_dimension": 28314,
+      "highest_weight_joint_target_ceiling": 1,
+      "highest_weight_target_multiplicities": {
+        "head": 1,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140719780,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 52,
+      "raw_target_with_redundant_U": 12,
+      "sampled_columns_by_boost": [
+        0,
+        24,
+        28,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 12,
+      "input_sha256": "a50e72a2b16bff70ec3dc01164c93dfd8107ea79709810d0d301dd421eeb3620",
+      "plan_sha256": "bbeda79acdf481cfbaf091e77a56dd721cd6ef9aee6c2178deafe16cfad503f8",
+      "joint_rank_lower_bound": 1,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 12,
+        "columns": 52,
+        "graphs": 12,
+        "seconds": 0.002742,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 52,
+        "columns": 12,
+        "prime": 257,
+        "rank": 1,
+        "solve_event_seconds": 0.000102,
+        "structural_rank_cap": 1,
+        "resident_input_bytes": 1248,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5076157500152476
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        8,
+        4,
+        2
+      ],
+      "irrep_dimension": 450450,
+      "highest_weight_joint_target_ceiling": 4,
+      "highest_weight_target_multiplicities": {
+        "head": 4,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140732068,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 50,
+      "raw_target_with_redundant_U": 15,
+      "sampled_columns_by_boost": [
+        0,
+        22,
+        28,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 10,
+      "input_sha256": "9101110cf6b6de4cd7da2fea39866c79e870038893649382e78255187913fca0",
+      "plan_sha256": "479d97eadfe3c28f90e6e78f8a9b4ead06d2d27c63220c78987d5a55e48a013a",
+      "joint_rank_lower_bound": 4,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 15,
+        "columns": 50,
+        "graphs": 10,
+        "seconds": 0.000224,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 50,
+        "columns": 15,
+        "prime": 257,
+        "rank": 4,
+        "solve_event_seconds": 0.000125,
+        "structural_rank_cap": 4,
+        "resident_input_bytes": 1500,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.3149535830016248
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        7,
+        3,
+        3
+      ],
+      "irrep_dimension": 506880,
+      "highest_weight_joint_target_ceiling": 5,
+      "highest_weight_target_multiplicities": {
+        "head": 5,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140732068,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 55,
+      "raw_target_with_redundant_U": 15,
+      "sampled_columns_by_boost": [
+        0,
+        25,
+        30,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 8,
+      "input_sha256": "9820561d5f63892f6cc54f86334d1d48c322bf7fa5ea67d656e9c4a9a0735d28",
+      "plan_sha256": "f52094970c91385c7e658cd958b178eab7c188672a13ccf8b7ff340564f9ff0d",
+      "joint_rank_lower_bound": 5,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 15,
+        "columns": 55,
+        "graphs": 8,
+        "seconds": 0.00015,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 55,
+        "columns": 15,
+        "prime": 257,
+        "rank": 5,
+        "solve_event_seconds": 0.000142,
+        "structural_rank_cap": 5,
+        "resident_input_bytes": 1650,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.309795499953907
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        7,
+        7,
+        1
+      ],
+      "irrep_dimension": 128128,
+      "highest_weight_joint_target_ceiling": 2,
+      "highest_weight_target_multiplicities": {
+        "head": 2,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140738212,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 50,
+      "raw_target_with_redundant_U": 15,
+      "sampled_columns_by_boost": [
+        0,
+        18,
+        32,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 8,
+      "input_sha256": "34e451019247719f3a534c0ebc20e237bba6af6029db2ae1e4a3d52bf4dce691",
+      "plan_sha256": "8379ab7a8abacbdf31493be2ce26e88d98ee7aeeef0c0c8c050b8d9265af0783",
+      "joint_rank_lower_bound": 2,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 15,
+        "columns": 50,
+        "graphs": 8,
+        "seconds": 0.000169,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 50,
+        "columns": 15,
+        "prime": 257,
+        "rank": 2,
+        "solve_event_seconds": 0.000138,
+        "structural_rank_cap": 2,
+        "resident_input_bytes": 1500,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.2976816250011325
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        6,
+        4,
+        0
+      ],
+      "irrep_dimension": 424116,
+      "highest_weight_joint_target_ceiling": 5,
+      "highest_weight_target_multiplicities": {
+        "head": 5,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140728996,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 50,
+      "raw_target_with_redundant_U": 15,
+      "sampled_columns_by_boost": [
+        0,
+        22,
+        28,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 6,
+      "input_sha256": "013a439d59f18dcecccafc4ac6a88ab0f031f46d548aeec6e599e16a5f821b64",
+      "plan_sha256": "65df708267ca2fc86e2baf15515f014afa9dcffca344cdd09be63b03cc799bc3",
+      "joint_rank_lower_bound": 5,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 15,
+        "columns": 50,
+        "graphs": 6,
+        "seconds": 0.000179,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 50,
+        "columns": 15,
+        "prime": 257,
+        "rank": 5,
+        "solve_event_seconds": 0.000109,
+        "structural_rank_cap": 5,
+        "resident_input_bytes": 1500,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.28324474999681115
+    },
+    {
+      "doubled_highest_weight": [
+        11,
+        5,
+        3,
+        1
+      ],
+      "irrep_dimension": 589824,
+      "highest_weight_joint_target_ceiling": 10,
+      "highest_weight_target_multiplicities": {
+        "head": 10,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140730916,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 55,
+      "raw_target_with_redundant_U": 18,
+      "sampled_columns_by_boost": [
+        0,
+        25,
+        30,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 8,
+      "input_sha256": "1e345fb24cdf86084c3495c8e62be810736fc297a66c873e060512d1e2b7aee7",
+      "plan_sha256": "a52161254692853b61a12defb2db4fd195643b719b8e45b268571b868ac3100c",
+      "joint_rank_lower_bound": 10,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 18,
+        "columns": 55,
+        "graphs": 8,
+        "seconds": 0.000128,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 55,
+        "columns": 18,
+        "prime": 257,
+        "rank": 10,
+        "solve_event_seconds": 0.00014,
+        "structural_rank_cap": 10,
+        "resident_input_bytes": 1980,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.33009437494911253
+    },
+    {
+      "doubled_highest_weight": [
+        12,
+        4,
+        2,
+        0
+      ],
+      "irrep_dimension": 209475,
+      "highest_weight_joint_target_ceiling": 6,
+      "highest_weight_target_multiplicities": {
+        "head": 6,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140720548,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 50,
+      "raw_target_with_redundant_U": 19,
+      "sampled_columns_by_boost": [
+        0,
+        22,
+        28,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 12,
+      "input_sha256": "bf7731d3888d48b55cb2de288366bd568a4c10a0510133e061301504e01b65f6",
+      "plan_sha256": "8cff41b74e6895a5c7ef93c6d3e37f643656750e4fae93e1716a970c370ab897",
+      "joint_rank_lower_bound": 6,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 19,
+        "columns": 50,
+        "graphs": 12,
+        "seconds": 0.000816,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 50,
+        "columns": 19,
+        "prime": 257,
+        "rank": 6,
+        "solve_event_seconds": 0.000135,
+        "structural_rank_cap": 6,
+        "resident_input_bytes": 1900,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4129567919881083
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        4,
+        4,
+        4
+      ],
+      "irrep_dimension": 204204,
+      "highest_weight_joint_target_ceiling": 5,
+      "highest_weight_target_multiplicities": {
+        "head": 5,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140755492,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 85,
+      "raw_target_with_redundant_U": 21,
+      "sampled_columns_by_boost": [
+        0,
+        34,
+        51,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 12,
+      "input_sha256": "28d0dec023516aa6caee2f6cde7735585e46c7b71ae0ab020017202e74412611",
+      "plan_sha256": "f282178ff823ffd031f455417a2ac777e77eaad8d631ad0f135dc5e612243796",
+      "joint_rank_lower_bound": 5,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 21,
+        "columns": 85,
+        "graphs": 12,
+        "seconds": 0.002652,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 85,
+        "columns": 21,
+        "prime": 257,
+        "rank": 5,
+        "solve_event_seconds": 0.00014,
+        "structural_rank_cap": 5,
+        "resident_input_bytes": 3570,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.44281474995659664
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        8,
+        4,
+        0
+      ],
+      "irrep_dimension": 196196,
+      "highest_weight_joint_target_ceiling": 5,
+      "highest_weight_target_multiplicities": {
+        "head": 5,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140787364,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 80,
+      "raw_target_with_redundant_U": 28,
+      "sampled_columns_by_boost": [
+        0,
+        36,
+        44,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 14,
+      "input_sha256": "5d59e640d1eca6f5f40eaeaa64d5723951accef43584b8b3a745e5e4c8177260",
+      "plan_sha256": "4c740aa3933d651df28c2ece771fe59cda83f4a958ca2c8402ef7b5b9dd1b450",
+      "joint_rank_lower_bound": 5,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 28,
+        "columns": 80,
+        "graphs": 14,
+        "seconds": 0.000147,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 80,
+        "columns": 28,
+        "prime": 257,
+        "rank": 5,
+        "solve_event_seconds": 0.000229,
+        "structural_rank_cap": 5,
+        "resident_input_bytes": 4480,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.30771600001025945
+    },
+    {
+      "doubled_highest_weight": [
+        12,
+        4,
+        0,
+        0
+      ],
+      "irrep_dimension": 56430,
+      "highest_weight_joint_target_ceiling": 5,
+      "highest_weight_target_multiplicities": {
+        "head": 5,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140776612,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 80,
+      "raw_target_with_redundant_U": 34,
+      "sampled_columns_by_boost": [
+        0,
+        36,
+        44,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 14,
+      "input_sha256": "af196ccfaedf09c454b7b343bba33543245ee37e1c26badec6aa7bc14bef0bb8",
+      "plan_sha256": "da9d5d1f222d068b82d06300d9cb02e6bc44c436444d338fc8ce917335c2347e",
+      "joint_rank_lower_bound": 5,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 34,
+        "columns": 80,
+        "graphs": 14,
+        "seconds": 0.000146,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 80,
+        "columns": 34,
+        "prime": 257,
+        "rank": 5,
+        "solve_event_seconds": 0.000208,
+        "structural_rank_cap": 5,
+        "resident_input_bytes": 5440,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.2828964999644086
+    },
+    {
+      "doubled_highest_weight": [
+        13,
+        1,
+        1,
+        1
+      ],
+      "irrep_dimension": 27456,
+      "highest_weight_joint_target_ceiling": 5,
+      "highest_weight_target_multiplicities": {
+        "head": 5,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140767396,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 72,
+      "raw_target_with_redundant_U": 34,
+      "sampled_columns_by_boost": [
+        0,
+        27,
+        45,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 26,
+      "input_sha256": "34f344e80c39fc9ce631242cc91dec2bf5122813480593f4831a10625574eb31",
+      "plan_sha256": "48d239488a3abaf944e61de26f6b6a3963f3bbcf9025886ad631059f1aba7b3f",
+      "joint_rank_lower_bound": 5,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 34,
+        "columns": 72,
+        "graphs": 26,
+        "seconds": 0.000293,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 72,
+        "columns": 34,
+        "prime": 257,
+        "rank": 5,
+        "solve_event_seconds": 0.00023,
+        "structural_rank_cap": 5,
+        "resident_input_bytes": 4896,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.3585891250404529
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        6,
+        6,
+        2
+      ],
+      "irrep_dimension": 312741,
+      "highest_weight_joint_target_ceiling": 9,
+      "highest_weight_target_multiplicities": {
+        "head": 9,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140839588,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 117,
+      "raw_target_with_redundant_U": 36,
+      "sampled_columns_by_boost": [
+        0,
+        53,
+        63,
+        1
+      ],
+      "independent_assembly_checks": 3,
+      "graph_count": 18,
+      "input_sha256": "de8a4eddfc19b881355c3c9fa072e87d3f4fe0348bb92a45d9e6fb6fc4b34114",
+      "plan_sha256": "60f30107e1ac0e155f3c3c878755cb2f9f4bf1c5d10a19beb9be16c8d83bc996",
+      "joint_rank_lower_bound": 9,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 36,
+        "columns": 117,
+        "graphs": 18,
+        "seconds": 0.000168,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 117,
+        "columns": 36,
+        "prime": 257,
+        "rank": 9,
+        "solve_event_seconds": 0.000223,
+        "structural_rank_cap": 9,
+        "resident_input_bytes": 8424,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.277959875005763
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        5,
+        5,
+        3
+      ],
+      "irrep_dimension": 359424,
+      "highest_weight_joint_target_ceiling": 12,
+      "highest_weight_target_multiplicities": {
+        "head": 12,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140847652,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 139,
+      "raw_target_with_redundant_U": 40,
+      "sampled_columns_by_boost": [
+        0,
+        63,
+        75,
+        1
+      ],
+      "independent_assembly_checks": 3,
+      "graph_count": 18,
+      "input_sha256": "939534c88dcea253479bfe45670ebf68b40375252ed1ab33bbf551b2a772cd47",
+      "plan_sha256": "ab494ccc3747ac597bb63b96a456d74d8eef1ebb315be635d586972994f0ff03",
+      "joint_rank_lower_bound": 12,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 40,
+        "columns": 139,
+        "graphs": 18,
+        "seconds": 0.002668,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 139,
+        "columns": 40,
+        "prime": 257,
+        "rank": 12,
+        "solve_event_seconds": 0.000207,
+        "structural_rank_cap": 12,
+        "resident_input_bytes": 11120,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5124845830141567
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        6,
+        2,
+        2
+      ],
+      "irrep_dimension": 403172,
+      "highest_weight_joint_target_ceiling": 14,
+      "highest_weight_target_multiplicities": {
+        "head": 14,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140828068,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 120,
+      "raw_target_with_redundant_U": 43,
+      "sampled_columns_by_boost": [
+        0,
+        53,
+        67,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 10,
+      "input_sha256": "68f30e3a0a15bd1fc83ee70e1795f4f6c8779d1f82c3fc8f959c198dd279e9cd",
+      "plan_sha256": "f7e2433752be2d999a79d36d539cd82c85db06f2685cb66a616aceed4eadc6e3",
+      "joint_rank_lower_bound": 14,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 43,
+        "columns": 120,
+        "graphs": 10,
+        "seconds": 0.000157,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 120,
+        "columns": 43,
+        "prime": 257,
+        "rank": 14,
+        "solve_event_seconds": 0.048156,
+        "structural_rank_cap": 14,
+        "resident_input_bytes": 10320,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.39821604097960517
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        7,
+        3,
+        1
+      ],
+      "irrep_dimension": 465696,
+      "highest_weight_joint_target_ceiling": 15,
+      "highest_weight_target_multiplicities": {
+        "head": 15,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140858404,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 134,
+      "raw_target_with_redundant_U": 49,
+      "sampled_columns_by_boost": [
+        0,
+        60,
+        74,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 14,
+      "input_sha256": "c07e9964c65eaa9fc0fa4e27f36b3122a1bee12c015d0e28933ebf16ba6d8742",
+      "plan_sha256": "166da487b7a4637978838471369e98e26d47fa5880f27b00c5062aececc06eee",
+      "joint_rank_lower_bound": 15,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 49,
+        "columns": 134,
+        "graphs": 14,
+        "seconds": 0.000169,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 134,
+        "columns": 49,
+        "prime": 257,
+        "rank": 15,
+        "solve_event_seconds": 0.052464,
+        "structural_rank_cap": 15,
+        "resident_input_bytes": 13132,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.3934079579776153
+    },
+    {
+      "doubled_highest_weight": [
+        11,
+        3,
+        3,
+        3
+      ],
+      "irrep_dimension": 144144,
+      "highest_weight_joint_target_ceiling": 11,
+      "highest_weight_target_multiplicities": {
+        "head": 11,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140862628,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 153,
+      "raw_target_with_redundant_U": 49,
+      "sampled_columns_by_boost": [
+        0,
+        70,
+        82,
+        1
+      ],
+      "independent_assembly_checks": 3,
+      "graph_count": 18,
+      "input_sha256": "7fbc154475b1dfbdae9ff62f4413beda7b3d65893812f08602076d25309a3598",
+      "plan_sha256": "2395e89d6c791dc61af3d23b22d4c6c4970439ee2c11422e1b1801e34230a881",
+      "joint_rank_lower_bound": 11,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 49,
+        "columns": 153,
+        "graphs": 18,
+        "seconds": 0.002361,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 153,
+        "columns": 49,
+        "prime": 257,
+        "rank": 11,
+        "solve_event_seconds": 0.000298,
+        "structural_rank_cap": 11,
+        "resident_input_bytes": 14994,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.6445834169862792
+    },
+    {
+      "doubled_highest_weight": [
+        11,
+        5,
+        1,
+        1
+      ],
+      "irrep_dimension": 206976,
+      "highest_weight_joint_target_ceiling": 15,
+      "highest_weight_target_multiplicities": {
+        "head": 15,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140850724,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 134,
+      "raw_target_with_redundant_U": 55,
+      "sampled_columns_by_boost": [
+        0,
+        60,
+        74,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 16,
+      "input_sha256": "61daa9d071fece8d6db33ff35986b16a1678eb116ccdaf79f32db2d22064a8a2",
+      "plan_sha256": "4763f25189b9d9f584c23615e514e5a57900fbef1b83a9fd1ecbaffa90746277",
+      "joint_rank_lower_bound": 15,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 55,
+        "columns": 134,
+        "graphs": 16,
+        "seconds": 0.00015,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 134,
+        "columns": 55,
+        "prime": 257,
+        "rank": 15,
+        "solve_event_seconds": 0.055188,
+        "structural_rank_cap": 15,
+        "resident_input_bytes": 14740,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.37608708400512114
+    },
+    {
+      "doubled_highest_weight": [
+        12,
+        2,
+        2,
+        2
+      ],
+      "irrep_dimension": 76076,
+      "highest_weight_joint_target_ceiling": 11,
+      "highest_weight_target_multiplicities": {
+        "head": 11,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140860708,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 144,
+      "raw_target_with_redundant_U": 58,
+      "sampled_columns_by_boost": [
+        0,
+        64,
+        79,
+        1
+      ],
+      "independent_assembly_checks": 3,
+      "graph_count": 26,
+      "input_sha256": "50518ec7eee3b194df9cdb49a7ffb8572491c2ff53be97338e187d37290fb750",
+      "plan_sha256": "63196cea4aac05f15f4de49b0f2d8c7d75485655c53517c1126cb2ac2bc3dbf2",
+      "joint_rank_lower_bound": 11,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 58,
+        "columns": 144,
+        "graphs": 26,
+        "seconds": 0.000224,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 144,
+        "columns": 58,
+        "prime": 257,
+        "rank": 11,
+        "solve_event_seconds": 0.050315,
+        "structural_rank_cap": 11,
+        "resident_input_bytes": 16704,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5352298330399208
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        6,
+        6,
+        0
+      ],
+      "irrep_dimension": 128700,
+      "highest_weight_joint_target_ceiling": 6,
+      "highest_weight_target_multiplicities": {
+        "head": 6,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140962468,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 184,
+      "raw_target_with_redundant_U": 61,
+      "sampled_columns_by_boost": [
+        0,
+        84,
+        98,
+        2
+      ],
+      "independent_assembly_checks": 3,
+      "graph_count": 24,
+      "input_sha256": "e7abb80e7b9efe970ce1c6ccf4dbc5968929d7b112c772adfd8bbb99210e829c",
+      "plan_sha256": "1c28424c6746c115909faf47457542c5ef3534a440966d74efe6b5deb2c8083d",
+      "joint_rank_lower_bound": 6,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 61,
+        "columns": 184,
+        "graphs": 24,
+        "seconds": 0.000177,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 184,
+        "columns": 61,
+        "prime": 257,
+        "rank": 6,
+        "solve_event_seconds": 0.056055,
+        "structural_rank_cap": 6,
+        "resident_input_bytes": 22448,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4659518330008723
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        8,
+        2,
+        2
+      ],
+      "irrep_dimension": 175500,
+      "highest_weight_joint_target_ceiling": 10,
+      "highest_weight_target_multiplicities": {
+        "head": 10,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140926372,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 182,
+      "raw_target_with_redundant_U": 72,
+      "sampled_columns_by_boost": [
+        0,
+        82,
+        100,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 20,
+      "input_sha256": "07b2749b09a815048a1d81af81fb1d5b006134dcca949c44eef098f4f0e5f189",
+      "plan_sha256": "c752810465dd6b5455d4806ddfc32ee035a194dff774117e731b71846aa440db",
+      "joint_rank_lower_bound": 10,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 72,
+        "columns": 182,
+        "graphs": 20,
+        "seconds": 0.002361,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 182,
+        "columns": 72,
+        "prime": 257,
+        "rank": 10,
+        "solve_event_seconds": 0.050822,
+        "structural_rank_cap": 10,
+        "resident_input_bytes": 26208,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5632229999755509
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        6,
+        2,
+        0
+      ],
+      "irrep_dimension": 222156,
+      "highest_weight_joint_target_ceiling": 15,
+      "highest_weight_target_multiplicities": {
+        "head": 15,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140917924,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 182,
+      "raw_target_with_redundant_U": 73,
+      "sampled_columns_by_boost": [
+        0,
+        82,
+        100,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 16,
+      "input_sha256": "d009844506a2dd41181c0394bbb2ffbd96faaa418bc0ad2494f75e2fc9a5e710",
+      "plan_sha256": "72bdab5049e97df62c2fbdd9a7cef65ecd50d0a76fb4b0d437e377b2e1fb9bda",
+      "joint_rank_lower_bound": 15,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 73,
+        "columns": 182,
+        "graphs": 16,
+        "seconds": 0.002345,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 182,
+        "columns": 73,
+        "prime": 257,
+        "rank": 15,
+        "solve_event_seconds": 0.056035,
+        "structural_rank_cap": 15,
+        "resident_input_bytes": 26572,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5586200829711743
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        7,
+        5,
+        3
+      ],
+      "irrep_dimension": 219648,
+      "highest_weight_joint_target_ceiling": 14,
+      "highest_weight_target_multiplicities": {
+        "head": 14,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141028516,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 237,
+      "raw_target_with_redundant_U": 77,
+      "sampled_columns_by_boost": [
+        1,
+        106,
+        128,
+        2
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 22,
+      "input_sha256": "f9036638fee9e7f33ecf72cb1f0e8e7d972874415560ad05448b95f4ca73a0e1",
+      "plan_sha256": "25aff81595f299faa5801610c35c0c11b4f0b36bb4f25fccc4ee609f80eaf0d8",
+      "joint_rank_lower_bound": 14,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 77,
+        "columns": 237,
+        "graphs": 22,
+        "seconds": 0.002953,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 237,
+        "columns": 77,
+        "prime": 257,
+        "rank": 14,
+        "solve_event_seconds": 0.066768,
+        "structural_rank_cap": 14,
+        "resident_input_bytes": 36498,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.6590842090081424
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        6,
+        4,
+        4
+      ],
+      "irrep_dimension": 235950,
+      "highest_weight_joint_target_ceiling": 16,
+      "highest_weight_target_multiplicities": {
+        "head": 16,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141031972,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 243,
+      "raw_target_with_redundant_U": 80,
+      "sampled_columns_by_boost": [
+        1,
+        112,
+        128,
+        2
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 22,
+      "input_sha256": "2e0e49b0c5b6f789f5fce29f8b507765a40504249517a7f9199e0731f67fd454",
+      "plan_sha256": "9e0a37141e1425c6445f6c50235acbf8ed0505261865906a2996ae2469bb0972",
+      "joint_rank_lower_bound": 16,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 80,
+        "columns": 243,
+        "graphs": 22,
+        "seconds": 0.000203,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 243,
+        "columns": 80,
+        "prime": 257,
+        "rank": 16,
+        "solve_event_seconds": 0.052714,
+        "structural_rank_cap": 16,
+        "resident_input_bytes": 38880,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.569307540950831
+    },
+    {
+      "doubled_highest_weight": [
+        12,
+        2,
+        2,
+        0
+      ],
+      "irrep_dimension": 46683,
+      "highest_weight_joint_target_ceiling": 12,
+      "highest_weight_target_multiplicities": {
+        "head": 12,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 140983972,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 226,
+      "raw_target_with_redundant_U": 97,
+      "sampled_columns_by_boost": [
+        0,
+        102,
+        122,
+        2
+      ],
+      "independent_assembly_checks": 3,
+      "graph_count": 30,
+      "input_sha256": "00bc77d722930f457b5ef3a99030fb4dc1369d134a8a1260324b4d5ff33ddcb3",
+      "plan_sha256": "63d49c2ebc2f2c2922f020893f19fd954dfb181a884bb69b655271e4e28125cb",
+      "joint_rank_lower_bound": 12,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 97,
+        "columns": 226,
+        "graphs": 30,
+        "seconds": 0.000456,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 226,
+        "columns": 97,
+        "prime": 257,
+        "rank": 12,
+        "solve_event_seconds": 0.063551,
+        "structural_rank_cap": 12,
+        "resident_input_bytes": 43844,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.576451291970443
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        4,
+        4,
+        2
+      ],
+      "irrep_dimension": 278460,
+      "highest_weight_joint_target_ceiling": 27,
+      "highest_weight_target_multiplicities": {
+        "head": 27,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141084580,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 298,
+      "raw_target_with_redundant_U": 107,
+      "sampled_columns_by_boost": [
+        1,
+        133,
+        162,
+        2
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 20,
+      "input_sha256": "0b7da67f7da183b96579797a4616a3de9cd307a2fac30665d5ad46fd5b9d33ae",
+      "plan_sha256": "1611eb958ed730707d3425861ec77f7b0ec2bb3a892836535317b72795ff5926",
+      "joint_rank_lower_bound": 27,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 107,
+        "columns": 298,
+        "graphs": 20,
+        "seconds": 0.000205,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 298,
+        "columns": 107,
+        "prime": 257,
+        "rank": 27,
+        "solve_event_seconds": 0.052836,
+        "structural_rank_cap": 27,
+        "resident_input_bytes": 63772,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4920694170286879
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        8,
+        2,
+        0
+      ],
+      "irrep_dimension": 95550,
+      "highest_weight_joint_target_ceiling": 8,
+      "highest_weight_target_multiplicities": {
+        "head": 8,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141047972,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 252,
+      "raw_target_with_redundant_U": 114,
+      "sampled_columns_by_boost": [
+        0,
+        124,
+        128,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 20,
+      "input_sha256": "b68b5ceb0fbbe919a0cee04b2ee68f82f5359f5b047055d2b0ebc066dd95f20f",
+      "plan_sha256": "798b0b548cf0529c6e2872493d6a1f40ed05495372d3476524aff6389434542c",
+      "joint_rank_lower_bound": 8,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 114,
+        "columns": 252,
+        "graphs": 20,
+        "seconds": 0.002844,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 252,
+        "columns": 114,
+        "prime": 257,
+        "rank": 8,
+        "solve_event_seconds": 0.06871,
+        "structural_rank_cap": 8,
+        "resident_input_bytes": 57456,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.6152824169839732
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        6,
+        0,
+        0
+      ],
+      "irrep_dimension": 54978,
+      "highest_weight_joint_target_ceiling": 9,
+      "highest_weight_target_multiplicities": {
+        "head": 9,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141037220,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 252,
+      "raw_target_with_redundant_U": 116,
+      "sampled_columns_by_boost": [
+        0,
+        124,
+        128,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 20,
+      "input_sha256": "6c6fa3805e8101cde73adc040b1a3e72c037721a5b771db3c5abe722db65d876",
+      "plan_sha256": "ace9f9d786e1fedcdab9122aebcd5667a09634648f72ed53cd9550d9d07b2b2e",
+      "joint_rank_lower_bound": 9,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 116,
+        "columns": 252,
+        "graphs": 20,
+        "seconds": 0.000199,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 252,
+        "columns": 116,
+        "prime": 257,
+        "rank": 9,
+        "solve_event_seconds": 0.049062,
+        "structural_rank_cap": 9,
+        "resident_input_bytes": 58464,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5129088329849765
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        5,
+        5,
+        1
+      ],
+      "irrep_dimension": 269568,
+      "highest_weight_joint_target_ceiling": 23,
+      "highest_weight_target_multiplicities": {
+        "head": 23,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141144868,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 280,
+      "raw_target_with_redundant_U": 116,
+      "sampled_columns_by_boost": [
+        1,
+        138,
+        138,
+        3
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 26,
+      "input_sha256": "ed6e62d8f5f25412c34f4545c97f57187b616f820d04543e1e9963ca75388b69",
+      "plan_sha256": "17abea2ec0713c9b5c1d08fb72c8d4ea5ce3ca88cdc07f80751304e924c1aab2",
+      "joint_rank_lower_bound": 23,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 116,
+        "columns": 280,
+        "graphs": 26,
+        "seconds": 0.000313,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 280,
+        "columns": 116,
+        "prime": 257,
+        "rank": 23,
+        "solve_event_seconds": 0.049927,
+        "structural_rank_cap": 23,
+        "resident_input_bytes": 64960,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5212245000293478
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        7,
+        1,
+        1
+      ],
+      "irrep_dimension": 150528,
+      "highest_weight_joint_target_ceiling": 18,
+      "highest_weight_target_multiplicities": {
+        "head": 18,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141073316,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 256,
+      "raw_target_with_redundant_U": 129,
+      "sampled_columns_by_boost": [
+        0,
+        128,
+        128,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 20,
+      "input_sha256": "6b5cdbf5ca09bae63a748b2f1ffa78ece3d6dbb6655937e5f38c5f8cce68be58",
+      "plan_sha256": "04b81c91c398609882e714dbffc2a737935b7030142d77c9689546427601d591",
+      "joint_rank_lower_bound": 18,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 129,
+        "columns": 256,
+        "graphs": 20,
+        "seconds": 0.003014,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 256,
+        "columns": 129,
+        "prime": 257,
+        "rank": 18,
+        "solve_event_seconds": 0.068155,
+        "structural_rank_cap": 18,
+        "resident_input_bytes": 66048,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5217447920003906
+    },
+    {
+      "doubled_highest_weight": [
+        11,
+        3,
+        3,
+        1
+      ],
+      "irrep_dimension": 149760,
+      "highest_weight_joint_target_ceiling": 28,
+      "highest_weight_target_multiplicities": {
+        "head": 28,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141148708,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 332,
+      "raw_target_with_redundant_U": 139,
+      "sampled_columns_by_boost": [
+        1,
+        160,
+        168,
+        3
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 28,
+      "input_sha256": "7dbbf243ae4a8c962c675c39251a439f5b397407536c45b2fca5d777e1cc60fe",
+      "plan_sha256": "7fcc4df710cfc87ecb0a31c822568b89d8e00cee653dc866e5b7f1bd494dc1cd",
+      "joint_rank_lower_bound": 28,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 139,
+        "columns": 332,
+        "graphs": 28,
+        "seconds": 0.000335,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 332,
+        "columns": 139,
+        "prime": 257,
+        "rank": 28,
+        "solve_event_seconds": 0.079829,
+        "structural_rank_cap": 28,
+        "resident_input_bytes": 92296,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.443629541026894
+    },
+    {
+      "doubled_highest_weight": [
+        12,
+        2,
+        0,
+        0
+      ],
+      "irrep_dimension": 16302,
+      "highest_weight_joint_target_ceiling": 11,
+      "highest_weight_target_multiplicities": {
+        "head": 11,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141154468,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 260,
+      "raw_target_with_redundant_U": 154,
+      "sampled_columns_by_boost": [
+        0,
+        128,
+        128,
+        4
+      ],
+      "independent_assembly_checks": 3,
+      "graph_count": 38,
+      "input_sha256": "67b4521b8bf87268089234a525ce58051bc3a2fcd1e0c4a3478164d29c13aa2a",
+      "plan_sha256": "5b8036fb22943ac0717da8cf08593cfb7bf5110cedca0ff3db22152f1f50db5c",
+      "joint_rank_lower_bound": 11,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 154,
+        "columns": 260,
+        "graphs": 38,
+        "seconds": 0.000256,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 260,
+        "columns": 154,
+        "prime": 257,
+        "rank": 11,
+        "solve_event_seconds": 0.049329,
+        "structural_rank_cap": 11,
+        "resident_input_bytes": 80080,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5956646249978803
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        6,
+        4
+      ],
+      "irrep_dimension": 56628,
+      "highest_weight_joint_target_ceiling": 12,
+      "highest_weight_target_multiplicities": {
+        "head": 12,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141357220,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 265,
+      "raw_target_with_redundant_U": 160,
+      "sampled_columns_by_boost": [
+        3,
+        128,
+        128,
+        6
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 32,
+      "input_sha256": "725b0c36a008f9915047bb5599873b7347c5cb1e9386de28ef33a41c0dae127e",
+      "plan_sha256": "cdd50d41ed176d7c1385945cfe4c9bfdc4d8031cef9e0612bd1260875f3b7a91",
+      "joint_rank_lower_bound": 12,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 160,
+        "columns": 265,
+        "graphs": 32,
+        "seconds": 0.000211,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 265,
+        "columns": 160,
+        "prime": 257,
+        "rank": 12,
+        "solve_event_seconds": 0.065772,
+        "structural_rank_cap": 12,
+        "resident_input_bytes": 84800,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.37506275001214817
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        5,
+        5,
+        5
+      ],
+      "irrep_dimension": 59136,
+      "highest_weight_joint_target_ceiling": 13,
+      "highest_weight_target_multiplicities": {
+        "head": 13,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141360676,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 265,
+      "raw_target_with_redundant_U": 163,
+      "sampled_columns_by_boost": [
+        3,
+        128,
+        128,
+        6
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 32,
+      "input_sha256": "0eb292842d0336a3fef094498d5862d3b1dcc5904e6dfca768f8f16df60db3a8",
+      "plan_sha256": "54f6296f2c5ea3c07c28c5a501a061ae6a4edb18d7c910c1d8c52ddc7bbf8acc",
+      "joint_rank_lower_bound": 13,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 163,
+        "columns": 265,
+        "graphs": 32,
+        "seconds": 0.000353,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 265,
+        "columns": 163,
+        "prime": 257,
+        "rank": 13,
+        "solve_event_seconds": 0.064447,
+        "structural_rank_cap": 13,
+        "resident_input_bytes": 86390,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.39962308399844915
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        4,
+        4,
+        0
+      ],
+      "irrep_dimension": 127296,
+      "highest_weight_joint_target_ceiling": 22,
+      "highest_weight_target_multiplicities": {
+        "head": 22,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141296548,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 270,
+      "raw_target_with_redundant_U": 174,
+      "sampled_columns_by_boost": [
+        2,
+        132,
+        132,
+        4
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 30,
+      "input_sha256": "bd368fa48c106303d39a87d8d59c012d83acaa7023b1a3639b7a36f682da6ad3",
+      "plan_sha256": "6133a3cfe3dd195127a7390a94b71d707af171ab8bd43fdf0e9897b587972a01",
+      "joint_rank_lower_bound": 22,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 174,
+        "columns": 270,
+        "graphs": 30,
+        "seconds": 0.00022,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 270,
+        "columns": 174,
+        "prime": 257,
+        "rank": 22,
+        "solve_event_seconds": 0.056331,
+        "structural_rank_cap": 22,
+        "resident_input_bytes": 93960,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.46227708301739767
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        8,
+        0,
+        0
+      ],
+      "irrep_dimension": 22932,
+      "highest_weight_joint_target_ceiling": 6,
+      "highest_weight_target_multiplicities": {
+        "head": 6,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141179556,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 256,
+      "raw_target_with_redundant_U": 180,
+      "sampled_columns_by_boost": [
+        0,
+        128,
+        128,
+        0
+      ],
+      "independent_assembly_checks": 2,
+      "graph_count": 26,
+      "input_sha256": "2fb4adb189ce61a72e9f4d8d12b37c53c788a68c0630dc75de85b2721587926a",
+      "plan_sha256": "4b899d898af256bb9fc19301635dc6d7226ac7ef3a7efcc7435bf470bcdcab4b",
+      "joint_rank_lower_bound": 6,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 180,
+        "columns": 256,
+        "graphs": 26,
+        "seconds": 0.005448,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 256,
+        "columns": 180,
+        "prime": 257,
+        "rank": 6,
+        "solve_event_seconds": 0.082728,
+        "structural_rank_cap": 6,
+        "resident_input_bytes": 92160,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.6957140000304207
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        7,
+        5,
+        1
+      ],
+      "irrep_dimension": 160160,
+      "highest_weight_joint_target_ceiling": 22,
+      "highest_weight_target_multiplicities": {
+        "head": 22,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141493156,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 273,
+      "raw_target_with_redundant_U": 203,
+      "sampled_columns_by_boost": [
+        3,
+        132,
+        132,
+        6
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 30,
+      "input_sha256": "7f82a8ced9f8f534145fb46cb482ee40fed074bdd292e2a76adc597f19cf5094",
+      "plan_sha256": "3bd8fd5a689d5966e51c513122e52581ea44509c1d5f1903b9ca0a61fcd756af",
+      "joint_rank_lower_bound": 22,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 203,
+        "columns": 273,
+        "graphs": 30,
+        "seconds": 0.000238,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 273,
+        "columns": 203,
+        "prime": 257,
+        "rank": 22,
+        "solve_event_seconds": 0.053444,
+        "structural_rank_cap": 22,
+        "resident_input_bytes": 110838,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5314495419734158
+    },
+    {
+      "doubled_highest_weight": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "irrep_dimension": 2508,
+      "highest_weight_joint_target_ceiling": 5,
+      "highest_weight_target_multiplicities": {
+        "head": 5,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141426340,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 264,
+      "raw_target_with_redundant_U": 244,
+      "sampled_columns_by_boost": [
+        0,
+        128,
+        128,
+        8
+      ],
+      "independent_assembly_checks": 3,
+      "graph_count": 50,
+      "input_sha256": "083029a5db8f3703aa6c3da2637d8ebb78758c2650e12e0159c299df748fe352",
+      "plan_sha256": "00b02d3fc05712037bf245e481bea1e5e121ec8d4e9ec45a92e685e79cef63d6",
+      "joint_rank_lower_bound": 5,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 244,
+        "columns": 264,
+        "graphs": 50,
+        "seconds": 0.00908,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 264,
+        "columns": 244,
+        "prime": 257,
+        "rank": 5,
+        "solve_event_seconds": 0.075039,
+        "structural_rank_cap": 5,
+        "resident_input_bytes": 128832,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.021833708975464
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        5,
+        3,
+        3
+      ],
+      "irrep_dimension": 228800,
+      "highest_weight_joint_target_ceiling": 48,
+      "highest_weight_target_multiplicities": {
+        "head": 48,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141608868,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 588,
+      "raw_target_with_redundant_U": 257,
+      "sampled_columns_by_boost": [
+        3,
+        288,
+        288,
+        9
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 34,
+      "input_sha256": "638e0c6d4557650c62c9045fa1b076159db1e6d39cb57b6354dd63604fd83e8b",
+      "plan_sha256": "29ece8dd19dc1d8ad9b87832181a4108a37a4ecac26b7752295e272e314900b1",
+      "joint_rank_lower_bound": 48,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 257,
+        "columns": 588,
+        "graphs": 34,
+        "seconds": 0.00074,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 588,
+        "columns": 257,
+        "prime": 257,
+        "rank": 48,
+        "solve_event_seconds": 0.087601,
+        "structural_rank_cap": 48,
+        "resident_input_bytes": 302232,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.6517182500101626
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        6,
+        4,
+        2
+      ],
+      "irrep_dimension": 297297,
+      "highest_weight_joint_target_ceiling": 61,
+      "highest_weight_target_multiplicities": {
+        "head": 61,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141827364,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 748,
+      "raw_target_with_redundant_U": 317,
+      "sampled_columns_by_boost": [
+        5,
+        366,
+        366,
+        11
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 34,
+      "input_sha256": "653c5f0cf98bdd727372c5b4565f5c0b74e204a435220561181b8a75f17eba07",
+      "plan_sha256": "541dd3aa1b4f671311e98f937bbc493831276059d75e1b6152d81e9203122707",
+      "joint_rank_lower_bound": 61,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 317,
+        "columns": 748,
+        "graphs": 34,
+        "seconds": 0.000335,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 748,
+        "columns": 317,
+        "prime": 257,
+        "rank": 61,
+        "solve_event_seconds": 0.062423,
+        "structural_rank_cap": 61,
+        "resident_input_bytes": 474232,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4852053750073537
+    },
+    {
+      "doubled_highest_weight": [
+        11,
+        3,
+        1,
+        1
+      ],
+      "irrep_dimension": 68640,
+      "highest_weight_joint_target_ceiling": 42,
+      "highest_weight_target_multiplicities": {
+        "head": 42,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141728996,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 517,
+      "raw_target_with_redundant_U": 344,
+      "sampled_columns_by_boost": [
+        4,
+        252,
+        252,
+        9
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 38,
+      "input_sha256": "4ae6d2a1bdc6a575f3174016dddc3899a7e9b8f7be509456c1d9723ace0831dd",
+      "plan_sha256": "9517323fdb57e597cbb52d9606254f4883d67ee8d338eaf2d2a7eb11b1d40a87",
+      "joint_rank_lower_bound": 42,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 344,
+        "columns": 517,
+        "graphs": 38,
+        "seconds": 0.000256,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 517,
+        "columns": 344,
+        "prime": 257,
+        "rank": 42,
+        "solve_event_seconds": 0.052847,
+        "structural_rank_cap": 42,
+        "resident_input_bytes": 355696,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.3579842920298688
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        4,
+        2,
+        2
+      ],
+      "irrep_dimension": 153153,
+      "highest_weight_joint_target_ceiling": 65,
+      "highest_weight_target_multiplicities": {
+        "head": 65,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 141958756,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 798,
+      "raw_target_with_redundant_U": 407,
+      "sampled_columns_by_boost": [
+        6,
+        390,
+        390,
+        12
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 38,
+      "input_sha256": "fec79ce275b96990f7aff003ee0c5f6e765a7dcc6fbb495f09d7b340ccc44629",
+      "plan_sha256": "9bfac2e01b8e54f85f65ac453fbcbb53efa6d431aa763baf81a3fd4b4dfbebed",
+      "joint_rank_lower_bound": 65,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 407,
+        "columns": 798,
+        "graphs": 38,
+        "seconds": 0.000287,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 798,
+        "columns": 407,
+        "prime": 257,
+        "rank": 65,
+        "solve_event_seconds": 0.052469,
+        "structural_rank_cap": 65,
+        "resident_input_bytes": 649572,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.3963494159979746
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        7,
+        3,
+        3
+      ],
+      "irrep_dimension": 112320,
+      "highest_weight_joint_target_ceiling": 38,
+      "highest_weight_target_multiplicities": {
+        "head": 38,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 142176932,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 480,
+      "raw_target_with_redundant_U": 432,
+      "sampled_columns_by_boost": [
+        8,
+        228,
+        228,
+        16
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 40,
+      "input_sha256": "cc02cd899e2576134d3d9f01fcbda72f52dd9df1886b404d1e23977db33f5d0f",
+      "plan_sha256": "df5d2aeea2a7433baec5a16c09d1054b5d484eb42c89ac975ea2484cfe90b464",
+      "joint_rank_lower_bound": 38,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 432,
+        "columns": 480,
+        "graphs": 40,
+        "seconds": 0.000268,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 480,
+        "columns": 432,
+        "prime": 257,
+        "rank": 38,
+        "solve_event_seconds": 0.09294,
+        "structural_rank_cap": 38,
+        "resident_input_bytes": 414720,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.3901703750016168
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        6,
+        4,
+        0
+      ],
+      "irrep_dimension": 132132,
+      "highest_weight_joint_target_ceiling": 45,
+      "highest_weight_target_multiplicities": {
+        "head": 45,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 142304932,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 566,
+      "raw_target_with_redundant_U": 485,
+      "sampled_columns_by_boost": [
+        8,
+        270,
+        270,
+        18
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 38,
+      "input_sha256": "071a108ecd5e26bb4ed99e00ead8873f08cf88d893ac6ea8a5222dbbd8a55d0f",
+      "plan_sha256": "261c2b697da416b654e39ce14b8cda2919d62e202a00a44fb5c431b220392e13",
+      "joint_rank_lower_bound": 45,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 485,
+        "columns": 566,
+        "graphs": 38,
+        "seconds": 0.00416,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 566,
+        "columns": 485,
+        "prime": 257,
+        "rank": 45,
+        "solve_event_seconds": 0.051565,
+        "structural_rank_cap": 45,
+        "resident_input_bytes": 549020,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.38145033398177475
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        6,
+        2
+      ],
+      "irrep_dimension": 56628,
+      "highest_weight_joint_target_ceiling": 29,
+      "highest_weight_target_multiplicities": {
+        "head": 29,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 142698916,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 388,
+      "raw_target_with_redundant_U": 574,
+      "sampled_columns_by_boost": [
+        12,
+        174,
+        174,
+        28
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 40,
+      "input_sha256": "e65fda4b6ec3cb1ca721b9da7d3f06bab869fc0cd9f4da305ef95260d1bde67f",
+      "plan_sha256": "2566c28c94946668ea0d5b569a82c171f5514620088a105e25fd37c679fb715e",
+      "joint_rank_lower_bound": 29,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 574,
+        "columns": 388,
+        "graphs": 40,
+        "seconds": 0.002863,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 388,
+        "columns": 574,
+        "prime": 257,
+        "rank": 29,
+        "solve_event_seconds": 0.108764,
+        "structural_rank_cap": 29,
+        "resident_input_bytes": 445424,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5409259999869391
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        5,
+        3,
+        1
+      ],
+      "irrep_dimension": 219648,
+      "highest_weight_joint_target_ceiling": 98,
+      "highest_weight_target_multiplicities": {
+        "head": 98,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 142529764,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1208,
+      "raw_target_with_redundant_U": 604,
+      "sampled_columns_by_boost": [
+        10,
+        588,
+        588,
+        22
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 40,
+      "input_sha256": "fe8eb30a8f80f6cfd03429b608d379e255767e1c6a6527616f0f9ef1630159cd",
+      "plan_sha256": "faf8e923f619cb2b5111ce1c4db8ef52fc080bb4f87226051376514dcd2d8331",
+      "joint_rank_lower_bound": 98,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 604,
+        "columns": 1208,
+        "graphs": 40,
+        "seconds": 0.000353,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1208,
+        "columns": 604,
+        "prime": 257,
+        "rank": 98,
+        "solve_event_seconds": 0.104833,
+        "structural_rank_cap": 98,
+        "resident_input_bytes": 1459264,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4215446669841185
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        4,
+        2,
+        0
+      ],
+      "irrep_dimension": 87516,
+      "highest_weight_joint_target_ceiling": 61,
+      "highest_weight_target_multiplicities": {
+        "head": 61,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 142484004,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 762,
+      "raw_target_with_redundant_U": 616,
+      "sampled_columns_by_boost": [
+        10,
+        366,
+        366,
+        20
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 38,
+      "input_sha256": "962bad44d4331c518bb44bce6ca56ea07aa6d886ea47a69900a972630bfab8d6",
+      "plan_sha256": "c51b18b1c696e3a36596149e76b181136d669b9d2e5b25d35c8dc1b520015cae",
+      "joint_rank_lower_bound": 61,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 616,
+        "columns": 762,
+        "graphs": 38,
+        "seconds": 0.00465,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 762,
+        "columns": 616,
+        "prime": 257,
+        "rank": 61,
+        "solve_event_seconds": 0.057256,
+        "structural_rank_cap": 61,
+        "resident_input_bytes": 938784,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5057009169831872
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        4,
+        4,
+        4
+      ],
+      "irrep_dimension": 69300,
+      "highest_weight_joint_target_ceiling": 47,
+      "highest_weight_target_multiplicities": {
+        "head": 47,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 142811044,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 608,
+      "raw_target_with_redundant_U": 642,
+      "sampled_columns_by_boost": [
+        16,
+        282,
+        282,
+        28
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 44,
+      "input_sha256": "325d72671a6dce9e080559656021da996fff164f32e26b7a4c55fdb464b5050a",
+      "plan_sha256": "c6aec3fc888bc59896a1c192e39616e574fc83ee1ce02b410429eef0635e9e95",
+      "joint_rank_lower_bound": 47,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 642,
+        "columns": 608,
+        "graphs": 44,
+        "seconds": 0.00468,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 608,
+        "columns": 642,
+        "prime": 257,
+        "rank": 47,
+        "solve_event_seconds": 0.055863,
+        "structural_rank_cap": 47,
+        "resident_input_bytes": 780672,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4342802920145914
+    },
+    {
+      "doubled_highest_weight": [
+        11,
+        1,
+        1,
+        1
+      ],
+      "irrep_dimension": 12672,
+      "highest_weight_joint_target_ceiling": 36,
+      "highest_weight_target_multiplicities": {
+        "head": 36,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 142860324,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 472,
+      "raw_target_with_redundant_U": 789,
+      "sampled_columns_by_boost": [
+        13,
+        216,
+        216,
+        27
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 52,
+      "input_sha256": "e5b3386372ca1763d9da86f5e4d0b89e787db275e6498b00bfad6ca41d091ba9",
+      "plan_sha256": "dfc317cb5d3ec6d97a96096119952a7d6133fc71491e6201b6377308f58c5c85",
+      "joint_rank_lower_bound": 36,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 789,
+        "columns": 472,
+        "graphs": 52,
+        "seconds": 0.004029,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 472,
+        "columns": 789,
+        "prime": 257,
+        "rank": 36,
+        "solve_event_seconds": 0.114279,
+        "structural_rank_cap": 36,
+        "resident_input_bytes": 744816,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4385734579991549
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        5,
+        5,
+        3
+      ],
+      "irrep_dimension": 99792,
+      "highest_weight_joint_target_ceiling": 71,
+      "highest_weight_target_multiplicities": {
+        "head": 71,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 143377316,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 915,
+      "raw_target_with_redundant_U": 827,
+      "sampled_columns_by_boost": [
+        22,
+        426,
+        426,
+        41
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 50,
+      "input_sha256": "078b26ba283e8a9c25afef8e5d68b47366f6ef4e120a7a5bfb940aaedf48d656",
+      "plan_sha256": "c396850813cdb9836ecfd070ff01536f88bf895c61f5daddb6e97fcc9e180918",
+      "joint_rank_lower_bound": 71,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 827,
+        "columns": 915,
+        "graphs": 50,
+        "seconds": 0.004796,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 915,
+        "columns": 827,
+        "prime": 257,
+        "rank": 71,
+        "solve_event_seconds": 0.055068,
+        "structural_rank_cap": 71,
+        "resident_input_bytes": 1513410,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.9798008340294473
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        6,
+        0
+      ],
+      "irrep_dimension": 23595,
+      "highest_weight_joint_target_ceiling": 20,
+      "highest_weight_target_multiplicities": {
+        "head": 20,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 143494948,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 318,
+      "raw_target_with_redundant_U": 862,
+      "sampled_columns_by_boost": [
+        18,
+        128,
+        128,
+        44
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 48,
+      "input_sha256": "b0632c4a37e538fe206feb5090481c6b4529378b7134e37dcff7f2e87cc01b3f",
+      "plan_sha256": "adcb83db1b6e4fd66c57c2614794bf43351904ae2bfc1476783c4fe405771636",
+      "joint_rank_lower_bound": 20,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 862,
+        "columns": 318,
+        "graphs": 48,
+        "seconds": 0.000331,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 318,
+        "columns": 862,
+        "prime": 257,
+        "rank": 20,
+        "solve_event_seconds": 0.0619,
+        "structural_rank_cap": 20,
+        "resident_input_bytes": 548232,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5250215830164962
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        4,
+        0,
+        0
+      ],
+      "irrep_dimension": 23868,
+      "highest_weight_joint_target_ceiling": 40,
+      "highest_weight_target_multiplicities": {
+        "head": 40,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 143166884,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 528,
+      "raw_target_with_redundant_U": 918,
+      "sampled_columns_by_boost": [
+        16,
+        240,
+        240,
+        32
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 44,
+      "input_sha256": "8486de63388e63362726f0c9901c7e9b6c48afb906b8279712700b77ef6570b3",
+      "plan_sha256": "c5830aaf69996584b1c1cdf705f8ee46234acdc810a1876a6b45d37825945098",
+      "joint_rank_lower_bound": 40,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 918,
+        "columns": 528,
+        "graphs": 44,
+        "seconds": 0.000363,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 528,
+        "columns": 918,
+        "prime": 257,
+        "rank": 40,
+        "solve_event_seconds": 0.123992,
+        "structural_rank_cap": 40,
+        "resident_input_bytes": 969408,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.6137387499911711
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        7,
+        3,
+        1
+      ],
+      "irrep_dimension": 104832,
+      "highest_weight_joint_target_ceiling": 72,
+      "highest_weight_target_multiplicities": {
+        "head": 72,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 143482660,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 923,
+      "raw_target_with_redundant_U": 967,
+      "sampled_columns_by_boost": [
+        21,
+        432,
+        432,
+        38
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 42,
+      "input_sha256": "f915881841ee5cb168c43a5c9a71558e68d8ddd4c952a607cd3a1c91f775b38d",
+      "plan_sha256": "e986a1fe8609320f1ed13959499748171238889d043d913a897075371c53f167",
+      "joint_rank_lower_bound": 72,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 967,
+        "columns": 923,
+        "graphs": 42,
+        "seconds": 0.003451,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 923,
+        "columns": 967,
+        "prime": 257,
+        "rank": 72,
+        "solve_event_seconds": 0.086969,
+        "structural_rank_cap": 72,
+        "resident_input_bytes": 1785082,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5554362499970011
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        6,
+        2,
+        2
+      ],
+      "irrep_dimension": 128700,
+      "highest_weight_joint_target_ceiling": 103,
+      "highest_weight_target_multiplicities": {
+        "head": 103,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 143594596,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1299,
+      "raw_target_with_redundant_U": 1038,
+      "sampled_columns_by_boost": [
+        22,
+        618,
+        618,
+        41
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 44,
+      "input_sha256": "dc0b6ba289aad5b1dfc5b64e18b47e4dfa57327a1cbf056631cca29f73b1cac9",
+      "plan_sha256": "0684d72e4f810bdda1bedd144521d2f7be42a0faf15eebc3731dfd99596dbccb",
+      "joint_rank_lower_bound": 103,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1038,
+        "columns": 1299,
+        "graphs": 44,
+        "seconds": 0.00503,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1299,
+        "columns": 1038,
+        "prime": 257,
+        "rank": 103,
+        "solve_event_seconds": 0.17085,
+        "structural_rank_cap": 103,
+        "resident_input_bytes": 2696724,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.8692610830185004
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        4,
+        4
+      ],
+      "irrep_dimension": 46332,
+      "highest_weight_joint_target_ceiling": 53,
+      "highest_weight_target_multiplicities": {
+        "head": 53,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 144170660,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 730,
+      "raw_target_with_redundant_U": 1118,
+      "sampled_columns_by_boost": [
+        34,
+        318,
+        318,
+        60
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 50,
+      "input_sha256": "1ea20ce25c5b9c935b8291ec218bd64c82cd72a09141821e16d65ab86081af67",
+      "plan_sha256": "da334ab29b02a98ffa820b128dc2d20f5d551f931ef08af3faf2aedd1188ccc2",
+      "joint_rank_lower_bound": 53,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1118,
+        "columns": 730,
+        "graphs": 50,
+        "seconds": 0.005574,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 730,
+        "columns": 1118,
+        "prime": 257,
+        "rank": 53,
+        "solve_event_seconds": 0.166195,
+        "structural_rank_cap": 53,
+        "resident_input_bytes": 1632280,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.8217333339853212
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        3,
+        3,
+        3
+      ],
+      "irrep_dimension": 56320,
+      "highest_weight_joint_target_ceiling": 82,
+      "highest_weight_target_multiplicities": {
+        "head": 82,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 144168292,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1072,
+      "raw_target_with_redundant_U": 1235,
+      "sampled_columns_by_boost": [
+        28,
+        492,
+        492,
+        60
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 50,
+      "input_sha256": "cbf4ccb193275437f43b2e8f022e12e30c460a7e2e0e43048f2e1b50dbd2856f",
+      "plan_sha256": "16ab606e92c24f7a2ae29bcee62959e0c4463dcb663a6659e3352ccfe594a32f",
+      "joint_rank_lower_bound": 82,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1235,
+        "columns": 1072,
+        "graphs": 50,
+        "seconds": 0.004805,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1072,
+        "columns": 1235,
+        "prime": 257,
+        "rank": 82,
+        "solve_event_seconds": 0.063326,
+        "structural_rank_cap": 82,
+        "resident_input_bytes": 2647840,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5330549579812214
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        5,
+        1,
+        1
+      ],
+      "irrep_dimension": 78624,
+      "highest_weight_joint_target_ceiling": 106,
+      "highest_weight_target_multiplicities": {
+        "head": 106,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 144074532,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1350,
+      "raw_target_with_redundant_U": 1313,
+      "sampled_columns_by_boost": [
+        27,
+        636,
+        636,
+        51
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 46,
+      "input_sha256": "7826d71bf94bb1ae033a859a2b20d74e128a0a93bfd2c6cac8d9d1aeeb4f0333",
+      "plan_sha256": "07540ec59154224efe3a2d104e6a74219dd7b0226627513282c15e7232045c39",
+      "joint_rank_lower_bound": 106,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1313,
+        "columns": 1350,
+        "graphs": 46,
+        "seconds": 0.003702,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1350,
+        "columns": 1313,
+        "prime": 257,
+        "rank": 106,
+        "solve_event_seconds": 0.156592,
+        "structural_rank_cap": 106,
+        "resident_input_bytes": 3545100,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4800883330171928
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        2,
+        2,
+        2
+      ],
+      "irrep_dimension": 32725,
+      "highest_weight_joint_target_ceiling": 78,
+      "highest_weight_target_multiplicities": {
+        "head": 78,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 144194916,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1021,
+      "raw_target_with_redundant_U": 1322,
+      "sampled_columns_by_boost": [
+        28,
+        468,
+        468,
+        57
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 52,
+      "input_sha256": "448ac53fcf85e6b192ab9981639b44f3babc5dd88b2d38f500e1121bcc4b4864",
+      "plan_sha256": "d87ae84e182f42fc7bec078215c670962ff2f78166c973f905227f8159c2779d",
+      "joint_rank_lower_bound": 78,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1322,
+        "columns": 1021,
+        "graphs": 52,
+        "seconds": 0.010393,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1021,
+        "columns": 1322,
+        "prime": 257,
+        "rank": 78,
+        "solve_event_seconds": 0.27988,
+        "structural_rank_cap": 78,
+        "resident_input_bytes": 2699524,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.2322942080209032
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        6,
+        2,
+        0
+      ],
+      "irrep_dimension": 71500,
+      "highest_weight_joint_target_ceiling": 90,
+      "highest_weight_target_multiplicities": {
+        "head": 90,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 144549668,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1176,
+      "raw_target_with_redundant_U": 1515,
+      "sampled_columns_by_boost": [
+        34,
+        540,
+        540,
+        62
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 48,
+      "input_sha256": "085b9be7b574a12610f68a7ca98bc15e7215e42c85b356fce929a856040fba54",
+      "plan_sha256": "7963897f92d04f1052d859e0b1c75a45d9bc62f5d41dfa72f3772c0b93e35b5d",
+      "joint_rank_lower_bound": 90,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1515,
+        "columns": 1176,
+        "graphs": 48,
+        "seconds": 0.003649,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1176,
+        "columns": 1515,
+        "prime": 257,
+        "rank": 90,
+        "solve_event_seconds": 0.069617,
+        "structural_rank_cap": 90,
+        "resident_input_bytes": 3563280,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.4460241250344552
+    },
+    {
+      "doubled_highest_weight": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "irrep_dimension": 9504,
+      "highest_weight_joint_target_ceiling": 25,
+      "highest_weight_target_multiplicities": {
+        "head": 25,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 145194148,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 440,
+      "raw_target_with_redundant_U": 1516,
+      "sampled_columns_by_boost": [
+        52,
+        150,
+        150,
+        88
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 64,
+      "input_sha256": "174189e4aece16a8c334a260312e739bc96464f0be5f2a79b4c9fc839ce2881e",
+      "plan_sha256": "44e5454b2450a8f229ebff69a76ebe6cdaeed894621dc20fd0fb01e6b2c87dd1",
+      "joint_rank_lower_bound": 25,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1516,
+        "columns": 440,
+        "graphs": 64,
+        "seconds": 0.000537,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 440,
+        "columns": 1516,
+        "prime": 257,
+        "rank": 25,
+        "solve_event_seconds": 0.174639,
+        "structural_rank_cap": 25,
+        "resident_input_bytes": 1334080,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5015947499778122
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        5,
+        5,
+        1
+      ],
+      "irrep_dimension": 76032,
+      "highest_weight_joint_target_ceiling": 106,
+      "highest_weight_target_multiplicities": {
+        "head": 106,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 145632740,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1417,
+      "raw_target_with_redundant_U": 1774,
+      "sampled_columns_by_boost": [
+        52,
+        636,
+        636,
+        93
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 52,
+      "input_sha256": "85c932191ee6fcf0f8269690f1ddf722533fd3cd256e24bc4d459efe7d265484",
+      "plan_sha256": "ad728c61653b70153222549121240698f1a7b575749b78e19c416e29e7c3069e",
+      "joint_rank_lower_bound": 106,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1774,
+        "columns": 1417,
+        "graphs": 52,
+        "seconds": 0.000885,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1417,
+        "columns": 1774,
+        "prime": 257,
+        "rank": 106,
+        "solve_event_seconds": 0.194493,
+        "structural_rank_cap": 106,
+        "resident_input_bytes": 5027516,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5413306670379825
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        2,
+        2,
+        0
+      ],
+      "irrep_dimension": 20196,
+      "highest_weight_joint_target_ceiling": 73,
+      "highest_weight_target_multiplicities": {
+        "head": 73,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 145469604,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1010,
+      "raw_target_with_redundant_U": 1921,
+      "sampled_columns_by_boost": [
+        44,
+        438,
+        438,
+        90
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 58,
+      "input_sha256": "3080acce7539f5746aa9f4e4c069eb9ab38bcce34ce9e2220a24be6170261fac",
+      "plan_sha256": "fe840ac457f7036a59eee48236a1b7fdf30ffb9595c881c3868aada5ba61768a",
+      "joint_rank_lower_bound": 73,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1921,
+        "columns": 1010,
+        "graphs": 58,
+        "seconds": 0.000973,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1010,
+        "columns": 1921,
+        "prime": 257,
+        "rank": 73,
+        "solve_event_seconds": 0.066556,
+        "structural_rank_cap": 73,
+        "resident_input_bytes": 3880420,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.49720449995948
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        4,
+        4,
+        2
+      ],
+      "irrep_dimension": 96228,
+      "highest_weight_joint_target_ceiling": 161,
+      "highest_weight_target_multiplicities": {
+        "head": 161,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 145959140,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 2094,
+      "raw_target_with_redundant_U": 1983,
+      "sampled_columns_by_boost": [
+        59,
+        966,
+        966,
+        103
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 54,
+      "input_sha256": "5ff5fde8296ae28298d0ed7f0ca742343680776893d26aee5664b39db9f0d96e",
+      "plan_sha256": "3d6bb601cc016779366c6a14f404dc4e024599bc3f9cd27b07d2e0843ce42acb",
+      "joint_rank_lower_bound": 161,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 1983,
+        "columns": 2094,
+        "graphs": 54,
+        "seconds": 0.005545,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2094,
+        "columns": 1983,
+        "prime": 257,
+        "rank": 161,
+        "solve_event_seconds": 0.177871,
+        "structural_rank_cap": 161,
+        "resident_input_bytes": 8304804,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5787511669914238
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        7,
+        1,
+        1
+      ],
+      "irrep_dimension": 34944,
+      "highest_weight_joint_target_ceiling": 69,
+      "highest_weight_target_multiplicities": {
+        "head": 69,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 145519908,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 962,
+      "raw_target_with_redundant_U": 2028,
+      "sampled_columns_by_boost": [
+        50,
+        414,
+        414,
+        84
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 48,
+      "input_sha256": "d5a20622595d82f695d2818e720377840a263b9a95eecc08288eec6ca3f1fd9b",
+      "plan_sha256": "3f36cad67c4e253a8911eddc48949dcb4e91337a86eb0efdd082a23688c82ead",
+      "joint_rank_lower_bound": 69,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 2028,
+        "columns": 962,
+        "graphs": 48,
+        "seconds": 0.003243,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 962,
+        "columns": 2028,
+        "prime": 257,
+        "rank": 69,
+        "solve_event_seconds": 0.13586,
+        "structural_rank_cap": 69,
+        "resident_input_bytes": 3901872,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.5864036250277422
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        6,
+        0,
+        0
+      ],
+      "irrep_dimension": 18018,
+      "highest_weight_joint_target_ceiling": 52,
+      "highest_weight_target_multiplicities": {
+        "head": 52,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 145752484,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 768,
+      "raw_target_with_redundant_U": 2180,
+      "sampled_columns_by_boost": [
+        52,
+        312,
+        312,
+        92
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 50,
+      "input_sha256": "ff78f9bf5d7ad468cb47198c3dcbae67fe942d402890d94c6deab4917c2fe095",
+      "plan_sha256": "28919165d44385552c0d18f5dad6d273d36be1a139411eb0cf5ad86006ebcf63",
+      "joint_rank_lower_bound": 52,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 2180,
+        "columns": 768,
+        "graphs": 50,
+        "seconds": 0.005291,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 768,
+        "columns": 2180,
+        "prime": 257,
+        "rank": 52,
+        "solve_event_seconds": 0.13074,
+        "structural_rank_cap": 52,
+        "resident_input_bytes": 3348480,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.6177095000166446
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        3,
+        3,
+        1
+      ],
+      "irrep_dimension": 59136,
+      "highest_weight_joint_target_ceiling": 170,
+      "highest_weight_target_multiplicities": {
+        "head": 170,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 146968804,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 2246,
+      "raw_target_with_redundant_U": 2584,
+      "sampled_columns_by_boost": [
+        71,
+        1020,
+        1020,
+        135
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 56,
+      "input_sha256": "4399f9f599c7b1f7cb0a125b8b3ca97ea6a6bd5edb37b11456059030f05f00d6",
+      "plan_sha256": "6e8fb8e59ffe0707986729a1d7b2cfd6f217ba6107f38fc9906438575c12c72a",
+      "joint_rank_lower_bound": 170,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 2584,
+        "columns": 2246,
+        "graphs": 56,
+        "seconds": 0.00405,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2246,
+        "columns": 2584,
+        "prime": 257,
+        "rank": 170,
+        "solve_event_seconds": 0.258887,
+        "structural_rank_cap": 170,
+        "resident_input_bytes": 11607328,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.769582208013162
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        2,
+        0,
+        0
+      ],
+      "irrep_dimension": 7140,
+      "highest_weight_joint_target_ceiling": 56,
+      "highest_weight_target_multiplicities": {
+        "head": 56,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 147171236,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 880,
+      "raw_target_with_redundant_U": 2756,
+      "sampled_columns_by_boost": [
+        68,
+        336,
+        336,
+        140
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 58,
+      "input_sha256": "93be13e1666aab25f54b9faa543a3c62479d6d957bebf3106e1a105e8bbd06dc",
+      "plan_sha256": "bf47a1afb5bc787ec7b9cfc2817b83218e15980960d80f6b7bfbdacef74164be",
+      "joint_rank_lower_bound": 56,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 2756,
+        "columns": 880,
+        "graphs": 58,
+        "seconds": 0.004422,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 880,
+        "columns": 2756,
+        "prime": 257,
+        "rank": 56,
+        "solve_event_seconds": 0.244671,
+        "structural_rank_cap": 56,
+        "resident_input_bytes": 4850560,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.737519540998619
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        4,
+        4,
+        0
+      ],
+      "irrep_dimension": 44352,
+      "highest_weight_joint_target_ceiling": 115,
+      "highest_weight_target_multiplicities": {
+        "head": 115,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 147676324,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1622,
+      "raw_target_with_redundant_U": 2847,
+      "sampled_columns_by_boost": [
+        88,
+        690,
+        690,
+        154
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 58,
+      "input_sha256": "f577902203580527811d9086b23aa4c0d84e4c99f18010c053fefe18dd039714",
+      "plan_sha256": "5107fd9794fbb8c8af8231b921fbdf359b340cd2c07d72c98feafb9a851d2329",
+      "joint_rank_lower_bound": 115,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 2847,
+        "columns": 1622,
+        "graphs": 58,
+        "seconds": 0.004777,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1622,
+        "columns": 2847,
+        "prime": 257,
+        "rank": 115,
+        "solve_event_seconds": 0.2575,
+        "structural_rank_cap": 115,
+        "resident_input_bytes": 9235668,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.7767197919893079
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        4,
+        2
+      ],
+      "irrep_dimension": 60060,
+      "highest_weight_joint_target_ceiling": 161,
+      "highest_weight_target_multiplicities": {
+        "head": 161,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 148843300,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 2243,
+      "raw_target_with_redundant_U": 3276,
+      "sampled_columns_by_boost": [
+        113,
+        966,
+        966,
+        198
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 56,
+      "input_sha256": "21ad449b51dad970145bf84efbc32f3b04498e29f4df40e20b14f96c661f018d",
+      "plan_sha256": "19d0028cfecc82f155495553bf1c0c6bea0ca95b08fe05c8c2e1959f766e38d9",
+      "joint_rank_lower_bound": 161,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 3276,
+        "columns": 2243,
+        "graphs": 56,
+        "seconds": 0.002809,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2243,
+        "columns": 3276,
+        "prime": 257,
+        "rank": 161,
+        "solve_event_seconds": 0.318325,
+        "structural_rank_cap": 161,
+        "resident_input_bytes": 14696136,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.9639681249973364
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        5,
+        3,
+        3
+      ],
+      "irrep_dimension": 67200,
+      "highest_weight_joint_target_ceiling": 199,
+      "highest_weight_target_multiplicities": {
+        "head": 199,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 149004388,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 2710,
+      "raw_target_with_redundant_U": 3390,
+      "sampled_columns_by_boost": [
+        118,
+        1194,
+        1194,
+        204
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 60,
+      "input_sha256": "5e4fc5dda06c2dfc93a8d2e0c230492acdbcbfe3efcb0361d831db990afdc04d",
+      "plan_sha256": "7a50758f848c422cbe4073b8194aa47ee5d295c44968f67b81f77d1031ec5520",
+      "joint_rank_lower_bound": 199,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 3390,
+        "columns": 2710,
+        "graphs": 60,
+        "seconds": 0.009618,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2710,
+        "columns": 3390,
+        "prime": 257,
+        "rank": 199,
+        "solve_event_seconds": 0.339564,
+        "structural_rank_cap": 199,
+        "resident_input_bytes": 18373800,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.0739152499591
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        0,
+        0,
+        0
+      ],
+      "irrep_dimension": 1122,
+      "highest_weight_joint_target_ceiling": 28,
+      "highest_weight_target_multiplicities": {
+        "head": 28,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 149393060,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 608,
+      "raw_target_with_redundant_U": 3916,
+      "sampled_columns_by_boost": [
+        104,
+        168,
+        168,
+        168
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 70,
+      "input_sha256": "2cf90727c3144d2744933129d04d1040acad48ee8de24abcb89ee6ab2fb77411",
+      "plan_sha256": "d310c958fbc265560b22e05781b29f0636ecf29f65c01d8c1ed95cda6ce9772f",
+      "joint_rank_lower_bound": 28,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 3916,
+        "columns": 608,
+        "graphs": 70,
+        "seconds": 0.001211,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 608,
+        "columns": 3916,
+        "prime": 257,
+        "rank": 28,
+        "solve_event_seconds": 0.326194,
+        "structural_rank_cap": 28,
+        "resident_input_bytes": 4761856,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.6842890419648029
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        4,
+        0
+      ],
+      "irrep_dimension": 27027,
+      "highest_weight_joint_target_ceiling": 108,
+      "highest_weight_target_multiplicities": {
+        "head": 108,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 151317476,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1748,
+      "raw_target_with_redundant_U": 4623,
+      "sampled_columns_by_boost": [
+        164,
+        648,
+        648,
+        288
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 58,
+      "input_sha256": "697a7cfa4b4ed1b314348bd120a10621078ba35dea5400c64674b49c6ce67338",
+      "plan_sha256": "c23c37cf3a1dbe8c207b734b6a0f5deacf9bcafb35ab5f542ae579c5581f89a6",
+      "joint_rank_lower_bound": 108,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 4623,
+        "columns": 1748,
+        "graphs": 58,
+        "seconds": 0.008253,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1748,
+        "columns": 4623,
+        "prime": 257,
+        "rank": 108,
+        "solve_event_seconds": 0.341062,
+        "structural_rank_cap": 108,
+        "resident_input_bytes": 16162008,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.9541223330306821
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        3,
+        1,
+        1
+      ],
+      "irrep_dimension": 27648,
+      "highest_weight_joint_target_ceiling": 216,
+      "highest_weight_target_multiplicities": {
+        "head": 216,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 151648164,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 3053,
+      "raw_target_with_redundant_U": 5156,
+      "sampled_columns_by_boost": [
+        166,
+        1296,
+        1296,
+        295
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 64,
+      "input_sha256": "07bc8038f16f190cff45bdbdd228bf48d2a17d77abce8494566bc11159d04e55",
+      "plan_sha256": "5acc8e49953856c282b5f3134b2e6929b796ae8d80049f9738105db1a50eba2f",
+      "joint_rank_lower_bound": 216,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 5156,
+        "columns": 3053,
+        "graphs": 64,
+        "seconds": 0.016659,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 3053,
+        "columns": 5156,
+        "prime": 257,
+        "rank": 216,
+        "solve_event_seconds": 0.265462,
+        "structural_rank_cap": 216,
+        "resident_input_bytes": 31482536,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.7357788329827599
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        4,
+        2,
+        2
+      ],
+      "irrep_dimension": 54675,
+      "highest_weight_joint_target_ceiling": 307,
+      "highest_weight_target_multiplicities": {
+        "head": 307,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 152526180,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 4212,
+      "raw_target_with_redundant_U": 5524,
+      "sampled_columns_by_boost": [
+        198,
+        1842,
+        1842,
+        330
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 66,
+      "input_sha256": "b870caad707fface863affd057f5f838cb2528de1d2234ab8446850f70a67bb4",
+      "plan_sha256": "4ca43362cbe4aba7e3d4e578a0ee6ad6a061878ba96719a466df833c43382b4b",
+      "joint_rank_lower_bound": 307,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 5524,
+        "columns": 4212,
+        "graphs": 66,
+        "seconds": 0.013253,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 4212,
+        "columns": 5524,
+        "prime": 257,
+        "rank": 307,
+        "solve_event_seconds": 0.303696,
+        "structural_rank_cap": 307,
+        "resident_input_bytes": 46534176,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 0.9646863749949262
+    },
+    {
+      "doubled_highest_weight": [
+        5,
+        5,
+        5,
+        3
+      ],
+      "irrep_dimension": 16896,
+      "highest_weight_joint_target_ceiling": 117,
+      "highest_weight_target_multiplicities": {
+        "head": 117,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 153873124,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 2042,
+      "raw_target_with_redundant_U": 5816,
+      "sampled_columns_by_boost": [
+        242,
+        702,
+        702,
+        396
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 60,
+      "input_sha256": "a69b71b156f5ceaa1f6e9b19744bf028863566249d7ea1252fd09b40982a22e2",
+      "plan_sha256": "bd6a1beb37540da4956842417a698890890343486d1ccdb7294e68270484bdf3",
+      "joint_rank_lower_bound": 117,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 5816,
+        "columns": 2042,
+        "graphs": 60,
+        "seconds": 0.01509,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2042,
+        "columns": 5816,
+        "prime": 257,
+        "rank": 117,
+        "solve_event_seconds": 0.746397,
+        "structural_rank_cap": 117,
+        "resident_input_bytes": 23752544,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.7138362500118092
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        4,
+        4,
+        4
+      ],
+      "irrep_dimension": 18018,
+      "highest_weight_joint_target_ceiling": 134,
+      "highest_weight_target_multiplicities": {
+        "head": 134,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 153947620,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 2253,
+      "raw_target_with_redundant_U": 5874,
+      "sampled_columns_by_boost": [
+        246,
+        804,
+        804,
+        399
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 64,
+      "input_sha256": "05000c24b48d834ce73ff7baec778744b4baea4302e467fdb24d40b46237dbcc",
+      "plan_sha256": "efb074109989fc52884873dec6ccbd37d423924c5aef04c5e1d2975460db9a58",
+      "joint_rank_lower_bound": 134,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 5874,
+        "columns": 2253,
+        "graphs": 64,
+        "seconds": 0.023772,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2253,
+        "columns": 5874,
+        "prime": 257,
+        "rank": 134,
+        "solve_event_seconds": 0.918173,
+        "structural_rank_cap": 134,
+        "resident_input_bytes": 26468244,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 2.304402875015512
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        5,
+        3,
+        1
+      ],
+      "irrep_dimension": 65536,
+      "highest_weight_joint_target_ceiling": 361,
+      "highest_weight_target_multiplicities": {
+        "head": 361,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 154616740,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 5007,
+      "raw_target_with_redundant_U": 6652,
+      "sampled_columns_by_boost": [
+        254,
+        2166,
+        2166,
+        421
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 64,
+      "input_sha256": "6c563557e435ee179250ca81f332cc2773fbb2310a52397b9d65c1dae65d5c3f",
+      "plan_sha256": "c84893628516c4ebebe39dacf18e5d0082e0355c85cf1a1935ccc1dbe6bc8a0f",
+      "joint_rank_lower_bound": 361,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 6652,
+        "columns": 5007,
+        "graphs": 64,
+        "seconds": 0.033612,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 5007,
+        "columns": 6652,
+        "prime": 257,
+        "rank": 361,
+        "solve_event_seconds": 0.355786,
+        "structural_rank_cap": 361,
+        "resident_input_bytes": 66613128,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.1613121660193428
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        4,
+        2,
+        0
+      ],
+      "irrep_dimension": 31500,
+      "highest_weight_joint_target_ceiling": 262,
+      "highest_weight_target_multiplicities": {
+        "head": 262,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 155957988,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 3908,
+      "raw_target_with_redundant_U": 7684,
+      "sampled_columns_by_boost": [
+        288,
+        1572,
+        1572,
+        476
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 68,
+      "input_sha256": "7143740ed3fafd865a057c03f06d1a770b3801db84793df48d7554416efb3385",
+      "plan_sha256": "f3331a8beb30344472efb47dacfa797257e919bb973baf235362f9aaca155e75",
+      "joint_rank_lower_bound": 262,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 7684,
+        "columns": 3908,
+        "graphs": 68,
+        "seconds": 0.040048,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 3908,
+        "columns": 7684,
+        "prime": 257,
+        "rank": 262,
+        "solve_event_seconds": 0.367701,
+        "structural_rank_cap": 262,
+        "resident_input_bytes": 60058144,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.185397749999538
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        2,
+        2
+      ],
+      "irrep_dimension": 27456,
+      "highest_weight_joint_target_ceiling": 234,
+      "highest_weight_target_multiplicities": {
+        "head": 234,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 157930276,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 3738,
+      "raw_target_with_redundant_U": 8732,
+      "sampled_columns_by_boost": [
+        352,
+        1404,
+        1404,
+        578
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 64,
+      "input_sha256": "aa7f0b58510ddb15f4820f11430003407c87f1bbe5d375a5472e9c235c6e7878",
+      "plan_sha256": "9f85d2e388fedd83fb9327b25c0689a3f8dc46d48557eca4b26c292b11c880eb",
+      "joint_rank_lower_bound": 234,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 8732,
+        "columns": 3738,
+        "graphs": 64,
+        "seconds": 0.065864,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 3738,
+        "columns": 8732,
+        "prime": 257,
+        "rank": 234,
+        "solve_event_seconds": 1.449434,
+        "structural_rank_cap": 234,
+        "resident_input_bytes": 65280432,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 3.105142790998798
+    },
+    {
+      "doubled_highest_weight": [
+        9,
+        1,
+        1,
+        1
+      ],
+      "irrep_dimension": 5280,
+      "highest_weight_joint_target_ceiling": 145,
+      "highest_weight_target_multiplicities": {
+        "head": 145,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 159452540,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 2738,
+      "raw_target_with_redundant_U": 9905,
+      "sampled_columns_by_boost": [
+        368,
+        870,
+        870,
+        630
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 72,
+      "input_sha256": "4eef2d796873b3000c176a9fa66591bbabf2e1845479fc4dc654b47d03c80ea3",
+      "plan_sha256": "3b52d47df35a3a797a23ade80ab34e50491a3c9ac04dfc99ee1e08742b2a73ce",
+      "joint_rank_lower_bound": 145,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 9905,
+        "columns": 2738,
+        "graphs": 72,
+        "seconds": 0.040338,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2738,
+        "columns": 9905,
+        "prime": 257,
+        "rank": 145,
+        "solve_event_seconds": 1.208469,
+        "structural_rank_cap": 145,
+        "resident_input_bytes": 54239780,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 2.3054219170007855
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "irrep_dimension": 8748,
+      "highest_weight_joint_target_ceiling": 154,
+      "highest_weight_target_multiplicities": {
+        "head": 154,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 160244260,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 2944,
+      "raw_target_with_redundant_U": 10602,
+      "sampled_columns_by_boost": [
+        416,
+        924,
+        924,
+        680
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 76,
+      "input_sha256": "28b4c6900f4b623ffd0ba9a9356530f05d3be4b9896af2ff774c695c9efdfc60",
+      "plan_sha256": "5975aba8b52ad39f0b281658bf1fabda6aca88e8dc911771bc68886338e28d26",
+      "joint_rank_lower_bound": 154,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 10602,
+        "columns": 2944,
+        "graphs": 76,
+        "seconds": 0.044704,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2944,
+        "columns": 10602,
+        "prime": 257,
+        "rank": 154,
+        "solve_event_seconds": 0.61583,
+        "structural_rank_cap": 154,
+        "resident_input_bytes": 62424576,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.4700220840168186
+    },
+    {
+      "doubled_highest_weight": [
+        5,
+        5,
+        5,
+        1
+      ],
+      "irrep_dimension": 13200,
+      "highest_weight_joint_target_ceiling": 161,
+      "highest_weight_target_multiplicities": {
+        "head": 161,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 162290212,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 3216,
+      "raw_target_with_redundant_U": 11089,
+      "sampled_columns_by_boost": [
+        494,
+        966,
+        966,
+        790
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 74,
+      "input_sha256": "9b249c5fea0e441fc03d4581148ad733d05277d74b7efdd1b9bfaf6bfb5eae69",
+      "plan_sha256": "a00847c4117a249ef833028ccb00f256a9695983cd5e389f443473ab1da2fd6a",
+      "joint_rank_lower_bound": 161,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 11089,
+        "columns": 3216,
+        "graphs": 74,
+        "seconds": 0.049315,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 3216,
+        "columns": 11089,
+        "prime": 257,
+        "rank": 161,
+        "solve_event_seconds": 0.576256,
+        "structural_rank_cap": 161,
+        "resident_input_bytes": 71324448,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.475047292013187
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        3,
+        3,
+        3
+      ],
+      "irrep_dimension": 18480,
+      "highest_weight_joint_target_ceiling": 284,
+      "highest_weight_target_multiplicities": {
+        "head": 284,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 163364388,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 4791,
+      "raw_target_with_redundant_U": 12004,
+      "sampled_columns_by_boost": [
+        526,
+        1704,
+        1704,
+        857
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 70,
+      "input_sha256": "8583fa992710a902397f3e6f0b6f10470d228370f292216776c16a6406b9898a",
+      "plan_sha256": "f473c75912119170d6309e3127f68768c434782a7468dcd19823d855abaedd53",
+      "joint_rank_lower_bound": 284,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 12004,
+        "columns": 4791,
+        "graphs": 70,
+        "seconds": 0.074928,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 4791,
+        "columns": 12004,
+        "prime": 257,
+        "rank": 284,
+        "solve_event_seconds": 0.65698,
+        "structural_rank_cap": 284,
+        "resident_input_bytes": 115022328,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.7542666670051403
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        2,
+        0
+      ],
+      "irrep_dimension": 15444,
+      "highest_weight_joint_target_ceiling": 194,
+      "highest_weight_target_multiplicities": {
+        "head": 194,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 162550308,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 3644,
+      "raw_target_with_redundant_U": 12005,
+      "sampled_columns_by_boost": [
+        502,
+        1164,
+        1164,
+        814
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 74,
+      "input_sha256": "489026b0a6ea99d4df482b0b494f7f970ad945c5391c3ae4a12c308460665127",
+      "plan_sha256": "848095cbe37719e7ee9284910a0108f9dddb15c177862c2c48389b28bfacc874",
+      "joint_rank_lower_bound": 194,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 12005,
+        "columns": 3644,
+        "graphs": 74,
+        "seconds": 0.033428,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 3644,
+        "columns": 12005,
+        "prime": 257,
+        "rank": 194,
+        "solve_event_seconds": 0.283557,
+        "structural_rank_cap": 194,
+        "resident_input_bytes": 87492440,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.366121666971594
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        5,
+        1,
+        1
+      ],
+      "irrep_dimension": 24192,
+      "highest_weight_joint_target_ceiling": 344,
+      "highest_weight_target_multiplicities": {
+        "head": 344,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 163192996,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 5495,
+      "raw_target_with_redundant_U": 12576,
+      "sampled_columns_by_boost": [
+        527,
+        2064,
+        2064,
+        840
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 74,
+      "input_sha256": "39bcd39696312f69e6a78c004e8bae00b4a172342f22eee4409164698f239a7b",
+      "plan_sha256": "c9d9c68256081b4c92232ce355f8f88f57121a3b84241708bc00774240598caf",
+      "joint_rank_lower_bound": 344,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 12576,
+        "columns": 5495,
+        "graphs": 74,
+        "seconds": 0.088869,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 5495,
+        "columns": 12576,
+        "prime": 257,
+        "rank": 344,
+        "solve_event_seconds": 0.714359,
+        "structural_rank_cap": 344,
+        "resident_input_bytes": 138210240,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.9707404589862563
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        2,
+        2,
+        2
+      ],
+      "irrep_dimension": 12375,
+      "highest_weight_joint_target_ceiling": 292,
+      "highest_weight_target_multiplicities": {
+        "head": 292,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 165977276,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 5090,
+      "raw_target_with_redundant_U": 14209,
+      "sampled_columns_by_boost": [
+        606,
+        1752,
+        1752,
+        980
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 72,
+      "input_sha256": "706eb207eebe5245ff27b480161850d4429c72f0d28cec6c9196163bce156c6a",
+      "plan_sha256": "b318b950fb9c9690c331e20889b8b25f27151d668357c9f9308333f0db7475de",
+      "joint_rank_lower_bound": 292,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 14209,
+        "columns": 5090,
+        "graphs": 72,
+        "seconds": 0.099807,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 5090,
+        "columns": 14209,
+        "prime": 257,
+        "rank": 292,
+        "solve_event_seconds": 0.962617,
+        "structural_rank_cap": 292,
+        "resident_input_bytes": 144647620,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 2.0173853330197744
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        4,
+        4,
+        2
+      ],
+      "irrep_dimension": 25740,
+      "highest_weight_joint_target_ceiling": 406,
+      "highest_weight_target_multiplicities": {
+        "head": 406,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 168050596,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 6696,
+      "raw_target_with_redundant_U": 15038,
+      "sampled_columns_by_boost": [
+        706,
+        2436,
+        2436,
+        1118
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 72,
+      "input_sha256": "05814bf1187424ed59527b5f725ee1e2fff49e04f53fee7c8fd994a7d0743618",
+      "plan_sha256": "3ec9b4601d73e007198547f0c0fc666a3252de6f36714a7f3f4f498395e5538a",
+      "joint_rank_lower_bound": 406,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 15038,
+        "columns": 6696,
+        "graphs": 72,
+        "seconds": 0.122674,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 6696,
+        "columns": 15038,
+        "prime": 257,
+        "rank": 406,
+        "solve_event_seconds": 0.98843,
+        "structural_rank_cap": 406,
+        "resident_input_bytes": 201388896,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 2.1912952499696985
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        6,
+        0,
+        0
+      ],
+      "irrep_dimension": 4004,
+      "highest_weight_joint_target_ceiling": 103,
+      "highest_weight_target_multiplicities": {
+        "head": 103,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 168168612,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 2472,
+      "raw_target_with_redundant_U": 16364,
+      "sampled_columns_by_boost": [
+        618,
+        618,
+        618,
+        618
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 82,
+      "input_sha256": "e890422e613d382b40df118e2738f8e0736ac2eb8864070e5b29d0a1a5eb2e34",
+      "plan_sha256": "e453aad5d39e1c63c866b634cdebde2202accf402bb2c8813c45304d55a66455",
+      "joint_rank_lower_bound": 103,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 16364,
+        "columns": 2472,
+        "graphs": 82,
+        "seconds": 0.065701,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2472,
+        "columns": 16364,
+        "prime": 257,
+        "rank": 103,
+        "solve_event_seconds": 0.793786,
+        "structural_rank_cap": 103,
+        "resident_input_bytes": 80903616,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 1.6689475419698283
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        2,
+        2,
+        0
+      ],
+      "irrep_dimension": 7700,
+      "highest_weight_joint_target_ceiling": 263,
+      "highest_weight_target_multiplicities": {
+        "head": 263,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 172877940,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 5398,
+      "raw_target_with_redundant_U": 19320,
+      "sampled_columns_by_boost": [
+        860,
+        1578,
+        1578,
+        1382
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 80,
+      "input_sha256": "e856a144eb69b81665de0339c82e84e294cb93cf5b516cb0c552b9103d751a28",
+      "plan_sha256": "5b6610b1a288fb83550ba5184747f33eacc695c05977f886a99b41a8556164ed",
+      "joint_rank_lower_bound": 263,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 19320,
+        "columns": 5398,
+        "graphs": 80,
+        "seconds": 0.149307,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 5398,
+        "columns": 19320,
+        "prime": 257,
+        "rank": 263,
+        "solve_event_seconds": 0.525636,
+        "structural_rank_cap": 263,
+        "resident_input_bytes": 208578720,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 2.030054332979489
+    },
+    {
+      "doubled_highest_weight": [
+        5,
+        5,
+        3,
+        3
+      ],
+      "irrep_dimension": 12672,
+      "highest_weight_joint_target_ceiling": 306,
+      "highest_weight_target_multiplicities": {
+        "head": 306,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 174466468,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 6162,
+      "raw_target_with_redundant_U": 19544,
+      "sampled_columns_by_boost": [
+        972,
+        1836,
+        1836,
+        1518
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 82,
+      "input_sha256": "ef38c02d836b35c85c377fb55444fdcfc3a1507e6eae1359af034a2f016e149c",
+      "plan_sha256": "0c1a963168b3501294e4f07992a39c3d7bb1eb1d8f8625bfc430f455dafa38ab",
+      "joint_rank_lower_bound": 306,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 19544,
+        "columns": 6162,
+        "graphs": 82,
+        "seconds": 0.134657,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 6162,
+        "columns": 19544,
+        "prime": 257,
+        "rank": 306,
+        "solve_event_seconds": 1.14819,
+        "structural_rank_cap": 306,
+        "resident_input_bytes": 240860256,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 2.56617537495913
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        4,
+        4,
+        0
+      ],
+      "irrep_dimension": 12012,
+      "highest_weight_joint_target_ceiling": 274,
+      "highest_weight_target_multiplicities": {
+        "head": 274,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 175132420,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 5828,
+      "raw_target_with_redundant_U": 20416,
+      "sampled_columns_by_boost": [
+        986,
+        1644,
+        1644,
+        1554
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 76,
+      "input_sha256": "aab90376223d0e1a22624d28f2cdd7e16f2e89f5b53c7008fd76ba32263a5c24",
+      "plan_sha256": "3b656861931610acd133be8c6e87fbae41424c25b9b7c4c2b809d2a346f799f6",
+      "joint_rank_lower_bound": 274,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 20416,
+        "columns": 5828,
+        "graphs": 76,
+        "seconds": 0.127746,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 5828,
+        "columns": 20416,
+        "prime": 257,
+        "rank": 274,
+        "solve_event_seconds": 1.197738,
+        "structural_rank_cap": 274,
+        "resident_input_bytes": 237968896,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 2.5350760830333456
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        3,
+        3,
+        1
+      ],
+      "irrep_dimension": 19712,
+      "highest_weight_joint_target_ceiling": 525,
+      "highest_weight_target_multiplicities": {
+        "head": 525,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 176885916,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 9016,
+      "raw_target_with_redundant_U": 22102,
+      "sampled_columns_by_boost": [
+        1053,
+        3150,
+        3150,
+        1663
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 80,
+      "input_sha256": "488c0d8c0ed5af09e4239fb9da618d15ed48f405c72f47b81eba7be5fa15027e",
+      "plan_sha256": "ba4a5a0d7dcf3213ca3b16566b65f239aa8da3c72d4f2540d5a530d026d1ee24",
+      "joint_rank_lower_bound": 525,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 22102,
+        "columns": 9016,
+        "graphs": 80,
+        "seconds": 0.271713,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 9016,
+        "columns": 22102,
+        "prime": 257,
+        "rank": 525,
+        "solve_event_seconds": 1.772838,
+        "structural_rank_cap": 525,
+        "resident_input_bytes": 398543264,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 3.907427124970127
+    },
+    {
+      "doubled_highest_weight": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "irrep_dimension": 2772,
+      "highest_weight_joint_target_ceiling": 135,
+      "highest_weight_target_multiplicities": {
+        "head": 135,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 182399140,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 3240,
+      "raw_target_with_redundant_U": 25320,
+      "sampled_columns_by_boost": [
+        810,
+        810,
+        810,
+        810
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 84,
+      "input_sha256": "8e95caf6cce264380050a646680f07b2e844c196071a857aa94fcbb5cbd8376a",
+      "plan_sha256": "5fffb9b42716a40f6b5f8b5aa08bd1656366475d516446139b59ef90c4d8183e",
+      "joint_rank_lower_bound": 135,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 25320,
+        "columns": 3240,
+        "graphs": 84,
+        "seconds": 0.129837,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 3240,
+        "columns": 25320,
+        "prime": 257,
+        "rank": 135,
+        "solve_event_seconds": 1.168352,
+        "structural_rank_cap": 135,
+        "resident_input_bytes": 164073600,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 2.4133365000016056
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        2,
+        0,
+        0
+      ],
+      "irrep_dimension": 2772,
+      "highest_weight_joint_target_ceiling": 189,
+      "highest_weight_target_multiplicities": {
+        "head": 189,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 181468484,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 4536,
+      "raw_target_with_redundant_U": 26074,
+      "sampled_columns_by_boost": [
+        1134,
+        1134,
+        1134,
+        1134
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 86,
+      "input_sha256": "c173ad7be5b6944ada3d60a58ec7d49874df7cd3ddcb05fb5fd6473f97f2daf5",
+      "plan_sha256": "c96797806ce163b950df752a92d04f4cb0e5a00afff7ed236aa24d067d363a87",
+      "joint_rank_lower_bound": 189,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 26074,
+        "columns": 4536,
+        "graphs": 86,
+        "seconds": 0.175413,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 4536,
+        "columns": 26074,
+        "prime": 257,
+        "rank": 189,
+        "solve_event_seconds": 1.503252,
+        "structural_rank_cap": 189,
+        "resident_input_bytes": 236543328,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 3.187337000039406
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "irrep_dimension": 450,
+      "highest_weight_joint_target_ceiling": 80,
+      "highest_weight_target_multiplicities": {
+        "head": 80,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 192278756,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 1920,
+      "raw_target_with_redundant_U": 34964,
+      "sampled_columns_by_boost": [
+        480,
+        480,
+        480,
+        480
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 90,
+      "input_sha256": "de5f258b0a6d6684c3d3db219704b0b98f33c55667bb228b5d39f441a18184b5",
+      "plan_sha256": "94d979f6f4a053b7316e80d1e25f1d252502c8c3dc67ebd900141e5a7a05f3b1",
+      "joint_rank_lower_bound": 80,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 34964,
+        "columns": 1920,
+        "graphs": 90,
+        "seconds": 0.124562,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 1920,
+        "columns": 34964,
+        "prime": 257,
+        "rank": 80,
+        "solve_event_seconds": 1.510831,
+        "structural_rank_cap": 80,
+        "resident_input_bytes": 134261760,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 2.53737395798089
+    },
+    {
+      "doubled_highest_weight": [
+        5,
+        5,
+        3,
+        1
+      ],
+      "irrep_dimension": 12672,
+      "highest_weight_joint_target_ceiling": 521,
+      "highest_weight_target_multiplicities": {
+        "head": 521,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 193232036,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 10973,
+      "raw_target_with_redundant_U": 35179,
+      "sampled_columns_by_boost": [
+        1869,
+        3126,
+        3126,
+        2852
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 84,
+      "input_sha256": "d99a15514ed9b43f9ea96851ef3e5d14b1d12c05f85898e212e5b8142a2ebe45",
+      "plan_sha256": "3895dff1dbf13f7f2856b7efb563d1ef1494d2e676c3ddcc038c6bc79ee0d07e",
+      "joint_rank_lower_bound": 521,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 35179,
+        "columns": 10973,
+        "graphs": 84,
+        "seconds": 0.62228,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 10973,
+        "columns": 35179,
+        "prime": 257,
+        "rank": 521,
+        "solve_event_seconds": 2.516377,
+        "structural_rank_cap": 521,
+        "resident_input_bytes": 772038334,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 6.7955197500414215
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        4,
+        2,
+        2
+      ],
+      "irrep_dimension": 15444,
+      "highest_weight_joint_target_ceiling": 695,
+      "highest_weight_target_multiplicities": {
+        "head": 695,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 194064700,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 11916,
+      "raw_target_with_redundant_U": 36084,
+      "sampled_columns_by_boost": [
+        1726,
+        3775,
+        3775,
+        2640
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 86,
+      "input_sha256": "0f83a4d53ab2ae3131bfbb9f5804efda4c3e69050f652225ba6a2546603de9a2",
+      "plan_sha256": "d54861e647d563f2ee4761bafdefd1e91953aea7ac8b4c1f32e037e26074f9c2",
+      "joint_rank_lower_bound": 695,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 36084,
+        "columns": 11916,
+        "graphs": 86,
+        "seconds": 0.573719,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 11916,
+        "columns": 36084,
+        "prime": 257,
+        "rank": 695,
+        "solve_event_seconds": 3.009172,
+        "structural_rank_cap": 695,
+        "resident_input_bytes": 859953888,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 7.162834000017028
+    },
+    {
+      "doubled_highest_weight": [
+        7,
+        3,
+        1,
+        1
+      ],
+      "irrep_dimension": 9504,
+      "highest_weight_joint_target_ceiling": 602,
+      "highest_weight_target_multiplicities": {
+        "head": 602,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 197349572,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 10865,
+      "raw_target_with_redundant_U": 39575,
+      "sampled_columns_by_boost": [
+        1790,
+        3160,
+        3160,
+        2755
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 84,
+      "input_sha256": "bbcea491b859a46952a291ec0335d4177f91436b69a684fc8732f577fbc5fc1c",
+      "plan_sha256": "ef60b829c384708b3a5f3437ac5621b110795a9ed16186b2ecbf3d871e8327a9",
+      "joint_rank_lower_bound": 602,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 39575,
+        "columns": 10865,
+        "graphs": 84,
+        "seconds": 0.575695,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 10865,
+        "columns": 39575,
+        "prime": 257,
+        "rank": 602,
+        "solve_event_seconds": 3.211589,
+        "structural_rank_cap": 602,
+        "resident_input_bytes": 859964750,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 7.346091333020013
+    },
+    {
+      "doubled_highest_weight": [
+        6,
+        4,
+        2,
+        0
+      ],
+      "irrep_dimension": 9009,
+      "highest_weight_joint_target_ceiling": 574,
+      "highest_weight_target_multiplicities": {
+        "head": 574,
+        "T_b": 0,
+        "U": 0
+      },
+      "literal_precursor_no_curvature_rows": true,
+      "packed_argument_bytes": 206766644,
+      "compact_projection_lookup": true,
+      "sampled_source_count": 8951,
+      "raw_target_with_redundant_U": 48034,
+      "sampled_columns_by_boost": [
+        1810,
+        2381,
+        2380,
+        2380
+      ],
+      "independent_assembly_checks": 4,
+      "graph_count": 86,
+      "input_sha256": "2967edc5a540a35c3f17b72691790e197dfe2d191dd80f165e43297ac815c356",
+      "plan_sha256": "b4547b1da753f8576d7b30601e45c539bda2eb37bf9a756c5842f42e90752767",
+      "joint_rank_lower_bound": 574,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 0,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 48034,
+        "columns": 8951,
+        "graphs": 86,
+        "seconds": 0.600667,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 8951,
+        "columns": 48034,
+        "prime": 257,
+        "rank": 574,
+        "solve_event_seconds": 2.40221,
+        "structural_rank_cap": 574,
+        "resident_input_bytes": 859904668,
+        "projected_matrix_exported": false
+      },
+      "projected_u16_sha256": null,
+      "separate_projection_transfer_and_reload_eliminated": true,
+      "ssh_upload_and_worker_wall_seconds": 6.596932040993124
+    }
+  ]
+}

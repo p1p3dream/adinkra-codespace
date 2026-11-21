@@ -1,0 +1,202 @@
+{
+  "assumption": "The old bosonic carrier is V tensor S, and the charge-spinor contraction gives S tensor S = direct sum of Lambda^k V for k=0..5.",
+  "degree_by_degree": [
+    {
+      "decomposition": [
+        "form1"
+      ],
+      "k": 0,
+      "source_dimension": 11,
+      "sum_dimension": 11
+    },
+    {
+      "decomposition": [
+        "scalar",
+        "form2",
+        "hook1"
+      ],
+      "k": 1,
+      "source_dimension": 121,
+      "sum_dimension": 121
+    },
+    {
+      "decomposition": [
+        "form1",
+        "form3",
+        "hook2"
+      ],
+      "k": 2,
+      "source_dimension": 605,
+      "sum_dimension": 605
+    },
+    {
+      "decomposition": [
+        "form2",
+        "form4",
+        "hook3"
+      ],
+      "k": 3,
+      "source_dimension": 1815,
+      "sum_dimension": 1815
+    },
+    {
+      "decomposition": [
+        "form3",
+        "form5",
+        "hook4"
+      ],
+      "k": 4,
+      "source_dimension": 3630,
+      "sum_dimension": 3630
+    },
+    {
+      "decomposition": [
+        "form4",
+        "form5",
+        "hook5"
+      ],
+      "k": 5,
+      "source_dimension": 5082,
+      "sum_dimension": 5082
+    }
+  ],
+  "distinct_irreducibles": 11,
+  "group": "Spin(11), type B5",
+  "irreducibles": [
+    {
+      "dimension": 1,
+      "dynkin_label": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 1,
+      "name": "scalar"
+    },
+    {
+      "dimension": 11,
+      "dynkin_label": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 2,
+      "name": "form1"
+    },
+    {
+      "dimension": 55,
+      "dynkin_label": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 2,
+      "name": "form2"
+    },
+    {
+      "dimension": 165,
+      "dynkin_label": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 2,
+      "name": "form3"
+    },
+    {
+      "dimension": 330,
+      "dynkin_label": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "multiplicity": 2,
+      "name": "form4"
+    },
+    {
+      "dimension": 462,
+      "dynkin_label": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "multiplicity": 2,
+      "name": "form5"
+    },
+    {
+      "dimension": 65,
+      "dynkin_label": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 1,
+      "name": "hook1"
+    },
+    {
+      "dimension": 429,
+      "dynkin_label": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 1,
+      "name": "hook2"
+    },
+    {
+      "dimension": 1430,
+      "dynkin_label": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "multiplicity": 1,
+      "name": "hook3"
+    },
+    {
+      "dimension": 3003,
+      "dynkin_label": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "multiplicity": 1,
+      "name": "hook4"
+    },
+    {
+      "dimension": 4290,
+      "dynkin_label": [
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "multiplicity": 1,
+      "name": "hook5"
+    }
+  ],
+  "passed": true,
+  "schema": "p04-auxiliary-x0-inventory-independent-audit-v1",
+  "scope": "Complete representation inventory for constant degree-zero X maps only. It does not compute degree-one Y maps, their compositions, gauge descent, or arbitrary auxiliary architectures."
+}

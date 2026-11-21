@@ -1,0 +1,64 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/theta11_pair_j5_128.json": "ccd35643736bfede8c18cca6d15661882ca433ef136165fb3df08e3030c8b8f7",
+    "results/direct_splitting_fourform330_d1_20261031/theta11_pair_j5_16.json": "b14e2a176c2e89e94ebc0c8afcfbcb69ee28e26992025e1407566f8cc10380b6",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_k7_84p_j6_j7_copy00_01_v1.json": "9730b8cdd189579cec9ebb3d7ad396f13419391d11eb5659045f389fe8aef0db",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_k7_84p_j6_j7_copy01_07_v1.json": "9ef679a578a4e2357704480bdb04cbb5099cfcd852fa91aacd6799b6b81971f5",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_k7_84p_j6_j7_copy08_08_v1.json": "688cf283cab252236a36b00e22248148c02429a6bf31e91d1f953f82e10783fa",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_k7_84p_j6_j7_copy16_08_v1.json": "b0967c0c63a305428faec448fe3bc6b8f6ac9f4412bdac77c403feae2ee33506",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_k7_84p_j6_j7_copy24_08_v1.json": "f141db59ee954bf29b5739b6452bc090a70e7c38f791438fc2595af2fb34e376",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_k7_84p_j6_j7_copy32_08_v1.json": "36c10ad1e51c89220b065cbdf319f9f48cafd5464812fdf28e7aede539c6318f",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_k7_84p_j6_j7_copy40_07_v1.json": "29587d1b408068c10bc210027dd8b97b07b4c0128770b6eaa99832a206ed88f8",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k5_84.json": "152df93c7d58d5f1162d438fd44698b75a52382fe3a5ff612f2e86b23fd4247f",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_projected_actions.bin": "a4f8dd7342b1bf74719d151e80c466deb819971bec2492aae3616200d8460240",
+    "results/direct_splitting_fourform330_d1_20261031/theta9_w320_dual_pairing.json": "7acf0e6604eb349964c2babd910a85566de39f5485c1086fb24584d924ef11b4"
+  },
+  "k7_84p_all47_highest_responses_zero": true,
+  "nonempty_preadjoint_coefficient_cells": {
+    "84n": [
+      1040,
+      833
+    ],
+    "84p": [
+      0,
+      0
+    ]
+  },
+  "passed": true,
+  "schema": "direct-theta12-j6-j7-k7-84p-support-independent-v1",
+  "scope": "Independent selected-target preadjoint support and one W-covector sign mutation. Original k7/84p action is structurally zero before highest-basis contraction, despite allocated empty source-key buckets in earlier receipts. This covers 89 j6 and 44 j7 rows only, not all invariant targets or full lift.",
+  "target_rows": [
+    89,
+    44
+  ],
+  "w16_copy2_sign_mutation": {
+    "first_nonzero": {
+      "active": [
+        1,
+        3,
+        7,
+        11,
+        13
+      ],
+      "coefficient": [
+        2112,
+        0
+      ],
+      "external_index": 0,
+      "radical": [
+        0,
+        2,
+        4,
+        5,
+        8,
+        10,
+        12
+      ],
+      "target_row": 0
+    },
+    "mutated_copy2_sign": 1,
+    "mutated_nonempty_coefficient_cells": 833,
+    "original_copy2_sign": -1
+  }
+}

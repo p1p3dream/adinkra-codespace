@@ -1,0 +1,56 @@
+{
+  "W_to_old_boson_gauge_test": {
+    "BF_alpha_Kpsi_quotient_coordinate": "0",
+    "BF_alpha_P320_Kpsi_quotient_coordinate": "-2/11",
+    "charge_alpha": 0,
+    "descends_to_fixed_old_boson_gauge": false,
+    "forced_dBF_quotient_coordinate": "1",
+    "old_boson_quotient_index": 11,
+    "old_gauge_spinor": 0
+  },
+  "ansatz": {
+    "A_to_W": "c P320 Y",
+    "B_to_W": "a P320 FB",
+    "W_to_A": "b X restricted to W320",
+    "W_to_B": "d BF restricted to W320",
+    "coefficients": {
+      "a": "1",
+      "b": "-1",
+      "c": "1",
+      "d": "-11/2"
+    }
+  },
+  "cross_cells": {
+    "both_cancel": true,
+    "forward_new": "1",
+    "forward_old": "-1",
+    "reverse_new": "-270/11",
+    "reverse_old": "270/11"
+  },
+  "minimal_gauge_test": {
+    "X0_Kpsi_coordinate": "0",
+    "X0_P320_Kpsi_coordinate": "1/11",
+    "auxiliary_copy": "form11 X0",
+    "charge_beta": 17,
+    "descends_to_joint_minimal_KA": false,
+    "forced_bX_coordinate": "-1/11",
+    "forcing_old_boson_gauge_seed": "h_(0,1) at e0; six_FB charge0=3 K_psi(e0)epsilon0, so B-to-W=a P320 FB/6 forces this W-gauge direction",
+    "joint_KA_definition": "span of X_beta K_psi(e0)epsilon over all beta,epsilon, not X_beta(F_old) for one beta",
+    "joint_minimal_KA_rank": 352,
+    "minimal_KA_coordinate": "0",
+    "momentum": "e0",
+    "old_gauge_seed": "K_psi(e0) epsilon_0=e0 tensor epsilon_0",
+    "proposed_W_gauge": "P320 K_psi(e0)",
+    "transverse_vector": 1
+  },
+  "passed": true,
+  "scope": "Natural projected old-map ansatz and its two cells only. It cancels those cells but fails both W-to-A descent into the 352-dimensional JOINT minimal K_A and W-to-old-boson descent into fixed old gauge at e0. A modified map, larger gauge graph, or different W representation is not excluded.",
+  "source_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_cross_slice.json": "26507782e5ca3b0decc769271ffb459e021cefc36bc2b64f1ce1dc7c67c58c11",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/next_block_rank.json": "7d20104933a7c9c7d1632e1e1425fd2f9002c68b7ca69dfbdb581abe2cca76d6"
+  },
+  "source_subspace_fact": "Kpsi and P320 Kpsi have zero intersection at e0, so their sum has rank64 in F_old; no rank for an enlarged auxiliary gauge is inferred."
+}

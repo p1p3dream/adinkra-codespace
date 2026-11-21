@@ -1,0 +1,60 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_character_v1.json": "82e71f79ca95e7915d9094f6ae5991081ea7ef567175fbe629cc5049bc95b7ec",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s3_old_exact_v1.json": "01c3616ebc5e832a8766e302f64a9fe8274b256b579f32631a412fedcbed57c8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s3_spill_exact_v1.json": "4ca57aed597e9f55f33d07f95923437afb7b42aab3178ed8681f78a53abebb0b",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_full_character_independent_audit.json": "830f19860511430e2e9a48b167afb9316af93f29066b83ffd9ab2b57c80f2cca",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s4_capacity_v1.py": "00049028982219fb9df6b6986ff127bedf6effc4c8b58f3fbf7016ea7535592d"
+  },
+  "boundary": "Necessary support and Spin9 character capacities only. The s^4 momentum direction w1 is transverse and breaks the fixed-null Spin9 symmetry; these counts are not a complete mixed operator inventory or fourth-order solvability test.",
+  "fixed_null_invariant_target_capacity": 188,
+  "fixed_null_invariant_target_capacity_by_grade": {
+    "6": 100,
+    "7": 60,
+    "8": 28
+  },
+  "invariant_source_capacity_by_grade": [
+    {
+      "combined_invariant_channels": 132,
+      "old_invariant_channels": 118,
+      "radical_grade": 6,
+      "vector_invariant_channels": 14
+    },
+    {
+      "combined_invariant_channels": 90,
+      "old_invariant_channels": 78,
+      "radical_grade": 7,
+      "vector_invariant_channels": 12
+    },
+    {
+      "combined_invariant_channels": 52,
+      "old_invariant_channels": 46,
+      "radical_grade": 8,
+      "vector_invariant_channels": 6
+    },
+    {
+      "combined_invariant_channels": 19,
+      "old_invariant_channels": 15,
+      "radical_grade": 9,
+      "vector_invariant_channels": 4
+    }
+  ],
+  "passed": true,
+  "potential_fourth_defect_target_grades": [
+    6,
+    7,
+    8
+  ],
+  "potential_theta10_correction_source_grades": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "s3_old_correction_source_grades": {
+    "6": 12,
+    "7": 12
+  },
+  "schema": "coupled-vector-320-t4-s4-capacity-v1",
+  "total_invariant_source_capacity": 293
+}

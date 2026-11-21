@@ -1,0 +1,111 @@
+{
+  "schema": "momentum-quartic-935-target-transport-v2",
+  "passed": true,
+  "inputs": [
+    {
+      "path": "cuda/momentum_quartic_935_target_transport_v2.cu",
+      "sha256": "cbc6b81062fd5a8099f6e7e128e75b66198a2a9bfc5e159a5224467a96381021"
+    },
+    {
+      "path": "cuda/scalar_constraint_weight_basis.cuh",
+      "sha256": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+    },
+    {
+      "path": "docs/constrained-construction-momentum-quartic-935-source-target-frozen-gate-20260913.md",
+      "sha256": "dc4fa7032ad7bfae2aeedc43c4ed9dd62ebae02a183e0fc0853e76f06c5221e3"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/normal.json.bin",
+      "sha256": "d10f0f88760951c7a9a027794472e9b77c5ea442beb04bbf48d3e86d481d60bb"
+    },
+    {
+      "path": "results/constrained_construction_charge_dual32_v1/sealed_report.json",
+      "sha256": "3bdae8a7d446be4c9ddc9e77f3e15ec6cbb2972db9a75e74b936d4aea1cd3f9c"
+    },
+    {
+      "path": "results/constrained_construction_regular_cyclic_source_bridge_v1/sealed_report.json",
+      "sha256": "f60e0f05db0da65bf9e6258778984b26fc293addbbe5a6f27c8e5803505d64c4"
+    },
+    {
+      "path": "results/graviton_repair_target_seeds_v1/device.json.bin",
+      "sha256": "82d35901dc77cfda838a914874f757d88ba40cca61fe282415cb4aee8707c025"
+    },
+    {
+      "path": "results/graviton_repair_target_seeds_v1/sealed_report.json",
+      "sha256": "5df6a9fc11ede5946b76706a2095b3473609a0671a4ee74bf5a36b0acade12bc"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/normal.json.bin",
+      "sha256": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/sealed_report.json",
+      "sha256": "e5e326ee8f2004d8966b4396c9ab72ba471197a13ba055e9cda69a36c1a666e0"
+    },
+    {
+      "path": "scripts/run_momentum_quartic_935_target_transport_v2.py",
+      "sha256": "99c985f98b8f5882082f2cef1c97c74d25fcb1371a9d4dc5819b1c466f082117"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/input_bindings.json",
+      "sha256": "b1d87a28e383feafc00240ed874fe2861ecf10b98b7e0659de8845dffbf03063"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/memcheck.json",
+      "sha256": "40486be9bb572c72a5d46f8b0179803d40a49f9af67c6e7bdfa52f9fc677a4db"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/memcheck.json.bin",
+      "sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/memcheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/normal.json",
+      "sha256": "40486be9bb572c72a5d46f8b0179803d40a49f9af67c6e7bdfa52f9fc677a4db"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/normal.json.bin",
+      "sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/normal.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/replay.json",
+      "sha256": "40486be9bb572c72a5d46f8b0179803d40a49f9af67c6e7bdfa52f9fc677a4db"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/replay.json.bin",
+      "sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/replay.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/synccheck.json",
+      "sha256": "40486be9bb572c72a5d46f8b0179803d40a49f9af67c6e7bdfa52f9fc677a4db"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/synccheck.json.bin",
+      "sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/synccheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "results/momentum_quartic_935_target_transport_v2/validation_report.json",
+      "sha256": "7775bfc1fec8be0db8c0fdfaead1db5952d5d83b1e774a3ccf0c3364ff7e50da"
+    }
+  ],
+  "binary_sha256": "260cce39fd2273410f0d1bc29c79f81cd55d4d11915c1e5c50dc955fb4a6e88f",
+  "payload_sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840",
+  "boundary": "Exact corrected source-D action, Lambda8(C) transport, 935 primary paths, and all 4,675 one-step path extensions. No normalization join, coefficient tensor, presentation, or irreducibility claim."
+}

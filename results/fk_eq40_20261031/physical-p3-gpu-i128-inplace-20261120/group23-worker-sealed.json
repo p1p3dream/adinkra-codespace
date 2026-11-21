@@ -1,0 +1,32 @@
+{
+  "compared_fields": [
+    "semantic_lane_state_sha256",
+    "artifact_hashes",
+    "durable_batch_cursors",
+    "new_raw_terms",
+    "new_batches"
+  ],
+  "comparison": "All four isolated modes reproduced the independently recorded production output.",
+  "new_receipt_sha256": "26e147e01073ffc6b0ac62f3bf90da4ff4cd9548e15018d7e48d92814b535d77",
+  "old_production_mode_compared": true,
+  "prior_receipt_sha256": "2947b96dcf2617c5333b9cb30174b1de4d871990d9a9c6f5c6d0d524baeb5b1b",
+  "schema": "11d-canonical-p3-i128-pack-production-parity-v1",
+  "timing": {
+    "between_two_durable_commits_seconds": {
+      "baseline_mean": 14.5065,
+      "fast_mean": 14.7515
+    },
+    "kernel_event_seconds": {
+      "baseline_mean": 12.317095573425291,
+      "fast_mean": 13.293887657165527
+    },
+    "raw_observer_seconds": {
+      "baseline_mean": 1.0339932575000002,
+      "fast_mean": 1.0170950134999999
+    },
+    "worker_wall_seconds": {
+      "baseline_mean": 49.8637092365,
+      "fast_mean": 51.053580151000006
+    }
+  }
+}

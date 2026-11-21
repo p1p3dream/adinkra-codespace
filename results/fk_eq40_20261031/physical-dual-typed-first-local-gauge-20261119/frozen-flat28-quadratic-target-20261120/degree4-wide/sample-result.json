@@ -1,0 +1,106 @@
+{
+  "columns": 1254,
+  "earlier_root_source_sha256": "1992cd0638a4d7d2a6202709b70cc7a06b91ce7d9cbb1797a5a1b3c9fb1aa046",
+  "exact_dot_blocks": [
+    {
+      "apply_wall_seconds": 0.19222210487350821,
+      "basis_width": 408,
+      "coefficient_nonzero": 2511718,
+      "coordinate_count": 230482,
+      "exact_dot_bound": 8388608,
+      "precision": "torch.float32",
+      "segments": 15249
+    },
+    {
+      "apply_wall_seconds": 1.347645910922438,
+      "basis_width": 836,
+      "coefficient_nonzero": 6097585,
+      "coordinate_count": 903564,
+      "exact_dot_bound": 8388608,
+      "precision": "torch.float32",
+      "segments": 24391
+    },
+    {
+      "apply_wall_seconds": 0.005367774982005358,
+      "basis_width": 10,
+      "coefficient_nonzero": 5643,
+      "coordinate_count": 746,
+      "exact_dot_bound": 147456,
+      "precision": "torch.float32",
+      "segments": null
+    }
+  ],
+  "full_literal_layout_claim": false,
+  "imag": 16,
+  "independent_direct_cuda_control": {
+    "all_entries_match": true,
+    "device_replay_sha256": "b9541a2759e39b28226f86149a713dec3ff297349feb24e3d1b0af0221467f1f",
+    "ordinals": [
+      0,
+      407,
+      408,
+      1243,
+      1244,
+      1253
+    ]
+  },
+  "input_sha256": {
+    "augmented": "ae8fb2a1165f4051b9a271740399aa672b9479c4c1d37ffe9886aa47005bee8b",
+    "coefficients": "248047f5bf313d783a8749f633aae0ab06d077a98b2a2657798ecf12d5405e71",
+    "geometry": "5eb433188f5cf6afaa04fe3af51e0db11c111543145136b1ad227e94c95bfbb0",
+    "plan": "270ae3d2f24dd11a7514fef3331998e9cb675031ed00e184a4958daeec84f078",
+    "routes": "6b051bbc21151f1e6d95cab4817562f246d95569ee9c100c2391ea3511c7dc2a"
+  },
+  "literal_sample_rows": 19391,
+  "nonzero_operator_entries": 8614946,
+  "old_staged_byte_parity": false,
+  "prime": 257,
+  "ranks": {
+    "augmented": {
+      "columns": 1255,
+      "iteration": 0,
+      "load_seconds": 0.052358,
+      "prime": 257,
+      "rank": 994,
+      "rows": 19391,
+      "setup_seconds": 0.128472,
+      "solve_event_seconds": 0.154779,
+      "upload_and_solve_wall_seconds": 0.158937,
+      "upload_seconds": 0.00411
+    },
+    "coeff": {
+      "columns": 1254,
+      "iteration": 0,
+      "load_seconds": 0.051489,
+      "prime": 257,
+      "rank": 994,
+      "rows": 19391,
+      "setup_seconds": 0.144846,
+      "solve_event_seconds": 0.138662,
+      "upload_and_solve_wall_seconds": 0.141692,
+      "upload_seconds": 0.002978
+    }
+  },
+  "route_records": 11298579,
+  "source_blocks": [
+    {
+      "name": "through-three",
+      "source_sha256": "1992cd0638a4d7d2a6202709b70cc7a06b91ce7d9cbb1797a5a1b3c9fb1aa046",
+      "width": 408
+    },
+    {
+      "name": "H21",
+      "source_sha256": "6f3082c556c83bebc1417648974a03c1570de000d9ba63cd9977513cd32853df",
+      "width": 836
+    },
+    {
+      "name": "scale22",
+      "source_sha256": "ce19a16830a6976fb154e8d4d9e903cd9676de8a9842ddab0b6c280011d8ef67",
+      "width": 10
+    }
+  ],
+  "source_momentum_degree": 4,
+  "source_root_basis_directory": "/mnt/data/fk-flat28-degree4.SBNwUE3o/mod257-wide",
+  "source_root_result_sha256": "f5e105855009f4404a203240ca7513663cdb2b97a2de957806b5d024e20da8db",
+  "source_root_signed_layout_sha256": "1fd6f0c4428eb7f89993239d5591eb26abfbec9baad63d65d1b0bcdf126fe793"
+}

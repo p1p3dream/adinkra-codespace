@@ -1,0 +1,331 @@
+{
+  "exact_metric_selector_polarization_index_pairs": 3025,
+  "input_sha256": {
+    "generated_right_module": "b148e30eb7c9f1f74bba294c633fccbf4f2744da2d4ba2d4f65732d5342829d1",
+    "literal_source": "b273de28d283f6a885f1475c073a5dea76c836dce10944713fd2e64f53067752",
+    "matter_from_A3": "4da1800819b4a35eb24b251af334c143009b9f8b9b869cdf77dc0a765ab024f9",
+    "metric_zero_A3": "8f12f089154f0f31673ca106bffe3ee519dc339eb8e8183f5cc04dc5ebbea42e",
+    "ordinary_generators": "16c4ee6f5940e4c836be042f1e6863fb69df0749994683e1ca567abc9402ca27",
+    "plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+    "top_volume": "3944894e78e0fb647bc3ba8ce638205cb8d6a40068da39a53cf3735881fbd35b",
+    "typed_lift": "bbced573145821edafbf9a2cc090a867843e7dbbb1111a49d58dec1ac56f2bc5"
+  },
+  "literal_curvature_weight_increments": {
+    "H": {
+      "Einstein": 5,
+      "Maxwell": 5,
+      "Rarita": 6
+    },
+    "scale": {
+      "Einstein": 4,
+      "Maxwell": 4,
+      "Rarita": 5
+    }
+  },
+  "schema": "11d-frozen-null-line-generator-lift-v1",
+  "scope": "Checks the identities, coefficient weights and authenticated fibre inputs in the null-line lift proof. Does not certify a multivariate lift or an off-shell gauge section.",
+  "source_packets": {
+    "Einstein": {
+      "packets": {
+        "matter": {
+          "H": {
+            "null_line_exponents": {
+              "1": 16,
+              "3": 15,
+              "5": 14,
+              "7": 13,
+              "9": 12,
+              "11": 11,
+              "13": 10,
+              "15": 9,
+              "17": 8,
+              "19": 7,
+              "21": 6,
+              "23": 5,
+              "25": 4,
+              "27": 3,
+              "29": 2,
+              "31": 1
+            },
+            "parity": 1,
+            "weight": 33
+          },
+          "scale": {
+            "null_line_exponents": {
+              "0": 17,
+              "2": 16,
+              "4": 15,
+              "6": 14,
+              "8": 13,
+              "10": 12,
+              "12": 11,
+              "14": 10,
+              "16": 9,
+              "18": 8,
+              "20": 7,
+              "22": 6,
+              "24": 5,
+              "26": 4,
+              "28": 3,
+              "30": 2,
+              "32": 1
+            },
+            "parity": 0,
+            "weight": 34
+          }
+        },
+        "metric": {
+          "H": {
+            "null_line_exponents": {
+              "1": 17,
+              "3": 16,
+              "5": 15,
+              "7": 14,
+              "9": 13,
+              "11": 12,
+              "13": 11,
+              "15": 10,
+              "17": 9,
+              "19": 8,
+              "21": 7,
+              "23": 6,
+              "25": 5,
+              "27": 4,
+              "29": 3,
+              "31": 2
+            },
+            "parity": 1,
+            "weight": 35
+          },
+          "scale": {
+            "null_line_exponents": {
+              "0": 18,
+              "2": 17,
+              "4": 16,
+              "6": 15,
+              "8": 14,
+              "10": 13,
+              "12": 12,
+              "14": 11,
+              "16": 10,
+              "18": 9,
+              "20": 8,
+              "22": 7,
+              "24": 6,
+              "26": 5,
+              "28": 4,
+              "30": 3,
+              "32": 2
+            },
+            "parity": 0,
+            "weight": 36
+          }
+        }
+      },
+      "weight_of_Maxwell": 38
+    },
+    "Maxwell": {
+      "packets": {
+        "matter": {
+          "H": {
+            "null_line_exponents": {
+              "1": 15,
+              "3": 14,
+              "5": 13,
+              "7": 12,
+              "9": 11,
+              "11": 10,
+              "13": 9,
+              "15": 8,
+              "17": 7,
+              "19": 6,
+              "21": 5,
+              "23": 4,
+              "25": 3,
+              "27": 2,
+              "29": 1,
+              "31": 0
+            },
+            "parity": 1,
+            "weight": 31
+          },
+          "scale": {
+            "null_line_exponents": {
+              "0": 16,
+              "2": 15,
+              "4": 14,
+              "6": 13,
+              "8": 12,
+              "10": 11,
+              "12": 10,
+              "14": 9,
+              "16": 8,
+              "18": 7,
+              "20": 6,
+              "22": 5,
+              "24": 4,
+              "26": 3,
+              "28": 2,
+              "30": 1,
+              "32": 0
+            },
+            "parity": 0,
+            "weight": 32
+          }
+        },
+        "metric": {
+          "H": {
+            "null_line_exponents": {
+              "1": 16,
+              "3": 15,
+              "5": 14,
+              "7": 13,
+              "9": 12,
+              "11": 11,
+              "13": 10,
+              "15": 9,
+              "17": 8,
+              "19": 7,
+              "21": 6,
+              "23": 5,
+              "25": 4,
+              "27": 3,
+              "29": 2,
+              "31": 1
+            },
+            "parity": 1,
+            "weight": 33
+          },
+          "scale": {
+            "null_line_exponents": {
+              "0": 17,
+              "2": 16,
+              "4": 15,
+              "6": 14,
+              "8": 13,
+              "10": 12,
+              "12": 11,
+              "14": 10,
+              "16": 9,
+              "18": 8,
+              "20": 7,
+              "22": 6,
+              "24": 5,
+              "26": 4,
+              "28": 3,
+              "30": 2,
+              "32": 1
+            },
+            "parity": 0,
+            "weight": 34
+          }
+        }
+      },
+      "weight_of_Maxwell": 36
+    },
+    "Rarita": {
+      "packets": {
+        "matter": {
+          "H": {
+            "null_line_exponents": {
+              "0": 16,
+              "2": 15,
+              "4": 14,
+              "6": 13,
+              "8": 12,
+              "10": 11,
+              "12": 10,
+              "14": 9,
+              "16": 8,
+              "18": 7,
+              "20": 6,
+              "22": 5,
+              "24": 4,
+              "26": 3,
+              "28": 2,
+              "30": 1,
+              "32": 0
+            },
+            "parity": 0,
+            "weight": 32
+          },
+          "scale": {
+            "null_line_exponents": {
+              "1": 16,
+              "3": 15,
+              "5": 14,
+              "7": 13,
+              "9": 12,
+              "11": 11,
+              "13": 10,
+              "15": 9,
+              "17": 8,
+              "19": 7,
+              "21": 6,
+              "23": 5,
+              "25": 4,
+              "27": 3,
+              "29": 2,
+              "31": 1
+            },
+            "parity": 1,
+            "weight": 33
+          }
+        },
+        "metric": {
+          "H": {
+            "null_line_exponents": {
+              "0": 17,
+              "2": 16,
+              "4": 15,
+              "6": 14,
+              "8": 13,
+              "10": 12,
+              "12": 11,
+              "14": 10,
+              "16": 9,
+              "18": 8,
+              "20": 7,
+              "22": 6,
+              "24": 5,
+              "26": 4,
+              "28": 3,
+              "30": 2,
+              "32": 1
+            },
+            "parity": 0,
+            "weight": 34
+          },
+          "scale": {
+            "null_line_exponents": {
+              "1": 17,
+              "3": 16,
+              "5": 15,
+              "7": 14,
+              "9": 13,
+              "11": 12,
+              "13": 11,
+              "15": 10,
+              "17": 9,
+              "19": 8,
+              "21": 7,
+              "23": 6,
+              "25": 5,
+              "27": 4,
+              "29": 3,
+              "31": 2
+            },
+            "parity": 1,
+            "weight": 35
+          }
+        }
+      },
+      "weight_of_Maxwell": 37
+    }
+  },
+  "strict_A3_plan_kinds": {
+    "0": 44550,
+    "1": 990,
+    "2": 165
+  }
+}

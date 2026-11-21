@@ -1,0 +1,676 @@
+{
+  "boundary": "Common scalar-row normalization for the first 64 source columns, plus raw coevaluation highest signs for degree five. This permits partial matrix assembly but does not yet construct all 393 columns, Fhat, odd16 or DVR valuations.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_even_factor_36_84_highest_v1.json": "fb1afcdbbf7efb31676c4b5d41cae7d75bd486d9e13b1ec208fb6975038224c2",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_even_factor_degree4_highest_v1.json": "c1d54cd5388e5d5f27a4c53a61544ef1fbce6c675acbf068cd56f6092a9bf24a",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_band_index_v1.json": "0d85d3fbe76a18b0006f3e92635fe7c5212ea4f5cd25ca2a241347ec622d5538",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k2_v1.json": "b6f8e9539522722d40c3fb8a0de922389a9cfa0607c5012089fdf92f0d791e08",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k3_v1.json": "4871445da38286577ad223e7fa83e110b59cd12a7870b76a46468256ef6274b4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k3_v1.json.gz": "64c6c03ec6ad7f63cb10dd8c3aa6f6f1ac74097f134b90abc5324a9333746328",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep0_v1.json.gz": "df737ea9c8b2c479348fb5d5b8ecd3260a337dea7b0e19e02e57c5a3264842e8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep1_v1.json.gz": "7d00b8b8f1084417e21ee6aa3e795edd511964d578c2ecb1057a3ac3629cc977",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep2_v1.json.gz": "6272719dfa0737e163ba1e009d2afb8aa332fa9fb883923c9b0a40b32698d35b",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep3_v1.json.gz": "f06a56a57d7903247b49ebbd5cec5e635c2d7ddb5e013528498349a4e81c2ad6",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep4_v1.json.gz": "ba3fda0214b5b1a7d1a2aa018b6c993c70ff84fd1ebee083761713bd097f29e5",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_v1.json": "9e12a6bbc3590123f4dc003e9e171ed47bb8fdf146b806806d44f95f69e1dd37",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_morita_source_scalar_n0_v1.json": "d02bf8a533eec6c25b43a3047ce15d651c1e33d7772cd3021ac9b4c2d3f2a1bf",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_odd_factor_degree3_highest_v1.json": "71c58388f99623eb9e0572f80bed6e853307e78ad7fe67da60a2ae26e869c6a6",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k2_v1.json": "677f1216f95ec24eb6a449a6f25abc7403db044fbd19a473fa0869fdeabde504",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k3_v1.json": "c8a46b4a09f1067d429dd8acba1cc9307179f712bfc49f6ee4893114ef37d0a4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k4_v1.json": "a8e36935fe4a7e5554c9730cba8c7359df5d83d0285df0f269011aa57b4a1584",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k5_v1.json": "90b2beaa28c4edaa72b04a90d289d5e1c9965a8b868025b328b5e2d832640881",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k5_irrep0_v1.json.gz": "a7985464ad793da19b18601563568548fbca1b29574c274269a1cbfd66de9aed",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k5_irrep1_v1.json.gz": "1fb0892f5dc3cd1e4ba9f9e59a38ec5d9fd9e45d8a146bfd2a49776b2affe2ee",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k5_irrep2_v1.json.gz": "e9a64168750bd7980a1db628395e7f28115957cc53a91aeda34474f7d5674872",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k5_irrep3_v1.json.gz": "51648a7a79f7a2a5dd0c169b3e06d782c2058cf23b4f07a171025a26ae2b174f",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k5_irrep4_v1.json.gz": "070d0da5b96338311b93e1d31f5b39fa69f090509eef02647bbc8ecd4283786d",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k5_v1.json": "d5d2517b1b9e3946946da4f5b7e10d3ddf76537b0af16304ac993e14ea67cd58",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_source_scalar_n1_v1.json": "1b735834ef0d6773574cef69bbd490b6a57d1ce73894996bc90eddfd098b8123",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_source_spinor_factor_highest_v1.json": "5568d900b344663bbbdf601fff8184b07e322f0976a3d8834d10e8636a05c256",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_scalar_row_normalization_k0_k5_v1.py": "1ba17fb38ad30f735f863c271d5a3f81dc4ca67d6a11569e21048370c0b8030b"
+  },
+  "normalization_rule": "Divide each primitive source scalar by its primitive_to_unit_highest ratio. Target scalar coordinates are the same signed complemented radical-highest contractions used in the certified off-diagonal band producers. In this convention each normalized source line contracts to its factor highest vector, so the active diagonal is the independently certified factor map.",
+  "passed": true,
+  "primitive_source_scales_k0_k4": [
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 84,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 1,
+      "radical_degree": 0,
+      "radical_irrep_index": 0,
+      "source_column": 0
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 84,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 1,
+      "radical_degree": 0,
+      "radical_irrep_index": 0,
+      "source_column": 1
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 227,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 1,
+      "radical_degree": 1,
+      "radical_irrep_index": 0,
+      "source_column": 2
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 166,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 1,
+      "radical_degree": 1,
+      "radical_irrep_index": 0,
+      "source_column": 3
+    },
+    {
+      "factor_copy": 2,
+      "highest_projection_cells_checked": 166,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 1,
+      "radical_degree": 1,
+      "radical_irrep_index": 0,
+      "source_column": 4
+    },
+    {
+      "factor_copy": 3,
+      "highest_projection_cells_checked": 86,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 1,
+      "radical_degree": 1,
+      "radical_irrep_index": 0,
+      "source_column": 5
+    },
+    {
+      "factor_copy": 4,
+      "highest_projection_cells_checked": 29,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 1,
+      "radical_degree": 1,
+      "radical_irrep_index": 0,
+      "source_column": 6
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 42,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -2,
+      "radical_degree": 2,
+      "radical_irrep_index": 0,
+      "source_column": 7
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 42,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -2,
+      "radical_degree": 2,
+      "radical_irrep_index": 0,
+      "source_column": 8
+    },
+    {
+      "factor_copy": 2,
+      "highest_projection_cells_checked": 19,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -4,
+      "radical_degree": 2,
+      "radical_irrep_index": 0,
+      "source_column": 9
+    },
+    {
+      "factor_copy": 3,
+      "highest_projection_cells_checked": 35,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -4,
+      "radical_degree": 2,
+      "radical_irrep_index": 0,
+      "source_column": 10
+    },
+    {
+      "factor_copy": 4,
+      "highest_projection_cells_checked": 7,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -4,
+      "radical_degree": 2,
+      "radical_irrep_index": 0,
+      "source_column": 11
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 45,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -2,
+      "radical_degree": 2,
+      "radical_irrep_index": 1,
+      "source_column": 12
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 23,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -2,
+      "radical_degree": 2,
+      "radical_irrep_index": 1,
+      "source_column": 13
+    },
+    {
+      "factor_copy": 2,
+      "highest_projection_cells_checked": 23,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -2,
+      "radical_degree": 2,
+      "radical_irrep_index": 1,
+      "source_column": 14
+    },
+    {
+      "factor_copy": 3,
+      "highest_projection_cells_checked": 18,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -2,
+      "radical_degree": 2,
+      "radical_irrep_index": 1,
+      "source_column": 15
+    },
+    {
+      "factor_copy": 4,
+      "highest_projection_cells_checked": 20,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -2,
+      "radical_degree": 2,
+      "radical_irrep_index": 1,
+      "source_column": 16
+    },
+    {
+      "factor_copy": 5,
+      "highest_projection_cells_checked": 20,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -2,
+      "radical_degree": 2,
+      "radical_irrep_index": 1,
+      "source_column": 17
+    },
+    {
+      "factor_copy": 6,
+      "highest_projection_cells_checked": 1,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -4,
+      "radical_degree": 2,
+      "radical_irrep_index": 1,
+      "source_column": 18
+    },
+    {
+      "factor_copy": 7,
+      "highest_projection_cells_checked": 1,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -4,
+      "radical_degree": 2,
+      "radical_irrep_index": 1,
+      "source_column": 19
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 89,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 21,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 20
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 58,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 7,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 21
+    },
+    {
+      "factor_copy": 2,
+      "highest_projection_cells_checked": 58,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 7,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 22
+    },
+    {
+      "factor_copy": 3,
+      "highest_projection_cells_checked": 24,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 21,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 23
+    },
+    {
+      "factor_copy": 4,
+      "highest_projection_cells_checked": 93,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 21,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 24
+    },
+    {
+      "factor_copy": 5,
+      "highest_projection_cells_checked": 67,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 7,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 25
+    },
+    {
+      "factor_copy": 6,
+      "highest_projection_cells_checked": 67,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 7,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 26
+    },
+    {
+      "factor_copy": 7,
+      "highest_projection_cells_checked": 32,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 21,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 27
+    },
+    {
+      "factor_copy": 8,
+      "highest_projection_cells_checked": 9,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 21,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 28
+    },
+    {
+      "factor_copy": 9,
+      "highest_projection_cells_checked": 1,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 21,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 29
+    },
+    {
+      "factor_copy": 10,
+      "highest_projection_cells_checked": 1,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 21,
+      "radical_degree": 3,
+      "radical_irrep_index": 0,
+      "source_column": 30
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 35,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -14,
+      "radical_degree": 3,
+      "radical_irrep_index": 1,
+      "source_column": 31
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 19,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -14,
+      "radical_degree": 3,
+      "radical_irrep_index": 1,
+      "source_column": 32
+    },
+    {
+      "factor_copy": 2,
+      "highest_projection_cells_checked": 19,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -14,
+      "radical_degree": 3,
+      "radical_irrep_index": 1,
+      "source_column": 33
+    },
+    {
+      "factor_copy": 3,
+      "highest_projection_cells_checked": 39,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -7,
+      "radical_degree": 3,
+      "radical_irrep_index": 1,
+      "source_column": 34
+    },
+    {
+      "factor_copy": 4,
+      "highest_projection_cells_checked": 27,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -7,
+      "radical_degree": 3,
+      "radical_irrep_index": 1,
+      "source_column": 35
+    },
+    {
+      "factor_copy": 5,
+      "highest_projection_cells_checked": 27,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -7,
+      "radical_degree": 3,
+      "radical_irrep_index": 1,
+      "source_column": 36
+    },
+    {
+      "factor_copy": 6,
+      "highest_projection_cells_checked": 11,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -14,
+      "radical_degree": 3,
+      "radical_irrep_index": 1,
+      "source_column": 37
+    },
+    {
+      "factor_copy": 7,
+      "highest_projection_cells_checked": 2,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -14,
+      "radical_degree": 3,
+      "radical_irrep_index": 1,
+      "source_column": 38
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 25,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 60,
+      "radical_degree": 4,
+      "radical_irrep_index": 0,
+      "source_column": 39
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 40,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 60,
+      "radical_degree": 4,
+      "radical_irrep_index": 0,
+      "source_column": 40
+    },
+    {
+      "factor_copy": 2,
+      "highest_projection_cells_checked": 30,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 30,
+      "radical_degree": 4,
+      "radical_irrep_index": 0,
+      "source_column": 41
+    },
+    {
+      "factor_copy": 3,
+      "highest_projection_cells_checked": 30,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 30,
+      "radical_degree": 4,
+      "radical_irrep_index": 0,
+      "source_column": 42
+    },
+    {
+      "factor_copy": 4,
+      "highest_projection_cells_checked": 10,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 30,
+      "radical_degree": 4,
+      "radical_irrep_index": 0,
+      "source_column": 43
+    },
+    {
+      "factor_copy": 5,
+      "highest_projection_cells_checked": 4,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 60,
+      "radical_degree": 4,
+      "radical_irrep_index": 0,
+      "source_column": 44
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 21,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 28,
+      "radical_degree": 4,
+      "radical_irrep_index": 1,
+      "source_column": 45
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 21,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 28,
+      "radical_degree": 4,
+      "radical_irrep_index": 1,
+      "source_column": 46
+    },
+    {
+      "factor_copy": 2,
+      "highest_projection_cells_checked": 8,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 56,
+      "radical_degree": 4,
+      "radical_irrep_index": 1,
+      "source_column": 47
+    },
+    {
+      "factor_copy": 3,
+      "highest_projection_cells_checked": 1,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 84,
+      "radical_degree": 4,
+      "radical_irrep_index": 1,
+      "source_column": 48
+    },
+    {
+      "factor_copy": 4,
+      "highest_projection_cells_checked": 1,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 84,
+      "radical_degree": 4,
+      "radical_irrep_index": 1,
+      "source_column": 49
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 15,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -48,
+      "radical_degree": 4,
+      "radical_irrep_index": 2,
+      "source_column": 50
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 7,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -12,
+      "radical_degree": 4,
+      "radical_irrep_index": 2,
+      "source_column": 51
+    },
+    {
+      "factor_copy": 2,
+      "highest_projection_cells_checked": 7,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -12,
+      "radical_degree": 4,
+      "radical_irrep_index": 2,
+      "source_column": 52
+    },
+    {
+      "factor_copy": 3,
+      "highest_projection_cells_checked": 6,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -24,
+      "radical_degree": 4,
+      "radical_irrep_index": 2,
+      "source_column": 53
+    },
+    {
+      "factor_copy": 4,
+      "highest_projection_cells_checked": 2,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": -32,
+      "radical_degree": 4,
+      "radical_irrep_index": 2,
+      "source_column": 54
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 12,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 30,
+      "radical_degree": 4,
+      "radical_irrep_index": 3,
+      "source_column": 55
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 6,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 20,
+      "radical_degree": 4,
+      "radical_irrep_index": 3,
+      "source_column": 56
+    },
+    {
+      "factor_copy": 2,
+      "highest_projection_cells_checked": 6,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 20,
+      "radical_degree": 4,
+      "radical_irrep_index": 3,
+      "source_column": 57
+    },
+    {
+      "factor_copy": 3,
+      "highest_projection_cells_checked": 3,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 120,
+      "radical_degree": 4,
+      "radical_irrep_index": 3,
+      "source_column": 58
+    },
+    {
+      "factor_copy": 4,
+      "highest_projection_cells_checked": 5,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 10,
+      "radical_degree": 4,
+      "radical_irrep_index": 3,
+      "source_column": 59
+    },
+    {
+      "factor_copy": 5,
+      "highest_projection_cells_checked": 4,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 24,
+      "radical_degree": 4,
+      "radical_irrep_index": 3,
+      "source_column": 60
+    },
+    {
+      "factor_copy": 6,
+      "highest_projection_cells_checked": 4,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 24,
+      "radical_degree": 4,
+      "radical_irrep_index": 3,
+      "source_column": 61
+    },
+    {
+      "factor_copy": 0,
+      "highest_projection_cells_checked": 5,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 84,
+      "radical_degree": 4,
+      "radical_irrep_index": 4,
+      "source_column": 62
+    },
+    {
+      "factor_copy": 1,
+      "highest_projection_cells_checked": 5,
+      "primitive_to_unit_highest_denominator": 1,
+      "primitive_to_unit_highest_numerator": 84,
+      "radical_degree": 4,
+      "radical_irrep_index": 4,
+      "source_column": 63
+    }
+  ],
+  "raw_degree5_coevaluation_highest_signs": [
+    {
+      "dimension": 128,
+      "other_lowered_coordinates_nonzero": 0,
+      "radical_irrep_index": 0,
+      "raw_coevaluation_highest_sign": 1,
+      "weight_doubled": [
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "dimension": 432,
+      "other_lowered_coordinates_nonzero": 0,
+      "radical_irrep_index": 1,
+      "raw_coevaluation_highest_sign": -1,
+      "weight_doubled": [
+        3,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "dimension": 672,
+      "other_lowered_coordinates_nonzero": 0,
+      "radical_irrep_index": 2,
+      "raw_coevaluation_highest_sign": 1,
+      "weight_doubled": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "dimension": 576,
+      "other_lowered_coordinates_nonzero": 0,
+      "radical_irrep_index": 3,
+      "raw_coevaluation_highest_sign": 1,
+      "weight_doubled": [
+        5,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "dimension": 2560,
+      "other_lowered_coordinates_nonzero": 0,
+      "radical_irrep_index": 4,
+      "raw_coevaluation_highest_sign": -1,
+      "weight_doubled": [
+        5,
+        3,
+        1,
+        1
+      ]
+    }
+  ],
+  "schema": "coupled-vector-320-scalar-row-normalization-k0-k5-v1",
+  "source_lines_normalized_k0_k4": 64
+}

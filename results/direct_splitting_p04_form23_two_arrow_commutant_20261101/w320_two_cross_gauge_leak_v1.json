@@ -1,0 +1,24 @@
+{
+  "auxiliary_gauge_step": "Q_beta0 produces form1 copy1 axis10 coefficient +1",
+  "boundary": "Other auxiliary-to-W sources, a nonzero W gauge image jointly involving other fermions, changed old gauge presentation or modified arrows can cancel this one cell. It is not a no-go for all W320 extensions or full irreducibility.",
+  "coefficient_product": "-297/40",
+  "consequence": "The displayed one-W320 two-cross coefficient choice is not a compatible fixed-gauge lift: its auxiliary gauge image returns to a physical spatial old-A3 coordinate.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_two_cross_normalization_v1.json": "3ab5791606d4d483950c4ec327fd5c918d4c563b9869eab799caef9d945a549f",
+    "scripts/offshell11/direct_splitting_p04_w320_two_cross_gauge_leak.py": "e8ae5fd0b50e04260487e891ef7948acc76d9c706346e855e433baba8bd957ba",
+    "scripts/offshell11/p04_aux_form_degree01_screen.py": "4949868c68f9e1ca7491ea3ce070d3e6c5e2c5eea4c45b452fbed921e79de65d",
+    "scripts/offshell11/p04_w320_form_multiblock_gauge.py": "f0f900e605bf3f3e9b36b807b368ef9ca256002240130b75be4b4b8de5fa9572"
+  },
+  "momentum": "e0",
+  "mutation": "Deleting the BF return coefficient at this nonzero cell changes the quotient value by a nonzero rational amount.",
+  "new_W_step": "charge alpha0, projected M0 source; no other auxiliary-to-W sources in the displayed coefficient choice",
+  "old_KA_same_coordinate": "0 because p wedge Lambda2 has a time leg at e0",
+  "old_gauge_seed": "K_psi(e0) epsilon0",
+  "passed": true,
+  "raw_return": "10/11",
+  "return_step": "BF_W charge delta1 to old A3 spatial triple (2,3,10), boson153",
+  "schema": "direct-splitting-p04-w320-two-cross-gauge-leak-v1",
+  "spatial_quotient_value": "-27/4"
+}

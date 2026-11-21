@@ -1,0 +1,3768 @@
+{
+  "active_spinor_charge_signs": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_compact_k6_126_v1.bin": "5c7755fa0271964b46bdfaf5bc440a58a7306d0ced81aa6054e06d21987b26b5",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_compact_k6_126_v1.json": "46eb6f9c8b0602303e6cb6f6afb50cf45a5d60e26c6f30169b591fcad1858268",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_compact_k6_36_v1.bin": "138c537e0d2a0115e802b5ff15c9fd4ddcf3848bc5397d87aad20c6e006eaae5",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_compact_k6_36_v1.json": "41f4d56e0667a5912c3f3165d3bdcb345f6fa7068db4bf39ab1bfab528172785",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_compact_k6_84_v1.bin": "a825213911cdeddabd5a2765a9dd870c3db0f29d9743d2e4d912d59d127d2feb",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_compact_k6_84_v1.json": "dab0c34104c03f17079460425eaf9ca2eb567b03c03d0d7e018707e69b5b4bef",
+    "results/direct_splitting_fourform330_d1_20261031/theta13_first_lift_highest_compact_k6_128_v1.bin": "b37ee8f24c33aac4cf320b3923e1943207140834f6de071ec59dc0e24153a0f6",
+    "results/direct_splitting_fourform330_d1_20261031/theta13_first_lift_highest_compact_k6_128_v1.json": "23f6141b92a9670e91f694e49fdc7f42b6c3a010fdadf4d08a373c329b50bfb6",
+    "results/direct_splitting_fourform330_d1_20261031/theta13_first_lift_highest_compact_k6_16_v1.bin": "e25c42bb6fb5625b65e558a6947f68cac9c8307671d9f1b766e69bad3ac39e35",
+    "results/direct_splitting_fourform330_d1_20261031/theta13_first_lift_highest_compact_k6_16_v1.json": "0aff999a2386669c8af194e35881b9a5b882739fd8f42954e8cba7452ea51803",
+    "results/direct_splitting_fourform330_d1_20261031/theta13_first_lift_pair_j6_128_v1.json": "62c46922f7969c1dcc96379716d737a98a518ab3d1064b8377fd13986444af22",
+    "results/direct_splitting_fourform330_d1_20261031/theta13_first_lift_pair_j6_16_v1.json": "675586e5a493150665de12e849061bcaaf83286eb77a7f2802dde163bf09d46d",
+    "results/direct_splitting_fourform330_d1_20261031/theta14_first_lift_highest_compact_k7_126_v1.bin": "8b133911f4da6f1de1c8c9cd9e69d7b4b1132db7ea688bf09e035737315def96",
+    "results/direct_splitting_fourform330_d1_20261031/theta14_first_lift_highest_compact_k7_126_v1.json": "f7fea8b4500d1883993adfdf8b44d9f241306f055d66266f3fcdfe0eb7e8a43f",
+    "results/direct_splitting_fourform330_d1_20261031/theta14_first_lift_highest_compact_k7_36_v1.bin": "62e6d82d977b3ac831cab45fa21af00947f39d4aeab4487e2f78dfb0408902a5",
+    "results/direct_splitting_fourform330_d1_20261031/theta14_first_lift_highest_compact_k7_36_v1.json": "31ab01d3ea75abfb5551b12b20892480c2b7f0fbc4aba0ecb21957eb0bc1c4fb",
+    "results/direct_splitting_fourform330_d1_20261031/theta14_first_lift_highest_compact_k7_84_v1.bin": "4cdb74689f7983d9ac9b1895e24efaad753a93012ea153ad4fd818ecb773e7f1",
+    "results/direct_splitting_fourform330_d1_20261031/theta14_first_lift_highest_compact_k7_84_v1.json": "9ccdbc39e369c7e3bdc1a44936380382f7ed03fd93e0b09f84696f86b83befe1",
+    "results/direct_splitting_fourform330_d1_20261031/theta15_theta16_character_preflight_v1.json": "f14efbd6ac24e6ffcd2761de5ba86184eedfbb8222c7e3882729054edc98a69c",
+    "results/direct_splitting_fourform330_d1_20261031/theta9_w320_dual_pairing.json": "7acf0e6604eb349964c2babd910a85566de39f5485c1086fb24584d924ef11b4",
+    "scripts/offshell11/direct_splitting_fourform330_theta15_theta16_j6_active_hodge_bridge_v1.py": "ecfd6c1078be70560af67ed12880ae4efc673cd9ef393e6a62fefcfc74c0528c"
+  },
+  "boundary": "Exact Spin9 module bridge and complete grade-six highest-basis transfer only. No second-order defect, correction image or extension claim.",
+  "correction16_grades_six_and_seven": {
+    "6": {
+      "126": {
+        "multiplicity": 65,
+        "old_degree": 12,
+        "source_weight_columns": 144678
+      },
+      "36": {
+        "multiplicity": 34,
+        "old_degree": 12,
+        "source_weight_columns": 227528
+      },
+      "84": {
+        "multiplicity": 51,
+        "old_degree": 12,
+        "source_weight_columns": 181748
+      }
+    },
+    "7": {
+      "126": {
+        "multiplicity": 84,
+        "old_degree": 14,
+        "source_weight_columns": 280014
+      },
+      "36": {
+        "multiplicity": 51,
+        "old_degree": 14,
+        "source_weight_columns": 431724
+      },
+      "84": {
+        "multiplicity": 73,
+        "old_degree": 14,
+        "source_weight_columns": 348240
+      }
+    }
+  },
+  "exterior_generator_intertwining_checks": 524288,
+  "passed": true,
+  "schema": "direct-splitting-fourform330-theta15-theta16-j6-active-hodge-bridge-v1",
+  "target15_grade_six": {
+    "128": {
+      "exterior_highest_copies": 97,
+      "paired_invariant_target_dimension": 194,
+      "pivots": [
+        {
+          "abstract_coefficient": 12,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11,
+            13,
+            15
+          ],
+          "copy": 0,
+          "physical_mask": 2841056425,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            5,
+            7,
+            10,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": -96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            8,
+            10,
+            14,
+            15
+          ],
+          "copy": 1,
+          "physical_mask": 3308726377,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            5,
+            6,
+            11,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": 16,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 2,
+          "physical_mask": 2306314633,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            7,
+            8,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 48,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 3,
+          "physical_mask": 2306298505,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            7,
+            9,
+            12,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -48,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 4,
+          "physical_mask": 1232573065,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            7,
+            9,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -48,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 5,
+          "physical_mask": 1232550025,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            7,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": 48,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9,
+            12
+          ],
+          "copy": 6,
+          "physical_mask": 332896393,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            7,
+            11,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 7,
+          "physical_mask": 1232560777,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            7,
+            9,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -192,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9,
+            12
+          ],
+          "copy": 8,
+          "physical_mask": 332884105,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            7,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 288,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            10,
+            15
+          ],
+          "copy": 9,
+          "physical_mask": 2239195267,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            1,
+            7,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 192,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 10,
+          "physical_mask": 1098885505,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            7,
+            8,
+            11,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -576,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            15
+          ],
+          "copy": 11,
+          "physical_mask": 2172622465,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            7,
+            9,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 144,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            15
+          ],
+          "copy": 12,
+          "physical_mask": 2172610177,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            7,
+            9,
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -288,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 13,
+          "physical_mask": 1098884737,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            7,
+            9,
+            10,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -288,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "copy": 14,
+          "physical_mask": 100100737,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            7,
+            9,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 288,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 15,
+          "physical_mask": 293587585,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            7,
+            9,
+            11,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 576,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "copy": 16,
+          "physical_mask": 33547777,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            9,
+            10,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 16,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 17,
+          "physical_mask": 2306304022,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            2,
+            4,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 24,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 18,
+          "physical_mask": 1232578582,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            2,
+            4,
+            11,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -16,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11,
+            13,
+            15
+          ],
+          "copy": 19,
+          "physical_mask": 2841084262,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            2,
+            5,
+            6,
+            8,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -12,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11,
+            13,
+            15
+          ],
+          "copy": 20,
+          "physical_mask": 2841056422,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            2,
+            5,
+            7,
+            10,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": 32,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            11,
+            15
+          ],
+          "copy": 21,
+          "physical_mask": 2337771622,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            2,
+            5,
+            6,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -6,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11,
+            13,
+            15
+          ],
+          "copy": 22,
+          "physical_mask": 2841056362,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            6,
+            10,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": 6,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11,
+            13,
+            15
+          ],
+          "copy": 23,
+          "physical_mask": 2841055690,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            6,
+            7,
+            8,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": 16,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 24,
+          "physical_mask": 2306314570,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            6,
+            8,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 64,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 25,
+          "physical_mask": 2306294722,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            8,
+            9,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -192,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 26,
+          "physical_mask": 1232569282,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            8,
+            9,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -192,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 27,
+          "physical_mask": 1232546242,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            8,
+            11,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12
+          ],
+          "copy": 28,
+          "physical_mask": 427264450,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            8,
+            11,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 29,
+          "physical_mask": 2306283202,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": 192,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 30,
+          "physical_mask": 1232545474,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            9,
+            10,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12
+          ],
+          "copy": 31,
+          "physical_mask": 427248322,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            9,
+            11,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -288,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            10,
+            15
+          ],
+          "copy": 32,
+          "physical_mask": 2239179202,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            8,
+            11,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "copy": 33,
+          "physical_mask": 100116802,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            8,
+            11,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 2304,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            15
+          ],
+          "copy": 34,
+          "physical_mask": 2172622402,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            9,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -576,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            15
+          ],
+          "copy": 35,
+          "physical_mask": 2172610114,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            9,
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 36,
+          "physical_mask": 1098884674,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            9,
+            10,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 288,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 37,
+          "physical_mask": 1098869314,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            9,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -576,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 38,
+          "physical_mask": 293587522,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            9,
+            11,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -128,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 39,
+          "physical_mask": 2306294632,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 40,
+          "physical_mask": 1232569192,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            8,
+            9,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 41,
+          "physical_mask": 1232546152,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            8,
+            11,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": 768,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12
+          ],
+          "copy": 42,
+          "physical_mask": 427264360,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            8,
+            11,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -32,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9,
+            15
+          ],
+          "copy": 43,
+          "physical_mask": 2211911272,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": -384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 44,
+          "physical_mask": 1232545384,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            10,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -576,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9,
+            12
+          ],
+          "copy": 45,
+          "physical_mask": 332891752,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            10,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 46,
+          "physical_mask": 2306298922,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            10,
+            12,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 47,
+          "physical_mask": 2306298250,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            8,
+            12,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 48,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 48,
+          "physical_mask": 1232572810,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            8,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 49,
+          "physical_mask": 1232549002,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            10,
+            12,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": 2304,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12
+          ],
+          "copy": 50,
+          "physical_mask": 427267210,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -2304,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12
+          ],
+          "copy": 51,
+          "physical_mask": 427254922,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            15
+          ],
+          "copy": 52,
+          "physical_mask": 2172622210,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            7,
+            8,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 2304,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            15
+          ],
+          "copy": 53,
+          "physical_mask": 2172609922,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            7,
+            8,
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            15
+          ],
+          "copy": 54,
+          "physical_mask": 2172606082,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            7,
+            9,
+            10,
+            12,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 55,
+          "physical_mask": 1098880642,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            7,
+            9,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 56,
+          "physical_mask": 1098857602,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            7,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 57,
+          "physical_mask": 293575810,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            7,
+            10,
+            11,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -2304,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 58,
+          "physical_mask": 1098868354,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            7,
+            9,
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 59,
+          "physical_mask": 293586562,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            7,
+            9,
+            10,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 60,
+          "physical_mask": 293563522,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            7,
+            10,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "copy": 61,
+          "physical_mask": 33543682,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            9,
+            10,
+            12,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "copy": 62,
+          "physical_mask": 33520642,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            15
+          ],
+          "copy": 63,
+          "physical_mask": 2306282920,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            8,
+            10,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": 384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 64,
+          "physical_mask": 1232545192,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            8,
+            10,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -288,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12
+          ],
+          "copy": 65,
+          "physical_mask": 427263400,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            8,
+            10,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -768,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 66,
+          "physical_mask": 1232552872,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            8,
+            9,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12
+          ],
+          "copy": 67,
+          "physical_mask": 427248040,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            8,
+            11,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            14
+          ],
+          "copy": 68,
+          "physical_mask": 1232541352,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": -1152,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            8,
+            9,
+            10,
+            14
+          ],
+          "copy": 69,
+          "physical_mask": 1194803944,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -384,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12
+          ],
+          "copy": 70,
+          "physical_mask": 427247272,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            9,
+            10,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -576,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            10,
+            15
+          ],
+          "copy": 71,
+          "physical_mask": 2239206442,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -576,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            10,
+            15
+          ],
+          "copy": 72,
+          "physical_mask": 2239179112,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            8,
+            11,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 73,
+          "physical_mask": 1098892072,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            8,
+            9,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 74,
+          "physical_mask": 1098869032,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            8,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -2304,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 75,
+          "physical_mask": 293587240,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            8,
+            11,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -1152,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            10,
+            15
+          ],
+          "copy": 76,
+          "physical_mask": 2239174312,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": 144,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "copy": 77,
+          "physical_mask": 100111912,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            9,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -1152,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "copy": 78,
+          "physical_mask": 100088872,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -2304,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "copy": 79,
+          "physical_mask": 125289064,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 80,
+          "physical_mask": 1098868264,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            9,
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 81,
+          "physical_mask": 293586472,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            9,
+            10,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 576,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "copy": 82,
+          "physical_mask": 125265064,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -2304,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            10,
+            15
+          ],
+          "copy": 83,
+          "physical_mask": 2239185832,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            8,
+            9,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -576,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 84,
+          "physical_mask": 1098879880,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            7,
+            8,
+            9,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 85,
+          "physical_mask": 1098856840,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            7,
+            8,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -576,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "copy": 86,
+          "physical_mask": 125289154,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            9,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -2304,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 87,
+          "physical_mask": 1098867592,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            7,
+            8,
+            9,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -2304,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "copy": 88,
+          "physical_mask": 125266114,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            14
+          ],
+          "copy": 89,
+          "physical_mask": 1098856072,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            7,
+            9,
+            10,
+            12,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": 1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 90,
+          "physical_mask": 293574280,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            7,
+            9,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 91,
+          "physical_mask": 293558920,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            7,
+            9,
+            11,
+            12,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            12
+          ],
+          "copy": 92,
+          "physical_mask": 293561992,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            7,
+            9,
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 2304,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "copy": 93,
+          "physical_mask": 33519880,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            8,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 1152,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "copy": 94,
+          "physical_mask": 33519112,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            9,
+            10,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "copy": 95,
+          "physical_mask": 33527680,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            7,
+            8,
+            9,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 4608,
+          "active": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "copy": 96,
+          "physical_mask": 33515392,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            7,
+            8,
+            9,
+            10,
+            13,
+            14
+          ]
+        }
+      ],
+      "source_weight_columns": 252162
+    },
+    "16": {
+      "exterior_highest_copies": 34,
+      "paired_invariant_target_dimension": 136,
+      "pivots": [
+        {
+          "abstract_coefficient": -32,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            10,
+            12,
+            15
+          ],
+          "copy": 0,
+          "physical_mask": 2509727785,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            5,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            10,
+            12,
+            13
+          ],
+          "copy": 1,
+          "physical_mask": 899115145,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            7,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            15
+          ],
+          "copy": 2,
+          "physical_mask": 2505549865,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            5,
+            11,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -12,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            12,
+            14
+          ],
+          "copy": 3,
+          "physical_mask": 1398253705,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            7,
+            11,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 6,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            11,
+            12,
+            15
+          ],
+          "copy": 4,
+          "physical_mask": 2576815720,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "abstract_coefficient": 6,
+          "active": [
+            0,
+            2,
+            4,
+            7,
+            8,
+            11,
+            12,
+            13,
+            15
+          ],
+          "copy": 5,
+          "physical_mask": 3113551462,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            2,
+            5,
+            6,
+            9,
+            10
+          ]
+        },
+        {
+          "abstract_coefficient": -24,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11,
+            12,
+            15
+          ],
+          "copy": 6,
+          "physical_mask": 2572653610,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            10,
+            12,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 24,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            10,
+            12,
+            15
+          ],
+          "copy": 7,
+          "physical_mask": 2509715530,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            6,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": -24,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            10,
+            12,
+            15
+          ],
+          "copy": 8,
+          "physical_mask": 2509710952,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            10,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": 144,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            10,
+            12,
+            13
+          ],
+          "copy": 9,
+          "physical_mask": 899122792,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            10,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 12,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11,
+            12,
+            15
+          ],
+          "copy": 10,
+          "physical_mask": 2572641322,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            10,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 12,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11,
+            12,
+            13
+          ],
+          "copy": 11,
+          "physical_mask": 962053162,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            10,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -48,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            11,
+            13
+          ],
+          "copy": 12,
+          "physical_mask": 760705162,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -24,
+          "active": [
+            0,
+            1,
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "copy": 13,
+          "physical_mask": 529776835,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            1,
+            6,
+            7,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -48,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            10,
+            12,
+            13
+          ],
+          "copy": 14,
+          "physical_mask": 899115082,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            6,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 96,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            8,
+            9,
+            10,
+            14
+          ],
+          "copy": 15,
+          "physical_mask": 1194813634,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            6,
+            7,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -144,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            10,
+            12,
+            13
+          ],
+          "copy": 16,
+          "physical_mask": 899107432,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            11,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 96,
+          "active": [
+            0,
+            2,
+            4,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13
+          ],
+          "copy": 17,
+          "physical_mask": 932546665,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            0,
+            3,
+            5,
+            6,
+            11,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -192,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            9,
+            10,
+            12
+          ],
+          "copy": 18,
+          "physical_mask": 395798632,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -288,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            12,
+            15
+          ],
+          "copy": 19,
+          "physical_mask": 2471975050,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            11,
+            12,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 192,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            11,
+            12
+          ],
+          "copy": 20,
+          "physical_mask": 492286090,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            12,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -1728,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            15
+          ],
+          "copy": 21,
+          "physical_mask": 2505517672,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            11,
+            13
+          ]
+        },
+        {
+          "abstract_coefficient": 1728,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            13
+          ],
+          "copy": 22,
+          "physical_mask": 894929512,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            9,
+            11,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 3456,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            10,
+            12
+          ],
+          "copy": 23,
+          "physical_mask": 391620712,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            6,
+            11,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -288,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            15
+          ],
+          "copy": 24,
+          "physical_mask": 2505556522,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            9,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -144,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            15
+          ],
+          "copy": 25,
+          "physical_mask": 2505533482,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -576,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            13
+          ],
+          "copy": 26,
+          "physical_mask": 894945322,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            11,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": -144,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            12,
+            14
+          ],
+          "copy": 27,
+          "physical_mask": 1398237322,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": 576,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            10,
+            12
+          ],
+          "copy": 28,
+          "physical_mask": 391635082,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            7,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 1152,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            13
+          ],
+          "copy": 29,
+          "physical_mask": 894913192,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            9,
+            11,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -1152,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            10,
+            12
+          ],
+          "copy": 30,
+          "physical_mask": 391627432,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            9,
+            14,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 432,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            10,
+            12
+          ],
+          "copy": 31,
+          "physical_mask": 391604392,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "abstract_coefficient": -144,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "copy": 32,
+          "physical_mask": 1431808042,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            1,
+            3,
+            5,
+            11,
+            13,
+            15
+          ]
+        },
+        {
+          "abstract_coefficient": 3456,
+          "active": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14
+          ],
+          "copy": 33,
+          "physical_mask": 1431775912,
+          "physical_phase": [
+            1,
+            0
+          ],
+          "radical": [
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        }
+      ],
+      "source_weight_columns": 388720
+    }
+  }
+}

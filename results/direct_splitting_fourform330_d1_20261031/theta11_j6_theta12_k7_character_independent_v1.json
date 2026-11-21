@@ -1,0 +1,40 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/theta12_lift_preflight.json": "076b40140fd9967d5a607bff15098fcf1d7b30aa3be191e357e20937cebe1279"
+  },
+  "passed": true,
+  "physical_correction_channels": 183,
+  "physical_target_singlets": 226,
+  "schema": "direct-theta11-j6-theta12-k7-character-independent-v1",
+  "scope": "Independent B4 Weyl-character inventory. Tensor-factor swap gives the same abstract highest multiplicities as the existing j5 and k5 sectors; exterior interchange carries the stated parity signs. No highest basis, physical pairing, correction image or lift rank is claimed.",
+  "sectors": {
+    "theta11_j6": {
+      "128": {
+        "highest_multiplicity": 65,
+        "weight_columns": 104875
+      },
+      "16": {
+        "highest_multiplicity": 24,
+        "weight_columns": 166158
+      }
+    },
+    "theta12_k7": {
+      "126": {
+        "highest_multiplicity": 55,
+        "weight_columns": 114758
+      },
+      "36": {
+        "highest_multiplicity": 34,
+        "weight_columns": 181748
+      },
+      "84": {
+        "highest_multiplicity": 47,
+        "weight_columns": 144678
+      }
+    }
+  },
+  "tensor_factor_swap_sign": {
+    "theta11_j6_to_j5": 1,
+    "theta12_k7_to_k5": -1
+  }
+}

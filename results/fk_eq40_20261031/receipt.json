@@ -1,0 +1,66 @@
+{
+  "boundary": "Exact conditional Eq40 three-form and exterior-curvature canary only. No source authority identifies Psi_[3] with the physical A3 or fixes relative normalization to the metric/gravitino. Not a complete F/K or physical irreducibility result.",
+  "candidate_fourform_nonzero_terms": 4,
+  "candidate_fourform_witness": {
+    "axes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "denominator": 48,
+    "numerator": 1
+  },
+  "candidate_potential_witness": {
+    "axes": [
+      1,
+      2,
+      3
+    ],
+    "denominator": 48,
+    "numerator": 1
+  },
+  "clifford_payload_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "derivative_spinor": 16,
+  "first_jet": "D_derivative H = pinned H_hat components",
+  "fiveform_bianchi_cells": 462,
+  "fiveform_bianchi_nonzero": 0,
+  "gauge_control": {
+    "d_of_correct_gauge": 0,
+    "d_of_wrong_middle_sign": 2,
+    "lambda_axes": [
+      1,
+      3
+    ],
+    "momentum": "e0+e2"
+  },
+  "h_hat_gamma_trace_zero": true,
+  "h_hat_nonzero_entries": [
+    {
+      "coefficient": 1,
+      "spinor": 0,
+      "vector": 0
+    },
+    {
+      "coefficient": 1,
+      "spinor": 0,
+      "vector": 1
+    }
+  ],
+  "momentum": "e0",
+  "physical_A3_identified": false,
+  "psi_three_nonzero_terms": 8,
+  "schema": "fk-eq40-nonzero-h-canary-v1",
+  "source": "hep-th/0101037v4 Eqs. (39)-(40), conditional Psi_[3] conventional projection",
+  "wrong_eq40_scale_fourform_witness": {
+    "axes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "denominator": 24,
+    "numerator": 1
+  },
+  "wrong_time_component_sign_gamma_trace_nonzero_cells": 1
+}

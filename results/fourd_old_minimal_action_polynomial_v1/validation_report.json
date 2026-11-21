@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "prototype_only": true,
+  "new_suite_sealed": false,
+  "source_and_binary_hashes": {
+    "cuda/fourd_old_minimal_action_polynomial.cu": "ba6baacd88fa703bfa3c2706959291accb435bb2361435dc820ae3a1ac600521",
+    "results/fourd_old_minimal_action_polynomial_v1/probe": "2380b12fb76726eeff8e783b4c273384ed9925a8a881c4c6280ca1277b5a306d",
+    "scripts/run_fourd_old_minimal_action_polynomial.py": "521ffb0379c8236576211917fc637a5ef9888c97589dbd546d6730b74f409843",
+    "cuda/fourd_old_minimal_polynomial_probe.cu": "28ec5f45812212ae35a0cc0f8ffc8e527f7fe1c3509d617d23b1738d1dec871e",
+    "results/fourd_old_minimal_polynomial_probe_v1/device.json.bin": "0766bc4490a4b3cca32110407a3d6cf884942a45444fc099bf889c156e7f6a0a"
+  },
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.46637897100299597,
+      "report_sha256": "7c084e149a9787afc6d42ebaa7ccb755dd0776c30c54226f09b551820e0f37ab",
+      "log_sha256": "00f19ae751828c01bafdffb558c8b60af4862bb5baf45fd5b511888a0b0e9f7f",
+      "payload_sha256": "b2fdb5ef03e6c33ce13646d85e2574cf0e9527b3123fb3ccc7397129447f7fc6"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.40048841800307855,
+      "report_sha256": "7c084e149a9787afc6d42ebaa7ccb755dd0776c30c54226f09b551820e0f37ab",
+      "log_sha256": "00f19ae751828c01bafdffb558c8b60af4862bb5baf45fd5b511888a0b0e9f7f",
+      "payload_sha256": "b2fdb5ef03e6c33ce13646d85e2574cf0e9527b3123fb3ccc7397129447f7fc6"
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.27933742303866893,
+      "report_sha256": "7c084e149a9787afc6d42ebaa7ccb755dd0776c30c54226f09b551820e0f37ab",
+      "log_sha256": "9943dd533505c09a5e22ef993c968729cf781feeb671f94d41ba534ea6ab858d",
+      "payload_sha256": "b2fdb5ef03e6c33ce13646d85e2574cf0e9527b3123fb3ccc7397129447f7fc6"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.33098697202512994,
+      "report_sha256": "7c084e149a9787afc6d42ebaa7ccb755dd0776c30c54226f09b551820e0f37ab",
+      "log_sha256": "9943dd533505c09a5e22ef993c968729cf781feeb671f94d41ba534ea6ab858d",
+      "payload_sha256": "b2fdb5ef03e6c33ce13646d85e2574cf0e9527b3123fb3ccc7397129447f7fc6"
+    }
+  ],
+  "boundary": "Polynomial action-to-Euler Hessian comparison in 4D only. Full adynkrafield coordinate join and 11D equation remain unverified."
+}

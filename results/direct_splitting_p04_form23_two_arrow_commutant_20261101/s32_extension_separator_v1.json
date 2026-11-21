@@ -1,0 +1,560 @@
+{
+  "all_tested_duals_zero": true,
+  "constant_source_times_spatial_return_dimension": 7,
+  "form_source_rank_two_minors": {
+    "form1": {
+      "determinant": -2,
+      "rows": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "witnesses": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "form2": {
+      "determinant": 2,
+      "rows": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "witnesses": [
+        [
+          0,
+          0,
+          17
+        ],
+        [
+          10,
+          0,
+          14
+        ]
+      ]
+    },
+    "form3": {
+      "determinant": -2,
+      "rows": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "witnesses": [
+        [
+          0,
+          0,
+          31
+        ],
+        [
+          45,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "hook_source_nonzero_projected_witnesses": {
+    "hook1": {
+      "nonzero_projected_cell": 11,
+      "old_auxiliary_charge": 0,
+      "old_gauge_spinor": 0,
+      "order": [
+        "a",
+        "b",
+        "p"
+      ],
+      "source_charge": 0,
+      "target_spinor": 17
+    },
+    "hook2": {
+      "nonzero_projected_cell": 14,
+      "old_auxiliary_charge": 0,
+      "old_gauge_spinor": 0,
+      "order": [
+        "A",
+        "p",
+        "i"
+      ],
+      "source_charge": 0,
+      "target_spinor": 17
+    },
+    "hook3": {
+      "nonzero_projected_cell": -40,
+      "old_auxiliary_charge": 1,
+      "old_gauge_spinor": 0,
+      "order": [
+        "A",
+        "p",
+        "i"
+      ],
+      "source_charge": 0,
+      "target_spinor": 16
+    }
+  },
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_joint_raw87_separator_v1.json": "22dbff7233912b5fb483a78c94ba013e6b44f908ba2704d0a2390e96a13937ca",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_joint_selected_gauge_preflight_31744_v1.json": "d7482411f9e39ac3ee704e18d713193d9d99e8740a7a5e2ee1725d60a69793ac",
+    "scripts/offshell11/direct_p04_s32_extension_separator_v1.py": "21488d1dadcded7cb1406bb4f2355efec7565686ef974860cc005024fea0f9b4",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "linear_outer_envelope_dimension": 23,
+  "momentum": "e0",
+  "passed": true,
+  "raw_column_results": [
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p"
+      ],
+      "source": "form0"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "p"
+      ],
+      "source": "form1"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "A"
+      ],
+      "source": "form1"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source0_return1",
+      "dual": "0",
+      "order": [
+        "A"
+      ],
+      "source": "form1"
+    },
+    {
+      "active_selected_rows": 7,
+      "copy": 1,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "p"
+      ],
+      "source": "form1"
+    },
+    {
+      "active_selected_rows": 7,
+      "copy": 1,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "A"
+      ],
+      "source": "form1"
+    },
+    {
+      "active_selected_rows": 7,
+      "copy": 1,
+      "degree": "source0_return1",
+      "dual": "0",
+      "order": [
+        "A"
+      ],
+      "source": "form1"
+    },
+    {
+      "active_selected_rows": 2,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "p"
+      ],
+      "source": "form2"
+    },
+    {
+      "active_selected_rows": 2,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "A"
+      ],
+      "source": "form2"
+    },
+    {
+      "active_selected_rows": 2,
+      "copy": 0,
+      "degree": "source0_return1",
+      "dual": "0",
+      "order": [
+        "A"
+      ],
+      "source": "form2"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 1,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "p"
+      ],
+      "source": "form2"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 1,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "A"
+      ],
+      "source": "form2"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 1,
+      "degree": "source0_return1",
+      "dual": "0",
+      "order": [
+        "A"
+      ],
+      "source": "form2"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "p"
+      ],
+      "source": "form3"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "A"
+      ],
+      "source": "form3"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 0,
+      "degree": "source0_return1",
+      "dual": "0",
+      "order": [
+        "A"
+      ],
+      "source": "form3"
+    },
+    {
+      "active_selected_rows": 10,
+      "copy": 1,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "p"
+      ],
+      "source": "form3"
+    },
+    {
+      "active_selected_rows": 10,
+      "copy": 1,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "A"
+      ],
+      "source": "form3"
+    },
+    {
+      "active_selected_rows": 10,
+      "copy": 1,
+      "degree": "source0_return1",
+      "dual": "0",
+      "order": [
+        "A"
+      ],
+      "source": "form3"
+    },
+    {
+      "active_selected_rows": 2,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "a",
+        "b",
+        "p"
+      ],
+      "source": "hook1"
+    },
+    {
+      "active_selected_rows": 2,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "a",
+        "p",
+        "b"
+      ],
+      "source": "hook1"
+    },
+    {
+      "active_selected_rows": 2,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "b",
+        "a",
+        "p"
+      ],
+      "source": "hook1"
+    },
+    {
+      "active_selected_rows": 2,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "b",
+        "p",
+        "a"
+      ],
+      "source": "hook1"
+    },
+    {
+      "active_selected_rows": 2,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "a",
+        "b"
+      ],
+      "source": "hook1"
+    },
+    {
+      "active_selected_rows": 2,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "b",
+        "a"
+      ],
+      "source": "hook1"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "i",
+        "p"
+      ],
+      "source": "hook2"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "p",
+        "i"
+      ],
+      "source": "hook2"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "i",
+        "A",
+        "p"
+      ],
+      "source": "hook2"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "i",
+        "p",
+        "A"
+      ],
+      "source": "hook2"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "A",
+        "i"
+      ],
+      "source": "hook2"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "i",
+        "A"
+      ],
+      "source": "hook2"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "i",
+        "p"
+      ],
+      "source": "hook3"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "A",
+        "p",
+        "i"
+      ],
+      "source": "hook3"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "i",
+        "A",
+        "p"
+      ],
+      "source": "hook3"
+    },
+    {
+      "active_selected_rows": 8,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "i",
+        "p",
+        "A"
+      ],
+      "source": "hook3"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "A",
+        "i"
+      ],
+      "source": "hook3"
+    },
+    {
+      "active_selected_rows": 0,
+      "copy": 0,
+      "degree": "source1_return0",
+      "dual": "0",
+      "order": [
+        "p",
+        "i",
+        "A"
+      ],
+      "source": "hook3"
+    }
+  ],
+  "scalar_constant_source_selected_rows_zero": true,
+  "schema": "direct-p04-s32-extension-separator-v1",
+  "scope": "The saved 12-row W320 separator also annihilates the complete first-jet S32 outer envelope, as bounded by exact Spin(11) Hom dimensions and reached by explicit nonzero form and projected-hook source witnesses. This is separator persistence, not an enlarged-system no-go: new rows might be needed, and modified arrows/gauge remain open.",
+  "separator_rhs": "-124740",
+  "source_Hom_dimension_across_auxiliary_copies": 16,
+  "spatial_old_A3_target": [
+    3,
+    4,
+    5
+  ],
+  "tested_raw_columns": 38
+}

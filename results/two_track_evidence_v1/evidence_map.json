@@ -1,0 +1,115 @@
+{
+  "schema": "two-track-evidence-map-v1",
+  "reference_provenance_passed": true,
+  "new_mathematical_certificate": false,
+  "coefficient_arithmetic_performed": false,
+  "historical_component_report": {
+    "path": "/Users/brandon/code/adinkra-codespace-gpu-f-descent/results/adynkra_11d_physical_component_k.json",
+    "sha256": "4b58938dd9861fc27844caf0c68d04617c80abd43d8c7ee4997f59932792c881"
+  },
+  "source_bindings": [
+    {
+      "path": "src/eleven_dimensional_free_complex.rs",
+      "sha256": "fdbe27f7dc5af3927d0b617430a573aece45d5c1a598728f119f070ffd9d2b94",
+      "commit": "5898fa592910e29855748e487c0d4844d0bd1d6c",
+      "working_copy_matches": false
+    },
+    {
+      "path": "src/eleven_dimensional_physical_component_k.rs",
+      "sha256": "6301d8049528a17935f0b1957c529958a6c4ff0611824264b59401f7d32048ca",
+      "commit": "5898fa592910e29855748e487c0d4844d0bd1d6c",
+      "working_copy_matches": true
+    },
+    {
+      "path": "src/eleven_dimensional_target_equation_complex.rs",
+      "sha256": "724b4a690746bf1823460ed57c9b16a67d3fc698ad020bff68df78b89251e958",
+      "commit": "5898fa592910e29855748e487c0d4844d0bd1d6c",
+      "working_copy_matches": false
+    }
+  ],
+  "dependency_bindings": [
+    {
+      "path": "results/adynkra_11d_target_equation_complex.json",
+      "sha256": "1aa334d1f2cbcc8a46bf2f915b5aeadf16543131241dcdcdc7257e6252d90092"
+    },
+    {
+      "path": "results/adynkra_11d_free_complex_validation.json",
+      "sha256": "d151cfc2b086a737aee7c02f85c6b2b77332451506a8a47cbe78d642876c17e0"
+    },
+    {
+      "path": "results/adynkra_11d_a3_curl_fiber_product.json",
+      "sha256": "53f078a1189555734a9c48f674a0528f620460d0ffe8cd60d461f1533b13558a"
+    },
+    {
+      "path": "results/adynkra_11d_graviton_gravitino_relative.json",
+      "sha256": "17f9f227491a1f12bc8449a51f19039522bde86e1a3e1de8250cd9fd01bb11a3"
+    },
+    {
+      "path": "results/adynkra_11d_graviton_relative_oracle.json",
+      "sha256": "b03408ee5e3bf7e7156e47636fe189d47a48dc8a20794c7eefec568cdcc8c789"
+    }
+  ],
+  "input_audited_suites": 83,
+  "input_index_sha256": "8fc0496f685608bcf1c407396750363f4dc0115ebc7bd2a0a0f06d40d3f65bd6",
+  "snapshots": [
+    {
+      "path": "dependencies/adynkra_11d_a3_curl_fiber_product.json",
+      "sha256": "53f078a1189555734a9c48f674a0528f620460d0ffe8cd60d461f1533b13558a"
+    },
+    {
+      "path": "dependencies/adynkra_11d_free_complex_validation.json",
+      "sha256": "d151cfc2b086a737aee7c02f85c6b2b77332451506a8a47cbe78d642876c17e0"
+    },
+    {
+      "path": "dependencies/adynkra_11d_graviton_gravitino_relative.json",
+      "sha256": "17f9f227491a1f12bc8449a51f19039522bde86e1a3e1de8250cd9fd01bb11a3"
+    },
+    {
+      "path": "dependencies/adynkra_11d_graviton_relative_oracle.json",
+      "sha256": "b03408ee5e3bf7e7156e47636fe189d47a48dc8a20794c7eefec568cdcc8c789"
+    },
+    {
+      "path": "dependencies/adynkra_11d_target_equation_complex.json",
+      "sha256": "1aa334d1f2cbcc8a46bf2f915b5aeadf16543131241dcdcdc7257e6252d90092"
+    },
+    {
+      "path": "input_certificate_index.json",
+      "sha256": "8fc0496f685608bcf1c407396750363f4dc0115ebc7bd2a0a0f06d40d3f65bd6"
+    },
+    {
+      "path": "report.json",
+      "sha256": "4b58938dd9861fc27844caf0c68d04617c80abd43d8c7ee4997f59932792c881"
+    },
+    {
+      "path": "sources/eleven_dimensional_free_complex.rs",
+      "sha256": "fdbe27f7dc5af3927d0b617430a573aece45d5c1a598728f119f070ffd9d2b94"
+    },
+    {
+      "path": "sources/eleven_dimensional_physical_component_k.rs",
+      "sha256": "6301d8049528a17935f0b1957c529958a6c4ff0611824264b59401f7d32048ca"
+    },
+    {
+      "path": "sources/eleven_dimensional_target_equation_complex.rs",
+      "sha256": "724b4a690746bf1823460ed57c9b16a67d3fc698ad020bff68df78b89251e958"
+    }
+  ],
+  "tracks": {
+    "A_prepotential": {
+      "status": "category_and_candidate_selection",
+      "do_not_repeat": [
+        "Polynomial-local raw scalar projector search",
+        "Strict parent search into unchanged physical target"
+      ],
+      "next_gate": "Specify one unexcluded constrained/gauge or enlarged-target construction before building operators.",
+      "off_shell_completion_constructed": false
+    },
+    "B_equations": {
+      "status": "historical_component_reference_recovered",
+      "existing": "Component K, curvature F, Euler and Noether identities; not a superfield equation.",
+      "next_gate": "Join an equation-bearing source before imposing Euler equations to the component gauge/field/equation complex.",
+      "four_dimensional_gap": "Existing gauge/Weyl benchmark does not include the full old-minimal compensator action.",
+      "nonlinear_deformation_started": false
+    }
+  },
+  "boundary": "A reference inventory and provenance snapshot only. No new equation, prepotential, irreducibility proof or GPU replay."
+}

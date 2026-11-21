@@ -1,0 +1,41 @@
+{
+  "ordered_word_format": "Each successive derivative is appended into a low six-bit slot as index plus one; rightmost acts first.",
+  "probes": [
+    {
+      "index": 0,
+      "max_depth": 25,
+      "routes": 43841,
+      "structural_zero": false
+    },
+    {
+      "index": 1,
+      "max_depth": 25,
+      "routes": 22222,
+      "structural_zero": false
+    },
+    {
+      "index": 2,
+      "max_depth": 25,
+      "routes": 22206,
+      "structural_zero": false
+    },
+    {
+      "index": 3,
+      "max_depth": 0,
+      "routes": 0,
+      "structural_zero": true
+    }
+  ],
+  "raw_metric_vector_tests": [
+    "e10",
+    "e0+e1"
+  ],
+  "raw_projection_rows_checked": 108,
+  "schema": "11d-literal-strict-Rarita-null-ordered-probes-v1",
+  "scope": "Strict H-only extraction, conditional only on the separately verified closed A3 on this actual candidate. Two vector times two spinor covectors generate the Rarita quotient under Spin(9).",
+  "spinor_weight_coordinate_tests": [
+    0,
+    16
+  ],
+  "strict_A3_plan_sha256": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80"
+}

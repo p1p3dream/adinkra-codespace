@@ -1,0 +1,187 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s1_grade345_vector_joint_screen_v1.json": "cf304ef19d729611b277efaf80481b30a03e2b7cb2293f88b445fd81267540d3",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s1_vector_k4_scalar_selected_image_v1.json": "0beaab9d2842ad55b731cd336d90063ee30deb32dd48cb044da0b7d65dcab4a4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s2_vector_k5_selected_image_v1.json": "de68717d2b6be28ba734d7d1ada461c5c38b08c327eebaae7dc3204f73017c1c",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_transverse_third_s1_vector_joint_exactness_audit_v1.py": "0a71eeefc9d82360e649da43dfd8d64f707c4a3861fdab67f8ed7fefb8a3045a",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_jet_witness.py": "29fa56131dfa08be6bab80c772ed9aca7e42190012b4e29a48c670cc16d6099d"
+  },
+  "boundary": "The prior source assembly bounds apply to the same abstract vector k4/k5 basis before target filtering. This conservative bound certifies integer-exact complex accumulation for the new sampled vector images, not full-coordinate closure.",
+  "channels": [
+    {
+      "label": [
+        "scalar",
+        4,
+        0,
+        0
+      ],
+      "per_target_L1_bound": 46192256640,
+      "source_assembly_L1_bound": 1585728,
+      "source_support": 2913
+    },
+    {
+      "label": [
+        "scalar",
+        4,
+        0,
+        1
+      ],
+      "per_target_L1_bound": 46192256640,
+      "source_assembly_L1_bound": 1585728,
+      "source_support": 2913
+    },
+    {
+      "label": [
+        "scalar",
+        4,
+        1,
+        0
+      ],
+      "per_target_L1_bound": 5628480000,
+      "source_assembly_L1_bound": 262400,
+      "source_support": 2145
+    },
+    {
+      "label": [
+        "scalar",
+        4,
+        1,
+        1
+      ],
+      "per_target_L1_bound": 5628480000,
+      "source_assembly_L1_bound": 262400,
+      "source_support": 2145
+    },
+    {
+      "label": [
+        "scalar",
+        4,
+        2,
+        0
+      ],
+      "per_target_L1_bound": 4296729600,
+      "source_assembly_L1_bound": 195840,
+      "source_support": 2194
+    },
+    {
+      "label": [
+        "scalar",
+        4,
+        2,
+        1
+      ],
+      "per_target_L1_bound": 4296729600,
+      "source_assembly_L1_bound": 195840,
+      "source_support": 2194
+    },
+    {
+      "label": [
+        "scalar",
+        4,
+        3,
+        0
+      ],
+      "per_target_L1_bound": 42935961600,
+      "source_assembly_L1_bound": 1321920,
+      "source_support": 3248
+    },
+    {
+      "label": [
+        "scalar",
+        4,
+        3,
+        1
+      ],
+      "per_target_L1_bound": 42935961600,
+      "source_assembly_L1_bound": 1321920,
+      "source_support": 3248
+    },
+    {
+      "label": [
+        "scalar",
+        4,
+        4,
+        0
+      ],
+      "per_target_L1_bound": 27831398400,
+      "source_assembly_L1_bound": 1008384,
+      "source_support": 2760
+    },
+    {
+      "label": [
+        "scalar",
+        4,
+        4,
+        1
+      ],
+      "per_target_L1_bound": 27831398400,
+      "source_assembly_L1_bound": 1008384,
+      "source_support": 2760
+    },
+    {
+      "label": [
+        "vector9",
+        5,
+        0
+      ],
+      "per_target_L1_bound": 19965244723200,
+      "source_assembly_L1_bound": 51886080,
+      "source_support": 38479
+    },
+    {
+      "label": [
+        "vector9",
+        5,
+        1
+      ],
+      "per_target_L1_bound": 29506629196800,
+      "source_assembly_L1_bound": 63060480,
+      "source_support": 46791
+    },
+    {
+      "label": [
+        "vector9",
+        5,
+        2
+      ],
+      "per_target_L1_bound": 57499246310400,
+      "source_assembly_L1_bound": 118817280,
+      "source_support": 48393
+    },
+    {
+      "label": [
+        "vector9",
+        5,
+        3
+      ],
+      "per_target_L1_bound": 10365305702400,
+      "source_assembly_L1_bound": 23823360,
+      "source_support": 43509
+    },
+    {
+      "label": [
+        "vector9",
+        5,
+        4
+      ],
+      "per_target_L1_bound": 46175846891520,
+      "source_assembly_L1_bound": 100356096,
+      "source_support": 46012
+    },
+    {
+      "label": [
+        "vector9",
+        5,
+        5
+      ],
+      "per_target_L1_bound": 7293510282240,
+      "source_assembly_L1_bound": 17305344,
+      "source_support": 42146
+    }
+  ],
+  "exact_binary64_integer_limit": 9007199254740992,
+  "max_conservative_target_L1_bound": 57499246310400,
+  "passed": true,
+  "projected_vector_action_max_coefficient_L1": 10,
+  "schema": "coupled-vector-320-s1-grade345-vector-joint-exactness-audit-v1"
+}

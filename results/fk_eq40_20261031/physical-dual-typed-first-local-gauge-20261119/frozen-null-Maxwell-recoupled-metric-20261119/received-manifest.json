@@ -1,0 +1,140 @@
+{
+  "cases": [
+    {
+      "coefficient_capacity_bound": 1161600,
+      "columns": 8,
+      "input_divisors": [
+        "80080",
+        "16016",
+        "8008",
+        "3640",
+        "40040",
+        "160160",
+        "160160",
+        "800800"
+      ],
+      "normalized_rows": 58020,
+      "received_sha256": "4f991d21cfd6f9e8cf3c72284828c9347a64c0c8fbd0d2820c77863e3b8a73d1",
+      "slot": "H0",
+      "source_kernel_sha256": "c5773901bcf96008e1af516e633b1586b9edca7e05acb6f985844cf6ea70f5b0",
+      "source_stage_sha256": "c006d9882dc7beafd56a313fa7db9ad06fd7fec0a41abd3c8a11ffa3e8974d19",
+      "terms_in_common_donor_evaluation": 1
+    },
+    {
+      "coefficient_capacity_bound": 179809344,
+      "columns": 13,
+      "input_divisors": [
+        "1296",
+        "128304",
+        "3888",
+        "9504",
+        "85536",
+        "21384",
+        "7128",
+        "156816",
+        "21384",
+        "940896",
+        "42768",
+        "42768",
+        "972"
+      ],
+      "normalized_rows": 58020,
+      "received_sha256": "a140aab71e27b86900426efb9c7698abb60333ea1c51c2553049b9f861852f3d",
+      "slot": "H1",
+      "source_kernel_sha256": "fb8685fcab709170ca038714f802a3840739ae1cf50b6142cf5d3fc055c2e628",
+      "source_stage_sha256": "3c81d9fc425c155a996b8e536a9b3ba2d703110f290d3a96618aeaf22f568f8d",
+      "terms_in_common_donor_evaluation": 3
+    },
+    {
+      "coefficient_capacity_bound": 105461520384,
+      "columns": 19,
+      "input_divisors": [
+        "362208",
+        "4346496",
+        "131712",
+        "1448832",
+        "131712",
+        "65856",
+        "1448832",
+        "65856",
+        "32928",
+        "32928",
+        "362208",
+        "131712",
+        "131712",
+        "98784",
+        "672",
+        "206976",
+        "1448832",
+        "131712",
+        "16464"
+      ],
+      "normalized_rows": 58020,
+      "received_sha256": "97d118ac8e5045511ce3df7fc7bf00519b0eb3ad027e71c7b5cd793666d461f6",
+      "slot": "H2",
+      "source_kernel_sha256": "5cc8a442b91001ddec8e958e33f3b35310235da395a495956b04ff5e87df3d26",
+      "source_stage_sha256": "914fd33adecc74dfb6f8ee5875e201c94b0f02fbbd39057e157f0c6d01228394",
+      "terms_in_common_donor_evaluation": 9
+    },
+    {
+      "coefficient_capacity_bound": 66064309248,
+      "columns": 11,
+      "input_divisors": [
+        "9884160",
+        "82368",
+        "41184",
+        "41184",
+        "14976",
+        "41184",
+        "823680",
+        "9884160",
+        "9884160",
+        "82368",
+        "164736"
+      ],
+      "normalized_rows": 58020,
+      "received_sha256": "1bc9dfba049b57448951236284372b68d447ecc9e3a123222c08621610bc0e0b",
+      "slot": "H3",
+      "source_kernel_sha256": "7ab173de5de496f17d7babe241a36450a563a85117e2c202ac256cfc08164d14",
+      "source_stage_sha256": "44cd14202b49297407e51abf88315f9cc911aca8f3b95c2fd403a2853c9e3871",
+      "terms_in_common_donor_evaluation": 24
+    },
+    {
+      "coefficient_capacity_bound": 22,
+      "columns": 1,
+      "input_divisors": [
+        "91"
+      ],
+      "normalized_rows": 56,
+      "received_sha256": "b7cc617ec84f2fb2ba59ca0195c301d614b4a493c88453add914ef593dc96cae",
+      "slot": "scale0",
+      "source_kernel_sha256": "25108b26456df33d91ce8075e4db485a0014fc29d744167d00afc854b4b5c7e8",
+      "source_stage_sha256": "08fd498b2b61847078f81da6b5b6bfcfad7d737753fa014a377bd8f7d26b797a",
+      "terms_in_common_donor_evaluation": 1
+    },
+    {
+      "coefficient_capacity_bound": 2872,
+      "columns": 1,
+      "input_divisors": [
+        "21"
+      ],
+      "normalized_rows": 56,
+      "received_sha256": "38d4a0d6d360d06912ace75001c4dcdbcd2b4a503dfd2b7a36847178a263ae73",
+      "slot": "scale2",
+      "source_kernel_sha256": "69b346c71705d52d9f4d1a11537791ae316a8dd07a5aa9306661dc94f5e35502",
+      "source_stage_sha256": "be15daca5029ccb40e03972cb6e0eaebc7cd8bef73b6894f284b21e5bc0219e3",
+      "terms_in_common_donor_evaluation": 9
+    }
+  ],
+  "catalogue_sha256": "c1e8f8ee74925409c491dc5cc756844e8d02df287f9e6e81c08719cdab51e95f",
+  "donor_transfer_sha256": "43f05d9e4ee80ad6b9f41551fd4203e276f05113821d0dddd841b3601ca69f17",
+  "schema": "11d-frozen-Maxwell-exact-lower-source-open-pair-v1",
+  "scope": "Exact integer copies of all 53 lower source intertwiners at the open pair. Divide individual columns by their recorded constants.",
+  "target_weight": [
+    2,
+    2,
+    2,
+    -2,
+    0
+  ]
+}

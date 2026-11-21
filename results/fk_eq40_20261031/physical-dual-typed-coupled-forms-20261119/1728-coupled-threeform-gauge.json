@@ -1,0 +1,71 @@
+{
+  "A_gauge_columns_verified": 55,
+  "D_A_minus_p_Z_under_B": "W^2(p wedge chi_B), chi_B=T^2 P2 C^-1 D B/220",
+  "K_band_coefficients": [
+    [
+      25,
+      28
+    ],
+    [
+      11,
+      8
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "Z_band_coefficients": [
+    [
+      28,
+      25
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "cheap_352_missing_primitive_1408_cannot_be_repaired_by_algebraic_Z": true,
+  "coefficient_identity_checks_for_D_B": 1760,
+  "nonzero_curl_witnesses_on_missing_bands": [
+    {
+      "canonical_seed_column": 0,
+      "coefficient": [
+        2,
+        45,
+        0,
+        1
+      ],
+      "curl_row": 0,
+      "degree_two_input_band": 0,
+      "momentum_axis": 0
+    },
+    {
+      "canonical_seed_column": 0,
+      "coefficient": [
+        -2,
+        45,
+        0,
+        1
+      ],
+      "curl_row": 0,
+      "degree_two_input_band": 1,
+      "momentum_axis": 0
+    }
+  ],
+  "physical_gravitino_curl_under_B": 0,
+  "primitive_auxiliaries_under_B": 0,
+  "replacement_source_bands": [
+    1408,
+    320
+  ],
+  "replacement_source_dimension": 1728,
+  "schema": "11d-alternate-threeform-gravitino-coupled-gauge-v1",
+  "scope": "This alternate source lifts undressed A3 gauge and has a coupled gravitino/auxiliary output with zero physical curl under it. The independent undressed fermionic gauge, source Q descent, and unchanged descendant remain open.",
+  "tested_ansatz": "One-derivative A(U) and potential split of C^-1 D A-p wedge Z(U), with Z algebraic and Lorentz equivariant",
+  "trace_band_pure_rarita_gradient_canaries": 770
+}

@@ -1,0 +1,20 @@
+{
+  "active_fock_dimension": 256,
+  "boundary": "Complete 84-column physical-to-active-Fock basis join in the archived normalization. Combined with the transverse contraction, it fixes the active 84 factor of both degree-zero source lines. Null-leg variance, target 128 Clebsch frame, coupled matrix, and integral lattice are still open.",
+  "even_parity_only": true,
+  "input_sha256": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_physical84_active_join_v1.py": "f9b841dba1e7d99464f807971dcc555f137665556828d4314a745209e2007ea5",
+    "scripts/offshell11/vector_grade14_transverse_scalar_coordinate_charge_dual.py": "2e5a2df8241b00f6baee5d822bb05af5dd7d77f581a1c2c97f1b5a3e8ea7bde3"
+  },
+  "inverse_column_support_range": [
+    2,
+    8
+  ],
+  "inverse_column_total_support": 648,
+  "left_inverse_composition_scale": 192,
+  "one_coefficient_mutation_detected": true,
+  "passed": true,
+  "physical84_columns_checked": 84,
+  "schema": "coupled-vector-320-physical84-active-join-v1"
+}

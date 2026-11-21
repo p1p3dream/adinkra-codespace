@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "sources": [
+    "10001"
+  ],
+  "stages": [
+    {
+      "source": "10001",
+      "copy": 1,
+      "mode": "memcheck",
+      "wall_seconds": 1.702424410963431,
+      "report_sha256": "1201316e609816b7798b8179d3e8e9e4e57fe6de07e71956edbe1f70246faf4a",
+      "log_sha256": "681368a9038acecc89ffcbb05c5a3c819493b225f6f19d97038a54619696a4f9",
+      "payload_sha256": "6f83e171bd201af43d0354f0791464bb631fd9353047621e4f9e711635f44d48",
+      "plan_sha256": "d6dc2b3ee6316012dc61214650ad7f58190fd7fa4d60a86082560bb40c802d4a"
+    },
+    {
+      "source": "10001",
+      "copy": 1,
+      "mode": "synccheck",
+      "wall_seconds": 1.0481086170184426,
+      "report_sha256": "1201316e609816b7798b8179d3e8e9e4e57fe6de07e71956edbe1f70246faf4a",
+      "log_sha256": "681368a9038acecc89ffcbb05c5a3c819493b225f6f19d97038a54619696a4f9",
+      "payload_sha256": "6f83e171bd201af43d0354f0791464bb631fd9353047621e4f9e711635f44d48",
+      "plan_sha256": "d6dc2b3ee6316012dc61214650ad7f58190fd7fa4d60a86082560bb40c802d4a"
+    },
+    {
+      "source": "10001",
+      "copy": 1,
+      "mode": "device",
+      "wall_seconds": 0.3068067519925535,
+      "report_sha256": "1201316e609816b7798b8179d3e8e9e4e57fe6de07e71956edbe1f70246faf4a",
+      "log_sha256": "ab50b70956f8c4fe681258308f36d9dff54faa1375ca5ea0ae6534b96826d75e",
+      "payload_sha256": "6f83e171bd201af43d0354f0791464bb631fd9353047621e4f9e711635f44d48",
+      "plan_sha256": "d6dc2b3ee6316012dc61214650ad7f58190fd7fa4d60a86082560bb40c802d4a"
+    },
+    {
+      "source": "10001",
+      "copy": 1,
+      "mode": "replay",
+      "wall_seconds": 0.31458575098076835,
+      "report_sha256": "1201316e609816b7798b8179d3e8e9e4e57fe6de07e71956edbe1f70246faf4a",
+      "log_sha256": "ab50b70956f8c4fe681258308f36d9dff54faa1375ca5ea0ae6534b96826d75e",
+      "payload_sha256": "6f83e171bd201af43d0354f0791464bb631fd9353047621e4f9e711635f44d48",
+      "plan_sha256": "d6dc2b3ee6316012dc61214650ad7f58190fd7fa4d60a86082560bb40c802d4a"
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "cuda/spinor_redefinition_x_highest.cu": "0db2939972ef36809b1a8e0cf88af30cf323a0b20325e40530254e4af383bcf2",
+    "cuda/vector_parent_highest_support.cuh": "33bdb2cd51148b393b4315e77cd09f9ac3db549ebfe8c49fa1cd2c4e99f456fb",
+    "cuda/vector_parent_source_dag.cu": "f9dbe0770bea32722e2fefe905ebadb9379d6664199b2d457dc417d9fae00802",
+    "data/eleven_dimensional_bridge/10001_highest_weight_kernel.i16le": "3555b746ef1e70868e7bae3e647e728e4b440d2573d7907cdb19aec868370178",
+    "results/spinor_redefinition_x_highest_v1/probe": "07fd008940d385f973f9bb770fcbe786f842f0370e44d47cce95867153ae6ca9",
+    "results/vector_parent_inventory_v1/validation_report.json": "bea20ae856fdc47d3d7afe6c3ec3cf6a7b4182a5d6266c88f03b9a9c0611a943",
+    "scripts/run_spinor_redefinition_x_highest.py": "bfdb6901ef7f9ec1b0b8577da0335bfffa0d5bc56504f499c5df9b9978adbaf2"
+  },
+  "prototype_only": true,
+  "Bianchi_identity_verified": false,
+  "boundary": "Non-Cartan spinor-redefinition coupling only. Applying its PBW plan to vector-parent copies and joining the mixed Bianchi normalization remain separate gates."
+}

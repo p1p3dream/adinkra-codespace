@@ -1,0 +1,34 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta10_adjoint_k3_84n_j3_128.json": "d8d2b4cf508150cd9169897f021239fd5899655dc8e17c5c566ebe693e211afc",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_adjoint_k3_84n_j3_16.json": "e54803bcdeecd0fd3f659a3ceb80a1dc218ea58c678b15875a111bdc23599cfd",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_adjoint_k3_84p_j3_128.json": "9ad6c80a38680fac8fee2315bb283e883452c5a2e4e7cc9eab1aeed51b3a4243",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_adjoint_k3_84p_j3_16.json": "bcf8f5c8096d8b5eeca8e6141b93636fe16a7e22885b1295ee1b73ca46a2529d",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_direct_k3_84n_copy0_j3_128.json": "d3fd2f238bd0f32d63a68a8a4bc7a718ed8a4353ef69609ebceb1de5bfd40f30",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_direct_k3_84n_copy0_j3_16.json": "08625ccd79b1fb5715601caf190096f006ed7c7812a651bcc6784b989a3f4c76",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_direct_k3_84p_copy0_j3_128.json": "65ff0ab93af5cfeca8fa41d4e06d99be8d82a91f32d86ffdfbf0423a03c19734",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_direct_k3_84p_copy0_j3_16.json": "3963adf7d89af5cf6928f469d5dddcb39733d9a02123b4a2296187cfd3f3f012",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_source_highest_k3_84.json": "6d8a553d219ca553c501f44397a08365cc907d7127ff96f6f2717c387eb1260b",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_source_highest_k3_84_independent_audit.json": "b0c6b5f90653ca8fbe9b78aad4ab76aec1474081a2cb95c5310df8ddea33fe4f"
+  },
+  "boundary": "Two physical 84 branches on complete j3 target, with one direct forward control per branch/type. Other source families, j4/j5 targets and full theta10 lift remain open.",
+  "branch_source_ranks": {
+    "84n": 11,
+    "84p": 20
+  },
+  "forward_copy0_matches_all_target_rows": true,
+  "nonzero_complex_rows_by_branch_and_type": {
+    "84n": {
+      "128": 0,
+      "16": 374
+    },
+    "84p": {
+      "128": 425,
+      "16": 374
+    }
+  },
+  "passed": true,
+  "schema": "direct-splitting-fourform330-theta10-k3-84-validation-v1",
+  "source_multiplicity_per_physical_branch": 20,
+  "target_j3_singlet_dimension": 100
+}

@@ -1,0 +1,210 @@
+{
+  "fixed_frame_pbw_caps_metric_A3_psi": [
+    13,
+    15,
+    16
+  ],
+  "frame_degree_27_caps_metric_A3_psi": [
+    28,
+    30,
+    31
+  ],
+  "frame_degree_27_residual_threeform_max_odd_PBW_degree": 29,
+  "grade_checks": [
+    {
+      "jet_order": 1,
+      "ordinary_top_A3_quotient_dimension_per_PBW_word": 165,
+      "top_A3_central_band": 0,
+      "top_psi_possible_scale_bands": [
+        [
+          0,
+          29
+        ]
+      ]
+    },
+    {
+      "jet_order": 2,
+      "ordinary_top_A3_quotient_dimension_per_PBW_word": 1760,
+      "top_A3_central_band": 1,
+      "top_psi_possible_scale_bands": [
+        [
+          1,
+          29
+        ],
+        [
+          0,
+          31
+        ]
+      ]
+    },
+    {
+      "jet_order": 3,
+      "ordinary_top_A3_quotient_dimension_per_PBW_word": 10296,
+      "top_A3_central_band": 2,
+      "top_psi_possible_scale_bands": [
+        [
+          2,
+          29
+        ],
+        [
+          1,
+          31
+        ]
+      ]
+    },
+    {
+      "jet_order": 4,
+      "ordinary_top_A3_quotient_dimension_per_PBW_word": 43680,
+      "top_A3_central_band": 3,
+      "top_psi_possible_scale_bands": [
+        [
+          3,
+          29
+        ],
+        [
+          2,
+          31
+        ]
+      ]
+    },
+    {
+      "jet_order": 7,
+      "ordinary_top_A3_quotient_dimension_per_PBW_word": 1166880,
+      "top_A3_central_band": 6,
+      "top_psi_possible_scale_bands": [
+        [
+          6,
+          29
+        ],
+        [
+          5,
+          31
+        ]
+      ]
+    },
+    {
+      "jet_order": 19,
+      "ordinary_top_A3_quotient_dimension_per_PBW_word": 1756477800,
+      "top_A3_central_band": 18,
+      "top_psi_possible_scale_bands": [
+        [
+          18,
+          29
+        ],
+        [
+          17,
+          31
+        ]
+      ]
+    },
+    {
+      "jet_order": 41,
+      "ordinary_top_A3_quotient_dimension_per_PBW_word": 1309715466675,
+      "top_A3_central_band": 40,
+      "top_psi_possible_scale_bands": [
+        [
+          40,
+          29
+        ],
+        [
+          39,
+          31
+        ]
+      ]
+    }
+  ],
+  "input_sha256": {
+    "parity": "9edbffc559bfbb255edcdf2d0db1c89dbb1fe72863731f979ee35b0713ff4d27",
+    "plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+    "uncurled": "f9a4b6f319a462710aa729cae8bc25bf7fb3aaed4e6590d67282ca47146c7b0b",
+    "uniform": "eeda2fe0b04a34573be5277c39fa9a73edc35c321b5cdff461684c737ffd83b2",
+    "weights": "53d918ea15faa8ac95dee294e30dad8b976e4b3a76a4d49d9d989b596e58e385"
+  },
+  "ordinary_gauge_rank_checks": [
+    {
+      "central_degree": 0,
+      "gradient_ranks_metric_spinor_per_spinor_component_form": [
+        0,
+        0,
+        0
+      ],
+      "prime": 257
+    },
+    {
+      "central_degree": 0,
+      "gradient_ranks_metric_spinor_per_spinor_component_form": [
+        0,
+        0,
+        0
+      ],
+      "prime": 269
+    },
+    {
+      "central_degree": 1,
+      "gradient_ranks_metric_spinor_per_spinor_component_form": [
+        11,
+        1,
+        55
+      ],
+      "prime": 257
+    },
+    {
+      "central_degree": 1,
+      "gradient_ranks_metric_spinor_per_spinor_component_form": [
+        11,
+        1,
+        55
+      ],
+      "prime": 269
+    },
+    {
+      "central_degree": 2,
+      "gradient_ranks_metric_spinor_per_spinor_component_form": [
+        121,
+        11,
+        594
+      ],
+      "prime": 257
+    },
+    {
+      "central_degree": 2,
+      "gradient_ranks_metric_spinor_per_spinor_component_form": [
+        121,
+        11,
+        594
+      ],
+      "prime": 269
+    },
+    {
+      "central_degree": 3,
+      "gradient_ranks_metric_spinor_per_spinor_component_form": [
+        726,
+        66,
+        3510
+      ],
+      "prime": 257
+    },
+    {
+      "central_degree": 3,
+      "gradient_ranks_metric_spinor_per_spinor_component_form": [
+        726,
+        66,
+        3510
+      ],
+      "prime": 269
+    }
+  ],
+  "schema": "11d-corrected-77-uniform-jet-potential-grades-v1",
+  "scope": "Replays supporting grade gates and literal ordinary target gauge ranks. The proof identifies the metric and gravitino as target gradients. No independent frozen source gauge lift is claimed.",
+  "top_psi_scale_routes_input_PBW_degree_and_momentum_cost": [
+    [
+      29,
+      0
+    ],
+    [
+      31,
+      1
+    ]
+  ],
+  "top_residual_threeform_max_PBW_degree": 15
+}

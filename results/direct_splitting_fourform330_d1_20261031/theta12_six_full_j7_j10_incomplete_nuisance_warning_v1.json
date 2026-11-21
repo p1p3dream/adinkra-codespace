@@ -1,0 +1,16 @@
+{
+  "affected_rank_receipt_path": "results/direct_splitting_fourform330_d1_20261031/theta12_six_full_j7_j10_mod_v1.json",
+  "affected_rank_receipt_sha256": "1df1a7f938d6e0ace1f86948de1ce85c2cf03884322303066e220287cfffd7ce",
+  "omitted_highest_columns": {
+    "k7_84n": 47,
+    "k7_84p": 47,
+    "k8_126": 43,
+    "k8_36": 22,
+    "total": 159
+  },
+  "passed": true,
+  "schema": "strict330-six-full-j7-j10-incomplete-nuisance-warning-v1",
+  "scope": "The 1172-row full j7/j8 plus j9/j10 six-line matrix has exact selected-row ABI and modular rank303 to309 on its 354 saved correction columns, but it omits k7/84p,n (47 each) and k8/36,126 (22+43) correction columns that can reach the newly included full invariant j7/j8 targets. Therefore the rank increment cannot exclude any complete first lift. It is a bounded incomplete-nuisance diagnostic only.",
+  "status": "EXPLORATORY_ONLY",
+  "structural_zero_only_on_later_selected_428_rows": "theta12_j6_missing_family_support_v1.json; does not imply zero on appended full j7/j8 rows"
+}

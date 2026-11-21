@@ -1,0 +1,13 @@
+{
+"schema":"q2-graviton-qf-row-repair-v1",
+"passed":true,
+"complete_coupled_residual":false,
+"mask":2984317647,"free_spinor":27,"columns":57,"output_rows":6656,
+"active_operator_rows":54160,"legacy_duplicate_keys":234,"legacy_key_order_descents":130,
+"legacy_sign_only_replay_mismatches":0,"independent_reference_mismatches":0,"nonunit_operator_terms":2320,
+"corrected_residue_coordinates":624,"corrected_support_coordinates":0,
+"nonzero_rows_sign_mutation_sensitive":6656,"row_key_mutation_sensitive":6656,
+"gpu_ms":{"index":0.717312,"gather_block128":0.11991,"gather_block256":0.120422,"gather_block512":0.122888,"scatter_reference":0.653312,"pack":0.41088},
+"selected_block":128,"wall_seconds":0.127116,
+"boundary":"One frozen interval at null momentum. Repaired derivative-Riemann row encoding, full signed operator magnitudes, and q1 global columns 88..144. Corrected coefficients match independent GPU scatter. Separate sign-only replay reproduces the saved sequence. Not a q2 rank, global identity, or rational reconstruction."
+}

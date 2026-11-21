@@ -1,0 +1,35 @@
+{
+  "schema": "supersymmetry-certificate-retrieval-audit-v1",
+  "passed": true,
+  "report_sha256": "5be7c839f36f8d16360e62a3f5042238e6e46ca93628e3261d842a56f434200b",
+  "binary_sha256": "594fc7eb621ddce4b810d2bfd9d54d43df2001786b79b8317f720354b8520bbd",
+  "verified_artifacts": [
+    {
+      "path": "cuda/fourd_chiral_splitting_benchmark.cu",
+      "sha256": "72038736b9b5b092d89e67c7f073c50b67bc932db96746d852cf38d13de53b96"
+    },
+    {
+      "path": "results/fourd_chiral_splitting_benchmark_v1/device_report.json",
+      "sha256": "8c5263ab3a1dacd81f88f9bcfbeb62d7c4dedbb257e15cc9ec1d1863cc31ff46"
+    },
+    {
+      "path": "results/fourd_chiral_splitting_benchmark_v1/replay_report.json",
+      "sha256": "8c5263ab3a1dacd81f88f9bcfbeb62d7c4dedbb257e15cc9ec1d1863cc31ff46"
+    }
+  ],
+  "sanitizer": [
+    {
+      "tool": "memcheck",
+      "log_sha256": "d8508c2de24414325c322f22fa034efdf99700c583793146f9489cfc984d99ae",
+      "report_sha256": "8c5263ab3a1dacd81f88f9bcfbeb62d7c4dedbb257e15cc9ec1d1863cc31ff46",
+      "scope": "full replay"
+    },
+    {
+      "tool": "racecheck",
+      "log_sha256": "353bcfa9d29793da08c50e85acb33a84cbd51a2e57ce51bb7af39eca9c70f5b8",
+      "report_sha256": "8c5263ab3a1dacd81f88f9bcfbeb62d7c4dedbb257e15cc9ec1d1863cc31ff46",
+      "scope": "full replay"
+    }
+  ],
+  "boundary": "Integrity and exact-replay audit. Mathematical scope remains the scope of each receipt and its accompanying proof."
+}

@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 2.022228926012758,
+      "report_sha256": "215ab56488670e2b71176be4f5bcf442e36f88183b2181479561008f0d3d8233",
+      "log_sha256": "e05b696c7b2309e4bd8b0eb2e40c71a4254fac8d9641870a62a13a378532703b",
+      "payload_sha256": "3489ea202221ddcdaa641fd6ca0f0705e4da43e97d3dce595696b01c9887f690",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "diagonal_checks": 262144,
+        "subset_checks": 169133,
+        "matrix_checks": 34540682,
+        "modular_ranks": [
+          28426,
+          65535,
+          65535,
+          55647,
+          55647,
+          41503,
+          41503,
+          33887,
+          33887,
+          32799,
+          32799
+        ],
+        "four_scalar_profiles_extreme_normalization_verified": true,
+        "full_graviton_orbit_rank_computed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 1.0404608889948577,
+      "report_sha256": "215ab56488670e2b71176be4f5bcf442e36f88183b2181479561008f0d3d8233",
+      "log_sha256": "e05b696c7b2309e4bd8b0eb2e40c71a4254fac8d9641870a62a13a378532703b",
+      "payload_sha256": "3489ea202221ddcdaa641fd6ca0f0705e4da43e97d3dce595696b01c9887f690",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "diagonal_checks": 262144,
+        "subset_checks": 169133,
+        "matrix_checks": 34540682,
+        "modular_ranks": [
+          28426,
+          65535,
+          65535,
+          55647,
+          55647,
+          41503,
+          41503,
+          33887,
+          33887,
+          32799,
+          32799
+        ],
+        "four_scalar_profiles_extreme_normalization_verified": true,
+        "full_graviton_orbit_rank_computed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.2801727530313656,
+      "report_sha256": "215ab56488670e2b71176be4f5bcf442e36f88183b2181479561008f0d3d8233",
+      "log_sha256": "2a69622c40f32bf4c1364b215326dc549569145b19737fad2827fb0de97e1992",
+      "payload_sha256": "3489ea202221ddcdaa641fd6ca0f0705e4da43e97d3dce595696b01c9887f690",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "diagonal_checks": 262144,
+        "subset_checks": 169133,
+        "matrix_checks": 34540682,
+        "modular_ranks": [
+          28426,
+          65535,
+          65535,
+          55647,
+          55647,
+          41503,
+          41503,
+          33887,
+          33887,
+          32799,
+          32799
+        ],
+        "four_scalar_profiles_extreme_normalization_verified": true,
+        "full_graviton_orbit_rank_computed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.25216685596387833,
+      "report_sha256": "215ab56488670e2b71176be4f5bcf442e36f88183b2181479561008f0d3d8233",
+      "log_sha256": "2a69622c40f32bf4c1364b215326dc549569145b19737fad2827fb0de97e1992",
+      "payload_sha256": "3489ea202221ddcdaa641fd6ca0f0705e4da43e97d3dce595696b01c9887f690",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "diagonal_checks": 262144,
+        "subset_checks": 169133,
+        "matrix_checks": 34540682,
+        "modular_ranks": [
+          28426,
+          65535,
+          65535,
+          55647,
+          55647,
+          41503,
+          41503,
+          33887,
+          33887,
+          32799,
+          32799
+        ],
+        "four_scalar_profiles_extreme_normalization_verified": true,
+        "full_graviton_orbit_rank_computed": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/graviton_scalar_repair_rank_v1.cu": "7222e5439eb55455f7de0c13bed6c0f2f08033f2b27c0bd2cb6263c54a503ed1",
+    "results/graviton_scalar_repair_rank_v1/probe": "10f7c514f2ccc033205fe977c7496349bde4ab3c86518c2c736c650fd27bd2df",
+    "scripts/run_graviton_scalar_repair_rank_v1.py": "b1128825d078def32f1c08ecbd80e8819d2d7a10f1f3528893ce499f6a7d1d0d",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/primitive_scalar_graviton_raw_image_v1/device.json.bin": "b0e6952de99c3ba969a988bb7ed75bfe760d7c5852acb545c84ca791f60013ac",
+    "results/graviton_repair_little_group_54_v2/sealed_report.json": "f6ca4431f62e78a653ba426fc4e99782000be921a8ff66557067bda46375da6a",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "d91bd660195fbdd3a9b67d4d8acf212341be07d39fc35de860107045d3ef17fa",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "graviton_scalar_repair_rank_verified": true,
+  "constraint_kernel_conditions_solved": false,
+  "irreducibility_proved": false
+}

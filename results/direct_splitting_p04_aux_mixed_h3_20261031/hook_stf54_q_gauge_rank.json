@@ -1,0 +1,41 @@
+{
+  "charge_dimension": 32,
+  "coefficient_denominator": 160,
+  "exact_rank_upper_bound": "All 32 gamma-trace rows vanish on all 1728 columns; spatial gamma trace has rank32, so image dimension at most 320-32=288.",
+  "gamma_trace_zero_cells": 55296,
+  "input_stf54_dimension": 54,
+  "legacy_BF_sha256": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+  "matrix_nonzero_cells": 3456,
+  "matrix_sha256": "f87a27072788467dac0bae7d3431ecd198ab1711d31fe54e5292b86a41d839e8",
+  "max_abs_numerator": 5040,
+  "modular_rank_checks": {
+    "65519": {
+      "pivot_columns_sha256": "014676a3639ed0a392dc5182a9311621af121597707bc4acdb53c76844e20b32",
+      "rank": 288
+    },
+    "65521": {
+      "pivot_columns_sha256": "014676a3639ed0a392dc5182a9311621af121597707bc4acdb53c76844e20b32",
+      "rank": 288
+    }
+  },
+  "old_boson_return_witness": {
+    "Y_charge": 0,
+    "boson_index": 29,
+    "denominator": 160,
+    "meaning": "Pure spatial metric coordinate is outside unchanged old B gauge at e0.",
+    "metric_pair": [
+      2,
+      10
+    ],
+    "new_gauge_parameter_index": 0,
+    "numerator": 5040,
+    "old_BF_charge": 0,
+    "old_boson_gauge_value": 0
+  },
+  "old_gravitino_quotient_dimension": 320,
+  "output_rank_over_Q": 288,
+  "passed": true,
+  "scope": "Frozen Y on proposed STF54 hook gauge at p=e0. Its image modulo Kpsi is exactly the 288-dimensional spatial gamma-traceless vector-spinor kernel. Frozen BF sends one such gauge descendant to non-gauge spatial metric h_(2,10), so the direct extension with unchanged old fermion/boson gauge and laws is not Q-stable. New gauge graphs, compensators or changed Y remain open.",
+  "single_cell_mutation_detected": true,
+  "source_sha256": "234ac7e48ef7939e8de42f325dfa177a4d032b96a8616ab22cd15b6b5f42e2a4"
+}

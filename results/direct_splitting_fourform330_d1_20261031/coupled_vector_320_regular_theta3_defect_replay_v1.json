@@ -1,0 +1,41 @@
+{
+  "boundary": "Complete first momentum defects of two theta-two symbols in both null directions. No theta-four correction replay, full source kernel, Fhat image or intrinsic low-type lattice.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_regular_theta2_adapter_v1.json": "389818e7a8f5716adea5b1201736ceb39eae2e22d495121acb71ff0e44bd5c44",
+    "results/direct_splitting_fourform330_d1_20261031/null320_lowtype.json": "437e7c13e147434202c8daf325c0c80117017a2b35ce4672d0967ccb0c1193fd",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_regular_dvr_derivatives_v1.py": "875857fc1616cd15dbb692985f7cd615fe29e3787afd49c4e1ed671977e8021f",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_regular_theta3_defect_replay_v1.py": "0609cf41e297d698496e0d32bb50b2a8dcfe120d5983c041921ade0b72b4b91d",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_jet_witness.py": "29fa56131dfa08be6bab80c772ed9aca7e42190012b4e29a48c670cc16d6099d",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_null_lowtype.py": "fa2f353fe4dc1d222f6cb11cae6f001bc5061e62376b01a3fc7f4d894bb06664",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_p_lift_obstruction.py": "ab200a450ff7bcc6ecb56930306aed9ee401f242fe29ec38ad67c7e241dc7a90",
+    "scripts/offshell11/direct_splitting_fourform330_scalar_gate.py": "d4dca89b55b33abc0483a3c89fe4f7b3fa9448fd4b5fc9882b6a6c2e8ef5feea"
+  },
+  "passed": true,
+  "replays": [
+    {
+      "complete_nonzero_theta3_target_cells": 11952,
+      "exact_match": true,
+      "line": 0,
+      "momentum": "v1"
+    },
+    {
+      "complete_nonzero_theta3_target_cells": 11952,
+      "exact_match": true,
+      "line": 0,
+      "momentum": "w1"
+    },
+    {
+      "complete_nonzero_theta3_target_cells": 8560,
+      "exact_match": true,
+      "line": 1,
+      "momentum": "v1"
+    },
+    {
+      "complete_nonzero_theta3_target_cells": 8560,
+      "exact_match": true,
+      "line": 1,
+      "momentum": "w1"
+    }
+  ],
+  "schema": "coupled-vector-320-regular-theta3-defect-replay-v1"
+}

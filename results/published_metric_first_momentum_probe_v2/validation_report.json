@@ -1,0 +1,163 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.3398075869772583,
+      "report_sha256": "87a2a513bead2aef3e5234616c8d643b38e0c2d288980391035748111d3f48ca",
+      "log_sha256": "ab33cfaea5cb84415b399d05c3051fc61a2a11a069578ca02a5476257cbd6be1",
+      "payload_sha256": "88dfe09a124404f928f952de2e1f3947b650f43e0889d06d7850b4be70102eac",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "closure_checks": 726,
+        "candidate_closure_residuals": 0,
+        "nonzero_right_sides": 707,
+        "nonzero_shape_images": [
+          541,
+          491
+        ],
+        "coefficient_rank": 2,
+        "augmented_rank": 2,
+        "fit_rows": [
+          1,
+          0,
+          62791,
+          0,
+          1,
+          2730,
+          0,
+          0,
+          0
+        ],
+        "candidate_metric_closure_verified": true,
+        "scope": "Bounded diagnostic under an explicit typed-shorthand phase interpretation",
+        "full_published_source_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3480000509880483,
+      "report_sha256": "87a2a513bead2aef3e5234616c8d643b38e0c2d288980391035748111d3f48ca",
+      "log_sha256": "ab33cfaea5cb84415b399d05c3051fc61a2a11a069578ca02a5476257cbd6be1",
+      "payload_sha256": "88dfe09a124404f928f952de2e1f3947b650f43e0889d06d7850b4be70102eac",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "closure_checks": 726,
+        "candidate_closure_residuals": 0,
+        "nonzero_right_sides": 707,
+        "nonzero_shape_images": [
+          541,
+          491
+        ],
+        "coefficient_rank": 2,
+        "augmented_rank": 2,
+        "fit_rows": [
+          1,
+          0,
+          62791,
+          0,
+          1,
+          2730,
+          0,
+          0,
+          0
+        ],
+        "candidate_metric_closure_verified": true,
+        "scope": "Bounded diagnostic under an explicit typed-shorthand phase interpretation",
+        "full_published_source_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.24287804501364008,
+      "report_sha256": "87a2a513bead2aef3e5234616c8d643b38e0c2d288980391035748111d3f48ca",
+      "log_sha256": "e10b2f1097d001703a3fb2ceb73c9dd81bc40ebefe7908cc660fdb3862d54544",
+      "payload_sha256": "88dfe09a124404f928f952de2e1f3947b650f43e0889d06d7850b4be70102eac",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "closure_checks": 726,
+        "candidate_closure_residuals": 0,
+        "nonzero_right_sides": 707,
+        "nonzero_shape_images": [
+          541,
+          491
+        ],
+        "coefficient_rank": 2,
+        "augmented_rank": 2,
+        "fit_rows": [
+          1,
+          0,
+          62791,
+          0,
+          1,
+          2730,
+          0,
+          0,
+          0
+        ],
+        "candidate_metric_closure_verified": true,
+        "scope": "Bounded diagnostic under an explicit typed-shorthand phase interpretation",
+        "full_published_source_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.30054449604358524,
+      "report_sha256": "87a2a513bead2aef3e5234616c8d643b38e0c2d288980391035748111d3f48ca",
+      "log_sha256": "e10b2f1097d001703a3fb2ceb73c9dd81bc40ebefe7908cc660fdb3862d54544",
+      "payload_sha256": "88dfe09a124404f928f952de2e1f3947b650f43e0889d06d7850b4be70102eac",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "closure_checks": 726,
+        "candidate_closure_residuals": 0,
+        "nonzero_right_sides": 707,
+        "nonzero_shape_images": [
+          541,
+          491
+        ],
+        "coefficient_rank": 2,
+        "augmented_rank": 2,
+        "fit_rows": [
+          1,
+          0,
+          62791,
+          0,
+          1,
+          2730,
+          0,
+          0,
+          0
+        ],
+        "candidate_metric_closure_verified": true,
+        "scope": "Bounded diagnostic under an explicit typed-shorthand phase interpretation",
+        "full_published_source_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/published_metric_first_momentum_probe_v2.cu": "39f1fa939cb5fee9f888dba7d17d43205f8f73e43ea6e5db6b16ace06ad5c019",
+    "results/published_metric_first_momentum_probe_v2/probe": "4b59fca6e174b3ddfb26d05c32ceadd72a8275e0b8eefe3f6b00ab0c10d8784f",
+    "scripts/run_published_metric_first_momentum_probe_v2.py": "8b90bfdfa18edcd42cf5d5096f7532af9064bf48829a5af2046c12dbb287c682",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/first_momentum_bosonic_source_probe_v4/device.json.bin": "dcec203c8152e0418f539a9e8b981596cfeffdf4957e60124533c7f879bdad01",
+    "results/first_momentum_bosonic_source_probe_v4/sealed_report.json": "40bdc5c5bb4ffb609e7f088c75f824b29840faad59f683ab3a67149e61cbdda8",
+    "cuda/first_momentum_bosonic_source_shared_v4.cuh": "84eac51a497b64637ea0ea5301151f803cec3396b5d9ac5a00079ac8af21b074",
+    "cuda/leading_source_global_comparison_shared_v1.cuh": "d3a0a344ced6325239234e4e13775e5d7e0109b3c1d9b067f2bacccbca22d8c6",
+    "cuda/leading_gauge_differential_shared_v2.cuh": "9e0b2d2327fe0ca09e8fed57dd7084c04c330bad7ecc4eff46f0786f569ca707",
+    "cuda/leading_gauge_tensor_basis_shared_v2.cuh": "0f273a5f536f544d5f24c601145d1bb77be82c80cb9826bf2d3390ef9f484e84",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1",
+    "cuda/leading_source_target_tensor_basis_shared_v2.cuh": "9d61077c2973b89ee2d713474c9585c635d6669678fb3b0227e08afc2c93aacd"
+  },
+  "typed_metric_first_momentum_diagnostic_completed": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

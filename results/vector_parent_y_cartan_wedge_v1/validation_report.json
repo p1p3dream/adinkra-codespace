@@ -1,0 +1,522 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.5507372880238108,
+      "report_sha256": "8a0edd9a46e9c0a882e662967357f60f9fc90b1898961255e60bc0bfb2ee89d3",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "e7457df015d13c48599e4952e2e5224484eb0e1bdf5d9949cf448905a5e44e5b",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "source_columns": 13,
+        "source_ranks": [
+          13,
+          13,
+          13
+        ],
+        "wedge_ranks": [
+          8,
+          8,
+          8
+        ],
+        "nullity": 5,
+        "ambient_rows": 1488300,
+        "wedge_rows": 265828,
+        "exact_kernel_residual_checks": 1329140,
+        "first_Cartan_block_only": true,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            -12,
+            0,
+            0,
+            0,
+            988,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            247,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.4896608489798382,
+      "report_sha256": "8a0edd9a46e9c0a882e662967357f60f9fc90b1898961255e60bc0bfb2ee89d3",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "e7457df015d13c48599e4952e2e5224484eb0e1bdf5d9949cf448905a5e44e5b",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "source_columns": 13,
+        "source_ranks": [
+          13,
+          13,
+          13
+        ],
+        "wedge_ranks": [
+          8,
+          8,
+          8
+        ],
+        "nullity": 5,
+        "ambient_rows": 1488300,
+        "wedge_rows": 265828,
+        "exact_kernel_residual_checks": 1329140,
+        "first_Cartan_block_only": true,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            -12,
+            0,
+            0,
+            0,
+            988,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            247,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.29218629701063037,
+      "report_sha256": "8a0edd9a46e9c0a882e662967357f60f9fc90b1898961255e60bc0bfb2ee89d3",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "e7457df015d13c48599e4952e2e5224484eb0e1bdf5d9949cf448905a5e44e5b",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "source_columns": 13,
+        "source_ranks": [
+          13,
+          13,
+          13
+        ],
+        "wedge_ranks": [
+          8,
+          8,
+          8
+        ],
+        "nullity": 5,
+        "ambient_rows": 1488300,
+        "wedge_rows": 265828,
+        "exact_kernel_residual_checks": 1329140,
+        "first_Cartan_block_only": true,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            -12,
+            0,
+            0,
+            0,
+            988,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            247,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.2848388989805244,
+      "report_sha256": "8a0edd9a46e9c0a882e662967357f60f9fc90b1898961255e60bc0bfb2ee89d3",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "e7457df015d13c48599e4952e2e5224484eb0e1bdf5d9949cf448905a5e44e5b",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "source_columns": 13,
+        "source_ranks": [
+          13,
+          13,
+          13
+        ],
+        "wedge_ranks": [
+          8,
+          8,
+          8
+        ],
+        "nullity": 5,
+        "ambient_rows": 1488300,
+        "wedge_rows": 265828,
+        "exact_kernel_residual_checks": 1329140,
+        "first_Cartan_block_only": true,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            -12,
+            0,
+            0,
+            0,
+            988,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            247,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "cuda/vector_parent_highest_support.cuh": "33bdb2cd51148b393b4315e77cd09f9ac3db549ebfe8c49fa1cd2c4e99f456fb",
+    "cuda/vector_parent_source_dag.cu": "f9dbe0770bea32722e2fefe905ebadb9379d6664199b2d457dc417d9fae00802",
+    "cuda/vector_parent_y_cartan_wedge.cu": "c72cfa6964505defac0c60e2ec87d7d5cb0302f40b7ddfa5f5e9365f75e66518",
+    "results/vector_parent_highest_embedding_v1/00002_copy1_memcheck.json": "bc46b7d3bd275bed413f7661d4cc3322af6d6a37196591b7809a4a93044940d2",
+    "results/vector_parent_highest_embedding_v1/00002_copy1_memcheck.json.bin": "5e5496e69e5bcfaa4b61674f9f096d944d36268926699748c14d9407295825ad",
+    "results/vector_parent_highest_embedding_v1/01002_copy1_memcheck.json": "be2ef0e659a3cd90eba003d785ae69afc5a944a7e5475ac59457a0fb0cb04022",
+    "results/vector_parent_highest_embedding_v1/01002_copy1_memcheck.json.bin": "29f50a63742549d86486c0c3c0839af36529d29a80b02da77909524aa7e1a219",
+    "results/vector_parent_highest_embedding_v1/10002_copy1_memcheck.json": "38050c796de5edbef15578dc1944fc82cc9814393321fdb63de15faabc78dd11",
+    "results/vector_parent_highest_embedding_v1/10002_copy1_memcheck.json.bin": "a207b1289ac0717c87f3d26847aedd3c105cc71590c578a01136b02b56902cfa",
+    "results/vector_parent_highest_embedding_v1/10010_copy1_memcheck.json": "57f14940269de412e158d199c5d6ffe75ef6477a9c6ea41c7ab908e369708628",
+    "results/vector_parent_highest_embedding_v1/10010_copy1_memcheck.json.bin": "9fcb6a8e413f1bbf0ba8213a121fc490dbde9d8cc47348fd9c8d94859568d1ae",
+    "results/vector_parent_highest_embedding_v1/20002_copy1_memcheck.json": "ab529d01021051b5f1ff94f49163a5c4549c3509569c02bad95e94fcc37e15cd",
+    "results/vector_parent_highest_embedding_v1/20002_copy1_memcheck.json.bin": "31af27835959382363a76cc2fef726152742f26ffd57568e631c6c923a48da6e",
+    "results/vector_parent_highest_embedding_v1/validation_report.json": "c0106145bd5a93c3f17800d5fc8be9dea4b012f6e8adfd7869323843be61ca8a",
+    "results/vector_parent_y_cartan_wedge_v1/probe": "de6b7e1166ce16ee0af50c0883f1f32f8634cbec796a60cf1a50b8daeb59af43",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy2_memcheck.json": "38bcf69f1f50377e93c1e3f25835f3ccacbacbaa4c36d08d4b463363d86b67f5",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy2_memcheck.json.bin": "e96d89e5ab7dfb3cbb1a7d1dc3cc726cd6f6b7f60b9a99c92ce6f8f431f2fa87",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy3_memcheck.json": "259a238fb5d08a92f37f1a8adce76613cdf068b68eb305d608bddaccdfcb245a",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy3_memcheck.json.bin": "3e026d781827edba2dafdab5ae1779df2481ad3c0fda2400747a7289dfdd0155",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy4_memcheck.json": "7120b514837089084b28ea97f367e2dd1ba846e95105c90443d6d91940ac72f4",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy4_memcheck.json.bin": "eab22b7bbcc3415a5ee9f2d2fb96e060ab7b022ec3eff7d86851b3ad5a49c447",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy5_memcheck.json": "da910304a4a0928852931470b97f8fff6a7cfa42b17e3b3bf07cf0f60b135117",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy5_memcheck.json.bin": "20afdb8e7a6ad7630c0a64ad38ee7e733e0a23eac3ceeed17e422e141df9c4e7",
+    "results/vector_parent_y_remaining_copies_v1/10002_copy2_memcheck.json": "fd774aa7a6238e9204e656152a9248c3bb96d32815b2a30bc1e87a8f9bdd164d",
+    "results/vector_parent_y_remaining_copies_v1/10002_copy2_memcheck.json.bin": "8aa45a82b10b07931934435bedc5f5b06fa9a0e1d4a22745d847795c21d2e878",
+    "results/vector_parent_y_remaining_copies_v1/10002_copy3_memcheck.json": "421a804b74a7b18a875733ee9869f4933e40ccd5ab263d0d39225ed8eb08ccb5",
+    "results/vector_parent_y_remaining_copies_v1/10002_copy3_memcheck.json.bin": "98e58d415333c65f8aba947a2a26b1b8403391cd6926697e5163ef40fa4cf3c6",
+    "results/vector_parent_y_remaining_copies_v1/20002_copy2_memcheck.json": "675e621a9a818f3f1e34001e7d86b61bee40b4762cb0cbccd97222597ae8f14a",
+    "results/vector_parent_y_remaining_copies_v1/20002_copy2_memcheck.json.bin": "32a24ab05434709c06fcc536e3b3dc8a6b31cc8ca96056ec35eadc6201970f51",
+    "results/vector_parent_y_remaining_copies_v1/20002_copy3_memcheck.json": "018907159964cde25b1f91f161c19fc3d4963a097e2c983ba0b16087538eca94",
+    "results/vector_parent_y_remaining_copies_v1/20002_copy3_memcheck.json.bin": "5505f5392bd75bc24c1fafa69f8acf7f77e00ebc95eb60b8e6804333468f8aa8",
+    "results/vector_parent_y_remaining_copies_v1/validation_report.json": "e38c53480e1d15b8c1719e0e8e4d4b28d2b4fcbc5792f9f1f27688bf45e608df",
+    "scripts/run_vector_parent_y_cartan_wedge.py": "72106f1d01ad7d657206cee698438ef03e272229d74368c9d0e3eb2a03f7911e"
+  },
+  "column_order": [
+    [
+      "00002",
+      1
+    ],
+    [
+      "10010",
+      1
+    ],
+    [
+      "10002",
+      1
+    ],
+    [
+      "20002",
+      1
+    ],
+    [
+      "01002",
+      1
+    ],
+    [
+      "10002",
+      2
+    ],
+    [
+      "10002",
+      3
+    ],
+    [
+      "01002",
+      2
+    ],
+    [
+      "01002",
+      3
+    ],
+    [
+      "01002",
+      4
+    ],
+    [
+      "01002",
+      5
+    ],
+    [
+      "20002",
+      2
+    ],
+    [
+      "20002",
+      3
+    ]
+  ],
+  "prototype_only": true,
+  "full_Bianchi_verified": false,
+  "boundary": "Exact first Cartan exterior-wedge block only. The derivative and pairing convention join, mixed X/Y block, and full Bianchi identity are separate gates."
+}

@@ -1,0 +1,69 @@
+{
+  "W32_Hom_dimensions": {
+    "form11_return_constant": 1,
+    "scalar_momentum_linear": 1,
+    "traceless_metric_momentum_linear": 1
+  },
+  "augmented_cross_modular_ranks": {
+    "65519": 4,
+    "65521": 4
+  },
+  "cross_row": [
+    0,
+    0,
+    -11,
+    0,
+    0
+  ],
+  "exact_cells": 123904,
+  "first_longitudinal": [
+    [
+      0,
+      0
+    ],
+    0,
+    17,
+    "-11/2"
+  ],
+  "independent_W32_Lie_covariance_checks": 110,
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion32_320_mixed_gauge.json": "3e4692c557f29be5d12911da0b728cf181ebb297ee158621f94829a73a3a698c",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a"
+  },
+  "longitudinal_nonzero": 352,
+  "new_cross_one_order_coefficient": "1/2",
+  "new_cross_two_order_coefficient": "1",
+  "passed": true,
+  "pivot_first_three_minor": 11,
+  "pivot_rows": [
+    [
+      -1,
+      -1,
+      -1,
+      11,
+      11
+    ],
+    [
+      10,
+      0,
+      11,
+      0,
+      11
+    ],
+    [
+      -1,
+      0,
+      0,
+      0,
+      11
+    ]
+  ],
+  "schema": "p04-new-fermion32-320-mixed-independent-audit-v1",
+  "scope": "Necessary transverse form11-X0 gauge test and one cross cell only. Full joint K_A membership, other A blocks, old boson return, W gauge, A-to-A rank and Q closure remain open.",
+  "transverse_cells": 112640,
+  "transverse_modular_ranks": {
+    "65519": 3,
+    "65521": 3
+  },
+  "transverse_nonzero": 0
+}

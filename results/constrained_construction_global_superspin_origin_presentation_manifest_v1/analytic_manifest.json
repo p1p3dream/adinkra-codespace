@@ -1,0 +1,125 @@
+{
+  "schema": "constrained-construction-global-superspin-origin-presentation-manifest-v1",
+  "status": "premises-incomplete-no-launch",
+  "polynomial_ring": "T=Q[p_0,...,p_10]",
+  "mass_shell_ring": "A=T/(s), s=p^2",
+  "ambient_scalar_R_rank": 4294967296,
+  "actual_source_branches": [
+    "plus",
+    "minus"
+  ],
+  "actual_source_definition": "C_sigma=ker(M_sigma) intersect ker(N_old)",
+  "actual_image_definition": "I_sigma=Fhat120(C_sigma) over T, then N_sigma=I_sigma/s I_sigma over A",
+  "operator_weighted_degrees": {
+    "M_sigma": 30,
+    "N_old": 48,
+    "Fhat120": 32,
+    "slash_selector": 3,
+    "Delta_selector": 2
+  },
+  "generic_R_ranks": {
+    "ambient_scalar": 4294967296,
+    "M_sigma_image": 65536,
+    "N_old_image": 88080384,
+    "stacked_constraint_image": 88145920,
+    "C_sigma": 4206821376,
+    "M_C": 7864320,
+    "kernel_Fhat120_restricted_to_C_sigma": 4198957056,
+    "M_C_to_power_197": 1549271040
+  },
+  "graph_kernel_block": {
+    "domain_R_rank": 8589934592,
+    "codomain_R_rank": 12884901888,
+    "operator_units": [
+      [
+        "M_sigma",
+        "0"
+      ],
+      [
+        "N_old",
+        "0"
+      ],
+      [
+        "Fhat120",
+        "-I"
+      ]
+    ],
+    "status": "exact factorized definition, not an exported free presentation"
+  },
+  "normalized_B_tensor_preflight": {
+    "source_sym4_dimension": 1001,
+    "trace_dimension": 66,
+    "source_harmonic_dimension": 935,
+    "target_lambda8_dimension": 10518300,
+    "raw_dense_entries": 10528818300,
+    "raw_dense_i64_gib": 78.44580933451653,
+    "compressed_intertwiner_entries": 874225,
+    "compressed_intertwiner_i64_mib": 6.513483822345734,
+    "source_action_export": "results/momentum_quartic_935_source_action_gpu_v2/normal.json.bin",
+    "source_action_export_sha256": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930",
+    "source_action_gpu_seal": "results/momentum_quartic_935_source_action_gpu_v2/sealed_report.json",
+    "source_action_gpu_seal_sha256": "e5e326ee8f2004d8966b4396c9ab72ba471197a13ba055e9cda69a36c1a666e0",
+    "source_action_python_control_match": true,
+    "corrected_target_transport_export": "results/momentum_quartic_935_target_transport_v2/normal.json.bin",
+    "corrected_target_transport_export_sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840",
+    "corrected_target_transport_seal": "results/momentum_quartic_935_target_transport_v2/sealed_report.json",
+    "corrected_target_transport_seal_sha256": "b0ee9dfa7bbd0a17e626a9a0b14b85ab3cb24fffe9b7b3c4a051a7a2673e596d",
+    "primary_lowering_paths": 935,
+    "alternate_one_step_paths": 4675,
+    "primary_path_transport_checks": 29920,
+    "alternate_path_transport_checks": 149600,
+    "source_action_raw_dimension": 1001,
+    "source_trace_rank": 66,
+    "source_harmonic_kernel_dimension_verified": 935,
+    "source_intertwiners_joined": true,
+    "existing_single_seed_max_abs": 90,
+    "existing_single_seed_max_raw": 720,
+    "global_coefficient_bound_proved": true,
+    "global_reduced_numerator_strict_bit_bound": 116821,
+    "global_reduced_denominator_strict_bit_bound": 116814,
+    "bound_method": "raw PBW length at most 40, row norm at most 8, ID5 maximum 7, Hadamard and Cramer",
+    "build_authorized": true,
+    "independent_normalization_export": "results/momentum_quartic_935_independent_normalization_v1/normal.json.bin",
+    "independent_normalization_export_sha256": "d6d8a177c27739500dfcc6a1128df6dea169952b2c630c43293dd08c0185eb7c",
+    "independent_normalization_seal": "results/momentum_quartic_935_independent_normalization_v1/sealed_report.json",
+    "independent_normalization_seal_sha256": "908e8098ff785ebcd5335f345411ab346e8284381d5528446044e27344d39b3c",
+    "source_stf_terms": 21,
+    "source_stf_max_abs": 12,
+    "independent_target_scalar_terms": 13520,
+    "independent_target_scalar_max_abs": 90,
+    "source_target_join_export": "results/momentum_quartic_935_source_target_join_v1/normal.json.bin",
+    "source_target_join_export_sha256": "67d118ae93f411993b28f301b64c30cd60253b263fe6235a844292f191470c7d",
+    "source_target_join_seal": "results/momentum_quartic_935_source_target_join_v1/sealed_report.json",
+    "source_target_join_seal_sha256": "ffb24d48cd7df8d0799a676bc65d116395b1095c71f8407337b867382b054e27",
+    "compressed_join": "6*I_935 in the shared primary PBW basis",
+    "compressed_join_nnz": 935,
+    "source_raw_normalization_factor": 4608,
+    "target_raw_normalization_factor": 768
+  },
+  "old_9920_family": {
+    "carrier": "older C=Ann_U(J^15) and curvature map F_C, not actual C_sigma or Fhat120(C_sigma)",
+    "super_clifford_generator_count": 9920,
+    "ten_chart_pair_generators": 4960,
+    "common_radical_triple_generators": 4960,
+    "domain_R_rank_before_relations": 42606075576320,
+    "source_saturation_exponent": 152,
+    "gauge_saturation_exponent": 652,
+    "relations_exported": false,
+    "usable_as_R_N_relations": false
+  },
+  "selector_lifts": {
+    "slash_count": 32,
+    "Delta_count": 165,
+    "total": 197,
+    "required_identity": "D_a R_N = R_N H_a",
+    "relation_homotopies_exported": false
+  },
+  "missing": [
+    "global normalized B(D,p) coefficient generator or expanded sparse tensor table",
+    "finite generators and first relations for C_sigma",
+    "finite generators and first relations for M_C",
+    "197 relation homotopies on those first relations",
+    "higher chain lifts needed for Tor_1 and free-resolution output"
+  ],
+  "gpu_launch_justified": false
+}

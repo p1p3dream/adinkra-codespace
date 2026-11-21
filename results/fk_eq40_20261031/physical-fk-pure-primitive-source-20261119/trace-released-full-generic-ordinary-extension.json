@@ -1,0 +1,93 @@
+{
+  "schema": "11d-trace-released-full-generic-ordinary-FK-extension-v1",
+  "inputs": {
+    "completed_compatible_source": "fd33660b76c0cd1a115831c29f3095d25890ec03f20eb4d150e0d75fee06d2ab",
+    "additional_metric_columns": "0380f2ecdf91ca3612dc07345e8f8b938f4bbb9c79d648f859ac609fed8d95c8",
+    "Clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "full_existing_gauge": "abf80123895f9d79f55c03498c7680b7582663d0ce9aad56a1ec4c7dec7c7578",
+    "matter_gauge": "6cb0ebbe61a735895aac0aa1afd498d2451a8df5807a0ccca9ca7ec4e0a1631c"
+  },
+  "new_spinor_operator_sha256": "117f357370785be3cc45782085ca650e4a7a71838d9c9cf516401ca9645500b7",
+  "trace_readout_identity_columns": 352,
+  "polynomial_Bianchi_column_checks": 2112,
+  "trace_and_Rarita_checks": [
+    {
+      "p": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "momentum_square": -1,
+      "new_trace_rank": 32,
+      "independent_new_Rarita_curl_rank": 32
+    },
+    {
+      "p": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "momentum_square": 1,
+      "new_trace_rank": 32,
+      "independent_new_Rarita_curl_rank": 32
+    },
+    {
+      "p": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "momentum_square": 0,
+      "new_trace_rank": 16,
+      "independent_new_Rarita_curl_rank": 32
+    },
+    {
+      "p": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "momentum_square": 3,
+      "new_trace_rank": 32,
+      "independent_new_Rarita_curl_rank": 32
+    }
+  ],
+  "source_columns": 2178,
+  "new_independent_spinor_components": 32,
+  "generic_ordinary_potential_rank_regular_PBW": 2503965933568,
+  "generic_ordinary_curvature_rank_regular_PBW": 2126008811520,
+  "additional_gauge_invariant_descendant": "(1/4) p wedge W^3 sigma",
+  "scope": "A changed polynomial source and changed descendant with a full ordinary generic nonnull F image and the existing exact gauges. It does not fill the independent null off-shell trace, imply a finite action, or solve the unchanged frozen checklist."
+}

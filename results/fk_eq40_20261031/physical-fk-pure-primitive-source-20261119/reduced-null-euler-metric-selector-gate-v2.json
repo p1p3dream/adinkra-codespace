@@ -1,0 +1,41 @@
+{
+  "same_H_as_complete_lift": true,
+  "U_and_Psi_zero": true,
+  "ordinary_Pauli_Fierz_Euler_zero": true,
+  "A3_psi_and_both_primitive_potentials_zero": true,
+  "D0_h_transverse_nonzero_cells": 352,
+  "transverse_metric_coupling_violation": {
+    "raw_active_label": 0,
+    "Fock_state": 1,
+    "metric_pair": [
+      2,
+      3
+    ],
+    "normalized_left": [
+      "-1",
+      "0"
+    ],
+    "right_from_zero_psi": [
+      "0",
+      "0"
+    ]
+  },
+  "physical_equation_selector": "Include D0 h=L0 psi in the null chart, together with physical Euler, the unchanged descendant and zero primitive curl.",
+  "why_one_metric_equation_is_enough_here": "D0 is invertible on the minimal Clifford module, so the exact physical descendant solution determines h uniquely by this one equation. The remaining derivative identities are inherited from the verified physical solution.",
+  "scope": "Reference null chart and fixed auxiliary-extended source. The extra solutions are from omitting the metric derivative equation, not from an additional on-shell polarization.",
+  "covariant_selector": "D_alpha Riemann(h) + Riemann((C Gamma_(a)_alpha psi_(b))/2) = 0; parentheses symmetrize",
+  "proof_of_gauge_descent": "delta psi=p epsilon gives a metric symmetrized gradient inside Riemann",
+  "all_metric_entries_checked_mod_gradient": 540672,
+  "nonzero_longitudinal_pair_matches": 1408,
+  "convention": "D_raw=sqrt(i)d and psi_raw=-2 sqrt(i) v",
+  "schema": "11d-trace-compensated-null-euler-selector-gate-v1",
+  "input_sha256": {
+    "prolongation-null-fixture.json": "7c662f07ad9ba81912057b40f974af1280e89e7f3ae12201c4a4ac9d0802fb3b",
+    "null-clifford-section-complete-fixture.json": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "null-rational-maps-and-minors.json": "9e2e779c76293c87deddc7c8a23351b3033d0badb4870fdb4334e65a7f4f9372",
+    "reduced-null-minimal-module.json": "30c6484f474c59b4f8c4bcd27faa84c541c2b5d39874872dd4050e691f5f0868",
+    "null-metric-clifford-fixture.json": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "reduced-null-physical-typed-H-induced-A3-v3.json": "8f12f089154f0f31673ca106bffe3ee519dc339eb8e8183f5cc04dc5ebbea42e",
+    "reduced-null-combined-source-verified-v2.json": "86f622c74672f3c41959ed4ae5a02b6b1469b99cf501fcc7bd8640da578ad97b"
+  }
+}

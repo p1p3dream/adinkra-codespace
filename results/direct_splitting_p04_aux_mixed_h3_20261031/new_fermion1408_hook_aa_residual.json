@@ -1,0 +1,144 @@
+{
+  "charge_pair": [
+    0,
+    0
+  ],
+  "compact_single_coordinate_obstruction": {
+    "joint_KA_target_H_1_01_all_zero": true,
+    "new_W1408_support": 0,
+    "old_X0Y0_target_H_1_01": "729/10",
+    "old_Y0_vector_spinor_support": [
+      [
+        0,
+        17,
+        "-567/20"
+      ],
+      [
+        2,
+        14,
+        "-27/10"
+      ],
+      [
+        3,
+        15,
+        "27/10"
+      ],
+      [
+        4,
+        8,
+        "-27/10"
+      ],
+      [
+        5,
+        9,
+        "-27/10"
+      ],
+      [
+        6,
+        4,
+        "-27/10"
+      ],
+      [
+        7,
+        5,
+        "-27/10"
+      ],
+      [
+        8,
+        2,
+        "-27/10"
+      ],
+      [
+        9,
+        3,
+        "-27/10"
+      ],
+      [
+        10,
+        0,
+        "-27/10"
+      ]
+    ],
+    "source_H_0_01": "-27",
+    "source_H_1_01": "0",
+    "source_projected_hook_terms": 10
+  },
+  "deduction": "No scalar coefficient on this single W1408 path makes the fixed alpha=beta=0 hook A-A block equal a free-normalization translation identity modulo K_A while the archived ten-copy old Y law remains frozen.",
+  "gauge_hook_rank_exact": 55,
+  "input_sha256": {
+    "fixed_rank": "2ae6dbbb259fef12eb13220ac253298c2521c3790b593c9ae41866377d983278",
+    "solution": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158"
+  },
+  "momentum": "e0",
+  "new_Y0U0_denominator": 180,
+  "old_X0Y0_denominator": 160,
+  "old_hook_Y_coefficients": [
+    "27/80",
+    "51/160",
+    "3/160",
+    "-3/16"
+  ],
+  "passed": true,
+  "scope": "Three-row necessary obstruction only for this one W source/return path and frozen old hook Y coefficients. Other W1408 Clebsch maps, additional auxiliaries, changed old laws, and full Q closure remain open.",
+  "tested_relation": "old_X0Y0 + t new_Y0U0 = lambda identity mod K_A, with arbitrary rational t and lambda",
+  "three_by_three_determinant": "174960",
+  "three_relation_rows": [
+    {
+      "old_new_negative_identity": [
+        "729/10",
+        "0",
+        "0"
+      ],
+      "source_ambient_hook_index": 0,
+      "source_hook_coord": [
+        0,
+        0,
+        1
+      ],
+      "target_ambient_hook_index": 55,
+      "target_hook_coord": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "old_new_negative_identity": [
+        "-1701/2",
+        "-1440",
+        "-27"
+      ],
+      "source_ambient_hook_index": 55,
+      "source_hook_coord": [
+        1,
+        0,
+        1
+      ],
+      "target_ambient_hook_index": 55,
+      "target_hook_coord": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "old_new_negative_identity": [
+        "-580",
+        "800/9",
+        "0"
+      ],
+      "source_ambient_hook_index": 56,
+      "source_hook_coord": [
+        1,
+        0,
+        2
+      ],
+      "target_ambient_hook_index": 65,
+      "target_hook_coord": [
+        1,
+        1,
+        2
+      ]
+    }
+  ]
+}

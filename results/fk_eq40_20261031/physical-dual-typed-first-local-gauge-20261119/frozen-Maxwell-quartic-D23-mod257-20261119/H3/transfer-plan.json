@@ -1,0 +1,25 @@
+{
+  "schema": "11d-frozen-Maxwell-short-Weyl-transfer-v1",
+  "prime": 257,
+  "short_exact_donor_sha256": "8536b27d6ec0ad1c344d5cfb65d80ab3aec86f9f159e2e3800128b7932095858",
+  "long_exact_donor_sha256": "c6a74d12ddb15f07b0f306678dd472ac147ac791189f11907361bfcc1a396528",
+  "projector_selection_sha256": "5a37a58f6a481bd192927b55c1ae84dda17df7157beb3a06230dfa031e02665b",
+  "plans": {
+    "short": {
+      "plan": "short.transport.plan",
+      "sha256": "3a50caff718e0eda10004d4b154ebd9840d1063f82e211be94c46397da286192",
+      "words": 26,
+      "max_depth": 10,
+      "lowering_steps": 260
+    },
+    "long": {
+      "plan": "long.transport.plan",
+      "sha256": "179c540761860cab91da180ed1f880ca5d452a9d762efa1d6cf275d08c8a4e41",
+      "words": 25,
+      "max_depth": 28,
+      "lowering_steps": 700
+    }
+  },
+  "exact_short_plan": "short.exact-transport.plan",
+  "exact_short_sha256": "17ca8ed315a55f5a6e17782c0efab6033d54607459829010e58ea6592600ed0b"
+}

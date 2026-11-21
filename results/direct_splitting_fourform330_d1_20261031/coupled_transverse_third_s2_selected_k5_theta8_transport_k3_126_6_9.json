@@ -1,0 +1,56 @@
+{
+  "allowed_source_masks": 700771,
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_theta8_k5_transport_swap_v1.json": "17f3ff1df120bf27a4cff918adf3425ff630aa1d539c093c88befb6f0262f99e",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s12_reduced_inventory_v1.json": "243eeec3e90f36ac154dcd9e0c376c51a2afe46c21614f9f5b6d6147d870c7f1",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s2_defect_sparse_v1.json.gz": "eef8cfedec5490f496a88a7a5b9b309d83df6fe6f32b8505ec17a5f93de25e3b",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k3_126_6_9.json": "a257b5094b1337550b8ada51817ac36a56968f4d3a85804cdaf9d52125a56034",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k3_126_6_9.json.gz": "e735220491ccad808b276edf19f7e4742ea70adf2ed93838d50fe59d1f99f982",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_transverse_third_s2_old_image_batch_v1.py": "cc54e8f5937f78db3f7436238f8d9deac6cb3810615bf0f30aafc98d373c7bbb"
+  },
+  "boundary": "Exact-representable selected old four-form theta8 image for one operator-eligible s-squared transport batch. Off-support spill, vector theta8 columns, full lift and physical quotient remain separate.",
+  "branches": [
+    "126"
+  ],
+  "copies": [
+    6,
+    7,
+    8
+  ],
+  "external_type": "126",
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_transverse_third_s2_selected_k5_theta8_transport_k3_126_6_9.json.gz",
+  "payload_sha256": "611cdb1997ef48c80a2fdf561c2695a046110a276f828ccb84cef2ec1651c2ed",
+  "schema": "direct-splitting-coupled-vector-320-transverse-third-s2-old-image-batch-v1",
+  "selected_target_keys": 98128,
+  "source_radical_degree": 5,
+  "stats": [
+    {
+      "actual_filtered_source_L1": 476745408,
+      "branch": "126",
+      "copy": 6,
+      "filtered_source_support": 3351808,
+      "selected_image_support": 82834,
+      "source_assembly_L1_bound": 106567925760,
+      "target_intermediate_L1_bound": 3337217856
+    },
+    {
+      "actual_filtered_source_L1": 533356400,
+      "branch": "126",
+      "copy": 7,
+      "filtered_source_support": 4040666,
+      "selected_image_support": 89561,
+      "source_assembly_L1_bound": 148959461376,
+      "target_intermediate_L1_bound": 3733494800
+    },
+    {
+      "actual_filtered_source_L1": 436925088,
+      "branch": "126",
+      "copy": 8,
+      "filtered_source_support": 3964630,
+      "selected_image_support": 89225,
+      "source_assembly_L1_bound": 57224036352,
+      "target_intermediate_L1_bound": 3058475616
+    }
+  ]
+}

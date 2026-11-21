@@ -1,0 +1,26 @@
+{
+  "schema": "h-spinor-1760-projector-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.39558952100924216,
+  "source_sha256": "f0fccb190c4eb180a50b5d8bd419bbb98102a45b60210daa8ba6d115946ddc58",
+  "runner_sha256": "d4de9d5b1dbdc6d18e15b7ca1dbe00cea3ae8ed5784bc3a689674fd785c0f2d5",
+  "binary_sha256": "df9d4b415683f3a9bf8b2f1b2440951e1e1b114d9088e2eabbfd7478c10c9d14",
+  "motivation_report_sha256": "cc3ede15160ad3d0ba0a570019b8960325525a6f88630c1e98682675bcfe9ed9",
+  "artifacts": [
+    {
+      "path": "results/h_spinor_1760_projector_v1/device_report.json",
+      "sha256": "a1aa0ec3e8a2576da785e462ffdc5ad325c1074fc7c505c72dddde1dc6e29958"
+    },
+    {
+      "path": "results/h_spinor_1760_projector_v1/replay_report.json",
+      "sha256": "7ea99d18cd3878e0de8958214b07f99b6f129c75d13ce2e2acb8b3c135f2739f"
+    }
+  ],
+  "next_operator_identity": "For tracefree T=D h: T=(B Gamma T)/13 + P_1760 T. This restores the algebraic h-row target space, not full SUSY closure.",
+  "next_required_checks": [
+    "join the Clifford convention to the pinned physical gamma basis",
+    "specify gauge and auxiliary constraints on the added 1760 field",
+    "test the next supercharge arrows and closure, not just the h-row identity"
+  ],
+  "not_a_SUSY_splitting_certificate": true
+}

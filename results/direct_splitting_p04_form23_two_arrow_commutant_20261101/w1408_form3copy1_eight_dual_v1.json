@@ -1,0 +1,97 @@
+{
+  "dual_on_curvature_column": "-3",
+  "dual_on_independent_raw_Clifford_column": "-24",
+  "effective_input_tuples": [
+    {
+      "curvature_return": "4/15",
+      "form3_index": 45,
+      "input_weight": "-6",
+      "raw_Clifford_return": "32/15",
+      "return_charge": 30,
+      "source_charge": 0,
+      "triple": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "curvature_return": "2/5",
+      "form3_index": 48,
+      "input_weight": "-2",
+      "raw_Clifford_return": "16/5",
+      "return_charge": 21,
+      "source_charge": 0,
+      "triple": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "curvature_return": "7/5",
+      "form3_index": 109,
+      "input_weight": "-1",
+      "raw_Clifford_return": "56/5",
+      "return_charge": 0,
+      "source_charge": 0,
+      "triple": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "curvature_return": "-4/15",
+      "form3_index": 120,
+      "input_weight": "-1",
+      "raw_Clifford_return": "-32/15",
+      "return_charge": 0,
+      "source_charge": 0,
+      "triple": [
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "curvature_return": "4/15",
+      "form3_index": 136,
+      "input_weight": "1",
+      "raw_Clifford_return": "32/15",
+      "return_charge": 0,
+      "source_charge": 0,
+      "triple": [
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "curvature_return": "-4/15",
+      "form3_index": 149,
+      "input_weight": "-1",
+      "raw_Clifford_return": "-32/15",
+      "return_charge": 0,
+      "source_charge": 0,
+      "triple": [
+        5,
+        7,
+        8
+      ]
+    }
+  ],
+  "exact_raw_to_curvature_factor": 8,
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_threeform_curvature.json": "9ee99f76eb53809c1f10a2f36615bc5de9990223e7f1d476d655bf5610ed7f44",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_hook3_eight_row_obstruction_v1.json": "800e1fd0da658ef0c213fdef802de244ee928b7fdec43b41603d4a7f15298e87",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_joint_selected_gauge_preflight_31744_v1.json": "d7482411f9e39ac3ee704e18d713193d9d99e8740a7a5e2ee1725d60a69793ac",
+    "scripts/offshell11/direct_p04_w1408_form3copy1_eight_dual_v1.py": "6476aa6d5e14aab5fbfafa4aa7469444d9605fc3d36882f5207e29e3c6feebb8",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "passed": true,
+  "return": "unique constant W1408-to-old-A3 return",
+  "schema": "direct-p04-w1408-form3copy1-eight-dual-v1",
+  "scope": "One audited W1408 form3-copy1 source-return channel escapes the new eight-row hook3 obstruction. Independent raw Clifford evaluation agrees on all six effective input tuples. No joint fit, full 32-channel W1408 search, auxiliary closure or irreducibility is claimed.",
+  "source": "audited p wedge form3 curvature into projected W1408, applied to auxiliary form3 copy1"
+}

@@ -1,0 +1,64 @@
+{
+  "allowed_source_masks": 624203,
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s12_reduced_inventory_v1.json": "243eeec3e90f36ac154dcd9e0c376c51a2afe46c21614f9f5b6d6147d870c7f1",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s2_defect_sparse_v1.json.gz": "eef8cfedec5490f496a88a7a5b9b309d83df6fe6f32b8505ec17a5f93de25e3b",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k4_84_2_4.json": "da920762cf9b1d817ce81fd6aa0a24d6ad4c44ef083dd76c89ec4f07dad6334b",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k4_84_2_4.json.gz": "cfec9e9b8b31476289bf35e085cd2179b2c2a1997cd09a7f68a193c916018fbd",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_transverse_third_s2_old_image_batch_v1.py": "cc54e8f5937f78db3f7436238f8d9deac6cb3810615bf0f30aafc98d373c7bbb"
+  },
+  "boundary": "Exact-representable selected old four-form theta8 image for one operator-eligible s-squared transport batch. Off-support spill, vector theta8 columns, full lift and physical quotient remain separate.",
+  "branches": [
+    "84p",
+    "84n"
+  ],
+  "copies": [
+    2,
+    3
+  ],
+  "external_type": "84",
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_transverse_third_s2_selected_k4_theta8_transport_k4_84_2_4.json.gz",
+  "payload_sha256": "4538e8bf119325fe8f2354dd9565e6aeae53ae4259b0083ec8bc1a2ea8ccad18",
+  "schema": "direct-splitting-coupled-vector-320-transverse-third-s2-old-image-batch-v1",
+  "selected_target_keys": 98128,
+  "source_radical_degree": 4,
+  "stats": [
+    {
+      "actual_filtered_source_L1": 100005312,
+      "branch": "84p",
+      "copy": 2,
+      "filtered_source_support": 2631636,
+      "selected_image_support": 62645,
+      "source_assembly_L1_bound": 8613003264,
+      "target_intermediate_L1_bound": 700037184
+    },
+    {
+      "actual_filtered_source_L1": 32587200,
+      "branch": "84p",
+      "copy": 3,
+      "filtered_source_support": 2357366,
+      "selected_image_support": 57348,
+      "source_assembly_L1_bound": 5244977152,
+      "target_intermediate_L1_bound": 228110400
+    },
+    {
+      "actual_filtered_source_L1": 100005312,
+      "branch": "84n",
+      "copy": 2,
+      "filtered_source_support": 2631636,
+      "selected_image_support": 12938,
+      "source_assembly_L1_bound": 8613003264,
+      "target_intermediate_L1_bound": 700037184
+    },
+    {
+      "actual_filtered_source_L1": 32587200,
+      "branch": "84n",
+      "copy": 3,
+      "filtered_source_support": 2357366,
+      "selected_image_support": 10949,
+      "source_assembly_L1_bound": 5244977152,
+      "target_intermediate_L1_bound": 228110400
+    }
+  ]
+}

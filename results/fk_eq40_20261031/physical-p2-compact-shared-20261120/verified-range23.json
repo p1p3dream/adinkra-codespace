@@ -1,0 +1,44 @@
+{
+  "columns": [
+    32,
+    33,
+    34
+  ],
+  "end_checkpoint_sha256": "16bf1f365a40a6ba257d1882d6ebdf29ba8ba539e85bc77f93a1254e71e4d4d4",
+  "group": 23,
+  "leading_gaussian_cells_matched": 228096,
+  "native_resume_parity_case": "base1",
+  "native_resume_parity_sha256": "26e147e01073ffc6b0ac62f3bf90da4ff4cd9548e15018d7e48d92814b535d77",
+  "nonzero_leading_gaussian_cells": 6912,
+  "primes": [
+    1073741783,
+    1073741723,
+    1073741719
+  ],
+  "raw_terms_by_lane": [
+    7275560,
+    7278552,
+    7279601
+  ],
+  "schema": "11d-fused-leading-canonical-checkpoint-delta-v1",
+  "scope": "Authenticated source identity and counts, exact field deltas in all lanes, and host reconstruction of the next checkpoint rows. The shard transcript digest starts at this range and is not the canonical cumulative digest.",
+  "shard_report_sha256": "ea7d01eb4185327f2195c17b8ec844287a72a3f54db925c4197ff480eb81f50a",
+  "shard_rows_sha256": "efbed9345fd7c17a69a11629822b9e9a4b497875cb587d510aacd28044e93667",
+  "shard_source_sha256_by_lane": [
+    "79cc7ea9ef27813b07e30be188c9f663f6aaabef79603e6c6f716e09d4420fde",
+    "f061728b2273950cd60dbe814cf8fddf44a6486e120ad45ec014e22160159b9f",
+    "cb59618dea3535543a2bdbb088fe810dfac476155418f08887c13d54010b8f8b"
+  ],
+  "start_checkpoint_sha256": "53dac3b28322cf533e03c76e86d0215c564631058ce9181daed2b3db8e6bb751",
+  "timing": {
+    "cuda_kernel_ms": 1482.7153596878052,
+    "source_setup_ms": 243.056436,
+    "source_traversal_ms": 5576.247524,
+    "wall_ms": 7467.228532
+  },
+  "union_batches": 56,
+  "word_range": [
+    431,
+    433
+  ]
+}

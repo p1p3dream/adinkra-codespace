@@ -1,0 +1,53 @@
+{
+  "W1408_pair_relation_nonzero_rows": 10,
+  "coefficients_for_180_times_W1408_pair_relation": [
+    "144/11",
+    "-16/11",
+    "-144/11",
+    "-32/11"
+  ],
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/p04_global_full_v1.fixture.json": "d217fcd57017adef901ca268576ebcb222f443808aa93d8c4387e16cbc229807",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_pair_relation_spatial_gauge_binder_v1.json": "57e3007b418e1533b38a278f450b5621d0ebdcdcb43b35c4a65b62076b7c565f",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_hom_span_v1.json": "78132c5689a317fb297929fd9aecd0b504ced80d879b8ecad53675d77ae7ab91",
+    "scripts/offshell11/direct_p04_w1408_pair_form2_oldcopy_identity_v1.py": "96965cbc55312172362b8abc7c5ac61b22ca8b828fa9b8e6291af77cceae96f1"
+  },
+  "maximum_absolute_exact_residual": "0",
+  "minor_input_rows": [
+    [
+      0,
+      14
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      16
+    ]
+  ],
+  "old_basis_four_by_four_exact_minor": "-34848",
+  "old_vector_spinor_basis": [
+    "BF_old o 11P320 o form2 momentum-linear raw order 0",
+    "BF_old o 11P320 o form2 momentum-linear raw order 1",
+    "BF_old o 11P320 o form2 momentum-linear raw order 2",
+    "W320 interior derivative return o constant form2 source"
+  ],
+  "passed": true,
+  "physical_form2_copy1_generator_charge_rows_checked": 1760,
+  "schema": "direct-p04-w1408-pair-form2-oldcopy-identity-v1",
+  "scope": "Exact identity on all physical form2-copy1 generator/charge inputs at one spatial old-A3 output and p=e0. Typed Spin(10) covariance plus the separately certified cyclicity of this output row extend it to all 3840 spatial outputs at this momentum. It shows the surviving gauge-null two-copy W1408 pair relation adds no spatial old-A3 response beyond the existing W320 first-jet mixed-return envelope. It does not identify the W1408 fields themselves with old gravitino, prove temporal-output equality, other arrows, or off-shell irreducibility.",
+  "selected_spatial_old_A3_output": [
+    [
+      3,
+      4,
+      5
+    ],
+    0
+  ]
+}

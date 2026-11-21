@@ -1,0 +1,117 @@
+{
+  "constant_form_axes": [
+    0,
+    1,
+    2
+  ],
+  "correction_source_pbw_word": 2147483646,
+  "input_sha256": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "target": "8df7eaad37a052aaf66438ba7d184161a9bf474bc10381a9d0c1a5749629c5c5",
+    "translation": "a53d22f86dad4833e72c30563a72b866610eb5cd0e58760b97a8bccf3c7c5be4"
+  },
+  "last_band_nonnull_anchor": {
+    "covector": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "norm_squared": 2,
+    "transverse_form_representation_dimension": 120,
+    "transverse_metric_representation_dimensions": [
+      1,
+      54
+    ],
+    "wedge_row": "-1",
+    "wedge_row_form_mask": 15
+  },
+  "rows": [
+    {
+      "antisymmetric_residual": "0",
+      "form_mask": 7,
+      "p_axis": 2,
+      "untransported_rows": [
+        [
+          0,
+          31,
+          "0",
+          "-1/2"
+        ],
+        [
+          31,
+          0,
+          "0",
+          "-1/2"
+        ]
+      ]
+    },
+    {
+      "antisymmetric_residual": "0",
+      "form_mask": 11,
+      "p_axis": 2,
+      "untransported_rows": [
+        [
+          0,
+          31,
+          "0",
+          "0"
+        ],
+        [
+          31,
+          0,
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "antisymmetric_residual": "0",
+      "form_mask": 7,
+      "p_axis": 3,
+      "untransported_rows": [
+        [
+          0,
+          31,
+          "0",
+          "0"
+        ],
+        [
+          31,
+          0,
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "antisymmetric_residual": "-1",
+      "form_mask": 11,
+      "p_axis": 3,
+      "untransported_rows": [
+        [
+          0,
+          31,
+          "-1/2",
+          "0"
+        ],
+        [
+          31,
+          0,
+          "1/2",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "schema": "11d-uniform-uncurled-form-nonnull-last-band-obstruction-v2",
+  "scope": "The surviving nonnull quotient row excludes transverse three-form input and is inequivalent to both transverse metric types. The full homogeneous last band on every uniform momentum jet therefore has zero ordinary curvature under all three uncurled laws. No arbitrary nonuniform-jet claim is made.",
+  "shared_gauge_twoform_mask": 3
+}

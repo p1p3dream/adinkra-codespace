@@ -1,0 +1,20 @@
+{
+  "reason": "Ordinal 233 exceeded the frozen 32768-column domain limit.",
+  "original_binary_sha256": "127d61820d21de7b31cc8f0921611d69f774563547ef4a7fa3807c9f0667fd3d",
+  "new_binary_sha256": "a8e21d4c507b551893eab121a51a40ca13f9d8c6428c75eb608f8cf1a53fb953",
+  "compile_command": "/usr/local/cuda/bin/nvcc -O3 -std=c++17 -arch=sm_89 -DPA_PROJECTOR_MAX_DOMAIN=40000 -Icuda results/q2_stage/pa_globality_pd16_capacity_v2/common_parent_q1_pa_globality_streamed_source_projectors_cuda.cu cuda/common_parent_q2_dense_basis_cuda.cu -o results/q2_stage/pa_globality_pd16_capacity_v2/pa_globality_projector",
+  "changes": [
+    "Compile-time configurable domain guard; default remains 32768.",
+    "40000-column variant constrained below CUDA grid-y limit.",
+    "Device-memory preflight before sketch allocation, with 1 GiB headroom.",
+    "Runner supports explicit binary path and hash, recorded per status."
+  ],
+  "files": {
+    "cuda/common_parent_q1_pa_globality_streamed_source_projectors_cuda.cu": "14547e370dfb70b3bac2e8bd1d2467a9251d894616f9041b131f9696a0e9139e",
+    "cuda/common_parent_q1_source_spinor_dag_cuda.cu": "87bc7b70fab3f7965b917c76a12af4142920079cb55e6fb1a24742e206b39c1c",
+    "cuda/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "scripts/resume_pa_pd16_tail.py": "407f530ca802d4355b3deb21bcfdc4fa3a96bc92d5a69976c251c0c3eb6591f9"
+  },
+  "validation": "See regressions.json. Mathematical headers and complete payloads compared with fresh runs of the frozen v2 binary; only memory and timing telemetry excluded.",
+  "historical_comparison_note": "An initial comparison to historical ordinal 0 found a v1/v2 format and payload difference. No resume occurred on that comparison. Regression baselines were therefore rerun with the pinned frozen v2 executable to isolate this capacity-only change."
+}

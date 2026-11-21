@@ -1,0 +1,94 @@
+{
+  "X_to_XY_ranks": [
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "aux_solution_sha256": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+  "boundary": "Two exact return covectors per old-metric scalar and STF-hook type at p=e0, plus full constant BF bridge. Other missing field types, gauge quotient and closure remain open.",
+  "gamma_source_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "hook_input_rows": [
+    [
+      [
+        0,
+        1
+      ],
+      0,
+      1,
+      0
+    ],
+    [
+      [
+        1,
+        2
+      ],
+      0,
+      1,
+      31
+    ]
+  ],
+  "hook_return_determinant": "-27/484",
+  "hook_return_matrix": [
+    [
+      "0",
+      "-27/22"
+    ],
+    [
+      "-1/22",
+      "-135/44"
+    ]
+  ],
+  "identity_kernel": [
+    "1",
+    "1",
+    "0",
+    "0",
+    "1"
+  ],
+  "legacy_source_sha256": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+  "old_metric_bf_bridge_sha256": "512f20d07cf35956a013f678cb66710e68bd5fb948250c2981f96c0dfa6fcd3d",
+  "old_metric_coordinate_decomposition": "T=(1/2) sum_a eta_a Hraised_aa; U_ab=11 Hraised_ab-2 delta_ab eta_a T; Hraised_ab=eta_a eta_b Hraw_ab. Old X gives exactly one auxiliary scalar and one auxiliary STF-hook copy.",
+  "one_cell_mutation": {
+    "determinant_after_mutation": "-378/121",
+    "hook_row": 0,
+    "old_return_delta": 1
+  },
+  "passed": true,
+  "scalar_input_rows": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "scalar_return_determinant": "135/242",
+  "scalar_return_matrix": [
+    [
+      "0",
+      "-135/22"
+    ],
+    [
+      "1/11",
+      "135/22"
+    ]
+  ],
+  "schema": "direct-splitting-p04-old-metric-two-arrow-commutant-v1",
+  "script_sha256": "a0bc12bf0e1caf9431067a39546918135421a94c363e2027c8ff20d44b116f03",
+  "unknowns": [
+    "common_F_scalar",
+    "P_oldold",
+    "P_oldaux",
+    "P_auxold",
+    "P_auxaux"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema": "momentum-quartic-935-source-action-gpu-v2",
+  "passed": true,
+  "inputs": [
+    {
+      "path": "cuda/momentum_quartic_935_source_action_v2.cu",
+      "sha256": "93ea9be0308ebde725ede4c5a0f71623874a140b86a894529c2080113eb958ba"
+    },
+    {
+      "path": "docs/constrained-construction-momentum-quartic-935-source-target-frozen-gate-20260913.md",
+      "sha256": "dc4fa7032ad7bfae2aeedc43c4ed9dd62ebae02a183e0fc0853e76f06c5221e3"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_v1/report.json",
+      "sha256": "efd066d9970e2f1ed49494e096e1a0001b5ca220b71e56aa61e7a6faa1437732"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_v1/source_action.bin",
+      "sha256": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930"
+    },
+    {
+      "path": "scripts/export_momentum_quartic_935_source_action_v1.py",
+      "sha256": "53bf81b9e7de628aa4acc044b7d8a73a219cca943a6d2fd951a45337db930f6f"
+    },
+    {
+      "path": "scripts/run_momentum_quartic_935_source_action_v2.py",
+      "sha256": "c15c4f7cd089c386f368c3ff6fbeaae8b81f0cd28a521be72e75d25cc79d1e33"
+    },
+    {
+      "path": "src/eleven_dimensional_second_momentum_remaining_recouplings.rs",
+      "sha256": "5ad56c0c2f1e74598f914f20e2219e8d872791ea2cd53f076a955c5d4ae1ff27"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/input_bindings.json",
+      "sha256": "4f5df004faea351bbf44856d9f402b4ca5d92ef38cd0e0e3897286142da33a80"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/memcheck.json",
+      "sha256": "a6aea2d3e4b323727d3b41c22446a304ca69dfd0a8dc5b66c8b6b756c124c598"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/memcheck.json.bin",
+      "sha256": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/memcheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/normal.json",
+      "sha256": "a6aea2d3e4b323727d3b41c22446a304ca69dfd0a8dc5b66c8b6b756c124c598"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/normal.json.bin",
+      "sha256": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/normal.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/replay.json",
+      "sha256": "a6aea2d3e4b323727d3b41c22446a304ca69dfd0a8dc5b66c8b6b756c124c598"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/replay.json.bin",
+      "sha256": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/replay.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/synccheck.json",
+      "sha256": "a6aea2d3e4b323727d3b41c22446a304ca69dfd0a8dc5b66c8b6b756c124c598"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/synccheck.json.bin",
+      "sha256": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/synccheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "results/momentum_quartic_935_source_action_gpu_v2/validation_report.json",
+      "sha256": "9aa2c532b68de3b4a0ab94df8a5325a7ae78ae029e88bc6f9ead4f8fcb4f90d5"
+    }
+  ],
+  "binary_sha256": "b33cc446881e7bdba89f99e16021dcf7d28de1434969d8f618ef982c22021c68",
+  "python_proposal_payload_match": true,
+  "payload_sha256": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930",
+  "boundary": "Exact GPU Sym^4(V) Chevalley action and harmonic trace export only. No target action, 935 source-target join, coefficient tensor, presentation, or irreducibility claim."
+}

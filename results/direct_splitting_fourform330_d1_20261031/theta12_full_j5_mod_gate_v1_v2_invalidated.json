@@ -1,0 +1,17 @@
+{
+  "bindings": {
+    "theta12_full_j5_exact_pivot_export_v2.json": "1f1d5701e82749c6eb935958d2b6d62551c7c05f19beec0532403e5ef024f76c",
+    "theta12_full_j5_exact_pivot_matrix_v1.tsv": "50faa79fa7d2e2752364b5379ee2af98b6c01a1663a79fe52a2a844c2d189b7a",
+    "theta12_full_j5_mod_gate_v1.json": "fa782393cc3c767e5670f78d713ce2b635366586c9b9ede5bfd2c55da6994358",
+    "theta12_full_j5_mod_gate_v2.json": "774b4f1293e4838d7b5abfe4973ae5ad7f2947bde36bd62a5d26fe8ac64d5823"
+  },
+  "cause": "The frozen j4 modular binary normalizes k5 columns independently. The v1/v2 join appended exact j5 rows without applying the same scale to their j4 prefixes, so each k5 mixed column was mis-typed.",
+  "countercheck": "An independently exact rational pivot export reduced modulo 65521 gives rank559 on the v2 claimed 574x574 pivot square, rather than 574.",
+  "invalidated": [
+    "theta12_full_j5_mod_gate_v1.json",
+    "theta12_full_j5_mod_gate_v2.json"
+  ],
+  "passed": false,
+  "schema": "direct-splitting-fourform330-theta12-full-j5-mod-v1-v2-invalidation-v1",
+  "scope": "All ranks and scalar rowspace interpretations 563/574/574 from v1/v2 are unusable. Exact j5 sector receipts and independent lower j4 results remain separately valid."
+}

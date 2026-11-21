@@ -1,0 +1,49 @@
+{
+  "gauge_inputs": 32768,
+  "input_file": "/tmp/p04_global_full_v1.inputs.i32",
+  "input_file_sha256": "89956d0fec1d843a98033ad962f4788a515e28d038e2e4723f3e99f56b41130f",
+  "input_record_int32": 384,
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_s32_no_derivative_return_survivor_v1.json": "4a0da83b920efea145cf035f9946adefbf774b9ae353207dfa62c583dedad9a6",
+    "scripts/offshell11/direct_p04_s32_extension_separator_v1.py": "21488d1dadcded7cb1406bb4f2355efec7565686ef974860cc005024fea0f9b4",
+    "scripts/offshell11/direct_p04_w320_s32_global_gpu_fixture_v1.py": "e4da16149edf2bde2b928ca166404295f76caaaabf2ef2b023fddada347c3b3a",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "max_abs_input": 3929600,
+  "output_rows": 3840,
+  "output_support_file": "/tmp/p04_global_full_v1.outputs.bin",
+  "output_support_sha256": "c80b44c19867f9cbde5a9dbf1e32d329ab6510db6b4950667d4b3c4364aa3b21",
+  "passed": true,
+  "reverse_inputs": 94368,
+  "schema": "direct-p04-w320-s32-global-gpu-fixture-v1",
+  "scope": "Exact int32 reverse/gauge residual inputs for a CUDA sweep over all 3840 spatial old-A3 output coordinates. Fixture generation checks the previously solved output row. Input generation uses the all11 old scalar gauge correction and the one-W320 plus one-S32 no-derivative-return candidate.",
+  "selected_output": {
+    "bf_cells": [
+      [
+        112,
+        -1
+      ],
+      [
+        151,
+        -1
+      ],
+      [
+        182,
+        -1
+      ]
+    ],
+    "return_charge": 0,
+    "s32_cell": [
+      31,
+      -1
+    ],
+    "triple": [
+      3,
+      4,
+      5
+    ]
+  }
+}

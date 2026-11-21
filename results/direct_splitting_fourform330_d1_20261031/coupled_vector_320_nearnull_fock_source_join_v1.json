@@ -1,0 +1,257 @@
+{
+  "boundary": "Three unconstrained minimal-Fock source columns only. It does not construct the transported coupled kernel, full Fhat(s), integral regular-superfield source, or null image lattice.",
+  "derivative_normalization": "Dtilde=sqrt(2)*Dphysical",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_nearnull_fock_generators_v1.json": "b657e30fe4999bfbee9e03ddb06399c1f918ddefe3a2d46ee3c2d6297f97cd9a",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_nearnull_rotor_v1.json": "2e864a97846f2ce51395f894aedb805bd79bfa50adec646f15b8cee6ae8a6ed2",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_nearnull_fock_source_join_v1.py": "0bf118c214b9cc6fc1f54e8281ae84b8ceca4925a9646635dceab8a4613847ec",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_jet_witness.py": "29fa56131dfa08be6bab80c772ed9aca7e42190012b4e29a48c670cc16d6099d",
+    "scripts/offshell11/direct_splitting_fourform330_scalar_gate.py": "d4dca89b55b33abc0483a3c89fe4f7b3fa9448fd4b5fc9882b6a6c2e8ef5feea",
+    "scripts/offshell11/p06_grade24_h3_f1_probe.py": "a16b2f44dbef2ea3209f4edd26093aff427c806a3606f3ae65841d6d674c524f",
+    "scripts/offshell11/vector_grade14_transverse_scalar_coordinate_charge_dual.py": "2e5a2df8241b00f6baee5d822bb05af5dd7d77f581a1c2c97f1b5a3e8ea7bde3"
+  },
+  "momentum": "p(s)=v1+s*w1 with s=t^2",
+  "passed": true,
+  "probe_columns": [
+    {
+      "L330_coefficients": [
+        [
+          [
+            5866,
+            -2
+          ],
+          [
+            34540,
+            2
+          ],
+          [
+            37624,
+            -2
+          ],
+          [
+            38440,
+            4
+          ],
+          [
+            38635,
+            -1
+          ],
+          [
+            38824,
+            -2
+          ],
+          [
+            40648,
+            2
+          ],
+          [
+            46816,
+            -2
+          ]
+        ],
+        [],
+        [
+          [
+            5866,
+            -2
+          ],
+          [
+            34540,
+            2
+          ],
+          [
+            37624,
+            -2
+          ],
+          [
+            38440,
+            -4
+          ],
+          [
+            38635,
+            1
+          ],
+          [
+            38824,
+            -2
+          ],
+          [
+            40648,
+            2
+          ],
+          [
+            46816,
+            -2
+          ]
+        ]
+      ],
+      "L330_output_keys_by_t_power": [
+        8,
+        0,
+        8
+      ],
+      "T320_output_keys_by_t_power": [
+        176,
+        176
+      ],
+      "divergence_equals_two_L330_checks": 22,
+      "external_fourform_orthonormal_axes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "minus_t_holdout_exact": true,
+      "scalar_degree_at_most_two": true,
+      "source_fock_state": 38632,
+      "target_degree_at_most_one": true
+    },
+    {
+      "L330_coefficients": [
+        [
+          [
+            10644,
+            -4
+          ],
+          [
+            18834,
+            4
+          ],
+          [
+            24966,
+            -4
+          ],
+          [
+            26646,
+            4
+          ],
+          [
+            27606,
+            1
+          ],
+          [
+            28086,
+            -1
+          ],
+          [
+            31134,
+            1
+          ],
+          [
+            59799,
+            -1
+          ]
+        ],
+        [],
+        [
+          [
+            10644,
+            4
+          ],
+          [
+            18834,
+            -4
+          ],
+          [
+            24966,
+            4
+          ],
+          [
+            26646,
+            -4
+          ],
+          [
+            27606,
+            -1
+          ],
+          [
+            28086,
+            1
+          ],
+          [
+            31134,
+            -1
+          ],
+          [
+            59799,
+            1
+          ]
+        ]
+      ],
+      "L330_output_keys_by_t_power": [
+        8,
+        0,
+        8
+      ],
+      "T320_output_keys_by_t_power": [
+        176,
+        176
+      ],
+      "divergence_equals_two_L330_checks": 16,
+      "external_fourform_orthonormal_axes": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "minus_t_holdout_exact": true,
+      "scalar_degree_at_most_two": true,
+      "source_fock_state": 27030,
+      "target_degree_at_most_one": true
+    },
+    {
+      "L330_coefficients": [
+        [],
+        [
+          [
+            34552,
+            4
+          ],
+          [
+            37612,
+            4
+          ],
+          [
+            38122,
+            -4
+          ],
+          [
+            40672,
+            4
+          ],
+          [
+            46792,
+            4
+          ],
+          [
+            54952,
+            -4
+          ]
+        ],
+        []
+      ],
+      "L330_output_keys_by_t_power": [
+        0,
+        6,
+        0
+      ],
+      "T320_output_keys_by_t_power": [
+        176,
+        176
+      ],
+      "divergence_equals_two_L330_checks": 12,
+      "external_fourform_orthonormal_axes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "minus_t_holdout_exact": true,
+      "scalar_degree_at_most_two": true,
+      "source_fock_state": 38632,
+      "target_degree_at_most_one": true
+    }
+  ],
+  "schema": "coupled-vector-320-nearnull-fock-source-join-v1"
+}

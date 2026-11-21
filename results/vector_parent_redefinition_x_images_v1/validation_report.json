@@ -1,0 +1,159 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 3.3534905840060674,
+      "report_sha256": "5b779170217bc8358bc0ae9fe931ebcc3a16999bfa708b8ef10089d488df85da",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "1c7335f1597c4618c3d44932330cac1bf6d3f3d31639ee61e8a1240a43ccb4da",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 6,
+        "ambient_rows": 2780104,
+        "PBW_nodes": 8,
+        "wedge_terms": 34865120,
+        "max_abs": 378000,
+        "full_Bianchi_verified": false,
+        "mixed_normalization_joined": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 1.2211861700052395,
+      "report_sha256": "5b779170217bc8358bc0ae9fe931ebcc3a16999bfa708b8ef10089d488df85da",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "1c7335f1597c4618c3d44932330cac1bf6d3f3d31639ee61e8a1240a43ccb4da",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 6,
+        "ambient_rows": 2780104,
+        "PBW_nodes": 8,
+        "wedge_terms": 34865120,
+        "max_abs": 378000,
+        "full_Bianchi_verified": false,
+        "mixed_normalization_joined": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.5688367849797942,
+      "report_sha256": "5b779170217bc8358bc0ae9fe931ebcc3a16999bfa708b8ef10089d488df85da",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "1c7335f1597c4618c3d44932330cac1bf6d3f3d31639ee61e8a1240a43ccb4da",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 6,
+        "ambient_rows": 2780104,
+        "PBW_nodes": 8,
+        "wedge_terms": 34865120,
+        "max_abs": 378000,
+        "full_Bianchi_verified": false,
+        "mixed_normalization_joined": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.5726405839668587,
+      "report_sha256": "5b779170217bc8358bc0ae9fe931ebcc3a16999bfa708b8ef10089d488df85da",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "1c7335f1597c4618c3d44932330cac1bf6d3f3d31639ee61e8a1240a43ccb4da",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 6,
+        "ambient_rows": 2780104,
+        "PBW_nodes": 8,
+        "wedge_terms": 34865120,
+        "max_abs": 378000,
+        "full_Bianchi_verified": false,
+        "mixed_normalization_joined": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "cuda/vector_parent_highest_support.cuh": "33bdb2cd51148b393b4315e77cd09f9ac3db549ebfe8c49fa1cd2c4e99f456fb",
+    "cuda/vector_parent_redefinition_x_images.cu": "9d34b16dcfc96a989e399cead4189daa5b613a24e70101f8271efc73c91fd95d",
+    "cuda/vector_parent_source_dag.cu": "f9dbe0770bea32722e2fefe905ebadb9379d6664199b2d457dc417d9fae00802",
+    "results/spinor_redefinition_x_highest_v1/10001_copy1_memcheck.json.plan.bin": "d6dc2b3ee6316012dc61214650ad7f58190fd7fa4d60a86082560bb40c802d4a",
+    "results/spinor_redefinition_x_highest_v1/validation_report.json": "fd86a843209861bde05a8a7477dd0323c748b8be4206b65bc458de1bb78e8586",
+    "results/vector_parent_redefinition_highest_v1/00001_copy1_memcheck.json.bin": "40742556a069305d3099f173d6e9e6140b730e7efa2d879834248cf80f81062e",
+    "results/vector_parent_redefinition_highest_v1/00001_copy2_memcheck.json.bin": "14b3a5352b075d22c344da7664e2648f58b05d41b2917f426dfa7ec746eaa1e0",
+    "results/vector_parent_redefinition_highest_v1/01001_copy1_memcheck.json.bin": "46229344196269dfed97bee6ee06772be018bbd160e6359f9a91a8b8094bbd2e",
+    "results/vector_parent_redefinition_highest_v1/01001_copy2_memcheck.json.bin": "4ed7f03330cfd71da18fcba4763ac53c77ac6d72bdf80d7d56a8eb715ff19386",
+    "results/vector_parent_redefinition_highest_v1/10001_copy1_memcheck.json.bin": "2c65b9e6d821e53b80e4ce35cfea5e2853b9a1e7b1308c30428e6b3e9c8e6f39",
+    "results/vector_parent_redefinition_highest_v1/20001_copy1_memcheck.json.bin": "4d95ab1ae768f0f9a54a961fecb02926f73e83175ebef323c7fd7a2425903ccf",
+    "results/vector_parent_redefinition_highest_v1/validation_report.json": "c3f866f27a421b5c551cd2d7f0a46835b2e31ef7378a2f98c35f752e7ebcaee0",
+    "results/vector_parent_redefinition_x_images_v1/probe": "b22a566226273a56ac6efdb2761d2b7a943c9bc12312d77e7a41294d3d14032d",
+    "scripts/run_vector_parent_redefinition_x_images.py": "5a1b2b62f4e82612e5ce8ea277b2100418e365fa340a3135399caed31e6b483c"
+  },
+  "source_column_order": [
+    [
+      "00001",
+      1
+    ],
+    [
+      "00001",
+      2
+    ],
+    [
+      "10001",
+      1
+    ],
+    [
+      "01001",
+      1
+    ],
+    [
+      "01001",
+      2
+    ],
+    [
+      "20001",
+      1
+    ]
+  ],
+  "prototype_only": true,
+  "full_Bianchi_verified": false,
+  "boundary": "X projections of six redefinition sources only. The relative Y normalization and the full redefinition chain identity remain separate gates."
+}

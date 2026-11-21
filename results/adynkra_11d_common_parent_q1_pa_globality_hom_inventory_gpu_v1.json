@@ -1,0 +1,20 @@
+{
+ "schema":"adynkra-11d-pa-globality-hom-inventory-gpu-v1",
+ "passed":true,
+ "device":"NVIDIA GeForce RTX 4090",
+ "branches":{"pD16":{"dimension":430,"by_target_sector":[20,121,132,100,57],"source_labels":32,"source_copies":87},"p2D14":{"dimension":932,"by_target_sector":[26,278,297,222,109],"source_labels":43,"source_copies":118}},
+ "target_sectors":["00001","00011","00101","01001","10001"],
+ "record_count":225,
+ "raw_character_terms":26019840,
+ "unique_character_weights_total":86836,
+ "weyl_terms_per_query":3840,
+ "mutation":{"weyl_sign_flip_detected":true},
+ "payload":{"path":"results/q2_stage/pa_globality_hom_inventory_v1.bin","bytes":4612,"sha256_device":"b569314c0a8919c4f9df1277a0d18ae9371b777d73bee37fea62a498c4355fa3","records_sha256_device":"1a303365dc6b087979f37f5d030e6c636ff1d1be758e38f9b5c42070d8ae8817"},
+ "bindings":{"target_plan_sha256_device":"76325a4ff0cfac00b0ad12e77739a0d31e8f55e194529533ad0d6616ba02946d","cuda_source_sha256_device":"545474b4ff2f9d0ef7f9e24bb856bda485212d370c9feb24c97e5701c101f27a"},
+ "peak_device_bytes":404672766,
+ "wall_seconds":0.223572,
+ "coefficient_projectors_ready":false,
+ "ambient_d_emitter_ready":false,
+ "host_role_counters":{"bulk_read_calls":2,"bulk_write_calls":2,"character_convolution_calls":0,"weyl_extraction_calls":0,"matrix_construction_calls":0,"hash_calls":0},
+ "boundary":"The device proves the complete isotypic Hom multiplicities 430 and 932 and emits their copy-resolved target-sector inventory. Explicit source-fixture Clebsch projectors and the 1362x30 differential remain fail closed."
+}

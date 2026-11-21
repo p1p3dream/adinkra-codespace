@@ -1,0 +1,91 @@
+{
+  "schema": "11d-weight4-gravitino-extraction-hom-inventory-v1",
+  "scope": "Complexified Lorentz Hom dimensions. Basis realization and gauge rank still need coefficient checks in consistent spinor conventions.",
+  "grading": "w(H)=0, w(Psi)=w(D)=1, w(p)=2; metric lift adds one unit",
+  "operators": {
+    "weight4_gravitino_potential": {
+      "H320_D4_p0": {
+        "32": 3,
+        "320": 10
+      },
+      "H320_D2_p1": {
+        "32": 7,
+        "320": 13
+      },
+      "H320_D0_p2": {
+        "32": 1,
+        "320": 2
+      },
+      "Psi_D3_p0": {
+        "32": 1,
+        "320": 0
+      },
+      "Psi_D1_p1": {
+        "32": 1,
+        "320": 1
+      }
+    },
+    "weight2_spinor_gradient_ambiguity": {
+      "H320_D2_p0": {
+        "32": 2
+      },
+      "H320_D0_p1": {
+        "32": 1
+      },
+      "Psi_D1_p0": {
+        "32": 1
+      }
+    },
+    "weight5_vector_parameter_gravitino_variation": {
+      "XiV_D5_p0": {
+        "32": 1,
+        "320": 2
+      },
+      "XiV_D3_p1": {
+        "32": 3,
+        "320": 5
+      },
+      "XiV_D1_p2": {
+        "32": 2,
+        "320": 3
+      }
+    },
+    "weight3_vector_parameter_spinor_gradient": {
+      "XiV_D3_p0": {
+        "32": 1
+      },
+      "XiV_D1_p1": {
+        "32": 2
+      }
+    },
+    "weight2_gravitino_previous_calibration": {
+      "H320_D2_p0": {
+        "32": 2,
+        "320": 5
+      },
+      "H320_D0_p1": {
+        "32": 1,
+        "320": 1
+      },
+      "Psi_D1_p0": {
+        "32": 1,
+        "320": 0
+      }
+    }
+  },
+  "weight4_potential_dimension": 39,
+  "weight4_gradient_dimension": 4,
+  "weight4_nonzero_curl_operator_space_dimension": 35,
+  "gauge_variation_potential_space_dimension": 16,
+  "gauge_variation_gradient_space_dimension": 3,
+  "gauge_variation_curl_envelope_dimension": 13,
+  "wedge_spinor_dimensions": {
+    "0": 1,
+    "1": 32,
+    "2": 496,
+    "3": 4960,
+    "4": 35960,
+    "5": 201376
+  },
+  "weight2_independent_count_calibration": 10
+}

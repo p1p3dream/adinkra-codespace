@@ -1,0 +1,60 @@
+{
+  "bindings": {
+    "docs/adynkra-11d-smaller-graviton-two-constraint-proof-20260913.md": "4062a2e7d8df13a09307577345099c6c1c383970e2f06f27cae9afda849ab981",
+    "docs/constrained-construction-physical-socle-actual-two-constraint-bridge-20260913.md": "b822d40676463c27d05e462fe134f129dd9c6f316983889f676e2bad0085c00c",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_constraint_visibility_v1.py": "303bbbe8b44a7263bff4c3d3bc23e76bdfb7260bd0340de211d0d0a436c4c9a8"
+  },
+  "boundary": "A necessary lower bound on when old constraints can first act on this formal theta ladder, not an evaluation of M_sigma or N_old. The new vector parent needs its own source typing.",
+  "momentum_scaling": "p=t p0, D=partial_theta+t B(p0)theta",
+  "old_constraint_visibility": {
+    "M_sigma": {
+      "first_possible_total_t_power": 14,
+      "source_ladder_k0_to_k15_minimums": {
+        "0": 14,
+        "1": 14,
+        "10": 14,
+        "11": 14,
+        "12": 14,
+        "13": 14,
+        "14": 14,
+        "15": 15,
+        "2": 14,
+        "3": 14,
+        "4": 14,
+        "5": 14,
+        "6": 14,
+        "7": 14,
+        "8": 14,
+        "9": 14
+      },
+      "weighted_degree": 30
+    },
+    "N_old": {
+      "first_possible_total_t_power": 23,
+      "source_ladder_k0_to_k15_minimums": {
+        "0": 23,
+        "1": 23,
+        "10": 23,
+        "11": 23,
+        "12": 23,
+        "13": 23,
+        "14": 23,
+        "15": 23,
+        "2": 23,
+        "3": 23,
+        "4": 23,
+        "5": 23,
+        "6": 23,
+        "7": 23,
+        "8": 23,
+        "9": 23
+      },
+      "weighted_degree": 48
+    }
+  },
+  "operator_monomial": "D^m p^q with weighted degree w=m+2q",
+  "passed": true,
+  "proof": "For a term starting at theta degree d=2+2k, r raising D pieces give final degree d+2r-m, so a nonzero term requires r>=max(0,(m-d)/2). Its t exponent is k+q+r and is therefore at least w/2-1.",
+  "schema": "direct-splitting-coupled-vector-320-constraint-visibility-v1",
+  "source_ladder": "sum_k t^k a_k, theta-degree(a_k)=2+2k"
+}

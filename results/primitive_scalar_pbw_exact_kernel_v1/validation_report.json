@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.6829065640340559,
+      "report_sha256": "f2728e15ee7b170b2dd9d5e787258b40288f7f0c1f547a07f12c9df250ba4bb2",
+      "log_sha256": "474d6e8420202fc955b5765eb50f282bd7aea3e33eab12e9d69c66f2e77ed532",
+      "payload_sha256": "1c7e251fae6ce585d02e6f256d05f3b0b5434558d5a05ae8f24dc2aa063981c6",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "rational_reconstruction_failures": 0,
+        "integer_kernel_residuals": 0,
+        "rank_modulus": 2147483647,
+        "modular_rank": 23276,
+        "independent_integer_kernel_vectors": 42260,
+        "max_kernel_coefficient": 102,
+        "max_column_denominator": 36,
+        "integer_product_checks": 3140062,
+        "nonzero_matrix_controls": 747372,
+        "exact_characteristic_zero_rank": 23276,
+        "exact_kernel_certified": true,
+        "local_superfield_reduction_certified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.41367351601365954,
+      "report_sha256": "f2728e15ee7b170b2dd9d5e787258b40288f7f0c1f547a07f12c9df250ba4bb2",
+      "log_sha256": "474d6e8420202fc955b5765eb50f282bd7aea3e33eab12e9d69c66f2e77ed532",
+      "payload_sha256": "1c7e251fae6ce585d02e6f256d05f3b0b5434558d5a05ae8f24dc2aa063981c6",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "rational_reconstruction_failures": 0,
+        "integer_kernel_residuals": 0,
+        "rank_modulus": 2147483647,
+        "modular_rank": 23276,
+        "independent_integer_kernel_vectors": 42260,
+        "max_kernel_coefficient": 102,
+        "max_column_denominator": 36,
+        "integer_product_checks": 3140062,
+        "nonzero_matrix_controls": 747372,
+        "exact_characteristic_zero_rank": 23276,
+        "exact_kernel_certified": true,
+        "local_superfield_reduction_certified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.23686123604420573,
+      "report_sha256": "f2728e15ee7b170b2dd9d5e787258b40288f7f0c1f547a07f12c9df250ba4bb2",
+      "log_sha256": "ea724e6eee2e6fdfcdb112f154b069d1a84b4d1c14175967d43a87fec9b5ada3",
+      "payload_sha256": "1c7e251fae6ce585d02e6f256d05f3b0b5434558d5a05ae8f24dc2aa063981c6",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "rational_reconstruction_failures": 0,
+        "integer_kernel_residuals": 0,
+        "rank_modulus": 2147483647,
+        "modular_rank": 23276,
+        "independent_integer_kernel_vectors": 42260,
+        "max_kernel_coefficient": 102,
+        "max_column_denominator": 36,
+        "integer_product_checks": 3140062,
+        "nonzero_matrix_controls": 747372,
+        "exact_characteristic_zero_rank": 23276,
+        "exact_kernel_certified": true,
+        "local_superfield_reduction_certified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.2378808709909208,
+      "report_sha256": "f2728e15ee7b170b2dd9d5e787258b40288f7f0c1f547a07f12c9df250ba4bb2",
+      "log_sha256": "ea724e6eee2e6fdfcdb112f154b069d1a84b4d1c14175967d43a87fec9b5ada3",
+      "payload_sha256": "1c7e251fae6ce585d02e6f256d05f3b0b5434558d5a05ae8f24dc2aa063981c6",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "rational_reconstruction_failures": 0,
+        "integer_kernel_residuals": 0,
+        "rank_modulus": 2147483647,
+        "modular_rank": 23276,
+        "independent_integer_kernel_vectors": 42260,
+        "max_kernel_coefficient": 102,
+        "max_column_denominator": 36,
+        "integer_product_checks": 3140062,
+        "nonzero_matrix_controls": 747372,
+        "exact_characteristic_zero_rank": 23276,
+        "exact_kernel_certified": true,
+        "local_superfield_reduction_certified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/primitive_scalar_pbw_exact_kernel.cu": "4e2ccf1923ae02da6671c11cf42118207891b3b142409c4c6add134af468e9ee",
+    "results/primitive_scalar_pbw_exact_kernel_v1/probe": "8496460f18a364f36d53479652f5f3924a603ad64668220bcc9b77392575e481",
+    "scripts/run_primitive_scalar_pbw_exact_kernel.py": "edfae10bd49b78b85edec46bffc59e6c3b4c1db6a833c2ac25f8a1a20c908797",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/primitive_scalar_pbw_v2/validation_report.json": "0e099369cd693ddedf3270cb519878724f466e01c04372a12b71d0cb34d0356d",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "exact_integer_kernel": true,
+  "irreducibility_proved": false
+}

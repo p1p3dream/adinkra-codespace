@@ -1,0 +1,33 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_first_lift_witness_v1.json": "cb41791040b05d0a432529aa71990aed3d370236b0ca3f041ab1c1d4d0ce16ae",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_transverse_first_lift_v1.json": "5467304a0848af61bc6b4a42331fe3b5055ecc0fd80e17c9d168542aa8579ab5",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_selected_columns.json.gz": "5e4759ec829e1ce3d96560336a0f4f1b9ea118803c4d36998e8e7f23640e5a7c",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_transverse_pure_second_screen_v1.py": "3bbc3de9507453c0acd9d4b3d39451aebbe525f1f3813b261c6aeede0e3f682a"
+  },
+  "boundary": "Selected necessary screen only for the pure s-squared second momentum equation. Old four-form theta6 corrections only; vector corrections and homogeneous first-lift freedom are not screened. Even zero rank growth is not a full lift.",
+  "first_lift_source_records": [
+    226736
+  ],
+  "integer_scale": 5760,
+  "momentum_family": "p(s)=v1+s w1; coefficient s^2",
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_pure_second_selected_v1.json.gz",
+  "payload_sha256": "445f0e4198f151cdbca039b57d3f8057d132972576e494dcde02ce002e4a2921",
+  "pure_defect": "D1(w1) a1(w1)",
+  "raw_action_records": 34378432,
+  "schema": "direct-splitting-coupled-vector-320-transverse-pure-second-screen-v1",
+  "selected_nonzero_target_keys": 3223,
+  "two_prime_old_fourform_theta6_rank": {
+    "65521": {
+      "new_direction": 0,
+      "old_rank": 82,
+      "with_pure_defect": 82
+    },
+    "65537": {
+      "new_direction": 0,
+      "old_rank": 82,
+      "with_pure_defect": 82
+    }
+  }
+}

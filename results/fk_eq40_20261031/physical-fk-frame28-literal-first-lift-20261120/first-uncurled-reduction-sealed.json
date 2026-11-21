@@ -1,0 +1,38 @@
+{
+  "compact_metric": {
+    "charge_unitary": true,
+    "compact_gammas": 11,
+    "component_metric_cokernel_positive_lower_bounds": {
+      "degree27": 22,
+      "degree29": 26
+    },
+    "exact_independent_metric_lifts_for_H28_H26": true,
+    "gamma_trace_projector_rank": 32,
+    "partial_transpose_identity_cells": 123904
+  },
+  "exact_correction_target_cells": {
+    "imag": {
+      "h27": 1164,
+      "h29": 0,
+      "v30": 0
+    },
+    "real": {
+      "h27": 0,
+      "h29": 729,
+      "v30": 4045
+    }
+  },
+  "input_sha256": {
+    "correction-stage.json": "f22e265bcb3e2b0696fc97e654480787c15db9ce1316e1dc4fbbb305af2de1d1",
+    "independent-target-calibration.json": "299365eeb2b8d61b356dcd2b47e52051ea8e606361027745626db5988857ef3f",
+    "intrinsic-head-and-Ward-residuals.json.gz": "e089562d6a8644e268459ceacfa34359e429601a908a6c47e6feb0a7d1111889",
+    "sealed.json": "9f2b4f2ea668c3acc717b64e996c8a264b256be7277230683f27bd7e3a512aa4",
+    "source-head.json": "878131f71b8c69ba688abaf39377815636fa50b7e33a0ba738179b51527165a0",
+    "uncurled-correction-targets.json": "66f53b7c1036235d3ae4a5a4551933bdb2ba0c149b03ea256bcc96605452a288"
+  },
+  "literal_H28_terms": 540,
+  "literal_H30_terms": 21,
+  "remaining_test": "simultaneous literal H26 plus scale27 image in (metric27, spinor30) modulo the fixed null-direction actual gradients",
+  "schema": "11d-frozen-frame28-source-head-first-uncurled-reduction-v1",
+  "scope": "Uncurled first-order reduction for a chosen literal head; no simultaneous source lift or independent K claimed."
+}

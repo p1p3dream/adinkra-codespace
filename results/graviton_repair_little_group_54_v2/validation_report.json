@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 15.793845970008988,
+      "report_sha256": "8e7689cbebe9b46ba12db18530886eaad179775c0d8492e35325e25efaf4c154",
+      "log_sha256": "ac8b62f14623b3a0f4b591a77ec834b662b9f2a0177473565e080a836f545ac4",
+      "payload_sha256": "a24ec8d124579b26f9dce6fb7fe1bd1f356a81f02fb65c1e2d361b418ba8bad9",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "nonzero_54_vectors": 8,
+        "short_root_checks": 824186,
+        "positive_long_root_checks": 4858016,
+        "mutation_terms": 226,
+        "max_abs": 8533644,
+        "max_raw": 345814560,
+        "source_intertwiners_joined": false,
+        "constraint_kernel_conditions_solved": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 2.6089802580536343,
+      "report_sha256": "8e7689cbebe9b46ba12db18530886eaad179775c0d8492e35325e25efaf4c154",
+      "log_sha256": "ac8b62f14623b3a0f4b591a77ec834b662b9f2a0177473565e080a836f545ac4",
+      "payload_sha256": "a24ec8d124579b26f9dce6fb7fe1bd1f356a81f02fb65c1e2d361b418ba8bad9",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "nonzero_54_vectors": 8,
+        "short_root_checks": 824186,
+        "positive_long_root_checks": 4858016,
+        "mutation_terms": 226,
+        "max_abs": 8533644,
+        "max_raw": 345814560,
+        "source_intertwiners_joined": false,
+        "constraint_kernel_conditions_solved": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 1.031726491986774,
+      "report_sha256": "8e7689cbebe9b46ba12db18530886eaad179775c0d8492e35325e25efaf4c154",
+      "log_sha256": "bd1f93c15db335234041a1942864deed9bf4d28cc1a1e978aeec36862c54106b",
+      "payload_sha256": "a24ec8d124579b26f9dce6fb7fe1bd1f356a81f02fb65c1e2d361b418ba8bad9",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "nonzero_54_vectors": 8,
+        "short_root_checks": 824186,
+        "positive_long_root_checks": 4858016,
+        "mutation_terms": 226,
+        "max_abs": 8533644,
+        "max_raw": 345814560,
+        "source_intertwiners_joined": false,
+        "constraint_kernel_conditions_solved": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 1.025513390020933,
+      "report_sha256": "8e7689cbebe9b46ba12db18530886eaad179775c0d8492e35325e25efaf4c154",
+      "log_sha256": "bd1f93c15db335234041a1942864deed9bf4d28cc1a1e978aeec36862c54106b",
+      "payload_sha256": "a24ec8d124579b26f9dce6fb7fe1bd1f356a81f02fb65c1e2d361b418ba8bad9",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "nonzero_54_vectors": 8,
+        "short_root_checks": 824186,
+        "positive_long_root_checks": 4858016,
+        "mutation_terms": 226,
+        "max_abs": 8533644,
+        "max_raw": 345814560,
+        "source_intertwiners_joined": false,
+        "constraint_kernel_conditions_solved": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/graviton_repair_little_group_54_v2.cu": "5363f9e19fa36049fe12e36c5be513835a3fab000b5cd1724c068b2c701cfc3f",
+    "results/graviton_repair_little_group_54_v2/probe": "61a490252435ba1d4266e15a7a06681ec49cc5cccd521808e969a3eec7154169",
+    "scripts/run_graviton_repair_little_group_54_v2.py": "3edd6716ea0fe3eabcde353f464462eee69f75a50a7dcb67243c68e74cbe1073",
+    "results/graviton_repair_target_seeds_v1/device.json.bin": "82d35901dc77cfda838a914874f757d88ba40cca61fe282415cb4aee8707c025",
+    "results/graviton_repair_target_seeds_v1/sealed_report.json": "5df6a9fc11ede5946b76706a2095b3473609a0671a4ee74bf5a36b0acade12bc",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "graviton_repair_little_group_54_verified": true,
+  "constraint_kernel_conditions_solved": false,
+  "irreducibility_proved": false
+}

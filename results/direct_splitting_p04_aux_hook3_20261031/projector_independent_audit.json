@@ -1,0 +1,70 @@
+{
+  "ambient_dimension": 1815,
+  "checks": [
+    {
+      "idempotence_scale": 36,
+      "input": [
+        0,
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "max_abs": 27,
+      "support": 4,
+      "trace_checks": 55,
+      "wedge_checks": 330
+    },
+    {
+      "idempotence_scale": 36,
+      "input": [
+        0,
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "max_abs": 32,
+      "support": 9,
+      "trace_checks": 55,
+      "wedge_checks": 330
+    },
+    {
+      "idempotence_scale": 36,
+      "input": [
+        6,
+        [
+          4,
+          7,
+          10
+        ]
+      ],
+      "max_abs": 27,
+      "support": 4,
+      "trace_checks": 55,
+      "wedge_checks": 330
+    },
+    {
+      "idempotence_scale": 36,
+      "input": [
+        10,
+        [
+          0,
+          5,
+          9
+        ]
+      ],
+      "max_abs": 27,
+      "support": 4,
+      "trace_checks": 55,
+      "wedge_checks": 330
+    }
+  ],
+  "hook_dimension": 1430,
+  "passed": true,
+  "schema": "p04-aux-hook3-abstract-projector-independent-v1",
+  "scope": "Independent abstract Euclideanized tensor check of Young alternation, tracefree condition, and H^2=36H on four basis inputs. Lorentz/Clifford typing of X and Y remains a separate gate.",
+  "source_sha256": "9ca1cb0f38166b42b68ece0d6e84fe99321c4b4ab2b99ea2864022c07b719e9a"
+}
