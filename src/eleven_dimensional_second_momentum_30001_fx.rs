@@ -1188,6 +1188,74 @@ where
     )
 }
 
+#[cfg(feature = "fk-primal-p3")]
+pub(crate) fn canonical_resident_reciprocal_words(
+    local_ordinal: usize,
+) -> io::Result<(String, Vec<Vec<([usize; 2], i64)>>)> {
+    let p=prepare_gpu_column(local_ordinal)?;
+    if p.preflight.local_column_ordinal!=local_ordinal || p.raising_residuals!=[0;5]
+        || p.words.len()!=p.reciprocal_by_word.len()
+    {
+        return Err(io::Error::other("canonical (30001) reciprocal preflight changed"));
+    }
+    Ok((p.preflight.reciprocal_map_sha256,p.reciprocal_by_word))
+}
+
+#[cfg(feature = "fk-primal-p3")]
+pub(crate) fn visit_resident_terminal_range<H, U, L, F>(
+    expected: &SecondMomentum30001GpuColumnPreflight,
+    begin: usize,
+    end: usize,
+    upload: U,
+    lower: L,
+    mut terminal: F,
+) -> io::Result<()>
+where
+    U: FnOnce(
+        &crate::eleven_dimensional_level16_couplings::CanonicalSparseHighest64,
+    ) -> io::Result<H>,
+    L: FnMut(&H, &[u8], &mut i128) -> io::Result<H>,
+    F: FnMut(usize, &H, &[([usize; 2], i64)]) -> io::Result<u64>,
+{
+    use crate::eleven_dimensional_level16_couplings::CoupledWordStateEvent;
+    if begin >= end || end > expected.pbw_word_count {
+        return Err(io::Error::other("resident (30001) word range is invalid"));
+    }
+    let p = prepare_gpu_column(expected.local_column_ordinal)?;
+    if p.preflight != *expected || p.raising_residuals != [0; 5] {
+        return Err(io::Error::other("resident (30001) source identity changed"));
+    }
+    let mut next = begin;
+    let accounting = crate::eleven_dimensional_level16_couplings::
+        visit_second_momentum_30001_descendant_handles_range(
+            &p.abstract_certificate, p.fixture.copy, p.fixture.artifact, 2,
+            p.fixture.bytes, &p.source_fixture_sha256, &p.coupled_map_sha256,
+            &p.words, begin, end, upload, lower, |event| {
+                if let CoupledWordStateEvent::State { ordinal, state } = event {
+                    if ordinal != next || ordinal >= end {
+                        return Err(io::Error::other("resident (30001) terminal order changed"));
+                    }
+                    next += 1;
+                    terminal(ordinal, state, &p.reciprocal_by_word[ordinal])
+                } else { Ok(0) }
+            },
+        )?;
+    if next != end
+        || accounting.requested_pbw_words != end - begin
+        || accounting.source_dynkin_label != expected.source_dynkin_label
+        || accounting.source_copy != expected.source_copy
+        || accounting.source_fixture != expected.source_fixture
+        || accounting.source_fixture_sha256 != expected.source_fixture_sha256
+        || accounting.coupled_map_sha256 != expected.source_map_sha256
+        || !accounting.checkpoint_hash_parity_verified
+    {
+        return Err(io::Error::other(
+            "resident (30001) terminal accounting changed",
+        ));
+    }
+    Ok(())
+}
+
 pub(crate) fn visit_gpu_column_word_contribution_events_from_handles<H, U, L, D, F>(
     expected_preflight: &SecondMomentum30001GpuColumnPreflight,
     word_ordinal: usize,

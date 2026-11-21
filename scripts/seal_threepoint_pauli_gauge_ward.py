@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Bind the two-structure Pauli on-shell gauge Ward certificate."""
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+records = {}
+cache = {}
+
+def bind(path, expected=None):
+    st = path.stat()
+    key = (st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, st.st_ctime_ns)
+    if key not in cache:
+        with path.open('rb') as stream:
+            digest = hashlib.file_digest(stream, 'sha256').hexdigest()
+        after = path.stat()
+        if key != (after.st_dev, after.st_ino, after.st_size, after.st_mtime_ns, after.st_ctime_ns):
+            raise ValueError('Changed during hashing: ' + str(path))
+        cache[key] = digest
+    digest = cache[key]
+    if expected is not None and digest != expected:
+        raise ValueError('Input hash mismatch: ' + str(path))
+    name = str(path.relative_to(ROOT))
+    if name in records and records[name] != digest:
+        raise ValueError('Conflicting binding')
+    records[name] = digest
+    return digest
+
+prior_path = ROOT / 'results/scalar_polynomial_obstruction_and_threepoint_frames_v1/report.json'
+prior = json.loads(prior_path.read_text())
+if not prior['passed']:
+    raise ValueError('Prior receipt missing')
+bind(prior_path)
+for name, digest in prior['artifacts'].items():
+    bind(ROOT / name, digest)
+for family in ('threepoint_pauli_gauge_ward_v1',):
+    folder = ROOT / 'results' / family
+    report = folder / 'validation_report.json'
+    value = json.loads(report.read_text())
+    if not value['passed'] or [s['mode'] for s in value['stages']] != ['memcheck', 'synccheck', 'device', 'replay']:
+        raise ValueError('Missing validation')
+    bind(report)
+    for name, digest in value['source_and_binary_hashes'].items():
+        bind(ROOT / name, digest)
+    for stage in value['stages']:
+        for ext, key in (('.json', 'report_sha256'), ('.log', 'log_sha256'), ('.json.bin', 'payload_sha256')):
+            bind(folder / (stage['mode'] + ext), stage[key])
+bind(ROOT / 'docs/adynkra-11d-threepoint-pauli-gauge-ward-proof-20260913.md')
+bind(Path(__file__).resolve())
+result = json.loads((ROOT / 'results/threepoint_pauli_gauge_ward_v1/device.json').read_text())
+if result['bad'] or result['proportionality_residuals'] or result['fitted_y_over_x'] != [-1, 1] or not result['nonzero_wrong_coefficient_controls']:
+    raise ValueError('Incomplete Pauli coefficient witness')
+value = {
+    'passed': True,
+    'schema': 'threepoint-pauli-gauge-ward-v1',
+    'receipt_kind': 'Artifact binding for exact GPU witnesses and written proof, not an automated formal proof checker',
+    'new_gpu_validation_stages': 4,
+    'complex_ward_rows': 344064,
+    'declared_pauli_ansatz_dimension': 2,
+    'surviving_coefficient_dimension': 1,
+    'relative_rank_two_to_rank_six_coefficient': 12,
+    'generic_noncollinear_orbit_extension_analytic': True,
+    'all_pauli_tensor_structures_classified': False,
+    'overall_pauli_coupling_fixed': False,
+    'chern_simons_coupling_derived': False,
+    'full_supersymmetric_cubic_verified': False,
+    'irreducibility_proved': False,
+    'artifacts': dict(sorted(records.items())),
+}
+output = ROOT / 'results/threepoint_pauli_gauge_ward_v1/sealed_report.json'
+output.parent.mkdir(exist_ok=True)
+encoded = json.dumps(value, indent=2) + '\n'
+if output.exists():
+    if output.read_text() != encoded:
+        raise ValueError('Refusing to replace a different seal')
+else:
+    tmp = output.with_suffix('.json.tmp')
+    tmp.write_text(encoded)
+    tmp.replace(output)
+print('THREEPOINT_PAULI_GAUGE_WARD_SEALED', bind(output), 'artifacts', len(value['artifacts']))

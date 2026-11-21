@@ -98,6 +98,22 @@ pub(crate) struct PreparedColumnGroup {
     pub singleton_fallback: bool,
 }
 
+impl PreparedColumnGroup {
+    /// Rebind an already checked exact source plan to another modular backend.
+    /// Source fixtures, PBW words and reciprocal maps do not depend on the prime.
+    pub(crate) fn with_runtime(&self, runtime: GroupRuntimeIdentity) -> Result<Self, String> {
+        if !GPU_FX_PRIMES.contains(&runtime.prime) {
+            return Err("group prime is not one of the pinned exact primes".to_string());
+        }
+        validate_sha256("static semantic", &runtime.static_semantic_sha256)?;
+        validate_sha256("flat plan", &runtime.flat_plan_sha256)?;
+        let mut group = self.clone();
+        group.runtime = runtime;
+        group.group_id = group_identity_sha256(&group);
+        Ok(group)
+    }
+}
+
 /// Prime-independent identity for one exact source traversal. Plans with this
 /// digest can share PBW lowering, exact term hashing, lane reduction, and key
 /// union while retaining independent modular contraction contexts.
@@ -139,6 +155,29 @@ pub(crate) fn source_group_identity_sha256(group: &PreparedColumnGroup) -> Strin
     hash.update((group.active_columns as u64).to_le_bytes());
     hash.update([u8::from(group.singleton_fallback)]);
     format!("{:x}", hash.finalize())
+}
+
+/// Restrict an already certified canonical group to an ordered set of
+/// columns. Producers still preflight the canonical group before this
+/// operation; it does not make arbitrary column groups legal.
+#[cfg(feature = "fk-primal-p3")]
+pub(crate) fn restrict_prepared_group(
+    mut group: PreparedColumnGroup,
+    ordinals: &[usize],
+) -> Result<PreparedColumnGroup, String> {
+    let kept = group.members.iter().filter(|m| ordinals.contains(&m.global_ordinal))
+        .cloned().collect::<Vec<_>>();
+    if kept.is_empty() || kept.iter().map(|m| m.global_ordinal).ne(ordinals.iter().copied()) {
+        return Err("requested support is not an ordered subset of its preflight group".into());
+    }
+    group.ordered_local_ordinals=kept.iter().map(|m| m.local_ordinal).collect();
+    group.ordered_global_ordinals=ordinals.to_vec();
+    group.ordered_source_copies=kept.iter().map(|m| m.source_copy).collect();
+    group.active_columns=kept.len();
+    group.singleton_fallback=kept.len()==1;
+    group.members=kept;
+    group.group_id=group_identity_sha256(&group);
+    Ok(group)
 }
 
 pub(crate) fn multi_prime_group_identity_sha256(
@@ -1044,7 +1083,7 @@ pub(crate) struct GroupWordOrchestrationConfig {
     pub aggregate_host_payload_cap_bytes: u64,
 }
 
-#[derive(Clone, Debug, Eq, PartialEq, Serialize, Deserialize)]
+#[derive(Clone, Debug, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub(crate) struct GroupWordOrchestrationReport {
     pub schema_version: String,
@@ -1057,6 +1096,17 @@ pub(crate) struct GroupWordOrchestrationReport {
     pub union_batches: u64,
     pub raw_terms_per_column: Vec<u64>,
     pub aggregate_host_payload_cap_bytes: u64,
+    // Local coordinator timings are not part of the replay ABI.
+    #[serde(skip)]
+    pub coordinator: GroupWordCoordinatorTiming,
+}
+
+#[derive(Clone, Debug, Default)]
+pub(crate) struct GroupWordCoordinatorTiming {
+    pub lane_receive_wait: std::time::Duration,
+    pub lane_reduce: std::time::Duration,
+    pub exact_union_build: std::time::Duration,
+    pub union_consumer: std::time::Duration,
 }
 
 enum LaneSourceMessage {
@@ -1197,6 +1247,7 @@ where
     let mut global_batch_ordinal = config.first_global_batch_ordinal;
     let mut union_batches = 0_u64;
     let mut total_raw_terms = vec![0_u64; plan.active_columns];
+    let mut coordinator = GroupWordCoordinatorTiming::default();
 
     for word_ordinal in config.start_word_ordinal..config.end_word_ordinal_exclusive {
         let mut word_raw_terms = vec![0_u64; plan.active_columns];
@@ -1262,10 +1313,12 @@ where
                     if complete[lane] {
                         continue;
                     }
-                    match receivers[lane]
+                    let receive_start = std::time::Instant::now();
+                    let message = receivers[lane]
                         .recv()
-                        .map_err(|_| "group lane source ended without completion".to_string())?
-                    {
+                        .map_err(|_| "group lane source ended without completion".to_string())?;
+                    coordinator.lane_receive_wait += receive_start.elapsed();
+                    match message {
                         LaneSourceMessage::RawBatch(raw) => {
                             received_batch = true;
                             raw_by_lane[lane] = raw;
@@ -1306,8 +1359,11 @@ where
                     total_raw_terms[lane] = total_raw_terms[lane]
                         .checked_add(count)
                         .ok_or_else(|| "group raw lane count overflow".to_string())?;
+                    let reduce_start = std::time::Instant::now();
                     reduced_by_lane.push(reduce_raw_lane_batch(raw, reduced_lane_bytes)?);
+                    coordinator.lane_reduce += reduce_start.elapsed();
                 }
+                let union_start = std::time::Instant::now();
                 let mut union = ExactUnionBatcher::new_from_batch_ordinal(
                     batch_group_id,
                     &reduced_by_lane,
@@ -1315,7 +1371,12 @@ where
                     union_host_cap,
                     global_batch_ordinal,
                 )?;
-                while let Some(batch) = union.next_batch()? {
+                coordinator.exact_union_build += union_start.elapsed();
+                loop {
+                    let next_start = std::time::Instant::now();
+                    let batch = union.next_batch()?;
+                    coordinator.exact_union_build += next_start.elapsed();
+                    let Some(batch) = batch else { break };
                     global_batch_ordinal = batch
                         .telemetry
                         .batch_ordinal
@@ -1324,7 +1385,9 @@ where
                     union_batches = union_batches
                         .checked_add(1)
                         .ok_or_else(|| "group union batch count overflow".to_string())?;
+                    let consumer_start = std::time::Instant::now();
                     consume_union(word_ordinal, raw_counts.clone(), batch)?;
+                    coordinator.union_consumer += consumer_start.elapsed();
                 }
             }
             Ok(())
@@ -1347,6 +1410,7 @@ where
         union_batches,
         raw_terms_per_column: total_raw_terms,
         aggregate_host_payload_cap_bytes: config.aggregate_host_payload_cap_bytes,
+        coordinator,
     })
 }
 
@@ -1761,6 +1825,34 @@ mod tests {
     }
 
     #[test]
+    fn shared_source_preflight_rebinds_to_the_original_per_prime_identity() {
+        let members = fake_preflights();
+        let first =
+            build_group_identity(GpuFxTranche::Two0001, members.clone(), runtime()).unwrap();
+        for (slot, prime) in GPU_FX_PRIMES.into_iter().enumerate() {
+            let new_runtime = GroupRuntimeIdentity {
+                prime,
+                static_semantic_sha256: format!("{slot:064x}"),
+                flat_plan_sha256: format!("{:064x}", slot + 10),
+            };
+            let shared = first.with_runtime(new_runtime.clone()).unwrap();
+            let independent =
+                build_group_identity(GpuFxTranche::Two0001, members.clone(), new_runtime).unwrap();
+            assert_eq!(shared, independent);
+            assert_eq!(
+                source_group_identity_sha256(&first),
+                source_group_identity_sha256(&shared)
+            );
+        }
+        let mut invalid = runtime();
+        invalid.prime = 17;
+        assert!(first.with_runtime(invalid).is_err());
+        let mut invalid = runtime();
+        invalid.flat_plan_sha256.pop();
+        assert!(first.with_runtime(invalid).is_err());
+    }
+
+    #[test]
     fn multi_prime_identity_uses_canonical_prime_index_order_and_binds_runtime() {
         let members = fake_preflights();
         let plans = GPU_FX_PRIMES
@@ -1845,6 +1937,12 @@ mod tests {
             .unwrap();
             assert_eq!(report.next_word_ordinal, 2);
             assert_eq!(report.raw_terms_per_column, vec![4; width]);
+            let replay_payload = serde_json::to_value(&report).unwrap();
+            assert!(replay_payload.get("coordinator").is_none());
+            let restored: GroupWordOrchestrationReport =
+                serde_json::from_value(replay_payload).unwrap();
+            assert_eq!(restored.next_global_batch_ordinal, report.next_global_batch_ordinal);
+            assert!(restored.coordinator.union_consumer.is_zero());
             assert_eq!(
                 batch_ordinals,
                 (7..report.next_global_batch_ordinal).collect::<Vec<_>>()

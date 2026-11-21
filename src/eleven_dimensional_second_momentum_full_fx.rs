@@ -134,6 +134,38 @@ fn pbw_plan_sha256(target: &str, words: &[Vec<u8>]) -> String {
     format!("{:x}", hash.finalize())
 }
 
+fn corrected_10001_enabled()->bool {
+    cfg!(any(test,feature="fk-primal-p3")) && std::env::var_os("ADYNKRA_FK_B5_10001_CORRECTED")
+        .is_some_and(|s| s=="1")
+}
+
+type Path10001=(Vec<Vec<u8>>,Vec<Vec<([usize;2],i64)>>,String);
+
+fn path_10001_source(momentum_path:MomentumPath)->io::Result<Path10001> {
+    #[cfg(any(test,feature="fk-primal-p3"))]
+    if corrected_10001_enabled() {
+        let index=match momentum_path {
+            MomentumPath::Trace=>0,MomentumPath::SymmetricTraceless=>1,
+            MomentumPath::Unique=>return Err(io::Error::other("unexpected unique (10001) path")),
+        };
+        let (_,terms,digest)=&crate::eleven_dimensional_second_momentum_remaining_recouplings::
+            corrected_10001_reciprocal_paths()[index];
+        let mut pack=BTreeMap::<Vec<u8>,Vec<([usize;2],i64)>>::new();
+        for t in terms {
+            pack.entry(t.intermediate_pbw_word_simple_roots.clone()).or_default()
+                .push((t.momentum_pair,t.primitive_coefficient));
+        }
+        let (words,weights)=pack.into_iter().unzip();
+        return Ok((words,weights,digest.clone()));
+    }
+    let (terms,digest)=crate::eleven_dimensional_second_momentum_10001_fx::gpu_path_reciprocal_terms(momentum_path)
+        .map_err(io::Error::other)?;
+    let terms=terms.into_iter().map(|(pair,z)|
+        Ok((pair.map(usize::from),i64::try_from(z).map_err(io::Error::other)?)))
+        .collect::<io::Result<Vec<_>>>()?;
+    Ok((vec![vec![]],vec![terms],digest))
+}
+
 fn established_10001_preflight(global_ordinal: usize) -> io::Result<Option<FullFxColumnPreflight>> {
     if !(19..=22).contains(&global_ordinal) {
         return Ok(None);
@@ -167,11 +199,7 @@ fn established_10001_preflight(global_ordinal: usize) -> io::Result<Option<FullF
             "established (10001) source-map certificate failed",
         ));
     }
-    let (_, reciprocal_map_sha256) =
-        crate::eleven_dimensional_second_momentum_10001_fx::gpu_path_reciprocal_terms(
-            spec.momentum_path,
-        )
-        .map_err(io::Error::other)?;
+    let (words,_,reciprocal_map_sha256)=path_10001_source(spec.momentum_path)?;
     Ok(Some(FullFxColumnPreflight {
         global_column_ordinal: global_ordinal,
         intermediate_dynkin_label: spec.intermediate_dynkin_label,
@@ -183,8 +211,8 @@ fn established_10001_preflight(global_ordinal: usize) -> io::Result<Option<FullF
         abstract_certificate_sha256: audit.abstract_coupling_sha256.clone(),
         source_map_sha256: audit.coupled_map_sha256.clone(),
         reciprocal_map_sha256,
-        pbw_plan_sha256: pbw_plan_sha256("10001", &[Vec::new()]),
-        pbw_word_count: 1,
+        pbw_plan_sha256: pbw_plan_sha256("10001", &words),
+        pbw_word_count: words.len(),
     }))
 }
 
@@ -208,20 +236,8 @@ fn prepare(global_ordinal: usize, map_directory: &Path) -> io::Result<PreparedFu
         load_verified_checkpoints(map_directory, &job)?;
     let (words, reciprocal_by_word, reciprocal_raising_residuals, reciprocal_map_sha256) =
         if spec.intermediate_dynkin_label == "10001" {
-            let (terms, digest) =
-                crate::eleven_dimensional_second_momentum_10001_fx::gpu_path_reciprocal_terms(
-                    spec.momentum_path,
-                )
-                .map_err(io::Error::other)?;
-            let terms = terms
-                .into_iter()
-                .map(|(pair, coefficient)| {
-                    let coefficient = i64::try_from(coefficient)
-                        .map_err(|_| io::Error::other("(10001) path coefficient exceeds i64"))?;
-                    Ok(([usize::from(pair[0]), usize::from(pair[1])], coefficient))
-                })
-                .collect::<io::Result<Vec<_>>>()?;
-            (vec![Vec::new()], vec![terms], [0; 5], digest)
+            let (words,terms,digest)=path_10001_source(spec.momentum_path)?;
+            (words,terms,[0;5],digest)
         } else {
             if spec.momentum_path != MomentumPath::Unique {
                 return Err(io::Error::new(
@@ -357,13 +373,81 @@ pub(crate) fn gpu_column_preflight(
     Ok(prepare(global_ordinal, map_directory)?.preflight)
 }
 
+fn established_10001_highest(
+    source_copy: usize,
+) -> io::Result<crate::eleven_dimensional_level16_couplings::CanonicalSparseHighest64> {
+    let mut source_terms = Vec::new();
+    crate::eleven_dimensional_second_momentum_10001_maps::
+        visit_second_momentum_10001_highest_weight_source_terms(
+            source_copy,
+            |term| source_terms.push(term),
+        );
+    crate::eleven_dimensional_level16_couplings::canonical_sparse_highest64_from_terms(
+        source_terms
+            .into_iter()
+            .map(|term| {
+                Ok((
+                    term.intermediate_spinor_weight_index,
+                    term.exterior_mask,
+                    i64::try_from(term.coefficient).map_err(|_| {
+                        io::Error::other("established (10001) source coefficient exceeds i64")
+                    })?,
+                ))
+            })
+            .collect::<io::Result<Vec<_>>>()?,
+    )
+}
+
+#[cfg(feature = "fk-primal-p3")]
+pub(crate) fn visit_established_10001_terminal<H, U, L, F>(
+    expected: &FullFxColumnPreflight,
+    begin: usize,
+    end: usize,
+    upload: U,
+    mut lower: L,
+    mut terminal: F,
+) -> io::Result<()>
+where
+    U: FnOnce(
+        &crate::eleven_dimensional_level16_couplings::CanonicalSparseHighest64,
+    ) -> io::Result<H>,
+    L:FnMut(&H,&[u8],&mut i128)->io::Result<H>,
+    F: FnMut(usize, &H, &[([usize; 2], i64)]) -> io::Result<u64>,
+{
+    if begin>=end || end>expected.pbw_word_count
+        || established_10001_preflight(expected.global_column_ordinal)?.as_ref() != Some(expected)
+    {
+        return Err(io::Error::other(
+            "resident (10001) scope or source identity changed",
+        ));
+    }
+    let spec = column_spec(expected.global_column_ordinal)?;
+    let (words,weights,digest)=path_10001_source(spec.momentum_path)?;
+    if digest != expected.reciprocal_map_sha256 {
+        return Err(io::Error::other(
+            "resident (10001) reciprocal identity changed",
+        ));
+    }
+    let highest = upload(&established_10001_highest(expected.source_copy)?)?;
+    let mut maximum=0;
+    for i in begin..end {
+        if words[i].is_empty() {
+            terminal(i,&highest,&weights[i])?;
+        } else {
+            let state=lower(&highest,&words[i],&mut maximum)?;
+            terminal(i,&state,&weights[i])?;
+        }
+    }
+    Ok(())
+}
+
 pub(crate) fn visit_gpu_column_contribution_events_range_from_handles<H, U, L, D, F>(
     expected_preflight: &FullFxColumnPreflight,
     map_directory: &Path,
     start_word_ordinal: usize,
     end_word_ordinal_exclusive: usize,
     upload_highest: U,
-    lower_word: L,
+    mut lower_word: L,
     mut download_terms: D,
     mut visit: F,
 ) -> io::Result<GpuFxColumnInput>
@@ -376,6 +460,87 @@ where
     F: FnMut(FullFxColumnEvent) -> io::Result<()>,
 {
     if (19..=22).contains(&expected_preflight.global_column_ordinal) {
+        if corrected_10001_enabled() {
+            if established_10001_preflight(expected_preflight.global_column_ordinal)?
+                .as_ref() != Some(expected_preflight)
+                || start_word_ordinal > end_word_ordinal_exclusive
+                || end_word_ordinal_exclusive > expected_preflight.pbw_word_count
+            {
+                return Err(io::Error::other("corrected established (10001) stream identity changed"));
+            }
+            let spec = column_spec(expected_preflight.global_column_ordinal)?;
+            let (words, weights, digest) = path_10001_source(spec.momentum_path)?;
+            if digest != expected_preflight.reciprocal_map_sha256
+                || weights.len() != words.len()
+            {
+                return Err(io::Error::other("corrected established (10001) reciprocal identity changed"));
+            }
+            if start_word_ordinal < end_word_ordinal_exclusive {
+                let highest = upload_highest(&established_10001_highest(expected_preflight.source_copy)?)?;
+                let mut maximum = 0;
+                for word in start_word_ordinal..end_word_ordinal_exclusive {
+                    let roots = &words[word];
+                    visit(FullFxColumnEvent::WordLoweringStart {
+                        requested_word_ordinal: word,
+                        pbw_word_simple_roots: roots.clone(),
+                    })?;
+                    let lowered = if roots.is_empty() {
+                        None
+                    } else {
+                        Some(lower_word(&highest, roots, &mut maximum)?)
+                    };
+                    visit(FullFxColumnEvent::WordStart {
+                        requested_word_ordinal: word,
+                        pbw_word_simple_roots: roots.clone(),
+                    })?;
+                    let reciprocal = &weights[word];
+                    if reciprocal.is_empty()
+                        || reciprocal.iter().any(|&(pair, v)| pair[0] > pair[1] || pair[1] >= 11 || v == 0)
+                    {
+                        return Err(io::Error::other("invalid corrected established (10001) reciprocal row"));
+                    }
+                    let mut prior = None;
+                    let mut count = 0_u64;
+                    let observed = download_terms(lowered.as_ref().unwrap_or(&highest), &mut |key, coefficient| {
+                        let free_spinor = key >> 32;
+                        let exterior_mask = key as u32;
+                        if free_spinor >= 32 || exterior_mask.count_ones() != 12 || coefficient == 0
+                            || prior.is_some_and(|value| value >= key)
+                        {
+                            return Err(io::Error::other("noncanonical corrected established (10001) terminal state"));
+                        }
+                        prior = Some(key);
+                        for &(pair, scale) in reciprocal {
+                            visit(FullFxColumnEvent::Term {
+                                requested_word_ordinal: word,
+                                term: RecoupledSourceTerm {
+                                    momentum_pair: pair.map(|x| x as u8),
+                                    free_spinor: free_spinor as u8,
+                                    exterior_mask,
+                                    coefficient: i128::from(coefficient) * i128::from(scale),
+                                },
+                            })?;
+                        }
+                        count = count.checked_add(1)
+                            .ok_or_else(|| io::Error::other("corrected established (10001) terminal count overflow"))?;
+                        Ok(())
+                    })?;
+                    if observed != count {
+                        return Err(io::Error::other("corrected established (10001) terminal count changed"));
+                    }
+                    let raw_terms_emitted = count.checked_mul(reciprocal.len() as u64)
+                        .ok_or_else(|| io::Error::other("corrected established (10001) raw count overflow"))?;
+                    visit(FullFxColumnEvent::WordEnd { requested_word_ordinal: word, raw_terms_emitted })?;
+                }
+            }
+            return Ok(GpuFxColumnInput {
+                global_ordinal: expected_preflight.global_column_ordinal,
+                source_label: expected_preflight.source_dynkin_label.clone(),
+                source_copy: expected_preflight.source_copy,
+                terms: Vec::new(),
+                raising_residuals: [0; 5],
+            });
+        }
         if established_10001_preflight(expected_preflight.global_column_ordinal)?
             != Some(expected_preflight.clone())
         {
@@ -403,29 +568,7 @@ where
             requested_word_ordinal: 0,
             pbw_word_simple_roots: Vec::new(),
         })?;
-        let mut source_terms = Vec::new();
-        crate::eleven_dimensional_second_momentum_10001_maps::
-            visit_second_momentum_10001_highest_weight_source_terms(
-                expected_preflight.source_copy,
-                |term| source_terms.push(term),
-            );
-        let highest =
-            crate::eleven_dimensional_level16_couplings::canonical_sparse_highest64_from_terms(
-                source_terms
-                    .into_iter()
-                    .map(|term| {
-                        Ok((
-                            term.intermediate_spinor_weight_index,
-                            term.exterior_mask,
-                            i64::try_from(term.coefficient).map_err(|_| {
-                                io::Error::other(
-                                    "established (10001) source coefficient exceeds i64",
-                                )
-                            })?,
-                        ))
-                    })
-                    .collect::<io::Result<Vec<_>>>()?,
-            )?;
+        let highest = established_10001_highest(expected_preflight.source_copy)?;
         let handle = upload_highest(&highest)?;
         visit(FullFxColumnEvent::WordStart {
             requested_word_ordinal: 0,
@@ -598,19 +741,196 @@ where
                 },
             );
     }
+    let opaque = PreparedFullFxOpaque::new(expected_preflight, map_directory)?;
+    visit_prepared_full_fx_opaque(
+        &opaque,
+        start_word_ordinal,
+        end_word_ordinal_exclusive,
+        upload_highest,
+        lower_word,
+        download_terms,
+        visit,
+    )
+}
+
+pub(crate) struct PreparedFullFxOpaque {
+    source: PreparedFullFxColumn,
+    descendant: crate::eleven_dimensional_level16_couplings::PreparedSecondMomentumDescendant,
+}
+
+pub(crate) fn visit_full_fx_maybe_cached<H, U, L, D, F>(
+    cached: Option<&PreparedFullFxOpaque>,
+    expected_preflight: &FullFxColumnPreflight,
+    map_directory: &Path,
+    start_word: usize,
+    end_word: usize,
+    upload_highest: U,
+    lower_word: L,
+    download_terms: D,
+    visit: F,
+) -> io::Result<GpuFxColumnInput>
+where
+    U: FnOnce(
+        &crate::eleven_dimensional_level16_couplings::CanonicalSparseHighest64,
+    ) -> io::Result<H>,
+    L: FnMut(&H, &[u8], &mut i128) -> io::Result<H>,
+    D: FnMut(&H, &mut dyn FnMut(u64, i64) -> io::Result<()>) -> io::Result<u64>,
+    F: FnMut(FullFxColumnEvent) -> io::Result<()>,
+{
+    if let Some(cached) = cached {
+        if cached.source.preflight != *expected_preflight {
+            return Err(io::Error::new(
+                io::ErrorKind::InvalidData,
+                "cached source identity changed",
+            ));
+        }
+        visit_prepared_full_fx_opaque(
+            cached,
+            start_word,
+            end_word,
+            upload_highest,
+            lower_word,
+            download_terms,
+            visit,
+        )
+    } else {
+        visit_gpu_column_contribution_events_range_from_handles(
+            expected_preflight,
+            map_directory,
+            start_word,
+            end_word,
+            upload_highest,
+            lower_word,
+            download_terms,
+            visit,
+        )
+    }
+}
+
+impl PreparedFullFxOpaque {
+    pub(crate) fn new(expected: &FullFxColumnPreflight, maps: &Path) -> io::Result<Self> {
+        let source = prepare(expected.global_column_ordinal, maps)?;
+        if source.preflight != *expected {
+            return Err(io::Error::new(
+                io::ErrorKind::InvalidData,
+                "full F_X preflight identity changed",
+            ));
+        }
+        let descendant =
+            crate::eleven_dimensional_level16_couplings::PreparedSecondMomentumDescendant::new(
+                &source.spec.intermediate_dynkin_label,
+                &source.abstract_certificate,
+                source.fixture.copy,
+                source.fixture.artifact,
+                source.fixture.coefficient_width_bytes,
+                source.fixture.bytes,
+                &source.preflight.source_fixture_sha256,
+                &source.preflight.source_map_sha256,
+                source.words.clone(),
+            )?;
+        Ok(Self { source, descendant })
+    }
+
+    #[cfg(feature = "fk-primal-p3")]
+    pub(crate) fn visit_terminal_range<H, U, L, F>(
+        &self,
+        begin: usize,
+        end: usize,
+        upload: U,
+        lower: L,
+        mut terminal: F,
+    ) -> io::Result<()>
+    where
+        U: FnOnce(&crate::eleven_dimensional_level16_couplings::CanonicalSparseHighest64) -> io::Result<H>,
+        L: FnMut(&H, &[u8], &mut i128) -> io::Result<H>,
+        F: FnMut(usize, &H, &[([usize; 2], i64)]) -> io::Result<u64>,
+    {
+        use crate::eleven_dimensional_level16_couplings::CoupledWordStateEvent;
+        if begin >= end || end > self.source.words.len() {
+            return Err(io::Error::other("resident full F_X word range is invalid"));
+        }
+        let mut next = begin;
+        let mut consumed = 0_u64;
+        let accounting = self.descendant.visit(begin, end, upload, lower, |event| {
+            if let CoupledWordStateEvent::State { ordinal, state } = event {
+                if ordinal != next || ordinal >= end {
+                    return Err(io::Error::other("resident F_X terminal order changed"));
+                }
+                let count = terminal(ordinal, state, &self.source.reciprocal_by_word[ordinal])?;
+                consumed = consumed.checked_add(count)
+                    .ok_or_else(|| io::Error::other("resident F_X count overflow"))?;
+                next += 1;
+                Ok(count)
+            } else {
+                Ok(0)
+            }
+        })?;
+        let source = &self.source;
+        if next != end || accounting.requested_pbw_words != end - begin
+            || accounting.emitted_nonzero_components != consumed
+            || accounting.source_dynkin_label != source.preflight.source_dynkin_label
+            || accounting.source_copy != source.preflight.source_copy
+            || accounting.source_fixture != source.preflight.source_fixture
+            || accounting.source_fixture_sha256 != source.preflight.source_fixture_sha256
+            || accounting.coupled_map_sha256 != source.preflight.source_map_sha256
+            || !accounting.checkpoint_hash_parity_verified
+            || source.reciprocal_raising_residuals != [0; 5]
+        {
+            return Err(io::Error::other("resident F_X terminal accounting or identity changed"));
+        }
+        Ok(())
+    }
+}
+
+#[cfg(feature = "fk-primal-p3")]
+pub(crate) fn canonical_resident_reciprocal_words(
+    global_ordinal: usize, maps: &Path,
+) -> io::Result<(String, Vec<Vec<([usize; 2], i64)>>)> {
+    if (19..=22).contains(&global_ordinal) {
+        let expected = established_10001_preflight(global_ordinal)?
+            .ok_or_else(|| io::Error::other("missing canonical embedded reciprocal preflight"))?;
+        let spec = column_spec(global_ordinal)?;
+        let (words, weights, digest) = path_10001_source(spec.momentum_path)?;
+        if digest != expected.reciprocal_map_sha256 || expected.pbw_word_count != words.len()
+            || weights.len() != words.len()
+        {
+            return Err(io::Error::other("canonical embedded reciprocal preflight changed"));
+        }
+        return Ok((digest, weights));
+    }
+    let p=prepare(global_ordinal,maps)?;
+    if p.preflight.global_column_ordinal!=global_ordinal || p.reciprocal_raising_residuals!=[0;5]
+        || p.words.len()!=p.reciprocal_by_word.len()
+    {
+        return Err(io::Error::other("canonical full reciprocal preflight changed"));
+    }
+    Ok((p.preflight.reciprocal_map_sha256,p.reciprocal_by_word))
+}
+
+pub(crate) fn visit_prepared_full_fx_opaque<H, U, L, D, F>(
+    opaque: &PreparedFullFxOpaque,
+    start_word_ordinal: usize,
+    end_word_ordinal_exclusive: usize,
+    upload_highest: U,
+    lower_word: L,
+    mut download_terms: D,
+    mut visit: F,
+) -> io::Result<GpuFxColumnInput>
+where
+    U: FnOnce(
+        &crate::eleven_dimensional_level16_couplings::CanonicalSparseHighest64,
+    ) -> io::Result<H>,
+    L: FnMut(&H, &[u8], &mut i128) -> io::Result<H>,
+    D: FnMut(&H, &mut dyn FnMut(u64, i64) -> io::Result<()>) -> io::Result<u64>,
+    F: FnMut(FullFxColumnEvent) -> io::Result<()>,
+{
+    let prepared = &opaque.source;
     if start_word_ordinal > end_word_ordinal_exclusive
-        || end_word_ordinal_exclusive > expected_preflight.pbw_word_count
+        || end_word_ordinal_exclusive > prepared.preflight.pbw_word_count
     {
         return Err(io::Error::new(
             io::ErrorKind::InvalidInput,
-            "full F_X word range exceeds the preflight PBW plan",
-        ));
-    }
-    let prepared = prepare(expected_preflight.global_column_ordinal, map_directory)?;
-    if prepared.preflight != *expected_preflight {
-        return Err(io::Error::new(
-            io::ErrorKind::InvalidData,
-            "full F_X preflight identity changed before opaque streaming",
+            "full F_X word range exceeds prepared plan",
         ));
     }
     let mut observed_by_word = vec![false; prepared.words.len()];
@@ -618,22 +938,13 @@ where
     let mut completed_word_terms = 0_u64;
     let mut current_word_terms = 0_u64;
     let mut current_word_components = 0_u64;
-    let accounting = crate::eleven_dimensional_level16_couplings::
-        visit_second_momentum_descendant_handles_range(
-            &prepared.spec.intermediate_dynkin_label,
-            &prepared.abstract_certificate,
-            prepared.fixture.copy,
-            prepared.fixture.artifact,
-            prepared.fixture.coefficient_width_bytes,
-            prepared.fixture.bytes,
-            &prepared.preflight.source_fixture_sha256,
-            &prepared.preflight.source_map_sha256,
-            &prepared.words,
-            start_word_ordinal,
-            end_word_ordinal_exclusive,
-            upload_highest,
-            lower_word,
-            |event| match event {
+    let accounting = opaque.descendant.visit(
+        start_word_ordinal,
+        end_word_ordinal_exclusive,
+        upload_highest,
+        lower_word,
+        |event| {
+            match event {
                 crate::eleven_dimensional_level16_couplings::CoupledWordStateEvent::
                     WordLoweringStart { ordinal, pbw_word } => {
                         visit(FullFxColumnEvent::WordLoweringStart {
@@ -750,8 +1061,9 @@ where
                     })?;
                     Ok(0)
                 }
-            },
-        )?;
+            }
+        },
+    )?;
     if accounting.requested_pbw_words != end_word_ordinal_exclusive - start_word_ordinal
         || accounting.source_dynkin_label != prepared.preflight.source_dynkin_label
         || accounting.source_copy != prepared.preflight.source_copy
@@ -773,7 +1085,7 @@ where
     }
     Ok(GpuFxColumnInput {
         global_ordinal: prepared.preflight.global_column_ordinal,
-        source_label: prepared.preflight.source_dynkin_label,
+        source_label: prepared.preflight.source_dynkin_label.clone(),
         source_copy: prepared.preflight.source_copy,
         terms: Vec::new(),
         raising_residuals: prepared.reciprocal_raising_residuals,

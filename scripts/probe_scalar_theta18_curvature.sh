@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+out=results/scalar_theta18_two_derivative_probe_v1
+exec 9>results/scalar_source_certificate_queue/queue.lock
+flock 9
+trap 'status=$?; printf "exit=%s time=%s\n" "$status" "$(date -u +%FT%TZ)" > "$out/exit_status.txt"' EXIT
+for family in 1 0; do
+ "$out/exact_probe" results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin results/scalar_theta18_top_operator_export_v1/device_report.json.bin "$family" 1 "$out/family${family}_order1_report.json" > "$out/family${family}_order1.log" 2>&1
+done

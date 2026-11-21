@@ -29,6 +29,20 @@ use crate::eleven_dimensional_second_momentum_fx::{
     second_momentum_fx_functional_assignments,
 };
 
+#[path = "p3_weyl_hook_response.rs"]
+pub(crate) mod p3_weyl_hook_response;
+#[path = "p4_weyl_hook_response.rs"]
+pub(crate) mod p4_weyl_hook_response;
+#[cfg(feature = "fk-primal-p3")]
+#[path = "p3_weyl_stream.rs"]
+pub(crate) mod p3_weyl_stream;
+#[cfg(test)]
+#[path = "p3_x2_source_transport.rs"]
+mod p3_x2_source_transport;
+#[cfg(test)]
+#[path = "p3_x5_scalar_division.rs"]
+mod p3_x5_scalar_division;
+
 pub(crate) const GPU_FX_SCHEMA: &str = "adynkra-11d-second-momentum-gpu-fx-v3-one-seed";
 pub(crate) const GPU_FX_PRIMES: [u32; 3] = [1_073_741_783, 1_073_741_723, 1_073_741_719];
 pub(crate) const MOMENTUM_PAIR_COUNT: usize = 66;
@@ -40,8 +54,12 @@ pub(crate) const FUNCTIONAL_ROW_COUNT: usize = GAUGE_DEGREE_COUNT
     * SECTOR_COUNT
     * GPU_FX_FUNCTIONAL_SEEDS.len()
     * SECOND_MOMENTUM_FX_BUCKETS_PER_SEED;
+#[cfg(not(feature = "fk-primal-p3"))]
 pub(crate) const GPU_P3_FX_SCHEMA: &str =
     "adynkra-11d-second-momentum-gpu-p3-fx-v1-one-seed-axis-retained";
+#[cfg(feature = "fk-primal-p3")]
+pub(crate) const GPU_P3_FX_SCHEMA: &str =
+    "adynkra-11d-second-momentum-gpu-p3-primal-fx-v1-one-seed-axis-retained";
 pub(crate) const P3_CONTRACTION_AXIS_COUNT: usize = 11;
 pub(crate) const P3_X2_OUTPUT_COORDINATES: usize = 55 * 11;
 pub(crate) const P3_X5_OUTPUT_COORDINATES: usize = 462 * 11;
@@ -736,10 +754,141 @@ fn push_exact_coefficient_components(
     });
 }
 
+// The legacy gauge operators are expressed with the phased D labels.
+// The primal profile uses the raw target-stream spinor coordinate join
+// for both slots. Undo that phase conjugation before taking the seeds.
+fn profile_gauge_form_operator_basis() -> Vec<(usize, Vec<usize>, crate::eleven_dimensional_clifford::Matrix)> {
+    let mut basis = crate::eleven_dimensional_clifford::gauge_form_operator_basis();
+    if cfg!(feature = "fk-primal-p3") {
+        dephase_source_gauge_operators(&mut basis);
+    }
+    basis
+}
+
+fn dephase_source_gauge_operators(
+    basis: &mut [(usize, Vec<usize>, crate::eleven_dimensional_clifford::Matrix)],
+) {
+    let phases = crate::eleven_dimensional_clifford::spinor_chevalley_basis_phases();
+    for (_, _, matrix) in basis {
+        for (i, row) in matrix.iter_mut().enumerate() {
+            for (j, value) in row.iter_mut().enumerate() {
+                if phases[i] != phases[j] {
+                    *value = -value.clone();
+                }
+            }
+        }
+    }
+}
+
+// Factor slots of the transverse source p_{e+2}G1(u_e)-p_e G1(u_{e+2}),
+// where e=1 gives the lowest parameter and e=0 the highest.
+// The device appends the central momentum after the Weyl contractions,
+// before projecting either route to the common output monomial.
+#[cfg(any(test, feature = "fk-primal-p3"))]
+fn physical_x5_transverse_source_factors(lowest: bool) -> Vec<(
+    usize,
+    Vec<usize>,
+    crate::eleven_dimensional_clifford::Matrix,
+)> {
+    use crate::eleven_dimensional_b5_majorana_target_join::exact_target_join;
+    use num_complex::Complex;
+    type Q = Complex<Ratio<i64>>;
+    let q = |a, b| Q::new(Ratio::from_integer(a), Ratio::from_integer(b));
+    let join = exact_target_join();
+    let mut forms = crate::eleven_dimensional_clifford::gauge_form_operator_basis();
+    dephase_source_gauge_operators(&mut forms);
+    let one_form = forms
+        .into_iter()
+        .filter(|(degree, _, _)| *degree == 1)
+        .collect::<Vec<_>>();
+    (0..6)
+        .map(|slot| {
+            let mut matrix = vec![vec![q(0, 0); 32]; 32];
+            if slot < 2 {
+                for (_, axes, op) in &one_form {
+                    let axis = axes[0];
+                    let phase = if axis == 0 { q(0, 1) } else { q(-1, 0) };
+                    let c = q(if slot == 0 { 1 } else { -1 }, 0)
+                        * join.lower_vector_to_lorentz[axis][2 * slot + usize::from(lowest)]
+                        / phase;
+                    if c == q(0, 0) {
+                        continue;
+                    }
+                    for (row, src) in matrix.iter_mut().zip(op) {
+                        for (value, &v) in row.iter_mut().zip(src) {
+                            *value += c * v;
+                        }
+                    }
+                }
+            }
+            (slot, vec![], matrix)
+        })
+        .collect()
+}
+
+/// Source extreme form parameters in the actual dephased GaugeEntry chart.
+#[cfg(any(test, feature = "fk-primal-p3"))]
+fn physical_x5_form_gauge_seeds(lowest: bool) -> Vec<crate::eleven_dimensional_clifford::Matrix> {
+    use crate::eleven_dimensional_b5_majorana_target_join::exact_target_join;
+    use num_complex::Complex;
+    use std::collections::BTreeMap;
+    type Q = Complex<Ratio<i64>>;
+    let q = |a, b| Q::new(Ratio::from_integer(a), Ratio::from_integer(b));
+    let join = exact_target_join();
+    let mut basis = crate::eleven_dimensional_clifford::gauge_form_operator_basis();
+    dephase_source_gauge_operators(&mut basis);
+    let mut exterior = BTreeMap::from([(0_u16, q(1, 0))]);
+    let mut seeds = vec![basis[0].2.clone()];
+    for (j, weight) in (0..5).map(|j| (j, 2 * j + usize::from(lowest))) {
+        let mut next = BTreeMap::new();
+        for (mask, coefficient) in exterior {
+            for axis in 0..11 {
+                if mask & (1 << axis) != 0 {
+                    continue;
+                }
+                // The production degree-one gamma coefficients are i*e0
+                // and -e_j for j>0. The Clifford join uses the LOWER
+                // Lorentz chart for gamma coefficients. Extend by wedge.
+                let v = join.lower_vector_to_lorentz[axis][weight]
+                    / if axis == 0 { q(0, 1) } else { q(-1, 0) };
+                if v == q(0, 0) {
+                    continue;
+                }
+                let signed = if (mask >> (axis + 1)).count_ones() % 2 == 0 {
+                    coefficient * v
+                } else {
+                    -coefficient * v
+                };
+                *next.entry(mask | (1 << axis)).or_insert(q(0, 0)) += signed;
+            }
+        }
+        exterior = next;
+        let mut seed = vec![vec![q(0, 0); 32]; 32];
+        for (_, axes, op) in basis.iter().filter(|(degree, _, _)| *degree == j + 1) {
+            let mask = axes.iter().fold(0_u16, |m, &a| m | (1 << a));
+            if let Some(&factor) = exterior.get(&mask) {
+                for (row, source) in seed.iter_mut().zip(op) {
+                    for (x, &y) in row.iter_mut().zip(source) {
+                        *x += factor * y;
+                    }
+                }
+            }
+        }
+        assert!(seed.iter().flatten().any(|&z| z != q(0, 0)));
+        seeds.push(seed);
+    }
+    seeds
+}
+
+#[cfg(not(feature = "fk-primal-p3"))]
+use crate::eleven_dimensional_physical_curvature::visit_exact_fx_derivative_templates as profile_visit_fx_templates;
+#[cfg(feature = "fk-primal-p3")]
+use crate::eleven_dimensional_physical_curvature::visit_exact_primal_fx_derivative_templates as profile_visit_fx_templates;
+
 fn p3_denominator_admissibility_report() -> Result<P3DenominatorAdmissibilityReport, String> {
     let mut records = Vec::new();
     for (copy_ordinal, (degree, _, matrix)) in
-        crate::eleven_dimensional_clifford::gauge_form_operator_basis()
+        profile_gauge_form_operator_basis()
             .into_iter()
             .enumerate()
     {
@@ -795,7 +944,7 @@ fn p3_denominator_admissibility_report() -> Result<P3DenominatorAdmissibilityRep
     for vector_weight in 0..11 {
         for spinor_weight in 0..32 {
             let mut template_ordinal = 0_usize;
-            crate::eleven_dimensional_physical_curvature::visit_exact_fx_derivative_templates(
+            profile_visit_fx_templates(
                 vector_weight,
                 spinor_weight,
                 |entry| {
@@ -885,7 +1034,11 @@ fn p3_denominator_admissibility_report() -> Result<P3DenominatorAdmissibilityRep
                 && entry.modular_static_build_passed
         });
     Ok(P3DenominatorAdmissibilityReport {
-        schema_version: "adynkra-11d-p3-denominator-admissibility-v1".to_string(),
+        schema_version: if cfg!(feature = "fk-primal-p3") {
+            "adynkra-11d-p3-primal-denominator-admissibility-v1"
+        } else {
+            "adynkra-11d-p3-denominator-admissibility-v1"
+        }.to_string(),
         role: "exact denominator audit for the p3 modular static and flat-plan inputs"
             .to_string(),
         rational_input_scope: vec![
@@ -966,40 +1119,136 @@ fn degree14_to_degree13_mask(mask: u32) -> u32 {
     mask ^ (1_u32 << (31 - mask.leading_zeros()))
 }
 
-impl ModularFxStaticData {
-    pub(crate) fn build(prime: u32) -> Result<Self, String> {
-        validate_prime(prime)?;
-        let gauge_basis = crate::eleven_dimensional_clifford::gauge_form_operator_basis();
-        let mut gauge_by_degree_and_free_spinor = vec![Vec::new(); 6 * 32];
-        for degree in 0..6 {
-            let (_, _, matrix) = gauge_basis
-                .iter()
-                .find(|(candidate, _, _)| *candidate == degree)
-                .ok_or_else(|| format!("missing gauge-form basis degree {degree}"))?;
-            for free_spinor in 0..32 {
-                for derivative_spinor in 0..32 {
-                    let value = &matrix[free_spinor][derivative_spinor];
-                    if *value.re.numer() == 0 && *value.im.numer() == 0 {
-                        continue;
-                    }
-                    let exact = ExactGaussian {
-                        real: Ratio::new(
-                            BigInt::from(*value.re.numer()),
-                            BigInt::from(*value.re.denom()),
-                        ),
-                        imaginary: Ratio::new(
-                            BigInt::from(*value.im.numer()),
-                            BigInt::from(*value.im.denom()),
-                        ),
-                    };
-                    gauge_by_degree_and_free_spinor[degree * 32 + free_spinor].push(GaugeEntry {
-                        free_spinor: free_spinor as u8,
-                        derivative_spinor: derivative_spinor as u8,
-                        coefficient: gaussian_mod(&exact, prime)?,
-                    });
+fn build_modular_gauge_entries(prime: u32) -> Result<Vec<Vec<GaugeEntry>>, String> {
+    let gauge_basis = profile_gauge_form_operator_basis();
+    modular_gauge_entries_from_basis(prime, &gauge_basis)
+}
+
+fn modular_gauge_entries_from_basis(
+    prime: u32,
+    gauge_basis: &[(usize, Vec<usize>, crate::eleven_dimensional_clifford::Matrix)],
+) -> Result<Vec<Vec<GaugeEntry>>, String> {
+    let mut gauge_by_degree_and_free_spinor = vec![Vec::new(); 6 * 32];
+    for degree in 0..6 {
+        let (_, _, matrix) = gauge_basis
+            .iter()
+            .find(|(candidate, _, _)| *candidate == degree)
+            .ok_or_else(|| format!("missing gauge-form basis degree {degree}"))?;
+        for free_spinor in 0..32 {
+            for derivative_spinor in 0..32 {
+                let value = &matrix[free_spinor][derivative_spinor];
+                if *value.re.numer() == 0 && *value.im.numer() == 0 {
+                    continue;
                 }
+                let exact = ExactGaussian {
+                    real: Ratio::new(
+                        BigInt::from(*value.re.numer()),
+                        BigInt::from(*value.re.denom()),
+                    ),
+                    imaginary: Ratio::new(
+                        BigInt::from(*value.im.numer()),
+                        BigInt::from(*value.im.denom()),
+                    ),
+                };
+                gauge_by_degree_and_free_spinor[degree * 32 + free_spinor].push(GaugeEntry {
+                    free_spinor: free_spinor as u8,
+                    derivative_spinor: derivative_spinor as u8,
+                    coefficient: gaussian_mod(&exact, prime)?,
+                });
             }
         }
+    }
+    Ok(gauge_by_degree_and_free_spinor)
+}
+
+impl ModularFxStaticData {
+    /// Exact post-hook row. Callers must first bind the physical readout to
+    /// raw highest coordinate (0,0), derivative 0 and coefficient one.
+    /// Store the symbol divided by eight to fit the existing integer-plan
+    /// ABI. The physical stream multiplies every input residue by eight.
+    #[cfg(feature = "fk-primal-p3")]
+    fn build_physical_x5_highest(prime: u32) -> Result<Self, String> {
+        Self::build_sparse_physical_readout(prime, 1, 0, GaussianResidue {
+            real: inverse_mod(8, prime), imaginary: 0,
+        })
+    }
+
+    #[cfg(feature = "fk-primal-p3")]
+    fn build_physical_x5_transverse(prime: u32, lowest: bool) -> Result<Self, String> {
+        type Sources = Vec<(usize, Vec<usize>, crate::eleven_dimensional_clifford::Matrix)>;
+        static HIGH: std::sync::OnceLock<Sources> = std::sync::OnceLock::new();
+        static LOW: std::sync::OnceLock<Sources> = std::sync::OnceLock::new();
+        validate_prime(prime)?;
+        let cache = if lowest { &LOW } else { &HIGH };
+        let gauge = modular_gauge_entries_from_basis(
+            prime, cache.get_or_init(|| physical_x5_transverse_source_factors(lowest)),
+        )?;
+        Self::build_sparse_physical_readout_with_gauge(
+            prime, 1, 0, GaussianResidue {real:inverse_mod(8,prime),imaginary:0}, gauge,
+        )
+    }
+
+    #[cfg(feature = "fk-primal-p3")]
+    fn build_physical_x5_lowest_scalar_forms(prime: u32) -> Result<Self, String> {
+        type Sources = Vec<(usize, Vec<usize>, crate::eleven_dimensional_clifford::Matrix)>;
+        static LOW: std::sync::OnceLock<Sources> = std::sync::OnceLock::new();
+        validate_prime(prime)?;
+        let seeds = LOW.get_or_init(|| {
+            physical_x5_form_gauge_seeds(true).into_iter().enumerate().map(|(d,mut m)| {
+                if d!=2 && d!=5 {
+                    for z in m.iter_mut().flatten() {
+                        *z = Default::default();
+                    }
+                }
+                (d,vec![],m)
+            }).collect()
+        });
+        let gauge = modular_gauge_entries_from_basis(prime,seeds)?;
+        Self::build_sparse_physical_readout_with_gauge(
+            prime, 1, 0, GaussianResidue {real:inverse_mod(8,prime),imaginary:0}, gauge,
+        )
+    }
+
+    #[cfg(feature = "fk-primal-p3")]
+    fn build_sparse_physical_readout(
+        prime: u32, sector: u8, derivative: u8, coefficient: GaussianResidue,
+    ) -> Result<Self, String> {
+        validate_prime(prime)?;
+        Self::build_sparse_physical_readout_with_gauge(
+            prime,sector,derivative,coefficient,build_modular_gauge_entries(prime)?,
+        )
+    }
+
+    #[cfg(feature = "fk-primal-p3")]
+    fn build_sparse_physical_readout_with_gauge(
+        prime: u32, sector: u8, derivative: u8, coefficient: GaussianResidue,
+        gauge_by_degree_and_free_spinor: Vec<Vec<GaugeEntry>>,
+    ) -> Result<Self, String> {
+        validate_prime(prime)?;
+        if sector >= 2 || derivative >= 32 || coefficient.is_zero()
+            || coefficient.real >= prime || coefficient.imaginary >= prime {
+            return Err("invalid isolated readout template".into());
+        }
+        let target = vec![TargetEntry { vector_weight: 0, spinor_weight: 0, coefficient: 1 }];
+        let mut template_offsets = vec![1; 11 * 32 + 1];
+        template_offsets[0] = 0;
+        // Coordinate 0 in this isolated row profile denotes rho_X5,
+        // not the ambient Cartesian coordinate numbered 0.
+        let templates = vec![FxTemplateEntry {
+            derivative_spinor: derivative,
+            sector,
+            output_coordinate: 0,
+            coefficient,
+        }];
+        let semantic_sha256 = static_semantic_sha256(
+            prime, &gauge_by_degree_and_free_spinor, &target, &template_offsets, &templates,
+        );
+        Ok(Self { prime, gauge_by_degree_and_free_spinor, target, template_offsets, templates, semantic_sha256 })
+    }
+
+    pub(crate) fn build(prime: u32) -> Result<Self, String> {
+        validate_prime(prime)?;
+        let gauge_by_degree_and_free_spinor = build_modular_gauge_entries(prime)?;
 
         let highest = crate::eleven_dimensional_bridge::vector_spinor_target_dual_basis_states()
             .into_iter()
@@ -1026,7 +1275,7 @@ impl ModularFxStaticData {
         template_offsets.push(0);
         for vector_weight in 0..11 {
             for spinor_weight in 0..32 {
-                crate::eleven_dimensional_physical_curvature::visit_exact_fx_derivative_templates(
+                profile_visit_fx_templates(
                     vector_weight,
                     spinor_weight,
                     |entry| {
@@ -1123,8 +1372,26 @@ fn static_semantic_sha256(
 pub(crate) fn build_p3_modular_flat_plan(
     static_data: &ModularFxStaticData,
 ) -> Result<P3ModularFlatPlan, String> {
+    #[cfg(not(feature = "fk-primal-p3"))]
     let translation =
         crate::eleven_dimensional_level16_couplings::translation_weight_basis_coefficients();
+    #[cfg(feature = "fk-primal-p3")]
+    let translation = {
+        let table =
+            crate::eleven_dimensional_b5_majorana_target_join::primal_covariant_translation_weight_basis();
+        let mut out = vec![vec![[(0_i64,0_i64);11];32];32];
+        for (w, matrix) in table.iter().enumerate() {
+            for (a,row) in matrix.iter().enumerate() {
+                for (b,coef) in row.iter().enumerate() {
+                    if *coef.re.denom() != 1 || *coef.im.denom() != 1 {
+                        return Err("nonintegral entry of primal p3 translation bracket".into());
+                    }
+                    out[a][b][w]=(*coef.re.numer(),*coef.im.numer());
+                }
+            }
+        }
+        out
+    };
     let mut offsets = Vec::with_capacity(GAUGE_DEGREE_COUNT * 32 + 1);
     let mut entries = Vec::new();
     offsets.push(0);
@@ -1594,7 +1861,10 @@ fn p3_artifact_semantic_sha256(
     format!("{:x}", hash.finalize())
 }
 
+#[cfg(not(feature = "fk-primal-p3"))]
 const GPU_P3_ARTIFACT_MAGIC: &[u8; 8] = b"ADFXP3V1";
+#[cfg(feature = "fk-primal-p3")]
+const GPU_P3_ARTIFACT_MAGIC: &[u8; 8] = b"ADFXP3P1";
 const GPU_P3_ARTIFACT_HEADER_BYTES: usize = 156;
 
 pub(crate) fn encode_p3_column_artifact(
@@ -2215,9 +2485,10 @@ mod cuda_backend {
         fn adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
             context: *mut c_void,
             keys: *const u64,
-            key_prime_column_coefficients: *const u32,
+            coefficients: *const c_void,
             unique_count: u32,
             active_columns: u32,
+            source_counts: *mut u32,
             expanded_contributions: *mut u64,
             kernel_milliseconds: *mut f32,
             error: *mut c_char,
@@ -2329,6 +2600,14 @@ mod cuda_backend {
             error_capacity: usize,
         ) -> *mut c_void;
         fn adynkra_fx_cuda_sparse_handle_count(handle: *const c_void) -> u32;
+        #[cfg(feature = "fk-primal-p3")]
+        fn adynkra_fx_cuda_sparse_handle_device_view(
+            context: *const c_void,
+            handle: *const c_void,
+            entries: *mut *const c_void,
+            count: *mut u32,
+            device: *mut i32,
+        ) -> i32;
         fn adynkra_fx_cuda_sparse_handle_max_abs(handle: *const c_void) -> u64;
         fn adynkra_fx_cuda_sparse_handle_download_range(
             context: *mut c_void,
@@ -3958,33 +4237,49 @@ mod cuda_backend {
                 return Err("CUDA persistent p3 three-prime identity is invalid".to_string());
             }
             self.cuda.reserve_multicol(keys.len(), active_columns)?;
-            let coefficient_count = keys
-                .len()
-                .checked_mul(3)
-                .and_then(|value| value.checked_mul(active_columns))
-                .ok_or_else(|| "CUDA p3 three-prime coefficient count overflow".to_string())?;
-            self.coefficients.clear();
-            self.coefficients
-                .try_reserve_exact(coefficient_count.saturating_sub(self.coefficients.capacity()))
-                .map_err(|error| format!("reserve CUDA p3 three-prime coefficients: {error}"))?;
+            let pack_on_gpu = cfg!(target_endian = "little")
+                && active_columns <= 3
+                && std::env::var("ADYNKRA_P3_GPU_I128_PACK").as_deref() == Ok("1");
+            let unique_count = u32::try_from(keys.len())
+                .map_err(|_| "CUDA p3 three-prime key count exceeds u32".to_string())?;
             let mut source_counts = vec![vec![0_usize; active_columns]; 3];
-            for (key_index, &key) in keys.iter().enumerate() {
-                unpack_recoupling_key(key)?;
-                for prime_slot in 0..3 {
-                    let prime = GPU_FX_PRIMES[prime_slot];
-                    for lane in 0..active_columns {
-                        let coefficient = key_major_values[key_index * active_columns + lane];
-                        let residue = i128_mod(coefficient, prime);
-                        self.coefficients.push(residue);
-                        if residue != 0 {
-                            source_counts[prime_slot][lane] += 1;
+            let mut device_source_counts = [0_u32; 9];
+            self.coefficients.clear();
+            let (coefficients, source_counts_out) = if pack_on_gpu {
+                for &key in keys {
+                    unpack_recoupling_key(key)?;
+                }
+                (
+                    key_major_values.as_ptr().cast(),
+                    device_source_counts.as_mut_ptr(),
+                )
+            } else {
+                let coefficient_count = key_major_values
+                    .len()
+                    .checked_mul(3)
+                    .ok_or_else(|| "CUDA p3 three-prime coefficient count overflow".to_string())?;
+                self.coefficients
+                    .try_reserve_exact(coefficient_count)
+                    .map_err(|error| format!("reserve CUDA p3 three-prime coefficients: {error}"))?;
+                for (key_index, &key) in keys.iter().enumerate() {
+                    unpack_recoupling_key(key)?;
+                    for prime_slot in 0..3 {
+                        let prime = GPU_FX_PRIMES[prime_slot];
+                        for lane in 0..active_columns {
+                            let coefficient = key_major_values[key_index * active_columns + lane];
+                            let residue = i128_mod(coefficient, prime);
+                            self.coefficients.push(residue);
+                            if residue != 0 {
+                                source_counts[prime_slot][lane] += 1;
+                            }
                         }
                     }
                 }
-            }
-            if source_counts.iter().flatten().all(|&count| count == 0) {
-                return Err("CUDA persistent p3 three-prime input is zero".to_string());
-            }
+                if source_counts.iter().flatten().all(|&count| count == 0) {
+                    return Err("CUDA persistent p3 three-prime input is zero".to_string());
+                }
+                (self.coefficients.as_ptr().cast(), std::ptr::null_mut())
+            };
             let mut expanded_flat = vec![0_u64; 3 * active_columns];
             let mut kernel_milliseconds = 0.0;
             let mut error = [0_i8; ERROR_CAPACITY];
@@ -3992,10 +4287,10 @@ mod cuda_backend {
                 adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
                     self.cuda.context.as_ptr(),
                     keys.as_ptr(),
-                    self.coefficients.as_ptr(),
-                    u32::try_from(keys.len())
-                        .map_err(|_| "CUDA p3 three-prime key count exceeds u32".to_string())?,
+                    coefficients,
+                    unique_count,
                     active_columns as u32,
+                    source_counts_out,
                     expanded_flat.as_mut_ptr(),
                     &mut kernel_milliseconds,
                     error.as_mut_ptr(),
@@ -4004,6 +4299,16 @@ mod cuda_backend {
             };
             if status != 0 {
                 return Err(error_string(&error));
+            }
+            if pack_on_gpu {
+                for (count, value) in source_counts.iter_mut().flatten().zip(device_source_counts) {
+                    *count = value as usize;
+                }
+                // All-zero residues generate no cubic contributions, so this
+                // rejection leaves the numerical accumulator unchanged.
+                if source_counts.iter().flatten().all(|&count| count == 0) {
+                    return Err("CUDA persistent p3 three-prime input is zero".to_string());
+                }
             }
             Ok(CudaP3ThreePrimeTiming {
                 source_counts,
@@ -4017,6 +4322,12 @@ mod cuda_backend {
                 buffer_high_water_bytes: self.buffer_high_water_bytes(),
                 device_hard_cap_bytes: self.device_hard_cap_bytes(),
             })
+        }
+
+        // Prime-major, then lane within each key. A successful device-packed
+        // batch leaves this empty rather than offering a stale host payload.
+        pub(crate) fn last_host_packed_coefficients(&self) -> Option<&[u32]> {
+            (!self.coefficients.is_empty()).then_some(self.coefficients.as_slice())
         }
 
         pub(crate) fn download_persistent_columns(
@@ -4369,13 +4680,14 @@ mod cuda_backend {
         })
     }
 
-    #[derive(Clone, Debug)]
+    #[derive(Clone)]
     enum PersistentLanePreflight {
         Two(crate::eleven_dimensional_second_momentum_20001_fx::SecondMomentum20001GpuColumnPreflight),
         Three(crate::eleven_dimensional_second_momentum_30001_fx::SecondMomentum30001GpuColumnPreflight),
         Full {
             value: crate::eleven_dimensional_second_momentum_full_fx::FullFxColumnPreflight,
             map_directory: std::path::PathBuf,
+            cached: Option<std::sync::Arc<crate::eleven_dimensional_second_momentum_full_fx::PreparedFullFxOpaque>>,
         },
     }
 
@@ -4581,7 +4893,173 @@ mod cuda_backend {
         lanes: Vec<Mutex<PersistentGroupLaneState>>,
     }
 
+    /// Synchronous CUDA borrows only. A consuming stream must finish before
+    /// the callback returns; the underlying immutable allocation is not copied.
+    #[cfg(feature = "fk-primal-p3")]
+    pub(super) struct ResidentTerminalView<'a> {
+        pub(super) entries: *const c_void,
+        pub(super) count: u32,
+        pub(super) device: i32,
+        _handle: &'a PersistentSparseHandle,
+    }
+
     impl PersistentGroupLaneAdapter {
+        #[cfg(feature = "fk-primal-p3")]
+        pub(super) fn visit_resident_range<F, H>(
+            &self,
+            lane: usize,
+            global_ordinal: usize,
+            begin: usize,
+            end: usize,
+            contract: F,
+            audit_chunk: H,
+        ) -> Result<(u64, u64), String>
+        where
+            F: FnMut(usize, ResidentTerminalView<'_>, &[([usize; 2], i64)]) -> Result<(), String>,
+            H: FnMut(&[u8]),
+        {
+            self.visit_resident_impl(lane, global_ordinal, begin, end, contract, Some(audit_chunk))
+        }
+
+        #[cfg(feature = "fk-primal-p3")]
+        pub(super) fn visit_resident_device_only<F>(
+            &self, lane: usize, global_ordinal: usize, begin: usize, end: usize, contract: F,
+        ) -> Result<(u64, u64), String>
+        where F: FnMut(usize, ResidentTerminalView<'_>, &[([usize; 2], i64)]) -> Result<(), String>,
+        {
+            self.visit_resident_impl(lane, global_ordinal, begin, end, contract, None::<fn(&[u8])>)
+        }
+
+        #[cfg(feature = "fk-primal-p3")]
+        fn visit_resident_impl<F, H>(
+            &self, lane: usize, global_ordinal: usize, begin: usize, end: usize,
+            mut contract: F, mut audit_chunk: Option<H>,
+        ) -> Result<(u64, u64), String>
+        where
+            F: FnMut(usize, ResidentTerminalView<'_>, &[([usize; 2], i64)]) -> Result<(), String>,
+            H: FnMut(&[u8]),
+        {
+            let mut state = self
+                .lanes
+                .get(lane)
+                .ok_or("resident source lane is outside group")?
+                .lock()
+                .map_err(|_| "resident source lane lock is poisoned")?;
+            if state.preflight.global_ordinal() != global_ordinal {
+                return Err("resident source ordinal changed".into());
+            }
+            let preflight = state.preflight.clone();
+            let state = RefCell::new(&mut *state);
+            let mut components = 0_u64;
+            let mut raw_terms = 0_u64;
+            let mut audit = Vec::with_capacity(23 * 4096);
+            let upload = |highest: &crate::eleven_dimensional_level16_couplings::CanonicalSparseHighest64|
+                state.borrow_mut().ensure_highest(highest);
+            let lower = |source: &PersistentWordHandle, roots: &[u8], maximum: &mut i128| {
+                state.borrow_mut().lower_word(source, roots, maximum)
+            };
+            let visit = |word, terminal: &PersistentWordHandle, momentum: &[([usize; 2], i64)]| {
+                let state = state.borrow();
+                let terminal_handle = state.resolve(terminal)?;
+                let (mut entries, mut count, mut device) = (std::ptr::null(), 0, -1);
+                {
+                    let _guard = state.context.owner.lock().map_err(std::io::Error::other)?;
+                    let status = unsafe {
+                        adynkra_fx_cuda_sparse_handle_device_view(
+                            state.context.owner.raw.as_ptr(),
+                            terminal_handle.raw.as_ptr(),
+                            &mut entries,
+                            &mut count,
+                            &mut device,
+                        )
+                    };
+                    if status != 0 || count != terminal_handle.term_count() {
+                        return Err(std::io::Error::other(
+                            "cannot borrow the CUDA terminal state",
+                        ));
+                    }
+                }
+                if momentum.is_empty()
+                    || momentum
+                        .iter()
+                        .any(|&(pair, v)| pair[0] > pair[1] || pair[1] >= 11 || v == 0)
+                {
+                    return Err(std::io::Error::other(
+                        "resident reciprocal word has invalid data",
+                    ));
+                }
+                contract(
+                    word,
+                    ResidentTerminalView {
+                        entries,
+                        count,
+                        device,
+                        _handle: terminal_handle,
+                    },
+                    momentum,
+                )
+                .map_err(std::io::Error::other)?;
+                let mut previous = None;
+                let observed = if let Some(audit_chunk)=&mut audit_chunk {state.download_terms(terminal, &mut |key, value| {
+                    let spinor = key >> 32;
+                    let mask = key as u32;
+                    if spinor >= 32
+                        || mask.count_ones() != 12
+                        || value == 0
+                        || previous.is_some_and(|prev| prev >= key)
+                    {
+                        return Err(std::io::Error::other(
+                            "noncanonical resident terminal audit",
+                        ));
+                    }
+                    previous = Some(key);
+                    for &(pair, weight) in momentum {
+                        let c = i128::from(value) * i128::from(weight);
+                        audit.extend_from_slice(&[pair[0] as u8, pair[1] as u8, spinor as u8]);
+                        audit.extend_from_slice(&mask.to_le_bytes());
+                        audit.extend_from_slice(&c.to_le_bytes());
+                        if audit.len() == 23 * 4096 {
+                            audit_chunk(&audit);
+                            audit.clear();
+                        }
+                    }
+                    Ok(())
+                })?} else {u64::from(count)};
+                if observed != u64::from(count) {
+                    return Err(std::io::Error::other(
+                        "resident terminal audit count changed",
+                    ));
+                }
+                let terms = observed
+                    .checked_mul(momentum.len() as u64)
+                    .ok_or_else(|| std::io::Error::other("resident term count overflow"))?;
+                components = components
+                    .checked_add(observed)
+                    .ok_or_else(|| std::io::Error::other("resident component count overflow"))?;
+                raw_terms = raw_terms
+                    .checked_add(terms)
+                    .ok_or_else(|| std::io::Error::other("resident term total overflow"))?;
+                Ok(observed)
+            };
+            match preflight {
+                PersistentLanePreflight::Full { cached: Some(cached), .. } =>
+                    cached.visit_terminal_range(begin, end, upload, lower, visit),
+                PersistentLanePreflight::Full { value, cached: None, .. } =>
+                    crate::eleven_dimensional_second_momentum_full_fx::visit_established_10001_terminal(
+                        &value, begin, end, upload, lower, visit),
+                PersistentLanePreflight::Two(value) =>
+                    crate::eleven_dimensional_second_momentum_20001_fx::visit_resident_terminal_range(
+                        &value, begin, end, upload, lower, visit),
+                PersistentLanePreflight::Three(value) =>
+                    crate::eleven_dimensional_second_momentum_30001_fx::visit_resident_terminal_range(
+                        &value, begin, end, upload, lower, visit),
+            }.map_err(|e| e.to_string())?;
+            if let Some(audit_chunk)=&mut audit_chunk {
+                if !audit.is_empty() { audit_chunk(&audit); }
+            }
+            Ok((components, raw_terms))
+        }
+
         pub(crate) fn new(
             plan: &crate::second_momentum_gpu_group::PreparedColumnGroup,
             device: i32,
@@ -4625,10 +5103,19 @@ mod cuda_backend {
                             "full-inventory persistent group requires its exact map directory"
                                 .to_string()
                         })?;
+                        let value = crate::eleven_dimensional_second_momentum_full_fx::
+                            gpu_column_preflight(member.global_ordinal, map_directory)
+                            .map_err(|error| error.to_string())?;
+                        let cache_enabled = std::env::var_os("ADYNKRA_GPU_CACHE_PREPARED_PBW")
+                            .is_some_and(|v| v == "1");
+                        let cached = if cache_enabled && !(19..=22).contains(&member.global_ordinal) {
+                            Some(std::sync::Arc::new(
+                                crate::eleven_dimensional_second_momentum_full_fx::PreparedFullFxOpaque::new(
+                                    &value, map_directory).map_err(|error| error.to_string())?
+                            ))
+                        } else { None };
                         PersistentLanePreflight::Full {
-                            value: crate::eleven_dimensional_second_momentum_full_fx::
-                                gpu_column_preflight(member.global_ordinal, map_directory)
-                                .map_err(|error| error.to_string())?,
+                            value, cached,
                             map_directory: map_directory.to_path_buf(),
                         }
                     }
@@ -4820,8 +5307,10 @@ mod cuda_backend {
                 PersistentLanePreflight::Full {
                     value: preflight,
                     map_directory,
+                    cached,
                 } => crate::eleven_dimensional_second_momentum_full_fx::
-                    visit_gpu_column_contribution_events_range_from_handles(
+                    visit_full_fx_maybe_cached(
+                        cached.as_deref(),
                         &preflight,
                         &map_directory,
                         word_ordinal,
@@ -7881,6 +8370,43 @@ impl PersistentCudaMultiPrimeGroupExecutor {
         })
     }
 
+    #[cfg(feature = "fk-primal-p3")]
+    pub(crate) fn new_lowering_only(
+        plans: &[crate::second_momentum_gpu_group::PreparedColumnGroup],
+        device: i32,
+        aggregate_device_hard_cap_bytes: u64,
+        per_lane_host_staging_cap_bytes: u64,
+        download_chunk_terms: usize,
+        map_directory: Option<&std::path::Path>,
+    ) -> Result<Self, String> {
+        let bundle_group_id =
+            crate::second_momentum_gpu_group::multi_prime_group_identity_sha256(plans)?;
+        let source_plan = plans[0].clone();
+        let shared_lowering_hard_cap_bytes = aggregate_device_hard_cap_bytes
+            .checked_sub(PERSISTENT_GROUP_DEVICE_HEADROOM_BYTES)
+            .filter(|cap| *cap >= 24)
+            .ok_or("aggregate CUDA cap leaves no compact-worker lowering budget")?;
+        let budget = PersistentMultiPrimeDeviceBudget {
+            aggregate_hard_cap_bytes: aggregate_device_hard_cap_bytes,
+            initial_per_prime_contraction_hard_cap_bytes: 0,
+            contraction_resident_bytes_by_prime: vec![0; plans.len()],
+            total_contraction_resident_bytes: 0,
+            shared_lowering_hard_cap_bytes,
+            active_lanes: source_plan.active_columns,
+            active_primes: plans.len(),
+            reserved_headroom_bytes: PERSISTENT_GROUP_DEVICE_HEADROOM_BYTES,
+        };
+        let lanes = cuda_backend::PersistentGroupLaneAdapter::new(
+            &source_plan,
+            device,
+            shared_lowering_hard_cap_bytes,
+            per_lane_host_staging_cap_bytes,
+            download_chunk_terms,
+            map_directory,
+        )?;
+        Ok(Self { source_plan, bundle_group_id, contractions: Vec::new(), lanes, budget })
+    }
+
     pub(crate) fn run_word_synchronous<O, B, W>(
         &mut self,
         config: crate::second_momentum_gpu_group::GroupWordOrchestrationConfig,
@@ -8562,6 +9088,390 @@ pub(crate) fn write_atomic(path: &Path, bytes: &[u8]) -> Result<(), String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn scalar_gauge_kernel_equals_symmetric_tracefree_image_off_momentum_origin() {
+        use crate::eleven_dimensional_b5_majorana_target_join::primal_covariant_translation_weight_basis;
+        use num_complex::Complex;
+        let q=|n| Complex::new(Ratio::from_integer(n),Ratio::from_integer(0));
+        let g=primal_covariant_translation_weight_basis();
+        let mut charts=Vec::new();
+        for axis in 0..11 {
+            let (r,s,bt)=(0..32).flat_map(|r| (r+1..32).map(move |s| (r,s)))
+                .find_map(|(r,s)| {
+                    let bt: [_;11]=std::array::from_fn(|a|
+                        (g[a][r][r]+q(2)*g[a][r][s]+g[a][s][s])/q(2));
+                    (bt[axis]!=q(0) && (0..11).all(|a| a==axis || bt[a]==q(0)))
+                        .then_some((r,s,bt))
+                }).expect("the actual primal bracket must cover all eleven momentum charts");
+            let mut count=0;
+            for i in (0..32).filter(|&i| i!=r) {
+                let bi: [_;11]=std::array::from_fn(|a| (g[a][i][r]+g[a][i][s])/q(2));
+                // Contract the trace of the polynomial symmetric matrix
+                // bt(e_i t^T + t e_i^T) - 2 bi t t^T on t=e_r+e_s.
+                let mut trace=[[q(0);11];11];
+                let mut matrix_cells=std::collections::BTreeMap::new();
+                for u in [r,s] {
+                    for (a,b) in [(i,u),(u,i)] {
+                        let v=matrix_cells.entry((a,b)).or_insert([q(0);11]);
+                        for p in 0..11 {v[p]+=bt[p];}
+                    }
+                    for v in [r,s] {
+                        let row=matrix_cells.entry((u,v)).or_insert([q(0);11]);
+                        for p in 0..11 {row[p]-=q(2)*bi[p];}
+                    }
+                }
+                for (&(a,b),linear) in &matrix_cells {
+                    assert_eq!(linear,&matrix_cells[&(b,a)]);
+                    for p in 0..11 {for d in 0..11 {
+                        trace[p.min(d)][p.max(d)]+=linear[p]*g[d][a][b]/q(2);
+                    }}
+                }
+                assert!(trace.into_iter().flatten().all(|x| x==q(0)));
+                // Omit e_r when making the basis (t, other e_i).
+                // Non-pivot rows in that basis are obtained by subtracting
+                // the r row from the s row; each chart syzygy then has the
+                // sole non-pivot component bt D_t at its assigned e_i.
+                for a in (0..32).filter(|&a| a!=r) {
+                    for b in 0..32 {
+                        for p in 0..11 {
+                            let cell=matrix_cells.get(&(a,b)).map_or(q(0),|z| z[p])
+                                -if a==s {matrix_cells.get(&(r,b)).map_or(q(0),|z| z[p])} else {q(0)};
+                            assert_eq!(cell,if a==i && (b==r || b==s) {bt[p]} else {q(0)});
+                        }
+                    }
+                }
+                count+=1;
+            }
+            assert_eq!(count,31);
+            charts.push(serde_json::json!({"momentum_axis":axis,"pivot_spinor_pair":[r,s],
+                "square_coefficient":[*bt[axis].re.numer(),*bt[axis].re.denom(),
+                    *bt[axis].im.numer(),*bt[axis].im.denom()],
+                "symmetric_tracefree_chart_generators_checked":count}));
+        }
+        if let Some(out)=std::env::var_os("ADYNKRA_FK_SCALAR_GAUGE_FRAME_CHARTS") {
+            std::fs::write(out,serde_json::to_vec_pretty(&serde_json::json!({
+                "schema":"11d-scalar-gauge-kernel-explicit-local-chart-frames-v1",
+                "charts":charts,
+                "scope":"Punctured momentum space, including every nonzero null chart. Source quotient, not target K."
+            })).unwrap()).unwrap();
+        }
+    }
+
+    #[test]
+    fn physical_x5_source_gauges_preserving_scalar_semiprepotential_are_two_and_five() {
+        use crate::eleven_dimensional_b5_majorana_target_join::{
+            exact_target_join, primal_covariant_translation_weight_basis,
+        };
+        use crate::eleven_dimensional_clifford::gauge_form_operator_basis;
+        use crate::eleven_dimensional_majorana::real_charge_conjugation;
+        use num_complex::Complex;
+        type Q = Complex<Ratio<i64>>;
+        fn q(n: i64) -> Q {
+            Complex::new(Ratio::from_integer(n), Ratio::from_integer(0))
+        }
+        let join = exact_target_join();
+        let u = &join.majorana_to_spinor;
+        let c = real_charge_conjugation();
+        // Ordered coefficient of D_b Psi_a in the invariant scalar.
+        // The two spinor basis indices are transported as a tensor, not
+        // by conjugating an endomorphism. C^-1=-C in this Majorana basis.
+        let pairing = (0..32)
+            .map(|a| {
+                (0..32)
+                    .map(|b| {
+                        let mut z = q(0);
+                        for i in 0..32 {
+                            for j in 0..32 {
+                                if c[i][j] != 0 {
+                                    z -= u[a][i] * u[b][j] * q(i64::from(c[i][j]));
+                                }
+                            }
+                        }
+                        z
+                    })
+                    .collect::<Vec<_>>()
+            })
+            .collect::<Vec<_>>();
+        for a in 0..32 {
+            for b in 0..32 {
+                assert_eq!(pairing[a][b], -pairing[b][a]);
+            }
+        }
+        let bracket = primal_covariant_translation_weight_basis();
+        let mut form = gauge_form_operator_basis();
+        dephase_source_gauge_operators(&mut form);
+        let mut components = [0; 6];
+        let mut wedge = [0; 6];
+        let mut translations = [0; 6];
+        let mut one_form_momentum_rows = Vec::new();
+        let mut nonzero_exterior_columns = Vec::with_capacity(496);
+        let exact_symmetric_export = std::env::var_os("ADYNKRA_FK_EXACT_SCALAR_SYMMETRIC_GAUGES");
+        let mut symmetric_gauge_columns = Vec::new();
+        for (degree, axes, m) in form {
+            components[degree] += 1;
+            let rows = (0..32)
+                .map(|b| {
+                    (0..32)
+                        .map(|d| {
+                            (0..32)
+                                .filter(|&a| pairing[a][b] != q(0) && m[a][d] != q(0))
+                                .map(|a| pairing[a][b] * m[a][d])
+                                .fold(q(0), |x, y| x + y)
+                        })
+                        .collect::<Vec<_>>()
+                })
+                .collect::<Vec<_>>();
+            let exterior = (0..32)
+                .flat_map(|b| (b + 1..32).map(move |d| (b, d)))
+                .map(|(b, d)| rows[b][d] - rows[d][b])
+                .collect::<Vec<_>>();
+            let nw = exterior.iter().filter(|&&v| v != q(0)).count();
+            let mut shift = Vec::with_capacity(11);
+            for g in &bracket {
+                let mut z = q(0);
+                for b in 0..32 {
+                    for d in 0..32 {
+                        if rows[b][d] != q(0) && g[b][d] != q(0) {
+                            z += rows[b][d] * g[b][d];
+                        }
+                    }
+                }
+                shift.push(z / q(2));
+            }
+            if exact_symmetric_export.is_some() && matches!(degree, 1 | 2 | 5) {
+                let exact = |z: Q| [*z.re.numer(), *z.re.denom(), *z.im.numer(), *z.im.denom()];
+                let mut cells = Vec::new();
+                for a in 0..32 {
+                    for b in a..32 {
+                        if rows[a][b] != q(0) {
+                            cells.push((a, b, exact(rows[a][b])));
+                        }
+                    }
+                }
+                symmetric_gauge_columns.push(serde_json::json!({
+                    "degree": degree, "cartesian_axes": axes,
+                    "symmetric_charge_normalized_entries": cells,
+                    "scalar_p_coefficients_in_B5_chart": shift.iter().map(|&z| exact(z)).collect::<Vec<_>>(),
+                }));
+            }
+            wedge[degree] += nw;
+            translations[degree] += shift.iter().filter(|&&v| v != q(0)).count();
+            match degree {
+                1 => {
+                    assert_eq!(nw, 0);
+                    assert!(shift.iter().any(|&v| v != q(0)));
+                    one_form_momentum_rows.push((axes, shift));
+                }
+                2 | 5 => {
+                    assert_eq!(nw, 0);
+                    assert!(shift.iter().all(|&v| v == q(0)));
+                }
+                0 | 3 | 4 => {
+                    assert!(nw != 0);
+                    assert!(shift.iter().all(|&v| v == q(0)));
+                    nonzero_exterior_columns.push(exterior);
+                }
+                _ => unreachable!(),
+            }
+        }
+        assert_eq!(components, [1, 11, 55, 165, 330, 462]);
+        if let Some(out) = exact_symmetric_export {
+            std::fs::write(out, serde_json::to_vec(&serde_json::json!({
+                "schema": "11d-actual-charge-normalized-symmetric-source-gauges-v1",
+                "scope": "Literal degree-one, two and five source gauge matrices and their exact scalar composition.",
+                "columns": symmetric_gauge_columns,
+            })).unwrap()).unwrap();
+        }
+        // Bind the 11 linear forms to the same B5 vector convention as
+        // the seeded gauge, not merely to an unspecified nonsingular form.
+        let i = Complex::new(Ratio::from_integer(0), Ratio::from_integer(1));
+        for (axes, shift) in &one_form_momentum_rows {
+            let axis = axes[0];
+            // Inverting the lower chart differs from the upper inverse
+            // by the Lorentz sign on Cartesian coordinate zero.
+            let phase = if axis == 0 { -i } else { q(-1) };
+            for (v, &coefficient) in shift.iter().enumerate() {
+                assert_eq!(
+                    coefficient,
+                    q(-32) * phase * join.lorentz_to_upper_vector[v][axis],
+                    "scalar vector response axis {axis}, weight {v}"
+                );
+            }
+        }
+        // Multiplying the source parameter by p acts centrally. In the
+        // B5 chart the 55 elementary Koszul pairs are thus normalized
+        // by p_j G_1(u_i) - p_i G_1(u_j), with no relative phase.
+        let transverse_pairs = (0..11)
+            .flat_map(|a| (a + 1..11).map(move |b| (a, b)))
+            .map(|(a, b)| {
+                let mut residual = [[q(0); 11]; 11];
+                for (axis, v, sign) in [(b, a, q(1)), (a, b, q(-1))] {
+                    for k in 0..11 {
+                        let coefficient = one_form_momentum_rows
+                            .iter()
+                            .map(|(axes, shift)| {
+                                let physical = axes[0];
+                                let phase = if physical == 0 { i } else { q(-1) };
+                                join.lower_vector_to_lorentz[physical][v] * shift[k] / phase
+                            })
+                            .sum::<Q>();
+                        residual[axis.min(k)][axis.max(k)] += sign * coefficient;
+                    }
+                }
+                assert!(residual.into_iter().flatten().all(|z| z == q(0)));
+                [a, b]
+            })
+            .collect::<Vec<_>>();
+        assert_eq!(transverse_pairs.len(), 55);
+        // Nonzero per-component responses alone do not exclude cancellations
+        // between independent scalar, three-form and four-form parameters.
+        // Check the determinant on their entire square exterior map.
+        assert_eq!(nonzero_exterior_columns.len(), 496);
+        let exterior_determinants = GPU_FX_PRIMES.map(|prime| {
+            let reduce = |r: Ratio<i64>| {
+                let denom = r.denom().rem_euclid(i64::from(prime)) as u32;
+                assert_ne!(denom,0);
+                multiply_mod(
+                    r.numer().rem_euclid(i64::from(prime)) as u32,
+                    inverse_mod(denom,prime),
+                    prime,
+                )
+            };
+            // Columns as rows transposes the square matrix, preserving det.
+            let mut a = nonzero_exterior_columns.iter().map(|col| col.iter().map(|z| {
+                GaussianResidue {real:reduce(z.re),imaginary:reduce(z.im)}
+            }).collect::<Vec<_>>()).collect::<Vec<_>>();
+            let mut determinant = GaussianResidue {real:1,imaginary:0};
+            for j in 0..a.len() {
+                let i = (j..a.len()).find(|&i| !a[i][j].is_zero())
+                    .expect("joint scalar/three-form/four-form exterior response is singular");
+                if i!=j {
+                    a.swap(i,j);
+                    determinant = determinant.negate(prime);
+                }
+                let pivot = a[j][j];
+                determinant = determinant.multiply(pivot,prime);
+                let inverse = gaussian_inverse(pivot,prime);
+                let (fixed, remaining) = a.split_at_mut(j+1);
+                for row in remaining {
+                    if !row[j].is_zero() {
+                        let factor = row[j].multiply(inverse,prime).negate(prime);
+                        for (x,&y) in row[j..].iter_mut().zip(&fixed[j][j..]) {
+                            *x = x.add(y.multiply(factor,prime),prime);
+                        }
+                    }
+                }
+            }
+            assert!(!determinant.is_zero());
+            serde_json::json!({"prime":prime,"determinant":[determinant.real,determinant.imaginary]})
+        });
+        let mut a = one_form_momentum_rows
+            .iter()
+            .map(|(_, r)| r.clone())
+            .collect::<Vec<_>>();
+        for j in 0..11 {
+            let i = (j..11)
+                .find(|&i| a[i][j] != q(0))
+                .expect("vector divergence pairing is singular");
+            a.swap(i, j);
+            for i in j + 1..11 {
+                let x = a[i][j] / a[j][j];
+                for k in j..11 {
+                    let f = a[j][k];
+                    a[i][k] -= f * x;
+                }
+            }
+        }
+        if let Some(path) = std::env::var_os("ADYNKRA_FK_SOURCE_SCALAR_GAUGE_RECEIPT") {
+            std::fs::write(path,serde_json::to_vec_pretty(&serde_json::json!({
+                "schema":"11d-physical-x5-source-gauge-scalar-semiprepotential-v2",
+                "components_by_form_degree":components,
+                "exterior_nonzero_cells_by_degree":wedge,
+                "momentum_nonzero_cells_by_degree":translations,
+                "freely_parameterized_zero_scalar_gauge_degrees":[2,5],
+                "exterior_rank_for_joint_degrees_0_3_4":496,
+                "exterior_determinants_for_joint_degrees_0_3_4":exterior_determinants,
+                "vector_scalar_response_rank":11,
+                "vector_scalar_response_per_B5_weight":-32,
+                "transverse_koszul_pairs_in_B5_chart":transverse_pairs,
+                "vector_scalar_response_matrix":one_form_momentum_rows.into_iter().map(|(a,z)|
+                    serde_json::json!({"axes":a,"momentum":z.into_iter().map(|x|[
+                        *x.re.numer(),*x.re.denom(),*x.im.numer(),*x.im.denom()
+                    ]).collect::<Vec<_>>()})).collect::<Vec<_>>(),
+                "scope":"Exact source identity D.Psi on the actual primal Clifford tables, including all momentum-polynomial coefficients of the fixed first-derivative substitutions, but not higher-D parameters or a choice of physical target gauge."
+            })).unwrap()).unwrap();
+        }
+    }
+
+    #[test]
+    fn physical_x5_one_form_prepotential_seed_has_exact_cartesian_vector_type() {
+        use crate::eleven_dimensional_b5_majorana_target_join::exact_target_join;
+        use crate::eleven_dimensional_clifford::{Matrix, gauge_form_operator_basis};
+        use crate::eleven_dimensional_majorana::{real_charge_conjugation, real_gamma_matrices};
+        use num_complex::Complex;
+        fn q(x: i64) -> Complex<Ratio<i64>> {
+            Complex::new(Ratio::from_integer(x), Ratio::from_integer(0))
+        }
+        fn mm(a: &Matrix, b: &Matrix) -> Matrix {
+            (0..a.len()).map(|i| (0..b[0].len()).map(|j|
+                (0..b.len()).filter(|&k| a[i][k] != q(0) && b[k][j] != q(0))
+                    .map(|k| a[i][k]*b[k][j]).fold(q(0), |x,y| x+y)
+            ).collect()).collect()
+        }
+        let convert = |m: Vec<Vec<i8>>| -> Matrix {
+            m.into_iter().map(|r| r.into_iter().map(|x| q(i64::from(x))).collect()).collect()
+        };
+        let join = exact_target_join();
+        let g = real_gamma_matrices().into_iter().map(convert).collect::<Vec<_>>();
+        let c = convert(real_charge_conjugation());
+        let ci = c.iter().map(|r| r.iter().map(|x| -*x).collect()).collect();
+        let mut source = gauge_form_operator_basis();
+        dephase_source_gauge_operators(&mut source);
+        let mut params = Vec::new();
+        for (_, axes, mat) in source.into_iter().filter(|(d,_,_)| *d==1) {
+            // GaugeEntry[free,derivative] replaces the free source
+            // slot by that derivative. As a map of the stored spinor
+            // basis vectors this replacement is the transpose.
+            let op = (0..32).map(|i| (0..32).map(|j| mat[j][i]).collect()).collect();
+            let majorana=mm(&mm(&join.spinor_to_majorana,&op),&join.majorana_to_spinor);
+            let coeff=(0..11).map(|a| {
+                let sign=if a==0 { -1 } else { 1 };
+                (0..32).flat_map(|i| (0..32).map(move |j| (i,j)))
+                    .map(|(i,j)| majorana[i][j]*g[a][j][i])
+                    .fold(q(0),|x,y|x+y)*q(sign)/q(32)
+            }).collect::<Vec<_>>();
+            let lower=mm(&mm(&c,&majorana),&ci);
+            let l=(0..11).map(|a| mm(&mm(&c,&g[a]),&ci)).collect::<Vec<_>>();
+            for i in 0..32 {
+                for j in 0..32 {
+                    assert_eq!(majorana[i][j],(0..11).map(|a| coeff[a]*g[a][i][j]).fold(q(0),|x,y| x+y));
+                    assert_eq!(lower[i][j],(0..11).map(|a| coeff[a]*l[a][i][j]).fold(q(0),|x,y| x+y));
+                }
+            }
+            assert_eq!(axes,[params.len()]);
+            params.push(coeff);
+        }
+        assert_eq!(params.len(),11);
+        for a in 0..11 {
+            for b in 0..11 {
+                let z=(0..11).map(|j| (if j==0 {q(-1)} else {q(1)})*params[a][j]*params[b][j])
+                    .fold(q(0),|x,y|x+y);
+                assert_eq!(z,q(i64::from(a==b)));
+            }
+        }
+        if let Some(out) = std::env::var_os("ADYNKRA_PHYSICAL_X5_G1_CARTESIAN") {
+            std::fs::write(out,serde_json::to_vec_pretty(&serde_json::json!({
+                "schema":"11d-physical-x5-source-gauge-one-form-cartesian-join-v1",
+                "checked_spinor_matrix_cells":2*11*32*32,
+                "metric_pairing_cells":121,
+                "cartesian_parameter_columns":params.iter().map(|r|r.iter().map(|x|[
+                    *x.re.numer(),*x.re.denom(),*x.im.numer(),*x.im.denom()
+                ]).collect::<Vec<_>>()).collect::<Vec<_>>(),
+                "scope":"The exact source substitution G1 has vector type. It is not identified with the distinct geometric target arrow K_vec."
+            })).unwrap()).unwrap();
+        }
+    }
 
     #[test]
     fn p3_denominator_admissibility_certificate() {

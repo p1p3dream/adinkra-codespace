@@ -181,6 +181,14 @@ fn main() {
         std::process::exit(1);
     }
 
+    // This binary uses a different frozen convention profile for the p3
+    // response. Do not allow it to produce legacy p1/p2/F reports.
+    #[cfg(feature = "fk-primal-p3")]
+    if !args[1].starts_with("adynkra-11d-second-momentum-p3-gpu-") {
+        eprintln!("the primal profile only accepts the 11D p3 GPU commands");
+        std::process::exit(2);
+    }
+
     match args[1].as_str() {
         "enumerate" => cmd_enumerate(&args),
         "count" => cmd_count(&args),
@@ -331,6 +339,13 @@ fn main() {
         }
         "adynkra-11d-physical-k-audit" => cmd_adynkra_11d_physical_k_audit(&args),
         "adynkra-11d-physical-k-validate" => cmd_adynkra_11d_physical_k_validate(&args),
+        "adynkra-11d-trace-compensated-column" | "adynkra-11d-trace-released-column"
+        | "adynkra-11d-global-ordinary-column" => {
+            if let Err(error) = eleven_dimensional_physical_curvature::fourform_descendant_quotient::trace_compensated_map::full_source::run_cli(&args) {
+                eprintln!("{error}");
+                std::process::exit(2);
+            }
+        }
         "adynkra-11d-target-stream-build" => cmd_adynkra_11d_target_stream_build(&args),
         "adynkra-11d-second-momentum-build" => cmd_adynkra_11d_second_momentum_build(&args),
         "adynkra-11d-second-momentum-recoupling-build" => {
@@ -372,6 +387,22 @@ fn main() {
         }
         "adynkra-11d-second-momentum-p3-gpu-three-prime-worker" => {
             cmd_adynkra_11d_second_momentum_p3_gpu_three_prime_worker(&args)
+        }
+        #[cfg(feature = "fk-primal-p3")]
+        "adynkra-11d-second-momentum-p3-gpu-cubic-stream"
+        | "adynkra-11d-second-momentum-p3-gpu-p0-capture"
+        | "adynkra-11d-second-momentum-p3-gpu-leading-stream"
+        | "adynkra-11d-second-momentum-p3-gpu-joint-stream"
+        | "adynkra-11d-second-momentum-p3-gpu-physical-x5-stream"
+        | "adynkra-11d-second-momentum-p3-gpu-physical-x5-leading-stream"
+        | "adynkra-11d-second-momentum-p3-gpu-physical-x5-quartic-stream"
+        | "adynkra-11d-second-momentum-p3-gpu-physical-x5-all-weyl-stream" => {
+            if let Err(error) =
+                eleven_dimensional_second_momentum_gpu::p3_weyl_stream::command(&args)
+            {
+                eprintln!("{error}");
+                std::process::exit(1);
+            }
         }
         "adynkra-11d-second-momentum-p3-gpu-rank" => {
             cmd_adynkra_11d_second_momentum_p3_gpu_rank(&args)
@@ -520,7 +551,9 @@ fn print_usage(prog: &str) {
     eprintln!(
         "                          residual arc-consistency, MRV order (stride>1 = stratified sample)"
     );
-    eprintln!("  cls-g-csp-shard [side] [blocks] [start] [count] [threads] [dir] [stride]");
+    eprintln!(
+        "  cls-g-csp-shard [side] [blocks] [start] [count] [threads] [dir] [stride] [--dump-class nnz,support,r1..r9] [--dump-path DIR]"
+    );
     eprintln!("                          Durable sharded enumeration: one immutable shard per");
     eprintln!(
         "                          slot-0 prefix, atomic writes, skips existing valid shards"
@@ -698,6 +731,10 @@ fn print_usage(prog: &str) {
     eprintln!("                          Audit and bind the physical K input boundary");
     eprintln!("  adynkra-11d-physical-k-validate <spec-json> [embedded-dir] [summary-json]");
     eprintln!("                          Validate a physical K and open the exact quotient gate");
+    eprintln!("  adynkra-11d-trace-compensated-column <plan> <F|K> <ordinal> [out.ndjson]");
+    eprintln!("  adynkra-11d-trace-released-column <plan> <F|K> <ordinal> [out.ndjson]");
+    eprintln!("  adynkra-11d-global-ordinary-column <plan> <F|K|L|S|Z> <ordinal> [out.ndjson]");
+    eprintln!("                          Emit one exact column from the auxiliary-extended source");
     eprintln!("  adynkra-11d-target-stream-build [data-json] [validation-json]");
     eprintln!("                          Build the target-resolved exact 11 by 32 stream");
     eprintln!("  adynkra-11d-second-momentum-build [json]");
@@ -2437,6 +2474,7 @@ fn cmd_adynkra_11d_second_momentum_p3_gpu_three_prime_worker(args: &[String]) {
         },
     );
     let columns = eleven_dimensional_second_momentum_full_inventory::full_column_specs();
+    let mut worker_plans = None;
     for group_index in groups {
         let job = second_momentum_p3_gpu_production::P3ProductionJobKey::new(group_index, 0)
             .unwrap_or_else(|error| {
@@ -2497,6 +2535,7 @@ fn cmd_adynkra_11d_second_momentum_p3_gpu_three_prime_worker(args: &[String]) {
                 device,
                 total_cap,
                 &live,
+                &mut worker_plans,
             )
             .and_then(|reports| serde_json::to_value(reports).map_err(|error| error.to_string()))
         }));
@@ -5568,27 +5607,63 @@ fn cmd_cls_g_csp_build(args: &[String]) {
 }
 
 fn cmd_cls_g_csp_shard(args: &[String]) {
-    use four_color::gmatrix_csp::run_shards;
+    use four_color::gmatrix_csp::{ClassKey, DumpSpec, run_shards};
     use four_color::gmatrix_full::Side;
-    let side = match args.get(2).map(String::as_str).unwrap_or("L") {
+    // Flag pass over the positional CLI: --dump-class (repeatable) and
+    // --dump-path. Remaining args keep their positional meanings.
+    let mut positional: Vec<&String> = Vec::new();
+    let mut dump_specs: Vec<String> = Vec::new();
+    let mut dump_dir: Option<String> = None;
+    let mut i = 2usize;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--dump-class" => match args.get(i + 1) {
+                Some(v) => {
+                    dump_specs.push(v.clone());
+                    i += 2;
+                    continue;
+                }
+                None => {
+                    eprintln!("--dump-class requires a value");
+                    std::process::exit(1);
+                }
+            },
+            "--dump-path" => match args.get(i + 1) {
+                Some(v) => {
+                    dump_dir = Some(v.clone());
+                    i += 2;
+                    continue;
+                }
+                None => {
+                    eprintln!("--dump-path requires a value");
+                    std::process::exit(1);
+                }
+            },
+            _ => {
+                positional.push(&args[i]);
+                i += 1;
+            }
+        }
+    }
+    let side = match positional.first().map(|s| s.as_str()).unwrap_or("L") {
         "L" | "l" => Side::L,
         "R" | "r" => Side::R,
         other => {
             eprintln!(
-                "side must be L or R, got '{other}'. Usage: {} cls-g-csp-shard [side] [blocks] [start] [count] [threads] [dir] [stride]",
+                "side must be L or R, got '{other}'. Usage: {} cls-g-csp-shard [side] [blocks] [start] [count] [threads] [dir] [stride] [--dump-class nnz,support,r1..r9] [--dump-path DIR]",
                 args[0]
             );
             std::process::exit(1);
         }
     };
-    let m = parse_opt_num(args.get(3), "blocks").unwrap_or(3);
+    let m = parse_opt_num(positional.get(1).copied(), "blocks").unwrap_or(3);
     if !(1..=3).contains(&m) {
         eprintln!("blocks must be 1..=3, got {m}");
         std::process::exit(1);
     }
-    let start = parse_opt_num(args.get(4), "start").unwrap_or(0);
-    let count = parse_opt_num(args.get(5), "count").unwrap_or(1);
-    let threads = parse_opt_num(args.get(6), "threads").unwrap_or_else(|| {
+    let start = parse_opt_num(positional.get(2).copied(), "start").unwrap_or(0);
+    let count = parse_opt_num(positional.get(3).copied(), "count").unwrap_or(1);
+    let threads = parse_opt_num(positional.get(4).copied(), "threads").unwrap_or_else(|| {
         std::thread::available_parallelism()
             .map(|n| n.get())
             .unwrap_or(4)
@@ -5598,13 +5673,70 @@ fn cmd_cls_g_csp_shard(args: &[String]) {
         std::process::exit(1);
     }
     let default_dir = format!("results/cls_g_csp_shards_{}_{}blocks", side.name(), m);
-    let dir = args.get(7).map(String::as_str).unwrap_or(&default_dir);
-    let stride = parse_opt_num(args.get(8), "stride").unwrap_or(1);
+    let dir = positional
+        .get(5)
+        .map(|s| s.as_str())
+        .unwrap_or(&default_dir)
+        .to_string();
+    let stride = parse_opt_num(positional.get(6).copied(), "stride").unwrap_or(1);
     if stride == 0 {
         eprintln!("stride must be >= 1");
         std::process::exit(1);
     }
-    if !run_shards(side, m, start, count, threads, dir, stride) {
+    let dump = if dump_specs.is_empty() {
+        None
+    } else {
+        let out_dir = dump_dir.unwrap_or_else(|| format!("{dir}/dump"));
+        let mut filter = std::collections::HashSet::new();
+        for spec in &dump_specs {
+            let parts: Vec<&str> = spec.split(',').collect();
+            // ClassKey always holds 9 rank slots; unused tail entries are the
+            // 0xFF initializer, so specs may give either the full 11 fields
+            // or just 2 + m*m (the JSON convention), padded here.
+            if parts.len() != 11 && parts.len() != 2 + m * m {
+                eprintln!(
+                    "--dump-class expects nnz,support,r1,... (11 comma fields, or 2+{} at this block count), got '{spec}'",
+                    m * m
+                );
+                std::process::exit(1);
+            }
+            let nums: Result<Vec<u32>, _> = parts.iter().map(|p| p.trim().parse::<u32>()).collect();
+            let nums = match nums {
+                Ok(v) => v,
+                Err(e) => {
+                    eprintln!("--dump-class parse error in '{spec}': {e}");
+                    std::process::exit(1);
+                }
+            };
+            if nums[1] > 511 {
+                eprintln!("support mask exceeds 9 bits in '{spec}'");
+                std::process::exit(1);
+            }
+            let mut ranks = [255u8; 9];
+            for (j, r) in nums[2..].iter().enumerate() {
+                if *r > 4 && *r != 255 {
+                    eprintln!("rank out of range in '{spec}'");
+                    std::process::exit(1);
+                }
+                ranks[j] = *r as u8;
+            }
+            filter.insert(ClassKey {
+                nnz: nums[0],
+                support: nums[1] as u16,
+                ranks,
+            });
+        }
+        println!(
+            "dump filter: {} class key(s), {} field(s) each; dump dir: {out_dir}",
+            filter.len(),
+            11
+        );
+        Some(DumpSpec {
+            filter,
+            dir: out_dir,
+        })
+    };
+    if !run_shards(side, m, start, count, threads, &dir, stride, dump) {
         std::process::exit(2);
     }
 }

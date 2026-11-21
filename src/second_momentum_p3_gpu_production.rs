@@ -18,6 +18,10 @@ use crate::eleven_dimensional_second_momentum_gpu::{
 };
 use crate::second_momentum_gpu_group::{GpuFxTranche, discover_legal_cuda_column_groups};
 
+#[cfg(feature = "cuda")]
+#[path = "physical_p3_raw_presence.rs"]
+mod raw_prime_presence;
+
 pub(crate) const P3_PRODUCTION_JOB_SCHEMA: &str =
     "adynkra-11d-second-momentum-p3-production-jobs-v1";
 pub(crate) const P3_PRODUCTION_CHECKPOINT_SCHEMA: &str =
@@ -656,6 +660,56 @@ fn read_three_prime_bundle(path: &Path) -> Result<P3ThreePrimeBundleCheckpoint, 
 }
 
 #[cfg(feature = "cuda")]
+pub(crate) struct P3ThreePrimeWorkerPlans {
+    device: i32,
+    static_data: [crate::eleven_dimensional_second_momentum_gpu::ModularFxStaticData; 3],
+    p3_plans: [crate::eleven_dimensional_second_momentum_gpu::P3ModularFlatPlan; 3],
+    runtime: [crate::second_momentum_gpu_group::GroupRuntimeIdentity; 3],
+    #[cfg(feature = "fk-primal-p3")]
+    compact_leading: Option<crate::eleven_dimensional_second_momentum_gpu::p3_weyl_hook_response::CubicSketchPlan>,
+}
+
+#[cfg(feature = "cuda")]
+impl P3ThreePrimeWorkerPlans {
+    fn new(device: i32) -> Result<Self, String> {
+        use crate::eleven_dimensional_second_momentum_gpu::{
+            CudaModularFx, ModularFxStaticData, build_p3_modular_flat_plan,
+        };
+        use crate::second_momentum_gpu_group::GroupRuntimeIdentity;
+
+        let mut static_data = Vec::with_capacity(GPU_FX_PRIMES.len());
+        let mut p3_plans = Vec::with_capacity(GPU_FX_PRIMES.len());
+        let mut runtime = Vec::with_capacity(GPU_FX_PRIMES.len());
+        for prime in GPU_FX_PRIMES {
+            let data = ModularFxStaticData::build(prime)?;
+            let p3_plan = build_p3_modular_flat_plan(&data)?;
+            let p2_probe = CudaModularFx::new(&data, device)?;
+            runtime.push(GroupRuntimeIdentity {
+                prime,
+                static_semantic_sha256: data.semantic_sha256().to_string(),
+                flat_plan_sha256: p2_probe.flat_plan_sha256().to_string(),
+            });
+            static_data.push(data);
+            p3_plans.push(p3_plan);
+        }
+        Ok(Self {
+            device,
+            static_data: static_data
+                .try_into()
+                .map_err(|_| "p3 static-data count is not three")?,
+            p3_plans: p3_plans
+                .try_into()
+                .map_err(|_| "p3 plan count is not three")?,
+            runtime: runtime
+                .try_into()
+                .map_err(|_| "p3 runtime count is not three")?,
+            #[cfg(feature = "fk-primal-p3")]
+            compact_leading: None,
+        })
+    }
+}
+
+#[cfg(feature = "cuda")]
 pub(crate) fn run_three_prime_bundle(
     group_index: usize,
     map_directory: &Path,
@@ -663,23 +717,33 @@ pub(crate) fn run_three_prime_bundle(
     device: i32,
     total_device_hard_cap_bytes: u64,
     live: &crate::second_momentum_gpu_progress::LiveProgress,
+    worker_plans: &mut Option<P3ThreePrimeWorkerPlans>,
 ) -> Result<Vec<P3ProductionReport>, String> {
     use crate::eleven_dimensional_second_momentum_gpu::{
-        CudaModularFx, CudaModularP3ThreePrime, ModularFxStaticData,
-        PersistentCudaMultiPrimeGroupExecutor, build_p3_modular_flat_plan,
+        CudaModularP3ThreePrime, PersistentCudaMultiPrimeGroupExecutor,
     };
     use crate::second_momentum_gpu_group::{
-        GroupRuntimeIdentity, GroupWordOrchestrationConfig, prepare_cuda_column_group,
-        prepare_full_cuda_column_group, source_group_identity_sha256,
+        GroupWordOrchestrationConfig, prepare_cuda_column_group, prepare_full_cuda_column_group,
+        source_group_identity_sha256,
     };
     use crate::second_momentum_gpu_jobs::GroupExecutionConfig;
     use crate::second_momentum_gpu_progress::{
         GpuBatchProgress, GroupLiveProgress, SourceVisitorProgress,
     };
+    #[cfg(feature = "fk-primal-p3")]
+    use crate::eleven_dimensional_second_momentum_gpu::p3_weyl_stream::{
+        CanonicalCompactLeading, build_canonical_compact_leading_plan,
+    };
 
     if device < 0 || total_device_hard_cap_bytes < 1024 * 1024 * 1024 {
         return Err("p3 three-prime device or hard cap is invalid".to_string());
     }
+    let compact_enabled = match std::env::var("ADYNKRA_P3_COMPACT_LEADING") {
+        Err(std::env::VarError::NotPresent) => false,
+        Ok(v) if v == "0" => false,
+        Ok(v) if v == "1" && cfg!(feature = "fk-primal-p3") => true,
+        _ => return Err("ADYNKRA_P3_COMPACT_LEADING requires value 0 or a primal build with value 1".into()),
+    };
     let jobs = (0..GPU_FX_PRIMES.len())
         .map(|prime_index| P3ProductionJobKey::new(group_index, prime_index))
         .collect::<Result<Vec<_>, _>>()?;
@@ -701,54 +765,55 @@ pub(crate) fn run_three_prime_bundle(
         .map(|job| acquire_lock(output, job))
         .collect::<Result<Vec<_>, _>>()?;
     let ordinals = jobs[0].global_ordinals()?;
-    let mut static_data = Vec::with_capacity(GPU_FX_PRIMES.len());
-    let mut p3_plans = Vec::with_capacity(GPU_FX_PRIMES.len());
+    let reused_worker_plans = worker_plans.is_some();
+    let static_start = std::time::Instant::now();
+    let worker = match worker_plans {
+        Some(worker) => worker,
+        None => worker_plans.insert(P3ThreePrimeWorkerPlans::new(device)?),
+    };
+    let static_plan_setup_ms = static_start.elapsed().as_secs_f64() * 1000.0;
+    if worker.device != device {
+        return Err("p3 worker plans belong to a different CUDA device".to_string());
+    }
+    let preflight_start = std::time::Instant::now();
+    let runtime = worker.runtime[0].clone();
+    let source_plan = if ordinals.iter().all(|ordinal| *ordinal <= 52) {
+        prepare_full_cuda_column_group(&ordinals, map_directory, runtime)?
+    } else if ordinals.iter().all(|ordinal| (53..=61).contains(ordinal)) {
+        prepare_cuda_column_group(
+            GpuFxTranche::Two0001,
+            &ordinals
+                .iter()
+                .map(|ordinal| ordinal - 53)
+                .collect::<Vec<_>>(),
+            runtime,
+        )?
+    } else if ordinals.iter().all(|ordinal| (62..=76).contains(ordinal)) {
+        prepare_cuda_column_group(
+            GpuFxTranche::Three0001,
+            &ordinals
+                .iter()
+                .map(|ordinal| ordinal - 62)
+                .collect::<Vec<_>>(),
+            runtime,
+        )?
+    } else {
+        return Err("p3 three-prime group crosses a certified tranche boundary".to_string());
+    };
     let mut plans = Vec::with_capacity(GPU_FX_PRIMES.len());
     let mut group_plan_sha256 = Vec::with_capacity(GPU_FX_PRIMES.len());
-    for (prime_index, prime) in GPU_FX_PRIMES.iter().copied().enumerate() {
-        let data = ModularFxStaticData::build(prime)?;
-        let p3_plan = build_p3_modular_flat_plan(&data)?;
-        let p2_probe = CudaModularFx::new(&data, device)?;
-        let runtime = GroupRuntimeIdentity {
-            prime,
-            static_semantic_sha256: data.semantic_sha256().to_string(),
-            flat_plan_sha256: p2_probe.flat_plan_sha256().to_string(),
-        };
-        drop(p2_probe);
-        let plan = if ordinals.iter().all(|ordinal| *ordinal <= 52) {
-            prepare_full_cuda_column_group(&ordinals, map_directory, runtime)?
-        } else if ordinals.iter().all(|ordinal| (53..=61).contains(ordinal)) {
-            prepare_cuda_column_group(
-                GpuFxTranche::Two0001,
-                &ordinals
-                    .iter()
-                    .map(|ordinal| ordinal - 53)
-                    .collect::<Vec<_>>(),
-                runtime,
-            )?
-        } else if ordinals.iter().all(|ordinal| (62..=76).contains(ordinal)) {
-            prepare_cuda_column_group(
-                GpuFxTranche::Three0001,
-                &ordinals
-                    .iter()
-                    .map(|ordinal| ordinal - 62)
-                    .collect::<Vec<_>>(),
-                runtime,
-            )?
-        } else {
-            return Err("p3 three-prime group crosses a certified tranche boundary".to_string());
-        };
-        if plan.ordered_global_ordinals != ordinals || jobs[prime_index].prime() != prime {
+    for (prime_index, runtime) in worker.runtime.iter().enumerate() {
+        let plan = source_plan.with_runtime(runtime.clone())?;
+        if plan.ordered_global_ordinals != ordinals || jobs[prime_index].prime() != runtime.prime {
             return Err("p3 three-prime preflight changed canonical order".to_string());
         }
         group_plan_sha256.push(format!(
             "{:x}",
             Sha256::digest(serde_json::to_vec(&plan).map_err(|error| error.to_string())?)
         ));
-        static_data.push(data);
-        p3_plans.push(p3_plan);
         plans.push(plan);
     }
+    let source_preflight_ms = preflight_start.elapsed().as_secs_f64() * 1000.0;
     let source_group_sha256 = source_group_identity_sha256(&plans[0]);
     if plans.iter().skip(1).any(|plan| {
         source_group_identity_sha256(plan) != source_group_sha256
@@ -781,7 +846,8 @@ pub(crate) fn run_three_prime_bundle(
         pbw_plan_sha256: plans[0].pbw_plan_sha256.clone(),
         source_label: plans[0].source_dynkin_label.clone(),
         source_copies: plans[0].ordered_source_copies.clone(),
-        flat_plan_sha256: p3_plans
+        flat_plan_sha256: worker
+            .p3_plans
             .iter()
             .map(|plan| plan.semantic_sha256().to_string())
             .collect(),
@@ -821,7 +887,7 @@ pub(crate) fn run_three_prime_bundle(
                 pbw_plan_sha256: plans[0].pbw_plan_sha256.clone(),
                 source_label: plans[0].source_dynkin_label.clone(),
                 source_copies: plans[0].ordered_source_copies.clone(),
-                flat_plan_sha256: p3_plans[prime_index].semantic_sha256().to_string(),
+                flat_plan_sha256: worker.p3_plans[prime_index].semantic_sha256().to_string(),
                 next_word_ordinal: 0,
                 total_words: plans[0].pbw_word_count,
                 next_batch_ordinal: 0,
@@ -871,37 +937,50 @@ pub(crate) fn run_three_prime_bundle(
         .iter()
         .all(|ordinal| *ordinal <= 52)
         .then_some(map_directory);
-    let mut p2 = PersistentCudaMultiPrimeGroupExecutor::new(
-        plans.clone(),
-        &static_data,
-        device,
-        execution.max_union_keys_per_batch,
-        execution.aggregate_device_cap_bytes,
-        execution.contraction_device_cap_bytes,
-        execution.per_lane_host_staging_cap_bytes,
-        execution.download_chunk_terms,
-        map,
-    )?;
-    p2.restore_columns(
-        bundle
-            .primes
-            .iter()
-            .map(|state| state.p2_rows.clone())
-            .collect(),
-        bundle.next_batch_ordinal,
-    )?;
-    let static_data_array: &[ModularFxStaticData; 3] = static_data
-        .as_slice()
-        .try_into()
-        .map_err(|_| "p3 static-data count is not three".to_string())?;
-    let p3_plan_array: &[crate::eleven_dimensional_second_momentum_gpu::P3ModularFlatPlan; 3] =
-        p3_plans
-            .as_slice()
-            .try_into()
-            .map_err(|_| "p3 plan count is not three".to_string())?;
+    #[cfg(feature = "fk-primal-p3")]
+    let mut compact = if compact_enabled {
+        let plan = match &mut worker.compact_leading {
+            Some(plan) => plan,
+            empty => empty.insert(build_canonical_compact_leading_plan(&worker.static_data)?),
+        };
+        let cap = execution.aggregate_device_cap_bytes.min(512 * 1024 * 1024);
+        let mut leading = CanonicalCompactLeading::new(
+            plan, device, width, execution.max_union_keys_per_batch, cap,
+        )?;
+        leading.restore(&bundle.primes.iter().map(|p| p.p2_rows.as_slice()).collect::<Vec<_>>())?;
+        Some(leading)
+    } else {
+        None
+    };
+    #[cfg(feature = "fk-primal-p3")]
+    let compact_leading_resident_bytes = compact.as_ref().map_or(0, CanonicalCompactLeading::resident_bytes);
+    #[cfg(not(feature = "fk-primal-p3"))]
+    let compact_leading_resident_bytes = 0_u64;
+    let mut p2 = if compact_enabled {
+        #[cfg(feature = "fk-primal-p3")]
+        {
+            PersistentCudaMultiPrimeGroupExecutor::new_lowering_only(
+                &plans, device,
+                execution.aggregate_device_cap_bytes.checked_sub(compact_leading_resident_bytes)
+                    .ok_or("compact leading leaves no lowering budget")?,
+                execution.per_lane_host_staging_cap_bytes, execution.download_chunk_terms, map,
+            )?
+        }
+        #[cfg(not(feature = "fk-primal-p3"))]
+        unreachable!("compact leading was rejected on this build")
+    } else {
+        let mut old = PersistentCudaMultiPrimeGroupExecutor::new(
+            plans.clone(), &worker.static_data, device, execution.max_union_keys_per_batch,
+            execution.aggregate_device_cap_bytes, execution.contraction_device_cap_bytes,
+            execution.per_lane_host_staging_cap_bytes, execution.download_chunk_terms, map,
+        )?;
+        old.restore_columns(bundle.primes.iter().map(|state| state.p2_rows.clone()).collect(),
+                            bundle.next_batch_ordinal)?;
+        old
+    };
     let mut p3 = CudaModularP3ThreePrime::new_with_device_cap(
-        static_data_array,
-        p3_plan_array,
+        &worker.static_data,
+        &worker.p3_plans,
         device,
         p3_cap,
     )?;
@@ -924,6 +1003,11 @@ pub(crate) fn run_three_prime_bundle(
             "total_words": plans[0].pbw_word_count,
             "p3_cap_bytes": p3_cap,
             "p2_budget": p2.device_budget(),
+            "reused_worker_plans": reused_worker_plans,
+            "static_plan_setup_ms": static_plan_setup_ms,
+            "source_preflight_ms": source_preflight_ms,
+            "compact_leading": compact_enabled,
+            "compact_leading_resident_bytes": compact_leading_resident_bytes,
         }),
     )?;
     let canary_max_words = std::env::var("ADYNKRA_P3_CANARY_MAX_WORDS")
@@ -935,7 +1019,9 @@ pub(crate) fn run_three_prime_bundle(
         return Err("ADYNKRA_P3_CANARY_MAX_WORDS must be positive".to_string());
     }
     let start_word = bundle.next_word_ordinal;
-    let p3_raw_fanout = p3_plans[0].raw_fanout_table()?;
+    let fast_raw_accounting = std::env::var("ADYNKRA_P3_FAST_RAW_ACCOUNTING")
+        .is_ok_and(|value| value == "1");
+    let p3_raw_fanout = worker.p3_plans[0].raw_fanout_table()?;
     let mut fanout_cache = P3RawFanoutCache::new(execution.max_union_keys_per_batch)?;
     let mut p2_resident_bytes_by_prime = p2
         .device_budget()
@@ -943,9 +1029,18 @@ pub(crate) fn run_three_prime_bundle(
         .clone();
     let mut p2_high_water_bytes_by_prime = p2_resident_bytes_by_prime.clone();
     for word in bundle.next_word_ordinal..plans[0].pbw_word_count {
+        let word_start = std::time::Instant::now();
         let first_batch = bundle.next_batch_ordinal;
         let mut source_hashers = bundle.primes[0].source_hashers.clone();
         let mut raw_terms = bundle.primes[0].raw_terms_per_column.clone();
+        let mut raw_observation_milliseconds = 0.0_f64;
+        let mut cubic_consumer_wall = std::time::Duration::ZERO;
+        let mut cubic_device_ms = 0.0_f64;
+        let mut quadratic_device_ms = [0.0_f64; 5];
+        #[cfg(feature = "fk-primal-p3")]
+        let mut compact_device_ms = 0.0_f64;
+        #[cfg(not(feature = "fk-primal-p3"))]
+        let compact_device_ms = 0.0_f64;
         let mut raw_expanded = bundle
             .primes
             .iter()
@@ -961,6 +1056,26 @@ pub(crate) fn run_three_prime_bundle(
                 aggregate_host_payload_cap_bytes: execution.aggregate_host_payload_cap_bytes,
             },
             |lane, _, terms| {
+                let raw_observation_start = std::time::Instant::now();
+                if fast_raw_accounting {
+                    let expanded = fast_three_prime_raw_observation(
+                        &mut source_hashers[lane],
+                        terms,
+                        &p3_raw_fanout,
+                        &mut fanout_cache,
+                    )?;
+                    raw_terms[lane] = raw_terms[lane]
+                        .checked_add(terms.len() as u64)
+                        .ok_or_else(|| "p3 bundle raw count overflow".to_string())?;
+                    for (prime_index, count) in expanded.into_iter().enumerate() {
+                        raw_expanded[prime_index][lane] = raw_expanded[prime_index][lane]
+                            .checked_add(count)
+                            .ok_or_else(|| "p3 bundle expanded count overflow".to_string())?;
+                    }
+                    raw_observation_milliseconds +=
+                        raw_observation_start.elapsed().as_secs_f64() * 1000.0;
+                    return Ok(());
+                }
                 update_source_hash(&mut source_hashers[lane], word, terms)?;
                 raw_terms[lane] = raw_terms[lane]
                     .checked_add(terms.len() as u64)
@@ -985,9 +1100,12 @@ pub(crate) fn run_three_prime_bundle(
                         }
                     }
                 }
+                raw_observation_milliseconds +=
+                    raw_observation_start.elapsed().as_secs_f64() * 1000.0;
                 Ok(())
             },
             |_, union| {
+                let cubic_consumer_start = std::time::Instant::now();
                 let timing = p3.accumulate_reduced_union_multilane_persistent(
                     &union.keys,
                     &union.key_major_values,
@@ -1019,6 +1137,14 @@ pub(crate) fn run_three_prime_bundle(
                     total_contract_ms: bundle.primes[0].kernel_milliseconds,
                     ..GpuBatchProgress::default()
                 });
+                cubic_device_ms += f64::from(timing.kernel_milliseconds);
+                cubic_consumer_wall += cubic_consumer_start.elapsed();
+                #[cfg(feature = "fk-primal-p3")]
+                if let Some(leading) = compact.as_mut() {
+                    compact_device_ms += f64::from(
+                        leading.push(union, p3.last_host_packed_coefficients())?
+                    );
+                }
                 Ok(())
             },
             |prime_slot, _, observation| {
@@ -1029,6 +1155,15 @@ pub(crate) fn run_three_prime_bundle(
                 p2_resident_bytes_by_prime[prime_slot] = cuda.device_resident_bytes;
                 p2_high_water_bytes_by_prime[prime_slot] =
                     p2_high_water_bytes_by_prime[prime_slot].max(cuda.device_high_water_bytes);
+                for (total, batch) in quadratic_device_ms.iter_mut().zip([
+                    cuda.upload_milliseconds,
+                    cuda.contract_milliseconds,
+                    cuda.finalize_milliseconds,
+                    cuda.download_milliseconds,
+                    cuda.total_milliseconds,
+                ]) {
+                    *total += batch;
+                }
                 Ok(())
             },
             |completed_word, completions| {
@@ -1038,7 +1173,16 @@ pub(crate) fn run_three_prime_bundle(
                 Ok(())
             },
         )?;
+        quadratic_device_ms[1] += compact_device_ms;
+        quadratic_device_ms[4] += compact_device_ms;
+        let word_compute_ms = word_start.elapsed().as_secs_f64() * 1000.0;
+        let checkpoint_start = std::time::Instant::now();
         let p3_rows = p3.download_persistent_columns(width)?;
+        #[cfg(feature = "fk-primal-p3")]
+        let compact_rows = compact.as_ref().map(CanonicalCompactLeading::read).transpose()?;
+        #[cfg(not(feature = "fk-primal-p3"))]
+        let compact_rows: Option<Vec<GaussianResidue>> = None;
+        let checkpoint_device_readback_ms = checkpoint_start.elapsed().as_secs_f64() * 1000.0;
         let generation = (word + 1) as u64;
         let mut superseded = Vec::new();
         for prime_index in 0..GPU_FX_PRIMES.len() {
@@ -1048,7 +1192,13 @@ pub(crate) fn run_three_prime_bundle(
             state.expanded_contributions_per_column = raw_expanded[prime_index].clone();
             state.next_word_ordinal = orchestration.next_word_ordinal;
             state.next_batch_ordinal = orchestration.next_global_batch_ordinal;
-            state.p2_rows = p2.final_columns(prime_index)?.to_vec();
+            state.p2_rows = if let Some(rows) = &compact_rows {
+                use crate::eleven_dimensional_second_momentum_gpu::FUNCTIONAL_ROW_COUNT as ROWS;
+                let at = prime_index * width * ROWS;
+                rows[at..at + width * ROWS].chunks_exact(ROWS).map(<[GaussianResidue]>::to_vec).collect()
+            } else {
+                p2.final_columns(prime_index)?.to_vec()
+            };
             state.p2_batches_folded = orchestration.next_global_batch_ordinal;
             state.checkpoint_generation = generation;
             state.updated_unix_ms = unix_ms();
@@ -1069,6 +1219,7 @@ pub(crate) fn run_three_prime_bundle(
         bundle.updated_unix_ms = unix_ms();
         write_three_prime_bundle(&path, &mut bundle)?;
         remove_superseded_partials(output, &superseded);
+        let checkpoint_ms = checkpoint_start.elapsed().as_secs_f64() * 1000.0;
         live.update_source(SourceVisitorProgress {
             word: Some(word as u64),
             raw_terms_emitted: raw_terms.iter().sum(),
@@ -1082,12 +1233,14 @@ pub(crate) fn run_three_prime_bundle(
             .try_fold(bundle.primes[0].device_resident_bytes, |total, value| {
                 total.checked_add(*value)
             })
+            .and_then(|total| total.checked_add(compact_leading_resident_bytes))
             .ok_or_else(|| "p3 bundle aggregate resident-byte overflow".to_string())?;
         let aggregate_device_high_water_bytes = p2_high_water_bytes_by_prime
             .iter()
             .try_fold(bundle.primes[0].device_high_water_bytes, |total, value| {
                 total.checked_add(*value)
             })
+            .and_then(|total| total.checked_add(compact_leading_resident_bytes))
             .ok_or_else(|| "p3 bundle aggregate high-water overflow".to_string())?;
         live.update_group(GroupLiveProgress {
             group_id: Some(bundle.bundle_id.clone()),
@@ -1104,6 +1257,8 @@ pub(crate) fn run_three_prime_bundle(
             checkpoint_written_unix_ms: Some(bundle.updated_unix_ms),
             ..GroupLiveProgress::default()
         });
+        let to_ms = |span: std::time::Duration| span.as_secs_f64() * 1000.0;
+        let coordinator = &orchestration.coordinator;
         append_event(
             &events,
             &serde_json::json!({
@@ -1114,6 +1269,31 @@ pub(crate) fn run_three_prime_bundle(
                 "next_word_ordinal": bundle.next_word_ordinal,
                 "next_batch_ordinal": bundle.next_batch_ordinal,
                 "checkpoint_generation": bundle.checkpoint_generation,
+                "word_compute_ms": word_compute_ms,
+                "checkpoint_ms": checkpoint_ms,
+                "raw_observation_milliseconds": raw_observation_milliseconds,
+                "word_stage_timings_v1": {
+                    "lane_receive_wait_ms": to_ms(coordinator.lane_receive_wait),
+                    "lane_reduce_wall_ms": to_ms(coordinator.lane_reduce),
+                    "exact_union_build_wall_ms": to_ms(coordinator.exact_union_build),
+                    "cubic_consumer_wall_ms": to_ms(cubic_consumer_wall),
+                    "quadratic_consumer_and_dispatch_wall_ms": to_ms(
+                        coordinator.union_consumer.saturating_sub(cubic_consumer_wall)
+                    ),
+                    "cubic_device_event_ms": cubic_device_ms,
+                    "quadratic_device_events_ms": {
+                        "upload": quadratic_device_ms[0],
+                        "contract": quadratic_device_ms[1],
+                        "finalize": quadratic_device_ms[2],
+                        "download": quadratic_device_ms[3],
+                        "total": quadratic_device_ms[4],
+                    },
+                    "checkpoint_device_readback_wall_ms": checkpoint_device_readback_ms,
+                },
+                "fast_raw_accounting": fast_raw_accounting,
+                "compact_leading": compact_enabled,
+                "compact_leading_resident_bytes": compact_leading_resident_bytes,
+                "compact_leading_kernel_ms": compact_device_ms,
                 "bundle_sha256": bundle.bundle_sha256,
                 "p2_resident_bytes_by_prime": p2_resident_bytes_by_prime,
                 "p2_high_water_bytes_by_prime": p2_high_water_bytes_by_prime,
@@ -1483,6 +1663,49 @@ fn update_source_hash(
         bytes.extend_from_slice(&term.coefficient.to_le_bytes());
     }
     hash.update(&bytes)
+}
+
+/// The same 23-byte stream and exact integer totals, in one validated pass.
+/// Fixed stack storage avoids holding an unbudgeted extra raw batch in RAM.
+#[cfg(feature = "cuda")]
+fn fast_three_prime_raw_observation(
+    hash: &mut CheckpointableSha256,
+    terms: &[crate::eleven_dimensional_second_momentum_gpu::RecoupledSourceTerm],
+    fanout: &crate::eleven_dimensional_second_momentum_gpu::P3RawFanoutTable,
+    cache: &mut P3RawFanoutCache,
+) -> Result<[u64; 3], String> {
+    const BLOCK: usize = 256;
+    const STRIDE: usize = 23;
+    let mut expanded = [0_u64; 3];
+    let mut scratch = [0_u8; STRIDE * BLOCK];
+    for block in terms.chunks(BLOCK) {
+        for (row, term) in scratch.chunks_exact_mut(STRIDE).zip(block) {
+            let packed_key = p3_recoupling_key(term)?;
+            row[..2].copy_from_slice(&term.momentum_pair);
+            row[2] = term.free_spinor;
+            row[3..7].copy_from_slice(&term.exterior_mask.to_le_bytes());
+            row[7..].copy_from_slice(&term.coefficient.to_le_bytes());
+            let width = cache.get_or_try_insert(packed_key & !(0xff_u64 << 32), || {
+                let mut normalized = *term;
+                normalized.coefficient = 1;
+                fanout.fanout(&normalized)
+            })?;
+            let mask = raw_prime_presence::presence::<
+                { GPU_FX_PRIMES[0] },
+                { GPU_FX_PRIMES[1] },
+                { GPU_FX_PRIMES[2] },
+            >(term.coefficient);
+            for (index, total) in expanded.iter_mut().enumerate() {
+                if mask & (1 << index) != 0 {
+                    *total = total
+                        .checked_add(width)
+                        .ok_or_else(|| "p3 bundle expanded count overflow".to_string())?;
+                }
+            }
+        }
+        hash.update(&scratch[..STRIDE * block.len()])?;
+    }
+    Ok(expanded)
 }
 
 fn finish_source_hash(

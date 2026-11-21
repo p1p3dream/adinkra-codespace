@@ -44,6 +44,13 @@ use crate::eleven_dimensional_target_equation_complex::{
 
 pub const SCHEMA_VERSION: &str = "adynkra-11d-complete-physical-f-construction-v8";
 
+#[cfg(test)]
+#[path = "physical_scale_local_gauge_audit.rs"]
+mod physical_scale_local_gauge_audit;
+#[cfg(test)]
+#[path = "physical_first_riemann_gauge_kernel.rs"]
+mod physical_first_riemann_gauge_kernel;
+
 /// All geometry coordinates needed by the source-fixed operators that are
 /// currently executable.  These coordinates must eventually be produced by
 /// one `H_hat` jet map.  Accepting them independently here keeps the existing
@@ -3878,6 +3885,61 @@ mod tests {
 
     fn scalar_polynomial(value: i64) -> CanonicalSuperPolynomial {
         CanonicalSuperPolynomial::scalar(ExactQi::from_integer(value))
+    }
+
+    #[test]
+    fn scale_completed_vector_gradient_curvature_audit() {
+        // Independent check through the production source and target maps.
+        // The Python receipt checks every vector direction from literal gammas.
+        use crate::eleven_dimensional_superderivative_normal_form::FormalMomentumMonomial;
+        let n = physical::VECTOR_DIMENSION;
+        let unit = scalar_polynomial(1);
+        for axis in [0, 1] {
+            let raw = LinearizedFrameSuperfields {
+                h: (0..physical::SPINOR_DIMENSION)
+                    .map(|a| (a * n + axis, left_multiply_d(a, &unit).unwrap()))
+                    .collect(),
+                ..LinearizedFrameSuperfields::default()
+            };
+            let mut projected = canonical_physical_frame_representative(&raw).unwrap();
+            let sign = if axis == 0 { -1 } else { 1 };
+            projected.scale = unit
+                .multiply_momentum(axis)
+                .unwrap()
+                .scaled(&ExactQi::from_rational(sign, 11));
+            let mut curvature = BTreeMap::new();
+            visit_gauge_fixed_linearized_riemann(&projected, |entry| {
+                curvature.insert((entry.component, entry.monomial), entry.coefficient);
+                Ok(())
+            }).unwrap();
+
+            if axis == 0 {
+                assert!(curvature.is_empty());
+                let (_, form) = gauge_fixed_candidate_four_form_curvature(&projected, &[]).unwrap();
+                let cell = form.iter().find(|entry| {
+                    entry.component == target_four_form_lexicographic_ordinal([0, 1, 2, 3])
+                        && entry.monomial.exterior_spinor_mask == ((1 << 16) | 1)
+                        && entry.monomial.momentum
+                            == FormalMomentumMonomial::constant().multiply_variable(0).unwrap()
+                }).unwrap();
+                assert_eq!(cell.coefficient, ExactQi::from_rational(1, 88));
+                continue;
+            }
+
+            let monomial = OrderedSuperderivativeMonomial {
+                exterior_spinor_mask: 0,
+                momentum: (0..3).fold(FormalMomentumMonomial::constant(), |p, _| {
+                    p.multiply_variable(axis).unwrap()
+                }),
+            };
+            let cell = |a, b| {
+                let pair = symmetric_pair_ordinal(a, b);
+                curvature.get(&(56 * pair, monomial.clone())).cloned().unwrap_or_else(ExactQi::zero)
+            };
+            let mut invariant = cell(0, 1);
+            invariant.add_assign(&cell(1, 2));
+            assert_eq!(invariant, ExactQi::from_rational(4, 11));
+        }
     }
 
     #[cfg(feature = "cuda")]

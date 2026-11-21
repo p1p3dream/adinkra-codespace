@@ -1,0 +1,20 @@
+// Exact local tensor-factor bridge from exterior theta variables to Clifford matrices.
+#include "scalar_constraint_weight_basis.cuh"
+#include <fstream>
+#include <iostream>
+#include <vector>
+namespace bridge {
+using namespace scalar_constraint_probe;
+struct Result {unsigned bad,controls,hist[17];unsigned long long generator_checks,quadratic_checks,inverse_checks;};
+__device__ int c(int a){return (__popc(unsigned(a&21))&1)?-1:1;}
+__device__ int chi(int a){return (__popc(unsigned(a))&1)?-1:1;}
+__device__ int m(int a){return -c(a)*chi(a);}
+__device__ int phi(int a,int basis,int row,int col){if(basis==0)return row==col;if(basis==1)return (row==1&&col==0)*m(a);if(basis==2)return (row==0&&col==1)*2;return row==col?m(a)*(row?1:-1):0;}
+__device__ int D(int a,int gen,int row,int col){return gen?(row==1&&col==0):(row==0&&col==1)*2*m(a);}
+__device__ int extD(int a,int gen,int from,int to){int value=0;if(from&(1<<gen)){int sign=gen&&(from&1)?-1:1;if(to==(from^(1<<gen)))value+=sign;}int partner=1-gen;if(!(from&(1<<partner))){int sign=partner&&(from&1)?-1:1;if(to==(from|(1<<partner)))value+=m(a)*sign;}return value;}
+__device__ int twiceQ(int a,int from,int to){int v=0;if(from==3&&to==0)v+=c(a);if(from==0&&to==3)v+=c(a);if(from==to)v-=chi(a)*((from&1)-((from>>1)&1));return v;}
+__global__ void identities(Result*z){unsigned i=blockIdx.x*blockDim.x+threadIdx.x;if(i>=16*2*4*4)return;int cell=i%4,basis=(i/4)%4,gen=(i/16)%2,a=i/32,row=cell/2,col=cell%2;int lhs=0,rhs=0;for(int k=0;k<2;++k)lhs+=D(a,gen,row,k)*phi(a,basis,k,col);for(int b=0;b<4;++b)rhs+=extD(a,gen,basis,b)*phi(a,b,row,col);if(lhs!=rhs)atomicAdd(&z->bad,1u);atomicAdd(&z->generator_checks,1ull);if(lhs)atomicAdd(&z->controls,1u);if(gen==0){int qlhs=chi(a)*(1-2*row)*phi(a,basis,row,col),qrhs=0;for(int b=0;b<4;++b)qrhs+=twiceQ(a,basis,b)*phi(a,b,row,col);if(qlhs!=qrhs)atomicAdd(&z->bad,1u);atomicAdd(&z->quadratic_checks,1ull);int reconstructed=0;if(cell==0)reconstructed=phi(a,basis,0,0)+phi(a,basis,1,1);if(cell==1)reconstructed=2*m(a)*phi(a,basis,1,0);if(cell==2)reconstructed=phi(a,basis,0,1);if(cell==3)reconstructed=m(a)*(phi(a,basis,1,1)-phi(a,basis,0,0));if(reconstructed!=2*int(cell==basis))atomicAdd(&z->bad,1u);atomicAdd(&z->inverse_checks,1ull);}}
+__global__ void spectrum(Result*z){unsigned state=blockIdx.x*blockDim.x+threadIdx.x;if(state>=65536)return;int q=0,twice=0;for(int a=0;a<16;++a){int n=(state>>a)&1;q-=chi(a)*n;twice+=chi(a)*(1-2*n);}if(twice!=2*q||q< -8||q>8)atomicAdd(&z->bad,1u);else atomicAdd(z->hist+q+8,1u);}
+__global__ void hist_check(Result*z){int j=threadIdx.x;if(j>=17)return;unsigned long long v=1;for(int a=1;a<=j;++a)v=v*(17-a)/a;if(z->hist[j]!=v)atomicAdd(&z->bad,1u);}
+}
+int main(int argc,char**argv){using namespace scalar_constraint_probe;using namespace bridge;try{if(argc!=2)throw std::runtime_error("OUTPUT");check(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync),"sync");auto*z=allocate<Result>(1);check(cudaMemset(z,0,sizeof(Result)),"stats");identities<<<2,256>>>(z);spectrum<<<256,256>>>(z);hist_check<<<1,32>>>(z);check(cudaGetLastError(),"launch");Result r{};check(cudaMemcpy(&r,z,sizeof r,cudaMemcpyDeviceToHost),"stats");bool ok=!r.bad&&r.generator_checks==512&&r.quadratic_checks==256&&r.inverse_checks==256&&r.controls&&r.hist[8]==12870;std::ofstream bin(std::string(argv[1])+".bin",std::ios::binary);bin.write("EXCLBR01",8);bin.write((char*)&r,sizeof r);bin.close();std::ofstream out(argv[1]);out<<"{\"passed\":"<<(ok?"true":"false")<<",\"bad\":"<<r.bad<<",\"local_generator_matrix_checks\":"<<r.generator_checks<<",\"quadratic_operator_checks\":"<<r.quadratic_checks<<",\"local_inverse_checks\":"<<r.inverse_checks<<",\"nonzero_controls\":"<<r.controls<<",\"q_kernel_dimension\":"<<r.hist[8]<<",\"q_spectrum_multiplicities\":[";for(int j=0;j<17;++j)out<<(j?",":"")<<r.hist[j];out<<"],\"regular_module_bridge_requires_written_tensor_product_proof\":true,\"graviton_continuation_computed\":false,\"irreducibility_proved\":false}\n";out.close();if(!out||!bin)throw std::runtime_error("write");std::cout<<"passed="<<ok<<" q_kernel="<<r.hist[8]<<"\n";return ok?0:1;}catch(const std::exception&e){std::cerr<<e.what()<<"\n";return 1;}}

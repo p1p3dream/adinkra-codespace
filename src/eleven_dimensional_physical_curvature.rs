@@ -35,6 +35,9 @@ use num_rational::Ratio;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 
+#[path = "eleven_dimensional_fourform_descendant_quotient.rs"]
+pub(crate) mod fourform_descendant_quotient;
+
 pub const VECTOR_DIMENSION: usize = 11;
 pub const SPINOR_DIMENSION: usize = 32;
 pub const DH_DIMENSION: usize = SPINOR_DIMENSION * SPINOR_DIMENSION * VECTOR_DIMENSION;
@@ -2909,11 +2912,90 @@ fn eliminate_one_degree(
 pub fn apply_leading_physical_x(d_h: &BTreeMap<usize, ExactQi>) -> PhysicalXImage {
     let raw_two = cached_gamma_dh_operator(2).apply_sparse(d_h);
     let raw_five = cached_gamma_dh_operator(5).apply_sparse(d_h);
+    assemble_leading_x_from_gamma_contractions(&raw_two, &raw_five)
+}
+
+/// Pull both spinorial arguments back from the primal Majorana basis to
+/// the lower-spinor frame before contracting the raised gamma bilinear.
+///
+/// This is distinct from the lower-frame `apply_leading_physical_x`.
+/// In primal coordinates the contracted gamma is `C Gamma_I`, not
+/// `Gamma_I C`. The change must precede the mixed-trace/exterior quotient.
+pub(crate) fn apply_primal_leading_x(d_h: &BTreeMap<usize, ExactQi>) -> PhysicalXImage {
+    fn primal_raw(degree: usize, d_h: &BTreeMap<usize, ExactQi>) -> BTreeMap<usize, ExactQi> {
+        let masks = masks_of_degree(degree);
+        cached_gamma_dh_operator(degree)
+            .apply_sparse(d_h)
+            .into_iter()
+            .map(|(index, value)| {
+                // C^{-1} conjugates each spatial Clifford generator to its
+                // negative and leaves the timelike one fixed.
+                let spatial_degree = (masks[index / VECTOR_DIMENSION] >> 1).count_ones();
+                let factor = if spatial_degree % 2 == 0 { 1 } else { -1 };
+                (index, value.scaled(&r(factor)))
+            })
+            .collect()
+    }
+    let two = primal_raw(2, d_h);
+    let five = primal_raw(5, d_h);
+    assemble_leading_x_from_gamma_contractions(&two, &five)
+}
+
+#[cfg(test)]
+#[path = "p3_target_route_audit.rs"]
+mod p3_target_route_audit;
+
+#[path = "physical_highest_hook_readout.rs"]
+pub(crate) mod physical_highest_hook_readout;
+#[cfg(test)]
+#[path = "physical_weyl_eq25_readout.rs"]
+pub(crate) mod physical_weyl_eq25_readout;
+
+#[cfg(test)]
+#[test]
+fn primal_hook_transport_removes_old_vector_gauge_pbw_witness() {
+    let g = real_gammas();
+    for (degree, outer, mask) in [(2, 17, 3), (5, 24, 31)] {
+        let mut input = BTreeMap::new();
+        for (d, e, sign) in [(outer, 0, 1), (0, outer, -1)] {
+            add_sparse(&mut input, dh_index(d, e, 1), ExactQi::from_integer(sign));
+            for v in 0..VECTOR_DIMENSION {
+                for s in 0..SPINOR_DIMENSION {
+                    let coefficient: i64 = (0..SPINOR_DIMENSION)
+                        .map(|t| i64::from(g[v][s][t]) * i64::from(g[1][t][e]))
+                        .sum();
+                    if coefficient != 0 {
+                        add_sparse(
+                            &mut input,
+                            dh_index(d, s, v),
+                            ExactQi::from_rational(-sign * coefficient, 11),
+                        );
+                    }
+                }
+            }
+        }
+        let old = apply_leading_physical_x(&input);
+        let primal = apply_primal_leading_x(&input);
+        let row = masks_of_degree(degree).iter().position(|&i| i == mask).unwrap()
+            * VECTOR_DIMENSION;
+        assert!(primal.x_two_11000.is_empty() && primal.x_five_10002.is_empty());
+        if degree == 2 {
+            assert_eq!(old.x_two_11000[&row], ExactQi::from_rational(9, 440));
+        } else {
+            assert_eq!(old.x_five_10002[&row], ExactQi::from_rational(3, 154).times_i());
+        }
+    }
+}
+
+fn assemble_leading_x_from_gamma_contractions(
+    raw_two: &BTreeMap<usize, ExactQi>,
+    raw_five: &BTreeMap<usize, ExactQi>,
+) -> PhysicalXImage {
     let (x_two_11000, x_two_compensators) =
-        eliminate_one_degree(2, &raw_two, ExactQi::from_rational(1, 16));
+        eliminate_one_degree(2, raw_two, ExactQi::from_rational(1, 16));
     let (x_five_10002, x_five_compensators) = eliminate_one_degree(
         5,
-        &raw_five,
+        raw_five,
         ExactQi {
             real: r(0),
             imaginary: rr(1, 16),
@@ -4853,6 +4935,14 @@ fn build_fx_derivative_templates(
     vector_weight: usize,
     target_spinor: usize,
 ) -> Result<FxDerivativeTemplates, String> {
+    build_fx_derivative_templates_with_input_variance(vector_weight, target_spinor, false)
+}
+
+fn build_fx_derivative_templates_with_input_variance(
+    vector_weight: usize,
+    target_spinor: usize,
+    primal: bool,
+) -> Result<FxDerivativeTemplates, String> {
     if vector_weight >= VECTOR_DIMENSION || target_spinor >= SPINOR_DIMENSION {
         return Err("B5 target coordinate is out of range".to_string());
     }
@@ -4889,7 +4979,11 @@ fn build_fx_derivative_templates(
                 }
             }
         }
-        let image = apply_leading_physical_x(&d_h);
+        let image = if primal {
+            apply_primal_leading_x(&d_h)
+        } else {
+            apply_leading_physical_x(&d_h)
+        };
         let mut response = Vec::with_capacity(image.x_two_11000.len() + image.x_five_10002.len());
         response.extend(
             image
@@ -4929,8 +5023,33 @@ pub(crate) fn visit_exact_fx_derivative_templates<F>(
 where
     F: FnMut(ExactFxDerivativeTemplateEntry),
 {
+    visit_exact_fx_derivative_templates_with_variance(vector_weight, target_spinor, false, &mut visit)
+}
+
+/// Candidate target-side derivative table for a separately audited primal
+/// response run. This does not retype the existing archived p2/p3 columns.
+pub(crate) fn visit_exact_primal_fx_derivative_templates<F>(
+    vector_weight: usize,
+    target_spinor: usize,
+    mut visit: F,
+) -> Result<(), String>
+where
+    F: FnMut(ExactFxDerivativeTemplateEntry),
+{
+    visit_exact_fx_derivative_templates_with_variance(vector_weight, target_spinor, true, &mut visit)
+}
+
+fn visit_exact_fx_derivative_templates_with_variance<F>(
+    vector_weight: usize,
+    target_spinor: usize,
+    primal: bool,
+    visit: &mut F,
+) -> Result<(), String>
+where
+    F: FnMut(ExactFxDerivativeTemplateEntry),
+{
     for (derivative_spinor_weight_index, entries) in
-        build_fx_derivative_templates(vector_weight, target_spinor)?
+        build_fx_derivative_templates_with_input_variance(vector_weight, target_spinor, primal)?
             .into_iter()
             .enumerate()
     {
@@ -7840,5 +7959,258 @@ mod tests {
             }
         }
         assert_eq!(complete, recombined);
+    }
+
+    #[test]
+    fn antisymmetric_second_jet_full_holonomy_eq25_receipt() {
+        // The first fixture is a raw-H control. The second is the pinned
+        // gamma-traceless 320-state H-hat canary. This remains a bounded
+        // source-typing calculation, not a physical prepotential map.
+        fn run_fixture(
+            d_d_h: BTreeMap<usize, ExactQi>,
+            gamma_traceless_required: bool,
+            path: &str,
+        ) {
+        let gamma = real_gammas();
+        let mut slices = BTreeSet::new();
+        for &index in d_d_h.keys() {
+            let rest = index / VECTOR_DIMENSION / SPINOR_DIMENSION;
+            slices.insert((rest / SPINOR_DIMENSION, rest % SPINOR_DIMENSION));
+        }
+        let mut trace_residual_cells = 0;
+        let mut slice_trace_residuals = Vec::new();
+        for &(outer, inner) in &slices {
+            let mut slice_residual_cells = 0;
+            for output in 0..SPINOR_DIMENSION {
+                let mut trace = ExactQi::zero();
+                for h_spinor in 0..SPINOR_DIMENSION {
+                    for vector in 0..VECTOR_DIMENSION {
+                        if let Some(value) = d_d_h.get(&ddh_index(outer, inner, h_spinor, vector)) {
+                            let metric = if vector == 0 { -1 } else { 1 };
+                            let coefficient = i64::from(gamma[vector][output][h_spinor]) * metric;
+                            trace.add_assign(&value.scaled(&r(coefficient)));
+                        }
+                    }
+                }
+                if !trace.is_zero() {
+                    trace_residual_cells += 1;
+                    slice_residual_cells += 1;
+                }
+            }
+            if gamma_traceless_required {
+                assert_eq!(slice_residual_cells, 0, "DDH slice ({outer},{inner}) has gamma trace");
+            }
+            slice_trace_residuals.push(serde_json::json!({
+                "outer": outer,
+                "inner": inner,
+                "residual_cells": slice_residual_cells,
+            }));
+        }
+        if gamma_traceless_required {
+            assert_eq!(slices, BTreeSet::from([(0, 16), (16, 0)]));
+            assert_eq!(trace_residual_cells, 0);
+        } else {
+            assert!(trace_residual_cells > 0);
+        }
+        let mut antisymmetric_residual_cells = 0;
+        for (&index, value) in &d_d_h {
+            let vector = index % VECTOR_DIMENSION;
+            let rest = index / VECTOR_DIMENSION;
+            let h_spinor = rest % SPINOR_DIMENSION;
+            let rest = rest / SPINOR_DIMENSION;
+            let inner = rest % SPINOR_DIMENSION;
+            let outer = rest / SPINOR_DIMENSION;
+            let opposite = d_d_h.get(&ddh_index(inner, outer, h_spinor, vector))
+                .cloned().unwrap_or_else(ExactQi::zero);
+            let mut residual = value.clone();
+            residual.add_assign(&opposite);
+            if !residual.is_zero() {
+                antisymmetric_residual_cells += 1;
+            }
+        }
+        assert_eq!(antisymmetric_residual_cells, 0);
+        let solved = solve_higher_jet_conventional_compensators(&d_d_h);
+        if gamma_traceless_required {
+            let form_123 = masks_of_degree(3)
+                .iter()
+                .position(|mask| *mask == (1_u16 << 1) | (1_u16 << 2) | (1_u16 << 3))
+                .unwrap();
+            assert_eq!(solved.d_psi_three.get(&form_123), Some(&ExactQi::from_rational(1, 48)));
+        }
+        let named = [
+            (1, &solved.d_psi_one),
+            (3, &solved.d_psi_three),
+            (4, &solved.d_psi_four),
+            (5, &solved.d_psi_five),
+        ];
+        let mut total_d_delta = BTreeMap::new();
+        let mut per_degree = Vec::new();
+        let mut summed_frame = BTreeMap::new();
+        for (degree, coefficients) in named {
+            let d_delta = inject_d_holonomy_form_into_d_delta(degree, coefficients);
+            let frame = apply_eq25_fermionic_frame(&Eq25FermionicFrameInput {
+                d_delta: d_delta.clone(),
+                d_scale: BTreeMap::new(),
+            })
+            .unwrap();
+            for (&index, value) in &d_delta {
+                add_sparse(&mut total_d_delta, index, value.clone());
+            }
+            for (&index, value) in &frame {
+                add_sparse(&mut summed_frame, index, value.clone());
+            }
+            per_degree.push((degree, coefficients.len(), d_delta, frame));
+        }
+        let full_frame = apply_eq25_fermionic_frame(&Eq25FermionicFrameInput {
+            d_delta: total_d_delta.clone(),
+            d_scale: BTreeMap::new(),
+        })
+        .unwrap();
+        assert_eq!(full_frame, summed_frame);
+        if !gamma_traceless_required {
+            assert!(per_degree.iter().all(|(_, named, delta, frame)| {
+                *named > 0 && !delta.is_empty() && !frame.is_empty()
+            }));
+        }
+        let mut drop_detected = Vec::new();
+        for (_, _, degree_delta, _) in &per_degree {
+            let mut dropped_delta = total_d_delta.clone();
+            for (&index, value) in degree_delta {
+                add_sparse(&mut dropped_delta, index, value.scaled(&r(-1)));
+            }
+            let dropped_frame = apply_eq25_fermionic_frame(&Eq25FermionicFrameInput {
+                d_delta: dropped_delta,
+                d_scale: BTreeMap::new(),
+            })
+            .unwrap();
+            drop_detected.push(dropped_frame != full_frame);
+        }
+        if !gamma_traceless_required {
+            assert!(drop_detected.iter().all(|detected| *detected));
+        }
+
+        fn digest_sparse(map: &BTreeMap<usize, ExactQi>) -> String {
+            let mut hasher = Sha256::new();
+            for (&index, coefficient) in map {
+                hasher.update((index as u64).to_le_bytes());
+                for part in [&coefficient.real, &coefficient.imaginary] {
+                    hasher.update(part.numer().to_le_bytes());
+                    hasher.update(part.denom().to_le_bytes());
+                }
+            }
+            format!("{:x}", hasher.finalize())
+        }
+        let receipt = serde_json::json!({
+            "schema": if gamma_traceless_required { "off11-antisymmetric-ddh-eq25-v2" } else { "off11-antisymmetric-ddh-eq25-v1" },
+            "scope": "Eq.40 p=1,3,4,5 derivative compensators through Eq.1 DDelta injection and Eq.25 fermionic frame; p=2 gauge and D Psi scale set zero",
+            "input_terms": d_d_h.iter().map(|(&index, value)| serde_json::json!({
+                "index": index,
+                "real": [value.real.numer(), value.real.denom()],
+                "imaginary": [value.imaginary.numer(), value.imaginary.denom()],
+            })).collect::<Vec<_>>(),
+            "gamma_traceless_320_source": gamma_traceless_required,
+            "gamma_trace_residual_cells": trace_residual_cells,
+            "slice_gamma_trace_residuals": slice_trace_residuals,
+            "antisymmetric_perturbation_residual_cells": antisymmetric_residual_cells,
+            "d_psi_three_entries": solved.d_psi_three.iter().map(|(&index, value)| serde_json::json!({
+                "index": index,
+                "real": [value.real.numer(), value.real.denom()],
+                "imaginary": [value.imaginary.numer(), value.imaginary.denom()],
+            })).collect::<Vec<_>>(),
+            "per_degree": per_degree.iter().enumerate().map(|(which, (degree, named, delta, response))| serde_json::json!({
+                "degree": degree,
+                "named_nonzero": named,
+                "d_delta_nonzero": delta.len(),
+                "frame_nonzero": response.len(),
+                "frame_sha256": digest_sparse(response),
+                "drop_degree_detected": drop_detected[which],
+            })).collect::<Vec<_>>(),
+            "total_d_delta_nonzero": total_d_delta.len(),
+            "full_frame_nonzero": full_frame.len(),
+            "full_frame_sha256": digest_sparse(&full_frame),
+            "full_frame_entries": full_frame.iter().map(|(&index, value)| serde_json::json!({
+                "index": index,
+                "real": [value.real.numer(), value.real.denom()],
+                "imaginary": [value.imaginary.numer(), value.imaginary.denom()],
+            })).collect::<Vec<_>>(),
+            "linear_recombination_exact": true,
+        });
+        let path = std::path::Path::new(path);
+        std::fs::write(path, format!("{}\n", serde_json::to_string_pretty(&receipt).unwrap())).unwrap();
+        println!("wrote {}", path.display());
+        }
+        let raw_h = BTreeMap::from([
+            (ddh_index(0, 1, 0, 0), ExactQi::one()),
+            (ddh_index(1, 0, 0, 0), ExactQi::from_integer(-1)),
+        ]);
+        run_fixture(raw_h, false, "results/physical_curvature_antisymmetric_ddh_eq25_v1.json");
+        let traceless_h = BTreeMap::from([
+            (ddh_index(0, 16, 0, 0), ExactQi::one()),
+            (ddh_index(0, 16, 0, 1), ExactQi::one()),
+            (ddh_index(16, 0, 0, 0), ExactQi::from_integer(-1)),
+            (ddh_index(16, 0, 0, 1), ExactQi::from_integer(-1)),
+        ]);
+        run_fixture(traceless_h, true, "results/physical_curvature_antisymmetric_ddh_eq25_v2.json");
+    }
+
+    #[test]
+    fn eq25_free_scalar_and_two_form_frame_basis_receipt() {
+        // Complete 32+32*55 free-coordinate response basis for one fixed
+        // source jet. Coefficients live in Q(i), not a physical reality slice.
+        let mut columns = Vec::new();
+        let mut nonzero_scalar = 0;
+        let mut nonzero_two_form = 0;
+        for coordinate in 0..(SPINOR_DIMENSION + SPINOR_DIMENSION * 55) {
+            let (kind, local, d_delta, d_scale) = if coordinate < SPINOR_DIMENSION {
+                let mut d_scale = BTreeMap::new();
+                d_scale.insert(coordinate, ExactQi::one());
+                ("d_scale", coordinate, BTreeMap::new(), d_scale)
+            } else {
+                let local = coordinate - SPINOR_DIMENSION;
+                let mut d_psi_two = BTreeMap::new();
+                d_psi_two.insert(local, ExactQi::one());
+                (
+                    "d_psi_two",
+                    local,
+                    inject_d_holonomy_form_into_d_delta(2, &d_psi_two),
+                    BTreeMap::new(),
+                )
+            };
+            let response = apply_eq25_fermionic_frame(&Eq25FermionicFrameInput {
+                d_delta,
+                d_scale,
+            })
+            .unwrap();
+            if kind == "d_scale" && !response.is_empty() {
+                nonzero_scalar += 1;
+            }
+            if kind == "d_psi_two" && !response.is_empty() {
+                nonzero_two_form += 1;
+            }
+            columns.push(serde_json::json!({
+                "kind": kind,
+                "local_coordinate": local,
+                "response": response.iter().map(|(&index, value)| serde_json::json!({
+                    "index": index,
+                    "real": [value.real.numer(), value.real.denom()],
+                    "imaginary": [value.imaginary.numer(), value.imaginary.denom()],
+                })).collect::<Vec<_>>(),
+            }));
+        }
+        assert_eq!(columns.len(), 1792);
+        assert_eq!(nonzero_scalar, 32);
+        assert_eq!(nonzero_two_form, 1760);
+        let receipt = serde_json::json!({
+            "schema": "fk-eq25-free-scalar-twoform-frame-basis-v1",
+            "scope": "Eq25 response to independent D Psi scalar and p=2 D holonomy coordinates, with all other inputs zero",
+            "scalar_columns": 32,
+            "two_form_columns": 1760,
+            "nonzero_scalar_columns": nonzero_scalar,
+            "nonzero_two_form_columns": nonzero_two_form,
+            "columns": columns,
+        });
+        let path = std::path::Path::new("results/fk_eq40_20261031/eq25-free-frame-basis.json");
+        std::fs::write(path, format!("{}\n", serde_json::to_string(&receipt).unwrap())).unwrap();
+        println!("wrote {}", path.display());
     }
 }

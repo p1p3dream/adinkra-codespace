@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""Full first-correction momentum image on the second-order grade-six target."""
+import argparse
+import hashlib
+import json
+import math
+import struct
+import sys
+from fractions import Fraction
+from pathlib import Path
+
+import numpy as np
+
+ROOT=Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import direct_splitting_fourform330_d1_320_theta10_momentum_pullback as momentum
+import direct_splitting_fourform330_d1_320_theta10_adjoint_preflight as extops
+from direct_splitting_fourform330_theta12_first_lift_compact_reconstruct_v1 import (
+    columns_at_weight,SOURCE_TYPES)
+
+BASE=ROOT/'results/direct_splitting_fourform330_d1_20261031'
+BRIDGE=BASE/'theta15_theta16_j6_active_hodge_bridge_v1.json'
+
+
+def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument('branch',choices=('36','84p','84n','126'))
+    parser.add_argument('target',choices=('16','128'))
+    args=parser.parse_args();label='84' if args.branch.startswith('84') else args.branch
+    bridge=json.loads(BRIDGE.read_text());assert bridge['passed']
+    basis_path=BASE/f'theta14_first_lift_highest_compact_k6_{label}_v1.json'
+    binary=basis_path.with_suffix('.bin')
+    basis=json.loads(basis_path.read_text());assert basis['passed']
+    assert basis['basis_binary_sha256']==sha(binary)
+    with binary.open('rb') as f:
+        magic,version,degree,k,width,nullity=struct.unpack('<8sIIIII',f.read(28))
+    assert (magic,version,degree,k,width,nullity)==(
+        b'B4BAS001',1,14,6,basis['weight_columns'],basis['multiplicity'])
+    vectors=np.memmap(binary,dtype='<i4',mode='r',offset=28,shape=(nullity,width))
+    columns=columns_at_weight(14,6,SOURCE_TYPES[label])
+    assert len(columns)==width
+    lookup={key:i for i,key in enumerate(columns)}
+    pair=BASE/f'theta15_second_lift_pair_j6_{args.target}_v1.json'
+    Q,terms,target,_=momentum.query(6,label,args.branch,6,args.target,
+                                    degree=14,pair_path_override=pair)
+    print('query',terms,'keys',sum(map(len,Q.values())),flush=True)
+    operators,dependent=extops.basis(label)
+    scale=math.lcm(*(v.denominator for operator in operators for v in operator.values()))
+    target_rows=target['paired_invariant_target_dimension']
+    values=[[[0,0] for _ in range(target_rows)] for _ in range(nullity)]
+    calls=predecessors=hits=0
+    for ext,by_key in Q.items():
+        for key,readings in by_key.items():
+            for path,factor in operators[ext].items():
+                scaled=int(factor*scale)
+                prior_map=momentum.adjoint_word(key,path)
+                calls+=1;predecessors+=len(prior_map)
+                for prior,orientation in prior_map.items():
+                    col=lookup.get(prior)
+                    if col is None:continue
+                    for copy,coefficient in enumerate(vectors[:,col]):
+                        common=int(coefficient)*orientation*scaled
+                        if not common:continue
+                        row=values[copy]
+                        for rowid,(re,im) in readings.items():
+                            assert isinstance(re,int) and isinstance(im,int)
+                            row[rowid][0]+=common*re
+                            row[rowid][1]+=common*im
+                            hits+=1
+        if calls%1000<100:print('adjoint calls',calls,flush=True)
+    rational=[[[[Fraction(x,scale).numerator,Fraction(x,scale).denominator]
+                for x in pair] for pair in column] for column in values]
+    out=BASE/f'theta14_momentum_k6_{args.branch}_j6_{args.target}_second_v1.json'
+    report={'schema':'direct-splitting-fourform330-theta14-k6-j6-second-momentum-v1',
+            'passed':True,'source_radical_degree':6,'physical_branch':args.branch,
+            'target_radical_degree':6,'target_type':args.target,
+            'copies':nullity,'target_rows_complex':target_rows,
+            'projected_d1_values_rational_pairs':rational,
+            'query_and_adjoint_counts':{'original_query_terms':terms,
+                                        'distinct_abstract_query_keys':sum(map(len,Q.values())),
+                                        'adjoint_calls':calls,'nonzero_predecessors':predecessors,
+                                        'highest_source_hits':hits,'dependent_external_paths':dependent},
+            'bindings':{str(p.relative_to(ROOT)):sha(p)
+                        for p in (BRIDGE,basis_path,binary,pair,Path(__file__))},
+            'boundary':'Exact full first-correction momentum image on one grade-six second-order target block. Joint second-order membership remains separate.'}
+    out.write_text(json.dumps(report,indent=2,sort_keys=True)+'\n')
+    print(json.dumps({'receipt':str(out.relative_to(ROOT)),'sha256':sha(out),
+                      'copies':nullity,'target_rows':target_rows,'hits':hits}),flush=True)
+
+
+if __name__=='__main__':main()

@@ -828,7 +828,10 @@ pub(crate) fn publish_declared_28_rank(
     let mut artifacts = BTreeMap::<usize, DecodedColumnArtifact>::new();
     for directory in input_directories {
         for entry in fs::read_dir(directory).map_err(|error| {
-            format!("cannot read artifact directory {}: {error}", directory.display())
+            format!(
+                "cannot read artifact directory {}: {error}",
+                directory.display()
+            )
         })? {
             let path = entry.map_err(|error| error.to_string())?.path();
             if path.extension().and_then(|value| value.to_str()) != Some("bin") {
@@ -845,7 +848,9 @@ pub(crate) fn publish_declared_28_rank(
                 Some(existing)
                     if existing.binary_sha256 == decoded.binary_sha256
                         && existing.column.semantic_sha256 == decoded.column.semantic_sha256 => {}
-                Some(_) => return Err(format!("conflicting artifacts for global column {ordinal}")),
+                Some(_) => {
+                    return Err(format!("conflicting artifacts for global column {ordinal}"));
+                }
                 None => {
                     artifacts.insert(ordinal, decoded);
                 }
@@ -858,7 +863,9 @@ pub(crate) fn publish_declared_28_rank(
         .copied()
         .collect::<Vec<_>>();
     if !missing.is_empty() {
-        return Err(format!("declared-28 aggregation is missing columns {missing:?}"));
+        return Err(format!(
+            "declared-28 aggregation is missing columns {missing:?}"
+        ));
     }
     let static_digests = artifacts
         .values()
@@ -895,12 +902,14 @@ pub(crate) fn publish_declared_28_rank(
         "passed": rank.full_column_rank,
     });
     if output_path.exists() {
-        let existing: serde_json::Value = serde_json::from_reader(
-            File::open(output_path).map_err(|error| error.to_string())?,
-        )
-        .map_err(|error| error.to_string())?;
+        let existing: serde_json::Value =
+            serde_json::from_reader(File::open(output_path).map_err(|error| error.to_string())?)
+                .map_err(|error| error.to_string())?;
         if existing != report {
-            return Err(format!("refusing to replace differing declared-28 report {}", output_path.display()));
+            return Err(format!(
+                "refusing to replace differing declared-28 report {}",
+                output_path.display()
+            ));
         }
     } else {
         atomic_json(output_path, &report)?;

@@ -967,6 +967,123 @@ fn channel_specs() -> [(&'static str, usize); 5] {
     ]
 }
 
+/// Momentarily keep the historical Cartesian 10001 worker separate.
+/// Construct its two correct highest reciprocal embeddings directly in
+/// the B5 momentum basis used by every other production tranche.
+#[cfg(any(test,feature = "fk-primal-p3"))]
+pub(crate) fn corrected_10001_reciprocal_paths()
+    -> &'static [(String,Vec<RemainingReciprocalTerm>,String);2] {
+    static RESULT:OnceLock<[(String,Vec<RemainingReciprocalTerm>,String);2]>=OnceLock::new();
+    RESULT.get_or_init(|| {
+        let vectors=vector_weights();
+        let spinors=spinor_weights();
+        let pairs=symmetric_pairs();
+        let target=generate_target_states(&vectors,&spinors);
+        let mut domain=Vec::new();
+        for i in 0..pairs.len() {
+            let target_weight=subtract_weight(TARGET_HIGHEST_WEIGHT,
+                symmetric_pair_weight(i,&vectors,&pairs));
+            if let Some(states)=target.get(&target_weight) {
+                for j in 0..states.len() {
+                    domain.push(InclusionDomainEntry{symmetric_ordinal:i,target_weight,target_basis_index:j});
+                }
+            }
+        }
+        let columns=domain.iter().map(|n| {
+            let v=&target[&n.target_weight][n.target_basis_index].vector;
+            let e=v.iter().map(|(&j,z)|(n.symmetric_ordinal*RAW_VECTOR_SPINOR_DIMENSION+j,*z))
+                .collect::<SparseVector>();
+            (0..5).map(|i|apply_symmetric_target_action(&e,i,true,&vectors,&spinors,&pairs))
+                .collect::<Vec<_>>()
+        }).collect::<Vec<_>>();
+        let rows=rows_from_columns(&columns);
+        let dense=rows.values().cloned().collect::<Vec<_>>();
+        assert_eq!(ratio_nullspace(&dense,domain.len()).len(),2);
+        let trace_polynomial=|a:usize,b:usize| -> i64 {
+            if a==10 && b==10 {-1}
+            else if a<10 && a%2==0 && b==a+1 {if a%4==0 {4}else{-4}}
+            else {0}
+        };
+        let trace=domain.iter().map(|e| {
+            let (a,b)=pairs[e.symmetric_ordinal];
+            if e.target_weight==TARGET_HIGHEST_WEIGHT {
+                assert_eq!(e.target_basis_index,0);
+                trace_polynomial(a,b)
+            } else {0}
+        }).collect::<Vec<_>>();
+        assert!(trace.iter().any(|&x|x!=0));
+        assert_eq!(residual_counts(&rows,&trace),[0;5]);
+        let mut traceless_rows=dense;
+        traceless_rows.push(domain.iter().zip(&trace).map(|(e,c)| {
+            let (a,b)=pairs[e.symmetric_ordinal];
+            // Invariant contravariant norm of the unordered pair basis.
+            Ratio::from_integer(*c*(if a==b {2}else{1})*
+                (if a==10 {2}else{1})*(if b==10 {2}else{1}))
+        }).collect());
+        let stt=ratio_nullspace(&traceless_rows,domain.len());
+        assert_eq!(stt.len(),1);
+        let stt=primitive_integer_vector(&stt[0]);
+        assert_eq!(residual_counts(&rows,&stt),[0;5]);
+        assert_ne!(trace,stt);
+        [("trace",trace),("symmetric-traceless",stt)].map(|(path,coeff)| {
+            let terms=domain.iter().zip(coeff).filter_map(|(e,z)| {
+                if z==0 {return None;}
+                let (a,b)=pairs[e.symmetric_ordinal];
+                Some(RemainingReciprocalTerm {
+                    symmetric_momentum_ordinal:e.symmetric_ordinal,
+                    momentum_pair:[a,b],
+                    momentum_weight:symmetric_pair_weight(e.symmetric_ordinal,&vectors,&pairs),
+                    intermediate_weight:e.target_weight,
+                    intermediate_basis_index:e.target_basis_index,
+                    intermediate_pbw_word_simple_roots:target[&e.target_weight][e.target_basis_index].pbw_word.clone(),
+                    primitive_coefficient:z,
+                })
+            }).collect::<Vec<_>>();
+            let digest=sha256_json(&("11d-B5-10001-reciprocal-corrected-v1",path,&terms));
+            (path.to_owned(),terms,digest)
+        })
+    })
+}
+
+#[test]
+fn full_10001_reciprocal_requires_weighted_b5_momentum_for_both_paths() {
+    let p=corrected_10001_reciprocal_paths();
+    let trace=&p[0].1;
+    let stt=&p[1].1;
+    assert_eq!(trace.len(),6);
+    assert!(trace.iter().all(|t|t.intermediate_pbw_word_simple_roots.is_empty()
+        && t.momentum_weight==[0;5] && t.momentum_pair!=[0,0]));
+    assert!(stt.iter().any(|t| !t.intermediate_pbw_word_simple_roots.is_empty()));
+    let inventory=crate::eleven_dimensional_second_momentum_full_inventory::full_column_specs();
+    let affected=inventory.iter().filter(|c| c.intermediate_dynkin_label=="10001")
+        .map(|c| c.global_ordinal).collect::<Vec<_>>();
+    assert_eq!(affected,(15..=22).collect::<Vec<_>>());
+    let mut legacy=Vec::new();
+    use crate::eleven_dimensional_second_momentum_full_inventory::MomentumPath;
+    for mode in [MomentumPath::Trace,MomentumPath::SymmetricTraceless] {
+        let (terms,hash)=crate::eleven_dimensional_second_momentum_10001_fx::gpu_path_reciprocal_terms(mode).unwrap();
+        let axis=terms.iter().find(|(pair,_)| *pair==[0,0]).unwrap();
+        assert_ne!(axis.1,0);
+        // The old stream attached every Cartesian coefficient to the same
+        // PBW highest H. p0^2 on that H has total highest weight (7,1,1,1,1).
+        legacy.push(serde_json::json!({"path":format!("{mode:?}"),"source_sha256":hash,
+            "p0_squared_coefficient_consumed_as_B5":axis.1 as i64,
+            "spurious_weight":[7,1,1,1,1]}));
+    }
+    eprintln!("corrected 10001 reciprocal trace={} STT={} weighted terms",trace.len(),stt.len());
+    if let Some(out)=std::env::var_os("ADYNKRA_FK_B5_10001_CORRECTED_CERTIFICATE") {
+        std::fs::write(out,serde_json::to_vec_pretty(&serde_json::json!({
+            "schema":"11d-B5-10001-reciprocal-corrected-v1",
+            "affected_global_columns":affected,
+            "raising_kernel_dimension":2,"tracefree_raising_kernel_dimension":1,
+            "legacy_cartesian_mismatch":legacy,
+            "corrected_routes":p.iter().map(|(mode,terms,hash)| serde_json::json!({
+                "mode":mode,"digest":hash,"terms":terms,"raising_residuals":[0,0,0,0,0]
+            })).collect::<Vec<_>>(),
+        })).unwrap()).unwrap();
+    }
+}
+
 fn construct_channel(
     label: &str,
     dimension: usize,

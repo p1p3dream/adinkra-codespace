@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""Bind the ten exact zero vector9 k4 images on recorded grade-four residual rows."""
+
+import gzip
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+BASE = ROOT/'results/direct_splitting_fourform330_d1_20261031'
+OUT = BASE/'coupled_vector_320_t4_s1_k4_vector9_zero_audit_v1.json'
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def main():
+    assert not OUT.exists()
+    bindings = [Path(__file__)]
+    filtered = []
+    for copy in range(10):
+        path = BASE/f'coupled_vector_320_t4_s1_vector9_k4_copy{copy}_targeted4_v1.json'
+        receipt = json.loads(path.read_text())
+        payload = ROOT/receipt['payload']
+        assert receipt['passed'] and receipt['source_radical_degree'] == 4
+        assert receipt['copy'] == copy and sha(payload) == receipt['payload_sha256']
+        with gzip.open(payload, 'rt') as handle:
+            assert json.load(handle)['rows'] == []
+        assert receipt['targeted_forward_records'] == 0
+        assert receipt['nonzero_targeted_grade4_image_keys'] == 0
+        filtered.append(receipt['filtered_source_keys'])
+        bindings.extend((path, payload))
+    report = {
+        'schema': 'coupled-vector-320-t4-s1-k4-vector9-zero-audit-v1',
+        'passed': True, 'copies': 10, 'zero_images': 10,
+        'filtered_source_keys_by_copy': filtered,
+        'bindings': {str(path.relative_to(ROOT)): sha(path) for path in bindings},
+        'boundary': 'All ten vector-parent k4 vector9 channels vanish only on the 44,529 recorded nonzero grade-four residual rows. They can still act at grade three or outside this selected grade-four support.',
+    }
+    OUT.write_text(json.dumps(report, indent=2, sort_keys=True)+'\n')
+    print(json.dumps({'receipt': str(OUT.relative_to(ROOT)), 'sha256': sha(OUT),
+                      'copies': 10, 'zero_images': 10}), flush=True)
+
+
+if __name__ == '__main__':
+    main()
