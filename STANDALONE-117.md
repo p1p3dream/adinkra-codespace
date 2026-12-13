@@ -7,7 +7,8 @@ This branch builds on the [punctured-null release and Lean certificates](release
 1. [Transverse restriction](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/README.md). The marked wave generates a smaller transverse carrier of rank 8,388,608. With the 32 charges and transverse Spin(9) together it is generically absolutely simple.
 2. [Wave minimality](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/gl4/README.md). Inside that carrier even a momentum-dependent proper charge subspace has no ordinary wave in its matched intersections. This does not make the generic charge representation simple.
 3. [The charge quotient and its rotation obstruction](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/quotient/README.md). A quotient retains the 256 nonzero-null states and is generically irreducible under the charges alone. Its rank is 65,536 on each term. A compatible regular Spin(9) lift at this size is obstructed under the stated assumptions.
-4. [Origin calculation](docs/11d-offshell-work/P05/p05_117_vertex_exact_thresholds_20261209/README.md). The defect of the matched image is 329,273, distinct from ordinary origin cohomology (583) and the nonzero-null wave (256).
+4. [A Spin(7)-compatible simple quotient](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/spin7/README.md). A different choice of multiplicity hyperplane preserves a transverse Spin(7) subgroup at the same size, but not full Spin(9).
+5. [Origin calculation](docs/11d-offshell-work/P05/p05_117_vertex_exact_thresholds_20261209/README.md). The defect of the matched image is 329,273, distinct from ordinary origin cohomology (583) and the nonzero-null wave (256).
 
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 

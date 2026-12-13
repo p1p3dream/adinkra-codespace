@@ -1,0 +1,10 @@
+# Spin(7) line and stabilizer audit
+
+The two checks use the same hash-bound gamma input and the archived oscillator convention. No physical row is evaluated.
+
+- line.rs uses signed integer arithmetic with overflow trapping and primitive elimination, without reduction modulo a prime. It checks all action matrices against the charge metric, computes the exact common fixed vector, and checks sign and opposite-spinor mutations. The full 36-generator vector stabilizer is the kernel of J ↦ Jx. The projective one uses (J,c) ↦ Jx - cx, with c unique.
+- verify.rs uses the orthogonal sums and differences of the four hyperbolic pairs rather than the isotropic commutators. It constructs each Fock implementer by solving for its action on the vacuum, extending by the creator equations and fixing trace zero, without the bivector formula. The 147456 integer intertwiner checks cover the 36 generators, 16 charges and 256 masks. The signed reversal form on x is nonzero.
+- On both primes the Spin(8) action on s and on x and the stack have rank 7. The full transverse action on x has rank 15, rising to 16 when appending x. These are independent lower bounds. For an upper bound, under Spin(8) the 128 is the sum of the two 8 and two 56 representations. In the 8 of the same chirality as s the stabilizer fixes the corresponding line. In the other 8 the stabilizer acts as the irreducible spinor of Spin(7). Of the two exterior cubes of these triality-related eights, neither contains a scalar: the first is the sum of exterior degrees 2 and 3 of the seven-vector; the other has central sign minus. Hence the fixed line is unique. The rational calculation pins the coordinates and identifies this line in the actual frame.
+- The annihilator construction uses the transpose of P, not its image on X. Directly, P x=0 and P is the identity on the coordinate hyperplane with mask-15 entry zero. Thus P has rank 127 and the surviving multiplicity is one. The comparison on the 256 follows from the earlier verified unit restriction, not from the rank of a spinor alone.
+
+Run sh check.sh here for input verification and the two algebra controls.
