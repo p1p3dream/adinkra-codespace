@@ -11,6 +11,8 @@ This branch builds on the [punctured-null release and Lean certificates](release
 5. [Regular quotient rigidity](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/rigidity/README.md). Even newly assigned regular rotations require all 128 copies for Spin(9). For the indicated Spin(8) the minimum is eight copies. Each nonzero matched quotient is indecomposable under regular charge-compatible pair maps.
 6. [Origin calculation](docs/11d-offshell-work/P05/p05_117_vertex_exact_thresholds_20261209/README.md). The defect of the matched image is 329,273, distinct from ordinary origin cohomology (583) and the nonzero-null wave (256).
 
+7. [Eight-sector quotient of the full carrier](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/extension/README.md). A 2,097,152-per-term quotient retains the 256 waves. Reassigned rotations (4C₂ = 45, not 117) give joint simplicity over the original generic field, but cannot be regular on transverse Spin(9). This is not a quotient under the original full little group.
+
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 
 ## Evidence
