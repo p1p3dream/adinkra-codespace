@@ -33,6 +33,8 @@ This branch builds on the [punctured-null release and Lean certificates](release
 
 18. [A constrained scalar 117](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/scalar_constrained_117/README.md). Constrain both 120s before the quotient: one correctly graded 256 at null, but a different equation lattice from the marked carrier. [The reciprocal kinetic normal vanishes](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/scalar_constrained_117/RESPONSE.md).
 
+19. [All complementary Fock-level constraints](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/scalar_level_sieve/README.md). Of 256 choices, 64 contain one correctly graded wave. None reproduces the marked equation module.
+
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 
 ## Evidence
