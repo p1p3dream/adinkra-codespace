@@ -20,6 +20,7 @@ This branch builds on the [punctured-null release and Lean certificates](release
 
 10. [How few inherited rotations suffice?](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/covariance/README.md) Retaining the specified triality Spin(7), requiring regular transverse Spin(9) and a generic full little algebra extension already forces all 1,120 copies and joint K-simplicity. With wholly reassigned rotations the only smaller joint-simple candidate is 288 copies (85), not a proved occurrence.
 
+11. [No strict section even at null](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/special/README.md). Any graded charge submodule of the transverse special equation term with nonzero ordinary image needs at least 1,164,288 dimensions. The one-copy quotients preserve cohomology but do not admit a strict equivariant inclusion back, even at a single nonzero null momentum.
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 
 ## Evidence
