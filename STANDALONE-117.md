@@ -13,6 +13,8 @@ This branch builds on the [punctured-null release and Lean certificates](release
 
 7. [Eight-sector quotient of the full carrier](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/extension/README.md). A 2,097,152-per-term quotient retains the 256 waves. Reassigned rotations (4C₂ = 45, not 117) give joint simplicity over the original generic field, but cannot be regular on transverse Spin(9). This is not a quotient under the original full little group.
 
+8. [Inherited Spin(8): submodule versus quotient](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/chirality/README.md). Inside the eight-sector quotient the smallest matched subpair retaining the wave requires both eights. Either single marked eight gives an absolutely joint-simple generic quotient of rank 524,288 per term. No inherited joint-simple subpair carries the wave.
+
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 
 ## Evidence
