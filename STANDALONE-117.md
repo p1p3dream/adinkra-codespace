@@ -1,5 +1,6 @@
 # Standalone 117 | Research snapshot, 7 to 13 December 2026
 
+[Start here: the submodule and quotient distinction, with the exact 50-dimensional count](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/character/README.md).
 This branch builds on the [punctured-null release and Lean certificates](releases/standalone-117/README.md). The label 117 denotes the eigenvalue of 4C₂. The work concerns a selected copy, not the entire eigenspace.
 
 ## Main results
