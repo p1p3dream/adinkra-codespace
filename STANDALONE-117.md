@@ -15,6 +15,8 @@ This branch builds on the [punctured-null release and Lean certificates](release
 
 8. [Inherited Spin(8): submodule versus quotient](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/chirality/README.md). Inside the eight-sector quotient the smallest matched subpair retaining the wave requires both eights. Either single marked eight gives an absolutely joint-simple generic quotient of rank 524,288 per term. No inherited joint-simple subpair carries the wave.
 
+9. [Full single117: charge-only submodule minimum and regular reflection splitting](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/ambient/README.md). No rotations are needed for the sharp 8,388,608 minimum on embedded matched subpairs of U. Two independent models give the same one-dimensional global low-count kernel. A regular charge and transverse Spin(9) splitting separates a unit half from the wave-bearing half, not the two generic little-group sheets.
+
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 
 ## Evidence

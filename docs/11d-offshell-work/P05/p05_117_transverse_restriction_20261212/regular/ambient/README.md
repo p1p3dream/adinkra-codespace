@@ -1,0 +1,47 @@
+# The full single117 has a sharp charge-only wave-submodule bound
+
+**Any generic submodule of the actual single117 carrier U stable under the 32 charges whose own saturated matched pair carries even one nonzero ordinary null wave has rank at least 8,388,608 per term.** No rotations are required of the submodule. This includes multiplicity spaces moving with the normal parameter. The [marked transverse word span V](../../README.md) attains the bound. Its 128 charge-simple copies cannot be replaced by one such copy **inside U**. In particular no generically charge-irreducible submodule carries a wave there.
+
+There is also a regular direct splitting on the pinned family: two halves of rank **36,700,160** each, one carrying the 256 and one with unit differential. This splitting respects charges and transverse Spin(9), not the missing mixed generators. It differs from the generic splitting into two conjugate 560 sheets. The full generic joint simplicity theorem over the original field is unchanged.
+
+The prior charge-only minimum was proved [inside V](../gl4/README.md), and [inside U assuming Spin(8)](../chirality/README.md). The new point is to remove that assumption in U. Smaller **quotients** remain possible, including the [charge-simple quotient](../quotient/README.md). None of these bounds counts physical states.
+
+## 1. Projection and regular splitting
+
+Use the [standalone witness](../../../p05_full32_standalone_117_irreducible_wave_carrier-20261205.md) over the pinned characteristic-zero DVR with parameter δ and generic field K. Denote the actual matched gauge-reduced field and equation terms by E,S and the injective arrow by D. Its cokernel W is the simple active 256 killed by δ. The [pinned intersection review](../../../p05_full32_standalone_117_punctured_null_review-20261208.md) identifies S as the saturated cap in the raw ideal equations, not as an abstract isomorphic lattice. Remove the regular active matrix factor. Corrected transverse rotations subtract its spin implementer.
+
+At t² = δ, T_t scales raw count j by t^j. In the constant reference frame the remaining charge simple has two chiralities, X = 128 (even creator masks) and Y = 44 + 84. Multiplicity is the sum of the two geometric 560s; on transverse Spin(9) each is 128 + 432. On the equation lattice define:
+
+* r is the [raw count reflection](../../../p05_117_selected_odd_shared_matrix_20261208.md), multiplying count j by (-1)^j. It preserves the cap: raw relations respect count parity, and reflection normalizes the generic cyclic space and takes its seed to its negative. It fixes active charges, negates radical charges, and exchanges the geometric sheets.
+* Γ is +1 on X and -1 on Y. Generically it is radical Clifford parity, the product of the eight factors 1 - 2 n_i in the [number convention](../quotient/README.md). There is no need to use its denominators at the special point. It equals the corrected transverse Spin(9) central element -1: the multiplicities are spinorial and only X of the two chiralities is spinorial. Thus Γ preserves the lattice and count, and is the identity on the ordinary active-corner line. In particular its generic projector preserves **any** charge submodule even if that submodule does not admit the rotations.
+* R = r Γ is an even involution commuting with charges and transverse rotations. The factors commute since count reflection preserves all even radical words. Generically R acts on the multiplicity alone and exchanges the two sheets. Its eigenspaces have one 128 and one 432 each. This is defined over K; the eigenspaces are not the individual geometric sheets.
+
+By the [ordinary read](../../../p05_117_selected_two_column_null_exclusion_20261208.md), r acts by -1 on W (count five). Hence R acts by -1 on W and preserves DE. Since D identifies E with DE, its transfer to E is regular. The projectors (1 ± R)/2 split the matched pair. Each half has generic multiplicity 560. The positive half has zero cokernel and invertible differential. The negative half has all the wave and the unchanged normal comparison. In the eight-sector quotient C of the [preceding decision](../extension/README.md) the isotypic kernel is R-stable, so C also splits regularly into a wave-bearing 16 and a unit 16 in multiplicity. No projection on unquotiented gauge representatives is asserted.
+
+## 2. The global count-three kernel in the full ambient odd X sector
+
+Restrict to X and odd count. In the active corner this is X tensor the negative multiplicity, identified by projection to one sheet with X tensor (128 + 432). It has dimension 71,680. The entire raw count-three map L on it is Spin(9)-equivariant: transverse rotations and the active correction preserve count. Let Z be its kernel. The marked tensor v is in Z because its first count is five. It is the perfect coevaluation onto the marked negative 128.
+
+The [archived comparison bank](../../../p05_117_gauge_complex_diagnostic_20261210/original/witness-tests/README.md) has a 50-dimensional GL4-fixed source (22 + 28). Its published rank-50 test also used count five with the ordered product, so that rank is **not** the result needed here. Keep only the 21 count-three evaluation rows. They initially have rank 11. The two corrected Casimirs C9 and C8 preserve Z and commute with GL4. Hence each sampled functional l yields further necessary rows l C9^i C8^j on Z^GL4. This uses the invariance of the kernel of the **whole** map, not the invariance of a pinned point.
+
+Two independent constructions give ranks 11, 33, 49 through total degrees 0, 1, 2. On the primary basis the 49-minors deleting column 0 are 38633 mod 65521 and 28287 mod 65537. The source identifications, normalization and controls are in [AUDIT.md](AUDIT.md). These unit minors give a characteristic-zero lower bound; the nonzero marked tensor gives the exact upper bound. Thus Z^GL4 = k v.
+
+Every Spin(9) type in X tensor (128 + 432) has integral highest weight. By the [exterior-generator argument](../gl4/README.md), every such type has a GL4-fixed vector: the fixed line and paired two-form give fixed nonzero vectors in exterior powers one through four, and their Cartan products detect every integral highest weight. Complete reducibility applies in characteristic zero. A further summand in Z would therefore give a further independent invariant. Consequently **Z = k v**, and the full raw map on this sector has rank **71,679**. This last dimension is a representation-theoretic deduction, not the size of a sampled matrix.
+
+## 3. Arbitrary charge submodules, including moving ones
+
+Consider a generic charge-stable space with matched intersections. Its equation cokernel injects into W because a boundary in the intersection has its unique generic preimage in the field intersection. A nonzero special field kernel also gives such a nonzero cokernel class by dividing its equation by δ in the saturated intersection. Assume it carries a wave. Choose an integral equation lift with nonzero ordinary read in the active corner. Apply (1 + Γ)/2, preserving the candidate and the read. Do **not** average the candidate under rotations.
+
+In the reference frame write the X tensor as a Laurent series, and take its odd-count projection. The latter step acts only by (1 - R)/2 on the multiplicity, so may change the proposed multiplicity plane but cannot increase tensor rank. Write the resulting lift as
+
+    T_t Σ_n t^n z_n .
+
+Integrality in raw count three forces z_n in Z for n < -3, without any symmetry requirement on the z_n. By section 2 these coefficients are scalar multiples of v. Count five then kills all n < -5; the read forces z_{-5} = c v with c nonzero. Consequently the normalized Laurent tensor, projected onto the marked negative 128, is c v modulo t. Its 128-minor is a unit. This uses the rank of the whole moving tensor, not coefficientwise membership in a proposed moving subspace.
+
+Thus any such generic multiplicity space **projects onto the marked negative 128**, proving the bound. At equality the negative projection is a graph over that 128 whose 432 component vanishes modulo t² in the reference frame: z_{-4} too is scalar. Nothing analogous was assumed about positive components. Generic charge simplicity would require multiplicity one by the [split Clifford calculation](../../garden/README.md), so the lower bound excludes it for every embedded wave-bearing matched pair in U.
+
+## 4. Scope and a second realization
+
+The generic projection to the marked negative 128 has a kernel defined over K by R and the transverse multiplicity Casimir. Its saturated matched intersections have unit differential since the kernel fails the surjectivity just proved. The quotient therefore retains the wave. Pulling any proper generic charge submodule of this quotient back to U again fails surjectivity, giving unit differential upstairs and then downstairs. This quotient is wave-minimal and its matched pair is indecomposable under regular charge-compatible pair maps. It has the same generic type as V; an integral identification with the intersection lattice of V is not inferred.
+
+The original full U is reducible for charges alone and for charges with transverse Spin(9), but remains simple over K for charges **with the full connected generic little group**. The 256 nonzero-null states, 583 ordinary origin dimension and 329273 matched-image defect remain distinct, and ordinary +2 versus raw -4 is unchanged. No strictly closed local 11D off-shell theory or global action follows.
