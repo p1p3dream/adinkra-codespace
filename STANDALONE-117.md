@@ -35,6 +35,8 @@ This branch builds on the [punctured-null release and Lean certificates](release
 
 19. [All complementary Fock-level constraints](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/scalar_level_sieve/README.md). Of 256 choices, 64 contain one correctly graded wave. None reproduces the marked equation module.
 
+20. [Transverse Ward residue on the actual 117](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/ward_residue/README.md). All 32 charge identities with transverse rotations; full covariance reduces to a 38-dimensional spinorial gate. Nonzero response requires extra null directions.
+
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 
 ## Evidence
