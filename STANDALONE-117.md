@@ -31,6 +31,8 @@ This branch builds on the [punctured-null release and Lean certificates](release
 16. [Control: 4D real scalar, vector and old minimal](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/controls4/README.md). The free-quotient conclusion is not unique to eleven dimensions. Familiar gauge quotients need not be free.
 17. [Null wave test without vertex freeness](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/scalar_null_117/README.md). The literal whole-117 quotient of the unconstrained scalar has no ordinary 256 in the common kernel of its radical charges. It is not the matched standalone field lattice.
 
+18. [A constrained scalar 117](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/scalar_constrained_117/README.md). Constrain both 120s before the quotient: one correctly graded 256 at null, but a different equation lattice from the marked carrier. [The reciprocal kinetic normal vanishes](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/scalar_constrained_117/RESPONSE.md).
+
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 
 ## Evidence
