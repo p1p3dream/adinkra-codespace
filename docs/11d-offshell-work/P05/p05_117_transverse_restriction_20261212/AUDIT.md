@@ -1,0 +1,11 @@
+# Independent check: characters and the cyclic quotient
+
+Input hypotheses are the archived generic multiplicities, compact nature of the actual single117 field after active reduction, nonzero integral wave lift and simple ambient normal factors. This check does not re-prove those physical inputs.
+
+Instead of interlacing, take V9 the transverse vector and Σ the 16-spinor. The 10D gamma-traceless two-form spinor restricts to (Λ²V9 - 1)Σ: Λ²(1+V9)Σ loses the full gamma trace (1+V9)Σ. The trace is onto, since its adjoint, exterior gamma multiplication on a vector-spinor, is injective (contracting γ_i u_j = γ_j u_i gives (10-2)u_j = -γ_j γ·u, then γ·u=0). Both chiralities give the same compact character. Independently, pair the 16 spinor weights of the radical labels into eight opposites. Choosing each oscillator sign gives all 256 weights of the irreducible Clifford spinor, with multiplicity.
+
+audit.rs multiplies each character by the B4 positive-root denominator and takes the dominant coefficients. It checks the common type by a separate (V9 - 1)Σ calculation, counts the trivial summand in the tensor product and checks that removing the common type kills it. There is one singlet per sheet. For one fixed seed these two possible components are not two freely selectable inputs.
+
+A second rank proof uses the annihilator. In the radical matrix algebra, the kernel of X ↦ Xz consists precisely of matrices zero on the support of z in the radical spinor. The support is an H-submodule because z is H-invariant; by the character check it is nonzero and contained in the unique 128, so equals it. The kernel has dimension 256(256-128). The quotient, with the independently free active factor restored, has dimension 256(256²-256·128) = 8,388,608. This verifies the rank without choosing a ratio between the two sheets.
+
+Alternatively for the wave count, S'/D(E') injects into S/D(E) since D_K is injective and D(E)∩S'=D(E'). Its image contains the nonzero Bockstein of the archived wave: D(δz)/δ belongs to S' and cannot be D of an integral field, since that would force δz to vanish modulo δ. Active simplicity makes the injection onto. This tests the equation side rather than counting field-kernel dimensions. Neither argument upgrades the result to full-little-group invariance.

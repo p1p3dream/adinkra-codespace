@@ -1,0 +1,20 @@
+{
+ "schema":"p05-held-unit-once/v1","label":"D","tuples":[[1,120,30,32703],[1,180,30,49023]],"prime":65521,"ell_order":-2,
+ "frozen13_sha":"b12ca6fd9e9388b34c9739e3febca50355346f7ce8d9ba113457d269d2d0dcf6",
+ "expression":"D = 841*g(t) - 8632*g(s), before historical factor 61590",
+ "operands":[
+ {"label":"g(t)","tuple":[1,180,30,49023],"scalar_weight":841,"normalized_stencil_sha":"1bd226a7b533df9eea766c0b88c507c08739b425a2c4083dc6eac90945b9acd5","source_receipt_sha":"e1147dde4bfb64ece26ae727508083cb9c651859245496b73964cb37b1922729"},
+ {"label":"g(s)","tuple":[1,120,30,32703],"scalar_weight":-8632,"normalized_stencil_sha":"7ce560afdf9e60cf1a9cbc6ab88e9a342a0a123937391db89686b65047ee015d","source_receipt_sha":"a38c26a472cd4c2dafa7a9a544072321cc5ecda7d4524415191efb5109aad0f9"}],
+ "pinned_hs_scalar":841,"pinned_ht_scalar":8632,"ht_admission_sha":"4b0cb6856129cc0afd62461afd43ff6fee763bbec80bf6e6d17c2fde8f8fe9c2",
+ "full_normalized_stencil_sha":"b18f65cd4b461058163bdac910ae30bd35dc495d549db6e995c1ce1000fbe7a3","full_normalized_stencil_rows":1720526,
+ "full_stencil_logical_sha":"4c9244ccbe0264bfb22eac39d9eb8c381169da0254aef4b7bf9cbd410cfaccf1",
+ "full_stencil_receipt_sha":"8161e0955abb15a520a1d174837e83d6cdebe439ab4c1a028af32407ccd1bcd5",
+ "quotient_sha":"619555d0b9dce5fdeb96a6a83f26e9ba09abe5175f82d22d022fa4322840f118",
+ "residual_sha":"beb331f8c28238662f32ff2375c54f2c0846f2e8194f2d83d6986b5f919ea749","residual_addresses":95,
+ "affine_constant":22132,"authenticated_mask_slots":2654,"new_native_visits_upper":10616,
+ "historical_cache_sha":"5e28e1fae02093d742d92ae7fff1b3cb7afec045413746ddb7601f864af23491",
+ "sector_pins_sha":"5b9ea7008df29823c6ead919856997533a54287f2f2a88a328bfec14cb2506e7",
+ "overlay_sha":"2a009ef37a13b48fe4d1bbca60fcef76fb4a1bb5ab8c60cf6ab853a15a50a0a8",
+ "eligibility":"residual only, after independent exact compiler, quotient, and disjointness checks",
+ "dedup_scope":"available per-address archived raw b0..12, admitted lower10..12, and all 3828 admitted h(t) addresses; historic h(s)=841 only scalar, never reread; no separate g(t),g(s) read"
+}

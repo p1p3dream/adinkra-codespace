@@ -1,0 +1,5 @@
+# Integrality work independent of the marked evaluation
+
+Use the common two-dimensional generic comparison space H. Its dual contains the actual entry lattice M. Process verified integral input tensors to get a lower lattice L inside M. Independently, any pair of generically independent comparisons already proved integral on both saturated lattices gives an upper lattice U: take the dual of their R-span. Then L ⊆ M ⊆ U. These certificates need not use the marked wave, the node 398 calculation, or a chosen common scaling of the generic forms.
+
+When the marked ordered row w arrives, w ∈ δL proves every integral comparison has zero physical residue. Conversely w ∉ δU proves that at least one of the certified comparisons has nonzero residue. If neither occurs, neither conclusion follows; sharpen the bounds. If full-rank L and U have equal determinant valuation in the same frame, their index has length zero and L=M=U. Bounds and marked data in different generic frames must first be transported contragrediently. No lower or upper lattice for the actual selected maps is asserted by this test.

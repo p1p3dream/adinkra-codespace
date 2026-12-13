@@ -1,0 +1,33 @@
+   Compiling p05-second-scalar-exact v0.1.0 (/private/tmp/p05-sixth-k-prod.IdwWQ8vO)
+warning: constant `C` is never used
+ --> src/bin/memo.rs:7:7
+  |
+7 | const C: i64 = 4096;
+  |       ^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `GRIDS` is never used
+   --> src/bin/memo.rs:394:7
+    |
+394 | const GRIDS:[(&str,&str);4]=[
+    |       ^^^^^
+
+warning: function `eligibility` is never used
+   --> src/bin/memo.rs:400:4
+    |
+400 | fn eligibility(w:&[i64])->[bool;4]{
+    |    ^^^^^^^^^^^
+
+warning: `p05-second-scalar-exact` (bin "memo" test) generated 3 warnings
+    Finished `release` profile [optimized] target(s) in 1.02s
+     Running unittests src/bin/memo.rs (target/release/deps/memo-256d03ef0d1d7136)
+
+running 3 tests
+test streamed_midpoint_exact ... ok
+test memo_same_source_different_leaves ... ok
+seedless native repeated 5 leaf cut: input=104872 bank=1595632, direct 1.187610417s/8388900, memo 256.185ms/2097268, hits=419488
+test repeated_signed_cut_real_axes_benchmark ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.63s
+

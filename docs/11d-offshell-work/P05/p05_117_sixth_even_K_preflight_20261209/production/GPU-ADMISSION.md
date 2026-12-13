@@ -1,0 +1,5 @@
+# GPU K admissions
+
+The detector-only GPU shard (390,2,n0) was admitted only after an independently rendered local plan matched byte-for-byte, all 81 immutable leaf SHA-256s matched, and exact reduced fractions independently summed to the signed subtotal in the producer acceptance. The detector control receipt is pinned; its candidate inventory was independently checked by the producer against actual signed native CPU action without seed. GPU arithmetic never re-evaluated node124 or e0. The same validation guards two immutable batches of 14 and 30 wholly unopened shards, both disjoint from current local and remote CPU owners. CPU retains every completed native leaf.
+
+Admission hard-links exact plan and leaves after validation, accepts already-present bytes only if byte-identical, and links the final shard completion last. GPU watchers receive only peer-ready records in the agreed durable inbox, record hashes, and neither request nor transfer raw GPU banks. The experimental CPU i128 change was not deployed. Normal three has an exact arithmetic-only component across its own complete 17-site rule; it is not b6.

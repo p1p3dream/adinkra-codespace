@@ -1,0 +1,13 @@
+# Garden restriction of the actual transverse 117
+
+**Decision:** the generic transverse cyclic V in the [restriction theorem](../README.md) is reducible under all 32 charges alone, even with grading imposed, over the original pinned fraction field K. It has 128 charge-simple summands, each 32768 even plus 32768 odd. This does not split the actual integral lattices or produce 128 physical waves.
+
+The [charge-form calculation](../../p05_full32_cartan_plus_factor_filter-20261204.md) gives two hyperbolic 16-label blocks generically. In each isotropic pair scale one label by the inverse pairing, legitimate over K only. The resulting 16 creation and 16 contraction operators on the exterior algebra of K^16 generate every matrix unit: the product of all contraction-creation pairs projects onto the vacuum, then multiply on either side by creation and contraction words. The Clifford word bound 2^32 equals the full matrix dimension, proving splitting over K.
+
+Thus V is S tensor N, with S the 65536-dimensional exterior module and dim N = 8388608 / 65536 = 128. Physical parity times exterior parity commutes with all charges and is an involution on N. Its eigenlines give graded simple summands. The involution commutes with the connected transverse action on N, which is absolutely irreducible, so it is scalar. Each S tensor a line is charge-stable but not transverse-rotation stable. No particular line is canonical.
+
+## Signed control, not a claim about native component edges
+
+After normalizing the generic charge form to the identity (extending scalars as needed), signed.rs constructs one equivalent real signed Clifford model from four graded octonion factors. Each masks.tsv row gives index, flip, phase and sign. Send x to x XOR flip with coefficient sign times (-1)^popcount(x AND phase). Take parity popcount(x AND 0x8888) modulo two. Restrict odd inputs to get L_I, even inputs to get R_I. The two blocks are each 32768 square. The code verifies L_I R_J + L_J R_I on all even columns and R_I L_J + R_J L_I on all odd columns against twice the identity for I=J and zero otherwise. The first trial passed the identities but failed affine sign compression; rephasing the seventh imaginary basis vector at both endpoints in each factor fixed the encoding. The compressed rule matches every column.
+
+Generic equivalence does not imply a signed-permutation basis change in native coordinates or regularity at δ=0. This tests no native physical rows. Neither local closure in 11D nor a normalized 32-generator Garden action on the 256 null states follows. See AUDIT.md. Reproduce with sh check.sh.

@@ -1,0 +1,7 @@
+# Sparse operator checkpoint and moving parts
+
+Production uses the root-certified roster, 187 nodes, 935 output-r shards. The local sparse queue is live under claims and retains the original old node shards. 45 remote-only whole nodes (225 shards) were withheld locally before SSH activation. The remote CPU subgroup is capped at six workers. Its pinned queue and explicit local relinquish are included. The GPU owner has only unopened node 390 rt2, no CPU overlap. The prior node124 and e0 exceptions are separate source pins.
+
+Exact dense failures did not license higher caps. The rolling fallback retains only adjacent backward layers and uses deterministic signed detector stripes if needed, with adaptive disjoint source-key partitions. Each native term is additive over these exact partitions. Local and remote tests independently verify striped signed linearity and streamed midpoint equivalence. Neither existing accepted leaves nor existing running processes are touched. Failures before a leaf link may recover through a new streaming partition. Receipt coverage must still match the seedless native roster.
+
+seal.sh syncs finalized remote files, requires all 935 sparse-finish receipts, runs exact rational join, and calls the independent reverse traversal audit at three primes. It publishes final-b6.json and final-b6-audit.json only after both computations pass. A pending/blocked slot cannot produce those finals. gpu-held.tsv is an external source ownership gate at the worker scratch, not release of a numerical row.

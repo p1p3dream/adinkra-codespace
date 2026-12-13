@@ -1,0 +1,5 @@
+# 58344 highest-chart handoff
+
+All 64 branch/grade/geometry systems of the 88-direction frame are indexed, including zero cases. The 75 inherited highest directions come from the 15400 package and are rebound only after checking index and leaf SHA, degree, the exact doubled weight, odd creator sheet, geometric half and expected nullity against the new integer character. No marked value or physical reading is reused. The new families 14784 and 28160 have 13 canonical highest vectors (4 at j5, 9 at j7), tested against every original gamma-trace and raise equation. Unit minors and the characteristic-zero rank bound give its canonical local lifts. The same normalized free coordinates and signed split axes are retained.
+
+Offline release binaries: `highest ROSTER NEW_OUT [GRADE]` emits new systems, with P05_PRICE_ONLY=1 for the rectangle counts. Then `assemble OLD_PACKAGE OLD_MAP_DIR NEW_OUT ROSTER OUT` writes the fully bound indexes and leaves, where OLD_PACKAGE is p05_117_7150_15400_hom_frame_20261209 and OLD_MAP_DIR contains the unpacked 15400 leaves. These tools use no marked atlas and no physical seed.

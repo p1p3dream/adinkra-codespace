@@ -1,0 +1,88 @@
+{
+  "artifacts": {
+    "masks": {
+      "path": "mask-difference.json",
+      "sha256": "abdd472cd6b66ce3702c0b41ed15ca797365e46ce1555b83b58a96be137e1db1"
+    },
+    "values": {
+      "path": "archived-nonzero-values.json",
+      "sha256": "d02a10a95ea6c270ff8de67eea7f31a17fe38f4ea19cd613d75f51be6677bb49"
+    }
+  },
+  "counts": {
+    "actual_archive_covered": 2614,
+    "actual_minus_basis": 0,
+    "basis120_22_entry_count": 3200,
+    "basis120_22_only_keys": 0,
+    "basis_minus_actual": 0,
+    "basis_union_covered": 2614,
+    "covered_allzero_words": 2565,
+    "distinct_active_t": 25,
+    "full": 4368,
+    "nonzero_triplets": 49,
+    "nonzero_words": 49,
+    "pair4_coeff_changed_on_common_keys": 0,
+    "pair4_entry_count": 3200,
+    "pair4_only_keys": 0,
+    "snapshot_1024_nonzero": 38,
+    "snapshot_2048_nonzero": 49,
+    "snapshot_2614_nonzero": 49,
+    "tensor_extension_cardinalities": {
+      "120-11": 2198,
+      "120-22": 2198,
+      "210-11": 2608,
+      "210-22": 2614,
+      "actual-L13-degree5-pair4": 2198
+    },
+    "uncovered_words": 1754
+  },
+  "frame": {
+    "d": 1,
+    "five_word_orientation": "increasing creator labels, recursive qstep on prefix then last; mode c transposes Q_i + c Q_(16+i), not dualized/reversed labels; transpose ordinary coefficient transpose",
+    "later_strip": "for a in I, M=I xor 2^a, sign (-1)^popcount(M>>(a+1)) is applied once; archived raw5 has not been stripped",
+    "m_bits_missing": [
+      6,
+      15
+    ],
+    "negative_root": 24297,
+    "positive_half_root": 41224,
+    "raw_output": "t in 0..255 after the fixed fullvac pre-Morita map; sparse canonical residues mod q, before C35 contractions, Ward, Casimir or x13/x14 normalization",
+    "role_of_site": "[r,w,u,m]; word action starts at (w,m)=(120,32703), right active u=30 held fixed; r=1 carried by descendants",
+    "value_limit": "verified bytes, coordinate ranges, order, domain and snapshot consistency only; no coefficient re-derivation, omitted zeros rely on authentic completion cursor"
+  },
+  "pinned_inputs": {
+    "/private/tmp/p05-117-C35.5vCIxk/degree5-pair4.json": "2eeed4e381b50b120c67621f075d756e2698a2e717671ca87a154ce02d504e82",
+    "/private/tmp/p05-117-D5-basis.f1vlJW6t/120-11-tensor.json.gz": "699d3811a51ae74a57b086039c12a0c7a6bf40744ad90a49c136b56c71660670",
+    "/private/tmp/p05-117-D5-basis.f1vlJW6t/120-22-tensor.json.gz": "506a479072c7701f3aee3cfb74b3ee1c337d0f041526c9ab2bfb709ae9e14f00",
+    "/private/tmp/p05-117-D5-basis.f1vlJW6t/120-C35-2-highest.json.gz": "c5d83459087b2b8cf9e7720a18c2467f6a173b803dd5ce16cf8200b1044431be",
+    "/private/tmp/p05-117-D5-basis.f1vlJW6t/210-11-tensor.json.gz": "f4f04ae3fdd511b1bd344927a4520b734daaf55a9230139d5a739d4743966af6",
+    "/private/tmp/p05-117-D5-basis.f1vlJW6t/210-22-tensor.json.gz": "e173e5df8ccf57e1eccabf79906c5cfa6fe66ccd5c3d0d10b9bfff702bcdfe53",
+    "/private/tmp/p05-117-D5-basis.f1vlJW6t/basis-progress.json": "807c8c2ead97e45b18bf467b3490fafe45b9ed8b5177809296716de9065ec70b",
+    "/private/tmp/p05-117-D5-basis.f1vlJW6t/third-basis.json": "7232bfbf6c1edf47789fe11f3b7e099f1628b6d8d6db4e94c059f3f1b4e83dcc",
+    "/private/tmp/p05-117-D5-ninth.SeFmKEEt/x9.py": "b7b3053d1c6e43f69e7b7634b6d291942fed84c08a60856e5f8fb67beedbd554",
+    "/private/tmp/p05-117-L13.BDGuxk7F/cand-1/price.json": "901b622bcdc09f87c4b818f38383a20c85858c66620333262b20a338c5e83317",
+    "/private/tmp/p05-117-L13.BDGuxk7F/cand-1/raw5-1024.json.gz": "1595e245c9f5260d6d603fd27a27d2c6b0da7175d3685b42516c48b2acee7497",
+    "/private/tmp/p05-117-L13.BDGuxk7F/cand-1/raw5-2048.json.gz": "1383c36102a16c0fd7e2f78a37210d000236bd4bc981e05777784dcfc5d4eef8",
+    "/private/tmp/p05-117-L13.BDGuxk7F/cand-1/raw5-2614.json.gz": "1383c36102a16c0fd7e2f78a37210d000236bd4bc981e05777784dcfc5d4eef8",
+    "/private/tmp/p05-117-L13.BDGuxk7F/cand-1/raw5-cursor.json": "cd0a5e803eb975bcaaa235ebabe5eb8935f1e473e2658cf04d4379b4a100b8ce",
+    "/private/tmp/p05-117-L13.BDGuxk7F/cand-1/sources.json": "ecc62aac19d631412ab407f43e042060631682782b257197cf902a118217fbda",
+    "/private/tmp/p05-117-L13.BDGuxk7F/x13-binding.json": "9aecce054595f6af1d582e49a2e038a26e007932a4e45bf470ea121884d1e20b",
+    "/private/tmp/p05-117-L13.BDGuxk7F/x13-read.py": "b0cc4ce41cea1c5a85105312078df57b6401a87c5a0723b24ff880e734273e0a",
+    "/private/tmp/p05-117-four-input-pilot.apbV27/jointjet.py": "e2351f90fa6e9bd3fc3fd5c685ffca7ea1158bc4938d9477f386b63027bfed04",
+    "/private/tmp/p05-117-fourteen.aHEenr2P/binding14.json": "fc6b55786fcec664ffd6b602cd8f561480daf7a09f35f79948d1878a355c71f9",
+    "/private/tmp/p05-117-fourteen.aHEenr2P/merge14.py": "2800bc9bfd3731128345afb9c521ae693159702fe642e1905b1cd2a30afe5b81",
+    "/private/tmp/p05-117-highest.dICxVc/descendant/fullJ/degree1/vacuum-control.json": "ca624ad77977ed6604d189dea8cfdc02bef2217b97a45dd9f676e731a4ffc045",
+    "/private/tmp/p05-117-highest.dICxVc/descendant/fullJ/degree1/vacuum.py": "28770afa62f94b1f4fd245877f478241bbf5545baa8ec72ef295cbc46eeece2e",
+    "/private/tmp/p05-117-highest.dICxVc/descendant/fullJ/read210.py": "6d6da02ad99196e3aa7a56a7729309c08996d6c389a065775a7bd8e1807232c0",
+    "/private/tmp/p05-117-twelve.0YGFvRWu/price12.py": "711ce434a11c4f93501d30514489b01dd0f386f278aee000ec4a692da598145f"
+  },
+  "prime": 65521,
+  "reuse": "Only same exact site, q, half-spin root, Clifford label orientation, ordered creator convention, coefficient transpose and t coordinate. Archive is an immutable bank for covered masks only. Treat omitted covered words as zero only on the strength of the archived cursor and identical raw map; never treat uncovered words as zero. Qualify any missing words separately before merging, check disjoint coverage partition and (I,t) agreement on any overlap. No old x13 plan, normalized stencil or visits transfer to x14.",
+  "scope": "Archive-only mask and coordinate audit; no physical coefficient evaluation, stencil, price, probe or launch",
+  "site": [
+    1,
+    120,
+    30,
+    32703
+  ]
+}

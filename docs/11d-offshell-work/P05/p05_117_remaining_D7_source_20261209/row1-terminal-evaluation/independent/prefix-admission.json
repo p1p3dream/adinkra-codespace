@@ -1,0 +1,95 @@
+{
+  "accepted_out_of_order": {
+    "beta7": null,
+    "row7": 54409,
+    "row7_audit_sha": "bf827b47c785df95752dd558bd81d1748ad4852579c5e5cf3a5dc8234cf4eb42",
+    "row7_receipt_sha": "10f5e5bb42520349329b113f4d8864983e93010c0fc95e057c5954265c4f58e3",
+    "row7_root_acceptance_sha": "6ef2f2a82399eed764f711fc847f2ab49674c57390366aafb300861de1314690"
+  },
+  "accepted_prefix_length": 2,
+  "additive_old_weights": [
+    52553,
+    31731,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "beta7_affine_after_b0_b1": {
+    "constant": 64637,
+    "weights_on_b2_to_b6": [
+      26623,
+      38475,
+      11461,
+      13595,
+      9818
+    ]
+  },
+  "bindings": {
+    "b1_independent_audit": "dd48208d00c9b1d608737ff1b1ed93e8734fa1b7b042a7fb23d5921380410740",
+    "b1_producer_receipt": "1fe83bbd58359f9d08e11e8a5f1c9fbdd7864c80bb6b71e1374c6237670a35d0",
+    "canonical_bank": "63afc560e7bd281b71092f698a7b49232e25bd4ecb4a2912193468363bc76b87",
+    "first_four": "1431a1f86cef9c2c3b832079ed7c41782b8b620cf982b9bd9535c6688369eb8a",
+    "prior_prefix": "1c1ec04ea1dd81d31815016375790883e519639843442900a2e21e811c7f7cc2",
+    "source_receipt": "cb003791cd7bd7a089cace2f76b7097013a24e953a1eaf61f6a6f6207c7a9f5b",
+    "stencil_receipt": "50073d9eae201111d84ccafd46c618d12ddf47770733363fcb3dc0043b001983",
+    "terms": "b91debd37ff82acfa2ac50fb45193e2bb5e91582bc0d4a716c62854371034d7e",
+    "ward_merge": "7c43cd0b19f099405341e40bae9b8e1a0f7e649f32f4c7a4231ef0c97e19d8f6"
+  },
+  "column": 15,
+  "ell_order": -2,
+  "prime": 65521,
+  "reference_norm": 1,
+  "row0": {
+    "additive_old210": 53684,
+    "beta0": 11837,
+    "diagonal": 44728,
+    "index": 0,
+    "inverse": 5401,
+    "normalized_residual": 0,
+    "raw_signed_b0": 35656,
+    "tuple": [
+      3,
+      192,
+      24,
+      65535
+    ]
+  },
+  "row1": {
+    "beta1": 33790,
+    "diagonal": 52030,
+    "index": 1,
+    "inverse": 37639,
+    "known_lower": 10549,
+    "normalized_residual": 0,
+    "raw_signed_b1": 44777,
+    "tuple": [
+      2,
+      192,
+      22,
+      65534
+    ]
+  },
+  "row2": {
+    "b2": null,
+    "diagonal": 63006,
+    "index": 2,
+    "inverse": 2501,
+    "known_lower": 0,
+    "missing": "authenticated signed b2 only",
+    "tuple": [
+      1,
+      192,
+      63,
+      32703
+    ]
+  },
+  "schema": "p05.d7.column15.accepted-prefix/v1"
+}

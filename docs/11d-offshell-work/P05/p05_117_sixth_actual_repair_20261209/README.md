@@ -1,0 +1,7 @@
+# Numerical sixth-repair join for the reconstructed 256-state edge
+
+The physical sources are two separate authenticated joins: the 187-ray K rule with pinned prior reads, and the 268-ray trace rule recovering coefficients at orders three, five and six. Unfinished tables never count as zeros. The assembler will not treat its artificial fixture as physical output. The previously sealed grade-eight and fifth-order results are input constraints, not measurements to replay.
+
+For the chosen constant lifts, write the beta Gram as 1+18t+174t²+g3 t³+...+g6 t⁶. The joined decision records the canonical **example** g3=g4=g5=g6=0 and the exact affine shifts in the I,K coordinates of E6 for every g3 through g6. This example is not an archived choice of the higher Gram. For any other Gram the integral primitive after subtracting all lower curved boundaries is H(t⁵ E6); precision in the divided upper block ends one order earlier than precision of the even block.
+
+The assembler reads the signed control matrices, and the second program tests M E=M²-S independently without inverting M. The latter directly squares the literal K matrix and constructs the upper sparse maps with the native Fock signs and the marked gamma bank, including the inverse first whisker. Agreement of complete sparse matrices counts missing support as zero only after source completeness. Inverse edge and opposite phase are different. The physical joins have separate acceptance hashes. This is not a new off-shell or global action statement.

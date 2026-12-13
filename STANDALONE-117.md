@@ -1,0 +1,21 @@
+# Standalone 117 | Research snapshot, 7 to 13 December 2026
+
+This branch builds on the [punctured-null release and Lean certificates](releases/standalone-117/README.md). The label 117 denotes the eigenvalue of 4C₂. The work concerns a selected copy, not the entire eigenspace.
+
+## Main results
+
+1. [Transverse restriction](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/README.md). The marked wave generates a smaller transverse carrier of rank 8,388,608. With the 32 charges and transverse Spin(9) together it is generically absolutely simple.
+2. [Wave minimality](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/gl4/README.md). Inside that carrier even a momentum-dependent proper charge subspace has no ordinary wave in its matched intersections. This does not make the generic charge representation simple.
+3. [The charge quotient and its rotation obstruction](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/quotient/README.md). A quotient retains the 256 nonzero-null states and is generically irreducible under the charges alone. Its rank is 65,536 on each term. A compatible regular Spin(9) lift at this size is obstructed under the stated assumptions.
+4. [Origin calculation](docs/11d-offshell-work/P05/p05_117_vertex_exact_thresholds_20261209/README.md). The defect of the matched image is 329,273, distinct from ordinary origin cohomology (583) and the nonzero-null wave (256).
+
+None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
+
+## Evidence
+
+- [Additional Lean checks and their premises](docs/11d-offshell-work/P05/p05_117_saturated_lean_20261209/README.md)
+- [Pole minor](docs/11d-offshell-work/P05/p05_117_fifteenth_pole_minor_20261209.md)
+- [Selected ordered-product witnesses](docs/11d-offshell-work/P05/p05_117_gauge_complex_diagnostic_20261210/original/witness-tests/README.md)
+- [Sixth-order edge archive](docs/11d-offshell-work/P05/p05_117_sixth_actual_repair_20261209/)
+
+The archive preserves intermediate calculations, including superseded results. Follow the scoped decisions and their audit manifests. Some producer logs reference original scratch paths. The transverse proof and audit checks use archived inputs; they do not require starting the physical jobs.

@@ -1,0 +1,33 @@
+   Compiling p05-second-scalar-exact v0.1.0 (/private/tmp/p05-sixth-k-prod.IdwWQ8vO)
+warning: constant `C` is never used
+ --> src/bin/hybrid.rs:7:7
+  |
+7 | const C: i64 = 4096;
+  |       ^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `GRIDS` is never used
+   --> src/bin/hybrid.rs:393:7
+    |
+393 | const GRIDS:[(&str,&str);4]=[
+    |       ^^^^^
+
+warning: function `eligibility` is never used
+   --> src/bin/hybrid.rs:399:4
+    |
+399 | fn eligibility(w:&[i64])->[bool;4]{
+    |    ^^^^^^^^^^^
+
+warning: `p05-second-scalar-exact` (bin "hybrid" test) generated 3 warnings
+    Finished `release` profile [optimized] target(s) in 1.36s
+     Running unittests src/bin/hybrid.rs (target/release/deps/hybrid-44dcdb11422a1ba2)
+
+running 3 tests
+test streamed_midpoint_exact ... ok
+test exact_i128_and_fallback ... ok
+exact dense one-step seedless parity: inputs=62567 output=1204627 BigInt 156.580375ms, hybrid 284.374375ms, moves=1251210
+test dense_native_benchmark ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.49s
+

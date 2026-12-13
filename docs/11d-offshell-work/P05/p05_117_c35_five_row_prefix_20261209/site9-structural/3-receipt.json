@@ -1,0 +1,134 @@
+{
+  "certified_weight": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "col": 3,
+  "column": "contraction120",
+  "ell_order": -2,
+  "index": 9,
+  "inverse_scale": 1,
+  "operand": {
+    "archives": [
+      {
+        "archive": "eleven",
+        "coefficient": 28916,
+        "live_bound": 61196,
+        "moves": 22598,
+        "pin": {
+          "binding": "3d35f2a9a650418f595f5ba35e42ecef4f789c5341ce36656a76d91cfafdb13d",
+          "geo": 1,
+          "keys": 22598,
+          "path": "archive/9-eleven-plus.json.gz",
+          "sha": "847115d8019afe9afcb17d6e5bb98dd9ebe134d29e8c89b7e3599d59bdc1243b"
+        },
+        "wall": 0.008677307
+      },
+      {
+        "archive": "twelve",
+        "coefficient": 20144,
+        "live_bound": 61196,
+        "moves": 22598,
+        "pin": {
+          "binding": "fd75def61ee6da21cebd9e9b5fbe9620b033154d39f1da38c707a3b78b17a053",
+          "geo": 1,
+          "keys": 22598,
+          "path": "archive/9-twelve-plus.json.gz",
+          "sha": "5f25a2ef991c358810e5f369215064f036b30accb686f598cd6bf86c2655bd75"
+        },
+        "wall": 0.008082218
+      }
+    ],
+    "label": "plus2",
+    "logical": "1095f4f338dc910d061674a8e5da6c2cff808f25c820b1668ebb015f72818cec",
+    "signed": 44573,
+    "support": 22598,
+    "weight": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      10500,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "passes": [
+    {
+      "begin": 0,
+      "live_bound": 465429,
+      "next": 4096,
+      "seconds": 0.002302027,
+      "visits": 55860
+    },
+    {
+      "begin": 4096,
+      "live_bound": 465429,
+      "next": 8192,
+      "seconds": 0.002690116,
+      "visits": 67500
+    },
+    {
+      "begin": 8192,
+      "live_bound": 465429,
+      "next": 12288,
+      "seconds": 0.002815355,
+      "visits": 65952
+    },
+    {
+      "begin": 12288,
+      "live_bound": 465429,
+      "next": 16384,
+      "seconds": 0.002711956,
+      "visits": 61079
+    },
+    {
+      "begin": 16384,
+      "live_bound": 465429,
+      "next": 20457,
+      "seconds": 0.002494577,
+      "visits": 56947
+    }
+  ],
+  "prime": 65521,
+  "provenance": {
+    "high": "8b559a387c27fcb4b28923a7b840e3bc4f618b51810de3acbe9088dbb3c2e576",
+    "native": "Archived signed plus geometry; coefficients exactly unit after subtraction, before terminal.",
+    "plan": "23f6d90e3c17484741446c4ad83983738b946e721505c6f7039243401a963d59",
+    "seed": "8bc08b2b8c8f35552da80034b46aba42b36656c26b884a326570bd55d2ff1796",
+    "target": "4017d1ee78e0744e2b236fd8caf951b6f550ca6d771ef1061b38333fc5929a50"
+  },
+  "pure_bank": "2d6564023ef5f963cfdece0e30d6239d64a7330a2b3e83e27d66f5197b6fe073",
+  "pure_keys": 20457,
+  "pure_logical": "100f98dcc384a93c9749f693a816a544c25701e677a7be860a9ef1950a86fb1f",
+  "signed": 5095,
+  "site": [
+    1,
+    18,
+    222,
+    64495
+  ],
+  "subtraction": {
+    "column": 5,
+    "multiplier": 10500,
+    "signed": 36708,
+    "ticket": "c81db79843cb92e2fd7122a72387153607bb8d22e59c5c9edc76950f0bb8ca3e"
+  }
+}

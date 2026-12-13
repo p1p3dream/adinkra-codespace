@@ -1,0 +1,7 @@
+# 91960: exact third-excited transverse 44 atlas
+
+This source-only atlas transports the unit lowest mark ell³ tensor (ell wedge x)^2 from the signed split D5 frame. Its native and split tensors agree exactly with the independent ordinary-mark preflight. The signed exact Weyl count finds 12 restriction branches, not merely the 50 active directions. The active native polarization has widths 2,8,16,24 in grades 1,3,5,7. Even grades vanish by weight-lattice parity; the reciprocal grades are deck mates with opposite geometry, so no middle grade occurs.
+
+The verifier checks all 12 distinct Casimir eigenvalues, the exact projection identities, and their recombination. It extracts literal highest vectors by raising, normalizes the first nonzero coefficient to +1, and checks chronological zero-based lowering words by direct reconstruction. The local pivots are units at 65521; coefficients are [real numerator, c numerator, denominator] with c²=−1. The maximal branch uses 3144 pivots and 158 words. The scoped model copy differs from its shared basis ancestor only in transient-overflow-safe exact rational add/multiply/divide using gcd cancellation. Overflow checks remain enabled.
+
+This is a marked source certificate only. It does not evaluate a pole or prove ordinary occurrence. Build the release crate and invoke it with the signed vstar-native-eight bridge; no physical or highest input is needed. The exact count uses rustc on count.rs independently.

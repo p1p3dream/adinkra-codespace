@@ -1,0 +1,15 @@
+// Independently form the opposite Euler equation from the signed marked field,
+// with forward differential assembly. No transition coefficient evaluation.
+use std::{collections::BTreeMap as Map,env,fs,process::Command};use num_bigint::BigInt as Z;use num_rational::BigRational as Q;use serde_json::Value;use sha2::{Digest,Sha256};type K=(i32,u8,u8,u16);
+fn s(x:u32)->i32{1-2*(x%2) as i32}
+fn phase(j:i32,r:u8,u:u8,m:u16)->i32{let a=2*r as i32-j+u.count_ones() as i32-m.count_ones() as i32;assert_eq!(a%2,0);if a.rem_euclid(4)==0{1}else{-1}}
+fn read(f:&str,h:&str,degree:i32)->Map<K,Q>{let b=fs::read(f).unwrap();assert_eq!(format!("{:x}",Sha256::digest(&b)),h);let z=Command::new("gzip").args(["-dc",f]).output().unwrap();assert!(z.status.success());let v:Value=serde_json::from_slice(&z.stdout).unwrap();let mut out=Map::new();for row in v["entries"].as_array().unwrap(){let k=row[0].as_i64().unwrap()as i32;let r=row[1].as_u64().unwrap()as u8;let u=row[2].as_u64().unwrap()as u8;let m=row[3].as_array().unwrap().iter().fold(0u16,|m,t|m|(1u16<<t.as_u64().unwrap()));let q=Q::new(row[4].to_string().parse::<Z>().unwrap(),row[5].to_string().parse().unwrap());assert_ne!(q,Q::from_integer(0.into()));assert!(out.insert((k,r,u,m),q*Z::from(phase(degree,r,u,m))).is_none());}out}
+fn main(){let a:Vec<_>=env::args().collect();let field=read(&a[1],"a5439eb4db3f0d3ad3352a176b48f19920b171c26a2b06f03863b4ba320c9cdd",3);let eq=read(&a[2],"8bc08b2b8c8f35552da80034b46aba42b36656c26b884a326570bd55d2ff1796",4);
+let den:Z="458961804539403569549767".parse().unwrap();let mut out:Map<K,Z>=Map::new();let mut bad:Map<K,Z>=Map::new();let mut families=[0;3];
+for (&(k,r,u,m),c) in &field {assert_eq!(&den%c.denom(),0.into());let v=c.numer()*(&den/c.denom());let mut add=|target:K,sy:i32,i:usize|{families[i]+=1;*out.entry(target).or_default()+=&v*sy;if i==2{*bad.entry(target).or_default()+=&v*sy;}};
+for t in [0,7]{let b=1u8<<t;if u&b==0{add((k,r,u|b,m),s((u&(b-1)).count_ones()),0)}let b=1u16<<t;if m&b==0{add((k,r+1,u,m|b),s(u.count_ones()+(m&(b-1)).count_ones()),1)}let j=15-t;let b=1u16<<j;if m&b!=0{add((k+1,r+1,u,m^b),s(u.count_ones()+(m&(b-1)).count_ones())*s((t&5u32).count_ones()),2)}}
+}
+out.retain(|_,v|*v!=0.into());bad.retain(|_,v|*v!=0.into());assert_eq!(out.len(),eq.len());let mut ord=Map::<i32,usize>::new();let mut flipped=0;let mut digest=Sha256::new();
+for (&key,c) in &eq{assert_eq!(&out[&key]*c.denom(),c.numer()*&den);*ord.entry(key.0).or_default()+=1;if phase(4,key.1,key.2,key.3)<0{flipped+=1;}digest.update(format!("{:?}:{}\n",key,c));}
+assert!(flipped>0&&!bad.is_empty());println!("opposite Euler from paired field: field support {}, equation support {}, raw emitted families {:?}; every coefficient and support exact, by native normal {:?}.",field.len(),eq.len(),families,ord);
+println!("leaving positive seed unchanged fails {flipped} coefficient signs; leaving positive sign on normal contraction changes {} output addresses. Opposite ordered rational equation digest {:x}.",bad.len(),digest.finalize());}

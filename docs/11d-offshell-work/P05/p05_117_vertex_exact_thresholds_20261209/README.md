@@ -1,0 +1,37 @@
+# Exact zero-momentum defect of the standalone-117 matched wave
+
+**Under the documented characteristic-zero identifications, the two summands 44[3] (91,960) and 84[4] (181,545) both occur in the actual matched image C. The defect dim(W/C) at the vertex of the reduced null cone is exactly 329,273.** W is the reflexive extension of the punctured wave. This is not the dimension of the physical wave, the dimension of a naively specialized field complex, or a statement about arbitrary off-shell presentations.
+
+## Why the last two lines are genuine
+
+1. **An exact candidate, not a lifted numerical guess.** In odd creator grades j=1,3,5,7 use the canonical exterior Clifford symbol with relative factors 1, -1/16, 1/256, -1/4096, equal geometric sheets and no derivative rail. The dual uses increasing exterior order with the antidiagonal spin metric. It is compact-equivariant on every even active input. In each grade the largest first D5 coordinate is at most j/2+3/2 ≤ 5. Interlacing leaves only (a,b,0,0,0), a=2..5, b=0,1,2 for the TT mark, and (a,1,1,b,0), a=1..5, b=0,1 for the form mark. Every such branch has nonzero projection of the corresponding literal lowest mark. Multiplicity-free restriction then realizes this exact symbol as evaluation of a selected Hom on each sheet, irrespective of target multiplicity. See [source and descent audit](../p05_117_raw_count5_detector_20261209/canonical-Hom-and-Ward.md). Rank 49/50 and 89/90 were clues, not occurrence certificates.
+
+2. **All lowest negative powers vanish exactly.** Take the invariant (positive) deck projection of the exact map. For these lowest marks, the raw exponent is d−5 in the square-root parameter, and the retained counts are odd. Only d=1,3 can give poles. For seed mask n and output mask m, the signed fold condition implies that parity of the Hamming distance between input and output left masks is the parity of the difference in their counts. All literal seed counts are odd, so that distance is even. In the paired Clifford sum the odd-grade cutoff takes precisely the lower half of a complementary subset sum. For even nonzero distance the two halves agree and the total vanishes. For distance zero the prefactor is −512 on odd intermediate masks. Their vacuum trace factors into eight two-mode traces. The unweighted trace is proportional to the identity, the parity-weighted trace to the signed complement-reversal R. In the archived convention their difference is exactly **−I+R** on every even active input. See [exact signed factorization](../p05_117_canonical_Fierz_transfer_20261209/README.md) and the [independent whole-compact audit](../p05_117_raw_count5_detector_20261209/lowest-audit.json).
+
+   R takes m to the sixteen-bit complement of its bit reversal. At radical lambda degree r the entire seed has 5−r ≤ |n| ≤ 11+r. Neither direct nor reflected support can reach d=1 or 3. There is a stronger literal check here: **R sends the seed to its negative**, coefficient for coefficient over the rationals, on all 216,712 nonzero entries, without missing a reflected partner. Thus the retained canonical output is −2 times the seed on the whole lowest compact input. This calculation is at the archived gravitational point on all bidegrees and all even active inputs. Compact covariance and the dense gravitational orbit with the bidegree scalings promote the vanishing to the cochain tensor. One evaluated coordinate or one highest vector at one point would not suffice.
+
+3. **This is the ordinary wave.** The count-five Morita singlet functional vanishes on all 73 genuine incoming source vectors. Incoming rank 48, outgoing rank 53, and cochain dimension 102 give one-dimensional cohomology. It reads 1 on the divided first normal and on the equivalent representative from the normalized physical field. The exact rational dot on the actual selected seed is also 1 (all 44 detector coordinates contribute). The canonical candidate therefore reads **−2** in both normalized Schur traces. It is a unit, not just a nonzero raw coefficient. See the [calibration](../p05_117_vertex_count5_bockstein_20261209/calibration.json), [detector](../p05_117_raw_count5_detector_20261209/first-equation-detector-v2.json), and [signed seed test](seed-reflection-v2.json). The separate physical modular contractions of the frozen lines agree after normalization. Their scalar ratios are not used as a proof of regularity.
+
+4. **Regularity on every input and membership in C.** On p=k−2δℓ the stabilizer contains J_y=N_+(y)+2δN_−(y). For the selected equivariant family, F(N_+v)=J_y F(v)−2δF(N_−v). The strict ambient action on coefficients is regular. Induction by boost weight and parabolic PBW propagate regularity from the entire lowest compact type to all inputs. Deck descent and the accepted equivariant charts then give a regular selected equation on the punctured neighborhood. Its extension at the vertex uses the actual reflexive equation sheaf, not an arbitrary enlarged lattice. The unit ordinary read puts the indicated irreducible in its matched image C. Work over the split characteristic-zero extension is sufficient for subspace membership by faithful scalar extension; no preferred rational normalization of all source Hom coefficients is asserted.
+
+## What follows
+
+The previously [excluded summands](../p05_117_157696_vertex_exclusion_20261209.md) force tower thresholds at least (3,4,4) in the order (44,128,84). The two inclusions supply upper bounds 3 and 4 in the even towers; the [charge inequalities](../p05_117_matched_wave_tower_thresholds_20261209.md) force the intervening threshold to be 4. Hence the exact triple is (3,4,4).
+
+As a follow-up, multiplication by the vertex ideal raises a tower by one and maps onto the next irreducible. Thus W/C has four successive vertex-ideal layers of dimensions **2,882, 20,393, 89,958 and 216,040**. Their sum is **329,273**. The fourth power of the vertex ideal kills the defect; its third power does not. As a module over the cone coordinate ring, C has minimal generator space of dimension 731,105, with tower generators of dimensions 91,960, 457,600 and 181,545. These statements use the separate transverse section bundles and their graded coordinate multiplication, not a specialization of gauge cohomology. The [Weyl dimension calculation](layers.json) lists every layer by tower.
+
+The simple 256-state wave away from zero is unchanged. The verdict concerns the specific matched image, on the documented invariant neighborhood, not a new global kinetic action or a universal irreducibility statement.
+
+## Reproduction
+
+From this directory, run the locked offline Rust executables against the bundled exact seed and the separately pinned detector:
+
+```sh
+cargo run --locked --offline --release --bin reflection -- D_eta-single117-equation.json.gz ../p05_117_raw_count5_detector_20261209/first-equation-detector-v2.json
+cargo run --locked --offline --release --bin tower_layers
+shasum -c SHA256SUMS
+```
+
+The first output must match seed-reflection-v2.json; the second must match layers.json. seed-reflection.json retains the initial reflection-only receipt.
+
+The [independent final decision](../p05_117_raw_count5_detector_20261209/final-decision-audit.md) checks the canonical source, both ordinary traces, the complete low-count tensor reduction, chart descent and genuine matched-image identification. [Audit lineage](PARENTS.sha256) pins the supporting receipts at closeout.

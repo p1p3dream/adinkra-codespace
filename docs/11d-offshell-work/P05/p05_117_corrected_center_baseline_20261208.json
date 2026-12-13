@@ -1,0 +1,86 @@
+{
+  "center_lambda_rule": "(r -> 4-r), sign (-1)^(4-r)=(-1)^r",
+  "prime": 65521,
+  "pilots_recontracted_only": {
+    "210": {
+      "frozen_row": "92ce081357014519c1b2a817672c12fec061b79590144c585d1863160b0d8b92",
+      "straight_center": [
+        10085,
+        7396
+      ],
+      "corrected": 16788
+    },
+    "120": {
+      "frozen_row": "1d7fbb5a4b61e0af2e9b74625ef9b90fb2a1c5012c2e3310c9cf1d114d0d031c",
+      "straight_center": [
+        45980,
+        52364
+      ],
+      "corrected": 23655
+    }
+  },
+  "corrected_joint_pivots": [
+    {
+      "site": [
+        3,
+        192,
+        24,
+        65535
+      ],
+      "identity_square_center_reads": [
+        [
+          52050,
+          0
+        ],
+        [
+          18056,
+          35482
+        ]
+      ],
+      "pole": [
+        47870,
+        17522
+      ],
+      "ell": [
+        44728,
+        28380
+      ],
+      "rows": [
+        8,
+        1044
+      ]
+    },
+    {
+      "site": [
+        2,
+        192,
+        22,
+        65534
+      ],
+      "identity_square_center_reads": [
+        [
+          15468,
+          0
+        ],
+        [
+          53266,
+          7646
+        ]
+      ],
+      "pole": [
+        19532,
+        19129
+      ],
+      "ell": [
+        4883,
+        11598
+      ],
+      "rows": [
+        7,
+        957
+      ]
+    }
+  ],
+  "ell_minor": 22962,
+  "scope": "Recontract frozen isolated rows and the two existing joint pivot positions after correcting the native center. No isolated rerun."
+}

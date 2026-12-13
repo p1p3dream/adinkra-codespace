@@ -1,0 +1,11 @@
+# A nonzero physical 120 highest column in the selected 117 copy
+
+The selected physical 120 read is **1011 modulo 65521 at delta=1**. Its source is mask 192 tensor the actual D_eta single117 seed 8bc08b2b. This is a separate pilot complementary to the closed 210 nonvanishing result.
+
+The degree-one positive charge half is selected by the same literal P0 b_j covector as in the 210 transport. Use the opposite center sign, (1-c Z_M)/2 with c=41224, to select 560-plus. In this degree-one block the exact D5 character, restricted to the input compact-highest 84, allows only (1,1,1,0,0) with C=21 and (2,1,1,1,0) with C=35, each once. The exact split vector calculation verifies that x1 wedge x2 wedge x3 already has weight (1,1,1,0,0) and is killed by all five simple raisers. There is no final root.
+
+Use P120=(35-C_total)/14. On the maintained compact 84 at delta=1 this is 17/14 plus the sum of the nine full J_(a,9)^2/(56 eta_a). Every square includes lambda, left charge-spin and right charge-spin action and uses its own Ward path with both Euler grades. Product and Fock normalizers and all rational seed denominators are units at the prime.
+
+The chosen one-particle output (r,j,t,u,w)=(3,9,128,36,192) has doubled vacuum/particle/lambda weights (5,1,1,1), (-1,1,1,-1), and (-2,0,0,0), summing to (2,2,2,0). The lambda weight is present at (0,0,7,31). Here the vacuum-plus-right parity is odd, so including the particle gives even total theta parity. The even Casimir projector preserves the odd epsilon of the native seed, unlike the 210 word with its final root. The selected straight covector has 256 odd-epsilon native coordinates. The migrated center operand is not filtered after the number/center projections, which individually need not preserve native epsilon. The unprojected 560-plus control is 26439.
+
+The full calculation used 77117 transitions and left 304 compressed row entries. The separate native contraction opens that row into 19956 straight and 7502 migrated old-point reads. Their residues 45980 and 55226 yield (45980-41224*55226)/2=1011 modulo 65521. Thus the physical 120 highest column is nonzero in characteristic zero by good-prime specialization. This does not test the common regular-lift equations, span the whole 120 sector, or give membership. No 210 calculation was rerun.

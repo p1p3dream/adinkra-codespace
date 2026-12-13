@@ -1,0 +1,23 @@
+# Standalone 117: the bottom 330 is not the entire vertex defect
+
+**Result.** Under the documented characteristic-zero identifications for the actual matched standalone-117 image C in its reflexive wave hull W, the lowest spinor 1408 is not in C. Thus W/C contains both the bottom 330 and the bottom 1408 as rotation constituents supported at the origin. This is neither a complete calculation of W/C nor a decision about the bottom 1144.
+
+## Why a negative test is decisive
+
+On the [marked lowest-boost input](p05_117_spinor1408_input_20261209/README.md), a nonzero matched ordinary bottom-spinor class would require a regular equivariant lift with nonzero count-five read. The [scaling and descent](p05_117_spinor1408_scaling_20261209/README.md) identify the only coefficient that can supply that read: a vector in the 40-dimensional constant deck-even sector of the actual selected copy. That same vector must have zero poles at counts one and three. Other invariant orders or the opposite eigenspace cannot cancel those coefficients. These conditions are necessary; no assertion that a few rows suffice to establish regularity is used. See the [independently reviewed implication and premises](p05_117_spinor1408_scaling_20261209/forty-pole-scope.md).
+
+The columns are two paired vacuum directions, eight degree-two, thirteen degree-four, twelve degree-six and five middle-degree directions. The reflected mates are not counted again. The signed native source/geometry transports and [original stencil manifests](p05_117_spinor1408_vacuum_transport_20261209/README.md) bind the columns to the actual seed. In particular, the two-leg abstract map is an exact intertwiner, but not an exterior square of a degree-one isomorphism in that labeling. Higher exterior powers use a separately verified odd degree-one frame, not a wedge of the invalid conversion.
+
+## Numerical certificate and independent check
+
+* The first 42 disjoint pole rows have rank 38 modulo 65521. Their [independent audit](p05_117_spinor1408_final_matrix_audit_20261209/full-40-audit.json) checks both null vectors by substitution on every row. This was not a characteristic-zero nullity claim.
+* On two fresh count-one rows, both at full dual mask 65535, the frozen residuals read (9413,22455) at (1,82,30) and (21087,570) at (1,140,114). The 2-by-2 determinant is 4370 modulo 65521. The retained 38-minor is 31442, so the appended minor in the stated order is **4003 modulo 65521**.
+* An [uncompressed evaluation](p05_117_spinor1408_vacuum_20261209/terminal-literal.json) independently reads all 40 original column coefficients on each of those two sites from 216208 signed leaf terms. Multiplication by the frozen vectors reproduces the two residual pairs. The [independent literal 40-by-40 audit](p05_117_spinor1408_final_matrix_audit_20261209/terminal-40-audit.json) assembled the actual rows, not a padded or block-diagonal substitute. Fraction-free Bareiss on the integer residue representatives made 20540 exact divisions and again returned residue 4003. Receipt SHA-256: 94edab07c72b4de5bda25362fc5b325af35d43828389f5579a486897b617f8fc. The integer Bareiss determinant is not presented as the characteristic-zero physical determinant.
+
+A nonzero maximal minor at the qualified good-prime specialization implies that the corresponding characteristic-zero pole map has rank 40. Hence no nonzero coefficient can meet these necessary conditions; the normalized ordinary spinor class cannot occur in C. No rank or physical calculation from the earlier four-form test was rerun.
+
+## What this settles, and what remains
+
+The [earlier 330 exclusion](p05_117_fifteenth_pole_minor_20261209.md) is unchanged. The two missing constituents contribute at least **1738 dimensions** to the finite-length defect, with no claim that the whole defect is their direct sum as a charge module. The [tower inequalities](p05_117_wave_vertex_charge_filtration_20261209.md) now give t128 and t84 at least one. The least possible generator-fibre dimension rises from 5555 to **14387**: the first excited spinor has dimension 10240, the first excited four-form 3003, and the bottom even graviton 1144. The [Weyl-dimension check](p05_117_spinor1408_vacuum_20261209/threshold.json) uses ordinary rotation dimensions, not physical fibre dimensions on the puncture.
+
+This changes neither the simple 256-state wave on the punctured null cone nor the distinction between saturated irreducibility and a reducible but indecomposable ordinary vertex fibre. It says nothing about cohomology formed by specializing the field/gauge presentation first. The [next discriminating question](p05_117_bottom1144_preflight_20261209.md) is whether the bottom 1144 occurs. Its value was not assumed or measured here.

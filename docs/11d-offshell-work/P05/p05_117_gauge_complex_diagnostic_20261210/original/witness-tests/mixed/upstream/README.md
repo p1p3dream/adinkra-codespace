@@ -1,0 +1,3 @@
+archived_test.py is the unchanged native Ward/Hessian producer from the selected signed gravitational frame (SHA 0505c71fdd91049c9834dc46bff15798efd269f7d4e084efd4402ad8703650c2). The static tables in ../results/static/ bind its sign and order conventions. The physical mixed computation is in Rust. The one-body generator is the native right spin lift plus the signed spinor-coordinate vector field, not the spin action on the left charge module. Its two-square and ordered mixed contractions are both regular reference-space operations at delta=1.
+
+The raw count-five witness must be a selected vector. None of these frozen good-prime coefficient matrices is a substitute for a genuine witness with globally vanishing gate and nonzero ordinary class.

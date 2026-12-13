@@ -1,0 +1,6 @@
+# A one-witness test, not a decision of the selected sign
+Independent review SHA-256: 812f1b3e4d707735c97230c860c5eb05d2af9619906e7a8419c4e52d2ced2700. Scope: actual saturated selected equation lattice on the marked nonzero-null trait, under the archived ordinary polynomial comparison; T is the null ordered product of radical labels 0 and 15.
+
+Let U=im D₀, and let ρ map a selected equation to its ordinary degree-four cohomology class. Naturality gives ρ̄ β_sel=β_ord i with both Bocksteins and the wave identification i invertible. In particular ker ρ=U. The map f:S₀/U → TS₀/TU, [s] ↦ [Ts], is a well-defined surjective map of active modules, with simple 256-dimensional source. Accordingly d=0 if and only if a selected s with ρ(s) nonzero and Ts=0 exists. It is enough to exhibit u∈U with Tu=Ts; replace s by s-u. One such witness forces (m,d)=(256,0) and a vanishing physical residue for any strict original comparison. A failed trial does not select the opposite sign. The zero of one coordinate, Ts∈U rather than TU, or an ambient witness without selected-lattice membership is insufficient.
+
+No witness or separator is asserted here. The equation-side search and the field-side detector are independent tests, not two measurements of the same datum.

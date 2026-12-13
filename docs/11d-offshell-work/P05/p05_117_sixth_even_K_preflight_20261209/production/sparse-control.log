@@ -1,0 +1,30 @@
+   Compiling p05-second-scalar-exact v0.1.0 (/private/tmp/p05-sixth-k-prod.IdwWQ8vO)
+warning: constant `C` is never used
+ --> src/bin/sparse.rs:7:7
+  |
+7 | const C: i64 = 4096;
+  |       ^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `GRIDS` is never used
+   --> src/bin/sparse.rs:393:7
+    |
+393 | const GRIDS:[(&str,&str);4]=[
+    |       ^^^^^
+
+warning: function `eligibility` is never used
+   --> src/bin/sparse.rs:399:4
+    |
+399 | fn eligibility(w:&[i64])->[bool;4]{
+    |    ^^^^^^^^^^^
+
+warning: `p05-second-scalar-exact` (bin "sparse" test) generated 3 warnings
+    Finished `release` profile [optimized] target(s) in 0.52s
+     Running unittests src/bin/sparse.rs (target/release/deps/sparse-81524783c1f16fcb)
+
+running 1 test
+test streamed_midpoint_exact ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

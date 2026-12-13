@@ -1,0 +1,19 @@
+use std::{fs,path::Path,collections::BTreeMap as M};use num_rational::BigRational as Q;use num_bigint::BigInt as Z;use num_integer::Integer;use num_traits::{ToPrimitive,Zero};
+type Key=(u16,u16,u16);
+fn key(s:&[&str])->Key{(s[0].parse().unwrap(),s[1].parse().unwrap(),s[2].parse().unwrap())}
+fn table(p:&Path)->M<Key,Q>{fs::read_to_string(p).unwrap().lines().map(|l|{let s:Vec<_>=l.split_whitespace().collect();(key(&s),Q::new(s[3].parse().unwrap(),s[4].parse().unwrap()))}).collect()}
+fn pow(mut a:i64,mut n:i64,p:i64)->i64{let mut v=1;while n>0{if n%2==1{v=v*a%p}a=a*a%p;n/=2}v}
+type T=M<Key,Q>;
+fn red(v:&Q,p:i64)->i64{let z=Z::from(p);let d=v.denom().mod_floor(&z).to_i64().unwrap();assert_ne!(d,0);v.numer().mod_floor(&z).to_i64().unwrap()*pow(d,p-2,p)%p}
+fn rk(rows:&[Vec<i64>],n:usize,p:i64)->usize{let mut piv=vec![None::<Vec<i64>>;n];for x in rows{let mut a=x[..n].to_vec();for j in 0..n{if a[j]==0{continue}if let Some(b)=&piv[j]{let v=a[j];for k in j..n{a[k]=(a[k]-v*b[k]).rem_euclid(p)}}else{let i=pow(a[j],p-2,p);for t in &mut a[j..]{*t=*t*i%p}piv[j]=Some(a);break}}}piv.iter().flatten().count()}
+fn main(){let a:Vec<_>=std::env::args().collect();let m=Path::new(&a[1]);let d=m.join("contract-orbit");let c=m.join("contract");let pp=[65521i64,65537];let mut leaves=M::new();for l in fs::read_to_string(c.join("exact-predecessors.tsv")).unwrap().lines(){let s=l.split_whitespace().collect::<Vec<_>>();let q=s[4].parse::<Q>().unwrap();assert!(leaves.insert((s[0].parse::<usize>().unwrap(),key(&s[1..])),pp.map(|p|red(&q,p))).is_none());}
+ for i in 1..=8{let old=fs::read_to_string(d.join(format!("req-{i}.tsv"))).unwrap();let new=fs::read_to_string(d.join(format!("exact-rails-{i}.tsv"))).unwrap();assert_eq!(old.lines().count(),new.lines().count());for(u,l)in old.lines().zip(new.lines()){let s=l.split_whitespace().collect::<Vec<_>>();assert_eq!(s[..3].join(" "),u);assert!(leaves.insert((i,key(&s)),[s[3].parse::<i64>().unwrap(),s[4].parse().unwrap()]).is_none());}}
+ let mut raw=M::<Key,Vec<[i64;2]>>::new();for l in fs::read_to_string(d.join("words.tsv")).unwrap().lines(){let s:Vec<_>=l.split_whitespace().collect();let k=key(&s);let(r,u,_)=k;let mut z=[0;2];for t in &s[4..]{let v:Vec<_>=t.split(':').collect();let idx=(v[0].parse().unwrap(),(r,u,v[1].parse().unwrap()));for i in 0..2{z[i]=(z[i]+v[2].parse::<i64>().unwrap()*leaves[&idx][i]).rem_euclid(pp[i]);}}
+ let v=raw.entry(k).or_default();assert_eq!(v.len(),s[3].parse::<usize>().unwrap());v.push(z);}
+ let cov=fs::read_to_string(d.join("covectors.tsv")).unwrap();
+ for(i,p)in pp.into_iter().enumerate(){let base=fs::read_to_string(c.join(format!("joined-{p}.tsv"))).unwrap();let mut rows=M::new();let mut ctrl=0;
+ for l in base.lines(){let(k,v)=l.split_once('[').unwrap();let k=key(&k.split_whitespace().collect::<Vec<_>>());let row:Vec<i64>=serde_json::from_str(&format!("[{v}")).unwrap();assert_eq!(row.len(),51);if let Some(z)=raw.get(&k){assert_eq!((z[0][i],z[1][i]),(row[49],row[50]));ctrl+=1;}rows.insert(k,row);}
+ assert!(ctrl>0);
+ for l in cov.lines(){let s:Vec<_>=l.split_whitespace().collect();let k=key(&s);let(r,u,_)=k;let mut z=[0i64;2];for t in &s[4..]{let(v,a)=t.split_once(':').unwrap();let b=&raw[&(r,u,v.parse().unwrap())];let w=a.parse::<i64>().unwrap();for j in 0..2{z[j]=(z[j]+b[j][i]*w).rem_euclid(p);}}
+ let v=rows.get_mut(&k).unwrap();assert_eq!(v.len(),51+2*s[3].parse::<usize>().unwrap());v.extend(z.map(|x|x*pow(256,p-2,p)%p));}
+ let result:String=rows.iter().map(|(&(r,u,m),v)|{assert_eq!(v.len(),95);format!("{r} {u} {m} {v:?}\n")}).collect();fs::write(d.join(format!("joined-{p}.tsv")),result).unwrap();let v=rows.into_values().collect::<Vec<_>>();let rank=rk(&v,95,p);assert!(rank<=50);println!("prime {p}: 131 rows, 95 columns, rank {rank}; old rank {}, {ctrl} old input controls",rk(&v,51,p));}}
