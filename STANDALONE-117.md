@@ -22,6 +22,8 @@ This branch builds on the [punctured-null release and Lean certificates](release
 
 11. [No strict section even at null](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/special/README.md). Any graded charge submodule of the transverse special equation term with nonzero ordinary image needs at least 1,164,288 dimensions. The one-copy quotients preserve cohomology but do not admit a strict equivariant inclusion back, even at a single nonzero null momentum.
 12. [Locality and the pure-spinor comparison](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/locality/README.md). Seven arrows are necessary and sufficient in the finite free linear model with the specified punctured wave sheaf. The minimal slots match the ordinary BV and pure-spinor zero-mode content. This does not strictify the charge action.
+13. [No regular projector on the strict pure-spinor field quotient](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/strict_parent/README.md). The ambient module is reducible but indecomposable. No direct projection extracts 117 even on an algebraic neighborhood of the entire punctured null cone.
+
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 
 ## Evidence
