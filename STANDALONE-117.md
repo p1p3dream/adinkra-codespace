@@ -26,6 +26,8 @@ This branch builds on the [punctured-null release and Lean certificates](release
 
 14. [Freeness at zero for quotients of the matched pair](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/free_quotient/README.md). For reflexive equations, a simultaneous quotient preserving the punctured wave has field projective dimension nine. A free field quotient instead forces an equation comparison defect.
 
+15. [The 2020 scalar and 117](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/scalar_bridge/README.md). No proper nonzero locally free covariant quotient of the unconstrained scalar under all 32 charges. The [scalar 117 splitting class](docs/11d-offshell-work/P05/p05_117_transverse_restriction_20261212/regular/scalar_bridge/POLE.md) has annihilator ((p²)⁸). This is not the matched kinetic symbol.
+
 None of these statements establishes a local, strictly closed eleven-dimensional off-shell multiplet.
 
 ## Evidence
