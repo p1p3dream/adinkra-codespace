@@ -1,5 +1,7 @@
 # P05 three-form auxiliary coefficient gate
 
+**2 December update:** The [bounded independent curl test](p05-lambda-threeform-curl-20261202.md) derives the coefficient \(-1/6\) from a nonzero raw \(V_{ij}\) prepotential column in the projected \(G_2\) seven at zero internal momentum. Three independent holdouts and a wrong-sign control pass. The original status below records the gap before this test; an all-prepotential reconstruction is still open.
+
 Date: 2026-10-31. Status: source convention and an exact ambiguity control are pinned, but the `-1/6` coefficient has **not** been derived independently from the prepotential definitions. P05 remains a bounded positive control, not a complete component reconstruction.
 
 ## Printed source and exact question

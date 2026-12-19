@@ -1,0 +1,133 @@
+// Independent octonion frame. Products act right to left on signed basis indices.
+fn g(i: usize, x: usize) -> (usize, i64) {
+    if i == 8 {
+        return (x, if x < 8 { 1 } else { -1 });
+    }
+    if i == 7 {
+        return (x ^ 8, 1);
+    }
+    let a = i + 1;
+    let b = x % 8;
+    let mut sign = if x >= 8 { 1 } else { -1 };
+    if a == b {
+        sign = -sign
+    } else if b != 0 {
+        let mut n = 0;
+        for [j, k, l] in [
+            [1, 2, 3],
+            [1, 4, 5],
+            [1, 7, 6],
+            [2, 4, 6],
+            [2, 5, 7],
+            [3, 4, 7],
+            [3, 6, 5],
+        ] {
+            for (u, v) in [(j, k), (k, l), (l, j)] {
+                if (u, v) == (a, b) {
+                    n += 1
+                }
+                if (u, v) == (b, a) {
+                    n += 1;
+                    sign = -sign
+                }
+            }
+        }
+        assert_eq!(n, 1);
+    }
+    ((x ^ 8) ^ a, sign)
+}
+fn chain(w: &[usize], mut x: usize) -> (usize, i64) {
+    let mut t = 1;
+    for &i in w.iter().rev() {
+        let (y, s) = g(i, x);
+        x = y;
+        t *= s;
+    }
+    (x, t)
+}
+fn main() {
+    for i in 0..9 {
+        for j in 0..=i {
+            for x in 0..16 {
+                let (y, t) = chain(&[i, j], x);
+                let (z, u) = chain(&[j, i], x);
+                assert_eq!(y, z);
+                assert_eq!(t + u, if i == j { 2 } else { 0 });
+                if i == j {
+                    assert_eq!(x, y);
+                }
+            }
+        }
+    }
+
+    let mut all = 0;
+    for i in 0..9 {
+        for j in 0..i {
+            let mut y = vec![[0i64; 2]; 65536];
+            let mut e = vec![[0i64; 3]; 9 * 256];
+            for a in 0..9 {
+                for b in 0..a {
+                    let d = usize::from(a == i || a == j) + usize::from(b == i || b == j);
+                    for r in 0..16 {
+                        let (v, t) = chain(&[a, b, i, j], r);
+                        for h in 0..9 {
+                            let (n, p) = chain(&[a, b, h], v);
+                            e[256 * h + 16 * r + n][d] += t * p;
+                        }
+                        for u in 0..16 {
+                            let (w, p) = chain(&[a, b], u);
+                            if u == v || w == v {
+                                continue;
+                            }
+                            let mut s = t * p;
+                            let mut l = [v, w, u];
+                            for q in [0, 1, 0] {
+                                if l[q] > l[q + 1] {
+                                    l.swap(q, q + 1);
+                                    s = -s;
+                                }
+                            }
+                            for m in 0..2 {
+                                y[((l[0] * 16 + l[1]) * 16 + l[2]) * 16 + r][m] +=
+                                    s * [[1, 0, -9], [0, 1, -10]][m][d];
+                            }
+                        }
+                    }
+                }
+            }
+            for h in 0..9 {
+                for r in 0..16 {
+                    let (n, t) = chain(&[h, i, j], r);
+                    for z in 0..16 {
+                        let row = e[256 * h + 16 * r + z];
+                        let exp = if h == i || h == j {
+                            [-21, 0, 1]
+                        } else {
+                            [-9, -10, -1]
+                        };
+                        if i == 1 && r == 0 && z == n {
+                            println!("h {h} {row:?} sign {t}");
+                        }
+                        if h != i && h != j {
+                            assert_eq!(row, exp.map(|x| if z == n { x * t } else { 0 }));
+                        } else if z != n {
+                            assert_eq!(row, [0; 3])
+                        }
+                    }
+                }
+            }
+            let mut q = [0i64; 3];
+            for [a, b] in y {
+                q[0] += a * a;
+                q[1] += a * b;
+                q[2] += b * b
+            }
+            assert!(q[0] * q[2] > q[1] * q[1]);
+            if i == 1 {
+                println!("Gram {q:?}");
+            }
+            all += 1;
+        }
+    }
+    println!("all {all} external pairs detected; 2 independent primitive paths");
+}

@@ -1,0 +1,9 @@
+# Alternate 75-row basis: the one new final-direction read caps
+
+On the pre-31111 carry, keep the traceless 31111 full-quadric copy v=(left 0, raw right 1) and two-form 31100 copy g=(left 0, right 2). Their known entries are (q72,T)(v)=(21091,62939), and (q72,q73,T)(g)=(0,56144,0), where T=q75−16953 q73. The natural 75-row unit is 11107·21091·56144=**34532** modulo 65521. Put S=T−47512 q72. Then S kills v and g, and its value on the residual target is **35877**. The resulting augmented unit **33496** excludes the fixed alternate span on the extra row, not the full genuine image. The row-appended orders for both the 75-minor and a possible 76-minor have even sign: move row 74 past 72 and 73. Neither individual v cross is needed.
+
+The literal archived two-form 31100 direct (0,1) control gives raw S=35504 and corrected S=0 after its archived top subtraction. Joining the prior literal, folded, and triangular ledgers gives 97 complete individual (q72,T) pairs plus one complete matched combination. All have S=0 modulo this prime. In particular the nonzero pair for v is included. Missing and capped entries are not zeros.
+
+The only new read uses raw-normalized traceless 31111 full quadric (left 0, raw right 2), with a single folded S and shared polynomial compression. Preparation is 1,036,852 moves; the normalized right descent is 8,964,029 moves, inverse norm 17551. The exterior side stops at node 1083: demand 4,999,120, remaining allowance 4,999,119. No S value was obtained. The selected run took 22.09 seconds. No T read of the old blocked two-form 31111 (0,0), second new candidate, raised cap, 76-minor or 76–79 panel.
+
+[Independent arithmetic audit](p05_full32_metric_d9_genuine_alternative_final75-20261203.json) · [Joined ledger and bounded read](p05_full32_metric_d9_genuine_alternative_final75-20261203-ledger.json).

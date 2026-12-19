@@ -1,0 +1,161 @@
+{
+  "schema": "p05-full-visible-four-reciprocal-nonpure-profile-full-probe-excluded-v1",
+  "signed_screen_sha256": "be1698ca27db881ad1810106cbb121d683f43c4d0fb2ad0e5d236a8dbe321c1a",
+  "slot_split_atlas_sha256": "44ec8512a649636b909678f511936d7072047c379896902043b9353fe6cf3d0c",
+  "coframe_sha256": "5fc1aac3b3b4955a564d1d19f5376d439b73bed8ab7281f04026440a8c8ac59e",
+  "literal_cross_sha256": "1fb67f5a2a54c82559d23c748ca9128818185865b7e38fe03ab13c9e687b563c",
+  "source": {
+    "reduction_receipt_sha256": "27b7c483fa22607f880dd2b34eefa0ec9a1345c698011fd2b2f66a2e2de5b102",
+    "reduction_matrix_sha256": "d3c91a4071fe494eb35f8a030fab0217eb2dc39534dc2723ed4ac3901fbba379",
+    "joint_transfer_receipt_sha256": "2b95cc39f83be665f4a7abf886c886ad931dad9430c32491e5b4500cc96ff1b5",
+    "joint_transfer_matrix_sha256": "2b8148437bd4d7aa71ff6453a8042c4b5640fb9d00bb0f027c9729d769d1aca6"
+  },
+  "cases": [
+    {
+      "graph_infinity": false,
+      "slot_chart": "interior",
+      "residue_ideals_equal": true,
+      "profile_zero_ideal": [
+        "-1184004471649383721862405496*r**2/488845499495521095058121323 + 1509799748672988022967802919*r/488845499495521095058121323 + u + 5267/19433",
+        "r**3 - 39949*r**2/18216 + r"
+      ],
+      "reciprocal_inverse_slope_proofs": [
+        {
+          "sign": 1,
+          "multiples": [
+            "-r",
+            "1"
+          ]
+        },
+        {
+          "sign": -1,
+          "multiples": [
+            "-r",
+            "-1"
+          ]
+        }
+      ]
+    },
+    {
+      "graph_infinity": false,
+      "slot_chart": "first_axis",
+      "residue_ideals_equal": true,
+      "profile_zero_ideal": [
+        "u + 5267/19433"
+      ],
+      "reciprocal_inverse_slope_proofs": [
+        {
+          "sign": 1,
+          "multiples": [
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "sign": -1,
+          "multiples": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "graph_infinity": false,
+      "slot_chart": "second_axis",
+      "residue_ideals_equal": true,
+      "profile_zero_ideal": [
+        "u - 17007/5275"
+      ],
+      "reciprocal_inverse_slope_proofs": [
+        {
+          "sign": 1,
+          "multiples": [
+            "-1",
+            "0"
+          ]
+        },
+        {
+          "sign": -1,
+          "multiples": [
+            "-1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "graph_infinity": true,
+      "slot_chart": "interior",
+      "residue_ideals_equal": true,
+      "profile_zero_ideal": [
+        "1"
+      ],
+      "reciprocal_inverse_slope_proofs": [
+        {
+          "sign": 1,
+          "multiples": [
+            "-r",
+            "1"
+          ]
+        },
+        {
+          "sign": -1,
+          "multiples": [
+            "-r",
+            "-1"
+          ]
+        }
+      ]
+    },
+    {
+      "graph_infinity": true,
+      "slot_chart": "first_axis",
+      "residue_ideals_equal": true,
+      "profile_zero_ideal": [
+        "1"
+      ],
+      "reciprocal_inverse_slope_proofs": [
+        {
+          "sign": 1,
+          "multiples": [
+            "0",
+            "-1"
+          ]
+        },
+        {
+          "sign": -1,
+          "multiples": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "graph_infinity": true,
+      "slot_chart": "second_axis",
+      "residue_ideals_equal": true,
+      "profile_zero_ideal": [
+        "1"
+      ],
+      "reciprocal_inverse_slope_proofs": [
+        {
+          "sign": 1,
+          "multiples": [
+            "-1",
+            "0"
+          ]
+        },
+        {
+          "sign": -1,
+          "multiples": [
+            "-1",
+            "0"
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "reciprocal E with rank-two graph-plus-middle profile on the projected plane; both signs, entire projective graph and slot atlas; not non-reversal or rank-one projected profiles"
+}

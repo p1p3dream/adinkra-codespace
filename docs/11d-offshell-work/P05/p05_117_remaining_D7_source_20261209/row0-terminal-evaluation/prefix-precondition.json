@@ -1,0 +1,38 @@
+{
+  "schema":"p05.d7.column15.prefix-precondition/v1",
+  "state":"awaiting_authenticated_b0_and_independent_audit",
+  "column":15,"prime":65521,"ell_order":-2,"reference_norm":1,
+  "accepted_prefix_length":0,
+  "row0":{
+    "tuple":[3,192,24,65535],
+    "b0":null,
+    "monic_W0":[1,0,0,0,0,0,0,0,0,0,0,0,0],
+    "diagonal":44728,"inverse":5401,
+    "beta0":"5401*b0 mod 65521",
+    "additive_old210_weight":"-beta0 mod 65521",
+    "signed_bank_sha":"f83185a6233a10aec66c9f58260835aad9ef8bc3652fa112d2bfa5eedd64dd81",
+    "signed_bank_bundle_sha":"e52441de3dcbae8e536e84ca99585b28408a6616a69453e421c6a11771222901",
+    "signed_bank_receipt_sha":"3bdf2cb3f6f83bdbd36e1807f4f1076ed66727e359751e479675ff4f4101f70f"
+  },
+  "row7_preserved":{
+    "tuple":[1,3,252,65215],
+    "raw_signed_b7":54409,
+    "beta7":null,
+    "normalized_scope":"raw accepted out of order; not a cleared prefix row",
+    "receipt_sha":"10f5e5bb42520349329b113f4d8864983e93010c0fc95e057c5954265c4f58e3",
+    "independent_audit_log_sha":"bf827b47c785df95752dd558bd81d1748ad4852579c5e5cf3a5dc8234cf4eb42"
+  },
+  "row1":{
+    "tuple":[2,192,22,65534],
+    "old210_response":4883,
+    "row1_lower_in_raw_b0":33641,
+    "monic_W1":[38760,1,0,0,0,0,0,0,0,0,0,0,0],
+    "diagonal":52030,
+    "no_new_lower_column_evaluation_required":true
+  },
+  "bindings":{
+    "retained_order":"79388ceece1d5d5ccec7ece60d535751664d7433a72f1f01441dd39fab5b8f0e",
+    "first_four_matrix":"1431a1f86cef9c2c3b832079ed7c41782b8b620cf982b9bd9535c6688369eb8a",
+    "selected_literal_seed":"8bc08b2b8c8f35552da80034b46aba42b36656c26b884a326570bd55d2ff1796"
+  }
+}

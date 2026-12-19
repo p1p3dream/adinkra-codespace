@@ -1,0 +1,64 @@
+{
+  "inputs": [
+    "dce315a14a695d4ab2506be65cb2fc574cae1ee463208cd3725093e35b66ec9d",
+    "3a2678451d39ea70ade931eabae506df7413c075ea1f421b99447a97007f9739"
+  ],
+  "prime": 13,
+  "i_image": 5,
+  "first_pivot_rows": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "second_pivot_rows": [
+    4,
+    5
+  ],
+  "fixed_minor_identity": true,
+  "cases": [
+    {
+      "param": [
+        2,
+        6,
+        10,
+        5
+      ],
+      "amplitude_det": 5,
+      "correction_numerator": [
+        [
+          0,
+          7
+        ],
+        [
+          12,
+          7
+        ]
+      ],
+      "correction_det": 7,
+      "combined_det": 4
+    },
+    {
+      "param": [
+        3,
+        10,
+        12,
+        6
+      ],
+      "amplitude_det": 9,
+      "correction_numerator": [
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "correction_det": 9,
+      "combined_det": 1
+    }
+  ],
+  "scope": "One fixed exact obstruction nonzero on each feasible surface component containing a certified H witness."
+}

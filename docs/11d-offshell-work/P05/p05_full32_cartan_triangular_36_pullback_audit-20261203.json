@@ -1,0 +1,36 @@
+{
+  "schema": "p05-full32-cartan-triangular-36-pullback-audit-v1",
+  "old_pullback_sha256": "fc28e61e7268ab32f9660352fe0292f52032d8e1fb132a16724a491a503d3049",
+  "new_pair_coherence_sha256": "f8b143eda0709bf0f4eb325a4b68a52f4b0424ff61446a0ce8e0c1f9954c388e",
+  "literal_length_one_map_sha256": "4e1fd5af5426094d4e8a5db21f9e0cdd25be30bf4418d95d2cb953e1aa1e4fb1",
+  "triangular_relative_checks": {
+    "new_parameter_and_field_slots_each": 36,
+    "new_bracket_pairs_checked": 136,
+    "unmodified_old_columns": true,
+    "K_on_new_inputs": "-2 h times parameter on fields; zero on parameters"
+  },
+  "total_relative_dimensions": {
+    "ghost_two": 78,
+    "ghost_three": 78,
+    "ghost_four": 0
+  },
+  "genuine_parameter_condition": "pi(-T_ij+d_A Jlift-Jlift d_L)=fK_ij for both relative blocks",
+  "coefficient_sections": [
+    "identity in ghost zero and one",
+    "sealed Casimir Cartan section in ghost two"
+  ],
+  "formal_gauge_checks": {
+    "odd_pullback_charge_anticommutes_with_d": true,
+    "mixed_lift_U_anticommutes_with_active_charge": true,
+    "even_coefficient_lift_G_commutes_with_active_charge": true,
+    "correction_projection_is_fK": true,
+    "radical_residual_is_dKhat_plus_Khat_d": true,
+    "field_Khat_d_vanishes_because_L4_zero": true
+  },
+  "radical_pairs_modulo_genuine_J2": 136,
+  "active_pairs_strict": 136,
+  "mixed_pairs_strict": 256,
+  "whole_charge_pair_count": 528,
+  "arbitrary_fields_without_d_A_equation": true,
+  "scope": "Triangular extension along the pinned momentum line only. No Lorentz descent or action and no spectrum claim."
+}

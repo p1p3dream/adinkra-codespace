@@ -1,0 +1,25 @@
+{
+  "inputs": [
+    "d12c415bf9dca32713b2a27e2f9ce8e95dd857534fa9f5831f5b9e66da7880e7",
+    "c27c3c4f3cb7a244f40191f41556669a84d554ff63d2ae6c06593484ddf5edf4"
+  ],
+  "actual_columns": [
+    "M_sL",
+    "M_tL",
+    "M_sR",
+    "M_tR"
+  ],
+  "scale_parameterization": "[sL:tL:sR:tR]=[y*omega:x:x*omega:y]",
+  "binary_pair": [
+    "P=x*M_sR+y*M_sL",
+    "Q=x*M_tL+y*M_tR"
+  ],
+  "normalized_fibre_pivot": "omega=-Q_j/P_j; invert xy*P_j*Q_j",
+  "eliminated_ideal": "P_j*Q_i-Q_j*P_i for all i, localized at xy*P_j*Q_j",
+  "coefficient_rank_three": "unit ideal on each unit three-coefficient-minor chart",
+  "rank_two_pair_nonzero_resultant": "unit ideal by the cubic Sylvester identity",
+  "rank_two_normal_equations": "coefficient rank <=2; nu_1^2=nu_0*nu_2 for cross product of two independent rows",
+  "rank_two_ratio": "y/x=nu_1/nu_0 when nu_0*nu_1 is a unit",
+  "four_independent_columns_imply_coefficient_rank_three": true,
+  "scope": "Actual offset directions and reciprocity; bifurcation and scale fibres, not residual normal dimension."
+}

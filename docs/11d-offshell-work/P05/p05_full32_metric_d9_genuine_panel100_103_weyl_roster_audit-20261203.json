@@ -1,0 +1,276 @@
+{
+  "augmented_natural_first3_minor": 54303,
+  "capped_unread": [
+    {
+      "detail": "RuntimeError(('projected raising work cap', (4, 2, 2, 1, 0), 15000048, 'gram_factor', (4, 4, 0, 0, 0)))",
+      "stage": [
+        "normalized shared adjoint",
+        "42210",
+        100
+      ]
+    },
+    {
+      "detail": "RuntimeError(('projected raising work cap', (4, 3, 1, 1, 0), 15000061, 'projection_pivot', (4, 2, 2, 2, 0)))",
+      "stage": [
+        "normalized shared adjoint",
+        "43110",
+        100
+      ]
+    }
+  ],
+  "carry": "bf3123c7543c04d6e218e1fa0026d60fa87045e466c207f4c51854cc85790e8e",
+  "cross": "66e64b5411fd043d32ad818b6d1ef18a4846628041f438a1a9c348e848d71ab1",
+  "largest_complete_charge": 5795347,
+  "native_provenance": [
+    {
+      "accepted_controls": [
+        [
+          "weyl",
+          "41111",
+          0,
+          0
+        ],
+        [
+          "weyl",
+          "41111",
+          0,
+          2
+        ]
+      ],
+      "bundle": "9ac8582ff3b9abd2e47b1a42d80e828bccd469a985dac7e992e750b5478a70f9",
+      "copy_norms": [
+        16813,
+        41850,
+        65296,
+        55307,
+        16687
+      ],
+      "highest": "41111",
+      "rank": 1696,
+      "right_highest_minor": 7374,
+      "right_slice": 1701
+    },
+    {
+      "accepted_controls": [
+        [
+          "weyl",
+          "42200",
+          0,
+          0
+        ]
+      ],
+      "bundle": "3c1a7d4734338cfd12efeac651b5807066662209a61fe271113854807e7aca43",
+      "copy_norms": [
+        32948,
+        49422
+      ],
+      "highest": "42200",
+      "rank": 490,
+      "right_highest_minor": 34122,
+      "right_slice": 492
+    },
+    {
+      "accepted_controls": [
+        [
+          "weyl",
+          "43000",
+          0,
+          1
+        ]
+      ],
+      "bundle": "8c79e53614d3d88b6db7dc2247433c38962d6601f0c555f215cf05840c7a65ae",
+      "copy_norms": [
+        52021,
+        44227
+      ],
+      "highest": "43000",
+      "rank": 358,
+      "right_highest_minor": 61681,
+      "right_slice": 360
+    },
+    {
+      "accepted_controls": [
+        [
+          "weyl",
+          "42110",
+          0,
+          0
+        ],
+        [
+          "weyl",
+          "42110",
+          0,
+          2
+        ],
+        [
+          "weyl",
+          "42110",
+          0,
+          3
+        ],
+        [
+          "weyl",
+          "42110",
+          0,
+          4
+        ],
+        [
+          "weyl",
+          "42110",
+          0,
+          5
+        ]
+      ],
+      "bundle": "8f8489e81242ee851d616895806e5450f8361d63a515617d1d1123c04f156cf3",
+      "copy_norms": [
+        10474,
+        8878,
+        3931,
+        19631,
+        30804,
+        49797
+      ],
+      "highest": "42110",
+      "rank": 926,
+      "right_highest_minor": 2496,
+      "right_slice": 932
+    }
+  ],
+  "new_augmented_rank": 3,
+  "new_image_rank": 2,
+  "parked_unread": {
+    "42111": {
+      "detail": "RuntimeError(('projected raising work cap', (4, 2, 1, 1, 1), 15000030, 'selected_gram', (4, 2, 0, 0, 0)))",
+      "stage": [
+        "normalized shared adjoint",
+        "42111",
+        96
+      ]
+    }
+  },
+  "pivot_ids": [
+    [
+      "weyl",
+      "41111",
+      0,
+      1
+    ],
+    [
+      "weyl",
+      "42200",
+      0,
+      1
+    ]
+  ],
+  "preserved_selected_cells": 400,
+  "prime": 65521,
+  "receipt": "b9e84714ae50a8c1cf1979979d9598994c6f5d1def590859d7a82eabd54982ce",
+  "rows": [
+    100,
+    101,
+    102,
+    103
+  ],
+  "schema": "p05-d9-final-projected-weyl-test-audit-v1",
+  "separator": {
+    "target": 51509,
+    "weights": [
+      1,
+      157,
+      0,
+      0
+    ]
+  },
+  "target": [
+    32181,
+    21407,
+    27828,
+    35310
+  ],
+  "tested": [
+    {
+      "id": [
+        "weyl",
+        "41111",
+        0,
+        1
+      ],
+      "vector": [
+        0,
+        0,
+        2205,
+        0
+      ]
+    },
+    {
+      "id": [
+        "weyl",
+        "41111",
+        0,
+        3
+      ],
+      "vector": [
+        0,
+        0,
+        33627,
+        0
+      ]
+    },
+    {
+      "id": [
+        "weyl",
+        "41111",
+        0,
+        4
+      ],
+      "vector": [
+        0,
+        0,
+        17614,
+        0
+      ]
+    },
+    {
+      "id": [
+        "weyl",
+        "42200",
+        0,
+        1
+      ],
+      "vector": [
+        33377,
+        14394,
+        61175,
+        17718
+      ]
+    },
+    {
+      "id": [
+        "weyl",
+        "43000",
+        0,
+        0
+      ],
+      "vector": [
+        0,
+        0,
+        56950,
+        0
+      ]
+    },
+    {
+      "id": [
+        "weyl",
+        "42110",
+        0,
+        1
+      ],
+      "vector": [
+        0,
+        0,
+        16247,
+        0
+      ]
+    }
+  ]
+}

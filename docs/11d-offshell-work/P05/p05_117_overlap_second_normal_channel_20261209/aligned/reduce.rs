@@ -1,0 +1,1 @@
+fn main(){let p=65521i64;let v:Vec<_>=std::env::args().skip(1).map(|s|s.bytes().fold(0i64,|a,c|(10*a+i64::from(c-b'0'))%p)).collect();let mut x=v[1];let mut n=p-2;let mut z=1;while n>0{if n%2>0{z=z*x%p}x=x*x%p;n/=2}let a=v[0]*z%p;assert_eq!(a,26591);println!("exact Euler residue {a}");}

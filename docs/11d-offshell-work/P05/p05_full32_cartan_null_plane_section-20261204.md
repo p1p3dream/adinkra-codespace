@@ -1,0 +1,9 @@
+# A constant section for the saved pinned lift
+
+Write p=k+delta b using the actual derivative b=-2 ell, m=k.b=-2, and T=span(k,b) perpendicular (the nine-dimensional common transverse space). Given the [sealed ideal representative](p05_full32_cartan_pinned_wave_membership-20261204.md) w with i_k w=0, put u=i_b w. Antisymmetry makes u transverse to both k and b. Since w has zero Clifford trace, u also has zero transverse Clifford trace. A constant coefficient-only lifting correction is
+
+    h = (b wedge u - gamma_T wedge (slash(b)u)/7)/m.
+
+Here vector indices are identified using the actual metric and the wedge components are antisymmetrized without a half. The first term before normalization has gamma trace slash(b)u. On the nine transverse directions, slash(b)u is trace-free, and the gamma trace of its gamma-wedge is (9-2)slash(b)u. Thus h belongs to the cubic ideal model. The two contractions are i_k h=u and i_b h=0. The construction is compact Spin(9)-equivariant and does not touch theta. It is a section for this special transverse u, not a constant section of the whole rank-288 moving target.
+
+The [literal signed-frame checker](../../../scripts/offshell11/p05_full32_cartan_null_plane_section.py) verifies these identities with the archived transposed gamma matrices, on 288 projected spin columns spanning the 256-dimensional transverse trace-free vector-spinor space. All computations are integer after clearing common constants. Consequently x=w-delta h belongs to the actual contraction kernel identically; h needs no coefficient of order one. In the [saved quadratic stencil](p05_full32_cartan_even_quadratic_gate-20261204.md) the two divided-normal jets reduce to y0=d1 w-d0 h and y1=-d1 h. This does not evaluate the stencil, prove a scalar eigenvalue, or determine integral membership in a central block.

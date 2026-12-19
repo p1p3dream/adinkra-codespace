@@ -1,0 +1,377 @@
+{
+  "schema": "p05-d9-frozen-remaining-orbits-v1",
+  "fit": "ebc662ca9de01488e619df5a5b553e3082981a8416a21ed2af31d038984692d4",
+  "manifest": "3b7706bfd4ba3af7b8f7986dcf2ce946ff515dd996e2f6299f7a57820bd3092c",
+  "preflight": {
+    "source": 768722520,
+    "factored": 1060812080,
+    "total_lower_bound": 1829534600,
+    "source_counts": [
+      {
+        "degree": 8,
+        "words": 791,
+        "prefixes": 6,
+        "contributions": 53664
+      },
+      {
+        "degree": 7,
+        "words": 5260,
+        "prefixes": 6,
+        "contributions": 6245424
+      },
+      {
+        "degree": 6,
+        "words": 12866,
+        "prefixes": 6,
+        "contributions": 74043840
+      },
+      {
+        "degree": 5,
+        "words": 15100,
+        "prefixes": 6,
+        "contributions": 278516916
+      },
+      {
+        "degree": 4,
+        "words": 9020,
+        "prefixes": 4,
+        "contributions": 378055128
+      },
+      {
+        "degree": 3,
+        "words": 2664,
+        "prefixes": 3,
+        "contributions": 24195012
+      },
+      {
+        "degree": 2,
+        "words": 375,
+        "prefixes": 2,
+        "contributions": 7576808
+      },
+      {
+        "degree": 1,
+        "words": 29,
+        "prefixes": 1,
+        "contributions": 35728
+      }
+    ],
+    "factored_counts": [
+      {
+        "degree": 6,
+        "directional_words": 11623,
+        "prefixes": 2,
+        "contributions": 730776
+      },
+      {
+        "degree": 5,
+        "directional_words": 53821,
+        "prefixes": 2,
+        "contributions": 51611040
+      },
+      {
+        "degree": 4,
+        "directional_words": 69492,
+        "prefixes": 2,
+        "contributions": 270633600
+      },
+      {
+        "degree": 3,
+        "directional_words": 34414,
+        "prefixes": 2,
+        "contributions": 440747208
+      },
+      {
+        "degree": 2,
+        "directional_words": 6716,
+        "prefixes": 1,
+        "contributions": 295867312
+      },
+      {
+        "degree": 1,
+        "directional_words": 496,
+        "prefixes": 1,
+        "contributions": 1222144
+      }
+    ],
+    "cap": 5000000000,
+    "batch_size": 12,
+    "scope": "Even a perfect cache in this literal recurrence must do these contributions. Plain auxiliary cofactors excluded."
+  },
+  "batches": [
+    {
+      "start": 0,
+      "planned": 12,
+      "covered": [
+        {
+          "index": 0,
+          "word": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            17,
+            20,
+            22
+          ],
+          "orbit_rows": 60,
+          "source": [
+            "0",
+            "-7/200"
+          ],
+          "prediction": [
+            "0",
+            "-7/200"
+          ],
+          "full": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "48"
+            ],
+            [
+              "0",
+              "44/9"
+            ],
+            [
+              "0",
+              "13612/5175"
+            ],
+            [
+              "0",
+              "104/45"
+            ],
+            [
+              "0",
+              "8912/5175"
+            ],
+            [
+              "-262144/135",
+              "0"
+            ],
+            [
+              "-1605632/405",
+              "0"
+            ]
+          ],
+          "residual": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "index": 1,
+          "word": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            17,
+            21,
+            23
+          ],
+          "orbit_rows": 60,
+          "source": [
+            "0",
+            "-7/200"
+          ],
+          "prediction": [
+            "0",
+            "-7/200"
+          ],
+          "full": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "48"
+            ],
+            [
+              "0",
+              "44/9"
+            ],
+            [
+              "0",
+              "13612/5175"
+            ],
+            [
+              "0",
+              "104/45"
+            ],
+            [
+              "0",
+              "8912/5175"
+            ],
+            [
+              "-262144/135",
+              "0"
+            ],
+            [
+              "-1605632/405",
+              "0"
+            ]
+          ],
+          "residual": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "word_bound": "actual native cap",
+      "candidate_precompute": {
+        "right": {
+          "work": 67532,
+          "peak": 13794,
+          "nodes": 15
+        },
+        "left": [
+          {
+            "stats": "ok 210914 109782 100874 11431",
+            "scale": "64/135",
+            "control": -1,
+            "input": "5cf1c7c06ee49d604166ca2c5a119ae26fb67dd77a0ac3b966c5e04da49c4812"
+          },
+          {
+            "stats": "ok 210914 109782 100874 11431",
+            "scale": "32/405",
+            "control": -2,
+            "input": "0789b61d05cde13967d29b6e4c586176e559bcddb997e188bb70d0566b9dff81"
+          }
+        ],
+        "weight_paths": 250
+      }
+    }
+  ],
+  "matched_orbits": 2,
+  "matched_rows": 120,
+  "seconds": 7.423262374999467,
+  "first_mismatch": {
+    "index": 2,
+    "word": [
+      0,
+      1,
+      2,
+      4,
+      7,
+      17,
+      24,
+      26
+    ],
+    "orbit_rows": 240,
+    "source": [
+      "0",
+      "46/945"
+    ],
+    "prediction": [
+      "0",
+      "4843/86400"
+    ],
+    "full": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1388/225"
+      ],
+      [
+        "0",
+        "-5144/5175"
+      ],
+      [
+        "0",
+        "-952/225"
+      ],
+      [
+        "0",
+        "-712/225"
+      ],
+      [
+        "-65536/45",
+        "0"
+      ],
+      [
+        "-81920/27",
+        "0"
+      ]
+    ],
+    "residual": [
+      "0",
+      "-1487/201600"
+    ]
+  },
+  "quotient": {
+    "old_pivots": [
+      0,
+      4,
+      12,
+      18,
+      19,
+      23,
+      31
+    ],
+    "old_kernel": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "kernel_read": [
+      "0",
+      "0"
+    ],
+    "subtract_coefficients": [
+      [
+        "0",
+        "7/144"
+      ],
+      [
+        "0",
+        "-79/72"
+      ],
+      [
+        "0",
+        "7/48"
+      ],
+      [
+        "0",
+        "7/48"
+      ],
+      [
+        "7/72",
+        "0"
+      ],
+      [
+        "0",
+        "151/288"
+      ],
+      [
+        "0",
+        "25/48"
+      ]
+    ],
+    "value": [
+      "0",
+      "-1487/201600"
+    ],
+    "annihilates_all_eight": true,
+    "new_span_exclusion": true
+  },
+  "cofactor_ops": 105806556
+}

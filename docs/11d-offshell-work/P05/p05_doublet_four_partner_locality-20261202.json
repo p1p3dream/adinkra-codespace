@@ -1,0 +1,194 @@
+{
+  "schema": "p05-four-gravitino-partners-locality-v1",
+  "inputs": {
+    "p05_doublet_untilted_gravitino-20261202.json": "b21de61929b1acdcbd18ff0a79850bedfd94833c70f466a0a13255d745699a6d",
+    "six-paired-gravitino-preflight-20261202.json": "c76ccb8372ed698d424d6a1b5829c99c0ddd3e22259a1321efd07eb46226e03b"
+  },
+  "cases": [
+    {
+      "momentum": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "basis_partners_in_H_A_T": [
+        [
+          [
+            "0",
+            "I"
+          ],
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-I"
+          ],
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ]
+      ],
+      "spin32_link_ranks_each": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "one_form_curvature_rank": 12,
+      "external_two_form_curvature_rank": 6,
+      "tensor_rank_each_old_flavor": [
+        3,
+        3
+      ],
+      "tensor_rank_by_copy_and_output_flavor": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "two_form_curvature_relative_to_star_metric_curvature": [
+        "-I",
+        "I"
+      ],
+      "arbitrary_source_tensor_curvature_rank": 6,
+      "parity_odd_source_to_physical_tensor_curvature_rank": 3,
+      "temporal_chart_potential_requires_dividing_by_p0": 1
+    },
+    {
+      "momentum": [
+        5,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "basis_partners_in_H_A_T": [
+        [
+          [
+            "0",
+            "I"
+          ],
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-I"
+          ],
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ]
+      ],
+      "spin32_link_ranks_each": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "one_form_curvature_rank": 12,
+      "external_two_form_curvature_rank": 6,
+      "tensor_rank_each_old_flavor": [
+        3,
+        3
+      ],
+      "tensor_rank_by_copy_and_output_flavor": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "two_form_curvature_relative_to_star_metric_curvature": [
+        "-I",
+        "I"
+      ],
+      "arbitrary_source_tensor_curvature_rank": 6,
+      "parity_odd_source_to_physical_tensor_curvature_rank": 3,
+      "temporal_chart_potential_requires_dividing_by_p0": 5
+    }
+  ],
+  "source_curvature_rank_caps": [
+    {
+      "num_vectors": 4,
+      "num_two_forms": 0,
+      "max_one_form_curvature_rank": 12,
+      "max_two_form_curvature_rank": 0
+    },
+    {
+      "num_vectors": 3,
+      "num_two_forms": 1,
+      "max_one_form_curvature_rank": 9,
+      "max_two_form_curvature_rank": 3
+    },
+    {
+      "num_vectors": 2,
+      "num_two_forms": 2,
+      "max_one_form_curvature_rank": 6,
+      "max_two_form_curvature_rank": 6
+    },
+    {
+      "num_vectors": 1,
+      "num_two_forms": 3,
+      "max_one_form_curvature_rank": 3,
+      "max_two_form_curvature_rank": 9
+    },
+    {
+      "num_vectors": 0,
+      "num_two_forms": 4,
+      "max_one_form_curvature_rank": 0,
+      "max_two_form_curvature_rank": 12
+    }
+  ],
+  "scope": "linear translation- and 5D Lorentz-covariant maps of ordinary potentials, regular on the shell after algebraic auxiliary elimination",
+  "r1_floor_tensor_rank_deficit": 3,
+  "r1_bound_does_not_require_source_tensor_equation": true,
+  "other_rank_caps_assume_standard_independent_source_waves": true,
+  "no_conventional_four_potential_presentation_passes": true
+}

@@ -1,0 +1,521 @@
+{
+  "attempts": [
+    {
+      "id": [
+        "symmetric_traceless",
+        "31110",
+        1,
+        1,
+        "full"
+      ],
+      "projected": [
+        4317,
+        48850
+      ],
+      "proof": {
+        "cached_control": [
+          0,
+          0
+        ],
+        "combined_band_moves": 13291569,
+        "control_agreed": true,
+        "control_left": [
+          0
+        ],
+        "dual": [
+          {
+            "moves": 4042544,
+            "nodes": 712,
+            "peak": 176205
+          },
+          {
+            "moves": 3198299,
+            "nodes": 712,
+            "peak": 147383
+          }
+        ],
+        "folded_packets": 3138,
+        "normalization": {
+          "E": "2eca7d8d6641050b773af8a9c537dd51e9e90c028f8d66ab4c303e11efaf9945",
+          "R": "5aa091adba4df88350c241357f7d287b3e7d8293104fa58f91480ae5d4ef5bea",
+          "copy_normalization": {
+            "change_matrix": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                37967,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                37967,
+                32760,
+                1,
+                0,
+                0
+              ],
+              [
+                64642,
+                28334,
+                8853,
+                1,
+                0
+              ],
+              [
+                14442,
+                9890,
+                45741,
+                64285,
+                1
+              ]
+            ],
+            "original_highest_copy_gram": [
+              [
+                40360,
+                57028,
+                20021,
+                0,
+                0
+              ],
+              [
+                57028,
+                18298,
+                34039,
+                0,
+                0
+              ],
+              [
+                20021,
+                34039,
+                22604,
+                34847,
+                17490
+              ],
+              [
+                0,
+                0,
+                34847,
+                46755,
+                57919
+              ],
+              [
+                0,
+                0,
+                17490,
+                57919,
+                33837
+              ]
+            ],
+            "unit_pivots": [
+              40360,
+              58929,
+              1010,
+              8857,
+              59086
+            ]
+          }
+        },
+        "normalized_pair": [
+          1,
+          1
+        ],
+        "raw_packets": 2564,
+        "restored": {
+          "basis": "orthogonal with raw compensation",
+          "lower_raw_values": [
+            [
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "orthogonal_from_raw": [
+            37967,
+            1,
+            0,
+            0,
+            0
+          ],
+          "orthogonal_norm": 58929,
+          "orthogonal_values": [
+            [
+              44493,
+              58620
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "raw_norm": 18298
+        },
+        "right_moves": 6050726,
+        "right_norm_inverse": 15436
+      },
+      "raw_folded": [
+        4317,
+        48850
+      ],
+      "top_support": [],
+      "transverse": 21198
+    },
+    {
+      "blocker": "RuntimeError(('full tensor right move cap', (3, 1, 1, 1, 0), 1708432, 514))",
+      "id": [
+        "symmetric_traceless",
+        "31110",
+        0,
+        2,
+        "full"
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('prior cap stop', ('symmetric_traceless', '31110', 'full')))",
+      "id": [
+        "symmetric_traceless",
+        "31110",
+        1,
+        2,
+        "full"
+      ]
+    },
+    {
+      "id": [
+        "symmetric_traceless",
+        "31111",
+        0,
+        0,
+        "full"
+      ],
+      "projected": [
+        59714,
+        46398
+      ],
+      "proof": {
+        "cached_control": null,
+        "combined_band_moves": 12509802,
+        "control_agreed": false,
+        "control_left": [],
+        "dual": [
+          {
+            "moves": 5041831,
+            "nodes": 1065,
+            "peak": 214488
+          },
+          {
+            "moves": 4118321,
+            "nodes": 1065,
+            "peak": 181965
+          }
+        ],
+        "folded_packets": 3138,
+        "normalization": {
+          "E": "344b5ee86205b10ad51deffd3218fbc750ce35bc889db1eb562a361b95b6cefa",
+          "R": "220b3b91b8f7ddaad8c604fe3956f7166aebf7f41e90c6acfbe9de1495c77329",
+          "copy_normalization": {
+            "change_matrix": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                52416,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                39017,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                52271,
+                49323,
+                52416,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                31488,
+                18615,
+                32854,
+                44929,
+                1,
+                0,
+                0
+              ],
+              [
+                31405,
+                16328,
+                38063,
+                26943,
+                26161,
+                1,
+                0
+              ],
+              [
+                51980,
+                546,
+                15313,
+                43141,
+                13692,
+                12956,
+                1
+              ]
+            ],
+            "original_highest_copy_gram": [
+              [
+                58300,
+                46640,
+                1457,
+                27374,
+                2446,
+                49388,
+                38147
+              ],
+              [
+                46640,
+                8520,
+                27374,
+                14457,
+                46406,
+                41816,
+                16888
+              ],
+              [
+                1457,
+                27374,
+                57532,
+                6713,
+                20278,
+                889,
+                50571
+              ],
+              [
+                27374,
+                14457,
+                6713,
+                41791,
+                21698,
+                24336,
+                3175
+              ],
+              [
+                2446,
+                46406,
+                20278,
+                21698,
+                58271,
+                21669,
+                15331
+              ],
+              [
+                49388,
+                41816,
+                889,
+                24336,
+                21669,
+                38518,
+                25461
+              ],
+              [
+                38147,
+                16888,
+                50571,
+                3175,
+                15331,
+                25461,
+                46997
+              ]
+            ],
+            "unit_pivots": [
+              58300,
+              36729,
+              33073,
+              13432,
+              22416,
+              7721,
+              40479
+            ]
+          }
+        },
+        "normalized_pair": [
+          0,
+          0
+        ],
+        "raw_packets": 2564,
+        "restored": {
+          "basis": "raw",
+          "raw_from_orthogonal": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "raw_norm": 58300
+        },
+        "right_moves": 3349650,
+        "right_norm_inverse": 9237
+      },
+      "raw_folded": [
+        59714,
+        46398
+      ],
+      "top_support": [],
+      "transverse": 38259
+    }
+  ],
+  "common_68_by_unit": true,
+  "correction_coefficients_mod_prime": [
+    27419,
+    50401
+  ],
+  "folded66": "b610796bc60c97d04668fa4c3f92ac36d60e614a22d2aab831e1543e4c2422f9",
+  "joint_unit": 30334,
+  "literal66": "99b98af5979e243ba9e48e988476862b284a4d9a412f59c601b5ac79e6fca8bd",
+  "literal_functionals": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      13720,
+      0,
+      0,
+      37052,
+      0,
+      26565,
+      0,
+      0,
+      42229,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      26180,
+      0,
+      0,
+      31173,
+      0,
+      32905,
+      0,
+      0,
+      15566,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "no_source_or_top_replay": true,
+  "old_candidates_verified": 56,
+  "old_unit": 48503,
+  "parent": "14b6ee99ab30a6e2f36d9aaadac60a411bbd6176072c11d3d5f32c18a848605c",
+  "pivot_columns": [
+    [
+      4317,
+      59714
+    ],
+    [
+      48850,
+      46398
+    ]
+  ],
+  "pivot_ids": [
+    [
+      "symmetric_traceless",
+      "31110",
+      1,
+      1,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      0,
+      "full"
+    ]
+  ],
+  "quotient_rank": 2,
+  "quotient_unit": 34010,
+  "residual": [
+    40597,
+    33455
+  ],
+  "rows": [
+    64,
+    66
+  ],
+  "rss_bytes": 279773184,
+  "schema": "p05-folded-64-66-after-66-v1",
+  "seconds": 29.063410249997105,
+  "target_augmented_rank": 2,
+  "target_sha256": "b8082b5afe81725d839f4de8a4841756ebf24d915d6f83d658546c4481538094",
+  "transverse": "q66 - 63782*q64",
+  "two_previous_gains_zero": true,
+  "used_literals": [
+    53,
+    56,
+    58,
+    61,
+    64,
+    66
+  ]
+}

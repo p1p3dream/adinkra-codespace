@@ -1,0 +1,23 @@
+# Source-pairing decision for the 11D auxiliary-tower handoff
+
+30 November 2026.
+
+**Decision:** the ordinary linearized action determines its own gauge-invariant linear currents and curvature readouts. It does not specify a class of physical sources or readouts for a hypothetical infinite auxiliary sector. A full continuous-dual propagator bound is therefore an additional hypothesis, not an established requirement of the 11D formulation.
+
+## What follows from the literal action
+
+On a nonzero momentum chart let \(O(p)\) be the \(175\mid320\) ordinary field quotient obtained from \(h,A_3,\psi\) by the actual gauge image of \(G=(p\odot\xi,p\wedge B,p\epsilon)\). The [authenticated quadratic action and equation complex](physical-fk-full32-old-equation-complex-boundary-20261130.md) pair \(O(p)\) with \(O(-p)^\vee\) through the literal Euler symbol \(K_o(p)\). A linear source for the raw fields at \(p\), with coefficient conventionally labeled \(-p\) in the action, is gauge-invariant exactly when its row annihilates \(G(p)\). These are the transverse symmetric-tensor, three-form and spinor-vector currents. This is linear admissibility, not a claim that any particular dynamical matter coupling has been defined.
+
+The [ordinary curvature quotient](physical-fk-ordinary-component-curvature-quotient-20261119.md) proves that \(U_o=(\mathsf R(h),p\wedge A_3,p\wedge\psi)\) has kernel exactly the ordinary gauge at each nonzero momentum. At such a fibre every gauge-invariant linear current is consequently a row of \(U_o\) with coefficients in the curvature dual. This is not a claim that all such coefficients can be chosen as global polynomial functions through the origin.
+
+The physical null source is the restriction of an ordinary current to \(P(p)=\ker K_o(p)\). The restriction is onto \(P(p)^\vee\), and its kernel is \(\operatorname{im}K_o(p)^{\mathsf T}\) by finite-dimensional duality (the formal grading changes signs, not the image). Thus two ordinary currents differ by an equation row exactly when they agree on all physical solutions at that fibre. This also specifies the role of the old supersymmetry transforms: on the old quotient the archived bracket residual is \(H_{ab}K_o\), so its precomposition with any current is an equation row. The transforms therefore act strictly on **physical restrictions**, not on arbitrary off-shell current representatives. The nondegenerate ordinary wave crossing pairs the opposite physical null spaces with rank \(128\mid128\).
+
+## Three distinct contracts
+
+1. **Ordinary currents and readouts:** fixed by the ordinary gauge and action above. A successor must provide the maps that lift these probes and recover their paired residue. The old action does not give those lift maps.
+2. **Charge transforms of the lifted probes:** if this family is required to be invariant under strict enlarged charges, the smallest linear readout family at fixed momentum is the span of \(UQ_I\), with formal opposite-momentum transposes on sources. The Clifford relations reduce the words to at most \(2^{32}\) ordered monomials. This still need not detect the auxiliary field space or its Euler kernel. The old equation-side closure does not define this enlarged off-shell family in the absence of \(U,Q\).
+3. **Full continuous dual:** once a completed quotient is chosen this is a mathematical dual, not a physical source axiom. Continuous probes annihilating the actual gauge image also annihilate its closure; they do not license replacing the actual gauge.
+
+If on fixed Banach quotients all fixed source/readout pairs in the **full** spaces bound the residue-subtracted inverse on a common real punctured interval, uniform boundedness first controls each output in norm, then the operator norm. A dense family does not suffice. A bounded real remainder does not give an operator-norm Laurent expansion or rule out complex poles: the [existing diagonal control](physical-fk-full32-infinite-propagator-norm-gate-20261129.md) has singularities at \(s=\pm i/\sqrt n\), accumulating at zero and absent from the old compression.
+
+**Missing input for a candidate:** specify a completed actual gauge quotient and regular lifts of the old probes; state which additional charge-generated or independent probes count and their topology; state the required real or complex pole condition for that family. Test the completed Euler kernel separately for invisible propagating sectors. Neither the current ordinary formulation nor its action normalization supplies that input. See the [detailed observable contract](physical-fk-full32-observable-source-contract-20261129.md) and [norm screen](physical-fk-full32-nonfredholm-screen-20261130.md). No further tower variant or calculation is needed to reach this decision.

@@ -1,0 +1,9 @@
+# Site 3 fits; site 2 has local pair prefixes and a native cursor
+
+Site **3** resumed the count-seven direct read at index **437**, retaining the full signed three-root stencil and the four completed count-three and count-five reads. The run finished the remaining **11,600** direct inputs, the count-seven section read, and both ordered count-nine contractions. No earlier site, completed factor, pair, or pricing was replayed.
+
+Site 3 has literal target **−1,622,956,885,163,462,983,680**. The audit checks both count-nine reads and finds a nonzero read on every one of the **110** inherited directions. Cumulative coefficient and augmented ranks are **16/16**, with a verified rational solution on all **16** rows and a complete **109-direction** kernel, retaining all **125** IDs and both tails.
+
+Site **2** was next by the saved outer screen. All three of its local modes, with supports **(1,31,84)**, were materialized in **9,990** work units. Its own six ordered pair terms cost **682,393**, with prefix supports **(119,794,1543)**. Its minus-plus term has **90** nonzero coefficients. The meter stopped at **14,999,998 of 15,000,000**; the next increment costs **3**. Resume **triple:2;0** at index **1,316** of **1,543** (zero-based, inclusive), key **(3,9,61054)**, coefficient **+8**, with the **5,327-entry** exact accumulator. All six pair terms and four cubic factors are complete. Site 2's final cubic factor and field contractions remain unread.
+
+[Joint checkpoint and witness](p05_full32_cartan_cumulative_85_117_133_negative_read3-20261204.json) · [Audit](p05_full32_cartan_cumulative_85_117_133_negative_read3_audit-20261204.json) · [Site 2 pairs](p05_full32_cartan_cumulative_85_117_133_negative_read3-20261204-site2-pairs.json.gz) · [Site 2 partial](p05_full32_cartan_cumulative_85_117_133_negative_read3-20261204-partial.json.gz)

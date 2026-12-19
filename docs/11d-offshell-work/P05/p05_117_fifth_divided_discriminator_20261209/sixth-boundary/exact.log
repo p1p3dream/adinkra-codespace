@@ -1,0 +1,6 @@
+PASS 528 polar label pairs ×256² (34603008 cells), both directions at divided leading and next orders; 6720 nonzero curvature cells
+PASS Ω norm 231/2; tr_norm(ΩR)=-15/14; coefficient RΩ=-5/539; exact signed metric dual 240/7; unsigned and omitted-pair mutations rejected
+PASS 131072 full paired-Gram cells both shifts, 280 nonzero forward diagonal matrix cells, 560 wrong sharp-sign failures
+PASS raw active label16 [out1,in0] forward −15/77 and reverse +15/77 at divided δ^5; upper support [fifth fwd,next fwd,fifth rev,next rev] [4480, 4480, 4480, 6720]
+PASS 4194304 signed reverse/forward label-cell checks, 8960 omitted-inverse-whisker failures
+REJECT omitted forward qβ,1 term (50688 cells), inverse wrong-side term (8960 cells), missing paired i² sign (6720 nonzero curvature cells)

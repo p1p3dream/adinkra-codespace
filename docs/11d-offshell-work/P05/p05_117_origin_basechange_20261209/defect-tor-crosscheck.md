@@ -1,0 +1,9 @@
+# Independent Weyl check of the ambient defect Tor receipt
+
+This checks Tor over the ambient 11-variable polynomial ring S, as in defect-tor.json. The earlier graded section-tail vanishing also holds over the reduced quadric ring R, but the Betti tables of S and R are not interchangeable.
+
+The Rust verifier computes each tower term from the product over the 25 positive B5 roots, starting with the exact normalized bottom weight. These Weyl dimensions are polynomials of degree nine in the grade n because only the nine roots involving the first orthogonal coordinate vary. The ambient Hilbert numerator is the eleventh finite difference, equivalently multiplication by (1−z)^11. Since W is linear and the tail begins in degree t with a t-linear resolution, these independently give the W Betti strand and the shifted tail strand. The long exact Tor sequence for C→W→D uses the zero inclusion maps: for i≥1, the D strand in degree i is Tor_i(W), and the one in degree i+t−1 is Tor_(i−1)(C). Tor_0(D) equals Tor_0(W). The verifier also computes the finite defect numerator directly from the truncated Weyl dimensions and compares it bidegree by bidegree, not just as a total table.
+
+The socle of each defect tower is exactly its last missing term. Every earlier term is irreducible and the map of the ideal of linear momenta from it is nonzero and onto the next term. Its common annihilator is rotation invariant, so zero. The final pieces are 44[2], 128[3], 84[3], with dimensions 28,798, 157,696 and 58,344. Their sum is 244,838. Independently the top ambient Koszul group Tor_11^S(D,k) is the socle shifted by eleven, with exactly these three counts and internal degrees 13, 14 and 14, respectively.
+
+The standalone verifier takes the pinned ambient receipt and writes defect-tor-independent.json. No physical or gauge datum appears in this calculation.

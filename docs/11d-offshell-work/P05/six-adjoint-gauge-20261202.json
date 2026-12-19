@@ -1,0 +1,17 @@
+{
+  "schema": "p05-six-adjoint-form-gauge-v1",
+  "direction": 7,
+  "contraction": "i_7 A_high = -omega",
+  "omega": "z1 wedge conjugate(z3)",
+  "transformations": [
+    "delta a = k alpha",
+    "delta b = q alpha"
+  ],
+  "curvature": [
+    "k wedge a",
+    "q a - k b"
+  ],
+  "arbitrary_external_momentum_variables": 5,
+  "surviving_wrong_sign_curvature_cells": 20,
+  "applies_before_Euler": true
+}

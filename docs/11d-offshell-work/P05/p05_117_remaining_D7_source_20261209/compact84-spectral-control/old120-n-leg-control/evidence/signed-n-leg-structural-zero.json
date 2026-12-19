@@ -1,0 +1,91 @@
+{
+  "archived_output_prefix": [
+    3,
+    9,
+    128,
+    36
+  ],
+  "compact_w_in_original_control": 192,
+  "delta": 1,
+  "frozen_control": "1d7fbb5a4b61e0af2e9b74625ef9b90fb2a1c5012c2e3310c9cf1d114d0d031c",
+  "half_spin_root": 41224,
+  "operator": "each J_(i,n) F120(e_i wedge T)/eta_i; words J_i and J_i J_a J_a via direct full Fock1 squarefree interpolation. Negative center uses source lambda grade 4-r; omit ell factor.",
+  "orbit_table": "019c693de9d892e0aea11a5d4892b94efd2d9b0ebb10f0db2ebbefdd6339aa47",
+  "paths": [
+    {
+      "center": 0,
+      "compact_input_expansion": {
+        "192": 32761,
+        "48": 32761
+      },
+      "eta": 1,
+      "expanded_row_sha": "fbb117916fb80fff7cb486f71ccafb89b93607594c88b564e79f78a377e22d26",
+      "flow_keys_per_compact_w": [
+        [
+          48,
+          2393
+        ],
+        [
+          192,
+          2432
+        ]
+      ],
+      "path_root": 5,
+      "signed": 0,
+      "signed_row_keys": 4687,
+      "straight": 0
+    },
+    {
+      "center": 0,
+      "compact_input_expansion": {
+        "192": 32760,
+        "48": 32761
+      },
+      "eta": 65520,
+      "expanded_row_sha": "bb45ada8b3f3de3001d19e06883b2aef30c8da389d19306a67a2b034bcb99abc",
+      "flow_keys_per_compact_w": [
+        [
+          48,
+          2393
+        ],
+        [
+          192,
+          2432
+        ]
+      ],
+      "path_root": 6,
+      "signed": 0,
+      "signed_row_keys": 4687,
+      "straight": 0
+    }
+  ],
+  "prime": 65521,
+  "scope": "One preselected n-leg component comparison; no v1 terminal, pole test, new site, or scan.",
+  "seed": "8bc08b2b8c8f35552da80034b46aba42b36656c26b884a326570bd55d2ff1796",
+  "signed": 0,
+  "status": "agreeing_zero_control",
+  "weight_preselection": {
+    "T_masks": [
+      10,
+      18,
+      12,
+      20
+    ],
+    "output_weight_check": {
+      "archived_lambda_allowed": false,
+      "input_compact_weight": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "needed_lambda_weight": [
+        65520,
+        0,
+        65520,
+        0
+      ]
+    },
+    "rule": "drop X3 from archived X1 wedge X2 wedge X3, select X1 wedge X2 and the two native labels 5,6 of X3; no fitting"
+  }
+}

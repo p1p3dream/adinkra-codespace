@@ -1,0 +1,11 @@
+# P05: All eight common-middle-zero line pairs fail the visible lift
+
+**The entire rank-three \((1,1)\) chart with zero common middle readout is excluded**, for the fixed \(c=0\) returns. This covers the four aligned and four independent finite line pairs in the exact atlas. No metric signature or restricted-core rank is assumed. The sole remaining rank-three chart has aligned lines and nonzero common middle readout.
+
+At each of the eight pairs, the outer projection of the visible three-plane is a prescribed two-plane. Its lift would contain a nonzero line in the common \(TN\) kernel. Let \(q\) be a row generating this line in the six \(TN\) coordinates. On either side the augmented mismatch has rank two and projects onto a rank-one original graph. The kernel of that projection inside its row span is one-dimensional. Because the common middle graph vanishes, the middle-channel rows lie entirely in this one-dimensional probe line. Their outer four components have rank one, with known line \(\rho\) determined by the prescribed outer two-plane.
+
+For the row \(q\) in \(TN\), the middle-channel probe contribution is supported only on the two middle probes. But the allowed probe line has nonzero outer projection \(\rho\). Thus the middle contribution of \(q\) must vanish, fixing its invisible coefficients. The two outer-channel contributions are then \(qA,qB\) in the four outer probes, with the same literal maps as on \(TN\). Both must lie in \(\operatorname{span}(\rho)\). Those are six homogeneous linear constraints on \(q\).
+
+The checker works over the Gaussian rationals modulo each irreducible quartic of the finite line atlas. It reconstructs \(\rho\) by taking the left kernel row of the other probe-projection matrix and applying the current projection. The six-by-six constraint matrix has a determinant that is a unit modulo the whole quartic, with an explicit multiplicative inverse. This is verified independently on each tensor side, for both quartics. Thus no nonzero \(q\) exists at any of the eight complex roots. Infinity was already excluded in the finite atlas. No sampled line or numerical rank decision is used.
+
+[Exact checker](../../../scripts/offshell11/p05_doublet_carrier_rank3_middle_zero_lift_no.py) · [Field matrices and determinant inverses](p05_doublet_carrier_rank3_middle_zero_lift_no-20261202.json).

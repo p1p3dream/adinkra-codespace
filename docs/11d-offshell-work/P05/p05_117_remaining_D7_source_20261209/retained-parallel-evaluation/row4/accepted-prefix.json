@@ -1,0 +1,148 @@
+{
+  "accepted_out_of_order": {
+    "beta7": null,
+    "row7": 54409,
+    "row7_audit_sha": "bf827b47c785df95752dd558bd81d1748ad4852579c5e5cf3a5dc8234cf4eb42",
+    "row7_receipt_sha": "10f5e5bb42520349329b113f4d8864983e93010c0fc95e057c5954265c4f58e3",
+    "row7_root_acceptance_sha": "6ef2f2a82399eed764f711fc847f2ab49674c57390366aafb300861de1314690"
+  },
+  "accepted_prefix_length": 5,
+  "additive_old_weights": [
+    10748,
+    46481,
+    2293,
+    43724,
+    9527,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "beta7_affine": {
+    "known_constant": 20081,
+    "remaining_weights": [
+      13595,
+      9818
+    ]
+  },
+  "beta7_affine_after_b0_b1_b2": {
+    "constant": 32435,
+    "weights_on_b3_to_b6": [
+      38475,
+      11461,
+      13595,
+      9818
+    ]
+  },
+  "bindings": {
+    "assembly": "dd7c43edbf61d32a7f497a70db9eb58155d2c421490a735a9478c1a45c1216e1",
+    "canonical_bank": "94aba11a34bb26c075bc20385f86159babd231ba9b5202d051a0bb256398a23c",
+    "common13": "79388ceece1d5d5ccec7ece60d535751664d7433a72f1f01441dd39fab5b8f0e",
+    "first_four": "1431a1f86cef9c2c3b832079ed7c41782b8b620cf982b9bd9535c6688369eb8a",
+    "independent_audit": "a4e55e5e90bb7df5afc6fcce141d06f849ffc41030c2c34a5a0bd519f29f9986",
+    "join": "b579d22d0c988e40924a7f85bf20e5a5305606790186086a4f3f8889a50e3eb5",
+    "prior_prefix": "140e932ebfbea650652081982fb9664722586c71cedb757f23d05ddeb21f010a",
+    "producer_receipt": "bb6261cfe084ea5fc51c9a4088de99d76bf5903f3f3e974384136186138163d2",
+    "source_receipt": "30b8377ee95687cb55f7e3fc90621038eaa2812a95e11a74fa7748139a128f92",
+    "stencil_receipt": "26fac79cef0b26e9545a33d1f85a10179ca6698862f8f30ea87f6efef4cf15f5",
+    "terms": "86fa479a693b4c3e671a3c559f01a28f771e402c688852fd108cc78419c9eeae",
+    "ward_merge": "55c144ef0f30c4ddf8644fe14a60242833c3c18df45abac5c691c1eea98d3bd1"
+  },
+  "column": 15,
+  "ell_order": -2,
+  "prime": 65521,
+  "reference_norm": 1,
+  "row0": {
+    "additive_old210": 53684,
+    "beta0": 11837,
+    "diagonal": 44728,
+    "index": 0,
+    "inverse": 5401,
+    "normalized_residual": 0,
+    "raw_signed_b0": 35656,
+    "tuple": [
+      3,
+      192,
+      24,
+      65535
+    ]
+  },
+  "row1": {
+    "beta1": 33790,
+    "diagonal": 52030,
+    "index": 1,
+    "inverse": 37639,
+    "known_lower": 10549,
+    "normalized_residual": 0,
+    "raw_signed_b1": 44777,
+    "tuple": [
+      2,
+      192,
+      22,
+      65534
+    ]
+  },
+  "row2": {
+    "beta2": 26205,
+    "diagonal": 63006,
+    "index": 2,
+    "inverse": 2501,
+    "known_lower": 0,
+    "normalized_residual": 0,
+    "raw_signed_b2": 8551,
+    "tuple": [
+      1,
+      192,
+      63,
+      32703
+    ]
+  },
+  "row3": {
+    "beta3": 61967,
+    "diagonal": 10843,
+    "index": 3,
+    "inverse": 25331,
+    "known_lower": 52148,
+    "normalized_residual": 0,
+    "raw_signed_b3": 42474,
+    "tuple": [
+      1,
+      193,
+      62,
+      49023
+    ]
+  },
+  "row4": {
+    "beta4": 55994,
+    "diagonal": 53340,
+    "index": 4,
+    "inverse": 16508,
+    "known_lower": 57537,
+    "normalized_residual": 0,
+    "raw_signed_b4": 2712,
+    "tuple": [
+      1,
+      0,
+      255,
+      49150
+    ]
+  },
+  "row5": {
+    "diagonal": 59632,
+    "index": 5,
+    "inverse": 46006,
+    "known_lower": 13140,
+    "missing": "authenticated signed scalar only",
+    "tuple": [
+      1,
+      0,
+      255,
+      65215
+    ]
+  },
+  "schema": "p05.d7.column15.accepted-prefix/v1"
+}

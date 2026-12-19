@@ -1,0 +1,190 @@
+mod audit {
+    include!("ten_sparse.rs");
+    fn dim(w: W) -> i64 {
+        let mut d = 1i128;
+        let mut b = if w[4] > 0 { 2i128 } else { 1 };
+        for j in 1..5 {
+            for i in 0..j {
+                let h = |r: usize| 8 - 2 * r as i128;
+                let t = |r: usize| h(r) + i128::from(w[r]);
+                d *= h(i).pow(2) - h(j).pow(2);
+                b *= t(i).pow(2) - t(j).pow(2);
+            }
+        }
+        assert_eq!(b % d, 0);
+        (b / d).try_into().unwrap()
+    }
+
+    const CAP: i64 = 50559;
+    fn dfs(
+        a: &Table,
+        rows: &[Row],
+        d: &Row,
+        base: &mut Vec<usize>,
+        room: i64,
+        h: usize,
+        seen: &mut Set<Vec<usize>>,
+    ) {
+        let mut key = base.clone();
+        key.sort_unstable();
+        if !seen.insert(key.clone()) {
+            return;
+        }
+        assert!(seen.len() < 100000);
+        let legal = |j: usize| {
+            (h > 13 || j < 17 || j == 27)
+                && d[j] < room
+                && (key.iter().filter(|&&i| i == j).count() as i64) < a.cap[j]
+        };
+        let val = |r: &Row| key.iter().map(|&j| r[j]).sum::<i64>();
+        let mut best = None;
+        let mut floor = 0;
+        let mut consider = |v: Vec<usize>| {
+            let cost = v.iter().map(|&i| d[i]).min().unwrap_or(CAP);
+            if cost > floor {
+                best = Some(v);
+                floor = cost;
+            }
+        };
+        for (w, t) in a.pf.iter().rev() {
+            let c = a.rows.get(w).unwrap_or(&[0; N]);
+            if w[4] == 0 || val(c) != 0 {
+                continue;
+            }
+            let s = val(t).signum();
+            if s != 0 {
+                consider(
+                    (0..77)
+                        .rev()
+                        .filter(|&i| legal(i) && (c[i] > 0 || t[i].signum() == -s))
+                        .collect(),
+                )
+            }
+        }
+        for r in rows.iter().rev() {
+            if val(r) < 0 {
+                consider((0..77).rev().filter(|&i| legal(i) && r[i] > 0).collect());
+            }
+        }
+        if h == 15
+            && !key
+                .iter()
+                .any(|&j| (43..77).contains(&j) && j != 44 && j != 45)
+            && key.iter().filter(|&&j| j == 44 || j == 45).count() == 3
+        {
+            let r = &a.rows[&[12, 2, 2, 0, 0]];
+            if val(r) < 2 + val(&a.rows[&[14, 0, 0, 0, 0]]) {
+                consider(
+                    (0..77)
+                        .rev()
+                        .filter(|&i| legal(i) && (r[i] > a.rows[&[14, 0, 0, 0, 0]][i] || i >= 43))
+                        .collect(),
+                )
+            }
+        }
+        if key.iter().collect::<Set<_>>().len() < 8 {
+            consider(
+                (0..77)
+                    .rev()
+                    .filter(|&i| legal(i) && !key.contains(&i))
+                    .collect(),
+            )
+        }
+        for j in best.unwrap_or_else(|| panic!("survival {key:?}")) {
+            base.push(j);
+            dfs(a, rows, d, base, room - d[j], h, seen);
+            base.pop();
+        }
+    }
+    pub fn run() {
+        let a = data();
+        let d: Row = std::array::from_fn(|j| dim(a.keys[j]));
+        let mut cnt = M::new();
+        let mut nodes = 0;
+        for v in include_str!("ten_upper13.log")
+            .lines()
+            .map(nums)
+            .filter(|v| v[14] < CAP && v[1] > 0 && v[2] + v[3] == 0)
+        {
+            let z = v[0];
+            assert!(v[1] <= 2);
+            let b = &v[4..14];
+            let mut ids = vec![28, 29];
+            if v[1] == 2 {
+                ids.extend([28, 29]);
+            }
+            for _ in 0..z {
+                ids.extend([27, 28]);
+            }
+            for j in (17..27).rev() {
+                ids.extend(vec![j; v[j - 2] as usize])
+            }
+            let mut g4 = 0;
+            let mut g3 = 0;
+            for j in 12..27 {
+                let mut w = [12, 2, 2, 2, 2];
+                let r = a.rows[&w][j];
+                w[4] = 0;
+                let s = a.rows[&w][j] + r;
+                if j < 17 {
+                    assert_eq!((r, s), (i64::from(j == 16), i64::from(j == 15)));
+                }
+                let n = ids.iter().filter(|&&i| i == j).count() as i64;
+                g4 += n * r;
+                g3 += n * s;
+            }
+            ids.extend(vec![16; (-g4).max(0) as usize]);
+            ids.extend(vec![15; (-g3).max(0) as usize]);
+            let room = CAP - ids.iter().map(|&i| d[i]).sum::<i64>();
+            let tag = if room <= 0 {
+                "price"
+            } else if v[1] > 1 {
+                panic!()
+            } else if b[1] < 0 {
+                "H2"
+            } else if b[5] == 0
+                && b[6] == 0
+                && ((z == 0 && (b[4] == 0 || b[3] == 0))
+                    || (b[4] == 0 && b[2] < 0)
+                    || (b[3] == 0 && (b[4] == 0 || b[2] == 0)))
+            {
+                "prior"
+            } else if z == 0 && b[1..7] == [0, 0, 0, 0, 1, 0] {
+                "hook105"
+            } else if z == 0 && b[1..7] == [0, 0, 1, 1, 0, 0] {
+                "hook35"
+            } else {
+                let mut seen = Set::new();
+                dfs(&a, &constraints(&a), &d, &mut ids, room, 13, &mut seen);
+                nodes += seen.len();
+                "integer"
+            };
+            *cnt.entry(tag).or_insert(0) += 1;
+        }
+        println!("m13 {cnt:?} nodes {nodes}");
+        for h in [15, 16] {
+            let mut ids = vec![77, 45, 44, 44, 29, 28];
+            let mut rows = constraints(&a);
+            if h == 16 {
+                ids.push(104)
+            } else {
+                let mut s = a.rows[&[12, 0, 0, 0, 0]];
+                for i in 0..N {
+                    s[i] += a.rows[&[14, 2, 0, 0, 0]][i]
+                }
+                s[77] -= 1;
+                rows.push(s);
+            }
+            let room = CAP - ids.iter().map(|&i| d[i]).sum::<i64>();
+            let mut seen = Set::new();
+            dfs(&a, &rows, &d, &mut ids, room, h, &mut seen);
+            println!(
+                "m{h} base {ids:?} room {room} nodes {} no cheaper completion",
+                seen.len()
+            );
+        }
+    }
+}
+fn main() {
+    audit::run()
+}

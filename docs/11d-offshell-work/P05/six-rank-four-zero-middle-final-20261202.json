@@ -1,0 +1,58 @@
+{
+  "inputs": [
+    "5fc1aac3b3b4955a564d1d19f5376d439b73bed8ab7281f04026440a8c8ac59e",
+    "1fb67f5a2a54c82559d23c748ca9128818185865b7e38fe03ab13c9e687b563c",
+    "e7238232554ac4ddacffda21127a6e83bdf8ef973ebfddafafc419ef883ee9ab",
+    "944da58d4f8b5afccd6321b796ba673a223e4b7d1aecd9769c40104e5d1a656f",
+    "157f455e3df1f401e3a046aada02063d49d2ccc383759f5487a33157daa567bb"
+  ],
+  "pencil_factor": "-2005701330493249/111153059354039595876",
+  "quadratic": "331822656*k**2 - 932277289*k + 331822656",
+  "split_prime": 1009,
+  "i_mod_prime": 469,
+  "k_mod_prime": 685,
+  "cases": [
+    {
+      "pattern": "both_slots_both_sides",
+      "source_free": [
+        4,
+        5
+      ],
+      "outer_free": [
+        2,
+        3
+      ],
+      "det_reference": 385,
+      "det_transfer": 915,
+      "det_unique_correction": 9
+    },
+    {
+      "pattern": "first_left_last_right",
+      "source_free": [
+        1,
+        5
+      ],
+      "outer_free": [
+        2,
+        3
+      ],
+      "det_reference": 497,
+      "det_transfer": 789,
+      "det_unique_correction": 164
+    },
+    {
+      "pattern": "first_right_last_left",
+      "source_free": [
+        4,
+        5
+      ],
+      "outer_free": [
+        1,
+        3
+      ],
+      "det_reference": 48,
+      "det_transfer": 197,
+      "det_unique_correction": 99
+    }
+  ]
+}

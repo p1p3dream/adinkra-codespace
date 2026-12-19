@@ -1,0 +1,9 @@
+# Two necessary order +1 rows leave two free directions
+
+The two completed native evaluations in the ((7,0)) block impose two independent equations on the four-dimensional affine family from the 122 nonpositive rows. The exact projected ranks are **2/2**, leaving **two** free directions. The audit verifies all 125 IDs, both pole tails, the physical target, and one common substitution in the two new equations on the unchanged carry. No separator was found. These are necessary evaluations, not a basis of the 24-dimensional target, so the block and cumulative membership remain open.
+
+The sites use active masks **55** and **152**. Each evaluation stores the eight ordered square factors and the literal (A_{85}) stencil at the identical site. The count-eleven read is separate and nonzero in all five contracted slots at both sites. The calculation uses the actual volume transpose, with signed complement and the power (delta^{|m|-8}), before applying the two graph differential terms. It uses (D G(w)) on the self-plus ((9,1)) slot, not a doubled input; the other slots use the odd equation reflection. The audit checks the count-eleven signs and powers against the archived right-volume pairs.
+
+The single run reached **14,999,998 of 15,000,000** work units. At the third site, active mask **229**, six factors are complete. Factor ((1,0)) has **94 of 101** native outer terms committed and a **3,406-entry** exact partial sum. Resume at zero-based index **94**, key **(1,228,52656)**, coefficient **+2**. Factor ((1,1)) and all contractions at this third site remain unread. Projecting the saved sources took 7,053,834 units of the cap; no bank was rebuilt.
+
+[Checkpoint](p05_full32_cartan_cumulative_85_117_positive70-20261204.json) · [Independent audit](p05_full32_cartan_cumulative_85_117_positive70_audit-20261204.json) · [Third-site partial](p05_full32_cartan_cumulative_85_117_positive70-20261204-partial.json.gz).

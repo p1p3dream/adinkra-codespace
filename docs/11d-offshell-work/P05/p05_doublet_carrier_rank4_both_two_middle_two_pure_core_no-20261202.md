@@ -1,0 +1,25 @@
+# The four TN-free both-pure planes have no nonsingular shared metric
+
+Scope: fixed c=0, total and visible rank four, both original graph ranks two, common middle rank two, no TN intersection, and both graph-zero probe lines pure outer. This closes exactly the four planes of the [finite atlas](p05_doublet_carrier_rank4_both_two_middle_two_pure_atlas-20261202.md). It does not decide TN-present or non-pure probe strata.
+
+For each plane use the two canonical outer rows and the two canonical physical middle rows. The two augmented mismatch kernels have dimension nine and their intersection has dimension seven. Write the restricted cores as the compressions of diag(X,2X,X) minus the literal old Gram on each side, with the same arbitrary complex 4×4 matrix X. This is a relaxation of the metric problem. The rank cap is one on each kernel.
+
+## The radical equations are homogeneous in the exact fields
+
+The old Gram on each individual kernel has rank at most one, **exactly**, before adding the metric. To respect conjugation without assuming all four roots are real, write the response parameter as i t with real-coefficient quartic P(t). Use independent t,u for the row and adjoint coefficient fields, with i negated in the latter. In the exact quotient by P(t),P(u), the full two-minor ideal on each side reduces to zero. This is a characteristic-zero identity for every root pair, not a conclusion from the residue-field ranks.
+
+Let D be the difference of the two old Grams on the common kernel. Its rank is at most two by the identity above and at least two by the certified pivots below. The unknown shared metric cancels in the difference of the two actual compressed cores. Since both restricted cores would have rank at most one and their difference has rank two, the left and right radicals of D annihilate each full restricted core, not just the compression to the common kernel. Indeed the two rank-one factors on the common kernel must be nonzero and have independent images and coimages. The same argument applies to the old Grams at X=0. Subtracting the two radical requirements therefore gives homogeneous linear equations in X.
+
+## No nonzero point on the resulting metric line
+
+The prime 337 splits P into the four distinct roots 55, 100, 335, 336 and sends i to 148. For all 16 ordered pairs of root and adjoint root, the checker finds a two-minor of D and a 15-minor of the homogeneous radical system, each nonzero. This leaves at most a single metric direction. The selected 15-column solve with one free coordinate fixed to one gives a normalized direction W. If a candidate exists, X must equal sW for some scalar s.
+
+At X=0 all remaining core two-minors vanish by the exact identity, so each two-minor on sW is s times a polynomial of degree at most one. Two such divided polynomials have an invertible 2×2 coefficient table in every residue pairing. The rank pivots and this coefficient determinant lift to characteristic zero for any actual embedding: the quartic roots reduce to the four distinct residues at a place over 337, all sixteen possibilities were checked, and the relevant divisions are units. Thus no nonzero s can satisfy both rank-one caps. The only matrix left by the relaxation is X=0, which cannot be the inverse metric on a full-rank visible plane.
+
+## Unit pivots and scale coverage
+
+The checker reduces the rational coefficients of the saved plane, its kernel bases, the literal Gram, and the quartic only after checking every coefficient denominator is a unit at 337. The residual kernel-basis ranks equal their characteristic-zero dimensions. At a place above 337 with i reducing to 148, the row root and the adjoint root are integral and reduce to one of the 16 ordered pairs. The selected nonzero difference minor allows the exact radicals to be lifted by the same fixed pivot coordinates. There is no need for a greedy characteristic-zero row reduction to select the same pivots.
+
+In all 16 pairings the selected 15×15 minor uses the first 15 metric coordinates in row-major order. A nonzero solution of those 15 equations therefore has a nonzero final coordinate, X₄₄, and can be written X=sW with W₄₄=1 and s=X₄₄. The selected square solve gives W with integral coefficients at the chosen place because its determinant is a unit. This covers every possible nonzero solution, even if the rank of the full characteristic-zero radical system is 16. There is no missing X₄₄=0 chart. The two divided minors have linearly independent coefficient rows for (1,s), as certified by their unit determinant at the same place. They cannot vanish simultaneously for any s≠0 in characteristic zero, whether or not s is integral there. The reduction is a certificate for invertibility of the coefficient matrix, not a test of possible residue scales.
+
+[Checker](../../../scripts/offshell11/p05_doublet_carrier_rank4_both_two_middle_two_pure_core_no.py) · [Exact-zero and residue-minor receipt](p05_doublet_carrier_rank4_both_two_middle_two_pure_core_no-20261202.json).

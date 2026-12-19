@@ -1,0 +1,393 @@
+{
+  "before_unit": 3759,
+  "blocker": "RuntimeError(('D2 transpose root move cap', 777, 6299497, 6299492, 452659))",
+  "compressed_input_hash": "931d9328c6a4cee9e3b65912615b9fac8e74522c46c5c9dc2c3af3724505f270",
+  "failure_trace": "Traceback (most recent call last):\n  File \"/Users/brandon/code/adinkra-codespace/scripts/offshell11/p05_full32_metric_d9_transverse75_boost_cut.py\", line 166, in main\n    v,l=left_transpose(f,plan,[le[0]],pk,rhs,Q.CAP-rec['pre_moves']-r['moves'])\n        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/brandon/code/adinkra-codespace/scripts/offshell11/p05_full32_metric_d9_momentum_transpose_d2.py\", line 113, in left_transpose\n    raise RuntimeError(('D2 transpose root move cap', j, moves, limit, peak))\nRuntimeError: ('D2 transpose root move cap', 777, 6299497, 6299492, 452659)\n",
+  "first": "f047d5032ec22f5471ac050d5a03edd802708c8910f07abebe1922017674b246",
+  "no_other_crosses_evaluated": true,
+  "no_unchanged_contraction_retry": true,
+  "preparation": {
+    "combine_moves": 105027,
+    "compression": {
+      "arithmetic_work": [
+        32833,
+        1384092
+      ],
+      "compressed_packet_digest": "931d9328c6a4cee9e3b65912615b9fac8e74522c46c5c9dc2c3af3724505f270",
+      "multiplicity_weighted_entries_after": [
+        1124354,
+        1970767
+      ],
+      "multiplicity_weighted_entries_before": [
+        11810574,
+        18691484
+      ],
+      "packet_count_before": 14027,
+      "shared_packets_after": 210,
+      "weight_groups": [
+        {
+          "compressed_exterior": [
+            871,
+            1837
+          ],
+          "compressed_shared_exterior_keys": 853,
+          "live_right_rank": 2,
+          "multiplicity": 102,
+          "original_exterior": [
+            4840,
+            8720
+          ],
+          "raw_packets": 124,
+          "right_rank": 2,
+          "weight": 2
+        },
+        {
+          "compressed_exterior": [
+            516,
+            802
+          ],
+          "compressed_shared_exterior_keys": 516,
+          "live_right_rank": 2,
+          "multiplicity": 30,
+          "original_exterior": [
+            4104,
+            5516
+          ],
+          "raw_packets": 82,
+          "right_rank": 2,
+          "weight": 4
+        },
+        {
+          "compressed_exterior": [
+            4018,
+            6985
+          ],
+          "compressed_shared_exterior_keys": 3794,
+          "live_right_rank": 12,
+          "multiplicity": 66,
+          "original_exterior": [
+            50500,
+            77204
+          ],
+          "raw_packets": 918,
+          "right_rank": 12,
+          "weight": 66
+        },
+        {
+          "compressed_exterior": [
+            1312,
+            2300
+          ],
+          "compressed_shared_exterior_keys": 1282,
+          "live_right_rank": 10,
+          "multiplicity": 21,
+          "original_exterior": [
+            7616,
+            12452
+          ],
+          "raw_packets": 270,
+          "right_rank": 10,
+          "weight": 68
+        },
+        {
+          "compressed_exterior": [
+            540,
+            1166
+          ],
+          "compressed_shared_exterior_keys": 516,
+          "live_right_rank": 4,
+          "multiplicity": 21,
+          "original_exterior": [
+            4816,
+            9472
+          ],
+          "raw_packets": 290,
+          "right_rank": 4,
+          "weight": 130
+        },
+        {
+          "compressed_exterior": [
+            254,
+            448
+          ],
+          "compressed_shared_exterior_keys": 254,
+          "live_right_rank": 4,
+          "multiplicity": 3,
+          "original_exterior": [
+            3440,
+            4942
+          ],
+          "raw_packets": 188,
+          "right_rank": 4,
+          "weight": 132
+        },
+        {
+          "compressed_exterior": [
+            7661,
+            12751
+          ],
+          "compressed_shared_exterior_keys": 7354,
+          "live_right_rank": 26,
+          "multiplicity": 50,
+          "original_exterior": [
+            96276,
+            149482
+          ],
+          "raw_packets": 2106,
+          "right_rank": 26,
+          "weight": 2114
+        },
+        {
+          "compressed_exterior": [
+            3484,
+            6061
+          ],
+          "compressed_shared_exterior_keys": 3320,
+          "live_right_rank": 20,
+          "multiplicity": 12,
+          "original_exterior": [
+            11518,
+            20450
+          ],
+          "raw_packets": 586,
+          "right_rank": 20,
+          "weight": 2116
+        },
+        {
+          "compressed_exterior": [
+            2487,
+            4545
+          ],
+          "compressed_shared_exterior_keys": 2397,
+          "live_right_rank": 12,
+          "multiplicity": 12,
+          "original_exterior": [
+            36904,
+            62868
+          ],
+          "raw_packets": 1630,
+          "right_rank": 12,
+          "weight": 2178
+        },
+        {
+          "compressed_exterior": [
+            1011,
+            1866
+          ],
+          "compressed_shared_exterior_keys": 960,
+          "live_right_rank": 10,
+          "multiplicity": 2,
+          "original_exterior": [
+            6708,
+            11722
+          ],
+          "raw_packets": 620,
+          "right_rank": 10,
+          "weight": 2180
+        },
+        {
+          "compressed_exterior": [
+            204,
+            465
+          ],
+          "compressed_shared_exterior_keys": 192,
+          "live_right_rank": 3,
+          "multiplicity": 2,
+          "original_exterior": [
+            1772,
+            3854
+          ],
+          "raw_packets": 242,
+          "right_rank": 3,
+          "weight": 4226
+        },
+        {
+          "compressed_exterior": [
+            5648,
+            9806
+          ],
+          "compressed_shared_exterior_keys": 5492,
+          "live_right_rank": 25,
+          "multiplicity": 31,
+          "original_exterior": [
+            50324,
+            81022
+          ],
+          "raw_packets": 1521,
+          "right_rank": 25,
+          "weight": 67650
+        },
+        {
+          "compressed_exterior": [
+            2859,
+            5107
+          ],
+          "compressed_shared_exterior_keys": 2700,
+          "live_right_rank": 21,
+          "multiplicity": 9,
+          "original_exterior": [
+            10132,
+            16070
+          ],
+          "raw_packets": 546,
+          "right_rank": 21,
+          "weight": 67652
+        },
+        {
+          "compressed_exterior": [
+            3552,
+            5633
+          ],
+          "compressed_shared_exterior_keys": 3488,
+          "live_right_rank": 14,
+          "multiplicity": 9,
+          "original_exterior": [
+            41698,
+            69896
+          ],
+          "raw_packets": 2143,
+          "right_rank": 14,
+          "weight": 67714
+        },
+        {
+          "compressed_exterior": [
+            982,
+            1841
+          ],
+          "compressed_shared_exterior_keys": 881,
+          "live_right_rank": 12,
+          "multiplicity": 1,
+          "original_exterior": [
+            4968,
+            9560
+          ],
+          "raw_packets": 633,
+          "right_rank": 12,
+          "weight": 67716
+        },
+        {
+          "compressed_exterior": [
+            522,
+            933
+          ],
+          "compressed_shared_exterior_keys": 502,
+          "live_right_rank": 4,
+          "multiplicity": 1,
+          "original_exterior": [
+            8086,
+            14578
+          ],
+          "raw_packets": 829,
+          "right_rank": 4,
+          "weight": 69762
+        },
+        {
+          "compressed_exterior": [
+            726,
+            1630
+          ],
+          "compressed_shared_exterior_keys": 678,
+          "live_right_rank": 6,
+          "multiplicity": 25,
+          "original_exterior": [
+            3210,
+            6333
+          ],
+          "raw_packets": 201,
+          "right_rank": 6,
+          "weight": 2164802
+        },
+        {
+          "compressed_exterior": [
+            324,
+            597
+          ],
+          "compressed_shared_exterior_keys": 324,
+          "live_right_rank": 6,
+          "multiplicity": 5,
+          "original_exterior": [
+            3066,
+            4138
+          ],
+          "raw_packets": 158,
+          "right_rank": 6,
+          "weight": 2164804
+        },
+        {
+          "compressed_exterior": [
+            717,
+            1350
+          ],
+          "compressed_shared_exterior_keys": 700,
+          "live_right_rank": 7,
+          "multiplicity": 5,
+          "original_exterior": [
+            7471,
+            12792
+          ],
+          "raw_packets": 448,
+          "right_rank": 7,
+          "weight": 2164866
+        },
+        {
+          "compressed_exterior": [
+            260,
+            564
+          ],
+          "compressed_shared_exterior_keys": 244,
+          "live_right_rank": 7,
+          "multiplicity": 1,
+          "original_exterior": [
+            1498,
+            2550
+          ],
+          "raw_packets": 172,
+          "right_rank": 7,
+          "weight": 2164868
+        },
+        {
+          "compressed_exterior": [
+            152,
+            240
+          ],
+          "compressed_shared_exterior_keys": 149,
+          "live_right_rank": 3,
+          "multiplicity": 1,
+          "original_exterior": [
+            3557,
+            5763
+          ],
+          "raw_packets": 320,
+          "right_rank": 3,
+          "weight": 2166914
+        }
+      ]
+    },
+    "packet_count": 210,
+    "pre_moves": 1521952,
+    "raw_packets": 14732
+  },
+  "prime": 65521,
+  "right": {
+    "clipped_suffix_nodes": 0,
+    "cuts": 0,
+    "full_nodes": 1123,
+    "low_spin_only": true,
+    "moves": 7178556,
+    "norm_inverse": 52642,
+    "packet_dual_checks": 210,
+    "paths": 1123,
+    "peak": 135805,
+    "polar_dual": [
+      [
+        10,
+        2
+      ]
+    ],
+    "spin_band_checks": 128,
+    "vec_invariance_checks": 220
+  },
+  "rss_bytes": 598786048,
+  "schema": "p05-d9-transverse75-boost-cut-v1",
+  "seconds": 22.688900916997227
+}

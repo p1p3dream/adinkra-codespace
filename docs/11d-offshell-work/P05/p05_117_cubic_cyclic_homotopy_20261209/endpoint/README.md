@@ -1,0 +1,11 @@
+# Exact cubic endpoint Ward homotopy on the marked minimal pair
+
+Input: saved normalized cubic STF Gram correction C=2K/7 in correction.tsv SHA-256 19710d82d7b0204c3565d7fb153a9a20c8889a3c05777211c656de78a2ca364f. The lower endpoint terms and any optional cubic scalar commute with the matched charges and play no role. This checks the marked 256-dimensional minimal pair, not a changed physical endpoint or a strict unreduced charge realization.
+
+Take d=[[0,0],[δ I,0]], odd Q=diag(q,−q) on the signed totalization, even H acting by the same matrix on both degrees. For D=[C,q], the cubic endpoint defect [H,Q] is δ³ diag(D,−D). The regular divided primitive is the upper-right block T=−δ²D. T is internally odd and total even, so its differential is dT−Td, exactly the cubic defect. The wrong sign in T gives its negative. Pure active labels span the leading charge algebra; a radical with only higher-order action cannot enter this leading cubic defect.
+
+The actual marked opposite B gives B(qx,y)=−ε i(−1)^|x| B(x,qy) and same-physical-label q_-=ε i q in this displayed deck, where ε=1 or −1 changes both the deck phase and B together. Although C^sharp=C, one has D^sharp=+ε i D and T_- = T_+^sharp for the internal odd block. On the two-term suspension use Bhat(F,E)=B and Bhat(E,F)=−(−1)^physical B, the sign making d cyclic. With this suspension the total-even backward block is cyclic-skew: Bhat(T_+u_E,v_E)+Bhat(u_E,T_-v_E)=0. A cyclic-self relation on the full suspended block would be incorrect. These statements fix both types of adjoint without identifying them.
+
+For pure active i,j the polarized binary equation is [Q_i,T_j]+[Q_j,T_i]=0. Its upper-right coefficient is minus the sum {q_i,[C,q_j]}+{q_j,[C,q_i]}, equal to [C,{q_i,q_j}]=0 by scalar Clifford curvature. Products of two backward blocks vanish by bidegree. This establishes the stated binary degree condition, not all higher homotopy coherences or a global cyclic completion.
+
+The exact Rust check evaluates full matrix cells for both parity shifts and paired deck conventions. The signed endpoint Ward witness is still +2/7 on (Q0,e254,e0), whereas the plus divided block [out1,in0] is +2/7 at coefficient δ². It tests a wrong primitive sign, wrong deck phase, and the polarized subtraction mutation. No previous 528-bracket procedure, rank panel, or physical read was replayed.

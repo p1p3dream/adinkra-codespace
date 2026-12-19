@@ -1,0 +1,9 @@
+# 91960: signed lowest-mark necessary poles
+
+The exact 12-branch atlas and independent ordinary-unit mark are in sibling source directories. All 50 source directions use newly marked, signed native and inverse-verified transports. The j1/3/5/7 widths are 2/8/16/24 with lexical map IDs in each grade. The actual unit TT comparison is count five at boost −5 with reference prefactor t⁰; the J-even half-trace keeps odd raw coefficients without a factor of 1/2. Required lowest-mark pole counts one and three have powers −4 and −2.
+
+The matrix uses 50 full masks then three exactly gated, disjoint sets of 32 partial masks. Prior address rosters are coordinates only. The final set excludes all 114 preceding addresses and has its own source-only gate. Every one of the 7300 signed cells was newly evaluated on the 91960 columns. All transport, inverse and ordering scopes seal before any seed access. A stale preflight sentinel for 18 rather than 24 systems initially rejected the input before native output; the corrected gate verifies the pinned 24 entries and each highest file.
+
+The ordered ranks are 21, 47, 49, 49. At 146 rows, the 49-square certified minor is 3145 modulo 65521, and kernel.json independently verifies the remaining one-dimensional kernel on every row, with free column 49 normalized to one. **This is not an exclusion or admission of the 91960.** A more informative next gate is an independent boost −4 mark (positive counts 0 and 2), or a proof that the true ordinary count-five functional kills the surviving generic line, with exact model and regularity qualifications. No other boost or ordinary physical response was evaluated here.
+
+The four compressed archives bind original native and formal transport bytes. The 16 panel receipts and joined matrices are immutable outputs. Replaying join on those receipts is arithmetic only. Neither replay of earlier physical test values nor a new launch is requested by this archive.

@@ -1,0 +1,17 @@
+# Matched cokernel: a three-generator-type test
+
+Status: new deduction conditional on the section calculation in p05_117_reflexive_wave_vertex_20261208.md. Not part of the release. The independent review at 17:05:30 separately confirmed the earlier bound of 550 for every coherent equivariant extension; it did not review the section calculation or the deduction below.
+
+Let A be the coordinate ring of the whole affine null quadric and m its vertex ideal. Write W for the reflexive extension of the physical wave bundle and C for the torsion-free matched cokernel, viewed as modules of sections. The matched-origin audit identifies C as an equivariant submodule of W with quotient of finite length.
+
+Over an algebraically closed field of characteristic zero, W is a direct sum of three towers. In Dynkin labels their terms are (n,2,0,0,0), (n,0,0,1,0) and (n,1,0,0,1), n>=0. Each occurs once, with no coincidences between towers. Multiplication by A_1 on each term spans the next term and no other term. The last assertion uses both the right-torus grading and the direct-sum splitting of the physical bundle into three summands; highest-weight occurrence alone would not rule out other multiplication components.
+
+An equivariant submodule of W is a sum of entire irreducibles because W is rational, locally finite, semisimple and multiplicity-free. If the submodule contains a term, closure under A_1 forces it to contain every higher term in that tower. Since W/C has finite length supported at the vertex, it is finite-dimensional, so no whole tower can be absent. Thus C consists exactly of three tails starting at some integers t_44,t_84,t_128 >= 0. This argument does not assume a grading on C or a diagonal choice of gauge.
+
+Consequences:
+
+1. C=W if and only if the three bottom irreducibles are in C. A single nonzero projected image in each bottom irreducible suffices. Equivalently on the affine ambient neighborhood, let S denote the actual prolonged equation module. For each bottom V test whether the composite on Hom_G(V,-) induced by S -> C -> W is nonzero. Exactness on rational G-modules in characteristic zero ensures this detects presence. An arbitrary punctured representative is not enough: the map out of S must be a genuine regular lift. A positive result in all three tests implies the local H^2 injectivity criterion. None of the three tests has yet been evaluated here.
+2. C/mC consists exactly of the three entrance terms at indices t_44,t_84,t_128. Weyl dimensions are strictly increasing with n, so its dimension is at least 2882, with equality if and only if C=W. If C differs even in one tower, its fibre dimension is at least 5555: the smallest possible gain is 3003-330=2673 from the three-form tower. The other first gains are 7150-1144 and 10240-1408.
+3. For any coherent equivariant extension F equipped with its punctured identification, the image of the natural F -> j_*W* is a cofinite equivariant submodule of W, hence has the same tail description. Right exactness on residue fibres implies dim F(0)>=2882 as well. No equality statement about F without control of its possible vertex torsion. The lower bound is attained by W as a sheaf, not asserted for the specialized physical complex.
+
+Numerical replay: use dim in p05_117_vertex_branching_20261208.py with labels above, n=0 and n=1. No matrix panels, claims about specialized gauge cohomology, or changes to the v3 release.

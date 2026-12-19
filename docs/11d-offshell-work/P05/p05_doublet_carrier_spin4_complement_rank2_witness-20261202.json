@@ -1,0 +1,65 @@
+{
+  "schema": "p05-six-c0-exact-algebraic-shared-rank2-witness-v1",
+  "source_reduction_receipt_sha256": "27b7c483fa22607f880dd2b34eefa0ec9a1345c698011fd2b2f66a2e2de5b102",
+  "source_reduction_matrix_sha256": "d3c91a4071fe494eb35f8a030fab0217eb2dc39534dc2723ed4ac3901fbba379",
+  "rational_seed_sha256": "25786faad9a2a75d6e4aff011540c72d019c3a2d176190a3641fa6513ca970fe",
+  "certified_contraction": {
+    "radius": "1/100000000",
+    "center_inverse_defect": "159821376507178562709530826707276346979002937982042339/3452805028894349987043356881209139200000000000000000000000000000",
+    "hessian_row_sum_bound": "20535584399550696277583672790371755180397/172640251444717499352167844060456960000",
+    "preconditioner_row_sum_norm": "459193565826873/1000000000000",
+    "uniform_contraction_bound": "1885961805175054287407674545038576348833703152320019698242339/3452805028894349987043356881209139200000000000000000000000000000",
+    "center_step_bound": "56943400156937529587029238713181899549915448905245114626990080459/5754675048157249978405594802015232000000000000000000000000000000000000000000",
+    "map_to_interior_margin": "172375123153987934049036372617065485483908568495668263671206912808623/17264025144471749935216784406045696000000000000000000000000000000000000000000",
+    "U_pinned_minor_abs_lower_bound": "4212655525247512331740377/3125000000000000000000000",
+    "v_component_abs_lower_bound": "31535205216913/10000000000000",
+    "free_coordinate_count": 21,
+    "frozen_rational_coordinate_count": 9
+  },
+  "witness": "unique zero of the explicit 21 rational polynomials in the archived box, with nine remaining coordinates fixed",
+  "H33_inertia": [
+    1,
+    1,
+    18
+  ],
+  "H33_exact_rank": 2,
+  "exact_shared_tensor_detector_ranks": [
+    9,
+    9
+  ],
+  "detector_inertias": [
+    [
+      7,
+      2,
+      5
+    ],
+    [
+      7,
+      2,
+      5
+    ]
+  ],
+  "both_core_inertias": [
+    [
+      1,
+      0,
+      5
+    ],
+    [
+      1,
+      0,
+      5
+    ]
+  ],
+  "tau_even": true,
+  "compatible_c0_complement_allocation": [
+    5,
+    7,
+    8,
+    4,
+    7,
+    1,
+    4
+  ],
+  "scope": "one shared exact algebraic H33 for the two fixed c=0 tensor detectors only, not a full tensor block or complement realization"
+}

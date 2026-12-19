@@ -1,0 +1,6 @@
+128 top (2H -/+ iHi)/256 H={(0, 2, 31): 2, (1, 2, 15): 7, (2, 3, 27): 2, (2, 4, 29): -2, (2, 5, 30): 2, (2, 6, 15): -14} Hi={(0, 2, 15): -4, (1, 2, 31): 14, (2, 3, 11): -4, (2, 4, 13): 4, (2, 5, 14): -4, (2, 6, 31): -28}
+432 top (2D -/+ iDi)/256, derivative J_(a3,n): D={(2, 3, 15): 64} Di={(2, 3, 31): 128}
+n-contractions of 128: {(2, 15): 28} {(2, 31): 56}
+n-contraction of reverse derivative {(2, 15): -512} {(2, 31): -1024}
+PASS exact nine-direction split on both signed halves; per-chirality compact orbit ranks 128 and 432 modulo 65521
+compiled 210 nonzero pair slots to 2392 terms

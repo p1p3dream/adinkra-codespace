@@ -1,0 +1,76 @@
+{
+  "schema": "p05-six-spin4-equivariant-quotient-W-returns-v1",
+  "quotient_sha256": "b747c0b8f95634edb03715b73b7138f44a9506614831edcb35e8dddc1399d047",
+  "C_sha256": "8071cd4ba4cfba75c8f0ae0cc0710e98ebe80a79d2f51b4c298908305bdcdf48",
+  "invariant_gram_receipt_sha256": "be7a5fd3324795baf392d526438e8bfd64af3af5a01f049fcc2307db952a1695",
+  "invariant_gram_matrix_sha256": "542bd47a136d18aa3720ebf71393ac98a276703ba497a663422127cd81922c03",
+  "projection": "exact compact average in factored SU(2) tensor-product charts",
+  "returns_shape": [
+    8,
+    278,
+    260
+  ],
+  "return_matrix_sha256": "bb59aaef9e7f4b8a7130ae72eabf50ad4ecf827453e564a755ed954b651c1f95",
+  "quotient_spin4_types": [
+    [
+      1,
+      2,
+      21
+    ],
+    [
+      1,
+      4,
+      4
+    ],
+    [
+      2,
+      1,
+      21
+    ],
+    [
+      2,
+      3,
+      12
+    ],
+    [
+      3,
+      2,
+      12
+    ],
+    [
+      4,
+      1,
+      4
+    ]
+  ],
+  "affine_covariance_checks": {
+    "old_forward": 48,
+    "actual_Euler": 48,
+    "generated_D": 48
+  },
+  "generator_identities": 6,
+  "charge_generator_blocks": 48,
+  "seed_mixed": 36,
+  "seed_old_F_to_dual": 36,
+  "projected_mixed": 36,
+  "projected_old_F_to_dual": 36,
+  "raw_dual_shape": [
+    260,
+    80
+  ],
+  "raw_dual_scalar_cells": 748800,
+  "complement_return": "zero",
+  "active_to_dual_baseline": {
+    "blocks_checked_before_first_failure": 1,
+    "square_charge_pair": [
+      0,
+      0
+    ],
+    "quotient_cell": [
+      9,
+      9
+    ],
+    "value": "-1035359794432129570372718458299063392633672878473701770984421114715148448038462649/181806314693347075298209207619215142395449036559614911792412452310193971526034256"
+  },
+  "scope": "pure time on frozen 260-slot quotient; no other W returns or complement repairs excluded, no tilt"
+}

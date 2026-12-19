@@ -1,0 +1,11 @@
+# Memoized 31110 masks fit; the joint exterior forecast exhausts the budget
+
+Keep the exact 75-row square, unit 34532 modulo 65521. This test concerns the eight unread two-form 31110 full-quadric pairs only.
+
+The new structural mask builder caches complete preimages by signed root and interned child-mask ID, deduplicates the results before parent union, and interns identical parent masks. It reproduces the prior 764 paths and 2,827,436 logical mask entries. It uses **282 unique whole preimages and 481 cache hits**. Peak physical cache plus mask entries are 1,159,962, below the unchanged two-million cap. The previous mask preparation used 14,264,926 counted moves; the memoized one, including construction and lookups, uses **5,905,815**, saving 8,359,111. The literal branch check replaces exterior index 20 with 21 by signed simple lowering root 4: the cached structural edge has coefficient +1 under literal forward wedge ordering and the literal transpose.
+
+The next preflight propagated only reachable structural flags for the two actual highest seeds, before any exterior amplitude contraction. The signed edge stream was intended for reuse by the one selected contraction. It stopped at 15,000,002 cumulative moves, in exterior transition tests. At that stop it had made 5,323,662 such tests and retained 3,769,393 edge records. Of these, 3,749,077 are already reachable from left seed 0, 3,769,227 from left seed 1, and 3,748,911 are shared. These are partial counts, not finished bounds for either seed, and the heavy sharing means that the smaller initial seed alone is not a reliable cost proxy. No stage budget was reset.
+
+No left seed was selected. No packet-dot contraction, right-seed assembly, or right transpose started. Thus all eight pairs remain unread, and neither an individual feasibility certificate nor a 76-minor follows. A useful next option is a cheaper count-only projection or a fused masked amplitude pass for one fixed left seed; do not regenerate the same joint edge stream. The partial 41,463,323-byte binary spool remains local and is hash-bound in the audit, not copied into the documentation tree.
+
+[Audit](p05_full32_metric_d9_genuine_memoized_31110-20261203.json) · [Meter and mask ledger](p05_full32_metric_d9_genuine_memoized_31110-20261203-ledger.json).

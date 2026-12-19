@@ -1,0 +1,165 @@
+{
+  "actual_functor_commutators": [
+    {
+      "checked": 8,
+      "side": "R"
+    },
+    {
+      "checked": 8,
+      "side": "E*"
+    }
+  ],
+  "cap": 15000000,
+  "charged": 2099234,
+  "checked_raw_seed_entries": 285240,
+  "chevalley": {
+    "E_scale": 1,
+    "F_scale": 1,
+    "actual_fixed_curvature_polarization_for_both_roots": true,
+    "diagonal_weight_interval": [
+      -16,
+      16
+    ],
+    "factorial_denominators": [
+      1,
+      2,
+      12,
+      144,
+      2880,
+      20879,
+      25145,
+      32179,
+      23653
+    ],
+    "left_exterior_weight_interval": [
+      -8,
+      8
+    ],
+    "maximum_E_power_at_weight_zero": 8,
+    "right_ambient_weight_interval": [
+      -8,
+      8
+    ],
+    "root_index": 1,
+    "root_weight": [
+      0,
+      2,
+      -2,
+      0,
+      0
+    ],
+    "verified_three_Chevalley_identities_on_spin": true
+  },
+  "control": {
+    "archive": "005614061c986fa21297d4914aab12cf2b60060dbd1d6e56da52ce698b0547e8",
+    "id": [
+      "weyl",
+      "42200",
+      0,
+      1
+    ],
+    "invariant_read_preserved_by_projection": true,
+    "killed_by_both_root_actions": true,
+    "native_norm": 32948,
+    "projected_spin_support": 528,
+    "raw_value": 33165
+  },
+  "diagonal_h_zero": true,
+  "factored_price": {
+    "candidate_full_tensor_terms": 10904490,
+    "candidate_spin_cartesian_terms": 363483,
+    "divided_power_products": 1326,
+    "max_actual_E_order": 5,
+    "nonzero_curvature_factor_kept_factored": true,
+    "work_before_expansion": 1097803
+  },
+  "factored_spin_support": 9508,
+  "full_lorentz_invariant_witness": false,
+  "killed_by_both_selected_root_actions": true,
+  "meter": {
+    "control_projected_pair_terms": 1404,
+    "divided_power_literal_transitions": 189705,
+    "full_saved_seed_factor_checks": 285240,
+    "literal_packet_compression": 15476,
+    "projected_root_kernel_verification": 640524,
+    "root_pricing_spin_and_mask_slots": 593760,
+    "s1_projected_pair_terms": 363483,
+    "sl2_functor_checks": 90,
+    "spin_only_seed_cross_terms": 9552
+  },
+  "no_incidence_closure": true,
+  "no_physical_contractions": true,
+  "nonzero_coefficient": {
+    "all_nonzero_split_contributions": [
+      [
+        49,
+        2,
+        2,
+        0,
+        0,
+        2,
+        46523
+      ],
+      [
+        49,
+        3,
+        2,
+        1,
+        0,
+        3,
+        47009
+      ]
+    ],
+    "curvature_factor": 4,
+    "exterior_mask": 8298496,
+    "full_coefficient": 46523,
+    "right_key": [
+      21,
+      23,
+      23,
+      16,
+      1
+    ],
+    "spin_coefficient": 28011
+  },
+  "preserved_selected_crosses": 400,
+  "prime": 65521,
+  "prior_trace": "3dff45510c235a1a19777b5d248264148889216c440e705982a61a72642be07f",
+  "projected_full_tensor_support": 3202800,
+  "projected_spin_support": 106760,
+  "raw_packets": 61,
+  "raw_parent": "d467be78cd23081b0281985ef07db8d971f79a58269830e2defa48aafe71b2e8",
+  "raw_seed": "11d48a4fb1443a9d75d8e6f31bbbd52cfa18ffd96ecf86f6ea82ae6c570fe792",
+  "retained_101": "4d610c5bb9fd689ed560f8563ae74942b4db17cdfff826deed57d9200c58a90b",
+  "root_prices": [
+    {
+      "fixed_polar": false,
+      "root": 0
+    },
+    {
+      "fixed_polar": true,
+      "measured_one_step_slot_bound": 34436,
+      "root": 1
+    },
+    {
+      "fixed_polar": true,
+      "measured_one_step_slot_bound": 36558,
+      "root": 2
+    },
+    {
+      "fixed_polar": true,
+      "measured_one_step_slot_bound": 37110,
+      "root": 3
+    },
+    {
+      "fixed_polar": true,
+      "measured_one_step_slot_bound": 74220,
+      "root": 4
+    }
+  ],
+  "rss_bytes": 312754176,
+  "schema": "p05-d9-one-verified-diagonal-sl2-projector-v1",
+  "seconds": 2.497416833008174,
+  "separated_curvature_entries": 30,
+  "used_folded_representative": false
+}

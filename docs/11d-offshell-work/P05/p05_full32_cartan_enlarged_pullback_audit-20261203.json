@@ -1,0 +1,42 @@
+{
+  "schema": "p05-full32-cartan-enlarged-pullback-audit-v1",
+  "original_pullback_sha256": "62da370b4bb4587f1dd13e2fc0ff569a94ac11b1af8b6f90cd2014d49e4f7f56",
+  "new_first_homotopy_sha256": "a19e2591be64172c92819dce09eb472663d7ed1e4be0408d07230d69caead2a0",
+  "new_second_homotopy_sha256": "d8826adb2a36a87d99a32c69636b724c63f757e70a3f6f1d3db7af0dd8afce24",
+  "new_relative_block": {
+    "odd_charge_differential_identities": 16,
+    "radical_pairs": 136,
+    "ordered_K_contraction": -30,
+    "degrees": [
+      2,
+      3
+    ],
+    "parameter_components": 17,
+    "field_components": 17,
+    "K_only_field_to_parameter": true
+  },
+  "combined_relative_slot_dimensions": {
+    "degree_two": 42,
+    "degree_three": 42,
+    "degree_four": 0
+  },
+  "relative_arrow_and_homotopies_are_direct_sum": true,
+  "coefficient_sections": {
+    "degree_zero_and_one": "identity",
+    "degree_two": "sealed Cartan Casimir section"
+  },
+  "formal_gauge_checks": {
+    "odd_pullback_charge_anticommutes_with_d": true,
+    "mixed_lift_U_anticommutes_with_active_charge": true,
+    "even_coefficient_lift_G_commutes_with_active_charge": true,
+    "correction_projection_is_fK": true,
+    "radical_residual_is_dKhat_plus_Khat_d": true,
+    "field_Khat_d_vanishes_because_L4_zero": true
+  },
+  "radical_pairs_modulo_genuine_J2": 136,
+  "active_pairs_strict": 136,
+  "mixed_pairs_strict": 256,
+  "whole_charge_pair_count": 528,
+  "arbitrary_fields_without_d_A_equation": true,
+  "scope": "Pinned momentum line, enlarged changed-complex pullback. No Lorentz descent, action or spectrum result."
+}

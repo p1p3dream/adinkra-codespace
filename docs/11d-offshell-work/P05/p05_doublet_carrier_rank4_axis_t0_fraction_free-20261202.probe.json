@@ -1,0 +1,168 @@
+{
+  "stage": "left",
+  "arithmetic": "F13[x]/(R), reduce in x3 after every multiply/add",
+  "term_cap": 300000,
+  "time_cap_seconds": 45,
+  "target_nodes": 25419,
+  "completed_nodes": 10320,
+  "peak_reduced_terms": 48146,
+  "peak_reduced_degree": 116,
+  "last": {
+    "pruned_node": 10319,
+    "source_node": 12812,
+    "operation": "mul",
+    "input_product_terms": 59322,
+    "reduced_terms": 34060,
+    "reduced_degree": 98
+  },
+  "most_expensive_step": {
+    "pruned_node": 10097,
+    "source_node": 12590,
+    "operation": "mul",
+    "input_product_terms": 59373,
+    "reduced_terms": 34089,
+    "reduced_degree": 98,
+    "step_seconds": 0.086
+  },
+  "completed_outputs": {
+    "scaled_quartic": [
+      {
+        "terms": 4267,
+        "degree": 36
+      },
+      {
+        "terms": 2317,
+        "degree": 27
+      },
+      {
+        "terms": 956,
+        "degree": 18
+      },
+      {
+        "terms": 203,
+        "degree": 9
+      }
+    ],
+    "right_homogeneous": [
+      {
+        "terms": 1338,
+        "degree": 21
+      },
+      {
+        "terms": 385,
+        "degree": 12
+      },
+      {
+        "terms": 0,
+        "degree": -1
+      },
+      {
+        "terms": 0,
+        "degree": -1
+      },
+      {
+        "terms": 1494,
+        "degree": 22
+      },
+      {
+        "terms": 472,
+        "degree": 13
+      },
+      {
+        "terms": 33,
+        "degree": 4
+      },
+      {
+        "terms": 0,
+        "degree": -1
+      },
+      {
+        "terms": 1488,
+        "degree": 22
+      },
+      {
+        "terms": 461,
+        "degree": 13
+      },
+      {
+        "terms": 34,
+        "degree": 4
+      },
+      {
+        "terms": 0,
+        "degree": -1
+      },
+      {
+        "terms": 1338,
+        "degree": 21
+      },
+      {
+        "terms": 385,
+        "degree": 12
+      },
+      {
+        "terms": 0,
+        "degree": -1
+      },
+      {
+        "terms": 0,
+        "degree": -1
+      }
+    ],
+    "response_h4": [
+      {
+        "terms": 1802,
+        "degree": 24
+      },
+      {
+        "terms": 653,
+        "degree": 15
+      },
+      {
+        "terms": 77,
+        "degree": 6
+      },
+      {
+        "terms": 0,
+        "degree": -1
+      },
+      {
+        "terms": 1804,
+        "degree": 24
+      },
+      {
+        "terms": 644,
+        "degree": 15
+      },
+      {
+        "terms": 77,
+        "degree": 6
+      },
+      {
+        "terms": 0,
+        "degree": -1
+      }
+    ],
+    "graph_det": [
+      {
+        "terms": 29259,
+        "degree": 91
+      },
+      {
+        "terms": 23660,
+        "degree": 82
+      },
+      {
+        "terms": 18668,
+        "degree": 73
+      },
+      {
+        "terms": 14200,
+        "degree": 64
+      }
+    ]
+  },
+  "left_tests_materialized": [],
+  "stopped_early": true,
+  "elapsed_seconds": 45.018
+}

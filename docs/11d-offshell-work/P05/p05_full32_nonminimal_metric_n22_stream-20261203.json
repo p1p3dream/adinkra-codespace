@@ -1,0 +1,61 @@
+{
+  "schema": "p05-full32-nonminimal-metric-n22-stream-v1",
+  "prime": 65521,
+  "live_request_cap": 450000,
+  "bound_receipt_sha256": {
+    "p05_full32_nonminimal_metric_n31_stream-20261203.json": "63a4b59d3fc2262313cc22393b805722135e015dc35dbe5cb988a544eb04563a",
+    "p05_full32_nonminimal_metric_frame_contraction-20261203.json": "9e3c49b94747d8c6c1362dc553e5705b0b022c0216ee62f637d724eff2ffce04",
+    "p05_full32_metric_radial_switch_rule-20261203.json": "a13eae7a5725b49072bd3a86f695b1ce4f79c71ec014440601fedfd34f1bab07"
+  },
+  "frame_exchange_pairing_classes": {
+    "0": 9,
+    "2": 72,
+    "4": 24
+  },
+  "spherical_table_sizes": [
+    1,
+    9,
+    225,
+    8649
+  ],
+  "projected_input_seed_terms": 4,
+  "bra": {
+    "status": "done",
+    "input_sha256": "cf48189a676f92f62165793bb20b47fc75e6e5cba6d165823cc48a074fbfe384",
+    "sha256": "ea20d5fd5cde847f102ff340ab47f176516a57819b4e43bcdd6f94bef84db9e9",
+    "terms": 3465081,
+    "head": [
+      "done",
+      "4",
+      "10080",
+      "11520",
+      "1980",
+      "200115",
+      "0",
+      "160"
+    ],
+    "bra_merge_passes": 2
+  },
+  "request_manifest": {
+    "bra_sha256": "ea20d5fd5cde847f102ff340ab47f176516a57819b4e43bcdd6f94bef84db9e9",
+    "sha256": "7d15726d917ad828e3c4e3e60c7da396ddc61bbd8c4ac08084a87b68636b626b",
+    "raw_top_terms": 4464362,
+    "harmonic_terms": 8202005,
+    "requests": 5307455,
+    "group_count": 127864,
+    "range_checkpoints_sha256": "3b306117e31e20a787c515b0890e8cc08a4e0000f88a2975f2ef20eb04039d49",
+    "request_spills": 48,
+    "small_direct_streaming_agreement": [
+      16,
+      1216,
+      2825
+    ]
+  },
+  "cofactor_checkpoints_sha256": "919e4762d5970b1482950641d2d76d77b72561eeb3048b1044e25eb0806c9d89",
+  "cofactor_matrices_sha256": "2ad5cdec759e564687d3426c350766bdc16389214e61e0a5db64ec5e82971ff8",
+  "integer_evaluator_checks": 12,
+  "raw_numerator_t4h4": 44273,
+  "finite_comparison_numerator_t4h4": 63647,
+  "switch_rule_partial_sum": 14564,
+  "scope": "One full H-averaged N[2,2] contraction; not the projected scalar."
+}

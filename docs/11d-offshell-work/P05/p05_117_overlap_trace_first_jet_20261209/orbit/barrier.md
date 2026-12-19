@@ -1,0 +1,31 @@
+# From one compact-conjugate read to the literal overlap
+
+The explicit four-root transporter solves the lambda argument for two **particular** conjugated transitions. It is not the compact average, and the unaveraged row can be nonzero even when its invariant projection vanishes. The integral input data for a literal overlap are the actual chosen inclusion I, spin/cochain transition T, and projection P, including the compensated active vacuum, matrix-unit and right-coordinate actions on all marks used by the output stencil. A one-mark evaluation at the orbit base does not determine unarchived source components.
+
+## Finite Reynolds and moment reductions
+
+For a fixed cochain degree and normal coefficient, treat the complete compensated angular expression as a matrix coefficient of a finite-dimensional rational Spin(9) module. Use the tensor action on the homogeneous quartic lambda factors, bounded exterior theta factors, and the finite source/target mark and Clifford factors. More invariantly, take the span under compact conjugation of the bounded cochain transition and its compensated marks. The external scalar denominators in s are unaffected by angular conjugation. Evaluating orbit arguments via algebraic transporters is optional: in a common homogeneous polynomial model the angular dependence is already rational-regular in the compact group variables, even if a particular transporter chart has extra poles.
+
+The exact Reynolds operation can then be computed without sampling: find the invariant tensor projection in that finite module by the compact generators, or apply a polynomial of the compact quadratic Casimir that is 1 at zero and 0 at all other eigenvalues in the relevant module. For this method one must derive a weight bound for the **whole compensated module** or enumerate its actual irreducible summands; a cutoff for a single raw lambda/omega coefficient does not automatically include the dual marks. For one requested row it is cheaper to transpose the Casimir product or invariant tensor projector onto the sparse dual stencil, or work on its compact cyclic submodule. Evaluate only the resulting weighted combinations of input coefficients. At a target Taylor order one can also project a finite tensor moment of the rotated transverse vector rather than expand a large group table, **if** all angular dependence at that order has first been shown to enter only through that vector and equivariant fixed tensors. Then invariant projection of tensor powers reduces to invariant contractions in the vector representation. It cannot be assumed when independent spinor marks or vacuum corrections rotate. An exact finite quadrature could replace Reynolds only with a proved identity for this entire finite coefficient space. One angular value is not such a quadrature.
+
+If the projected operator genuinely intertwines the same compact representation in common frames, Schur compression reduces it to multiplicity blocks. On the physical 44/84/128 copy this would leave three scalars (one per inequivalent Spin(9) type), or a single scalar if the full active simple is also intertwined over the relevant ring. Neither reduction can be applied merely because one projected detector belongs to a compact type; the coordinate changes and labels must obey the common-frame intertwining hypotheses.
+
+## Exact next coefficient-level gate
+
+Freeze a signed physical input mark and output detector in each sign, in a common normal parameter and lambda/theta frame. Use the existing degree-four 44-address detector, with its actual E_b0 inclusion and signed active marking. For each sign:
+1. Form the compensating spin/mark transition on the **whole** detector stencil, jointly, before evaluating lambda, and take its exact compact invariant projection at order 0 and then order 1 in δ. Record coefficient support, signs, and basis conventions. If the null even overlap is already independently authenticated, only order 1 is new.
+2. Contract these projected stencils against the authenticated homogeneous coefficient lift (or equivalent orbit evaluator with every required transported mark). Bind both compressed scalar entries to the identical physical source and opposite detector pair.
+3. Compare the resulting coefficient of the reciprocal defect, in fixed pairing coordinates (M_+^\dagger M_- - I). Its order-one term is (M_{+,1}^\dagger M_{-,0}+M_{+,0}^\dagger M_{-,1}). In moving pairing coordinates include the source/target Gram matrices and their first normal terms before taking the coefficient. If testing the full curved pencil, the strict upper block is then fixed by exact endpoint Ward data and division, not by an independent angular scalar.
+
+One exact **projected defect coefficient** that is nonzero falsifies strict cyclicity for those actual representatives. One vanishing coefficient proves only that test; absent a global scalar-reduction proof and an exact degree bound, neither an individual angular value nor a finite prefix of vanishing jets certifies strict cyclicity. An unprojected angular value can witness failure of an asserted *pointwise* identity, but not failure of its compact average.
+
+## Regularity and triple overlap
+
+Actual PTI is regular if all three arrows are regular on the same restricted neighborhood, with the same normalization, gauge quotient and lattice. A Laurent expression or one value at δ=0 is not a regularity certificate. If the actual regular even overlap induces an isomorphism modulo δ it is a unit near that point. The exact composition defect for strict ambient transitions is
+$$
+ (P_3T_{32}I_2)(P_2T_{21}I_1)-P_3T_{31}I_1
+ =P_3T_{32}(I_2P_2-1)T_{21}I_1 .
+$$
+A regular chain contraction can turn the right side into a transferred homotopy (and into divisibility by δ when the reduced differential is δ). It need not be zero. Exact invariance of the selected reduced summands under transitions would be sufficient to eliminate it, but is not supplied by one compressed overlap or abstract cyclic representatives. Comparing the two opposite signs after Reynolds and binding the contractions along actual overlap maps are independent gates.
+
+No new physical reads. This note identifies the next exact compressed coefficient test, not its outcome.

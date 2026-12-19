@@ -1,0 +1,96 @@
+{
+  "base": "a36cf59085d3e9765ebeab6701f6e0f6788efa9457d4c91b0705fa8e825b32b2",
+  "common_unit": 61020,
+  "cumulative_passed_rows": 72,
+  "exact_target_sha256": "b8082b5afe81725d839f4de8a4841756ebf24d915d6f83d658546c4481538094",
+  "full_chart_membership": false,
+  "maximum_certified_row_count": 72,
+  "no_source_or_top_replay": true,
+  "panels": [
+    {
+      "augmented_quotient_rank": 1,
+      "blocked_attempts": [
+        {
+          "blocker": "RuntimeError(('full tensor right move cap', (2, 2, 1, 0, 0), 2034232, 687))",
+          "id": [
+            "symmetric_traceless",
+            "22100",
+            0,
+            3,
+            "full"
+          ]
+        },
+        {
+          "blocker": "RuntimeError(('compact left move cap', (2, 2, 1, 1, 1), 6713431, 6713427, 2094))",
+          "id": [
+            "symmetric_traceless",
+            "22111",
+            0,
+            4,
+            "full"
+          ]
+        },
+        {
+          "blocker": "RuntimeError(('prior cap stop for this block', ('symmetric_traceless', '22111', 'full')))",
+          "id": [
+            "symmetric_traceless",
+            "22111",
+            1,
+            4,
+            "full"
+          ]
+        }
+      ],
+      "blocker": {
+        "augmented_rank": 1,
+        "columns": 50,
+        "no_global_exclusion": true,
+        "rank": 0,
+        "stage": "bounded quotient screen exhausted"
+      },
+      "capacities_in_selected_projection_only": true,
+      "compatible_row_subset": [],
+      "complete_residual": true,
+      "counted_literal_moves": 280935603,
+      "gain_ids": [],
+      "ledger": "259acd400a4d72beae859cc0740293a402bdc22fcdc0db4f451ff12318aac1f2",
+      "literal_cells": 412,
+      "quotient_rank": 0,
+      "rank_lower": 72,
+      "residual": [
+        61550,
+        64740,
+        22866,
+        61154
+      ],
+      "rows": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "rss_bytes": 1745108992,
+      "scoped_augmented_units": [
+        [
+          72,
+          51759
+        ],
+        [
+          73,
+          42668
+        ],
+        [
+          74,
+          13625
+        ],
+        [
+          75,
+          65088
+        ]
+      ],
+      "seconds": 250.38533574999747,
+      "subset_unit": 61020
+    }
+  ],
+  "schema": "p05-genuine-fixed-disjoint-panels-audit-v1"
+}

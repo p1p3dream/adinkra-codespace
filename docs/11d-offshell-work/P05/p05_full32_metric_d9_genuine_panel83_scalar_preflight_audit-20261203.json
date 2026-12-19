@@ -1,0 +1,152 @@
+{
+  "exact_42000": {
+    "archive": "025765a701465c7788e5614fdd1995b46adba29f4caf5a030bff96d9bab87622",
+    "entry": {
+      "highest_weight": [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "left_multiplicity": 1,
+      "pairings": 2,
+      "right_multiplicity": 2
+    },
+    "gamma_trace_unit": 33042,
+    "left_highest": {
+      "highest_multiplicity": 1,
+      "highest_supports": [
+        52
+      ],
+      "input_sha256": "7c0b7efc19bbb41ee82f26c7322a5411f1d61e02f54b6a1aec2136913c37ce4f",
+      "minor": 40,
+      "output_sha256": "9c481b2fc2948b9320a5a9f8db423a83d7c0d9653ecab436b563475b3ca08a0a",
+      "rank": 51,
+      "row_count": 76,
+      "sparse_entries": 200,
+      "weight_size": 52,
+      "work": 1457
+    },
+    "left_reference": {
+      "file": "p05_full32_metric_b8_traceless_block-20261203.json",
+      "sha256": "7eab77f3dfaba28105106460c6aa735e89568f7517e855665a2161b10f8eb9ff"
+    },
+    "normalization": {
+      "change_matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          27233,
+          1
+        ]
+      ],
+      "original_highest_copy_gram": [
+        [
+          15724,
+          33564
+        ],
+        [
+          33564,
+          34739
+        ]
+      ],
+      "unit_pivots": [
+        15724,
+        65201
+      ]
+    },
+    "right_highest": {
+      "highest_multiplicity": 2,
+      "highest_supports": [
+        776,
+        728
+      ],
+      "input_sha256": "9eb9254bd46936e168a99e95b7dea8e00f58e54b3955cd5da482db11996576ea",
+      "minor": 28561,
+      "output_sha256": "e89806c8f311fa6a200d6a30f5dc2c83a722eb2a9ce82f4ea42ef9691584f6d9",
+      "rank": 1654,
+      "row_count": 3500,
+      "sparse_entries": 9824,
+      "weight_size": 1656,
+      "work": 339674
+    }
+  },
+  "nonzero_saved_seed_edge": {
+    "contributing_key": [
+      16,
+      16,
+      19,
+      19,
+      110
+    ],
+    "forward": 11982,
+    "lowering_root": 62,
+    "node": 18,
+    "parent": 10,
+    "predecessor": [
+      16,
+      16,
+      19,
+      19,
+      56
+    ],
+    "reverse": 11982,
+    "saved_seed": 41709,
+    "saved_seed_nnz": 90,
+    "transition": 1
+  },
+  "other_direction": {
+    "cost": 2679800,
+    "id": [
+      "symmetric_traceless",
+      "22100",
+      0,
+      3,
+      "full"
+    ],
+    "new_part": 36318,
+    "old_part": 29203,
+    "residual_read": 0,
+    "scope": "one candidate, at this prime"
+  },
+  "prime": 65521,
+  "schema": "p05-d9-current-row83-bounded-continuation-v1",
+  "source_receipts": [
+    {
+      "file": "p05_full32_metric_d9_genuine_panel83_weyl_scalar_preflight-20261203.json",
+      "sha256": "4f7083df1dd82fe788de8b019a8fdbe7b92e487b4c3bb19dfd5486274605cc0c"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel83_weyl_scalar_preflight-20261203-seed.json.gz",
+      "sha256": "9c92ba915c94a247d54b0fda0cdc5c3d824fb525c6a5d1365f04da98443ea32e"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel83_traceless_cache_complement-20261203.json",
+      "sha256": "8f8323c2950ca01a105d7ce003938e6eb4b426721cdda988760c2a9209aa09f2"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel83_traceless_cache_complement-20261203-dots.json",
+      "sha256": "6b21c1bb529c731f0082e624cfc21545ca1480c140d5c410d7dc9ce0dddb190c"
+    }
+  ],
+  "status": {
+    "last_natural_row_proven": 82,
+    "natural_84_minor": false,
+    "old_unit": 62750,
+    "target": 34630
+  },
+  "weyl_state": {
+    "added": 108497,
+    "cap": 15000000,
+    "completed_edges": 9,
+    "completed_seed_nodes": 1,
+    "cost_prefix": 14891505,
+    "full_meet_route_tested": false,
+    "parked": true,
+    "scalar_returned": false,
+    "total_seed_nodes": 450
+  }
+}

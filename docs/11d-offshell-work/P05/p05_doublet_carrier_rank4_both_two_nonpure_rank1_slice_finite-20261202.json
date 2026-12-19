@@ -1,0 +1,86 @@
+{
+  "field": "Q(i)",
+  "fixed_left_normal": [
+    1,
+    2,
+    6,
+    10
+  ],
+  "right_normal": [
+    "1",
+    "y1",
+    "y2",
+    "y3"
+  ],
+  "B_pivot_rows": [
+    5,
+    6,
+    9,
+    10
+  ],
+  "ratio_row": 1,
+  "amplitude_coordinate": 1,
+  "initial_row2_degree": 28,
+  "initial_row2_terms": 108,
+  "profile_basis_over_Qi_y3": [
+    "1",
+    "y1",
+    "y2",
+    "y2^2"
+  ],
+  "initial_finite_algebra_length": 112,
+  "norm_sha256": "a7da7036b1706df0e5582f21a43a35d56586c8a444617b45819ee9dc58acb471",
+  "squarefree_projection_degree": 45,
+  "factor_certificates": [
+    {
+      "degree": 1,
+      "excluded_by": "y3=0 makes zp1 zero"
+    },
+    {
+      "degree": 1,
+      "initial_row2_length": 1,
+      "vanishing_named_pivots": [
+        "h_left[1]",
+        "h_right[1]"
+      ],
+      "excluded_by": "exact pivot normal form zero"
+    },
+    {
+      "degree": 1,
+      "initial_row2_length": 1,
+      "vanishing_named_pivots": [
+        "h_left[1]",
+        "h_right[1]"
+      ],
+      "excluded_by": "exact pivot normal form zero"
+    },
+    {
+      "degree": 4,
+      "initial_row2_length": 4,
+      "vanishing_named_pivots": [
+        "h_left[1]"
+      ],
+      "excluded_by": "exact pivot normal form zero"
+    },
+    {
+      "degree": 4,
+      "initial_row2_length": 4,
+      "vanishing_named_pivots": [
+        "h_right[1]"
+      ],
+      "excluded_by": "exact pivot normal form zero"
+    },
+    {
+      "degree": 34,
+      "excluded_by": "row 3 unit before localization",
+      "finite_free_length": 136,
+      "split_prime": 1009,
+      "i_image": 469,
+      "verified_modular_unit_identity": true
+    }
+  ],
+  "saturated_unit": true,
+  "survivors": 0,
+  "paired_targets_tested": false,
+  "scope": "Whole named fixed-left pivot slice, not the six-variable normal chart."
+}

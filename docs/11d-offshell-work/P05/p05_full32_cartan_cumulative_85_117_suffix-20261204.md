@@ -1,0 +1,9 @@
+# Cumulative 85 and 117: the entire negative Laurent layer fits
+
+One exact rational correction fits all **26 negative-order rows** of the cumulative product \(A_{85}^2-32 A_{85}\). The coefficient and augmented ranks are both **25**, leaving **100** homogeneous directions. The eleven new rows add rank **11/11** on the full 111-dimensional affine carry. The independent audit compares all 15 inherited rows literally, checks both pole-tail columns, substitutes the same rational vector in all 26 rows, and verifies every surviving kernel direction. This is not a full cumulative lift.
+
+The continuation began at saved site 15 and evaluated exactly the four unread degree-one and seven unread degree-zero order −1 rows. It reused the ordered banks and retained all 125 source IDs. It did not rebuild or replay the 15 prefix rows, the leading target chart, or any physical singleton row. Factoring the site-independent spin transposes and indexing the actual saved source support avoided dense column reads. The optimized \(A_0\) and \(A_{-1}\) stencils agreed exactly with the original point-action compiler on the first unread site. The audit binds all eleven new input-valuation stencil archives.
+
+The prior-cost preflight estimated 11,355,999 work units by extrapolation, not as a bound. The actual suffix used **13,689,727**, below the unchanged 15,000,000 cap: 683,502 for indexing, 17,684 for the normalization control, 8,799,567 for composition, and 4,188,974 for contractions. It finished in 55.59 seconds with peak RSS 830,865,408 bytes. No constant or positive-order test was started. Whether the ordinary wave survives in the saturated cumulative 85+117 subspace is still open.
+
+[Exact 26-row checkpoint](p05_full32_cartan_cumulative_85_117_suffix-20261204.json) · [Independent rational audit](p05_full32_cartan_cumulative_85_117_suffix_audit-20261204.json).

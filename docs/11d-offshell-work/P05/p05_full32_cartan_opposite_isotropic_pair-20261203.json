@@ -1,0 +1,413 @@
+{
+  "schema": "p05-full32-cartan-opposite-isotropic-pair-v1",
+  "sealed_one_radical_sha256": "05174a83a5c516af93d2dee186aee6e9f56a1889d2bb70ec56d692a80e14c061",
+  "literal_lift_sha256": "6f5392cba695a7e5b5879f138f2d5436be0f24e82cec500e78944f58e7919bca",
+  "target_sha256": "1af3b6dad2894f5cada46273f17402165be1e55571d591a52c4d1401b58c63e5",
+  "isotropic_labels": [
+    "e0",
+    "e15"
+  ],
+  "trait_square_and_mixed": "a^2=b^2=0, {a,b}=+2 delta at p and -2 delta at -p",
+  "literal_equation_test": {
+    "gravity_point": [
+      [
+        0,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        24,
+        1
+      ],
+      [
+        31,
+        1
+      ]
+    ],
+    "fields_are_one_common_lift": true,
+    "actual_ordered_equation_images": {
+      "j": {
+        "support": 1102,
+        "sha256": "3e00b9b05e9208651ada36a3685cc6670c1cafaae72b9188ca5eaa4a5be1a6c5",
+        "first_coefficient": [
+          [
+            0,
+            15,
+            [
+              0,
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          ],
+          "167631172662460416"
+        ]
+      },
+      "v": {
+        "support": 1868,
+        "sha256": "cbd3d14a690254a52fa6be9fe4e468166ad80ca31f0650287b1f672a107216c4",
+        "first_coefficient": [
+          [
+            1,
+            15,
+            [
+              0,
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          ],
+          "-167631172662460416"
+        ]
+      },
+      "Dq_a": {
+        "support": 442,
+        "sha256": "851ab0fa7db1804c9117c6488197a7405b5df9a623330c1c6ade5100530b2215",
+        "first_coefficient": [
+          [
+            1,
+            27,
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          ],
+          "115695665852841984"
+        ]
+      },
+      "Dq_b": {
+        "support": 992,
+        "sha256": "1dc7dba4b8674e179d03e37006521f3c15349e6fb4aaf6cd8556de501d694daa",
+        "first_coefficient": [
+          [
+            1,
+            15,
+            [
+              0,
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          ],
+          "167631172662460416"
+        ]
+      },
+      "D_Ra_qb": {
+        "support": 234,
+        "sha256": "17b295630b0054fb931b20e76dab00b4dccf7d6b349eb1e0d7424aad97c3e28c",
+        "first_coefficient": [
+          [
+            1,
+            27,
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          ],
+          "-115695665852841984"
+        ]
+      },
+      "D_Rb_qa": {
+        "support": 234,
+        "sha256": "2bdcc70edde992172653488cdab4cbc399e8845bb1c01456d53a6f1d0ae94ac5",
+        "first_coefficient": [
+          [
+            1,
+            27,
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          ],
+          "115695665852841984"
+        ]
+      }
+    },
+    "D_ordered_difference_support": 234,
+    "D_ordered_difference_sha256": "b4423f3bf4184747e6eded02b79d974284afa22491b3386ae5f6a2ddaa7d1a93",
+    "opposite_spin_lift": "G=diag(i I,-i I), evaluated at transported gravity point; coordinates use transported cochain basis",
+    "opposite_factors_in_transported_basis": {
+      "v": "1",
+      "Dq_a": "-i",
+      "Dq_b": "-i",
+      "D_Ra_qb": "-1",
+      "D_Rb_qa": "-1"
+    },
+    "cyclic_equation_module": "free rank one over exterior(a,b), for one physical line on each sign"
+  },
+  "opposite_dual_complement_witness": {
+    "I3_polynomial": "u_0=lambda_24 times purely active bidegree of the (1,2) bivector quadratic; u_1=u_0 theta_24",
+    "gravity_point_value_of_u0": 8,
+    "literal_d_coefficients": [
+      {
+        "parity_choice": "u0",
+        "basis_term": "theta31",
+        "plus": -8,
+        "minus": 8
+      },
+      {
+        "parity_choice": "u1",
+        "basis_term": "theta degree zero",
+        "plus": 8,
+        "minus": 8
+      }
+    ],
+    "double_preimage": "w=-theta_0 theta_15 u; R_a R_b w=u at both signs",
+    "nonzero_in_actual_U": "d_k u not zero, so u is not a gauge or physical class",
+    "separate_count": "u has radical count 0, w has count 2, the physical line and its mixed descendants have counts 3 and 4"
+  },
+  "common_pairing_checks": [
+    {
+      "physical_parity": 0,
+      "opposite_quotient_transpose_sign": 1,
+      "one_common_Ward_and_reciprocal_unit_matrix": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "crossing_restriction_determinants_on_opposite_literal_free_summand": [
+        "-1",
+        "-1"
+      ],
+      "unit_restriction_rank": 6,
+      "unit_restriction_dimension": 7,
+      "statement": "one reciprocal Ward lift on the tested sector with faithful crossing images, not a full unit isomorphism"
+    },
+    {
+      "physical_parity": 1,
+      "opposite_quotient_transpose_sign": -1,
+      "one_common_Ward_and_reciprocal_unit_matrix": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "-2",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "crossing_restriction_determinants_on_opposite_literal_free_summand": [
+        "-1",
+        "-1"
+      ],
+      "unit_restriction_rank": 6,
+      "unit_restriction_dimension": 7,
+      "statement": "one reciprocal Ward lift on the tested sector with faithful crossing images, not a full unit isomorphism"
+    }
+  ],
+  "necessary_full_rank_test": "m=dim(P intersect ab W), d=rank(C -> im(ab E)/im(ab U)); rank equality forces m=d. Active simplicity and d=0 if m=256 force both zero",
+  "scope": "Actual two-step sector lifts with one reciprocal unit restriction; still degenerate on the finite restriction and no verdict on the full unit map or action."
+}

@@ -1,0 +1,264 @@
+{
+  "schema": "p05-metric-theta-nine-independent-source-row-v1",
+  "prior_square_sha256": "025765a701465c7788e5614fdd1995b46adba29f4caf5a030bff96d9bab87622",
+  "prior_square_unit": 8949,
+  "prime": 65521,
+  "gaussian_i": 24297,
+  "polarization": "spectator v=e20 in Theta(v)=v^T C theta; a=e16+i e18",
+  "six_radical_word": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "three_active_word": [
+    17,
+    20,
+    21
+  ],
+  "full_word": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    17,
+    20,
+    21
+  ],
+  "prescribed": "negative coefficient of Phi_1(k;y) at a and in y8_theta_word, y=E_met(k) ell^2",
+  "y8_theta_word": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    17,
+    20,
+    21
+  ],
+  "Theta_factor_index": 5,
+  "Theta_insertion_sign": 1,
+  "prescription_sign": -1,
+  "source_coefficient_numeric": null,
+  "six_word_literal_derivative_sign": -1,
+  "five_word_literal_derivative_sign": 1,
+  "graded_commutator_suffix_sign": -1,
+  "momentum_wedge_support": [
+    16,
+    18
+  ],
+  "no_old_B8_theta_nine_contribution": true,
+  "old_forty_two_rows_zero_on_dC10": true,
+  "vector_primitive": "K^4 sum_I (lambda^T C Gamma_(2k wedge I) lambda) * raised four-index pairing with the alternated (v^T C Gamma_ij theta)(lambda^T C Gamma_lm theta)",
+  "transverse_rank_five_sources": [
+    [
+      [
+        2,
+        3,
+        8,
+        9
+      ],
+      [
+        -4,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        3,
+        9,
+        10
+      ],
+      [
+        0,
+        -4
+      ]
+    ],
+    [
+      [
+        2,
+        4,
+        6,
+        8
+      ],
+      [
+        -4,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        4,
+        6,
+        10
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        5,
+        7,
+        8
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        5,
+        7,
+        10
+      ],
+      [
+        0,
+        -4
+      ]
+    ],
+    [
+      [
+        3,
+        4,
+        7,
+        8
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    [
+      [
+        3,
+        4,
+        7,
+        10
+      ],
+      [
+        0,
+        -4
+      ]
+    ],
+    [
+      [
+        3,
+        5,
+        6,
+        8
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    [
+      [
+        3,
+        5,
+        6,
+        10
+      ],
+      [
+        0,
+        -4
+      ]
+    ],
+    [
+      [
+        4,
+        5,
+        8,
+        9
+      ],
+      [
+        -4,
+        0
+      ]
+    ],
+    [
+      [
+        4,
+        5,
+        9,
+        10
+      ],
+      [
+        0,
+        -4
+      ]
+    ],
+    [
+      [
+        6,
+        7,
+        8,
+        9
+      ],
+      [
+        -4,
+        0
+      ]
+    ],
+    [
+      [
+        6,
+        7,
+        9,
+        10
+      ],
+      [
+        0,
+        -4
+      ]
+    ]
+  ],
+  "comparison_coefficients_checked": 6864,
+  "right_read_exact_gaussian": [
+    -576,
+    0
+  ],
+  "contributing_terms": [
+    {
+      "k_three": [
+        0,
+        4,
+        5,
+        17,
+        20,
+        21
+      ],
+      "q0_K_index": 1,
+      "two_theta": [
+        2,
+        6
+      ],
+      "coefficient": [
+        -576,
+        0
+      ]
+    }
+  ],
+  "coupled_43_row_unit": 21535,
+  "scope": "Exact one-row extension, no full theta-nine fit. Source scalar left symbolic in the literal Phi_1 circuit. No A6=0 restriction used for necessity.",
+  "inputs": {
+    "p05_metric_theta_nine_source_row.json": "b5f3e920755c73b04d46b4a8429b76e292c275a332eba3abc7fea0a62ec347da",
+    "p05_full32_metric_theta_nine_source_row.py": "587d06a517a77831276d53c1407b529a307f1ce57f189e55bb41fa6b8efab935",
+    "p05_full32_metric_b8_curvature_pilot-20261203.json": "025765a701465c7788e5614fdd1995b46adba29f4caf5a030bff96d9bab87622",
+    "p05_full32_metric_closed_source-20261203.json": "6f931acbb98a6a99d8dfe4a46eea11722f8bbeb7d2c22860c4b373f2522e3d6f",
+    "p05_full32_nonminimal_metric_joint_cubic_top-20261203.json": "68dec5c9cf62cf543ec07365576d974542f62efdd640d579b19f8588af82bee5",
+    "p05_full32_nonminimal_metric_annihilator_slice-20261203.json": "4ddbc553dd1239be6b814ed391b53e9458f3d94812fff359550c24ce1b813c57",
+    "p05_full32_nonminimal_metric_filtration_characters-20261203.json": "4c4de4b1184baaf9cfbfa3a3e8a3179770290acf80c586610d79d6bee3b7e1c2"
+  }
+}

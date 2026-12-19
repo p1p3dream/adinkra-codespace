@@ -1,0 +1,77 @@
+{
+  "inputs": [
+    "5fc1aac3b3b4955a564d1d19f5376d439b73bed8ab7281f04026440a8c8ac59e",
+    "e7238232554ac4ddacffda21127a6e83bdf8ef973ebfddafafc419ef883ee9ab",
+    "1fb67f5a2a54c82559d23c748ca9128818185865b7e38fe03ab13c9e687b563c",
+    "944da58d4f8b5afccd6321b796ba673a223e4b7d1aecd9769c40104e5d1a656f"
+  ],
+  "cases": [
+    {
+      "rank_two_side": "1,3",
+      "single_slot_determinants": [
+        "2447197155773085768524327/28681779688256615846400",
+        "-143223034362704713382293/2868177968825661584640"
+      ],
+      "patches": [
+        {
+          "graph_infinity": false,
+          "kernel_amplitude_infinity": false,
+          "unit_ideal": true,
+          "corner_witness": null
+        },
+        {
+          "graph_infinity": false,
+          "kernel_amplitude_infinity": true,
+          "unit_ideal": true,
+          "corner_witness": null
+        },
+        {
+          "graph_infinity": true,
+          "kernel_amplitude_infinity": false,
+          "unit_ideal": true,
+          "corner_witness": null
+        },
+        {
+          "graph_infinity": true,
+          "kernel_amplitude_infinity": true,
+          "unit_ideal": true,
+          "corner_witness": "15398611657598247788582887242456189077978947419718808465069828617/81208541796930001983608153182949403807582811643682066518301016638"
+        }
+      ]
+    },
+    {
+      "rank_two_side": "3,1",
+      "single_slot_determinants": [
+        "-143223034362704713382293/2868177968825661584640",
+        "2447197155773085768524327/28681779688256615846400"
+      ],
+      "patches": [
+        {
+          "graph_infinity": false,
+          "kernel_amplitude_infinity": false,
+          "unit_ideal": true,
+          "corner_witness": null
+        },
+        {
+          "graph_infinity": false,
+          "kernel_amplitude_infinity": true,
+          "unit_ideal": true,
+          "corner_witness": null
+        },
+        {
+          "graph_infinity": true,
+          "kernel_amplitude_infinity": false,
+          "unit_ideal": true,
+          "corner_witness": null
+        },
+        {
+          "graph_infinity": true,
+          "kernel_amplitude_infinity": true,
+          "unit_ideal": true,
+          "corner_witness": "-55275202756926127506639887250062178342640601322328158957415558987/110906837718915537519673817751386082083927526547916448944951149584"
+        }
+      ]
+    }
+  ],
+  "scope": "mixed (1,2)/(2,1) with split physical outer two-plane on the common-middle kernel"
+}

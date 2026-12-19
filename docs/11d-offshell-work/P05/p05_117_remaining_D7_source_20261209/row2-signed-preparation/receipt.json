@@ -1,0 +1,47 @@
+{
+  "schema": "p05.d7.column15.signed-open-j-bank/v1",
+  "column": 15,
+  "retained_index": 2,
+  "tuple": [
+    1,
+    192,
+    63,
+    32703
+  ],
+  "prime": 65521,
+  "ell_order": -2,
+  "reference_norm": 1,
+  "prefactor_mod_not_in_bank": 17897,
+  "scope": "pre-terminal signed request assembly only",
+  "source_sha": "0a9854f308b41b6722d51c02936ed45579ba6334706aa3ff4f1cf0a02db3d20a",
+  "packet_sha": "e7a0713ebb7f981607ac68131c43c6be8115744b95669a0af440d1c35c934802",
+  "raw7": {
+    "words": 11440,
+    "stored_nonzero_records": 126,
+    "raw_sha": "c82a91c14484562a6076a878c90f56d0089f2ffc0f4647ac51a7a99ca71ee6fa",
+    "completion_receipt_sha": "7a739c4e90f0513b3baa842782cd507f953d46992eeaf021846dd5623f18e11f",
+    "sparse_support_sha": "625f853ee994e7c11ae5ce1627d50f3a722bdf521fb84c65753bcfcf23850f92"
+  },
+  "bank_sha": "cb4e16bc575af0da9d19de31f714addc59dbc1410a92c0d4f0bc02b11d578349",
+  "route": "seven",
+  "forecast": {
+    "compact": 805,
+    "nleg": 7136,
+    "requests": 7941
+  },
+  "signed": {
+    "compact": 722,
+    "nleg": 7022,
+    "requests": 7744,
+    "identity": 722,
+    "square": 6498,
+    "linear": 7022,
+    "cubic": 63198,
+    "dispatch_total": 77440,
+    "canceled": 197
+  },
+  "checks": {
+    "two_accumulation_orders_equal": true
+  },
+  "row2_lower": 0
+}

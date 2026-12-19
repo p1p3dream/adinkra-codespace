@@ -1,0 +1,56 @@
+{
+  "schema": "p05-full32-nonminimal-metric-n32-online-v1",
+  "prime": 65521,
+  "bound_receipt_sha256": {
+    "p05_full32_nonminimal_metric_n32_ind-20261203.json": "2a6e53f73cb71da380a9972a9776214dc05c3218b43b740ee88b1381ae1135f5",
+    "p05_full32_nonminimal_metric_n32_prefix_check-20261203.json": "74e734381aca2173f8ceb3e7db908a18fc22c3c80dc4924ef94a5540994b133d",
+    "p05_full32_metric_independent_axis_transfer-20261203.json": "16e47bf28df5eecc624ee24034321a0c6183667c2cfd3856c51ccf8ef3439e72",
+    "p05_full32_nonminimal_metric_frame_contraction-20261203.json": "9e3c49b94747d8c6c1362dc553e5705b0b022c0216ee62f637d724eff2ffce04"
+  },
+  "disk_cap": 6442450944,
+  "request_cap": 450000,
+  "angular_chunk": 180000,
+  "A1_terms": 7607877,
+  "angular_table_sha256": "c0d6160d6e0494c001dfcbf68f0ec3348ab1e54de24745755799f659b284e1c1",
+  "small_resume_validation": {
+    "inputs": 1024,
+    "first_committed_prefix": 399,
+    "final_terms": 16130,
+    "uninterrupted_and_resumed_final_sha256": "576269311e4123f863d83fd7b5f0457b0c428caa38011157818dfe3e48af6f3b"
+  },
+  "powers": [
+    {
+      "status": "done",
+      "input_sha256": "ca5b5a3f5abbfafa629e2842225d4770da4537574b37fe7c2365416ef2d69496",
+      "manifest_binding": "6e357a0ac0427accf374b4877ae7086c6f35ce8352da7a86ed36e20a9f444fef",
+      "manifest_sha256": "f8709054826e0c7a32e2f9abdd82faf42d4bb1b6d2f86a55d747c96e169ff06e",
+      "committed_inputs": 7607877,
+      "committed_pair_words": 1782629181,
+      "flush_commits": 3512,
+      "peak_stage_disk_bytes": 3092543544,
+      "runs": 1,
+      "final_terms": 35347363,
+      "final_sha256": "f03346951ddaca052c8f44cf7bc2c553df933af36afdaf86106a8e64fe06ec53",
+      "power": 2,
+      "stage_cap": 6332416384
+    },
+    {
+      "status": "done",
+      "input_sha256": "f03346951ddaca052c8f44cf7bc2c553df933af36afdaf86106a8e64fe06ec53",
+      "manifest_binding": "ff448dc3758351a1e58ff255a4f58891a15e66cb5bdc76e782ed4c03aa946e9a",
+      "manifest_sha256": "36a5cc0f8275891bdb914646ac6d4a60757a8a17e2c874b38946fa37cf8e3ace",
+      "committed_inputs": 35347363,
+      "committed_pair_words": 1226196342,
+      "flush_commits": 1578,
+      "peak_stage_disk_bytes": 980105556,
+      "runs": 1,
+      "final_terms": 22607600,
+      "final_sha256": "f4a1a7b896fd37bf1e93eb99d6a763dd2c3b33e2901d9c0a82e76e3578d42a3e",
+      "power": 3,
+      "stage_cap": 5908247901
+    }
+  ],
+  "angular_poly_terms": 22598919,
+  "angular_poly_sha256": "e282e6311bc1d019e96ecb782c9a281a32807a504c4b4d1811009dc00fde9082",
+  "scope": "Completed angular polynomial, stopped on cofactor input forecast; no coefficient."
+}

@@ -1,0 +1,11 @@
+# Fifth necessary positive row excludes the pinned 85+117 correction
+
+No correction in the full **125-coordinate pinned family** satisfies the cumulative (A_{85}(A_{85}-32)) equation for the selected ordinary wave. The third and fourth necessary order (+1) evaluations in the ((7,0)) block fix the two directions left by the first two. Their unique witness fits all **122** inherited equations and the **first four** positive evaluations. The fifth evaluation, at active mask **146** and packed exterior word ((0,1,8,9,10,12,13,14,15)), has a nonzero exact target-minus-witness residual.
+
+The three resumed rows have exact affine ranks **2 versus 3**. The weight vector in the receipt kills both remaining directions and reads nonzero on the residual. Together with the exact rank-121 carry and the two independent earlier reads, this gives ranks **125 versus 126** for the combined necessary system, by affine elimination on the complete carry, without materializing the new rows in all 125 columns. The audited residual is negative and has residue 6437 modulo 65521; the exact rational, not its residue, is the certificate.
+
+The third evaluation resumed factor ((1,0)) at native index **94 of 101**, key ((1,228,52656)), coefficient (+2), with the exact 3,406-entry sum and six completed factors reused. Separate signed count-eleven, lower square, and identical-site linear reads are retained for all three new sites. The two reduced directions and affine offset were lifted to the original source order; the scaled sparse heads are archived with their denominators, physical wave, both pole tails, and the undoubled self-plus ((9,1)) normalization.
+
+The single run used **12,589,448 of 15,000,000** work units, including recovery and serialization of the affine source banks. Five necessary evaluations suffice for this exclusion. They do not certify a spanning chart for the whole 24-dimensional block, and the result does not address other sectors or a different trait.
+
+[Checkpoint and separator](p05_full32_cartan_cumulative_85_117_positive70_resume-20261204.json) · [Independent audit and exact residual](p05_full32_cartan_cumulative_85_117_positive70_resume_audit-20261204.json) · [Scaled affine source banks](p05_full32_cartan_cumulative_85_117_positive70_resume-20261204-affine-sources.json.gz).

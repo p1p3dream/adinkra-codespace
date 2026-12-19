@@ -1,0 +1,21 @@
+[6, 6, 6, 6, 2] dim 1 D2 x1
+[7, 7, 5, 5, 1] dim 6 D1 x1
+[7, 7, 5, 5, 3] dim 6 D3 x1
+[7, 7, 7, 3, 1] dim 10 D1 x1
+[8, 6, 6, 4, 0] dim 15 D0 x1
+[8, 6, 6, 4, 2] dim 15 D2 x2
+[8, 8, 4, 4, 2] dim 20 D2 x1
+[8, 8, 6, 2, 0] dim 45 D0 x1
+[9, 5, 5, 5, 1] dim 10 D1 x1
+[9, 5, 5, 5, 3] dim 10 D3 x1
+[9, 7, 5, 3, 1] dim 64 D1 x2
+[10, 6, 4, 4, 0] dim 45 D0 x1
+[10, 6, 4, 4, 2] dim 45 D2 x1
+[10, 6, 6, 2, 0] dim 84 D0 x1
+[11, 5, 5, 3, 1] dim 70 D1 x1
+[12, 4, 4, 4, 0] dim 35 D0 x1
+both shared two-step paths unique via [8, 6, 6, 4, 2]; highest triplet first neighbour [7, 7, 5, 5, 3]
+ordered triple paths {([7, 7, 5, 5, 1], [8, 6, 6, 4, 0]): 1, ([7, 7, 5, 5, 1], [8, 6, 6, 4, 2]): 2, ([7, 7, 5, 5, 3], [8, 6, 6, 4, 2]): 2, ([9, 7, 5, 3, 1], [8, 6, 6, 4, 0]): 2, ([9, 7, 5, 3, 1], [8, 6, 6, 4, 2]): 4, ([9, 7, 5, 3, 1], [8, 8, 6, 2, 0]): 2}
+10 square [35, 45, 20]; no 15
+a planted nonzero lowest component violates raising
+path uniqueness rejects both altered channels

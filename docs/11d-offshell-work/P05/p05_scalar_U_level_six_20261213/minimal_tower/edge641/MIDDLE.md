@@ -1,0 +1,7 @@
+# One-sign cycle capacity at height seven
+
+Use the notation and minimal-cover argument of [TWO-SIGNS](TWO-SIGNS.md). In the 641 inventory take one unit negative label q. For h ≥ 5 the first-jet identity implies exactness at W_h: every D(q)-cycle is a boundary. Hence the ranks d_h of outgoing D(q) obey d_h = dim W_h − d_(h+1). All vertex corrections are below the tested heights. In order 11,10,9,8 the dimensions are 32,512,4128,22529 and the outgoing ranks 32,480,3648,18881. At height seven this allows exactly 18881 cycles.
+
+If the two-plane contains T₀=Ω⊗u, its four contractions span Λ⁴V⊗V. The middle flattening of Ω has full rank 1820: [sign blocks](middle.log) at 65521 and [direct elimination](middle_audit.log) at 32003. For the latter one builds the entries directly from disjoint four-subsets with the exterior sign. These are actual vectors in the dual head embedding, not just graded symbols. Thus already 16 choose(15,4)=21840 independent cycles are present, 2959 too many. In general a joint four-contraction image here of dimension above 18881+16 choose(15,3)=26161 is impossible.
+
+This test alone does not eliminate all two-planes. The diagnostic [pair](pair.log) uses the grade-3 top and eight times the grade-0 top minus the grade-1 and grade-4 tops, suggested by [kernel coordinates](kernels.log). A rank modulo a prime is not used as an upper bound. The opposite charge test avoids any such inference.

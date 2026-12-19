@@ -1,0 +1,11 @@
+# Exact separator for the pinned saturated 85 correction
+
+**The pinned grade-five correction has no solution.** With \(A=4C_2-85\), the first 13 constant count-five, radical-lambda-degree-zero rows separate \(Ay\) from \(AD(F)\) when joined to the preserved 104 rows. The exact rational ranks of the resulting 117-by-125 coefficient matrix and its target augmentation are **91 and 92**. The stored dual annihilates all 125 columns, including both pole tails, and reads nonzero on the physical target.
+
+The independent audit checks the original common substitution and all 43 independent homogeneous directions, then applies the new rows to that full affine family. Its projected ranks are 9/9 after the first 12 new rows and **9/10** after the thirteenth. The decisive site is `[5,0,61,[0,1,2,4,8,9,10,11,12,13,14]]` in the stored chart. The exact dual has 92 nonzero weights. Its target value and all weights are in the JSON; dividing the dual by that nonzero value gives target read one.
+
+The target chart has 16 genuine ideal coordinates, certified by a full-rank evaluation matrix. The three coordinates after the separator were not read. The coefficient computation reused all saved count-five and count-seven banks in order, with the same 125 IDs. Each new row evaluates the 34 count-five and 55 count-seven sources plus both pole tails; the other 34 source slots have zero support at this order. No original physical row was replayed. The unchanged 15,000,000-work cap was not reached: 5,659,249 units for target basis construction and 265,339 for contractions, totaling 5,924,588.
+
+The [one-gauge parameterization](p05_full32_cartan_85_joint_parameterization-20261204.md) covers the full homogeneous pinned correction domain, not only an ansatz for the first jets. Any solution of the full saturation equation would also satisfy the sealed rows, so neither the unread constant rows nor any positive-order rows can remove the obstruction. This does not test other eigenvalues, other momentum charts, or a kinetic pairing.
+
+[Exact rows and separator](p05_full32_cartan_85_joint_constant_r0-20261204.json) · [Independent rational audit](p05_full32_cartan_85_joint_constant_r0_audit-20261204.json).

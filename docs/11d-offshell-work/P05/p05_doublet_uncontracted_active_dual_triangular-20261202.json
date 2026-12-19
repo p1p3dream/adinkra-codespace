@@ -1,0 +1,79 @@
+{
+  "schema": "p05-six-active-dual-triangular-control-v1",
+  "common_gram_sha256": "b17873923b2b943be41cd80e21b5a87205ada4004582ce7eb680699720a53dcc",
+  "saved_return_sha256": "8071cd4ba4cfba75c8f0ae0cc0710e98ebe80a79d2f51b4c298908305bdcdf48",
+  "one_compensated_U": "U_ik=V_i F_k^U for i<k, U_ki=-U_ik",
+  "G_rank": 278,
+  "same_input_slot_square_blocks_zero": 64,
+  "diag_by_charge": [
+    {
+      "charge": 0,
+      "nonzero_upper_slot_cross_blocks": 0,
+      "full_square_passes": true
+    },
+    {
+      "charge": 1,
+      "nonzero_upper_slot_cross_blocks": 6,
+      "full_square_passes": false
+    },
+    {
+      "charge": 2,
+      "nonzero_upper_slot_cross_blocks": 11,
+      "full_square_passes": false
+    },
+    {
+      "charge": 3,
+      "nonzero_upper_slot_cross_blocks": 15,
+      "full_square_passes": false
+    },
+    {
+      "charge": 4,
+      "nonzero_upper_slot_cross_blocks": 18,
+      "full_square_passes": false
+    },
+    {
+      "charge": 5,
+      "nonzero_upper_slot_cross_blocks": 20,
+      "full_square_passes": false
+    },
+    {
+      "charge": 6,
+      "nonzero_upper_slot_cross_blocks": 21,
+      "full_square_passes": false
+    },
+    {
+      "charge": 7,
+      "nonzero_upper_slot_cross_blocks": 21,
+      "full_square_passes": false
+    }
+  ],
+  "first_failure": {
+    "square_charge": 1,
+    "detector_slots": [
+      0,
+      2
+    ],
+    "form_cell": [
+      0,
+      2
+    ],
+    "residual": "862*I/9"
+  },
+  "auxiliary_fibre_count": {
+    "ordinary": [
+      44,
+      80
+    ],
+    "auxiliary": [
+      556,
+      704
+    ],
+    "total": [
+      600,
+      784
+    ],
+    "mismatch": 184,
+    "strict_n8_completion_on_fixed_raw_roster": false
+  },
+  "scope": "test of one explicit U only, not a no-go for free U in this block"
+}

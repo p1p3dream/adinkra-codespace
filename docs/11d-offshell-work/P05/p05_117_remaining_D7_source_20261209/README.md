@@ -1,0 +1,33 @@
+# An exact complement to the degree-seven triple-Hodge direction
+
+In the split charge frame the degree-seven, geometry-plus highest-weight space for the 210 has dimension two. An exact rational basis v0,v1 was constructed on 13,258 allowed coordinates. Its two identity rows are (exterior mask, vector leg, vector leg, geometric spin mask) (63617,0,9,7) and (63624,0,9,1). Sparse elimination gives nullity two modulo 65521; both rational columns satisfy all 35,758 integer equations and their exact identity minor proves independence. Thus the rational kernel has precisely dimension two.
+
+Construct the Spin(10)-equivariant triple-Hodge map with the fixed signed exterior ordering. In the declared split normalization its image at the highest input is **6v0 + 54v1**. This identity was verified on all 13,258 coordinates, with a signed degree-one control. At the two identity rows, triple-Hodge and v1 therefore have determinant 6. The overall highest-input scale is not a pinned native coefficient; using compact-highest rather than Spin(10)-highest input does not change the equivariant multiplicity line.
+
+This supplies an abstract independent source, not a rank-15 pole condition or an ordinary physical read. The second column still needs genuine selected-copy transport including its opposite deck mate and signed normalization. At an independent site, only the actual signed physical responses can certify a pole-rank gain.
+
+[Exact source and independent rational checks](abstract-source-certificate.tar.gz), SHA-256 e26cb51a1a87a35ff59b1645e6ab0ef3f6b856c9658cb2ed5b2c2d84d2200b82.
+[Triple-Hodge transport and comparison](abstract-HHH-transport.tar.gz), SHA-256 c3d9049fd7abc63b52d5c689be5714b202db8c76d091fe171139fc972ced2472.
+
+The separate [split exterior identity](abstract-LHH-identity.tar.gz) checks that the LHH word is minus HHH on its full split source, not just that nine residues have the same ratio. LHH is therefore not proposed as the independent source.
+
+## Finite next test (conditional, not a measurement)
+
+Let A be the genuine retained 13-column square, whose determinant is 61590 modulo 65521. For each remaining physical column j, subtract the unique combination of the thirteen old columns that agrees on the thirteen retained rows. For j=14 the [normalized vector is frozen](../p05_117_c35_five_row_prefix_20261209/thirteen-row-update.json); a native, signed, correctly descended column 15 must still be bound and normalized on the same rows. The positive abstract determinant above cannot replace this.
+
+There are [two independent admissible test positions](../p05_117_c35_five_row_prefix_20261209/witness14/independent-pair.json). In that order, put the actual signed responses of the two normalized columns in a two-by-two matrix S. The full determinant on these fifteen rows would be 61590 times det(S) modulo 65521. Equivalently, a nonzero first entry S11 alone proves rank at least fourteen; subtracting (S12/S11) times column 14 from column 15 clears that row, without refitting the retained thirteen. A second nonzero residual would prove rank fifteen. A zero residual on either isolated test is not a global relation. No value of S is supplied by the target certificate, and no additional physical read is authorized by this plan.
+
+[Native operator construction](native-operator-packet.tar.gz), SHA-256 83284e0129e61497df0ae12aadd70d45e0692319085766c3aadf4a6792b7ba6b. It reconstructs the geometric source in the pinned reference frame with 56,212 signed terms and exact checks of both chiral charge frames. Its degree-nine mate is prescribed by conjugating the whole operator, including the input and charge polarizations. This is a reference-norm operator recipe, not a physical pole value. Do not confuse the determinant 6 in the abstract normalization with the terminal 1/112 normalization.
+
+**Odd descent.** For this common pinned normalization use the rational half-trace (v1+σv1)/2. The two geometric-plus pivot columns after descent are (3,27) and (0,1/2), with determinant 3/2. This fixes the previously open choice for the normalized word. R_n sends X5,Y5 to 2Y5,X5/2, as does σ; their composition fixes the ordered letters and has a common scalar on the unique degree-one parent. The compact conversion contributes the same rational factor (64rt)·rt = −64 to both recipes. The sign −1 is supplied by the archived signed HHH reflection/conjugation control, not guessed from the two numeric pivots. The bundled Rust check takes that sign as an input; it does not independently rederive the operator identity.
+
+**Scope correction to the [descent bundle](signed-odd-descent.tar.gz):** only the *odd-count projection* of the anti-trace vanishes. The unprojected anti-trace is generally nonzero, since it involves different Fock degrees. Bundle SHA-256 310e4a13ad653c9804ca5451815cffa8a658bea53f263ce7b32627731cd06930. No physical contraction or physical pole rank is certified here.
+
+**Native sign correction.** For each literal creator or dual, the parity operator obeys
+\(S O(c) S = -O(-c)\), not the positive per-letter identity. Each of the two words being compared has seven creators and one dual. The eight minus signs cancel, so the half-trace prescribed above is unchanged. The [signed transcript](signed-native-conjugation.tar.gz) checks all 32 letters, 56,212 packet rows and the one-dimensional parent. It was independently replayed using the Rust sources. The absolute parent sign still uses the archived signed HHH control; this is not a fresh computation of the opposite physical parent. SHA-256: `dba161f7e8263b59b6ced3aaa9a19ebc0dcedbaa56229ac37318654ebb7507a3`.
+
+The [column 15 reduction](column15-reduction/HANDOFF.md) inventories the archived raw inputs on all 13 retained rows and separates them from the still-missing signed physical responses. After eliminating the same first 13 columns from both new columns, the remaining test is a two-by-two determinant. This reduction does not require that site 1401 be a pivot.
+
+**Physical degree-one input.** The [compact 84 audit](compact84-spectral-control/README.md) recovers the contracted vacuum on the archived native lambda chart. Two methods agree on the complete 13,178-entry sparse table for the highest input and its center mate. The corrected old120 projector control is 23655. This does not measure a column-15 pole.
+
+**Completion:** the [retained ledger](retained-parallel-evaluation/ledger/frozen-13.json) and [held-out determinant](held-out-test/minor.json) supersede the preparation status above. The fifteenth pole minor is 41493 modulo 65521. See the [result and its scope](../p05_117_fifteenth_pole_minor_20261209.md).

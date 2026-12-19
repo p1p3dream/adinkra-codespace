@@ -1,0 +1,88 @@
+{
+  "schema": "p05-full32-cartan-changed-vector-complex-v1",
+  "first_normal_sha256": "d10ab264e15c3116f062d900b782253e9d4c7d9cdb339e2b9494edd0c2b8a818",
+  "order_two_sha256": "46e1fa354422481f6881a5a584f2d8b6d43ca010dd4db1057ef142e619bf7b77",
+  "rotation_sha256": "84d2736dbfd4e3f4fd9474a0f5aae8f798376a73beb05c094d30c14c89246bf5",
+  "null_cartan_point": [
+    [
+      0,
+      1
+    ],
+    [
+      24,
+      1
+    ]
+  ],
+  "support": {
+    "z": 524,
+    "u": 7486,
+    "omega": 4602
+  },
+  "evaluation_sha256": {
+    "z": "442f1a201c8c1b9bde92f296f1835182d2e55c7ba8c0596e1f98e88640733f49",
+    "u": "bb4fb3431ca506af22954c7db2c77b9e64bced9e1aecb63b4e4ea8bc6d472130",
+    "omega": "de931e46d3f199d268ec23276e2e45746fd1f285140897bb1f7a27c881054ed7"
+  },
+  "verified_Cartan_coefficients": {
+    "d0_z": 0,
+    "d0_u_plus_D_z": 0,
+    "D_u_equals_omega": true,
+    "d0_omega": 0,
+    "D_omega": 0
+  },
+  "literal_order_two_detector_on_omega": "1",
+  "coefficient_section_projectors": {
+    "2": {
+      "possible_casimir_eigenvalues": [
+        "0",
+        "10",
+        "18",
+        "24",
+        "28",
+        "30"
+      ],
+      "projector_coefficients_ascending": [
+        "0",
+        "7/5",
+        "-587/1800",
+        "577/21600",
+        "-1/1080",
+        "1/86400"
+      ]
+    },
+    "3": {
+      "possible_casimir_eigenvalues": [
+        "55/4",
+        "99/4",
+        "135/4",
+        "163/4",
+        "183/4",
+        "195/4"
+      ],
+      "projector_coefficients_ascending": [
+        "-32483781/458752",
+        "7680739/573440",
+        "-3072161/3225600",
+        "11147/345600",
+        "-127/241920",
+        "1/302400"
+      ]
+    }
+  },
+  "chain_identities": {
+    "dh_equals_delta_squared_g": true,
+    "d_squared_E_and_S_zero": true,
+    "chain_map_to_A_on_E_and_S": true
+  },
+  "h0": {
+    "ghost": 3,
+    "radical_count": 2,
+    "connecting_input": "minus literal z"
+  },
+  "g0": {
+    "ghost": 4,
+    "radical_count": 6,
+    "connecting_input": "literal omega"
+  },
+  "scope": "Pinned trait and tested compact vector summand; no global completion."
+}

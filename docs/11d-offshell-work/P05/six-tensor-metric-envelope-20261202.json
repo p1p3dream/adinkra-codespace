@@ -1,0 +1,38 @@
+{
+  "schema": "p05-six-tensor-metric-envelope-v1",
+  "field": "Q(i)",
+  "support_only_cases": {
+    "all_metric_and_native_tensor_inputs": {
+      "support_rank": 26,
+      "silent_input_dimension": 18,
+      "old_generated_odd": 64,
+      "exact_Hom_dimensions": [
+        26,
+        16
+      ],
+      "stacked_odd_rank": 64,
+      "stacked_even_rank": 18
+    },
+    "also_all_remaining_scalars": {
+      "support_rank": 28,
+      "silent_input_dimension": 16,
+      "old_generated_odd": 48,
+      "exact_Hom_dimensions": [
+        10,
+        0
+      ],
+      "stacked_odd_rank": 48,
+      "stacked_even_rank": 16
+    }
+  },
+  "fixed_tensor_plus_arbitrary_metric_test": {
+    "pure_form_inputs": 32,
+    "generated_odd": 88,
+    "exact_Hom_dimensions": [
+      20,
+      16
+    ],
+    "stacked_odd_rank": 40,
+    "stacked_even_rank": 12
+  }
+}

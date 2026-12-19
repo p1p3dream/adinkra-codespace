@@ -1,0 +1,13 @@
+restriction shortfall {[1, 1, 1, 1]: 1, [2, 0, 0, 0]: 1, [2, 2, 0, 0]: 1, [2, 2, 2, 0]: 1, [2, 2, 2, 2]: 1, [3, 1, 1, 1]: 2, [3, 3, 1, 1]: 1, [4, 2, 0, 0]: 1, [4, 2, 2, 0]: 1} extra 1784
+need [2, 0, 0, 0] 1 cheapest (10, 2, [2, 0, 0, 0, 0]) price 10
+need [2, 2, 0, 0] 1 cheapest (45, 3, [2, 2, 0, 0, 0]) price 45
+need [2, 2, 2, 0] 1 cheapest (120, 4, [2, 2, 2, 0, 0]) price 120
+need [2, 2, 2, 2] 1 cheapest (210, 5, [2, 2, 2, 2, 0]) price 210
+need [4, 2, 0, 0] 1 cheapest (320, 13, [4, 2, 0, 0, 0]) price 320
+need [4, 2, 2, 0] 1 cheapest (945, 14, [4, 2, 2, 0, 0]) price 945
+parity 0 pays 945
+need [1, 1, 1, 1] 1 cheapest (32, 1, [1, 1, 1, 1, 1]) price 32
+need [3, 1, 1, 1] 2 cheapest (288, 7, [3, 1, 1, 1, 1]) price 288
+need [3, 3, 1, 1] 1 cheapest (1120, 8, [3, 3, 1, 1, 1]) price 1120
+parity 1 pays 1120
+total 488332

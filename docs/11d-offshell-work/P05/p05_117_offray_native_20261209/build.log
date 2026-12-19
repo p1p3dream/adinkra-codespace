@@ -1,0 +1,8 @@
+warning: unused import: `BTreeSet as S`
+ --> src/main.rs:5:39
+  |
+5 | use std::{collections::{BTreeMap as M,BTreeSet as S},fs,process::Command};
+  |                                       ^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+

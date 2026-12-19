@@ -1,0 +1,434 @@
+{
+  "schema": "p05-metric-corrected-b8-two-seed-span-v1",
+  "bound_corrected_source_sha256": "6f931acbb98a6a99d8dfe4a46eea11722f8bbeb7d2c22860c4b373f2522e3d6f",
+  "bound_chart_sha256": "6c8ff3d1e5bef3e3225a8086de07fb87ad3dabc65b4b250bfa1470c8a2c828cc",
+  "scale": "20*3448023220224000 times unrescaled source; columns of -K partial_v \u03a60/4",
+  "prime": 65521,
+  "sqrt_minus_one": 24297,
+  "columns": [
+    "trace",
+    "transverse"
+  ],
+  "chart_M": [
+    [
+      19782,
+      15137
+    ],
+    [
+      5191,
+      53034
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      18802,
+      36067
+    ],
+    [
+      35457,
+      25855
+    ],
+    [
+      38618,
+      7022
+    ],
+    [
+      7516,
+      42677
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      3262,
+      4069
+    ],
+    [
+      34348,
+      41002
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      61934,
+      18974
+    ],
+    [
+      37706,
+      18547
+    ],
+    [
+      19634,
+      46824
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1482,
+      58681
+    ],
+    [
+      30594,
+      61928
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      59622,
+      36920
+    ],
+    [
+      55630,
+      18465
+    ],
+    [
+      1099,
+      49965
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      58523,
+      11371
+    ],
+    [
+      42733,
+      35613
+    ],
+    [
+      33310,
+      57743
+    ],
+    [
+      47843,
+      19502
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      30594,
+      61928
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      632,
+      40809
+    ],
+    [
+      4034,
+      7225
+    ],
+    [
+      33310,
+      57743
+    ],
+    [
+      1099,
+      47260
+    ],
+    [
+      52533,
+      33701
+    ],
+    [
+      47843,
+      19502
+    ],
+    [
+      28060,
+      48542
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      53609,
+      50996
+    ],
+    [
+      56097,
+      5777
+    ]
+  ],
+  "corrected_r": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    64470,
+    1521,
+    0,
+    53314,
+    42758,
+    0,
+    6718,
+    46974,
+    7750,
+    0,
+    6840,
+    3593,
+    62224,
+    58121,
+    37890,
+    15556,
+    0,
+    0,
+    37512,
+    18498,
+    7778,
+    46019,
+    0,
+    3593,
+    0,
+    24712,
+    913,
+    7778,
+    18261,
+    57512,
+    46019,
+    16979,
+    34409,
+    20496,
+    53252
+  ],
+  "J_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "diagonal_rank": 2,
+  "diagonal_pivot_rows": [
+    0,
+    1
+  ],
+  "diagonal_pivot_cols": [
+    0,
+    1
+  ],
+  "diagonal_ordered_minor": 45369,
+  "rank": 2,
+  "pivot_rows": [
+    0,
+    1
+  ],
+  "pivot_cols": [
+    0,
+    1
+  ],
+  "ordered_minor": 45369,
+  "augmented_rank": 3,
+  "augmented_rows": [
+    0,
+    1,
+    7
+  ],
+  "augmented_cols": [
+    0,
+    1,
+    2
+  ],
+  "augmented_ordered_minor": 16469,
+  "character_zero_span_upper_bound": 2,
+  "diagonal_preserving_image_dimension": 0,
+  "exact_gaussian_separating_rows": [
+    0,
+    1,
+    7
+  ],
+  "exact_gaussian_pivot_and_probe_entries": [
+    [
+      [
+        0,
+        -73557828698112000
+      ],
+      [
+        0,
+        248257671856128000
+      ]
+    ],
+    [
+      [
+        8173092077568000,
+        0
+      ],
+      [
+        6129819058176000,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        -88780212692582400
+      ],
+      [
+        0,
+        324114182701056000
+      ]
+    ]
+  ],
+  "exact_gaussian_separating_coefficients": [
+    [
+      0,
+      3193221698613338517096785510400000
+    ],
+    [
+      -1800766619800481448502021324800000,
+      0
+    ],
+    [
+      0,
+      -2479928991274528442381500416000000
+    ]
+  ],
+  "exact_gaussian_separation_on_r": [
+    -435903471117563561108562616434425760369868800000000,
+    0
+  ],
+  "separation_mod_prime": 16469,
+  "tested_next_constructors": [
+    {
+      "gamma_rank": 1,
+      "seed": "transverse",
+      "rank": 3
+    }
+  ],
+  "next_independent": {
+    "gamma_rank": 1,
+    "seed": "transverse",
+    "chart_column": [
+      47564,
+      10104,
+      0,
+      14864,
+      1213,
+      24629,
+      1472,
+      32857,
+      29593,
+      64687,
+      30026,
+      28626,
+      39582,
+      50109,
+      60264,
+      19481,
+      57526,
+      38301,
+      44005,
+      29265,
+      58122,
+      51506,
+      14627,
+      19385,
+      49863,
+      34828,
+      10729,
+      33072,
+      57806,
+      31691,
+      32019,
+      35666,
+      21097,
+      64097,
+      42974,
+      10933,
+      18903,
+      10801,
+      49108,
+      62224,
+      1144,
+      50329
+    ],
+    "rank": 3,
+    "rows": [
+      0,
+      1,
+      3
+    ],
+    "columns": [
+      0,
+      1,
+      2
+    ],
+    "ordered_minor": 22684,
+    "diagonal_rank": 3,
+    "diagonal_minor_rows": [
+      0,
+      1,
+      3
+    ],
+    "diagonal_minor_cols": [
+      0,
+      1,
+      2
+    ],
+    "diagonal_ordered_minor": 22684,
+    "convention": "sum with Lorentz metric factors: (v^T C \u0393 \u03b8) (\u0393\u03b8)^a \u2202_lambda_a \u03a6; rank two on unordered pairs"
+  },
+  "scope": "Exact exclusion for two-seed span only. No full B8 membership, angular replay or A6/Y5 changes.",
+  "additional_longitudinal_integer_intertwiner_counts": {
+    "0,2": {
+      "BFt": 2601984,
+      "J": 65421312,
+      "BF": 2601984,
+      "HF": 5947392,
+      "HB": 8049888,
+      "Qg": 67584,
+      "H2": 383328,
+      "H3": 5808
+    },
+    "1,2": {
+      "BFt": 2601984,
+      "J": 65421312,
+      "BF": 2601984,
+      "HF": 5947392,
+      "HB": 8049888,
+      "Qg": 67584,
+      "H2": 383328,
+      "H3": 5808
+    }
+  },
+  "generators_reason": "Eight transverse adjacent planes and (0,2),(1,2) generate the full complex Lorentz Lie algebra.",
+  "both_seeds_fixed_by_01_boost": true,
+  "next_covariant_certified_allowed_types": [
+    "scalar",
+    "symmetric traceless"
+  ]
+}

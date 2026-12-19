@@ -1,0 +1,14 @@
+# Exact 28-rotation rule for the global projector between invariant tensors
+
+Let H be compact Spin(9) times the longitudinal Spin(2). For two H-fixed vectors s,t in the twelve-spinor primitive sector, put f(g)=<s,g t>. Zero boost weight becomes Spin(2) invariance in the compact form. Neither a lone point-evaluation tensor nor a lone monomial is automatically H-fixed.
+
+Let U be the 2 by 2 longitudinal submatrix of the compact vector rotation g. The relevant matrix coefficients are polynomials in u=tr(U^t U) and v=det U of total degree at most six. Indeed only integral two-row types (a,b) with a<=6 occur in these H-fixed matrix elements. Each occurs in vector tensor degree a+b<=12. Right transverse invariance allows the coefficient to be written in the two transported frame columns: the invariant tensors of the transverse orthogonal group contract pairs, and a transverse volume tensor, if present in this two-row tensor representation, vanishes by its nine-fold alternation. Orthogonality eliminates paired complementary-column indices. The same left transverse invariance contracts the transverse parts of the two frame columns into their Gram, 1-U^t U. Independent longitudinal rotations on the two sides leave precisely the invariants u and v: in complex SO(2) weight coordinates the invariant monomials are products of the two pairings of opposite joint weights. Both invariants have vector degree two. Equivalently take the SO(9) invariant in the two-row Schur realization using two auxiliary vectors, so no volume tensor on nine distinct vectors is possible.
+
+For C the positive quadratic Casimir, direct differentiation by the left plane rotations gives C U_ai=10 U_ai and the carré du champ on two entries is delta_ab delta_ij - U_bi U_aj. Consequently the radial operator is
+
+    (22u-8) d_u +18v d_v
+    +4(u²-u-2v²) d_uu +(4uv-8v) d_uv +(2v²-u) d_vv.
+
+The checker builds this 28-dimensional polynomial action, interpolates the spectral projector onto 0,18,22,40, and evaluates at identity (u,v)=(2,1). Its final rational weights express the resulting linear functional as 28 evaluations. At a saved pair of half-angle tangents (t,h), rotate two disjoint longitudinal/transverse planes so U=diag((1-t²)/(1+t²),(1-h²)/(1+h²)). Modular elimination selects independent nodes only; the final interpolation is verified exactly on every monomial. Extra eigenvalues on the polynomial enclosure need not occur in the actual spin module.
+
+Thus a scalar Gram entry between actual invariant adjoint sources is a fixed weighted sum of 28 ordinary rotated overlaps, with no expanded Casimir powers. This proves a contraction rule, not that any physical overlap has been evaluated, or that the target is in the image. A compact-form intertwiner and the correct harmonic/Fischer pairing are still necessary to supply the actual overlaps.

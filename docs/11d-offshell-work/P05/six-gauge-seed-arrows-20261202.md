@@ -1,0 +1,16 @@
+# How much of the ordinary off-shell field space do the partner potentials reach?
+
+There is now a positive local map for the partner **potentials and gauges**: [the split gauge chain](p05_doublet_partner_gauge_chain-20261202.md) keeps four one-forms and two two-forms independently, with a left inverse commuting with the actual gauge and reducibility maps. No duality equation or inverse derivative is required to define it. The extra axis forces additional components for this fixed constant inclusion. The question here is whether these field spaces themselves stay invariant under the ordinary reduced transformations before imposing the field equations.
+
+Starting with the checked bosonic inclusion J and external Rarita inclusion R (no matter spinor inserted by hand), project to the ordinary gauge quotient in the nonzero-time chart. Start from X=im J and U=im R there. In each step adjoin all eight fermion-to-boson images of U to X and all eight boson-to-fermion images of X to U, using the previous spaces in both updates. Stop on equality of both ranks. The arrows descend through the actual gauges. These are exact span calculations with the reduced arrows, **not** a test that these arrows obey the off-shell algebra.
+
+| Starting potential/gauge chain | Timelike test covectors (p0,p1,p7) | Ordinary quotient coordinates reached by layer |
+|---|---|---|
+| Five-axis slice | (1,0,0), (2,1,0) | 28\|32 → 28\|56 → 30\|56, stable |
+| Six-axis constant gauge extension | (1,0,0), (2,1,1) | 40\|40 → 40\|80 → 44\|80, stable |
+
+The seeds are different even at the common pure-time point. The six-axis seed contains four 6D gauge vectors, two 6D gauge two-forms and the 48 raw external vector-spinor components, minus their actual gauge directions. It happens to have 40 coordinates of each parity after quotient, but in one step the fixed transformations reach all 80 ordinary fermionic coordinates. In the second they reach all 44 ordinary bosonic coordinates, bringing in the four missing scalar slots. Consequently there is no smaller old pre-Euler subspace stable under these arrows containing this fixed seed at either tested momentum. This statement counts ordinary fields modulo gauge, not physical waves or auxiliary modes; it neither excludes a different embedding nor constructs a representation on 44|80.
+
+**Next constructive gate for an enlarged model:** name the extra fermionic fields, their independent gauges or regular algebraic elimination, and their actual transformations from the retained bosons. On a chosen ordinary bosonic section write those eight new rows as a_i and stack each above or below f_i consistently. Apply the [shared embedding test](six-full-signed-clifford-embedding-20261202.md) to the concatenated augmented arrows. Even if they do not span all fermions, the projections into simple summands must jointly be injective on their generated fermionic span. A dimension count or a row redefinition a_i=L f_i common to all eight does not supply new directions. Passing this gate would still leave the other arrows, kinetic and local gauge identities to establish.
+
+[Exact rank history](six-gauge-seed-arrows-20261202.json) and [checker](../../../scripts/offshell11/p05_six_gauge_seed_arrows.py).

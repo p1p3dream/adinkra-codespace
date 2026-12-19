@@ -1,0 +1,446 @@
+{
+  "cap": 15000000,
+  "coefficient": 60842,
+  "control_passed": true,
+  "eligible_direct_traceless_ids": [
+    [
+      "symmetric_traceless",
+      "22111",
+      0,
+      5
+    ],
+    [
+      "symmetric_traceless",
+      "22111",
+      0,
+      6
+    ],
+    [
+      "symmetric_traceless",
+      "22111",
+      1,
+      3
+    ],
+    [
+      "symmetric_traceless",
+      "22111",
+      1,
+      5
+    ],
+    [
+      "symmetric_traceless",
+      "22111",
+      1,
+      6
+    ],
+    [
+      "symmetric_traceless",
+      "22000",
+      0,
+      0
+    ],
+    [
+      "symmetric_traceless",
+      "22000",
+      0,
+      1
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      3
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      4
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      5
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      6
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      7
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      8
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      9
+    ]
+  ],
+  "functional": [
+    8099,
+    23010,
+    28776,
+    15519,
+    24921,
+    37524,
+    713,
+    34874,
+    54082,
+    5356,
+    56998,
+    60437,
+    45353,
+    12801,
+    13630,
+    27712,
+    29025,
+    4057,
+    14650,
+    15678,
+    61848,
+    16391,
+    17603,
+    17761,
+    28059,
+    3121,
+    44747,
+    58368,
+    50245,
+    8803,
+    21511,
+    19521,
+    23140,
+    57837,
+    19330,
+    1,
+    36746,
+    17699
+  ],
+  "moves": 93340,
+  "natural_append_sign": 1,
+  "no_full_block_replay": true,
+  "no_top_source_replay": true,
+  "parent": "6e613e6140b1c0f3239d934087a230ef4a255c005a1081c6dc9256c51cc2076d",
+  "pivot": {
+    "corrected": 24255,
+    "id": [
+      "scalar",
+      "21111",
+      0
+    ],
+    "normalization": {
+      "copy_normalization": "archived_scalar",
+      "left": "0c00a194b73fe304fbc6b3a2bb004432a04ca15b599027fae453d514a7585b57",
+      "right": "e37ccdef6289fe26e74ef2ab861ddc598e4ca204c16236f27428c0223957583e"
+    },
+    "proof": {
+      "left": {
+        "moves": 36527,
+        "nodes": 6,
+        "peak": 7884
+      },
+      "moves": 93340,
+      "native_norm_check": 3042,
+      "right": {
+        "moves": 415,
+        "norm_inverse": 35259,
+        "paths": 6,
+        "peak": 215
+      },
+      "shared_left_indices": [
+        0
+      ]
+    },
+    "raw": 43077,
+    "raw_basis_indices": [
+      0,
+      0
+    ],
+    "top_subtraction": 18822,
+    "top_terms": [
+      [
+        [
+          "scalar",
+          "22222",
+          0
+        ],
+        42841,
+        26023
+      ],
+      [
+        [
+          "scalar",
+          "22211",
+          0
+        ],
+        3780,
+        0
+      ],
+      [
+        [
+          "scalar",
+          "22111",
+          0
+        ],
+        64009,
+        0
+      ],
+      [
+        [
+          "scalar",
+          "22111",
+          2
+        ],
+        59975,
+        0
+      ],
+      [
+        [
+          "scalar",
+          "22111",
+          3
+        ],
+        50398,
+        0
+      ],
+      [
+        [
+          "scalar",
+          "22100",
+          0
+        ],
+        45363,
+        20633
+      ]
+    ]
+  },
+  "preflights": [
+    {
+      "compressed_packets": 4,
+      "descendant_nodes": 6,
+      "highest": "21111",
+      "polynomial_packet_digest": "d43aa663a3132e5a457f07d7a29bac840b034f3b4ea836e670071ec8515f76a1",
+      "prep_moves": 5714,
+      "type": "scalar",
+      "weighted_exterior": 5474
+    }
+  ],
+  "prime": 65521,
+  "prior_charged_moves": 50684,
+  "prior_failed_attempt": {
+    "detail": "AssertionError()",
+    "phase": [
+      "left",
+      "scalar",
+      "21111",
+      0
+    ]
+  },
+  "reads": [
+    {
+      "corrected": 0,
+      "id": [
+        "scalar",
+        "22000",
+        0
+      ],
+      "normalization": {
+        "copy_normalization": "archived_scalar",
+        "left": "39b8b7776578e65f2ecd5d69bf91f00e9d65d702ab5fc467531eaa384594ff54",
+        "right": "af5d963c2132cffe12eb4f5bd1adaba6ca267a18b85cf820e969f58e26f0a99e"
+      },
+      "proof": {
+        "left": {
+          "moves": 4680,
+          "nodes": 2,
+          "peak": 3723
+        },
+        "moves": 8028,
+        "right": {
+          "moves": 60,
+          "norm_inverse": 20268,
+          "paths": 2,
+          "peak": 92
+        },
+        "shared_left_indices": [
+          0
+        ]
+      },
+      "raw": 16170,
+      "raw_basis_indices": [
+        0,
+        0
+      ],
+      "top_subtraction": 16170,
+      "top_terms": [
+        [
+          [
+            "scalar",
+            "22222",
+            0
+          ],
+          12096,
+          26023
+        ],
+        [
+          [
+            "scalar",
+            "22211",
+            0
+          ],
+          63505,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22111",
+            0
+          ],
+          40119,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22111",
+            2
+          ],
+          11693,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22111",
+            3
+          ],
+          27721,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22100",
+            0
+          ],
+          15119,
+          20633
+        ]
+      ]
+    },
+    {
+      "corrected": 24255,
+      "id": [
+        "scalar",
+        "21111",
+        0
+      ],
+      "normalization": {
+        "copy_normalization": "archived_scalar",
+        "left": "0c00a194b73fe304fbc6b3a2bb004432a04ca15b599027fae453d514a7585b57",
+        "right": "e37ccdef6289fe26e74ef2ab861ddc598e4ca204c16236f27428c0223957583e"
+      },
+      "proof": {
+        "left": {
+          "moves": 36527,
+          "nodes": 6,
+          "peak": 7884
+        },
+        "moves": 93340,
+        "native_norm_check": 3042,
+        "right": {
+          "moves": 415,
+          "norm_inverse": 35259,
+          "paths": 6,
+          "peak": 215
+        },
+        "shared_left_indices": [
+          0
+        ]
+      },
+      "raw": 43077,
+      "raw_basis_indices": [
+        0,
+        0
+      ],
+      "top_subtraction": 18822,
+      "top_terms": [
+        [
+          [
+            "scalar",
+            "22222",
+            0
+          ],
+          42841,
+          26023
+        ],
+        [
+          [
+            "scalar",
+            "22211",
+            0
+          ],
+          3780,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22111",
+            0
+          ],
+          64009,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22111",
+            2
+          ],
+          59975,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22111",
+            3
+          ],
+          50398,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22100",
+            0
+          ],
+          45363,
+          20633
+        ]
+      ]
+    }
+  ],
+  "resumed_control_checkpoint": "770a797ff1b19e7491d9dbdc1b65bd6bbd4c55fae0c16a6964bdc12634b1a865",
+  "rss_bytes": 152944640,
+  "schema": "p05-d9-final80-direct-batch-v1",
+  "seconds": 0.5963057500048308,
+  "target_residue": 58748,
+  "unit79": 20923,
+  "unit80": 27220,
+  "unreported_already_contracted_ids": []
+}

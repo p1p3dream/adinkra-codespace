@@ -1,0 +1,92 @@
+{
+  "schema": "p05-six-dirac-dressed-quadratic-ward-v1",
+  "coefficients": "old actual form Euler and opposite signed native Dirac pairing; untilted",
+  "prior_receipts": {
+    "p05_doublet_dilatino_vector_candidate-20261202.json": "f6b92aca1caef45a2107ac95e94f35b7ae8f117c00213af14bdb3d1e6747dccd",
+    "p05_doublet_euler_dressed_ward-20261202.json": "3942a929bd4b52c53b8bc96c530be1b943abdbb8c1a8a006eae753e92b550923"
+  },
+  "polynomial_reciprocal": {
+    "raw_form_dimension": 44,
+    "literal_form_euler_scalar": "1",
+    "paired_form_rank": 44,
+    "native_dirac_unit_ranks": [
+      32,
+      32
+    ],
+    "algebraic_pair_rank_per_sign": 64,
+    "weighted_native_field_order": [
+      "chi_prime_plusroot",
+      "lambda_plusroot",
+      "chi_prime_minusroot",
+      "lambda_minusroot"
+    ],
+    "opposite_volume_gamma_check": true,
+    "paired_plus_minus_factorizations": 240,
+    "paired_plus_minus_reciprocal_ward_equalities": 240,
+    "reciprocal_degree": 0,
+    "nonzero_reciprocal_ranks_plus": [
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26
+    ],
+    "nonzero_reciprocal_ranks_minus": [
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26,
+      26
+    ]
+  },
+  "mixed_row_gate": {
+    "condition_shape": [
+      1584,
+      896
+    ],
+    "rank_certificates": [
+      {
+        "prime": 65521,
+        "i_image": 24297,
+        "rank": 800,
+        "opposite_i_rank": 800
+      },
+      {
+        "prime": 65537,
+        "i_image": 256,
+        "rank": 800,
+        "opposite_i_rank": 800
+      }
+    ],
+    "exact_tuple_dimension": 96,
+    "projected_D_rank_by_charge": [
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62,
+      62
+    ],
+    "projected_P_rank_by_charge": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "required_D_rank": 36,
+    "rejects_at_this_gate": false
+  },
+  "scope": "specified degree-two row and its ordinary gauge complex; linear mixed row test, not full Ward-linked odd-square or closure"
+}

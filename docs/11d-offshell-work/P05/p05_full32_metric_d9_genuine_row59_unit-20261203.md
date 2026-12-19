@@ -1,0 +1,11 @@
+# Row 59: common genuine lift on sixty coordinates
+
+The selected genuine image now fits natural rows **0 through 59** over (mathbb Q(i)). The new pivot is the symmetric-traceless (q_0h) gauge at 31100, left copy 0 and **raw right copy 2**. Its folded quotient value is **51484 modulo 65521**. The combined determinant is (39152cdot51484=13524mod65521).
+
+Use the supplied functional (L=q_{59}-50346q_{56}-18862q_{57}-35175q_{58}) on the four-row reads after the 56-pivot subtraction. Composing with that subtraction gives a literal covector supported on 12 of the 18 quotient slots. It annihilates the corrected 59-pivot kernel block and has target residual 42783. The audit confirms the read formula on all 54 completed candidates from the preceding panel before doing any new probe. Every direct nonpivot probe also subtracts its actual archived top interpolation through those literal quotient reads; the top is not recomputed.
+
+Before the winner, 16 new direct candidates completed with zero read and two direct candidates could not bind their archived highest setup. Those zeros are not a full-image exclusion. For the winner, the raw right norm is 34443 and its orthogonal-to-raw row is ((63314,4095,1,0)). Folding 9,164 packets to 3,834 before exterior transpose gives the scalar in 8,784,838 moves. Only the winner's 17 missing prefix reads are then materialized. The already folded value supplies its final literal slot. The augmented kernel square independently reproduces the same 60-row unit. The modular correction coefficient 61359 cancels the residual; the nonzero determinant, not the residue coefficient, certifies the characteristic-zero preimage.
+
+The bounded run took 28.06 s and 534,806,528 bytes peak RSS. The saved pivot table, coefficient data and literal cache feed the next disjoint panel from row 60. This certificate makes no membership claim on the remaining 44 coordinates and does not change the exact target ledger.
+
+[Arithmetic audit](p05_full32_metric_d9_genuine_row59_unit-20261203.json) · [Folded and literal ledger](p05_full32_metric_d9_genuine_row59_unit-20261203-ledger.json) · [Replay driver](../../../scripts/offshell11/p05_full32_metric_d9_row59_fold_audit.py).

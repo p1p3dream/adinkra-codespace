@@ -1,0 +1,198 @@
+{
+  "schema": "p05-rank-three-small-defect-metric-v1",
+  "atlas_sha256": "5fc1aac3b3b4955a564d1d19f5376d439b73bed8ab7281f04026440a8c8ac59e",
+  "reduction_receipt_sha256": "27b7c483fa22607f880dd2b34eefa0ec9a1345c698011fd2b2f66a2e2de5b102",
+  "reduction_matrix_sha256": "d3c91a4071fe494eb35f8a030fab0217eb2dc39534dc2723ed4ac3901fbba379",
+  "joint_transfer_receipt_sha256": "2b95cc39f83be665f4a7abf886c886ad931dad9430c32491e5b4500cc96ff1b5",
+  "joint_transfer_matrix_sha256": "2b8148437bd4d7aa71ff6453a8042c4b5640fb9d00bb0f027c9729d769d1aca6",
+  "double_zero_outer_floor_sha256": "1907b3a33cddba836fadfeedb57a9514398bc2e36caeb36ed199a69ef3a41051",
+  "double_zero_tensor_cores_are_related_by_outer_channel_swap": true,
+  "double_zero_total_core_rank_two_forces_middle_zero_and_X_from_middle": true,
+  "cases": [
+    {
+      "case": "one_graph_positive_core",
+      "trace_metric": [
+        [
+          0,
+          0,
+          "2"
+        ],
+        [
+          0,
+          1,
+          "1 + I"
+        ],
+        [
+          1,
+          0,
+          "1 - I"
+        ],
+        [
+          1,
+          2,
+          "I"
+        ],
+        [
+          2,
+          1,
+          "-I"
+        ],
+        [
+          2,
+          2,
+          "3"
+        ]
+      ],
+      "probe_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "case": "one_graph_negative_core",
+      "trace_metric": [
+        [
+          0,
+          0,
+          "2"
+        ],
+        [
+          0,
+          1,
+          "1 + I"
+        ],
+        [
+          1,
+          0,
+          "1 - I"
+        ],
+        [
+          1,
+          2,
+          "I"
+        ],
+        [
+          2,
+          1,
+          "-I"
+        ],
+        [
+          2,
+          2,
+          "3"
+        ]
+      ],
+      "probe_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "case": "zero_graph_mixed_core",
+      "trace_metric": [
+        [
+          0,
+          0,
+          "2"
+        ],
+        [
+          0,
+          1,
+          "1 + I"
+        ],
+        [
+          1,
+          0,
+          "1 - I"
+        ],
+        [
+          1,
+          2,
+          "I"
+        ],
+        [
+          2,
+          1,
+          "-I"
+        ],
+        [
+          2,
+          2,
+          "3"
+        ]
+      ],
+      "probe_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "case": "zero_graph_positive_core",
+      "trace_metric": [
+        [
+          0,
+          0,
+          "2"
+        ],
+        [
+          0,
+          1,
+          "1 + I"
+        ],
+        [
+          1,
+          0,
+          "1 - I"
+        ],
+        [
+          1,
+          2,
+          "I"
+        ],
+        [
+          2,
+          1,
+          "-I"
+        ],
+        [
+          2,
+          2,
+          "3"
+        ]
+      ],
+      "probe_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  ],
+  "scope": "exact inverse-metric candidate readout for low defects; nine probes still require full compressed core, signature, partner cap, and cross checks"
+}

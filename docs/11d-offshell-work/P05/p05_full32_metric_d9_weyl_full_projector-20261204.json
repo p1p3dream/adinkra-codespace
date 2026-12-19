@@ -1,0 +1,898 @@
+{
+  "budget": 15000000,
+  "carry101": "4d610c5bb9fd689ed560f8563ae74942b4db17cdfff826deed57d9200c58a90b",
+  "charged": 5061565,
+  "completed_factors": [
+    {
+      "charged": 5,
+      "index": 1,
+      "output": 2,
+      "root": [
+        2,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "term_supports": [
+        1,
+        2
+      ]
+    },
+    {
+      "charged": 1127,
+      "index": 2,
+      "output": 64,
+      "root": [
+        2,
+        0,
+        -2,
+        0,
+        0
+      ],
+      "term_supports": [
+        2,
+        20,
+        50,
+        63,
+        50
+      ]
+    },
+    {
+      "charged": 11513,
+      "index": 3,
+      "output": 820,
+      "root": [
+        2,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "term_supports": [
+        64,
+        411,
+        713,
+        641,
+        250
+      ]
+    },
+    {
+      "charged": 58489,
+      "index": 4,
+      "output": 5086,
+      "root": [
+        2,
+        0,
+        0,
+        0,
+        -2
+      ],
+      "term_supports": [
+        820,
+        3386,
+        4214,
+        2395,
+        450
+      ]
+    }
+  ],
+  "contracted_seed": false,
+  "elapsed_seconds": 2.1795953330001794,
+  "first_unaffordable_step": {
+    "E_substep": 2,
+    "cap": 2000000,
+    "completed_term_supports": [
+      5086,
+      162120
+    ],
+    "estimated_live_after_batch": 2164747,
+    "factor_input_support": 5086,
+    "factor_start_charge": 58489,
+    "guard": "tensor live entries",
+    "k": 2,
+    "operator": "accumulate",
+    "root": [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "root_index": 5,
+    "shift": 9,
+    "step_input_support": 1044646
+  },
+  "live_cap": 2000000,
+  "parent": "d467be78cd23081b0281985ef07db8d971f79a58269830e2defa48aafe71b2e8",
+  "peak_live_bound_during_actions": 2164747,
+  "preserved_crosses": 400,
+  "prime": 65521,
+  "reduced_longest_word_zero_based": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    3,
+    2,
+    1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    3,
+    2,
+    1,
+    2,
+    3,
+    4,
+    3,
+    2,
+    3,
+    4,
+    3,
+    4
+  ],
+  "roots": [
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        2,
+        12,
+        144,
+        2880,
+        86400,
+        3628800,
+        203212800,
+        14631321600
+      ],
+      "normalizing_commutator_pivot": 65520,
+      "root": [
+        2,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "shift": 1
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        3,
+        24,
+        360,
+        8640,
+        302400,
+        14515200,
+        914457600,
+        73156608000
+      ],
+      "normalizing_commutator_pivot": 1,
+      "root": [
+        2,
+        0,
+        -2,
+        0,
+        0
+      ],
+      "shift": 2
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        4,
+        40,
+        720,
+        20160,
+        806400,
+        43545600,
+        3048192000,
+        268240896000
+      ],
+      "normalizing_commutator_pivot": 65520,
+      "root": [
+        2,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "shift": 3
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        5,
+        60,
+        1260,
+        40320,
+        1814400,
+        108864000,
+        8382528000,
+        804722688000
+      ],
+      "normalizing_commutator_pivot": 1,
+      "root": [
+        2,
+        0,
+        0,
+        0,
+        -2
+      ],
+      "shift": 4
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        10,
+        220,
+        7920,
+        411840,
+        28828800,
+        2594592000,
+        290594304000,
+        39520825344000
+      ],
+      "normalizing_commutator_pivot": 65520,
+      "root": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shift": 9
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        6,
+        84,
+        2016,
+        72576,
+        3628800,
+        239500800,
+        20118067200,
+        2092278988800
+      ],
+      "normalizing_commutator_pivot": 4,
+      "root": [
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "shift": 5
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        7,
+        112,
+        3024,
+        120960,
+        6652800,
+        479001600,
+        43589145600,
+        4881984307200
+      ],
+      "normalizing_commutator_pivot": 65517,
+      "root": [
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "shift": 6
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        8,
+        144,
+        4320,
+        190080,
+        11404800,
+        889574400,
+        87178291200,
+        10461394944000
+      ],
+      "normalizing_commutator_pivot": 4,
+      "root": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "shift": 7
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        9,
+        180,
+        5940,
+        285120,
+        18532800,
+        1556755200,
+        163459296000,
+        20922789888000
+      ],
+      "normalizing_commutator_pivot": 65517,
+      "root": [
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "shift": 8
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        2,
+        12,
+        144,
+        2880,
+        86400,
+        3628800,
+        203212800,
+        14631321600
+      ],
+      "normalizing_commutator_pivot": 1,
+      "root": [
+        0,
+        2,
+        -2,
+        0,
+        0
+      ],
+      "shift": 1
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        3,
+        24,
+        360,
+        8640,
+        302400,
+        14515200,
+        914457600,
+        73156608000
+      ],
+      "normalizing_commutator_pivot": 65520,
+      "root": [
+        0,
+        2,
+        0,
+        -2,
+        0
+      ],
+      "shift": 2
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        4,
+        40,
+        720,
+        20160,
+        806400,
+        43545600,
+        3048192000,
+        268240896000
+      ],
+      "normalizing_commutator_pivot": 1,
+      "root": [
+        0,
+        2,
+        0,
+        0,
+        -2
+      ],
+      "shift": 3
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        8,
+        144,
+        4320,
+        190080,
+        11404800,
+        889574400,
+        87178291200,
+        10461394944000
+      ],
+      "normalizing_commutator_pivot": 65520,
+      "root": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "shift": 7
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        5,
+        60,
+        1260,
+        40320,
+        1814400,
+        108864000,
+        8382528000,
+        804722688000
+      ],
+      "normalizing_commutator_pivot": 4,
+      "root": [
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "shift": 4
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        6,
+        84,
+        2016,
+        72576,
+        3628800,
+        239500800,
+        20118067200,
+        2092278988800
+      ],
+      "normalizing_commutator_pivot": 65517,
+      "root": [
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "shift": 5
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        7,
+        112,
+        3024,
+        120960,
+        6652800,
+        479001600,
+        43589145600,
+        4881984307200
+      ],
+      "normalizing_commutator_pivot": 4,
+      "root": [
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "shift": 6
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        2,
+        12,
+        144,
+        2880,
+        86400,
+        3628800,
+        203212800,
+        14631321600
+      ],
+      "normalizing_commutator_pivot": 1,
+      "root": [
+        0,
+        0,
+        2,
+        -2,
+        0
+      ],
+      "shift": 1
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        3,
+        24,
+        360,
+        8640,
+        302400,
+        14515200,
+        914457600,
+        73156608000
+      ],
+      "normalizing_commutator_pivot": 65520,
+      "root": [
+        0,
+        0,
+        2,
+        0,
+        -2
+      ],
+      "shift": 2
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        6,
+        84,
+        2016,
+        72576,
+        3628800,
+        239500800,
+        20118067200,
+        2092278988800
+      ],
+      "normalizing_commutator_pivot": 1,
+      "root": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "shift": 5
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        4,
+        40,
+        720,
+        20160,
+        806400,
+        43545600,
+        3048192000,
+        268240896000
+      ],
+      "normalizing_commutator_pivot": 65517,
+      "root": [
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      "shift": 3
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        5,
+        60,
+        1260,
+        40320,
+        1814400,
+        108864000,
+        8382528000,
+        804722688000
+      ],
+      "normalizing_commutator_pivot": 4,
+      "root": [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "shift": 4
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        2,
+        12,
+        144,
+        2880,
+        86400,
+        3628800,
+        203212800,
+        14631321600
+      ],
+      "normalizing_commutator_pivot": 1,
+      "root": [
+        0,
+        0,
+        0,
+        2,
+        -2
+      ],
+      "shift": 1
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        4,
+        40,
+        720,
+        20160,
+        806400,
+        43545600,
+        3048192000,
+        268240896000
+      ],
+      "normalizing_commutator_pivot": 65520,
+      "root": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "shift": 3
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        3,
+        24,
+        360,
+        8640,
+        302400,
+        14515200,
+        914457600,
+        73156608000
+      ],
+      "normalizing_commutator_pivot": 4,
+      "root": [
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "shift": 2
+    },
+    {
+      "coroot_bounds": [
+        -8,
+        8,
+        -8,
+        8
+      ],
+      "denominators": [
+        1,
+        2,
+        12,
+        144,
+        2880,
+        86400,
+        3628800,
+        203212800,
+        14631321600
+      ],
+      "normalizing_commutator_pivot": 1,
+      "root": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "shift": 1
+    }
+  ],
+  "ru_maxrss": 557481984,
+  "schema": "p05-d9-full-b5-transposed-site-preflight-v1",
+  "seed": "11d48a4fb1443a9d75d8e6f31bbbd52cfa18ffd96ecf86f6ea82ae6c570fe792",
+  "simple_roots": [
+    [
+      2,
+      -2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      -2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      -2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      -2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "site": [
+    8298496,
+    [
+      21,
+      23,
+      23,
+      16,
+      1
+    ]
+  ],
+  "small_control": {
+    "diagonal_basis_size": 11,
+    "fixed_identity": true,
+    "forward_equals_trace_projection": true,
+    "kills_nonzero_traceless_weight_zero": true,
+    "transpose_equals_trace_projection": true
+  },
+  "used_signed_fold": false
+}

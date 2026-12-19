@@ -1,0 +1,22 @@
+{
+  "schema": "p05-six-active-dual-free-U-edge-gram-v1",
+  "common_gram_sha256": "b17873923b2b943be41cd80e21b5a87205ada4004582ce7eb680699720a53dcc",
+  "saved_return_sha256": "8071cd4ba4cfba75c8f0ae0cc0710e98ebe80a79d2f51b4c298908305bdcdf48",
+  "paired_edge_count": 28,
+  "stage_checks": [
+    {
+      "stage": "diagonal",
+      "scalar_charge_rows_processed": 512,
+      "dependencies_checked": 148,
+      "edge_gram_constraint_rank_so_far": 364
+    },
+    {
+      "stage": "polarized",
+      "scalar_charge_rows_processed": 1792,
+      "dependencies_checked": 1442,
+      "edge_gram_constraint_rank_so_far": 714
+    }
+  ],
+  "certificate": null,
+  "scope": "exact linear edge-Gram relaxation, not a nonlinear U fit"
+}

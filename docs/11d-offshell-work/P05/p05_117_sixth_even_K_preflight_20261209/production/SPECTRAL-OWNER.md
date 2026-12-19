@@ -1,0 +1,5 @@
+# K6 owner arithmetic cross-check
+
+The exact spectral certificate has 1,930 complete typed moment families and uses 36,313 distinct signed leaf receipts over 55 approved sites. Owner independently rehashed every selected physical receipt and rebuilt each rational typed moment across the four normal orders. These agree with the independent signed support certificate, with the completed baseline n2 and n3, and with the separate blind old-b5 bridge. Their trace is 220, giving b6=220/7 after division by 7. This is not a claim that the independent 935-shard generic baseline has finished.
+
+The n1 priority source is bound to the original missing 960 canonical leaf IDs, as an authorized order-of-execution change only. Twelve output-r claims were held away from baseline local production until typed partial admission. No extra point or normal was introduced. Partials use the same canonical plan identity and do not seal full shards; after byte-preserving import normal baseline diagnosis and remaining missing leaves continue. The owner recomputation does not read raw seed data.

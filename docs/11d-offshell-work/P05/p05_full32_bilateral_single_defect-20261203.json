@@ -1,0 +1,50 @@
+{
+  "cokernel_site_and_dim_even_odd": [
+    0,
+    128,
+    128
+  ],
+  "compact_control": {
+    "small_kernel_to_cokernel_derivative": [
+      [
+        1
+      ]
+    ],
+    "small_omega_ranks_in_V_L_order_by_sign": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "small_weighted_link_is_strict_on_both_signs": true
+  },
+  "index_and_residue_rank_total": [
+    0,
+    256
+  ],
+  "input_sha256": {
+    "hilbert_head": "c1c8ae0642a360580b771ca34c50aeff055eea1c24a4684bf4fe913b36ab8634",
+    "infinite_riesz": "b84df0ff9fcc774a52327b409ab30bed62300828a82747d73e21c29b6e2e3333",
+    "normal_trait": "bd71c206647d051f2e4927d6def9c68c7d034df2ee76e020b77f1db1e485cd1b"
+  },
+  "kernel_cokernel_normal_crossing_rank": 256,
+  "kernel_site_and_dim_even_odd": [
+    -1,
+    128,
+    128
+  ],
+  "punctured_inverse_exact_norm": "max(1,abs(delta)^-1)",
+  "radical_product_rank_at_delta_zero_V_L": [
+    256,
+    0
+  ],
+  "schema": "p05-full32-bilateral-single-defect-control-v1",
+  "scope": "Componentwise bilateral Hilbert transfer with one weighted inclusion; formal kinetic veto only for integral site-permuting opposite/reference class.",
+  "site_permuting_integral_opposite_self_pair_possible": false,
+  "site_support_condition": "pi(n+1)=pi(n)-1, hence pi(n)=c-n",
+  "transfer_links": "n -> n+1, identity except J=diag(1,...,1,delta) at n=-1"
+}

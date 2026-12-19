@@ -1,0 +1,7 @@
+# The missing count-five degree-zero input bank
+
+All 11 exact (count 5, radical lambda degree 0) source columns are materialized. The gravitational compact space has dimension 16 and its Cartan restriction has rank 5. In the archived evaluation coordinates the restriction is diagonal selection of the zero-power entries. Instead of constructing all 16 columns and restricting afterward, set those entries to zero first. This reduces the input from 5,364 coordinates to 5,056 before the stabilizer equations. The proposed 50 modular stabilizer vectors were checked against every row over the rationals; independent free-coordinate pivots certify that this is the exact stabilizer-space dimension. The necessary orbit equations then leave 11 dimensions, already the full known ideal multiplicity. All 11 have zero literal Cartan restriction. Their coefficient contraction at k is identically zero by the archived degree-zero coefficient-block check.
+
+This used 3,736,605 metered transitions. As an independent convention check, nine times column zero reproduces the entire saved 4,240-entry genuine source in receipt dd7afb4a. This bank fixes an explicit basis for the eleven r0 IDs, not formerly measured in the six-row rectangle. All eleven columns had proved zero reads there, so no change of that rectangle or its witness is needed. No AD or target rows are evaluated by this source construction.
+
+[Source bank](p05_full32_cartan_85_trace_first_r0-20261204-source-r0.json.gz) · [Checker](../../../scripts/offshell11/p05_full32_cartan_85_source_r0_trace_first.py)

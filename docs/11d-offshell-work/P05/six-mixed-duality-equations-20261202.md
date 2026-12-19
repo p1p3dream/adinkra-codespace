@@ -1,0 +1,26 @@
+# A local equation for the measured mixed vector and two-form
+
+The [isolated physical gravitino module](p05_doublet_untilted_gravitino-20261202.md) has two bosonic polarization families: the ordinary three-form vector A, and iH+T in the metric-vector and screen two-form basis. Replacing T with a polynomial made from a single vector potential loses its nonzero three-form curvature. Instead keep both potentials and put their relation in the **equations**, not in a change of variables.
+
+In the signed complex sector write h = H/i for the normalized metric vector amplitude and B for the old two-form. At momentum p use the first-order equation D(h,B) = p ∧ B − ⋆(p ∧ h) = 0. Keep the independent Maxwell equation M(A) = p ∧ ⋆(p ∧ A) = 0. The original gradient gauge of h and exterior-gradient gauge of B remain independent. No division by p occurs. Applying p ∧ to D gives −M(h); the vector wave equation is a consequence, not an extra condition.
+
+| Fibre tested | h,B coordinates | Gauge rank | Rank of D | Mixed waves modulo gauge | Separate A waves |
+|---|---:|---:|---:|---:|---:|
+| Pure timelike or pure spacelike | 15 | 5 | 10 | 0 | 0 |
+| Null, either of two distinct axes | 15 | 5 | 7 | 3 | 3 |
+
+On each oriented null screen, h takes the three unit transverse polarizations and B the cyclic complementary screen two-forms. These three pairs satisfy D, are independent modulo the actual gauges, and exhaust its physical kernel. Projecting onto h alone or B alone breaks D: each of the two curvature maps has rank three on this basis. Multiplying h back by i recovers the observed mixed plane. This gives six bosonic wave modes including A, without promoting a wave duality to a potential identity.
+
+**Limit:** This is a local bosonic system of equations, not a parent action or a set of off-shell charges. In particular, using D=0 in a charge bracket would establish at most on-shell closure. A proposed parent must exhibit its action, any new gauge symmetries, and its reduction to these two *existing* potential gauges. Its eight charge brackets must then be tested without D=0. A conventional Maxwell/tensor dualization that recovers only one potential at a time does not yet provide that map.
+
+[Exact fibre output](six-mixed-duality-equations-20261202.json) and [checker](../../../scripts/offshell11/p05_six_mixed_duality_equations.py).
+
+## Can a direct quadratic action impose the mixed plane?
+
+No, if the entire reduced bosonic system must describe this isolated module, uses just ordinary vectors and two-forms with their independent gradient gauges, and has polynomial, translation-invariant, 5D Lorentz-covariant kinetic symbols with no external spurion. At any timelike momentum the Ward identities in both slots make a vector/two-form cross kinetic descend to a bilinear on spatial vectors and spatial two-forms. Under Spin(4) these are (2,2) and (3,1)+(1,3), with no common irrep. The cross block is therefore zero at every timelike momentum, hence identically zero by polynomiality. Internal mixing among any number of vectors or two-forms does not change the argument. The same conclusion holds near zero for a regular analytic effective kinetic obtained by eliminating auxiliaries, if that elimination preserves the stated symmetries and independent gauges on the retained potentials.
+
+A block-diagonal kinetic with independent gauges has a wave quotient stable under projection onto the two-form part. The measured plane spanned by A and iH+T fails that test: T alone lies outside it, even modulo gauge. Thus this action cannot have that plane as its *whole* wave space. It can contain the plane as a submodule of a larger wave space. The separate [completed-block calculation](six-completed-form-projection-20261202.md) tests this projection on the larger physical spaces.
+
+**A bare multiplier is also insufficient.** In the action pairing an unrestricted multiplier C with D(h,B), varying C gives the desired equation, but varying (h,B) also gives the formal adjoint equation on C. At each tested null momentum that adjoint has a three-dimensional kernel. Its generic timelike kernel is zero, so no polynomial gauge generator of this action can have a nonzero C component. These are three extra complex wave modes in addition to the intended three mixed modes. This excludes simply adjoining a multiplier with no compensating terms or gauges; it does not exclude a different parent gauge complex.
+
+The [exact check](six-mixed-action-block-20261202.json) finds rank 24 on 24 possible spatial intertwiners, rank three after adjoining the two-form projection to the measured two-dimensional multiplicity plane, and three extra multiplier solutions on each null control. [Checker](../../../scripts/offshell11/p05_six_mixed_action_block.py). Independent review upheld the two-sided Ward argument and the bare multiplier count after inspecting both checker sources without rerunning them. The formal adjoint is evaluated at −p, which does not change its rank. With the separate Maxwell vector the bare action gives nine complex null solution classes instead of six. This counts solutions modulo regular local gauge, not positive-norm propagating states. The argument assumes linearized, translation-invariant, regular local gauge generators and Lorentz-scalar internal multiplicities.

@@ -1,0 +1,113 @@
+{
+  "schema": "p05-full32-cartan-multidimensional-overlap-v1",
+  "curve_receipt_prior_formal_transgression_sha256": "d89a6d3ee89660418defe5d54d04fe4fc69b4230ca19c502cdc4e14ea32f31d1",
+  "strict_compact_reference_sha256": "e1607f917506eaeea0aadb1e485757a1cebb5042c7c7409178a94ecceed0fe21",
+  "literal_polynomial_sections_and_stabilizer": {
+    "literal_axes": [
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        9
+      ],
+      [
+        10
+      ]
+    ],
+    "curve_restrictions_imposed": false,
+    "unrestricted_transverse_coordinate_count": 9,
+    "sections_and_inverses_checked_symbolically": 2,
+    "spin_inverse_dual_variance_and_slash_match_for_both": true,
+    "U_laurent_terms": 272,
+    "U_laurent_sha256": "8b29adf6a1b77d5faff9127a03b2bff12d9761dcb2b9ba5167aa79ae134e2ff6",
+    "U": "[[D,-A/r],[-t*A/(2r),D]]",
+    "D": "-V*A/(2*r)",
+    "reversal_norm": "nu=1-z",
+    "reversal": "reverse D=-A*V/(2*r)",
+    "D_preserves_transverse_vector_span_after_norm_inverted": 9,
+    "X_upper_without_sqrt_numerator": "Y=A*V*A/(2*r^2); X_upper=Y/rho",
+    "Y_times_D_identity": "D*Y = nu*(-A/r)",
+    "Y_squared": "-2*nu/r^2 I",
+    "all_nine_lifted_raw_theta_blocks_checked": true,
+    "literal_compact_bivector_independence": 36
+  },
+  "compact_and_shear_jet": {
+    "rho_mod_z3": [
+      "1",
+      "-1/2",
+      "-1/8"
+    ],
+    "rho_inverse_mod_z3": [
+      "1",
+      "1/2",
+      "3/8"
+    ],
+    "shear_phi_mod_z3": [
+      "1",
+      "1/6",
+      "3/40"
+    ],
+    "exp_terms_through_X_power": 5,
+    "positive_rho_sheet_mod_t": true,
+    "compact_center_sign_from_left_active_torus": "(-1)^popcount",
+    "left_active_center_dimensions": {
+      "-1": 128,
+      "1": 128
+    },
+    "multiplicity_center_signs": {
+      "vector": 1,
+      "scalar": 1,
+      "vector_spinor": -1,
+      "scalar_spinor": -1,
+      "36": 1
+    },
+    "compact_lift": "extend each compact central sector to GSpin by u^epsilon*R(C), D=u*C; multiply by rho_inverse_jet^epsilon",
+    "sqrt_adjoined_to_the_base": false,
+    "switching_either_single_section_root": "D and C change sign, X does not; compact lift on central sector epsilon changes by (-1)^epsilon"
+  },
+  "relative_chain_and_unit_check": {
+    "uniform_relative_null_grading": {
+      "field": {
+        "all_rotation_degree_zero_entries": 161,
+        "all_radical_degree_zero_entries": 320,
+        "arbitrary_linear_combination_cube_zero_mod_t": true
+      },
+      "parameter": {
+        "all_rotation_degree_zero_entries": 161,
+        "all_radical_degree_zero_entries": 320,
+        "arbitrary_linear_combination_cube_zero_mod_t": true
+      }
+    },
+    "two_differential_powers": {
+      "1": 68,
+      "2": 10
+    },
+    "exact_relative_shear": "P_8(-phi*n_Xhat), entries not reduced modulo t",
+    "all_9_even_and_16_odd_parameter_row_powers_checked": true,
+    "exact_compact_relative_lift_has_same_matrices_on_both_degrees": true,
+    "det_shear_on_entire_unit_null_overlap": 1,
+    "compact_lift_invertible_on_entire_unit_null_overlap": true
+  },
+  "exact_pullback_division": "Z=P_U f_s-f_s M_s; b=regular lift of P_C B_shear, parameter part; q=(Z-d b)/delta^m for m=1,2; d q=Y by free cancellation",
+  "exact_J_forward": "(x,l) -> (P_U x - partial Btilde(l), M l); M=K P_8(-phi*n_Xhat)",
+  "open": "D((1-z)*u_2(z)*det(M_shear,s)) in the existing alpha/beta spin overlap; u_2=1+z/2+3z^2/8",
+  "scope": "Exact multidimensional two-chart chain transition near all of their common null locus; neither a third-chart cocycle nor a simultaneous charge comparison."
+}

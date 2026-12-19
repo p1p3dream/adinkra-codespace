@@ -1,0 +1,263 @@
+{
+  "blocker": {
+    "detail": "AssertionError()",
+    "phase": [
+      "left",
+      "scalar",
+      "21111",
+      0
+    ]
+  },
+  "cap": 15000000,
+  "control_passed": true,
+  "eligible_direct_traceless_ids": [
+    [
+      "symmetric_traceless",
+      "22111",
+      0,
+      5
+    ],
+    [
+      "symmetric_traceless",
+      "22111",
+      0,
+      6
+    ],
+    [
+      "symmetric_traceless",
+      "22111",
+      1,
+      3
+    ],
+    [
+      "symmetric_traceless",
+      "22111",
+      1,
+      5
+    ],
+    [
+      "symmetric_traceless",
+      "22111",
+      1,
+      6
+    ],
+    [
+      "symmetric_traceless",
+      "22000",
+      0,
+      0
+    ],
+    [
+      "symmetric_traceless",
+      "22000",
+      0,
+      1
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      3
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      4
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      5
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      6
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      7
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      8
+    ],
+    [
+      "symmetric_traceless",
+      "21111",
+      0,
+      9
+    ]
+  ],
+  "functional": [
+    8099,
+    23010,
+    28776,
+    15519,
+    24921,
+    37524,
+    713,
+    34874,
+    54082,
+    5356,
+    56998,
+    60437,
+    45353,
+    12801,
+    13630,
+    27712,
+    29025,
+    4057,
+    14650,
+    15678,
+    61848,
+    16391,
+    17603,
+    17761,
+    28059,
+    3121,
+    44747,
+    58368,
+    50245,
+    8803,
+    21511,
+    19521,
+    23140,
+    57837,
+    19330,
+    1,
+    36746,
+    17699
+  ],
+  "moves": 50684,
+  "no_full_block_replay": true,
+  "no_top_source_replay": true,
+  "parent": "6e613e6140b1c0f3239d934087a230ef4a255c005a1081c6dc9256c51cc2076d",
+  "preflights": [
+    {
+      "compressed_packets": 2,
+      "descendant_nodes": 2,
+      "highest": "22000",
+      "polynomial_packet_digest": "6333ed1bb2aad50e1a3b61ef323c5e91d13e395af397253a60801b3c3630b644",
+      "prep_moves": 3288,
+      "type": "scalar",
+      "weighted_exterior": 2030
+    },
+    {
+      "compressed_packets": 4,
+      "descendant_nodes": 6,
+      "highest": "21111",
+      "polynomial_packet_digest": "d43aa663a3132e5a457f07d7a29bac840b034f3b4ea836e670071ec8515f76a1",
+      "prep_moves": 5714,
+      "type": "scalar",
+      "weighted_exterior": 5474
+    }
+  ],
+  "prime": 65521,
+  "reads": [
+    {
+      "corrected": 0,
+      "id": [
+        "scalar",
+        "22000",
+        0
+      ],
+      "normalization": {
+        "copy_normalization": "archived_scalar",
+        "left": "39b8b7776578e65f2ecd5d69bf91f00e9d65d702ab5fc467531eaa384594ff54",
+        "right": "af5d963c2132cffe12eb4f5bd1adaba6ca267a18b85cf820e969f58e26f0a99e"
+      },
+      "proof": {
+        "left": {
+          "moves": 4680,
+          "nodes": 2,
+          "peak": 3723
+        },
+        "moves": 8028,
+        "right": {
+          "moves": 60,
+          "norm_inverse": 20268,
+          "paths": 2,
+          "peak": 92
+        },
+        "shared_left_indices": [
+          0
+        ]
+      },
+      "raw": 16170,
+      "raw_basis_indices": [
+        0,
+        0
+      ],
+      "top_subtraction": 16170,
+      "top_terms": [
+        [
+          [
+            "scalar",
+            "22222",
+            0
+          ],
+          12096,
+          26023
+        ],
+        [
+          [
+            "scalar",
+            "22211",
+            0
+          ],
+          63505,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22111",
+            0
+          ],
+          40119,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22111",
+            2
+          ],
+          11693,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22111",
+            3
+          ],
+          27721,
+          0
+        ],
+        [
+          [
+            "scalar",
+            "22100",
+            0
+          ],
+          15119,
+          20633
+        ]
+      ]
+    }
+  ],
+  "rss_bytes": 150257664,
+  "schema": "p05-d9-final80-direct-batch-v1",
+  "seconds": 0.6159387910010992,
+  "target_residue": 58748,
+  "unit79": 20923
+}

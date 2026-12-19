@@ -1,0 +1,44 @@
+{
+  "schema": "p05-signed-weight-one-boson-euler-v1",
+  "axes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+  ],
+  "independent_flavours": 2,
+  "fields_per_flavour": [
+    "metric vector",
+    "metric scalar",
+    "unconstrained two-form",
+    "three-form vector",
+    "internal scalar"
+  ],
+  "raw_weights_per_flavour": [
+    4,
+    4,
+    4,
+    4,
+    16
+  ],
+  "coefficient_matrices_checked": 21,
+  "field_columns": 58,
+  "ambient_equation_rows_checked": 231,
+  "nonnull_rank": 44,
+  "nonzero_null_rank": 12,
+  "boson_gauge_rank": 14,
+  "physical_modes": 32,
+  "slice_external_spin_multiplicities_twice_spin": {
+    "bosons": {
+      "0": 8,
+      "2": 8
+    },
+    "fermions": {
+      "1": 12,
+      "3": 2
+    }
+  },
+  "source_sha256": "478137027af1a25e2582b7519317a6786700c3f84e45b12c4f3385320bd14b3e"
+}

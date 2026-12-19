@@ -1,0 +1,344 @@
+{
+  "axis": {
+    "charged": 2679800,
+    "fused_progress": {
+      "cancelled_after_sum": 42028,
+      "completed": true,
+      "dots": 1028,
+      "dropped_edges": 128486,
+      "last_node": 60,
+      "nonzero_dots": 580,
+      "peak": 604382,
+      "retained_edges": 204069
+    },
+    "graph_nodes": 305,
+    "literal_branch": {
+      "compared_nonzero": true,
+      "literal_packet_dots": [
+        [
+          88,
+          53861
+        ],
+        [
+          89,
+          0
+        ],
+        [
+          90,
+          33975
+        ],
+        [
+          91,
+          0
+        ],
+        [
+          92,
+          0
+        ],
+        [
+          93,
+          0
+        ],
+        [
+          94,
+          0
+        ],
+        [
+          95,
+          0
+        ],
+        [
+          96,
+          33975
+        ],
+        [
+          97,
+          0
+        ]
+      ],
+      "node": 0,
+      "root_path": [],
+      "unpruned_exterior_support": 264
+    },
+    "literal_dot_table": "6b21c1bb529c731f0082e624cfc21545ca1480c140d5c410d7dc9ce0dddb190c",
+    "mask_progress": {
+      "live_cache_and_masks": 444212,
+      "mask_nodes": 256,
+      "whole_preimage_keys": 92
+    },
+    "masks": {
+      "deduplicated_parent_contributions": 2,
+      "distinct_immutable_sets": 196,
+      "literal_cached_edge": {
+        "add_index": 21,
+        "child": 28062720,
+        "drop_index": 20,
+        "literal_signed_coeff": 1,
+        "parent": 27014144,
+        "root_index": 4,
+        "transpose_signed_coeff": 1
+      },
+      "live_cache_and_masks": 589727,
+      "logical_mask_entries": 587346,
+      "mask_nodes": 305,
+      "peak_cache_and_masks": 591875,
+      "whole_preimage_hits": 162,
+      "whole_preimage_keys": 142
+    },
+    "meter": {
+      "fixed_left_highest_intersection": 264,
+      "fused_left_packet_dot_terms": 122520,
+      "fused_left_signed_transition_tests": 332555,
+      "intern_probes": 342,
+      "literal_cached_preimage_validation": 3,
+      "literal_validation_dot_terms": 645,
+      "packet_local_mask_entries": 16213,
+      "parent_edge_requests": 304,
+      "parent_expression_probes": 305,
+      "preimage_child_keys": 391040,
+      "preimage_root_probes": 1028993,
+      "right_native_pairing": 992,
+      "right_predecessor_root_tests": 44555,
+      "right_seed_assembly": 6618,
+      "right_transpose_transitions": 44555,
+      "unique_parent_mask_union_entries": 519309,
+      "whole_preimage_cache_probes": 304
+    },
+    "moves_after_masks": 2127096,
+    "packet_sha256": "8aebf8e999578db32d02d2a9a52b5c9a38141d4fcab95af6b75cd0f80ccf217a",
+    "preparation": 170283,
+    "right_seeds": {
+      "largest_seed_entries": 126,
+      "literal_gram_back_substitution": true,
+      "moves": 6618,
+      "nonzero_nodes": 110,
+      "right_seed_entries": 4440
+    },
+    "right_transpose": {
+      "highest_entries": 462,
+      "paths": 299,
+      "peak": 5234,
+      "sampled_literal_right_coefficients": 128
+    },
+    "root_intersections": [
+      264
+    ],
+    "values": [
+      36318
+    ],
+    "weighted_exterior": 135329
+  },
+  "cap": 15000000,
+  "carry": "4baa836f4f8e524dd61b3c52ae74debb6d6529da66de3700b635c84ee085d669",
+  "character_reference": "7eab77f3dfaba28105106460c6aa735e89568f7517e855665a2161b10f8eb9ff",
+  "cost_preflight": {
+    "abstract_work": 33064,
+    "compressed_packets": 165,
+    "packet_sha256": "8aebf8e999578db32d02d2a9a52b5c9a38141d4fcab95af6b75cd0f80ccf217a",
+    "paths": 305,
+    "preparation": 170283,
+    "raw_packets": 4890,
+    "weighted_exterior": 135329
+  },
+  "final_read": 0,
+  "full_functional": [
+    0,
+    15572,
+    10049,
+    41429,
+    42341,
+    36087,
+    41940,
+    19808,
+    6799,
+    57062,
+    57003,
+    33274,
+    13919,
+    49490,
+    41774,
+    12673,
+    39539,
+    22610,
+    43657,
+    42711,
+    25988,
+    19182,
+    2497,
+    14483,
+    5505,
+    0,
+    45688,
+    22672,
+    33515,
+    12509,
+    54102,
+    43270,
+    0,
+    27994,
+    37393,
+    0,
+    4748,
+    34151,
+    51161,
+    52466,
+    360,
+    1
+  ],
+  "functional_weights": [
+    54102,
+    43270,
+    27994,
+    37393,
+    4748,
+    34151,
+    51161,
+    52466,
+    360,
+    1
+  ],
+  "id": [
+    "symmetric_traceless",
+    "22100",
+    0,
+    3,
+    "full"
+  ],
+  "missing_cells": [
+    72,
+    73,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83
+  ],
+  "no_top_or_source_reads": true,
+  "normalization": {
+    "E": "0bd44488fa3ac663a36fce3bf668d7bb3b4405960d289e07a9d6cfebd5e1f866",
+    "R": "b7e89c00bd1c57bfd96538a7896b37ac2adf2d4da4f9e69e6e5b134fbd4a0e0b",
+    "copy_normalization": {
+      "change_matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          54601,
+          1,
+          0,
+          0
+        ],
+        [
+          15092,
+          16198,
+          1,
+          0
+        ],
+        [
+          45870,
+          7529,
+          52922,
+          1
+        ]
+      ],
+      "original_highest_copy_gram": [
+        [
+          52021,
+          2250,
+          21387,
+          2658
+        ],
+        [
+          2250,
+          60840,
+          63440,
+          36428
+        ],
+        [
+          21387,
+          63440,
+          11992,
+          28355
+        ],
+        [
+          2658,
+          36428,
+          28355,
+          6019
+        ]
+      ],
+      "unit_pivots": [
+        52021,
+        61215,
+        63427,
+        30772
+      ]
+    }
+  },
+  "old_cells_not_replayed": true,
+  "old_contribution": 29203,
+  "old_unit": 62750,
+  "parent": "4f7083df1dd82fe788de8b019a8fdbe7b92e487b4c3bb19dfd5486274605cc0c",
+  "prime": 65521,
+  "prior_literal_cells": [
+    22059,
+    44861,
+    5043,
+    1476,
+    0,
+    0,
+    64914,
+    0,
+    64045,
+    0,
+    0,
+    0,
+    3743,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    49617,
+    0,
+    0,
+    0,
+    40577,
+    47880,
+    13280,
+    0,
+    11384,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "raw_norm": 6019,
+  "raw_right_conversion": [
+    15521,
+    11784,
+    12599,
+    1
+  ],
+  "rss_bytes": 236437504,
+  "schema": "p05-d9-symmetric-traceless-22100-final-complement-v1",
+  "seconds": 2.77699762499833,
+  "target": 34630
+}

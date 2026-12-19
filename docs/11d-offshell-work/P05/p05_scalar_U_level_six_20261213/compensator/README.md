@@ -1,0 +1,32 @@
+# A constrained scalar compensator versus the old-minimal control
+
+## What the control requires
+
+In the 4D old-minimal control the two chiral slots are **separate** scalars after complexification. Each is a regular constrained subbundle of a scalar superfield, even at p=0. In the order of [old.rs](../old_minimal/old.rs) take the negative chiral double derivative of words 12+j and 3+4j respectively. Project onto words j and 4j. The projections are identity matrices. [Test](old_chirals.log): 2048 columns on a four-by-four-by-four-by-four grid, both constraint equations, preservation by all four charges, and 2496 failures with the wrong constraint sign. The units follow directly by deleting the two designated bits; terms with creation cannot supply those coefficients. The common kernel has at most four independent coordinates by recursive solution in those bits. Equivalently conjugate the two contractions by the exterior exponential of the cross bilinear. This is a check of the constrained slots, not a second kinetic calculation.
+
+## What is impossible for one 11D scalar
+
+Let U be a single unconstrained scalar with all 32 charges. Require regular polynomial or local symbols at zero and Lorentz covariance over characteristic zero. Consider a generically nonzero proper subspace invariant under the charges, including a proposed scalar constraint.
+
+1. There is **no** such regular subbundle through the origin. The generic character is S N with S the 65536 simple and N a subinventory of the 15 conjugacy packages of the right Fock space. A subbundle would lift this character inside U(0) with no excess. The [27-cut test](../spinor/VERTEX.md) excludes this: restriction to Spin(10) has a unique virtual Spin(11) inverse, and only 0 and U lift between zero and U(0). Equivalently, for a regular constraint L:U→Y with a free equation list, apply the two-sided character bound to the dual map L* or to the saturated generic solution on a non-null line. The actual kernel of L(0) contains the reduced generic solution; its excess is at least 5940. This uses preservation of the literal origin kernel by rotations. It requires no assertion that a generic constraint commutes with specialization.
+2. A **free abstract module C** with an equivariant map into U that is injective generically need not be a subbundle. Then only the lower inequalities on the unique lift are automatic: C(0) is a genuine representation, but C(0)→U(0) need not be injective. The same conclusion applies to a generically surjective presentation from U with free target. Write c and u for their respective Lorentz multiplicities. The defect in the marked map at zero is at least Σ dim(λ) max(c_λ−u_λ,0), since these copies have nowhere to go in an injection or no source in a surjection.
+
+[Short-root fold](one_side.rs) and [independent inverse branching](independent.rs) agree on all **657 of 165886** nonempty proper inventories that pass the lower inequalities. The smallest right dimension is 21030, so the free module must have at least **1,378,222,080** generic components. Its embedding loses at least 2594802 at that minimum. The least mandatory loss across the list is **24080**, at right dimension 65535, a different inventory. [Row detail](excess.log), [audit](independent.log). These are necessary conditions, not actual ranks of maps not supplied. In particular freeness of an abstract kernel whose placement degenerates is not excluded in all 657 cases.
+
+## Whole-level filters
+
+For the [510 whole-level choices](../comparison/README.md) only [three](whole.log) pass even the one-sided test: masks 480,482,488 (bit j keeps both j and 16−j, counting the middle once). This tests their characters, not the freeness of three particular saturated kernels.
+
+There is a separate exact conclusion for the **image lattices**. Let X be the retained levels, h and δ in the [mixed normalization](../mixed/MIXED.md). Define R_X by right multiplication by the polynomial with roots (16−2j)t for all individual j outside X, with t²=δ. Pair opposite roots, and use one h for the central root when excluded. The polynomial has degree d=17−|X| in h. Away from the cone its image is precisely the chosen sum of levels. The actual module F_X=im R_X is the quotient by the **kernel**, not by the raw image of the complementary filter. The kernel is saturated because the target is free. Thus F_X is torsion-free; the kernel of this filter is itself torsion-free as well.
+
+Both modules are locally free off the origin. Indeed the nonfree locus of a finite torsion-free module on affine momentum space is closed, and has no codimension-one component by the DVR test. Here it is invariant. Every nonzero complex orbit is dense in a hypersurface (a fixed nonzero norm quadric, or the punctured null quadric). Any nonzero point of the nonfree locus would therefore force a codimension-one point. This proves the punctured claim independently of small-dimensional examples. At zero the **quotient** F_X is not free by the [29062 bound](../comparison/unions.log) applied to an actual generating matrix of ker R_X. This does not prove the same for the kernel as an abstract module.
+
+The specialized **matrix** R_X can still lose rank off the origin. In the normal frame at a nonzero null vector, h is the sum of 16 commuting square-zero variables i a_j r_j, the active factors being units. Right multiplication on PBW words is 65536 copies of Boolean raising. At zero it instead wedges a nondegenerate two-form on 32 variables. Both are finite Lefschetz strings: tensor the elementary two-step strings, with two extra trivial vectors per symplectic pair in the latter case. The exact ranks are
+
+    generic: 65536 Σ_{j∈X} C(16,j)
+    nonzero null: 65536 Σ_i min(C(16,i),C(16,i+d))
+    origin: Σ_i min(C(32,i),C(32,i+2d)).
+
+[paired.rs](paired.rs) checks the direct sums against the independent primitive string counts. Only [eight masks](paired.log) retain full generic matrix rank at nonzero null, the initial segments 1,3,…,255 in bitmask notation (2^k−1 for k=1..8). No proper complementary pair is exact there. At zero the minimum **filter matrix** loss is 131038. This is not the minimal gauge-rank loss of a generator of ker R_X, nor the specialized field cohomology. In particular one cannot read F_X at a point simply by applying the specialized filter.
+
+No independent compensator, multi-scalar constraint, different generator representation or global strict action is classified by this scalar test.

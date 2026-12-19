@@ -1,0 +1,1618 @@
+{
+  "audit": {
+    "common_vector": [
+      795,
+      53787,
+      1852,
+      38714,
+      43906,
+      16766,
+      5277,
+      56859,
+      62284,
+      1
+    ],
+    "folds_for_both": 18678933,
+    "minor": 23630,
+    "prices": [
+      [
+        [
+          1,
+          6,
+          246,
+          61435
+        ],
+        2405843,
+        9338569
+      ],
+      [
+        [
+          1,
+          18,
+          222,
+          64495
+        ],
+        2384494,
+        9340364
+      ]
+    ],
+    "receipt": "65faf3e561425a4b453c3a8e935b24ead58dcf70cba3e04fb2acdc32cf33f4ea",
+    "scalar": 49112,
+    "scope": "Independent exact merged price, chosen scalar block and determinant arithmetic audit, no scalar replay.",
+    "selection": "bbd3d22cb07a804f40552bd3efafd8c87470d37f71df80f07666bd9979208155",
+    "witness": "37ed4f1de84c4beac954f55218e3c9ba13812784dd962ce79325a4c0ef4eb599"
+  },
+  "prior": "71c3e2bf453b64b3de5acf8d855dd23dc7d931474acfa24687942f2d4c5bb085",
+  "receipt": {
+    "binding": "c8c449895480237f088991a13fcb8a6c3b6833277ee04016fd2b42907aa14c52",
+    "index": 1,
+    "price": "fd3ea2f83f9fc447c11edb3a1b5765ed9a8dee5eba5cf43522619f9f2e7b131e",
+    "prior_minor": 21968,
+    "scalar_passes": [
+      {
+        "blocks": 141,
+        "checkpoint": "d20177d20a6da2482da8b271107b19cf0a9d16ff895e0f721485ac6bf431dc13",
+        "first": 0,
+        "id": 1,
+        "next": 143753,
+        "sum": 49112,
+        "visits": 2384494
+      }
+    ],
+    "scalar_visits": 2384494,
+    "scope": "One tenth necessary pole read: nonzero certifies rank ten on the selected columns. No full-kernel or ordinary-wave test.",
+    "selected_minor": 23630,
+    "selected_scalar": 49112,
+    "selection": "bbd3d22cb07a804f40552bd3efafd8c87470d37f71df80f07666bd9979208155",
+    "site": [
+      1,
+      18,
+      222,
+      64495
+    ],
+    "stencil": "dec2862252dcbfb942b34c3cc8cbb47706b61eb4225679de8245359f8eb2a3b8",
+    "witness": "-96",
+    "x10": [
+      795,
+      53787,
+      1852,
+      38714,
+      43906,
+      16766,
+      5277,
+      56859,
+      62284,
+      1
+    ]
+  },
+  "scalar": {
+    "blocks": [
+      {
+        "branches": {
+          "literal_product": 3758,
+          "seed_bucket": 16004
+        },
+        "first": 0,
+        "next": 1024,
+        "sum": 30904,
+        "visits": 19762
+      },
+      {
+        "branches": {
+          "literal_product": 4610,
+          "seed_bucket": 14992
+        },
+        "first": 1024,
+        "next": 2048,
+        "sum": 35573,
+        "visits": 19602
+      },
+      {
+        "branches": {
+          "literal_product": 4568,
+          "seed_bucket": 13196
+        },
+        "first": 2048,
+        "next": 3072,
+        "sum": 2420,
+        "visits": 17764
+      },
+      {
+        "branches": {
+          "literal_product": 2358,
+          "seed_bucket": 8526
+        },
+        "first": 3072,
+        "next": 4096,
+        "sum": 61794,
+        "visits": 10884
+      },
+      {
+        "branches": {
+          "literal_product": 3256,
+          "seed_bucket": 13386
+        },
+        "first": 4096,
+        "next": 5120,
+        "sum": 13175,
+        "visits": 16642
+      },
+      {
+        "branches": {
+          "literal_product": 3632,
+          "seed_bucket": 9548
+        },
+        "first": 5120,
+        "next": 6144,
+        "sum": 25332,
+        "visits": 13180
+      },
+      {
+        "branches": {
+          "literal_product": 2654,
+          "seed_bucket": 10162
+        },
+        "first": 6144,
+        "next": 7168,
+        "sum": 32662,
+        "visits": 12816
+      },
+      {
+        "branches": {
+          "literal_product": 3142,
+          "seed_bucket": 9560
+        },
+        "first": 7168,
+        "next": 8192,
+        "sum": 41734,
+        "visits": 12702
+      },
+      {
+        "branches": {
+          "literal_product": 2412,
+          "seed_bucket": 7718
+        },
+        "first": 8192,
+        "next": 9216,
+        "sum": 23885,
+        "visits": 10130
+      },
+      {
+        "branches": {
+          "literal_product": 2380,
+          "seed_bucket": 4668
+        },
+        "first": 9216,
+        "next": 10240,
+        "sum": 24189,
+        "visits": 7048
+      },
+      {
+        "branches": {
+          "literal_product": 3891,
+          "seed_bucket": 10450
+        },
+        "first": 10240,
+        "next": 11264,
+        "sum": 20155,
+        "visits": 14341
+      },
+      {
+        "branches": {
+          "literal_product": 5463,
+          "seed_bucket": 13104
+        },
+        "first": 11264,
+        "next": 12288,
+        "sum": 19234,
+        "visits": 18567
+      },
+      {
+        "branches": {
+          "literal_product": 7864,
+          "seed_bucket": 11534
+        },
+        "first": 12288,
+        "next": 13312,
+        "sum": 6010,
+        "visits": 19398
+      },
+      {
+        "branches": {
+          "literal_product": 6290,
+          "seed_bucket": 14076
+        },
+        "first": 13312,
+        "next": 14336,
+        "sum": 1038,
+        "visits": 20366
+      },
+      {
+        "branches": {
+          "literal_product": 8433,
+          "seed_bucket": 14052
+        },
+        "first": 14336,
+        "next": 15360,
+        "sum": 35201,
+        "visits": 22485
+      },
+      {
+        "branches": {
+          "literal_product": 7553,
+          "seed_bucket": 14812
+        },
+        "first": 15360,
+        "next": 16384,
+        "sum": 46098,
+        "visits": 22365
+      },
+      {
+        "branches": {
+          "literal_product": 7540,
+          "seed_bucket": 10982
+        },
+        "first": 16384,
+        "next": 17408,
+        "sum": 26619,
+        "visits": 18522
+      },
+      {
+        "branches": {
+          "literal_product": 8179,
+          "seed_bucket": 15476
+        },
+        "first": 17408,
+        "next": 18432,
+        "sum": 38160,
+        "visits": 23655
+      },
+      {
+        "branches": {
+          "literal_product": 7027,
+          "seed_bucket": 14374
+        },
+        "first": 18432,
+        "next": 19456,
+        "sum": 14171,
+        "visits": 21401
+      },
+      {
+        "branches": {
+          "literal_product": 8858,
+          "seed_bucket": 9322
+        },
+        "first": 19456,
+        "next": 20480,
+        "sum": 47800,
+        "visits": 18180
+      },
+      {
+        "branches": {
+          "literal_product": 7735,
+          "seed_bucket": 13928
+        },
+        "first": 20480,
+        "next": 21504,
+        "sum": 5094,
+        "visits": 21663
+      },
+      {
+        "branches": {
+          "literal_product": 8828,
+          "seed_bucket": 10562
+        },
+        "first": 21504,
+        "next": 22528,
+        "sum": 21253,
+        "visits": 19390
+      },
+      {
+        "branches": {
+          "literal_product": 6372,
+          "seed_bucket": 11738
+        },
+        "first": 22528,
+        "next": 23552,
+        "sum": 32705,
+        "visits": 18110
+      },
+      {
+        "branches": {
+          "literal_product": 8236,
+          "seed_bucket": 5786
+        },
+        "first": 23552,
+        "next": 24576,
+        "sum": 49418,
+        "visits": 14022
+      },
+      {
+        "branches": {
+          "literal_product": 3016,
+          "seed_bucket": 9332
+        },
+        "first": 24576,
+        "next": 25600,
+        "sum": 52712,
+        "visits": 12348
+      },
+      {
+        "branches": {
+          "literal_product": 3352,
+          "seed_bucket": 9924
+        },
+        "first": 25600,
+        "next": 26624,
+        "sum": 3602,
+        "visits": 13276
+      },
+      {
+        "branches": {
+          "literal_product": 3367,
+          "seed_bucket": 8164
+        },
+        "first": 26624,
+        "next": 27648,
+        "sum": 55329,
+        "visits": 11531
+      },
+      {
+        "branches": {
+          "literal_product": 8248,
+          "seed_bucket": 11510
+        },
+        "first": 27648,
+        "next": 28672,
+        "sum": 18789,
+        "visits": 19758
+      },
+      {
+        "branches": {
+          "literal_product": 7284,
+          "seed_bucket": 10642
+        },
+        "first": 28672,
+        "next": 29696,
+        "sum": 34676,
+        "visits": 17926
+      },
+      {
+        "branches": {
+          "literal_product": 5324,
+          "seed_bucket": 13892
+        },
+        "first": 29696,
+        "next": 30720,
+        "sum": 38338,
+        "visits": 19216
+      },
+      {
+        "branches": {
+          "literal_product": 7649,
+          "seed_bucket": 10032
+        },
+        "first": 30720,
+        "next": 31744,
+        "sum": 29316,
+        "visits": 17681
+      },
+      {
+        "branches": {
+          "literal_product": 6879,
+          "seed_bucket": 14814
+        },
+        "first": 31744,
+        "next": 32768,
+        "sum": 27427,
+        "visits": 21693
+      },
+      {
+        "branches": {
+          "literal_product": 6310,
+          "seed_bucket": 5516
+        },
+        "first": 32768,
+        "next": 33792,
+        "sum": 35083,
+        "visits": 11826
+      },
+      {
+        "branches": {
+          "literal_product": 6698,
+          "seed_bucket": 8690
+        },
+        "first": 33792,
+        "next": 34816,
+        "sum": 36354,
+        "visits": 15388
+      },
+      {
+        "branches": {
+          "literal_product": 5606,
+          "seed_bucket": 13352
+        },
+        "first": 34816,
+        "next": 35840,
+        "sum": 46551,
+        "visits": 18958
+      },
+      {
+        "branches": {
+          "literal_product": 6887,
+          "seed_bucket": 14358
+        },
+        "first": 35840,
+        "next": 36864,
+        "sum": 62725,
+        "visits": 21245
+      },
+      {
+        "branches": {
+          "literal_product": 5669,
+          "seed_bucket": 12082
+        },
+        "first": 36864,
+        "next": 37888,
+        "sum": 52935,
+        "visits": 17751
+      },
+      {
+        "branches": {
+          "literal_product": 6580,
+          "seed_bucket": 10618
+        },
+        "first": 37888,
+        "next": 38912,
+        "sum": 42800,
+        "visits": 17198
+      },
+      {
+        "branches": {
+          "literal_product": 6567,
+          "seed_bucket": 7610
+        },
+        "first": 38912,
+        "next": 39936,
+        "sum": 38881,
+        "visits": 14177
+      },
+      {
+        "branches": {
+          "literal_product": 5756,
+          "seed_bucket": 12650
+        },
+        "first": 39936,
+        "next": 40960,
+        "sum": 9277,
+        "visits": 18406
+      },
+      {
+        "branches": {
+          "literal_product": 6042,
+          "seed_bucket": 7672
+        },
+        "first": 40960,
+        "next": 41984,
+        "sum": 61637,
+        "visits": 13714
+      },
+      {
+        "branches": {
+          "literal_product": 4912,
+          "seed_bucket": 10992
+        },
+        "first": 41984,
+        "next": 43008,
+        "sum": 7941,
+        "visits": 15904
+      },
+      {
+        "branches": {
+          "literal_product": 5854,
+          "seed_bucket": 5608
+        },
+        "first": 43008,
+        "next": 44032,
+        "sum": 25955,
+        "visits": 11462
+      },
+      {
+        "branches": {
+          "literal_product": 4555,
+          "seed_bucket": 2346
+        },
+        "first": 44032,
+        "next": 45056,
+        "sum": 45960,
+        "visits": 6901
+      },
+      {
+        "branches": {
+          "literal_product": 6071,
+          "seed_bucket": 11294
+        },
+        "first": 45056,
+        "next": 46080,
+        "sum": 61172,
+        "visits": 17365
+      },
+      {
+        "branches": {
+          "literal_product": 11856,
+          "seed_bucket": 10206
+        },
+        "first": 46080,
+        "next": 47104,
+        "sum": 19869,
+        "visits": 22062
+      },
+      {
+        "branches": {
+          "literal_product": 8940,
+          "seed_bucket": 8442
+        },
+        "first": 47104,
+        "next": 48128,
+        "sum": 57096,
+        "visits": 17382
+      },
+      {
+        "branches": {
+          "literal_product": 8746,
+          "seed_bucket": 5534
+        },
+        "first": 48128,
+        "next": 49152,
+        "sum": 49,
+        "visits": 14280
+      },
+      {
+        "branches": {
+          "literal_product": 10890,
+          "seed_bucket": 7806
+        },
+        "first": 49152,
+        "next": 50176,
+        "sum": 6800,
+        "visits": 18696
+      },
+      {
+        "branches": {
+          "literal_product": 12570,
+          "seed_bucket": 10074
+        },
+        "first": 50176,
+        "next": 51200,
+        "sum": 23385,
+        "visits": 22644
+      },
+      {
+        "branches": {
+          "literal_product": 12050,
+          "seed_bucket": 6416
+        },
+        "first": 51200,
+        "next": 52224,
+        "sum": 16154,
+        "visits": 18466
+      },
+      {
+        "branches": {
+          "literal_product": 11656,
+          "seed_bucket": 5402
+        },
+        "first": 52224,
+        "next": 53248,
+        "sum": 59342,
+        "visits": 17058
+      },
+      {
+        "branches": {
+          "literal_product": 15240,
+          "seed_bucket": 10330
+        },
+        "first": 53248,
+        "next": 54272,
+        "sum": 24981,
+        "visits": 25570
+      },
+      {
+        "branches": {
+          "literal_product": 13380,
+          "seed_bucket": 8562
+        },
+        "first": 54272,
+        "next": 55296,
+        "sum": 43084,
+        "visits": 21942
+      },
+      {
+        "branches": {
+          "literal_product": 13866,
+          "seed_bucket": 6918
+        },
+        "first": 55296,
+        "next": 56320,
+        "sum": 14049,
+        "visits": 20784
+      },
+      {
+        "branches": {
+          "literal_product": 12440,
+          "seed_bucket": 6172
+        },
+        "first": 56320,
+        "next": 57344,
+        "sum": 60024,
+        "visits": 18612
+      },
+      {
+        "branches": {
+          "literal_product": 12496,
+          "seed_bucket": 8060
+        },
+        "first": 57344,
+        "next": 58368,
+        "sum": 37856,
+        "visits": 20556
+      },
+      {
+        "branches": {
+          "literal_product": 13712,
+          "seed_bucket": 8676
+        },
+        "first": 58368,
+        "next": 59392,
+        "sum": 55458,
+        "visits": 22388
+      },
+      {
+        "branches": {
+          "literal_product": 13714,
+          "seed_bucket": 12590
+        },
+        "first": 59392,
+        "next": 60416,
+        "sum": 40101,
+        "visits": 26304
+      },
+      {
+        "branches": {
+          "literal_product": 13660,
+          "seed_bucket": 6914
+        },
+        "first": 60416,
+        "next": 61440,
+        "sum": 18790,
+        "visits": 20574
+      },
+      {
+        "branches": {
+          "literal_product": 11084,
+          "seed_bucket": 5396
+        },
+        "first": 61440,
+        "next": 62464,
+        "sum": 36281,
+        "visits": 16480
+      },
+      {
+        "branches": {
+          "literal_product": 14454,
+          "seed_bucket": 7556
+        },
+        "first": 62464,
+        "next": 63488,
+        "sum": 41003,
+        "visits": 22010
+      },
+      {
+        "branches": {
+          "literal_product": 14014,
+          "seed_bucket": 6422
+        },
+        "first": 63488,
+        "next": 64512,
+        "sum": 5295,
+        "visits": 20436
+      },
+      {
+        "branches": {
+          "literal_product": 13780,
+          "seed_bucket": 8680
+        },
+        "first": 64512,
+        "next": 65536,
+        "sum": 26085,
+        "visits": 22460
+      },
+      {
+        "branches": {
+          "literal_product": 12870,
+          "seed_bucket": 6410
+        },
+        "first": 65536,
+        "next": 66560,
+        "sum": 14542,
+        "visits": 19280
+      },
+      {
+        "branches": {
+          "literal_product": 10806,
+          "seed_bucket": 9196
+        },
+        "first": 66560,
+        "next": 67584,
+        "sum": 45299,
+        "visits": 20002
+      },
+      {
+        "branches": {
+          "literal_product": 11980,
+          "seed_bucket": 5664
+        },
+        "first": 67584,
+        "next": 68608,
+        "sum": 15312,
+        "visits": 17644
+      },
+      {
+        "branches": {
+          "literal_product": 11500,
+          "seed_bucket": 2888
+        },
+        "first": 68608,
+        "next": 69632,
+        "sum": 41340,
+        "visits": 14388
+      },
+      {
+        "branches": {
+          "literal_product": 7678,
+          "seed_bucket": 3904
+        },
+        "first": 69632,
+        "next": 70656,
+        "sum": 32951,
+        "visits": 11582
+      },
+      {
+        "branches": {
+          "literal_product": 6820,
+          "seed_bucket": 7556
+        },
+        "first": 70656,
+        "next": 71680,
+        "sum": 2803,
+        "visits": 14376
+      },
+      {
+        "branches": {
+          "literal_product": 7438,
+          "seed_bucket": 8686
+        },
+        "first": 71680,
+        "next": 72704,
+        "sum": 3898,
+        "visits": 16124
+      },
+      {
+        "branches": {
+          "literal_product": 6588,
+          "seed_bucket": 7936
+        },
+        "first": 72704,
+        "next": 73728,
+        "sum": 42561,
+        "visits": 14524
+      },
+      {
+        "branches": {
+          "literal_product": 8176,
+          "seed_bucket": 6044
+        },
+        "first": 73728,
+        "next": 74752,
+        "sum": 31435,
+        "visits": 14220
+      },
+      {
+        "branches": {
+          "literal_product": 12510,
+          "seed_bucket": 2866
+        },
+        "first": 74752,
+        "next": 75776,
+        "sum": 62610,
+        "visits": 15376
+      },
+      {
+        "branches": {
+          "literal_product": 11686,
+          "seed_bucket": 12454
+        },
+        "first": 75776,
+        "next": 76800,
+        "sum": 43727,
+        "visits": 24140
+      },
+      {
+        "branches": {
+          "literal_product": 12428,
+          "seed_bucket": 8430
+        },
+        "first": 76800,
+        "next": 77824,
+        "sum": 38558,
+        "visits": 20858
+      },
+      {
+        "branches": {
+          "literal_product": 11968,
+          "seed_bucket": 7788
+        },
+        "first": 77824,
+        "next": 78848,
+        "sum": 41826,
+        "visits": 19756
+      },
+      {
+        "branches": {
+          "literal_product": 13094,
+          "seed_bucket": 8556
+        },
+        "first": 78848,
+        "next": 79872,
+        "sum": 58372,
+        "visits": 21650
+      },
+      {
+        "branches": {
+          "literal_product": 14564,
+          "seed_bucket": 8300
+        },
+        "first": 79872,
+        "next": 80896,
+        "sum": 12536,
+        "visits": 22864
+      },
+      {
+        "branches": {
+          "literal_product": 13728,
+          "seed_bucket": 7168
+        },
+        "first": 80896,
+        "next": 81920,
+        "sum": 21031,
+        "visits": 20896
+      },
+      {
+        "branches": {
+          "literal_product": 11114,
+          "seed_bucket": 3402
+        },
+        "first": 81920,
+        "next": 82944,
+        "sum": 53672,
+        "visits": 14516
+      },
+      {
+        "branches": {
+          "literal_product": 12880,
+          "seed_bucket": 9194
+        },
+        "first": 82944,
+        "next": 83968,
+        "sum": 46610,
+        "visits": 22074
+      },
+      {
+        "branches": {
+          "literal_product": 14058,
+          "seed_bucket": 9188
+        },
+        "first": 83968,
+        "next": 84992,
+        "sum": 33150,
+        "visits": 23246
+      },
+      {
+        "branches": {
+          "literal_product": 14254,
+          "seed_bucket": 13714
+        },
+        "first": 84992,
+        "next": 86016,
+        "sum": 25638,
+        "visits": 27968
+      },
+      {
+        "branches": {
+          "literal_product": 11034,
+          "seed_bucket": 10072
+        },
+        "first": 86016,
+        "next": 87040,
+        "sum": 214,
+        "visits": 21106
+      },
+      {
+        "branches": {
+          "literal_product": 12284,
+          "seed_bucket": 8042
+        },
+        "first": 87040,
+        "next": 88064,
+        "sum": 11741,
+        "visits": 20326
+      },
+      {
+        "branches": {
+          "literal_product": 11662,
+          "seed_bucket": 6414
+        },
+        "first": 88064,
+        "next": 89088,
+        "sum": 53931,
+        "visits": 18076
+      },
+      {
+        "branches": {
+          "literal_product": 12942,
+          "seed_bucket": 12592
+        },
+        "first": 89088,
+        "next": 90112,
+        "sum": 55195,
+        "visits": 25534
+      },
+      {
+        "branches": {
+          "literal_product": 13592,
+          "seed_bucket": 7288
+        },
+        "first": 90112,
+        "next": 91136,
+        "sum": 47103,
+        "visits": 20880
+      },
+      {
+        "branches": {
+          "literal_product": 11462,
+          "seed_bucket": 8814
+        },
+        "first": 91136,
+        "next": 92160,
+        "sum": 29796,
+        "visits": 20276
+      },
+      {
+        "branches": {
+          "literal_product": 10752,
+          "seed_bucket": 10326
+        },
+        "first": 92160,
+        "next": 93184,
+        "sum": 30939,
+        "visits": 21078
+      },
+      {
+        "branches": {
+          "literal_product": 12314,
+          "seed_bucket": 7410
+        },
+        "first": 93184,
+        "next": 94208,
+        "sum": 33494,
+        "visits": 19724
+      },
+      {
+        "branches": {
+          "literal_product": 6994,
+          "seed_bucket": 3150
+        },
+        "first": 94208,
+        "next": 95232,
+        "sum": 701,
+        "visits": 10144
+      },
+      {
+        "branches": {
+          "literal_product": 14436,
+          "seed_bucket": 2326
+        },
+        "first": 95232,
+        "next": 96256,
+        "sum": 21499,
+        "visits": 16762
+      },
+      {
+        "branches": {
+          "literal_product": 14237,
+          "seed_bucket": 578
+        },
+        "first": 96256,
+        "next": 97280,
+        "sum": 44076,
+        "visits": 14815
+      },
+      {
+        "branches": {
+          "literal_product": 10514,
+          "seed_bucket": 164
+        },
+        "first": 97280,
+        "next": 98304,
+        "sum": 28554,
+        "visits": 10678
+      },
+      {
+        "branches": {
+          "literal_product": 6693
+        },
+        "first": 98304,
+        "next": 99328,
+        "sum": 21612,
+        "visits": 6693
+      },
+      {
+        "branches": {
+          "literal_product": 16407,
+          "seed_bucket": 346
+        },
+        "first": 99328,
+        "next": 100352,
+        "sum": 10731,
+        "visits": 16753
+      },
+      {
+        "branches": {
+          "literal_product": 16419,
+          "seed_bucket": 208
+        },
+        "first": 100352,
+        "next": 101376,
+        "sum": 32703,
+        "visits": 16627
+      },
+      {
+        "branches": {
+          "literal_product": 11519
+        },
+        "first": 101376,
+        "next": 102400,
+        "sum": 49665,
+        "visits": 11519
+      },
+      {
+        "branches": {
+          "literal_product": 17955,
+          "seed_bucket": 534
+        },
+        "first": 102400,
+        "next": 103424,
+        "sum": 63391,
+        "visits": 18489
+      },
+      {
+        "branches": {
+          "literal_product": 17140,
+          "seed_bucket": 228
+        },
+        "first": 103424,
+        "next": 104448,
+        "sum": 34478,
+        "visits": 17368
+      },
+      {
+        "branches": {
+          "literal_product": 15211,
+          "seed_bucket": 216
+        },
+        "first": 104448,
+        "next": 105472,
+        "sum": 18443,
+        "visits": 15427
+      },
+      {
+        "branches": {
+          "literal_product": 15628,
+          "seed_bucket": 160
+        },
+        "first": 105472,
+        "next": 106496,
+        "sum": 59367,
+        "visits": 15788
+      },
+      {
+        "branches": {
+          "literal_product": 15179,
+          "seed_bucket": 12
+        },
+        "first": 106496,
+        "next": 107520,
+        "sum": 60488,
+        "visits": 15191
+      },
+      {
+        "branches": {
+          "literal_product": 20251,
+          "seed_bucket": 550
+        },
+        "first": 107520,
+        "next": 108544,
+        "sum": 3476,
+        "visits": 20801
+      },
+      {
+        "branches": {
+          "literal_product": 14864,
+          "seed_bucket": 168
+        },
+        "first": 108544,
+        "next": 109568,
+        "sum": 55236,
+        "visits": 15032
+      },
+      {
+        "branches": {
+          "literal_product": 13259
+        },
+        "first": 109568,
+        "next": 110592,
+        "sum": 40817,
+        "visits": 13259
+      },
+      {
+        "branches": {
+          "literal_product": 15483,
+          "seed_bucket": 36
+        },
+        "first": 110592,
+        "next": 111616,
+        "sum": 1346,
+        "visits": 15519
+      },
+      {
+        "branches": {
+          "literal_product": 17270,
+          "seed_bucket": 218
+        },
+        "first": 111616,
+        "next": 112640,
+        "sum": 1774,
+        "visits": 17488
+      },
+      {
+        "branches": {
+          "literal_product": 15095,
+          "seed_bucket": 192
+        },
+        "first": 112640,
+        "next": 113664,
+        "sum": 47320,
+        "visits": 15287
+      },
+      {
+        "branches": {
+          "literal_product": 14578,
+          "seed_bucket": 488
+        },
+        "first": 113664,
+        "next": 114688,
+        "sum": 4725,
+        "visits": 15066
+      },
+      {
+        "branches": {
+          "literal_product": 13955,
+          "seed_bucket": 24
+        },
+        "first": 114688,
+        "next": 115712,
+        "sum": 38535,
+        "visits": 13979
+      },
+      {
+        "branches": {
+          "literal_product": 8449,
+          "seed_bucket": 188
+        },
+        "first": 115712,
+        "next": 116736,
+        "sum": 21470,
+        "visits": 8637
+      },
+      {
+        "branches": {
+          "literal_product": 10272,
+          "seed_bucket": 572
+        },
+        "first": 116736,
+        "next": 117760,
+        "sum": 39536,
+        "visits": 10844
+      },
+      {
+        "branches": {
+          "literal_product": 11880,
+          "seed_bucket": 312
+        },
+        "first": 117760,
+        "next": 118784,
+        "sum": 34281,
+        "visits": 12192
+      },
+      {
+        "branches": {
+          "literal_product": 12680,
+          "seed_bucket": 56
+        },
+        "first": 118784,
+        "next": 119808,
+        "sum": 44168,
+        "visits": 12736
+      },
+      {
+        "branches": {
+          "literal_product": 14001,
+          "seed_bucket": 64
+        },
+        "first": 119808,
+        "next": 120832,
+        "sum": 1247,
+        "visits": 14065
+      },
+      {
+        "branches": {
+          "literal_product": 18404,
+          "seed_bucket": 326
+        },
+        "first": 120832,
+        "next": 121856,
+        "sum": 29951,
+        "visits": 18730
+      },
+      {
+        "branches": {
+          "literal_product": 18320,
+          "seed_bucket": 188
+        },
+        "first": 121856,
+        "next": 122880,
+        "sum": 18116,
+        "visits": 18508
+      },
+      {
+        "branches": {
+          "literal_product": 18298,
+          "seed_bucket": 160
+        },
+        "first": 122880,
+        "next": 123904,
+        "sum": 32609,
+        "visits": 18458
+      },
+      {
+        "branches": {
+          "literal_product": 14033,
+          "seed_bucket": 54
+        },
+        "first": 123904,
+        "next": 124928,
+        "sum": 24160,
+        "visits": 14087
+      },
+      {
+        "branches": {
+          "literal_product": 21908,
+          "seed_bucket": 660
+        },
+        "first": 124928,
+        "next": 125952,
+        "sum": 28680,
+        "visits": 22568
+      },
+      {
+        "branches": {
+          "literal_product": 19728,
+          "seed_bucket": 696
+        },
+        "first": 125952,
+        "next": 126976,
+        "sum": 63692,
+        "visits": 20424
+      },
+      {
+        "branches": {
+          "literal_product": 17164
+        },
+        "first": 126976,
+        "next": 128000,
+        "sum": 58267,
+        "visits": 17164
+      },
+      {
+        "branches": {
+          "literal_product": 22512,
+          "seed_bucket": 68
+        },
+        "first": 128000,
+        "next": 129024,
+        "sum": 61472,
+        "visits": 22580
+      },
+      {
+        "branches": {
+          "literal_product": 18808,
+          "seed_bucket": 352
+        },
+        "first": 129024,
+        "next": 130048,
+        "sum": 52982,
+        "visits": 19160
+      },
+      {
+        "branches": {
+          "literal_product": 18613,
+          "seed_bucket": 548
+        },
+        "first": 130048,
+        "next": 131072,
+        "sum": 53974,
+        "visits": 19161
+      },
+      {
+        "branches": {
+          "literal_product": 11910,
+          "seed_bucket": 70
+        },
+        "first": 131072,
+        "next": 132096,
+        "sum": 55885,
+        "visits": 11980
+      },
+      {
+        "branches": {
+          "literal_product": 5842,
+          "seed_bucket": 110
+        },
+        "first": 132096,
+        "next": 133120,
+        "sum": 41880,
+        "visits": 5952
+      },
+      {
+        "branches": {
+          "literal_product": 10720,
+          "seed_bucket": 68
+        },
+        "first": 133120,
+        "next": 134144,
+        "sum": 52409,
+        "visits": 10788
+      },
+      {
+        "branches": {
+          "literal_product": 11676,
+          "seed_bucket": 220
+        },
+        "first": 134144,
+        "next": 135168,
+        "sum": 34927,
+        "visits": 11896
+      },
+      {
+        "branches": {
+          "literal_product": 11890,
+          "seed_bucket": 144
+        },
+        "first": 135168,
+        "next": 136192,
+        "sum": 31194,
+        "visits": 12034
+      },
+      {
+        "branches": {
+          "literal_product": 11050,
+          "seed_bucket": 372
+        },
+        "first": 136192,
+        "next": 137216,
+        "sum": 45918,
+        "visits": 11422
+      },
+      {
+        "branches": {
+          "literal_product": 11654,
+          "seed_bucket": 128
+        },
+        "first": 137216,
+        "next": 138240,
+        "sum": 5684,
+        "visits": 11782
+      },
+      {
+        "branches": {
+          "literal_product": 9918,
+          "seed_bucket": 362
+        },
+        "first": 138240,
+        "next": 139264,
+        "sum": 4220,
+        "visits": 10280
+      },
+      {
+        "branches": {
+          "literal_product": 8648,
+          "seed_bucket": 94
+        },
+        "first": 139264,
+        "next": 140288,
+        "sum": 61273,
+        "visits": 8742
+      },
+      {
+        "branches": {
+          "literal_product": 11776,
+          "seed_bucket": 254
+        },
+        "first": 140288,
+        "next": 141312,
+        "sum": 1697,
+        "visits": 12030
+      },
+      {
+        "branches": {
+          "literal_product": 14092,
+          "seed_bucket": 202
+        },
+        "first": 141312,
+        "next": 142336,
+        "sum": 44569,
+        "visits": 14294
+      },
+      {
+        "branches": {
+          "literal_product": 16216,
+          "seed_bucket": 410
+        },
+        "first": 142336,
+        "next": 143360,
+        "sum": 21783,
+        "visits": 16626
+      },
+      {
+        "branches": {
+          "literal_product": 6578,
+          "seed_bucket": 184
+        },
+        "first": 143360,
+        "next": 143753,
+        "sum": 7010,
+        "visits": 6762
+      }
+    ],
+    "elapsed_s": 5.501671417034231,
+    "key": null,
+    "next": 143753,
+    "price": "fd3ea2f83f9fc447c11edb3a1b5765ed9a8dee5eba5cf43522619f9f2e7b131e",
+    "range": {
+      "first": 0,
+      "first_key": [
+        0,
+        0,
+        15,
+        247,
+        136
+      ],
+      "next": 143753,
+      "next_key": null,
+      "visits": 2384494
+    },
+    "scalar": 49112,
+    "selection": "bbd3d22cb07a804f40552bd3efafd8c87470d37f71df80f07666bd9979208155",
+    "state": "sealed",
+    "visits": 2384494
+  },
+  "witness": {
+    "candidates": [
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "side": "44",
+        "site": [
+          1,
+          6,
+          246,
+          61435
+        ],
+        "value": "96"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "side": "44",
+        "site": [
+          1,
+          18,
+          222,
+          64495
+        ],
+        "value": "-96"
+      }
+    ],
+    "common": "71c3e2bf453b64b3de5acf8d855dd23dc7d931474acfa24687942f2d4c5bb085",
+    "construction": "P44, the exact complement of P84 on the even left factor, applied to the active vacuum. Multiply by the exact cochain L_ab B_i T_c^i minus half the prior mode-one cochain, then d(k). The degree-one radical coefficients are -192 on (2,12) and +192 on (4,10). Both certified candidates use the cheapest raw three/one support in the screened panel.",
+    "independence": "8996c7193cefff1de00b9001a86be8325be2539139b0f577e5b36efdf1b353f3",
+    "old_values": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "retained": [
+      [
+        3,
+        192,
+        24,
+        65535
+      ],
+      [
+        2,
+        192,
+        22,
+        65534
+      ],
+      [
+        1,
+        192,
+        63,
+        32703
+      ],
+      [
+        1,
+        193,
+        62,
+        49023
+      ],
+      [
+        1,
+        0,
+        255,
+        49150
+      ],
+      [
+        1,
+        0,
+        255,
+        65215
+      ],
+      [
+        1,
+        1,
+        254,
+        65215
+      ],
+      [
+        1,
+        3,
+        252,
+        65215
+      ],
+      [
+        1,
+        3,
+        252,
+        61435
+      ]
+    ],
+    "scope": "One exact compact-equivariant Cartan-ideal witness zero on the nine retained rows. Its candidate evaluations are not values of x10."
+  }
+}

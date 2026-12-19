@@ -1,0 +1,14 @@
+# A basis-independent test for the wave jump on the pinned trait
+
+This is a criterion for identifying the wave-bearing step of a specified filtration, not a computation on a new packet. It uses the matched, genuine field and equation lattices in the [pinned simple-factor proof](p05_full32_cartan_pinned_simple_factor-20261204.md). A single generic character or a basis before taking the genuine gauge quotient is not a valid input.
+
+Let R be the pinned DVR with uniformizer δ, fraction field K, and field and equation lattices E and S. Let D:E→S be injective, generically invertible, with δS contained in D(E). For an invariant K-subspace V of rank r take an arbitrary generic column basis B of V in coordinates of an **integral basis of E**. Compute DB in coordinates of an **integral basis of S**. Write ν(B) for the minimum valuation of a nonzero r-by-r minor, with ν=0 for r=0. The wave multiplicity on this stage is
+```
+length_R ( (S ∩ D_K V) / D(E ∩ V) ) = ν(DB) − ν(B).
+```
+
+Proof: choose saturated bases U of E ∩ V and W of S ∩ D_K V. Each is a primitive frame, so its maximal minors have minimum valuation zero. Write B=UH for H invertible over K and DU=WG for G integral and generically invertible. Then ν(B)=v(det H) and ν(DB)=v(det G)+v(det H). Smith reduction of G identifies v(det G) with the displayed length. Right multiplication by any generic change of basis cancels in the difference, even if that change has poles. Clearing a common denominator in the frame is also harmless if the same factor multiplies DB. One convenient nonzero minor is not enough: its valuation need not be the minimum.
+
+The stage cokernel injects into S/D(E), since D(E) ∩ D_K V = D(E ∩ V). It is killed by δ. Under the pinned simple-wave hypotheses, for a symmetry-stable stage its length is either 0 or 256. Thus if consecutive stages in a **verified generic composition series** have values 0 and 256, their quotient identifies the generically simple wave-bearing factor on this trait. A jump between quadratic bins that are not composition steps identifies only a packet, not an irreducible representation.
+
+Practical first test: construct a full-rank generic basis B for the candidate in the *actual quotient*. Bind its dimension and the two integral lattice bases before doing any valuation arithmetic. Rectangular Smith elimination after clearing denominators computes ν without enumerating the minors. As a cheaper first pass, once a primitive frame U is supplied, r−rank((DU) mod δ) already gives the same length, since all nonunit elementary divisors have order one. This approach does not require fitting a new gauge correction for every trial wave. Its current unfulfilled input is a verified generic frame in genuine integral coordinates; no lattice-index value for the four-bin stage, global descent, or kinetic conclusion is claimed.

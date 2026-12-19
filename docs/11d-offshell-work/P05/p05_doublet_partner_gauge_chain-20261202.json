@@ -1,0 +1,96 @@
+{
+  "schema": "p05-old-partner-local-gauge-chain-v1",
+  "input_digests": {
+    "p05_doublet_four_partner_locality-20261202.json": "9ebaa64d786e47906e375dcb868884825d5618fae9446508f9a3e8a19e34ab80",
+    "p05_doublet_gauge_spin32-20261202.json": "131190516197d35f0693614886b4757e0af18244b8ae98902cd2d375dfeada1a"
+  },
+  "slice": {
+    "boson_chain_dims": [
+      40,
+      14,
+      2
+    ],
+    "fermion_chain_dims": [
+      40,
+      8
+    ],
+    "coefficient_checks": {
+      "0": {
+        "rank_d1_even": 12,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      },
+      "1": {
+        "rank_d1_even": 12,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      },
+      "2": {
+        "rank_d1_even": 12,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      },
+      "3": {
+        "rank_d1_even": 12,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      },
+      "4": {
+        "rank_d1_even": 12,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      }
+    }
+  },
+  "extension": {
+    "boson_chain_dims": [
+      54,
+      16,
+      2
+    ],
+    "fermion_chain_dims": [
+      48,
+      8
+    ],
+    "coefficient_checks": {
+      "0": {
+        "rank_d1_even": 14,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      },
+      "1": {
+        "rank_d1_even": 14,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      },
+      "2": {
+        "rank_d1_even": 14,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      },
+      "3": {
+        "rank_d1_even": 14,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      },
+      "4": {
+        "rank_d1_even": 14,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      },
+      "7": {
+        "rank_d1_even": 14,
+        "rank_d2_even": 2,
+        "rank_d1_odd": 8
+      }
+    }
+  },
+  "fixed_slice_additional_dimensions_p7": {
+    "even_fields": 14,
+    "even_parameters": 2,
+    "odd_fields": 8
+  },
+  "minimal_constant_saturation_exact": true,
+  "no_inverse_momenta": true,
+  "scope": "split old gauge complexes; no action, wave duality or supersymmetry claimed for enlarged potentials"
+}

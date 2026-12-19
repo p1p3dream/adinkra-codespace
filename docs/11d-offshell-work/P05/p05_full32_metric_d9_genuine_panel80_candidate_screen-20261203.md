@@ -1,0 +1,9 @@
+# Rows 80 through 83: bounded direct and cached-prefix screen
+
+On the verified natural 80-row carry (unit **27220**), all **59** tested candidates project to ((0,0,0,0)) modulo 65521. They are direct scalar 21111 copy 1, all 51 eligible direct symmetric-traceless copies with available top corrections (including the 14 previously unread copies), and seven normalized gauge columns with cached prefixes. The residual is ((62027,61189,51207,17120)), so the tested candidate rank and augmented rank are **0 and 1**. All four new pivot directions are missing on this tested reduction. None of the four natural rows was added.
+
+The natural literal route was cheaper than the proposed folded basis on all three priority blocks by the packet-weighted proxy (9,738 versus 26,102 for 21111; 3,546 versus 9,546 for 22000; 54,914 versus 144,734 for 22111). The audit verifies that the actual natural projector annihilates the 38 carried kernel columns. It reconstructs every new natural and transformed quotient read from the literal rows and actual top corrections on this panel, not the older row-77 totals.
+
+The ledger binds 806 new literal cells; the largest transaction was 4,090,238 moves. The resumed reads preserved the first 674 cells and resolved the interim highest-copy metadata failures. No listed trial remains incomplete. The nonzero selected-span augmented minors on the four natural rows are ((29812,20760,26307,21048)). The conclusion is restricted to this set at this prime, not a characteristic-zero rank ceiling or a full-image exclusion. Neither an 84-row minor nor a rows 84 through 87 run was obtained.
+
+[Screen audit](p05_full32_metric_d9_genuine_panel80_candidate_screen-20261203.json) · [Complete ledger](p05_full32_metric_d9_genuine_panel80_candidate_screen-20261203-ledger.json) · [Resumed checkpoint](p05_full32_metric_d9_genuine_panel80_candidate_screen-20261203-checkpoint.json).

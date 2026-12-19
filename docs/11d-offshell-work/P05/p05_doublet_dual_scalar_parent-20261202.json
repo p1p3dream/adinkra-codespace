@@ -1,0 +1,125 @@
+{
+  "schema": "p05-six-dual-old-scalar-parent-v1",
+  "source": "https://arxiv.org/abs/hep-th/0306023",
+  "prior_scope_receipt_sha256": "368e9eb63d9ed73ec69c79bc9893e71f9ac78d4eb8d53376c93340ef5c94f141",
+  "changed_gauge": "two original internal signed scalars replaced by external 3-form gauge chains",
+  "scalar_original_euler_coefficient_checks": [
+    15,
+    15
+  ],
+  "parent_action": {
+    "algebraic_J_rank": 5,
+    "wedge_adjoint_sign": -1,
+    "fibres": [
+      {
+        "momentum": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "dual_gauge_rank": 6,
+        "dual_euler_rank": 4,
+        "physical": 0,
+        "curvature_rank_on_kernel": 0,
+        "reducibility_ranks": [
+          1,
+          4,
+          6
+        ]
+      },
+      {
+        "momentum": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "dual_gauge_rank": 6,
+        "dual_euler_rank": 3,
+        "physical": 1,
+        "curvature_rank_on_kernel": 1,
+        "reducibility_ranks": [
+          1,
+          4,
+          6
+        ]
+      },
+      {
+        "momentum": [
+          5,
+          3,
+          4,
+          0,
+          0
+        ],
+        "dual_gauge_rank": 6,
+        "dual_euler_rank": 3,
+        "physical": 1,
+        "curvature_rank_on_kernel": 1,
+        "reducibility_ranks": [
+          1,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  "unchanged_old_null_waves": [
+    {
+      "momentum": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "old_physical": [
+        32,
+        32
+      ],
+      "changed_physical": [
+        32,
+        32
+      ],
+      "scalar_wave_readout_rank": 2,
+      "local_reverse_arrow_equalities": 16,
+      "scalar_forward_arrow_equalities": 16
+    },
+    {
+      "momentum": [
+        5,
+        3,
+        4,
+        0,
+        0
+      ],
+      "old_physical": [
+        32,
+        32
+      ],
+      "changed_physical": [
+        32,
+        32
+      ],
+      "scalar_wave_readout_rank": 2,
+      "local_reverse_arrow_equalities": 16,
+      "scalar_forward_arrow_equalities": 16
+    }
+  ],
+  "changed_section_pure_time": {
+    "ordinary_bosonic_inputs": 50,
+    "old_fermion_quotient": 80,
+    "generated_odd": 80,
+    "exact_Hom_dimensions": [
+      2,
+      0
+    ],
+    "stacked_odd_rank": 16,
+    "stacked_even_rank": 10,
+    "forward_embedding_on_generated_space": false
+  },
+  "scope": "zero tilt; purely bosonic Gaussian dualization and local wave arrows; no off-shell closure asserted"
+}

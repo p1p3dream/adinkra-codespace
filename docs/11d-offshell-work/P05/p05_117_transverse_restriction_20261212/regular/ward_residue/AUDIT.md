@@ -1,0 +1,7 @@
+# Controls
+
+Use ./check.sh. This consumes the saved ambient decision and audit, the native opposite-frame conventions and the count-reflection source. No physical bank was remeasured.
+
+* ward.rs checks the complement metric on both 256-dimensional factors. For a word I the reversal cancels the triangular shuffle exponent, leaving the sum of occupied zero-based positions modulo two. Each exterior operator is a partial signed permutation. Matching its transformed support via complement proves both zero and nonzero entries; the checked support counts are for creator and contraction separately on each of sixteen modes and both overall parities. Reversing a Ward sign or dropping the cross sign fails. The coevaluation contracts to 128 with the dual complement metric for either parity naming.
+* bounds.rs tests the valuation sums allowed by the separate proof, including both wrong normal scalings. The mixed direction argument uses the odd coordinates in a spinorial 560 and the elementary bound on a totally isotropic subspace. This is not a rank calculation on the unknown Y-positive projection.
+* semi.rs imports only the signed character helpers. It reconstructs Y from the tensorial half of the spin oscillator on sixteen labels and 128+432 from exterior three. Spin(9) dimensions are reconstructed by the Weyl dimension formula. The determinant half multiplicity is checked by root-factor differences and a separate 24-permutation alternant; the untwisted control is zero.

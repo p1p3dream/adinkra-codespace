@@ -1,0 +1,134 @@
+{
+  "schema": "p05-full32-cartan-regular-vector-36-chains-v1",
+  "operator_receipt_sha256": "d34a5b4e599519ac77aa8c4c205fb76cd431f76d2679fffec36270fe18b790f6",
+  "normal_coordinate_transport": "t_phys=-2 delta_red",
+  "chain_maps": [
+    {
+      "map": "vector_to_36",
+      "relative_parameter_factor": "delta",
+      "relative_field_factor": "1",
+      "Z_support": [
+        260,
+        8735,
+        74855
+      ],
+      "Y_support": [
+        0,
+        41644
+      ],
+      "dZ_support": [
+        0,
+        0,
+        0,
+        41644
+      ],
+      "b_support": [
+        808,
+        22192
+      ],
+      "b_sha256": [
+        "86a3048b9dc8b9f5096938f4d824c874348df830e296adae6623f8b055f6ace9",
+        "66a96d91afe2621e4147c12eb0b7c8aa9822625eb7d96d749ad1a151010aef92"
+      ],
+      "b1_source_columns": [
+        0,
+        13,
+        20,
+        1,
+        3,
+        8,
+        4,
+        6,
+        21,
+        17,
+        14,
+        10,
+        9,
+        5,
+        12,
+        11,
+        7,
+        2,
+        16,
+        18,
+        15
+      ],
+      "b1_coefficients": [
+        "13449428161205370880",
+        "-42276434433673789440",
+        "-1345504358422282240",
+        "-25100014757608161280",
+        "-6351764939423088640",
+        "131978147710063083520/3",
+        "26509915870876139520",
+        "102354595826439290880",
+        "10564691306269900800",
+        "1619567403954339840",
+        "-14159199334414417920",
+        "-12192697622158376960",
+        "41351105970333286400/3",
+        "-40254433358099251200",
+        "-18323984017884446720",
+        "106700850690882273280",
+        "-104591245301113159680",
+        "90449721550330920960",
+        "8231841920253952000/3",
+        "6211633238114304000",
+        "-18704759262360371200/3"
+      ],
+      "q_support": 74535,
+      "q_sha256": "3e039c1301b802953483378d0662704ecaaaa4c74efacebf23d1c46c3ae7e96b",
+      "verified_dq_equals_Y_coefficients": [
+        0,
+        1
+      ],
+      "verified_Z_minus_db_equals_delta_squared_q_coefficients": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "map": "36_to_vector",
+      "relative_parameter_factor": "-64 iota",
+      "relative_field_factor": "-64 delta iota",
+      "Z_support": [
+        524,
+        9224,
+        48346
+      ],
+      "Y_support": [
+        2006,
+        13846,
+        22022
+      ],
+      "dZ_support": [
+        0,
+        2006,
+        13846,
+        22022
+      ],
+      "b_support": 1564,
+      "b_sha256": "a511fd9af618d1e139184fd024fd62a117fde7863a85fe161023ae47bdc1e3b4",
+      "q_support": [
+        9224,
+        48346
+      ],
+      "q_sha256": [
+        "af02435395893006896798e9e11b80273b0466acb8571cdbe76e56dc7c17e465",
+        "fb2e22682215641b8855918d7d8029e5eadbd470880334bb9df6332c3b4012b2"
+      ],
+      "verified_dq_equals_Y_coefficients": [
+        0,
+        1,
+        2
+      ],
+      "verified_Z_minus_db_equals_delta_q_coefficients": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "scope": "Two specified projections on the pinned regular trait only."
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "p05-full32-cartan-offline-overlap-actual-cochains-v1",
+  "spin_chart_receipt_sha256": "5da66e4a2c2e466463afe938d13b6bb998bae87a70c34e3f6c2fa318a2d0b8ba",
+  "corrected_transition_samples": {
+    "36_parameter": {
+      "input_support": 141,
+      "first_relative_image_support": 66,
+      "transformed_literal_support": 234,
+      "finite_relative_readout_support": 207,
+      "difference_support": 118,
+      "actual_exact_transgression_support": 368,
+      "actual_exact_transgression_sha256": "a00cbe5830411a1788d13b7ed3a43610d7cd62b8e7946301f202b3ccee0abf74",
+      "orders_in_finite_comparison": [
+        0,
+        1,
+        2
+      ],
+      "d0_of_finite_transgression_equals_literal_difference": true
+    },
+    "vector_field": {
+      "input_support": 577,
+      "first_relative_image_support": 1090,
+      "transformed_literal_support": 1784,
+      "finite_relative_readout_support": 1667,
+      "difference_support": 1556,
+      "actual_exact_transgression_support": 7743,
+      "actual_exact_transgression_sha256": "562c390e6cca56f2ca16d28371da38fb7cf8de0ec40ebcd704eac56544e4fdd5",
+      "orders_in_finite_comparison": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "d0_of_finite_transgression_equals_literal_difference": true
+    }
+  },
+  "actual_lambda_pullback_on_dense_evaluation_point": "lambda_rad0 -> lambda_rad0+s lambda_active24; in the evaluated family z -> z+s",
+  "raw_transition_extension": "Finite Duhamel with B_raw=Bprime-SH, nilpotent ambient and relative diagonal blocks; active relative output recorded in the spin chart receipt.",
+  "scope": "Literal finite corrected cochain comparisons and exact raw finite lift on this single null overlap; no nonnull integration or global cocycle claim."
+}

@@ -1,0 +1,9 @@
+# A full-group test for the fixed direct Weyl functional
+
+The single-root projected coefficient is 46523 modulo 65521. It is not a full-group invariant. On the actual admissible right module there is a finite projector which answers the full-group question, without assuming that consecutive projections for different simple roots commute.
+
+Use the split B5 Casimir C with long roots of squared length two. On highest weight u it acts by the scalar sum of u_j (u_j + (9,7,5,3,1)_j). All highest weights in the diagonal module are integral: there are eight dual spin slots and four right spin slots. For each prefix of j dominant coordinates, the exterior factor contributes at most half the sum of the eight largest prefix sums among the 32 distinct sign vectors. The four right spin slots contribute at most 2j, and the curvature factor of highest weight (2,2,0,0,0) at most 2 min(j,2). This gives prefix bounds (8,16,18,22,25). These are upper bounds, not a character decomposition.
+
+There are 835 dominant weights within those bounds. Their nonzero Casimir values form a set E of size 131, maximum 290. On the characteristic-zero tensor representation, complete reducibility and positivity of the formula away from weight zero imply that the polynomial product over e in E of (1-C/e) projects onto the full trivial isotype. If the literal Casimir action and the input lattice are integral at 65521, all these denominators are units and the projector identity specializes. This does not require every eigenvalue in the list to occur. The polynomial is only a specification: its action on the literal seed has not been evaluated. A nonzero evaluated coordinate would provide a route to a genuine invariant test functional by transposing the projector against that coordinate. A zero at one coordinate would not exclude the sector.
+
+[Enumeration and scalar checks](../../../scripts/offshell11/p05_full32_metric_d9_diagonal_casimir_bound.py)

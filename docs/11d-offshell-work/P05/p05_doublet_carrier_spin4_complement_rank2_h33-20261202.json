@@ -1,0 +1,544 @@
+{
+  "schema": "p05-six-c0-rank-two-H33-exact-Schur-gate-v1",
+  "source_transfer_receipt_sha256": "2b95cc39f83be665f4a7abf886c886ad931dad9430c32491e5b4500cc96ff1b5",
+  "source_transfer_matrix_sha256": "2b8148437bd4d7aa71ff6453a8042c4b5640fb9d00bb0f027c9729d769d1aca6",
+  "source_signed_allocations_sha256": "0b191f5ae13610f83c46e561c3ec6c0e47d01a409eb9d686ed2e8e25ed06dcd4",
+  "c": 0,
+  "H33_rank_tested": 2,
+  "tensor_cap": 9,
+  "base_inertia": [
+    9,
+    5,
+    0
+  ],
+  "choi_psd_weights": [
+    [
+      "4",
+      "2",
+      "4"
+    ],
+    [
+      "4",
+      "2",
+      "4"
+    ]
+  ],
+  "exact_factor_patterns": [
+    [
+      [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "I",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "-1",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "I",
+          "I",
+          "0"
+        ]
+      ],
+      [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "-I"
+        ]
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-I",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "-I",
+          "-I",
+          "0"
+        ]
+      ],
+      [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "I"
+        ]
+      ]
+    ]
+  ],
+  "choi_pivot_indices": [
+    [
+      6,
+      14,
+      90
+    ],
+    [
+      10,
+      14,
+      86
+    ]
+  ],
+  "invisible_H33_indices": [
+    0,
+    1,
+    18,
+    19
+  ],
+  "visible_H33_dimension": 16,
+  "core_size": 6,
+  "required_core_rank_at_most": 1,
+  "signature_screen": [
+    {
+      "H33_inertia": [
+        0,
+        2
+      ],
+      "compatible_core_sign_pairs": [
+        {
+          "core1": [
+            0,
+            1
+          ],
+          "core2": [
+            0,
+            1
+          ],
+          "allocation_count": 1296,
+          "example_complement": [
+            0,
+            9,
+            8,
+            4,
+            9,
+            0,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "H33_inertia": [
+        1,
+        1
+      ],
+      "compatible_core_sign_pairs": [
+        {
+          "core1": [
+            0,
+            0
+          ],
+          "core2": [
+            0,
+            0
+          ],
+          "allocation_count": 4320,
+          "example_complement": [
+            5,
+            7,
+            8,
+            4,
+            7,
+            1,
+            4
+          ]
+        },
+        {
+          "core1": [
+            0,
+            0
+          ],
+          "core2": [
+            0,
+            1
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            8,
+            6,
+            8,
+            4,
+            6,
+            1,
+            4
+          ]
+        },
+        {
+          "core1": [
+            0,
+            0
+          ],
+          "core2": [
+            1,
+            0
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            5,
+            7,
+            8,
+            4,
+            7,
+            1,
+            4
+          ]
+        },
+        {
+          "core1": [
+            0,
+            1
+          ],
+          "core2": [
+            0,
+            0
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            8,
+            6,
+            8,
+            4,
+            6,
+            1,
+            4
+          ]
+        },
+        {
+          "core1": [
+            0,
+            1
+          ],
+          "core2": [
+            0,
+            1
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            8,
+            6,
+            8,
+            4,
+            6,
+            1,
+            4
+          ]
+        },
+        {
+          "core1": [
+            1,
+            0
+          ],
+          "core2": [
+            0,
+            0
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            5,
+            7,
+            8,
+            4,
+            7,
+            1,
+            4
+          ]
+        },
+        {
+          "core1": [
+            1,
+            0
+          ],
+          "core2": [
+            1,
+            0
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            5,
+            7,
+            8,
+            4,
+            7,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "H33_inertia": [
+        2,
+        0
+      ],
+      "compatible_core_sign_pairs": [
+        {
+          "core1": [
+            0,
+            0
+          ],
+          "core2": [
+            0,
+            0
+          ],
+          "allocation_count": 4320,
+          "example_complement": [
+            14,
+            4,
+            8,
+            4,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "core1": [
+            0,
+            0
+          ],
+          "core2": [
+            0,
+            1
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            17,
+            3,
+            8,
+            4,
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "core1": [
+            0,
+            0
+          ],
+          "core2": [
+            1,
+            0
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            14,
+            4,
+            8,
+            4,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "core1": [
+            0,
+            1
+          ],
+          "core2": [
+            0,
+            0
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            17,
+            3,
+            8,
+            4,
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "core1": [
+            0,
+            1
+          ],
+          "core2": [
+            0,
+            1
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            17,
+            3,
+            8,
+            4,
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "core1": [
+            1,
+            0
+          ],
+          "core2": [
+            0,
+            0
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            14,
+            4,
+            8,
+            4,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "core1": [
+            1,
+            0
+          ],
+          "core2": [
+            1,
+            0
+          ],
+          "allocation_count": 1728,
+          "example_complement": [
+            14,
+            4,
+            8,
+            4,
+            4,
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "exact_scoped_obstructions": [
+    "one common form flavor line (any chirality and J): update rank <=4, so target rank >=10",
+    "tau H tau = -H on the visible block (any rank <=3): two disjoint >=5-dimensional nullspaces cannot lie in a common space of dimension <=3 rank(H)",
+    "visible image in tau-minus eigenspace: mixed and negative definite rank-two signatures excluded; positive-definite case not decided"
+  ],
+  "remaining_visible_rank_two_real_dimension": 60,
+  "full_rank_two_gate_decided": false,
+  "witness_matrix_sha256": "d3c91a4071fe494eb35f8a030fab0217eb2dc39534dc2723ed4ac3901fbba379",
+  "scope": "no global nonlinear fit or tilt. Unrestricted shared rank-two cores remain open; no roster exclusion and no claim at higher ranks"
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "p05-silent-input-support-v1",
+  "primes": [
+    1009,
+    1013
+  ],
+  "cases": {
+    "no_metric_vector": {
+      "retained_inputs": 36,
+      "old_generated_fermions": 80,
+      "simple_map_upper_bounds": [
+        4,
+        0
+      ],
+      "stacked_rank_upper": 32,
+      "fails": true
+    },
+    "no_one_form": {
+      "retained_inputs": 20,
+      "old_generated_fermions": 72,
+      "simple_map_upper_bounds": [
+        18,
+        24
+      ],
+      "stacked_rank_upper": 72,
+      "fails": false
+    },
+    "no_two_form": {
+      "retained_inputs": 32,
+      "old_generated_fermions": 72,
+      "simple_map_upper_bounds": [
+        4,
+        0
+      ],
+      "stacked_rank_upper": 32,
+      "fails": true
+    },
+    "no_scalar": {
+      "retained_inputs": 36,
+      "old_generated_fermions": 72,
+      "simple_map_upper_bounds": [
+        2,
+        0
+      ],
+      "stacked_rank_upper": 16,
+      "fails": true
+    }
+  }
+}

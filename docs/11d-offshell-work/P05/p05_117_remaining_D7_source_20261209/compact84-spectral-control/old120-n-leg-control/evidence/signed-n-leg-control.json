@@ -1,0 +1,103 @@
+{
+  "archived_output_prefix": [
+    3,
+    9,
+    128,
+    36
+  ],
+  "compact_w_in_original_control": 192,
+  "delta": 1,
+  "frozen_control": "1d7fbb5a4b61e0af2e9b74625ef9b90fb2a1c5012c2e3310c9cf1d114d0d031c",
+  "half_spin_root": 41224,
+  "operator": "each J_(i,n) F120(e_i wedge T)/eta_i; words J_i and J_i J_a J_a via direct full Fock1 squarefree interpolation. Negative center uses source lambda grade 4-r; omit ell factor.",
+  "orbit_table": "019c693de9d892e0aea11a5d4892b94efd2d9b0ebb10f0db2ebbefdd6339aa47",
+  "paths": [
+    {
+      "center": 55239,
+      "compact_input_expansion": {
+        "5": 16380,
+        "80": 16380
+      },
+      "eta": 1,
+      "expanded_row_sha": "6ba37604fc093f8a87bb09da396556356dc10541d7c95330e4dcd61a8a9bee0b",
+      "flow_keys_per_compact_w": [
+        [
+          5,
+          2564
+        ],
+        [
+          80,
+          2582
+        ]
+      ],
+      "path_root": 3,
+      "signed": 59146,
+      "signed_row_keys": 5052,
+      "straight": 42952
+    },
+    {
+      "center": 55239,
+      "compact_input_expansion": {
+        "5": 16380,
+        "80": 49141
+      },
+      "eta": 65520,
+      "expanded_row_sha": "67a425ec4b1af6b848ec0cd42bc1636891cbbec4f4334b348a6fc9908d3c8e31",
+      "flow_keys_per_compact_w": [
+        [
+          5,
+          2564
+        ],
+        [
+          80,
+          2582
+        ]
+      ],
+      "path_root": 4,
+      "signed": 59146,
+      "signed_row_keys": 5052,
+      "straight": 42952
+    }
+  ],
+  "prime": 65521,
+  "scope": "One preselected n-leg component comparison; no v1 terminal, pole test, new site, or scan.",
+  "seed": "8bc08b2b8c8f35552da80034b46aba42b36656c26b884a326570bd55d2ff1796",
+  "signed": 59146,
+  "status": "agreeing_nonzero_control",
+  "weight_preselection": {
+    "T_masks_and_signs_over_2": [
+      [
+        130,
+        1
+      ],
+      [
+        258,
+        -1
+      ],
+      [
+        132,
+        1
+      ],
+      [
+        260,
+        -1
+      ]
+    ],
+    "output_weight_check": {
+      "archived_lambda_allowed": true,
+      "input_compact_weight": [
+        1,
+        0,
+        0,
+        65520
+      ],
+      "needed_lambda_weight": [
+        65520,
+        65520,
+        65520,
+        65520
+      ]
+    },
+    "rule": "from archived output Cartans plus r=3 lambda weights, sole admissible exterior-two weight is (1,0,0,-1); select X1 wedge Y4 and predeclare unused roots 3,4; no physical data used for selection"
+  }
+}

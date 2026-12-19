@@ -1,0 +1,61 @@
+{
+  "inputs": [
+    "0ee7b10fbb2fe3ddd1b3070289f52cfe4ee15855f0082eec4013cf9e98bf4021",
+    "1fb67f5a2a54c82559d23c748ca9128818185865b7e38fe03ab13c9e687b563c"
+  ],
+  "cases": [
+    {
+      "side": "1,3",
+      "invisible_pair": [
+        18,
+        19
+      ],
+      "minors": [
+        {
+          "columns": [
+            0,
+            2,
+            4
+          ],
+          "determinant": "-2*z0**3"
+        },
+        {
+          "columns": [
+            1,
+            3,
+            5
+          ],
+          "determinant": "-2*z1**3"
+        }
+      ]
+    },
+    {
+      "side": "3,1",
+      "invisible_pair": [
+        0,
+        1
+      ],
+      "minors": [
+        {
+          "columns": [
+            0,
+            2,
+            4
+          ],
+          "determinant": "2*z0**3"
+        },
+        {
+          "columns": [
+            1,
+            3,
+            5
+          ],
+          "determinant": "2*z1**3"
+        }
+      ]
+    }
+  ],
+  "one_active_kernel_dimension": 10,
+  "two_active_kernel_dimension": 6,
+  "field": "Q(i)"
+}

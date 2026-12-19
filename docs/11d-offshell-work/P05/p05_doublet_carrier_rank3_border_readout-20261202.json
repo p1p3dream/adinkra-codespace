@@ -1,0 +1,115 @@
+{
+  "schema": "p05-rank-three-pivot-free-border-readout-v1",
+  "metric_probe_receipt_sha256": "392489ca5384ef4afb8bb76f3edf8170561349473306ff325e207b6d82fa5ee4",
+  "exterior_receipt_sha256": "28a0480a8cd9cdf9dd72faf94a9d3c40c32d487c28df19e36c885598fb75cfd8",
+  "regular_chiral_gate_receipt_sha256": "bc345b4b17d12973b78b998583d1abf1c91c7fe97aeab1e91b78ebcd0a76590d",
+  "synthetic_consistent_and_inconsistent_controls": [
+    {
+      "inverse_metric": [
+        [
+          0,
+          0,
+          "2"
+        ],
+        [
+          1,
+          1,
+          "2"
+        ],
+        [
+          2,
+          2,
+          "2"
+        ]
+      ],
+      "core_rank": 4,
+      "square_rank": 9,
+      "nonzero_graph_tail": true,
+      "exterior_readout": [
+        [
+          0,
+          0,
+          "-856/109"
+        ],
+        [
+          1,
+          1,
+          "4/117"
+        ]
+      ],
+      "incompatible_cross_mutation_detected": true
+    },
+    {
+      "inverse_metric": [
+        [
+          0,
+          0,
+          "2"
+        ],
+        [
+          1,
+          1,
+          "2"
+        ],
+        [
+          2,
+          2,
+          "-2"
+        ]
+      ],
+      "core_rank": 4,
+      "square_rank": 9,
+      "nonzero_graph_tail": true,
+      "exterior_readout": [
+        [
+          0,
+          0,
+          "964/121"
+        ],
+        [
+          1,
+          1,
+          "4/117"
+        ]
+      ],
+      "incompatible_cross_mutation_detected": true
+    },
+    {
+      "inverse_metric": [
+        [
+          0,
+          0,
+          "2"
+        ],
+        [
+          1,
+          1,
+          "-2"
+        ],
+        [
+          2,
+          2,
+          "-2"
+        ]
+      ],
+      "core_rank": 4,
+      "square_rank": 9,
+      "nonzero_graph_tail": true,
+      "exterior_readout": [
+        [
+          0,
+          0,
+          "956/121"
+        ],
+        [
+          1,
+          1,
+          "4/125"
+        ]
+      ],
+      "incompatible_cross_mutation_detected": true
+    }
+  ],
+  "recovery_uses_one_saturated_side_no_metric_fit": true,
+  "scope": "exact cross and Schur evaluator for a given saturated factor; synthetic controls are not tensor candidates"
+}

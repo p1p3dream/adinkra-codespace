@@ -1,0 +1,35 @@
+{
+  "schema": "p05-full32-cartan-ambient-mixed-vector-input-v1",
+  "relative_receipt_sha256": "e2f49d2ed2b34b2aeb6e4fba758bbbddd70d9cc693097b337529348003d15b2e",
+  "ambient_scalar_receipt_sha256": "d5a791098f5af93d3ccc6df1a561fcff3e9d430343e587fe5ff8c0b6d3a604ef",
+  "source": "vector",
+  "fixed_first_homotopies": true,
+  "relative_K_on_vector_field_entries": 0,
+  "order_zero": {
+    "order": 0,
+    "actual_support": 1216,
+    "primitive_support": 2432,
+    "primitive_sha256": "7fbd1d6a158f0c73bfb41d7ddfb91af39f35ef40554d4c3e4740a4144624b601",
+    "all_32_lambda_coefficients_checked": true,
+    "failure_by_mixed_pair_type": {}
+  },
+  "order_one": {
+    "order": 1,
+    "actual_support": 99080,
+    "primitive_support": 158528,
+    "primitive_sha256": "6835fe0d805bebb7892aa524ea5f32e9b5501bcbdd2cb6cbdde4ce267963cb11",
+    "all_32_lambda_coefficients_checked": true,
+    "failure_by_mixed_pair_type": {}
+  },
+  "leading_primitive_unique_by_opposite_active_clifford": true,
+  "passes": true,
+  "actual_O_s_support": [
+    1216,
+    99076,
+    1740032
+  ],
+  "J_e_support": 1748292,
+  "J_e_sha256": "5e57b582e544a60a597ddcbdd5424033fbcf7f515f765041b9d554c1cb9088fe",
+  "companion_field_identity": "exact from dO=Od, by coefficient cancellation of delta squared",
+  "scope": "Both mixed pair types on vector only. Relative gauge parameter identity follows by projection of -Tlift+dJlift+Jlift d_L; no other input or rotation-pair claim."
+}

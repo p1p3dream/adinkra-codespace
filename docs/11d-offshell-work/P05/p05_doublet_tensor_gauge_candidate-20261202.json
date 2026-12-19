@@ -1,0 +1,123 @@
+{
+  "schema": "p05-tensor-gauge-native-form-rows-v1",
+  "source": "https://arxiv.org/pdf/hep-th/0208082v3",
+  "source_conventions": "https://arxiv.org/pdf/hep-th/0104130v2#page=22",
+  "source_equations": [
+    "2.2",
+    "4.14",
+    "4.15",
+    "6.6",
+    "6.8",
+    "6.14"
+  ],
+  "prior_support_receipt_sha256": "af2101ef72103359dbd49a0926ccd1db67157ff701f4a7ac44caa0e3edec0e1d",
+  "ordinary_native_sources": [
+    "C_(mu nu 5) + (i/2) C_(5 9 10), on the z1 weight",
+    "C_(mu nu 9) + (i/2) C_(5 6 9), on the bar(z3) weight"
+  ],
+  "six_axis_gauge_coefficient_checks": 168,
+  "tests": {
+    "pure_form": {
+      "old_generated_rank": 80,
+      "augmented_generated_rank": 88,
+      "A_on_old_form_relation_kernel_rank": 8,
+      "tensor_scalar_restricted_ranks_on_old_relation_kernel": [
+        8,
+        8
+      ],
+      "relation_column_zero_based": 252,
+      "new_detector_row_zero_based": 0,
+      "new_detector_value": "1/2",
+      "tensor_scalar_witness_entries": [
+        "1/2",
+        "0"
+      ],
+      "old_kernel_relation_sparse": [
+        [
+          32,
+          "-1"
+        ],
+        [
+          64,
+          "-I"
+        ],
+        [
+          156,
+          "I"
+        ],
+        [
+          252,
+          "1"
+        ]
+      ]
+    },
+    "common_silent_inputs": 30,
+    "source_ordinary_support_rank": 14,
+    "old_rank_on_silent": 72,
+    "silent_simple_Hom_upper_bounds": [
+      4,
+      0
+    ],
+    "max_stacked_rank_on_silent_bound": 32,
+    "full_section_generated_rank": 96,
+    "augmented_embedding_checks": [
+      {
+        "prime": 1009,
+        "i_image": 469,
+        "generated_rank": 96,
+        "simple_Hom_dimension_upper_bounds": [
+          6,
+          0
+        ],
+        "maximal_carrier_rank_bound": 48
+      },
+      {
+        "prime": 1013,
+        "i_image": 45,
+        "generated_rank": 96,
+        "simple_Hom_dimension_upper_bounds": [
+          6,
+          0
+        ],
+        "maximal_carrier_rank_bound": 48
+      }
+    ],
+    "shared_fixed_arrow_embedding_excluded": true
+  },
+  "actual_curvature_spectrum": {
+    "flat_parent": "KO 6.8/6.14, shifted large-tensor mass term eliminated",
+    "tensor_K_gauge_scalar_K_Dirac_K_ranks": [
+      [
+        6,
+        4,
+        1,
+        4
+      ],
+      [
+        3,
+        4,
+        0,
+        2
+      ]
+    ],
+    "q0_tensor_scalar_waves_per_copy": [
+      3,
+      1
+    ],
+    "q0_propagating_spinor_waves_per_copy": 4,
+    "old_tensor_and_scalar_polarizations_retained_by_these_source_equations": [
+      {
+        "tensor_curvature_nonzero": true,
+        "old_scalar_unit": "1",
+        "literal_old_Euler_zero": true
+      },
+      {
+        "tensor_curvature_nonzero": true,
+        "old_scalar_unit": "1",
+        "literal_old_Euler_zero": true
+      }
+    ],
+    "scope": "source spectrum at zero tilt; an independent propagating tensor spinor is not an algebraic extension of the old action"
+  },
+  "conditional_scope": "fixed old eight-charge ordinary section; no independent central-charge extension or kinetic completion asserted"
+}

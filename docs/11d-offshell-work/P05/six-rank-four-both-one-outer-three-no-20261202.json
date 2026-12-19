@@ -1,0 +1,104 @@
+{
+  "inputs": [
+    "e7238232554ac4ddacffda21127a6e83bdf8ef973ebfddafafc419ef883ee9ab",
+    "5fc1aac3b3b4955a564d1d19f5376d439b73bed8ab7281f04026440a8c8ac59e",
+    "1fb67f5a2a54c82559d23c748ca9128818185865b7e38fe03ab13c9e687b563c",
+    "944da58d4f8b5afccd6321b796ba673a223e4b7d1aecd9769c40104e5d1a656f",
+    "630598b0a26bc3c9a659faff6490e57f6b65a980ba678f2fbadb8848e841e85c"
+  ],
+  "cases": [
+    {
+      "branch": "independent_factor",
+      "prime": 1021,
+      "i_mod_prime": 374,
+      "root": 195,
+      "cofactor_columns": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "complement": [
+        0,
+        1
+      ],
+      "pivot_rows": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        20,
+        21,
+        24,
+        25
+      ],
+      "lifted_det": 953
+    },
+    {
+      "branch": "aligned_factor",
+      "prime": 1013,
+      "i_mod_prime": 45,
+      "root": 627,
+      "cofactor_columns": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "invariant_plane_tests": [
+        {
+          "sign": 1,
+          "eigenvector_index": 0,
+          "basis_minor_columns": [
+            0,
+            1,
+            2
+          ],
+          "rows": [
+            0,
+            1,
+            3
+          ],
+          "det": 53
+        },
+        {
+          "sign": -1,
+          "eigenvector_index": 0,
+          "basis_minor_columns": [
+            0,
+            1,
+            2
+          ],
+          "rows": [
+            0,
+            1,
+            3
+          ],
+          "det": 53
+        }
+      ]
+    }
+  ]
+}

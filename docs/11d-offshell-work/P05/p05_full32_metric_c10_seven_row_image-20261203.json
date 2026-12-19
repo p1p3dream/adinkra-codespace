@@ -1,0 +1,996 @@
+{
+  "schema": "p05-c10-seven-row-image-v1",
+  "prior": "7edd27f27f070b7abd4f9fcc92743f9ca8ec41a68f18ba694e241ec180caa5bb",
+  "prior_source": "bd2bb11f28df75c76993549d6fcb24acbde9a19525a0ded91dcaef0f3de3833f",
+  "count": {
+    "levels_lambda_0_to_3": [
+      {
+        "10000": 1,
+        "21000": 5,
+        "30000": 2,
+        "32000": 14
+      },
+      {
+        "10000": 7,
+        "21000": 55,
+        "30000": 24,
+        "32000": 139
+      },
+      {
+        "10000": 29,
+        "21000": 253,
+        "30000": 112,
+        "32000": 609
+      },
+      {
+        "10000": 76,
+        "21000": 667,
+        "30000": 277,
+        "32000": 1547
+      }
+    ],
+    "counts": {
+      "10000": {
+        "domain": 76,
+        "q0_kernel": 23,
+        "q0_image": 53
+      },
+      "21000": {
+        "domain": 667,
+        "q0_kernel": 203,
+        "q0_image": 464
+      },
+      "30000": {
+        "domain": 277,
+        "q0_kernel": 90,
+        "q0_image": 187
+      },
+      "32000": {
+        "domain": 1547,
+        "q0_kernel": 484,
+        "q0_image": 1063
+      }
+    },
+    "totals": {
+      "domain": 2567,
+      "q0_kernel": 800,
+      "q0_image": 1767
+    }
+  },
+  "projection_packet_nonzeros": {
+    "32000": 1736,
+    "21000": 1736
+  },
+  "tested_split_maps": [
+    {
+      "id": "32000:K4:slots-(0, 1)-(2,)-(3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 1)-(3,)-(2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 1)-(4,)-(2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 1)-(2, 3)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 1)-(2, 4)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 1)-(3, 4)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 1)-()-(2, 3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(0, 1)-(2, 3, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(0, 1)-()-()-(2, 3, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(0, 2)-(1,)-(3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 2)-(3,)-(1, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 2)-(4,)-(1, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 2)-(1, 3)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 2)-(1, 4)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 2)-(3, 4)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 2)-()-(1, 3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(0, 2)-(1, 3, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(0, 2)-()-()-(1, 3, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(0, 3)-(1,)-(2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 3)-(2,)-(1, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 3)-(4,)-(1, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 3)-(1, 2)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 3)-(1, 4)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 3)-(2, 4)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 3)-()-(1, 2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(0, 3)-(1, 2, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(0, 3)-()-()-(1, 2, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(0, 4)-(1,)-(2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 4)-(2,)-(1, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 4)-(3,)-(1, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(0, 4)-(1, 2)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 4)-(1, 3)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 4)-(2, 3)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(0, 4)-()-(1, 2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(0, 4)-(1, 2, 3)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(0, 4)-()-()-(1, 2, 3)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(1, 2)-(0,)-(3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(1, 2)-(3,)-(0, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(1, 2)-(4,)-(0, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(1, 2)-(0, 3)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(1, 2)-(0, 4)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(1, 2)-(3, 4)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(1, 2)-()-(0, 3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(1, 2)-(0, 3, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(1, 2)-()-()-(0, 3, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(1, 3)-(0,)-(2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(1, 3)-(2,)-(0, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(1, 3)-(4,)-(0, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(1, 3)-(0, 2)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(1, 3)-(0, 4)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(1, 3)-(2, 4)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(1, 3)-()-(0, 2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(1, 3)-(0, 2, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(1, 3)-()-()-(0, 2, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(1, 4)-(0,)-(2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(1, 4)-(2,)-(0, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(1, 4)-(3,)-(0, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(1, 4)-(0, 2)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(1, 4)-(0, 3)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(1, 4)-(2, 3)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(1, 4)-()-(0, 2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(1, 4)-(0, 2, 3)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(1, 4)-()-()-(0, 2, 3)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(2, 3)-(0,)-(1, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(2, 3)-(1,)-(0, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(2, 3)-(4,)-(0, 1)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(2, 3)-(0, 1)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(2, 3)-(0, 4)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(2, 3)-(1, 4)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(2, 3)-()-(0, 1, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(2, 3)-(0, 1, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(2, 3)-()-()-(0, 1, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(2, 4)-(0,)-(1, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(2, 4)-(1,)-(0, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(2, 4)-(3,)-(0, 1)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(2, 4)-(0, 1)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(2, 4)-(0, 3)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(2, 4)-(1, 3)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(2, 4)-()-(0, 1, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(2, 4)-(0, 1, 3)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(2, 4)-()-()-(0, 1, 3)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(3, 4)-(0,)-(1, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(3, 4)-(1,)-(0, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(3, 4)-(2,)-(0, 1)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "32000:K4:slots-(3, 4)-(0, 1)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(3, 4)-(0, 2)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(3, 4)-(1, 2)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "32000:K4:slots-(3, 4)-()-(0, 1, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K4:slots-(3, 4)-(0, 1, 2)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "32000:K3:slots-(3, 4)-()-()-(0, 1, 2)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(0, 1)-(2,)-(3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 1)-(3,)-(2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 1)-(4,)-(2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 1)-(2, 3)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 1)-(2, 4)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 1)-(3, 4)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 1)-()-(2, 3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(0, 1)-(2, 3, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K3:slots-(0, 1)-()-()-(2, 3, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(0, 2)-(1,)-(3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 2)-(3,)-(1, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 2)-(4,)-(1, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 2)-(1, 3)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 2)-(1, 4)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 2)-(3, 4)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 2)-()-(1, 3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(0, 2)-(1, 3, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K3:slots-(0, 2)-()-()-(1, 3, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(0, 3)-(1,)-(2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 3)-(2,)-(1, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 3)-(4,)-(1, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 3)-(1, 2)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 3)-(1, 4)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 3)-(2, 4)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 3)-()-(1, 2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(0, 3)-(1, 2, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K3:slots-(0, 3)-()-()-(1, 2, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(0, 4)-(1,)-(2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 4)-(2,)-(1, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 4)-(3,)-(1, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(0, 4)-(1, 2)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 4)-(1, 3)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 4)-(2, 3)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(0, 4)-()-(1, 2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(0, 4)-(1, 2, 3)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K3:slots-(0, 4)-()-()-(1, 2, 3)",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(1, 2)-(0,)-(3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(1, 2)-(3,)-(0, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(1, 2)-(4,)-(0, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(1, 2)-(0, 3)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(1, 2)-(0, 4)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(1, 2)-(3, 4)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(1, 2)-()-(0, 3, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(1, 2)-(0, 3, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K3:slots-(1, 2)-()-()-(0, 3, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 52
+    },
+    {
+      "id": "21000:K4:slots-(1, 3)-(0,)-(2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(1, 3)-(2,)-(0, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(1, 3)-(4,)-(0, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(1, 3)-(0, 2)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(1, 3)-(0, 4)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(1, 3)-(2, 4)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(1, 3)-()-(0, 2, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(1, 3)-(0, 2, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K3:slots-(1, 3)-()-()-(0, 2, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 52
+    },
+    {
+      "id": "21000:K4:slots-(1, 4)-(0,)-(2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(1, 4)-(2,)-(0, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(1, 4)-(3,)-(0, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(1, 4)-(0, 2)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(1, 4)-(0, 3)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(1, 4)-(2, 3)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(1, 4)-()-(0, 2, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(1, 4)-(0, 2, 3)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K3:slots-(1, 4)-()-()-(0, 2, 3)",
+      "H": "0",
+      "evaluated_theta_terms": 52
+    },
+    {
+      "id": "21000:K4:slots-(2, 3)-(0,)-(1, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(2, 3)-(1,)-(0, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(2, 3)-(4,)-(0, 1)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(2, 3)-(0, 1)-(4,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(2, 3)-(0, 4)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(2, 3)-(1, 4)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(2, 3)-()-(0, 1, 4)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(2, 3)-(0, 1, 4)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K3:slots-(2, 3)-()-()-(0, 1, 4)",
+      "H": "0",
+      "evaluated_theta_terms": 52
+    },
+    {
+      "id": "21000:K4:slots-(2, 4)-(0,)-(1, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(2, 4)-(1,)-(0, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(2, 4)-(3,)-(0, 1)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(2, 4)-(0, 1)-(3,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(2, 4)-(0, 3)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(2, 4)-(1, 3)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(2, 4)-()-(0, 1, 3)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(2, 4)-(0, 1, 3)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K3:slots-(2, 4)-()-()-(0, 1, 3)",
+      "H": "0",
+      "evaluated_theta_terms": 52
+    },
+    {
+      "id": "21000:K4:slots-(3, 4)-(0,)-(1, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(3, 4)-(1,)-(0, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(3, 4)-(2,)-(0, 1)-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K4:slots-(3, 4)-(0, 1)-(2,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(3, 4)-(0, 2)-(1,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(3, 4)-(1, 2)-(0,)-()",
+      "H": "0",
+      "evaluated_theta_terms": 16
+    },
+    {
+      "id": "21000:K4:slots-(3, 4)-()-(0, 1, 2)-()",
+      "H": "0",
+      "evaluated_theta_terms": 0
+    },
+    {
+      "id": "21000:K4:slots-(3, 4)-(0, 1, 2)-()-()",
+      "H": "0",
+      "evaluated_theta_terms": 4
+    },
+    {
+      "id": "21000:K3:slots-(3, 4)-()-()-(0, 1, 2)",
+      "H": "0",
+      "evaluated_theta_terms": 52
+    }
+  ],
+  "nonzero_rank_gains": [],
+  "selected": [
+    "C22",
+    "C013",
+    "L_eta",
+    "L_PiT"
+  ],
+  "H_source": "18538/64491",
+  "read_contributions": 240,
+  "sealed_prefix_reduction": {
+    "rank": 4,
+    "augmented_rank": 5,
+    "rows": [
+      0,
+      5,
+      2,
+      4
+    ],
+    "cols": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "phase_removed_det": "5635309568/5625",
+    "exact_combination": null
+  },
+  "source_in_enlarged_tested_span": false,
+  "enlarged_span_test": "exact H annihilator",
+  "scope": "Exact seven-row comparison; literal bounded Clifford contraction generators do not enumerate all copies."
+}

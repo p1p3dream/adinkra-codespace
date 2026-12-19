@@ -1,0 +1,11 @@
+# Ordered count-nine degree-one plus bank complete; site 104 fits
+
+One new literal contraction pivot at coefficient label (1,23) raises the stacked rank to **85** on the **119** fixed columns. It is nonzero on the saved 35-coordinate partial kernel. The resulting 34-dimensional contraction kernel is exact. The signed volume was evaluated and checked on every raw fixed-basis column. Its induced map preserves the 34-dimensional kernel and squares to the identity there. An exact eigenspace calculation gives **17 independent +1 vectors**. They use the self-reflected normalization \(G(w)\), not \((1+\mathcal J)G(w)\).
+
+The full constant row at site **104** fits the preserved 42-row system. The **43-row** coefficient and augmented ranks are both **42**, leaving **83** homogeneous directions. The audit verifies one exact rational substitution on all rows, all 84 inherited directions, and the ordered restrictions on both 17-column count-nine banks. All 17 entries in each restriction are nonzero. The contraction uses the archived valuation-two stencil, its signed count-seven reflection, the actual coefficient section and lower jets, and both pole tails. It subtracts the sealed linear term only on the identical site.
+
+The first process saved the exact basis, both ordered restrictions, and all three stencils, then stopped at an out-of-scope reflection accumulator before emitting a row. The completion reused those checkpoints and charged all 13,274,055 units already spent. Merging like contraction covectors completed only the interrupted row in 768,808 more units. The combined **14,042,863** remained below the original 15,000,000 cap. There was no bank, stencil, or previous physical-row replay.
+
+This is a fit on the 43 committed rows, not cumulative saturation membership. There are 42 other already priced constant sites that need the new signed bank and 37 more constant sites whose pricing is incomplete. No other site or positive-order read was started.
+
+[Exact 43-row checkpoint](p05_full32_cartan_cumulative_85_117_site104_finish-20261204.json) · [Signed plus basis](p05_full32_cartan_cumulative_85_117_n9r1_resume-20261204-plus-coordinates.json.gz) · [Independent rational audit](p05_full32_cartan_cumulative_85_117_site104_finish_audit-20261204.json).

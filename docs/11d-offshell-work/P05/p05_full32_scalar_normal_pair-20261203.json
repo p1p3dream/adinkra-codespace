@@ -1,0 +1,91 @@
+{
+  "Berezin_transport_determinant_order_in_s": 32,
+  "adapted_basis_orientation_in_archive": 1,
+  "input_sha256": {
+    "gamma": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "opposite_ward": "0a02fb8bc5df7a09c81ab0561079906467a2d28888b5b8d92f6b9d56786c7fe1",
+    "translation": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2"
+  },
+  "normal_trait": "k+s^4 l; k=(e0-e1)/2, l=(e0+e1)/2, no common extra normal scalar",
+  "right_Berezin_symbol_on_sector": "orientation * sector_sign * R_active_volume",
+  "schema": "p05-full32-scalar-normal-trait-pair-v1",
+  "scope": "Berezin-normalized actual regular test lifts in individual reflection sectors; no assertion on cross-sector saturation or the physical Euler kernel",
+  "tests": [
+    {
+      "active_charge_descendant": false,
+      "degree2_fock_support": 8,
+      "normalized_pair_coefficient": "1/32768",
+      "normalized_pair_order_in_s": 32,
+      "order_in_s_to_the_fourth": 8,
+      "ordered_spatial_unit_polarization": [
+        2,
+        3,
+        4
+      ],
+      "primitive_minus_PBW_coefficient": "1/32768",
+      "primitive_minus_word_mask": 65535,
+      "primitive_plus_PBW_coefficient": "1/32768",
+      "primitive_plus_word_mask": 0,
+      "right_action_sector_sign_in_adapted_volume": 1,
+      "right_reflection_sector": 84
+    },
+    {
+      "active_charge_descendant": true,
+      "degree2_fock_support": 8,
+      "normalized_pair_coefficient": "1/32768",
+      "normalized_pair_order_in_s": 32,
+      "order_in_s_to_the_fourth": 8,
+      "ordered_spatial_unit_polarization": [
+        2,
+        3,
+        4
+      ],
+      "primitive_minus_PBW_coefficient": "1/32768",
+      "primitive_minus_word_mask": 65534,
+      "primitive_plus_PBW_coefficient": "1/32768",
+      "primitive_plus_word_mask": 1,
+      "right_action_sector_sign_in_adapted_volume": 1,
+      "right_reflection_sector": 84
+    },
+    {
+      "active_charge_descendant": false,
+      "degree2_fock_support": 8,
+      "normalized_pair_coefficient": "1/32768",
+      "normalized_pair_order_in_s": 32,
+      "order_in_s_to_the_fourth": 8,
+      "ordered_spatial_unit_polarization": [
+        1,
+        2,
+        3
+      ],
+      "primitive_minus_PBW_coefficient": "-1/32768",
+      "primitive_minus_word_mask": 65535,
+      "primitive_plus_PBW_coefficient": "1/32768",
+      "primitive_plus_word_mask": 0,
+      "right_action_sector_sign_in_adapted_volume": -1,
+      "right_reflection_sector": 36
+    },
+    {
+      "active_charge_descendant": true,
+      "degree2_fock_support": 8,
+      "normalized_pair_coefficient": "1/32768",
+      "normalized_pair_order_in_s": 32,
+      "order_in_s_to_the_fourth": 8,
+      "ordered_spatial_unit_polarization": [
+        1,
+        2,
+        3
+      ],
+      "primitive_minus_PBW_coefficient": "-1/32768",
+      "primitive_minus_word_mask": 65534,
+      "primitive_plus_PBW_coefficient": "1/32768",
+      "primitive_plus_word_mask": 1,
+      "right_action_sector_sign_in_adapted_volume": -1,
+      "right_reflection_sector": 36
+    }
+  ],
+  "theta_weights_active_radical": [
+    0,
+    2
+  ]
+}

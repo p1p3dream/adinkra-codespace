@@ -1,0 +1,9 @@
+# Sixth-order exact angular rules
+
+This changes the sampling coordinates and weights, not the selected lattice, vacuum, detector, or signed transport. The diagonal native metric is (1,-2,2,-2,2,-2,2,-2,2); the physical square is -2. The polynomial extension is evaluated even at isotropic sample rays without dividing by q(site). Khat divides only by nonnull fixed frame squares.
+
+Independent variables are v0, Xi=v(2i-1)+v(2i), Yi=2(v(2i)-v(2i-1)), i=1..4. The signed Cartan inventory of the archived native seed and detector permits exponent differences d1=0 and d2=d3=d4. For degree D=2m the expectation of a monomial with balanced pair exponents ei and even v0 exponent 2j is (-2)^m (2j-1)!! product(2^ei ei!) / [9·11···(9+2m-2)]. All unbalanced moments vanish. This is not a design for arbitrary noncovariant observables.
+
+The producer searches candidate integer rays by native support width using modular column selection, then solves the chosen integer linear system over Q using FLINT. Every retained weight has been checked against all allowed monomials over Q, not inferred from a residue. The old K sites 0,1,124 retain their original normal-specific weights exactly when present. The scalar degree-12 rule starts with e0; existing e0 data are not recomputed. The K rule comprises 187 distinct rays with 291 eligible (ray,normal) integrations; the scalar rule comprises 268 rays, each of width at most five. The grade-four co-rotating detector's physical q factor is in the native producer, not in the rule a second time.
+
+The second Rust verifier uses explicit nine-exponent composition enumeration rather than the producer's charge/neutral parametrization, checks every signature over Q and rejects a removed weight for each rule. It checks all 228/110/47/17 eligible K moments and all 432 scalar moments. Rule existence and pricing alone do not measure any coefficient.

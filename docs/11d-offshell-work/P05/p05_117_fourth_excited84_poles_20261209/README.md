@@ -1,0 +1,9 @@
+# 181545 necessary pole matrix
+
+The certified extreme mark has boost −5 and reference t⁰; its signed ordinary count-five comparison is inherited via the unit extra ell contractions. At the mark the source deck sign is negative, so the selected positive half-trace reads odd counts directly once, not twice. Accordingly d=1 and d=3 test powers −4 and −2 of the constant invariant-order candidate, while its ordinary response would appear only at d=5. Any ordinary nonzero membership witness must survive this necessary pole system; a deficient rank alone would not prove occurrence.
+
+Columns are fresh signed 181545 maps in grade order j1,3,5,7, lexical within grade with widths 4,16,30,40 and the authenticated 90-column ordinal table. Initial row panel: 128 full masks then 32 disjoint partial masks, each compact-weight, raw-parity and count gated. A row names (r,t,u,dual_mask). The physical evaluator uses the literal selected seed and Ward table pins, with geometric center applied before signed increasing creators. The 91960 computation is a different source and is not part of this packet.
+
+Replay algebra on the receipts with the offline release `join j1-matrix.json j3-matrix.json j5-matrix.json j7-matrix.json`. In an explicitly authorized physical reproduction the new per-grade inputs must come from the actual authenticated 181545 native/inverse packet. The program takes TABLES SEED SITES TRANSPORT TRANSPORT_SHA. No prior physical values enter.
+
+The 160-row initial matrix has rank 89. A disjoint 32-row second-phase panel in the same certified d1/3 weight bins leaves rank 89 with the same minor determinant 33093 modulo 65521. The one-dimensional residual is stored in joined-192.json, with all 90 typed columns and original parent hashes. This is a scoped necessary-condition result and makes no membership claim. `join_all` takes the four original matrix files plus optionally the directory of extra grades in P05_RESERVE_ROOT.

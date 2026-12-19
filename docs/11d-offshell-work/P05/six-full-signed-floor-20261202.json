@@ -1,0 +1,75 @@
+{
+  "schema": "p05-full-signed-rest-floor-v1",
+  "ordinary_each": [
+    44,
+    80
+  ],
+  "tested_size_each": 80,
+  "exact_fermion_character_fits": [
+    {
+      "multiplicities": [
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            1,
+            2
+          ],
+          2
+        ],
+        [
+          [
+            1,
+            2,
+            1
+          ],
+          2
+        ]
+      ],
+      "boson_shortfall": {}
+    },
+    {
+      "multiplicities": [
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          6
+        ],
+        [
+          [
+            0,
+            2,
+            2
+          ],
+          1
+        ]
+      ],
+      "boson_shortfall": {
+        "(1, 3)": 1,
+        "(3, 1)": 1
+      }
+    }
+  ],
+  "passing_aux_spatial_character": {
+    "(1, 1)": 8,
+    "(1, 3)": 2,
+    "(2, 2)": 4,
+    "(3, 1)": 2
+  },
+  "aux_5d_tensors": {
+    "two_form": 2,
+    "vector": 2,
+    "scalar": 6
+  },
+  "scope": "additive unchanged gauges; no auxiliary fermions at this floor; external Spin(4) only"
+}

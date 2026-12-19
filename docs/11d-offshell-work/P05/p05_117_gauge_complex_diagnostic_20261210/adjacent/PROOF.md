@@ -1,0 +1,29 @@
+# Exact outgoing Cartan orders on the pinned normal trait
+
+Let O=Q[δ]_(δ), k=O/(δ), F=Frac(O), and use p=k_null−2δℓ. Write B for the Cartan cochain complex, L for the actual relative complex in degrees 2,3, and J for the ambient pullback. No ranks were rerun.
+
+## Integral graph reduction and pairing
+
+The graph r=Ta is the literal integer graph stored in p05_full32_cartan_artinian_null_exhaustion-20261203.json. Its sixteen constant forms l=r−Ta are a rational regular sequence by the modular Hilbert vectors, rational Cartan Weyl dimensions and annihilator error argument in the corresponding MD. Set C=Q[Cartan]/(l) and extend to O.
+
+Change odd variables to eta'=theta_rad−T theta_act and xi=theta_act. The contraction part is sum(l_i ∂eta'_i+a_i ∂xi_i). The momentum term is wedge multiplication by an exterior degree-one form with coefficients linear in lambda and over O, so it preserves (l,eta') even if its eta' coefficients are nonzero. Thus projection is an integral chain map for the full normal family, with no equivariance assumption. The descending filtration by polynomial plus exterior degree is finite per ghost degree; the associated graded differential is contraction. Its projection is the augmentation of the Koszul complex for the regular sequence l tensored with the bounded free Koszul complex on a. Regularity persists under O/Q, so the filtered comparison makes the projection an O-linear quasi-isomorphism. Its target is C_O⊗Λ(xi), with D=sum a_i∂xi_i plus the projected normal-dependent wedge operator.
+
+The original producer p05_full32_cartan_artinian_equation_surplus-20261203.{md,json} gives one-dimensional socle over Q from the colon lengths 286 and 285 at 32003 and 65521, graded freeness at the good primes, and the one-dimensional degree-six top. Hence C_j times C_(6−j) pairs perfectly into C_6≅Q. This does not use Hilbert vector symmetry alone. Choose any rational nonzero normalization of the top read. With exterior top evaluation it gives the signed pairing P(u,v)=f(r) tr(uv), where r=deg_xi(u), f(r)=(-1)^(r(r−1)/2), and tr is the C_6⊗Λ^16 coefficient. Extend bilinearly. This is O-perfect between complementary ghost degrees j and 6−j: its determinant is a nonzero rational, hence an O-unit.
+
+For contraction i, the exterior Leibniz identity gives tr((iu)v)=(-1)^(r+1)tr(uiv). For left wedge W, graded commutation gives tr((Wu)v)=(-1)^r tr(uWv). Multiplying by f(r−1) or f(r+1), respectively, gives f(r) in both cases. Thus P(Du,v)=P(u,Dv), and D_j and D_(5−j) are transposes in perfect dual bases over O. In particular D_2 and D_3 have identical Smith orders. In a free complex the torsion of coker D_j is the torsion of H^(j+1), since im D_(j+1) is free. Thus T H³(B_O) and T H⁴(B_O) have the same elementary orders, and H⁴(B_O) is all torsion by the archived generic table.
+
+## Recover the orders from the actual relative maps
+
+The literal differential of L is δ² on vector 9 and scalar 1 and δ on vector-family spinor 16, scalar-family spinor 16 and 36, all with the common active factor 256. Hence H²(L_O)=0 and H³(L_O)=(O/δ)^(68·256)⊕(O/δ²)^(10·256). Sources: p05_full32_cartan_finite_atlas-20261203.md, p05_full32_cartan_null_solution_surplus-20261203.md, and p05_full32_cartan_artinian_null_exhaustion-20261203.md. The null solution producer verifies the literal five parameter and field images in distinct count/type sectors via nonboundary tests. In particular f on H²(L_k) is an isomorphism to H²(B_k) by the archived exhaustion (ranks 3840,14002 after factoring 256), and f on H³(L_k) is injective by the five field nonboundary checks.
+
+The null Cartan table has H¹(B_k)=0, which surjects onto H²(B_O)[δ] by base change. Generic H²(B_F)=0 implies H²(B_O)=0. Thus the natural universal coefficient sequences in degree two show that f induces an isomorphism H³(L_O)[δ]→H³(B_O)[δ]. It follows that f on H³(L_O) is injective, since every nonzero submodule of a δ-primary module meets its δ-kernel.
+
+Let T=T H³(B_O). T/δ→H³(B_O)/δ is injective because H³(B_O)/T is free. The map from H³(L_O)/δ to H³(B_O)/δ is injective because both naturally embed in null cohomology and f on H³(L_k) is injective. But dim_k T/δ=dim_k T[δ]=19968, the same as dim_k H³(L_O)/δ. Thus the image of H³(L_O) exhausts T by Nakayama. No extra hypothesis about its lengths is needed.
+
+## Consequence for J and an exact detector
+
+By the ambient trait LES in /private/tmp/p05-117-normal-adjacent.fPPcuZrP/REVIEW.md, H⁵(J_O)≅H⁴(B_O) via the connecting map, since H⁴(J_O)→H⁴(A_O) is onto and H⁵(A_O⊕L_O)=0. Thus the positive Smith orders of ambient d_J^4=d_I^4 are **17,408 ones and 2,560 twos**. There are no longer orders, the total valuation is 22,528, and the first outgoing Bockstein H⁴(J_k)→H⁵(J_k) has rank 17,408. The second Bockstein pairs the remaining 2,560 directions across these degrees. This does not give a literal opposite-transpose pairing on J or on its selected truncation. In the selected splice H⁵=0 by construction, not by cancelling ambient unit pairs.
+
+An accessible linking detector on H⁴(B_O) uses each parameter/field chain dt_i=δ^m_i x_i, both projected by the same integral graph. For a Cartan degree-four cycle y the coordinate against x_i is P(t_i,y)/δ^m_i mod O in F/O. A change of y by a boundary alters the value only by an integral scalar by adjointness. A change of t_i by a cycle pairs to zero, since y is a boundary over F. A change of x_i by a boundary alters the value by an integral scalar. The resulting torsion linking is perfect by dual Smith blocks. The LES identifies y with the actual ambient identity class represented by (d_A σy,0) where σ is the coefficient section A→B; this does not require σ to be a chain map.
+
+Independent exact sign control: transpose_sign.rs enumerates all 16-generator masks and every potentially nonzero paired row, passing 524,288 contraction and 524,288 wedge equalities. No cohomology matrix ranks enter this control.

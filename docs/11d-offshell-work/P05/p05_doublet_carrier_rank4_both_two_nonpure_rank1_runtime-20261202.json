@@ -1,0 +1,48 @@
+{
+  "chart": "U1234-R5-L1",
+  "field": "Q(i)",
+  "captured_utc": "2026-12-03T02:57:40Z",
+  "host": "Apple M4 Pro, 48 GiB",
+  "singular": "Singular for arm64-Darwin version 4.4.1 (44105, 64 bit) Nov 11 2025 16:12:34",
+  "obstruction": "exact degree-three slimgb pair processing; no basis returned",
+  "traces": {
+    "pretarget": {
+      "process": {
+        "pid": 98858,
+        "wall_elapsed": "08:52",
+        "cpu_time": "8:50.42",
+        "cpu_percent": 98.9,
+        "rss_kib": 2064560,
+        "state": "R",
+        "command": "Singular -q /tmp/p05_fixed_u_quad_qi.sing"
+      },
+      "input_sha256": "42aa30ad5a41b3bc86d6cae8c5c8589b7c92825678917fe3ffe745601085e9cf",
+      "input_bytes": 53236,
+      "input_stage_completed": true,
+      "last_completed_trace_marker": "3M[100,bbbbbbbbbbbbbbbbbbbbbbbb100](70085)",
+      "seconds_since_last_log_write": 205,
+      "basis_returned": false,
+      "parser_error_seen": false,
+      "completed_targets": 0
+    },
+    "previous_augmented_probe": {
+      "process": {
+        "pid": 5617,
+        "wall_elapsed": "02:20",
+        "cpu_time": "2:19.26",
+        "cpu_percent": 100.0,
+        "rss_kib": 1437392,
+        "state": "R",
+        "command": "Singular -q /tmp/p05_fixed_u_targets_qi.sing"
+      },
+      "input_sha256": "9ac4322f31fc28d43e690832afbe7f0c9a20ef49268fdbfe2edfdec288d44038",
+      "input_bytes": 57794,
+      "input_stage_completed": true,
+      "last_completed_trace_marker": "3M[100,bbbbebbbbbbbbb69](359118)",
+      "seconds_since_last_log_write": 3,
+      "basis_returned": false,
+      "parser_error_seen": false,
+      "completed_targets": 20
+    }
+  }
+}

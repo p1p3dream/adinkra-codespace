@@ -1,0 +1,13 @@
+# P05: Vanishing outer slot in the rank-one/rank-one zero-core test
+
+In the \((1,1)\) chart at rank three, suppose either side has \(C|_{\ker L}=0\). If one physical outer slot vanishes, the shared visible plane must have **nonzero common middle readout on aligned lines**, the other outer slot must have **rank two**, and the middle source covector must lie in its row span. The inverse metric has at most one negative direction. In particular this excludes a vanishing slot in the independent-middle-line chart and in the zero-middle portion of the aligned chart, regardless of the partner core rank.
+
+Take \(A=0\), and let \(D\) be the other slot. The first channel on the \(t=0\) side lies entirely in \(\ker L\), and its image occupies only the first four top rows. Its image \(B_0\) has rank three because its Gram gives \(X/4\), with \(X=J^{-1}\) nonsingular. The pinned inverse form on these four rows has inertia \((3,1)\), so \(X\) cannot have two negative directions.
+
+If the common middle graph vanishes, the entire middle channel is in \(\ker L\), with top image \((D,0)\). Pairing it with the first channel forces \(D\) into \(B_0\)'s one-dimensional orthogonal complement under the invertible top baseline form. Then the shared visible plane would contain at least a two-plane in the simultaneous \(TN\) graph kernel, already excluded for every original rank-one side. This proves the zero-middle exclusion.
+
+For common middle source covector \(m\ne0\), the same reasoning gives \(\operatorname{rank}(D|_{\ker m})\le1\). The two-sided coframe bounds \(\operatorname{rank}D\le2\). If \(\operatorname{rank}D=1\), the last-channel image on \(\ker D\) is purely in the second four-row top block. Its orthogonality to the first channel, via the invertible cross four-square, cuts that image to dimension at most one. A nonzero \(z\in\ker D\) must therefore have zero last-channel image. Since \((0,0,z)\in\ker L\), the \(t=0\) identity requires \(M^{-1}(0,0,z)\in\operatorname{im}L^\dagger\). This is impossible: the right-hand line has a nonzero middle-channel component, unlike this nonzero last-channel vector. So \(D\) has rank two, and \(\operatorname{rank}(D|_{\ker m})\le1\) forces \(m\in\operatorname{rowspan}D\). The mirror case exchanges \(A,D\).
+
+These conditions use both actual graph sides. The partner's metric cap and the eight residual cross columns still have to pass; neither is claimed to do so. No choice of projective patch occurs in these arguments. Both outer slots nonzero in \((1,1)\) remain unresolved.
+
+[Exact checker](../../../scripts/offshell11/p05_doublet_carrier_rank3_t0_vanishing_slot.py) · [Receipt and literal coefficient checks](p05_doublet_carrier_rank3_t0_vanishing_slot-20261202.json).

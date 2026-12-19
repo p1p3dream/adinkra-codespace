@@ -1,0 +1,732 @@
+{
+  "schema": "p05-full32-metric-theta-nine-full-phi1-block-v1",
+  "prime": 65521,
+  "files": {
+    "cuda/component_susy_gauge_polynomial.cu": "ecadf091459fe360a1dae6363b8144b90df758f05d38edfcae7d3435847d3ed0",
+    "cuda/component_momentum_cubic_coherence.cu": "93da59d9de7e8a70d55b4dd6739194ce4c7b97c8a3f8887eca8fa76bd778b197",
+    "cuda/component_reducibility_closure_homotopy.cu": "c5779b6f261f24bea36339e0e484d928834e62990c1fed74797608bc3a3bdf07",
+    "docs/adynkra-11d-component-bv-pairing-proof-20260912.md": "fd2b66d9f467c8ea2cb3f76a981b500a77f8de2e7a6f3d44ec585002ec66194d"
+  },
+  "bound_archives": {
+    "results/component_cyclic_curved_lift_v1/report.json": "a870f335fa2c83061d0b8a2a63864e56fdbf3bbbe46a0ee6ad7dab6efdae98e2",
+    "cuda/pure_spinor_component_global_products.cu": "314f94ba70229c0281f7d59fd165ba8717cc23854c24273f8624914f68838426",
+    "docs/adynkra-11d-finite-koszul-comparison-20260913.md": "09d044edb61114e55e4ceaaced6f6f38f70a8d78a666c3523026b8e0b691e75b",
+    "docs/adynkra-11d-component-curved-lift-proof-20260912.md": "7696e7dbf09c18f26955f437f1d954a490a107cefe523fd89935d56bef0360a4",
+    "h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "component_susy_euler_polynomial_v1/device.json.bin": "478137027af1a25e2582b7519317a6786700c3f84e45b12c4f3385320bd14b3e",
+    "component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "component_boson_closure_gauge_homotopy_v1/device.json.bin": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "component_fermion_closure_euler_homotopy_v1/device.json.bin": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "component_reducibility_closure_homotopy_v1/device.json.bin": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd"
+  },
+  "pinned_derivative_slots": [
+    "1/2",
+    "-1/2"
+  ],
+  "transverse_metric_input": "4 sum transverse diagonal",
+  "routing": [
+    {
+      "path": [
+        "BFt",
+        "J",
+        "BF",
+        "HB",
+        "Qfb",
+        "Qg",
+        "H2",
+        "H3"
+      ],
+      "internal_degrees": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        12
+      ],
+      "multiplier": "-1/3475607405985792000"
+    },
+    {
+      "path": [
+        "BFt",
+        "J",
+        "BF",
+        "Fb",
+        "BF",
+        "HB",
+        "H2",
+        "H3"
+      ],
+      "internal_degrees": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "multiplier": "-1/2482576718561280000"
+    },
+    {
+      "path": [
+        "BFt",
+        "J",
+        "BF",
+        "Fb",
+        "HF",
+        "Qg",
+        "H2",
+        "H3"
+      ],
+      "internal_degrees": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        12
+      ],
+      "multiplier": "1/724084876247040000"
+    },
+    {
+      "path": [
+        "BFt",
+        "J",
+        "HF",
+        "Qg",
+        "Qfb",
+        "Qg",
+        "H2",
+        "H3"
+      ],
+      "internal_degrees": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12
+      ],
+      "multiplier": "1/1086127314370560000"
+    },
+    {
+      "path": [
+        "BFt",
+        "Fbt",
+        "BFt",
+        "J",
+        "BF",
+        "HB",
+        "H2",
+        "H3"
+      ],
+      "internal_degrees": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        10,
+        12
+      ],
+      "multiplier": "-1/1241288359280640000"
+    },
+    {
+      "path": [
+        "BFt",
+        "Fbt",
+        "BFt",
+        "J",
+        "HF",
+        "Qg",
+        "H2",
+        "H3"
+      ],
+      "internal_degrees": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10,
+        12
+      ],
+      "multiplier": "1/362042438123520000"
+    }
+  ],
+  "control_y6_gaussian": [
+    "-326/225",
+    "0"
+  ],
+  "object_operations": 0,
+  "rows": [
+    {
+      "word": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        17,
+        20,
+        21
+      ],
+      "prescribed": [
+        "73/1350",
+        "0"
+      ],
+      "C22": [
+        -576,
+        0
+      ],
+      "C013": [
+        48,
+        0
+      ],
+      "phi1": [
+        "-73/1350",
+        "0"
+      ],
+      "raw_path_values": [
+        [
+          0,
+          0
+        ],
+        [
+          -39997069354598400,
+          0
+        ],
+        [
+          976939912396800,
+          0
+        ],
+        [
+          -2528550361497600,
+          0
+        ],
+        [
+          52409952947404800,
+          0
+        ],
+        [
+          -9769399123968000,
+          0
+        ]
+      ],
+      "source_mod": 57610,
+      "C22_mod": 64945,
+      "C013_mod": 48
+    },
+    {
+      "word": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        17,
+        20,
+        23
+      ],
+      "prescribed": [
+        "0",
+        "73/1350"
+      ],
+      "C22": [
+        0,
+        -576
+      ],
+      "C013": [
+        0,
+        48
+      ],
+      "phi1": [
+        "0",
+        "-73/1350"
+      ],
+      "raw_path_values": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -39997069354598400
+        ],
+        [
+          0,
+          976939912396800
+        ],
+        [
+          0,
+          -2528550361497600
+        ],
+        [
+          0,
+          52409952947404800
+        ],
+        [
+          0,
+          -9769399123968000
+        ]
+      ],
+      "source_mod": 25047,
+      "C22_mod": 26422,
+      "C013_mod": 52399
+    },
+    {
+      "word": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        19,
+        20,
+        21
+      ],
+      "prescribed": [
+        "0",
+        "73/1350"
+      ],
+      "C22": [
+        0,
+        -576
+      ],
+      "C013": [
+        0,
+        48
+      ],
+      "phi1": [
+        "0",
+        "-73/1350"
+      ],
+      "raw_path_values": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -39997069354598400
+        ],
+        [
+          0,
+          976939912396800
+        ],
+        [
+          0,
+          -2528550361497600
+        ],
+        [
+          0,
+          52409952947404800
+        ],
+        [
+          0,
+          -9769399123968000
+        ]
+      ],
+      "source_mod": 25047,
+      "C22_mod": 26422,
+      "C013_mod": 52399
+    },
+    {
+      "word": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        19,
+        20,
+        23
+      ],
+      "prescribed": [
+        "-73/1350",
+        "0"
+      ],
+      "C22": [
+        576,
+        0
+      ],
+      "C013": [
+        -48,
+        0
+      ],
+      "phi1": [
+        "73/1350",
+        "0"
+      ],
+      "raw_path_values": [
+        [
+          0,
+          0
+        ],
+        [
+          39997069354598400,
+          0
+        ],
+        [
+          -976939912396800,
+          0
+        ],
+        [
+          2528550361497600,
+          0
+        ],
+        [
+          -52409952947404800,
+          0
+        ],
+        [
+          9769399123968000,
+          0
+        ]
+      ],
+      "source_mod": 7911,
+      "C22_mod": 576,
+      "C013_mod": 65473
+    },
+    {
+      "word": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        12,
+        17,
+        19,
+        20
+      ],
+      "prescribed": [
+        "-317/9450",
+        "0"
+      ],
+      "C22": [
+        -576,
+        0
+      ],
+      "C013": [
+        48,
+        0
+      ],
+      "phi1": [
+        "-317/9450",
+        "0"
+      ],
+      "raw_path_values": [
+        [
+          0,
+          0
+        ],
+        [
+          -1379209288089600,
+          0
+        ],
+        [
+          13159955290521600,
+          0
+        ],
+        [
+          3218155005542400,
+          0
+        ],
+        [
+          115853580199526400,
+          0
+        ],
+        [
+          13792092880896000,
+          0
+        ]
+      ],
+      "source_mod": 10934,
+      "C22_mod": 64945,
+      "C013_mod": 48
+    },
+    {
+      "word": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        17,
+        19,
+        21
+      ],
+      "prescribed": [
+        "0",
+        "7/200"
+      ],
+      "C22": [
+        0,
+        0
+      ],
+      "C013": [
+        0,
+        -48
+      ],
+      "phi1": [
+        "0",
+        "7/200"
+      ],
+      "raw_path_values": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -64133231896166400
+        ],
+        [
+          0,
+          10660138455859200
+        ],
+        [
+          0,
+          1724011610112000
+        ],
+        [
+          0,
+          20688139321344000
+        ],
+        [
+          0,
+          3448023220224000
+        ]
+      ],
+      "source_mod": 1178,
+      "C22_mod": 0,
+      "C013_mod": 13122
+    }
+  ],
+  "cross_minors": [
+    {
+      "rows": [
+        0,
+        4
+      ],
+      "cross_minor": [
+        "-8832/175",
+        "0"
+      ],
+      "mod": 43755
+    },
+    {
+      "rows": [
+        0,
+        5
+      ],
+      "cross_minor": [
+        "0",
+        "504/25"
+      ],
+      "mod": 23318
+    },
+    {
+      "rows": [
+        1,
+        4
+      ],
+      "cross_minor": [
+        "0",
+        "-8832/175"
+      ],
+      "mod": 37010
+    },
+    {
+      "rows": [
+        1,
+        5
+      ],
+      "cross_minor": [
+        "-504/25",
+        "0"
+      ],
+      "mod": 62880
+    },
+    {
+      "rows": [
+        2,
+        4
+      ],
+      "cross_minor": [
+        "0",
+        "-8832/175"
+      ],
+      "mod": 37010
+    },
+    {
+      "rows": [
+        2,
+        5
+      ],
+      "cross_minor": [
+        "-504/25",
+        "0"
+      ],
+      "mod": 62880
+    },
+    {
+      "rows": [
+        3,
+        4
+      ],
+      "cross_minor": [
+        "8832/175",
+        "0"
+      ],
+      "mod": 21766
+    },
+    {
+      "rows": [
+        3,
+        5
+      ],
+      "cross_minor": [
+        "0",
+        "-504/25"
+      ],
+      "mod": 42203
+    },
+    {
+      "rows": [
+        4,
+        5
+      ],
+      "cross_minor": [
+        "0",
+        "504/25"
+      ],
+      "mod": 23318
+    }
+  ],
+  "common_scalar": null,
+  "first_modular_nonzero_minors": {
+    "(2, 3)": {
+      "rows": [
+        0,
+        5
+      ],
+      "unit": 42164
+    },
+    "(1, 2, 3)": {
+      "rows": [
+        0,
+        4,
+        5
+      ],
+      "unit": 58108
+    }
+  },
+  "exact_two_primitive_minor": [
+    "0",
+    "27648"
+  ],
+  "exact_augmented_three_minor": [
+    "0",
+    "423936/175"
+  ],
+  "two_primitive_support_on_same_slice": 13200,
+  "second_primitive": "K^3 Theta(v) sum_I F(k,I) sum_j (-1)^j (lambda C Gamma_{I_j} theta) (theta C Gamma_{I without I_j} theta / 2)",
+  "rows_M_free_with_Theta_support": 1093092,
+  "omitted_M_free_rows_with_Theta_support": 1093086,
+  "closure_coefficients": [
+    {
+      "word": [
+        1,
+        2,
+        4,
+        7,
+        14,
+        16,
+        31
+      ],
+      "q0_y8": [
+        "326/225",
+        "0"
+      ],
+      "M_k_y6": [
+        "-326/225",
+        "0"
+      ]
+    },
+    {
+      "word": [
+        1,
+        2,
+        4,
+        7,
+        14,
+        18,
+        31
+      ],
+      "q0_y8": [
+        "0",
+        "326/225"
+      ],
+      "M_k_y6": [
+        "0",
+        "-326/225"
+      ]
+    },
+    {
+      "word": [
+        1,
+        2,
+        4,
+        7,
+        14,
+        20,
+        31
+      ],
+      "q0_y8": [
+        "0",
+        "0"
+      ],
+      "M_k_y6": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "word": [
+        1,
+        2,
+        4,
+        7,
+        14,
+        23,
+        31
+      ],
+      "q0_y8": [
+        "0",
+        "0"
+      ],
+      "M_k_y6": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "scope": "Finite simultaneous coefficient test only; all old top and lower freedoms retained."
+}

@@ -1,0 +1,478 @@
+{
+  "schema": "p05-full32-nonminimal-metric-n33-ind-v1",
+  "prime": 65521,
+  "disk_cap_bytes": 6442450944,
+  "pair_work_cap_per_power": 2500000000,
+  "live_request_cap": 450000,
+  "bound_receipt_sha256": {
+    "p05_full32_nonminimal_metric_n42_reversal-20261203.json": "665085dd7f7ebf559baf08af22ae5ce42f451c64c2972f8100270be03becf2a0",
+    "p05_full32_metric_independent_axis_transfer-20261203.json": "16e47bf28df5eecc624ee24034321a0c6183667c2cfd3856c51ccf8ef3439e72",
+    "p05_full32_nonminimal_metric_frame_contraction-20261203.json": "9e3c49b94747d8c6c1362dc553e5705b0b022c0216ee62f637d724eff2ffce04"
+  },
+  "stages": [
+    {
+      "status": "done",
+      "input_sha256": "6d06306595977b82afbab6428ce612d3c1f8205dd37eb71a09db84217ec8c0d5",
+      "manifest_binding": "e255cf42402d1ca22fded2cb311040335b5bd283edd1fb21f2404adb0e56dd49",
+      "manifest_sha256": "6d22bf8083f5a42190a2dcd60850c2fb727f313cc8def7902a4d036a800c413c",
+      "committed_inputs": 4,
+      "committed_pair_words": 2376,
+      "flush_commits": 1,
+      "peak_stage_disk_bytes": 14688,
+      "runs": 1,
+      "final_terms": 1224,
+      "final_sha256": "f5a6e21f4892dd60bc056840834bc0fe7b74dd4f93d43c6c1f9a8588a7f5e609",
+      "stage": "B1",
+      "reach": 10,
+      "stage_cap": 6425585250
+    },
+    {
+      "status": "done",
+      "input_sha256": "f5a6e21f4892dd60bc056840834bc0fe7b74dd4f93d43c6c1f9a8588a7f5e609",
+      "manifest_binding": "8c7f458b59451f897945e0942ad569f7bfafb1b2bb53f92dfae67a965a7b4b08",
+      "manifest_sha256": "d01ea23114521bd03e32e074a466b7555f30d3bbb1443dc0b9bca9e0819a88d6",
+      "committed_inputs": 1224,
+      "committed_pair_words": 727056,
+      "flush_commits": 2,
+      "peak_stage_disk_bytes": 3534264,
+      "runs": 1,
+      "final_terms": 123058,
+      "final_sha256": "6b40296c053e32449dbc0b435ea9e64b3a5750f4e9c63afd2c5301c1ea6e0623",
+      "stage": "B2",
+      "reach": 8,
+      "stage_cap": 6425569818
+    },
+    {
+      "status": "done",
+      "input_sha256": "6b40296c053e32449dbc0b435ea9e64b3a5750f4e9c63afd2c5301c1ea6e0623",
+      "manifest_binding": "03c8e6cd5111ea151bd64395e3a73eb0d914d07c8984b0e234d1b200f663f1cb",
+      "manifest_sha256": "daccf83d74fdabe743ef6c31ce0e7727e3549d679b2b15ab1c7898f920cac2e3",
+      "committed_inputs": 123058,
+      "committed_pair_words": 73096452,
+      "flush_commits": 150,
+      "peak_stage_disk_bytes": 250257024,
+      "runs": 1,
+      "final_terms": 5776212,
+      "final_sha256": "a19f5a5a7b0973ad9fb1d7f012161eb1988d23091f0fcdfe2180e7e7a0d4d750",
+      "stage": "B3",
+      "reach": 6,
+      "stage_cap": 6424092361
+    },
+    {
+      "stage": "poly-B",
+      "terms": 5773759,
+      "sha256": "bdb29140a952855fc5d693e4d9721749bbae6302eb1e09425d6274e59a556a9b"
+    },
+    {
+      "status": "bounded_stop",
+      "input_sha256": "bdb29140a952855fc5d693e4d9721749bbae6302eb1e09425d6274e59a556a9b",
+      "manifest_binding": "f9505f5e994a5553ee17b66280da7bac7d649bff397d15c2e87eeafc83d5589c",
+      "manifest_sha256": "eec9a0cf187f6ea0fbd4ab6d24e94cc8abb5d0d410d30e5cf33feba8d17ec052",
+      "committed_inputs": 4144229,
+      "committed_pair_words": 1885693923,
+      "flush_commits": 4095,
+      "peak_stage_disk_bytes": 6285491772,
+      "runs": 8,
+      "stage": "A1",
+      "reach": 4,
+      "stage_cap": 6285491781
+    }
+  ],
+  "preflight": {
+    "literal_coefficients_on_monomials": [
+      20,
+      0,
+      -4,
+      0,
+      4,
+      0,
+      -20
+    ],
+    "zonal_eigenvalues": [
+      "20",
+      "0",
+      "-20/3",
+      "0",
+      "340/33",
+      "0",
+      "-32300/429"
+    ]
+  },
+  "angular_table_sha256": "c0d6160d6e0494c001dfcbf68f0ec3348ab1e54de24745755799f659b284e1c1",
+  "adjoint_execution_order": [
+    "B",
+    "A"
+  ],
+  "B_reaches": [
+    10,
+    8,
+    6
+  ],
+  "A_reaches": [
+    4,
+    2,
+    0
+  ],
+  "seed_sha256": "6d06306595977b82afbab6428ce612d3c1f8205dd37eb71a09db84217ec8c0d5",
+  "blocker": "A1 disk cap during compaction",
+  "scope": "Bounded stop; no N33 scalar",
+  "coverage": {
+    "cofactor_ranges": 0,
+    "A2_launched": false,
+    "split_launched": false
+  },
+  "read_only_split_cost": {
+    "input_sha256": "bdb29140a952855fc5d693e4d9721749bbae6302eb1e09425d6274e59a556a9b",
+    "reach": 4,
+    "input_terms": 5773759,
+    "exact_pair_words": 2757035673,
+    "minimum_tiles_if_split_by_2500000000_word_cap": 2,
+    "strata": [
+      {
+        "bad": 0,
+        "theta_active": 0,
+        "records": 532,
+        "words_per_record": 252,
+        "words": 134064
+      },
+      {
+        "bad": 0,
+        "theta_active": 2,
+        "records": 38522,
+        "words_per_record": 459,
+        "words": 17681598
+      },
+      {
+        "bad": 0,
+        "theta_active": 4,
+        "records": 306925,
+        "words_per_record": 594,
+        "words": 182313450
+      },
+      {
+        "bad": 0,
+        "theta_active": 6,
+        "records": 150487,
+        "words_per_record": 594,
+        "words": 89389278
+      },
+      {
+        "bad": 0,
+        "theta_active": 8,
+        "records": 4344,
+        "words_per_record": 594,
+        "words": 2580336
+      },
+      {
+        "bad": 1,
+        "theta_active": 1,
+        "records": 38792,
+        "words_per_record": 252,
+        "words": 9775584
+      },
+      {
+        "bad": 1,
+        "theta_active": 3,
+        "records": 591880,
+        "words_per_record": 459,
+        "words": 271672920
+      },
+      {
+        "bad": 1,
+        "theta_active": 5,
+        "records": 893465,
+        "words_per_record": 594,
+        "words": 530718210
+      },
+      {
+        "bad": 1,
+        "theta_active": 7,
+        "records": 82035,
+        "words_per_record": 594,
+        "words": 48728790
+      },
+      {
+        "bad": 2,
+        "theta_active": 2,
+        "records": 285344,
+        "words_per_record": 252,
+        "words": 71906688
+      },
+      {
+        "bad": 2,
+        "theta_active": 4,
+        "records": 1334770,
+        "words_per_record": 459,
+        "words": 612659430
+      },
+      {
+        "bad": 2,
+        "theta_active": 6,
+        "records": 565848,
+        "words_per_record": 594,
+        "words": 336113712
+      },
+      {
+        "bad": 3,
+        "theta_active": 3,
+        "records": 402342,
+        "words_per_record": 252,
+        "words": 101390184
+      },
+      {
+        "bad": 3,
+        "theta_active": 5,
+        "records": 752251,
+        "words_per_record": 459,
+        "words": 345283209
+      },
+      {
+        "bad": 3,
+        "theta_active": 7,
+        "records": 103874,
+        "words_per_record": 585,
+        "words": 60766290
+      },
+      {
+        "bad": 4,
+        "theta_active": 4,
+        "records": 124869,
+        "words_per_record": 252,
+        "words": 31466988
+      },
+      {
+        "bad": 4,
+        "theta_active": 6,
+        "records": 93386,
+        "words_per_record": 450,
+        "words": 42023700
+      },
+      {
+        "bad": 4,
+        "theta_active": 8,
+        "records": 4093,
+        "words_per_record": 594,
+        "words": 2431242
+      }
+    ],
+    "checkpoint": {
+      "manifest_sha256": "eec9a0cf187f6ea0fbd4ab6d24e94cc8abb5d0d410d30e5cf33feba8d17ec052",
+      "binding": "f9505f5e994a5553ee17b66280da7bac7d649bff397d15c2e87eeafc83d5589c",
+      "committed_range": [
+        0,
+        4144229
+      ],
+      "committed_pair_words": 1885693923,
+      "tail_range": [
+        4144229,
+        5773759
+      ],
+      "tail_pair_words": 871341750,
+      "committed_stage_peak": 4412673384,
+      "runs": [
+        {
+          "name": "run-584.bin",
+          "level": 3,
+          "terms": 42945551,
+          "next_power_pair_words_unmerged": 7329879018,
+          "sha256": "99d3dbf84baf0dbb2b2ee5edf6ca10602c2a8b37643d248e01e1dfc38ced374a"
+        },
+        {
+          "name": "run-1169.bin",
+          "level": 3,
+          "terms": 41065775,
+          "next_power_pair_words_unmerged": 8516212065,
+          "sha256": "ebec78acc4d655b467c3d8fcb0e7f8fd48b18e8eeb374afb7275cecf13211ca8"
+        },
+        {
+          "name": "run-1754.bin",
+          "level": 3,
+          "terms": 42333250,
+          "next_power_pair_words_unmerged": 8944761348,
+          "sha256": "cbc68882f4f45a38a328c7515fbc62ef434f4bad2d79b96ee7c8cfb817e7b2a0"
+        },
+        {
+          "name": "run-2339.bin",
+          "level": 3,
+          "terms": 44109356,
+          "next_power_pair_words_unmerged": 9355288311,
+          "sha256": "72e00d9a8533e173725d8ff6887774cfcf46618d99125f05b3dcb1e2e0bdb828"
+        },
+        {
+          "name": "run-2924.bin",
+          "level": 3,
+          "terms": 41583286,
+          "next_power_pair_words_unmerged": 8679103731,
+          "sha256": "71f30c08f6f5548dce061e14840f03ceec0132fd0fdab9c49c6c268e3ba22570"
+        },
+        {
+          "name": "run-3509.bin",
+          "level": 3,
+          "terms": 42217913,
+          "next_power_pair_words_unmerged": 8887430412,
+          "sha256": "61e1f462de69230b4fbfe06f7b491d2e066d88287e762e0b91f27a8857b90078"
+        },
+        {
+          "name": "run-4094.bin",
+          "level": 3,
+          "terms": 43612825,
+          "next_power_pair_words_unmerged": 7123376241,
+          "sha256": "446ebf68942210826e9b5359219df564e88fe8823e991963cbc99ef175b628b0"
+        },
+        {
+          "name": "run-4167.bin",
+          "level": 2,
+          "terms": 7192178,
+          "next_power_pair_words_unmerged": 1372123395,
+          "sha256": "64c6b32aa5ac38e7c62da9037f8e2ce48d5936b1e0dfecc16ed71b8607172288"
+        },
+        {
+          "name": "run-4240.bin",
+          "level": 2,
+          "terms": 7508102,
+          "next_power_pair_words_unmerged": 1452012669,
+          "sha256": "7f142746a7276e8baec5f513123e3386a9f5d852ee13414a671436981670351e"
+        },
+        {
+          "name": "run-4313.bin",
+          "level": 2,
+          "terms": 7040872,
+          "next_power_pair_words_unmerged": 1353100806,
+          "sha256": "afeabfb4d1141706d0b9f54404da9d8ec77ef9755ca8913900f423fcc5871e60"
+        },
+        {
+          "name": "run-4386.bin",
+          "level": 2,
+          "terms": 6097777,
+          "next_power_pair_words_unmerged": 1364904441,
+          "sha256": "d0da153db77d3b080a1f76d978e24eaca1f1f83bb41a166d48aa3043b9c511bc"
+        },
+        {
+          "name": "run-4459.bin",
+          "level": 2,
+          "terms": 5937683,
+          "next_power_pair_words_unmerged": 1306164384,
+          "sha256": "60f0d8fe51bb28605b8d16cd9b1d313e9acde496d21680fe7a3ffaccf0c0e18e"
+        },
+        {
+          "name": "run-4532.bin",
+          "level": 2,
+          "terms": 6006701,
+          "next_power_pair_words_unmerged": 1326518577,
+          "sha256": "1e21538a40fb9c5362d8f6e2d6cd192aa56d2c63a754e47527ce7d2c513f112b"
+        },
+        {
+          "name": "run-4605.bin",
+          "level": 2,
+          "terms": 6097485,
+          "next_power_pair_words_unmerged": 1347306795,
+          "sha256": "2953b423879119f675a5c696827cebcaaf93299573c855c7715a77af18af8198"
+        },
+        {
+          "name": "run-4614.bin",
+          "level": 1,
+          "terms": 1021129,
+          "next_power_pair_words_unmerged": 248102964,
+          "sha256": "37e905bfa2173436f9e357ffba914d758db62cac2b399046f1b89da86f5ce7ac"
+        },
+        {
+          "name": "run-4623.bin",
+          "level": 1,
+          "terms": 1054568,
+          "next_power_pair_words_unmerged": 270051318,
+          "sha256": "7bc1ce619eeec98b75047549f425cd32a4939e17fae9e94c68fb3a4dbd2c6abf"
+        },
+        {
+          "name": "run-4632.bin",
+          "level": 1,
+          "terms": 954180,
+          "next_power_pair_words_unmerged": 264537576,
+          "sha256": "6f3e87362dd59d3b95f687ed9927a33816f567e23105845a9a9bc9b287f172b0"
+        },
+        {
+          "name": "run-4641.bin",
+          "level": 1,
+          "terms": 1012303,
+          "next_power_pair_words_unmerged": 259315191,
+          "sha256": "a1f2f5c8a726ecef20e47ac1e9e7de6ffc787213b5cb9dd83b063483391d7db3"
+        },
+        {
+          "name": "run-4650.bin",
+          "level": 1,
+          "terms": 989707,
+          "next_power_pair_words_unmerged": 244038195,
+          "sha256": "fe3de895f4da503fe5b948a33332d99ba3c06e49b078913a8dc18796029a9c46"
+        },
+        {
+          "name": "run-4659.bin",
+          "level": 1,
+          "terms": 916972,
+          "next_power_pair_words_unmerged": 243408069,
+          "sha256": "6f37b0711c5025d5e40ffd93f9586b05ad66b5722b09fead7be603e851094f5d"
+        },
+        {
+          "name": "run-4668.bin",
+          "level": 1,
+          "terms": 984584,
+          "next_power_pair_words_unmerged": 228129453,
+          "sha256": "4a47c8fa0157bd0de3680eb19ffd5f9d7e43071a792e379c4cb1ed95d0960a12"
+        },
+        {
+          "name": "run-4669.bin",
+          "level": 0,
+          "terms": 178543,
+          "next_power_pair_words_unmerged": 41744718,
+          "sha256": "3fe2296de33a9ecd8f6f3d24020f15be8433096ca16ab642fcf3627626fe50d4"
+        },
+        {
+          "name": "run-4670.bin",
+          "level": 0,
+          "terms": 178557,
+          "next_power_pair_words_unmerged": 41902794,
+          "sha256": "a075887821d9825229a04b13d303a83d1b78a91316e01d72405b81fa027cccf4"
+        },
+        {
+          "name": "run-4671.bin",
+          "level": 0,
+          "terms": 177889,
+          "next_power_pair_words_unmerged": 41665815,
+          "sha256": "fdbfaf56c73c89e6d24e7be789349edb24499c8cdc82d949d63a9b175b3b08fd"
+        },
+        {
+          "name": "run-4672.bin",
+          "level": 0,
+          "terms": 179548,
+          "next_power_pair_words_unmerged": 47345661,
+          "sha256": "996a68be8079f031201397cb8e66f7ef4972791127362f3581fe8813d2103860"
+        },
+        {
+          "name": "run-4673.bin",
+          "level": 0,
+          "terms": 179118,
+          "next_power_pair_words_unmerged": 47785527,
+          "sha256": "7c59a85622a4db8aee2bb12ddb4e53e0582794dcbbea656f75d01f4d59a4349f"
+        },
+        {
+          "name": "run-4674.bin",
+          "level": 0,
+          "terms": 179046,
+          "next_power_pair_words_unmerged": 47733048,
+          "sha256": "287e53bea943bd8db8fcc44ee1f6c30bc89c9a4f7bc6965b68caada196618c83"
+        },
+        {
+          "name": "run-4675.bin",
+          "level": 0,
+          "terms": 179326,
+          "next_power_pair_words_unmerged": 47803923,
+          "sha256": "dd58ee421e1b66e46a6ec1988b8553daa3750674df4e4d05eb9ff35720fee203"
+        }
+      ],
+      "uncommitted_files": [
+        "run-4679.bin",
+        "run-4680.bin"
+      ],
+      "durable_run_bytes": 4223210688,
+      "summed_A2_pair_words_if_runs_remain_unmerged": 70431746445
+    }
+  }
+}

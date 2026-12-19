@@ -1,0 +1,95 @@
+{
+  "schema": "p05-completed-form-projection-v1",
+  "input_sha256": "bad45f427836c78c03e0cff984cff6558d2f78bf751e943344064607cd481792",
+  "scope": "reference wave in the regular untilted limit, external degree projector",
+  "cases": {
+    "seed_1": {
+      "dimension": 6,
+      "twoform_projection_rank": 3,
+      "other_projection_rank": 6,
+      "adjoined_rank": 9,
+      "independent_missing_directions": 3
+    },
+    "seed_2": {
+      "dimension": 6,
+      "twoform_projection_rank": 3,
+      "other_projection_rank": 6,
+      "adjoined_rank": 9,
+      "independent_missing_directions": 3
+    },
+    "bare_pair": {
+      "dimension": 12,
+      "twoform_projection_rank": 6,
+      "other_projection_rank": 12,
+      "adjoined_rank": 18,
+      "independent_missing_directions": 6
+    },
+    "completed_1": {
+      "dimension": 16,
+      "twoform_projection_rank": 6,
+      "other_projection_rank": 16,
+      "adjoined_rank": 22,
+      "independent_missing_directions": 6
+    },
+    "completed_2": {
+      "dimension": 16,
+      "twoform_projection_rank": 6,
+      "other_projection_rank": 16,
+      "adjoined_rank": 22,
+      "independent_missing_directions": 6
+    },
+    "completed_pair": {
+      "dimension": 32,
+      "twoform_projection_rank": 6,
+      "other_projection_rank": 26,
+      "adjoined_rank": 32,
+      "independent_missing_directions": 0
+    }
+  },
+  "simultaneous_charge_and_projection_closure": [
+    [
+      [
+        16,
+        16
+      ],
+      [
+        22,
+        16
+      ],
+      [
+        22,
+        30
+      ],
+      [
+        32,
+        30
+      ],
+      [
+        32,
+        32
+      ]
+    ],
+    [
+      [
+        16,
+        16
+      ],
+      [
+        22,
+        16
+      ],
+      [
+        22,
+        30
+      ],
+      [
+        32,
+        30
+      ],
+      [
+        32,
+        32
+      ]
+    ]
+  ]
+}
