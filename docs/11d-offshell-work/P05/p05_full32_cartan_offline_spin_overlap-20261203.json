@@ -1,0 +1,307 @@
+{
+  "schema": "p05-full32-cartan-offline-spin-overlap-v1",
+  "pinned_rotation_receipt_sha256": "0eea163e7424a98d4213d765990cba2b0b0550e9c98afd1c5fc3316c3ced820a",
+  "pinned_mixed_receipt_sha256": "b6cc93c6540e8527aec31319a5c780cd886e64b755a651bc46d833360d818776",
+  "normalized_null_pair": true,
+  "transverse_lie_coefficients_checked": 162,
+  "symbolic_sections": [
+    "(1+Gamma(v/alpha)Gamma(ell)/2) diag(s_alpha,s_alpha^-1)",
+    "(1+Gamma(v/beta)Gamma(k)/2) diag(s_beta^-1,s_beta) W"
+  ],
+  "base_change": "t=alpha beta+v^2/2=-2 delta_red",
+  "localizations": [
+    "alpha, s_alpha with s_alpha^2=alpha",
+    "beta, s_beta with s_beta^2=beta"
+  ],
+  "no_inverse_p_squared": true,
+  "spin_branch_at_sample": "s_alpha=s_beta=+1, W=(Gamma(k)-Gamma(ell))Gamma(v_sample)/2",
+  "sample_p": "alpha=beta=1, v=Gamma_(2)/2-Gamma_(7), t=0",
+  "sample_checks": [
+    {
+      "spin_support": 48,
+      "spin_sha256": "6b47563c243a681822b5a30fbe58d6fff740eb2ac9487b1ed1f6983efb563bba",
+      "inverse_sha256": "a2b13158f80b038382c77e02afb25dc986a0e6f0e51c46f045d80badf7a5bd4d",
+      "vector_and_bivector_restriction_checks": 66
+    },
+    {
+      "spin_support": 48,
+      "spin_sha256": "d6bc76aff09b097814cef64e43f2b587982e2b4bad692c34c337295ff4dda4e7",
+      "inverse_sha256": "92ac0c7ff3228a21730f0371fb66449e2fdc43d85e28b5c57d2ca368049371eb",
+      "vector_and_bivector_restriction_checks": 66
+    }
+  ],
+  "transition_sha256": "24a487520e7d9ed89d31163bd60bfa3c97416a0244dc6c63c4977774668a8e57",
+  "transition_upper_sha256": "341e9b116ce3b8abc877d3d10865272214fc2ac541dd7e4c13a484846d937a19",
+  "transition_coefficients": [
+    "0",
+    "1/4",
+    "0",
+    "0",
+    "0",
+    "-1/2",
+    "0",
+    "0",
+    "0"
+  ],
+  "cartan_square_vector_and_bivector_ideals_preserved_in_each_section": true,
+  "finite_relative_readouts_at_the_nontrivial_null_overlap": {
+    "vector_field": {
+      "input_slot": 0,
+      "input_active_mask": 0,
+      "power_supports_until_zero": [
+        1,
+        10,
+        8,
+        0
+      ],
+      "finite_output": [
+        [
+          [
+            0,
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            42
+          ],
+          "1/4"
+        ],
+        [
+          [
+            0,
+            46
+          ],
+          "-1/2"
+        ],
+        [
+          [
+            1,
+            20
+          ],
+          "-1"
+        ],
+        [
+          [
+            1,
+            26
+          ],
+          "1/36"
+        ],
+        [
+          [
+            2,
+            18
+          ],
+          "1"
+        ],
+        [
+          [
+            2,
+            27
+          ],
+          "1/36"
+        ],
+        [
+          [
+            4,
+            16
+          ],
+          "1"
+        ],
+        [
+          [
+            4,
+            28
+          ],
+          "-1/36"
+        ],
+        [
+          [
+            8,
+            13
+          ],
+          "-1"
+        ],
+        [
+          [
+            8,
+            29
+          ],
+          "-1/36"
+        ],
+        [
+          [
+            16,
+            14
+          ],
+          "1"
+        ],
+        [
+          [
+            16,
+            30
+          ],
+          "1/36"
+        ],
+        [
+          [
+            32,
+            12
+          ],
+          "-1"
+        ],
+        [
+          [
+            32,
+            31
+          ],
+          "1/36"
+        ],
+        [
+          [
+            64,
+            11
+          ],
+          "-1"
+        ],
+        [
+          [
+            64,
+            32
+          ],
+          "-1/36"
+        ],
+        [
+          [
+            128,
+            10
+          ],
+          "1"
+        ],
+        [
+          [
+            128,
+            33
+          ],
+          "-1/36"
+        ]
+      ]
+    },
+    "36_parameter": {
+      "input_slot": 42,
+      "input_active_mask": 0,
+      "power_supports_until_zero": [
+        1,
+        9,
+        4,
+        0
+      ],
+      "finite_output": [
+        [
+          [
+            0,
+            0
+          ],
+          "16"
+        ],
+        [
+          [
+            0,
+            42
+          ],
+          "1"
+        ],
+        [
+          [
+            1,
+            26
+          ],
+          "-1/9"
+        ],
+        [
+          [
+            2,
+            27
+          ],
+          "-1/9"
+        ],
+        [
+          [
+            4,
+            28
+          ],
+          "1/9"
+        ],
+        [
+          [
+            8,
+            29
+          ],
+          "1/9"
+        ],
+        [
+          [
+            16,
+            30
+          ],
+          "-1/9"
+        ],
+        [
+          [
+            24,
+            9
+          ],
+          "1/9"
+        ],
+        [
+          [
+            32,
+            31
+          ],
+          "-1/9"
+        ],
+        [
+          [
+            36,
+            9
+          ],
+          "1/9"
+        ],
+        [
+          [
+            64,
+            32
+          ],
+          "1/9"
+        ],
+        [
+          [
+            66,
+            9
+          ],
+          "-1/9"
+        ],
+        [
+          [
+            128,
+            33
+          ],
+          "1/9"
+        ],
+        [
+          [
+            129,
+            9
+          ],
+          "-1/9"
+        ]
+      ]
+    },
+    "raw_active_term_retained": true,
+    "relative_fibre_exponential_sign": "minus, from F(lambda,theta) -> F(S^-1 lambda,S^-1 theta)"
+  },
+  "scope": "Explicit spin charts and one finite null overlap. Actual chain membership requires the finite induced correction; no regular-overlap or global action claim."
+}

@@ -1,0 +1,46 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_character_v1.json": "82e71f79ca95e7915d9094f6ae5991081ea7ef567175fbe629cc5049bc95b7ec",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_highest_k4_scalar_v1.json": "f27488c52636cb1c13bc5cfad6142d43f4d52806c013c59291f71cc6a7434c8f",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_highest_k4_vector9_v1.json": "5e82b9020e3bd8fea2b4e3b4d5053ddfca91a5883b0180dba3ba74b7dd941911",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_theta10_k4_k6_swap_audit_v1.py": "b57ad1f255c5335a4cbf018a72399c17378882771c709f7661e55ba9fc3fddb3",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_theta10_source_swap.py": "2cb44783a66c25b52cd260a8354f9173727d9061ecf5d295e126c895b203aa20",
+    "scripts/offshell11/p06_grade24_h3_type768_highest_gate.py": "3e6e611bddeac4225762422212355601aee70934bf8932dbed14c89b449f3fad"
+  },
+  "blocks": {
+    "scalar": {
+      "basis_supports": [
+        59200,
+        74736
+      ],
+      "k4_kernel_and_k6_character_multiplicity": 2,
+      "k4_rank": 97662,
+      "signed_raising_edges_checked": 912576,
+      "swapped_basis_complete": true,
+      "weight_columns_checked": 97664
+    },
+    "vector9": {
+      "basis_supports": [
+        39872,
+        47056,
+        56512,
+        57224,
+        62048,
+        69416,
+        72216,
+        72056,
+        60496,
+        67000
+      ],
+      "k4_kernel_and_k6_character_multiplicity": 10,
+      "k4_rank": 76878,
+      "signed_raising_edges_checked": 671696,
+      "swapped_basis_complete": true,
+      "weight_columns_checked": 76888
+    }
+  },
+  "boundary": "Abstract scalar and vector9 k6 highest-source validation only. Physical target images and full fourth-order closure are separate.",
+  "passed": true,
+  "proof": "The two exterior spinor factors carry the same signed raising action. Every weight-column edge commutes with their swap. The swap is an invertible k4-to-k6 map, so the certified k4 highest kernels map to k6 highest kernels. Their dimensions equal the independently counted k6 character multiplicities. The exterior block sign (-1)^(4*6) is positive.",
+  "schema": "coupled-vector-320-theta10-k4-k6-swap-audit-v1"
+}

@@ -1,0 +1,180 @@
+{
+  "expected_real": [
+    -7552046097908,
+    244794175
+  ],
+  "first_target": {
+    "active": [
+      0,
+      3,
+      7,
+      11,
+      13
+    ],
+    "physical_mask": 680072500,
+    "physical_phase": [
+      1,
+      0
+    ],
+    "radical": [
+      2,
+      4,
+      5,
+      8,
+      10,
+      12
+    ],
+    "target_type": "16",
+    "w_covectors": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "free_label": 37,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_j0123_lift_relation_basis.json": "486d68a99984ed103819d9888757e7b0be26e5815b28ba52a8efeca2137c4771",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_source_highest_k6_84.json": "5f9659508df9aff0776f3e7fbf4a3713e96c190f4f52f4597dcbe9dc1fb2f378",
+    "results/direct_splitting_fourform330_d1_20261031/theta11_pair_j5_16.json": "b14e2a176c2e89e94ebc0c8afcfbcb69ee28e26992025e1407566f8cc10380b6",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j6_fixed2_backspill_v1.json": "204cb01e6cd2a217034b41c24fa967c9ec3e76f4347d0475607f96d81fb1deec",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j7_j8_fixed2_exact_backsolve_v1.json": "fc05d51af599496c79ac7024fb2bfe91f3496fc2cb8b56908823dc6826ab3487",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k5_126.json": "8782911a3dfca63c2d46392ea050c8aeb69ed0771aa0aa44af26834eab628101",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_source_highest_fast_k5_36.json": "1ac389b7d3d5ae27a8b71fc9e548a6fb8c2e537713c8fb35a5c4282886c4e22e",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_projected_actions.bin": "a4f8dd7342b1bf74719d151e80c466deb819971bec2492aae3616200d8460240",
+    "results/direct_splitting_fourform330_d1_20261031/theta9_w320_dual_pairing.json": "7acf0e6604eb349964c2babd910a85566de39f5485c1086fb24584d924ef11b4"
+  },
+  "parts": [
+    {
+      "action_hits": 40,
+      "branch": "84p",
+      "degree": 6,
+      "first_nonzero_record": {
+        "external_index": 1,
+        "form": 46,
+        "one_record_doubling_delta": [
+          "-924",
+          "0"
+        ],
+        "source_mask": 143201588,
+        "source_record": [
+          [
+            2,
+            4,
+            5,
+            8,
+            10,
+            12
+          ],
+          [
+            0,
+            3,
+            7,
+            11
+          ],
+          -3,
+          1
+        ]
+      },
+      "highest_terms": 21012,
+      "mode": "momentum",
+      "physical_records": 3011296,
+      "response": [
+        "-5544",
+        "0"
+      ]
+    },
+    {
+      "action_hits": 18,
+      "branch": "36",
+      "degree": 7,
+      "first_nonzero_record": {
+        "external_index": 0,
+        "form": 1,
+        "one_record_doubling_delta": [
+          "-3527959523067/1958353400",
+          "0"
+        ],
+        "source_mask": 680072508,
+        "source_record": [
+          [
+            2,
+            3,
+            4,
+            5,
+            8,
+            10,
+            12
+          ],
+          [
+            0,
+            3,
+            7,
+            11,
+            13
+          ],
+          503994217581,
+          172335099200
+        ]
+      },
+      "highest_terms": 173444,
+      "mode": "d0",
+      "physical_records": 7042464,
+      "response": [
+        "-6070903854764/244794175",
+        "0"
+      ]
+    },
+    {
+      "action_hits": 40,
+      "branch": "126",
+      "degree": 7,
+      "first_nonzero_record": {
+        "external_index": 3,
+        "form": 230,
+        "one_record_doubling_delta": [
+          "1430246842/48958835",
+          "0"
+        ],
+        "source_mask": 680072508,
+        "source_record": [
+          [
+            2,
+            3,
+            4,
+            5,
+            8,
+            10,
+            12
+          ],
+          [
+            0,
+            3,
+            7,
+            11,
+            13
+          ],
+          715123421,
+          8616754960
+        ]
+      },
+      "highest_terms": 104241,
+      "mode": "d0",
+      "physical_records": 21339152,
+      "response": [
+        "-124003336944/244794175",
+        "0"
+      ]
+    }
+  ],
+  "passed": true,
+  "producer_sha256": "204cb01e6cd2a217034b41c24fa967c9ec3e76f4347d0475607f96d81fb1deec",
+  "schema": "direct-theta12-j6-fixed2-backspill-independent-v1",
+  "scope": "Original-forward first nonzero j6 physical target cell for displayed fixed free37 correction. This falsifies only this correction choice, not alternative corrections or source combinations.",
+  "source_and_correction_normalization_checked": true,
+  "total_response": [
+    "-7552046097908/244794175",
+    "0"
+  ]
+}

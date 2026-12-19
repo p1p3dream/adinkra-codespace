@@ -1,0 +1,62 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j6_j7_full42_joint_v2.json": "2fbea7a91b164a01482f40254922027aacb4cb23dfdfa4f76546660dd0f18896",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j6_j7_full42_kernel_basis_v1.json": "188639b7879f7ff6838046902cf30a0724f7050cf7824bf0130cbd1a517aed29",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j6_j8_fixed2_joint_matrix_v1.json": "72f4c3e36629d0f138398141aa9ee76633454d22997dd5ef9461954f6324e5e4",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j6_j8_whole38_exact_scalar_duals_v1.json": "0aeb650b4532461f051b8c28c084486b2391baf6397b1f3b28cc5651903acffc",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j6_j8_whole38_joint_matrix_v1.json": "5514763f7138c447634395ae5a2bc2bfa2a048559757a4949133c0d58578187c",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j6_missing_family_support_v1.json": "1728bdd306206e10c67e96a8abac8984f6785fc7666765760954f24ed2e19856",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_lift_preflight.json": "076b40140fd9967d5a607bff15098fcf1d7b30aa3be191e357e20937cebe1279"
+  },
+  "correction_inventory": {
+    "missing_structural_zero": {
+      "k7_84n": 47,
+      "k7_84p": 47,
+      "k8_126": 43,
+      "k8_36": 22,
+      "k9_126": 23,
+      "k9_36": 15,
+      "k9_84n": 20,
+      "k9_84p": 20
+    },
+    "present": {
+      "k7_126": 55,
+      "k7_36": 34,
+      "k8_84n": 32,
+      "k8_84p": 32,
+      "prior_k_le_6_null": 82
+    },
+    "total": 472
+  },
+  "correction_null_tsv_sha256": "636b575e78b00db9d87e179c6c5630e179eda0c01017995bb2738823191c68d2",
+  "dual_supports": [
+    194,
+    194
+  ],
+  "exact_saved_and_structural_zero_checks": 1020,
+  "new_row_regions_real": {
+    "complementary_j7": [
+      226,
+      404
+    ],
+    "omitted_j6": [
+      0,
+      226
+    ],
+    "selected_j8": [
+      404,
+      428
+    ]
+  },
+  "new_selected_target_real_rows": 428,
+  "old_selected_target_real_rows": 266,
+  "old_solve_k7_84_branches_copies": {
+    "84n": 47,
+    "84p": 47
+  },
+  "passed": true,
+  "schema": "strict330-j6-complete-correction-extension-v1",
+  "scope": "At fixed chosen null momentum, the saved two j6 scalar duals extend from 235 saved nuisance columns to every 472 relevant theta12 correction direction after the complete earlier j<=5 solve. The 237 missing k7..9 highest columns have zero physical preadjoint response on all 428 new selected rows. The prior old266-row solve already included both k7/84 branches and leaves 38 source directions. This is a selected necessary first-lift no-scalar certificate, not a full lift, C_sigma/Fhat physical quotient, or off-shell theorem. Independent physical support replay remains a separate audit.",
+  "script_sha256": "3f68cb3173a9e637e828c3bb7b95c87ff318ef734aead6611aac493dd46158b6",
+  "source_directions_after_old_solve": 38
+}

@@ -1,0 +1,111 @@
+{
+  "N1_type768_source_multiplicity": 1,
+  "dual_column_diagnostics": {
+    "15": {
+      "N_old_first": [
+        1736,
+        83577658398474240000,
+        0
+      ],
+      "N_old_support": 32,
+      "q3_support": 16,
+      "q8_support": 0,
+      "source_first": [
+        49166,
+        -128,
+        0
+      ],
+      "source_support": 1
+    },
+    "3": {
+      "N_old_first": null,
+      "N_old_support": 0,
+      "q3_support": 4,
+      "q8_support": 0,
+      "source_first": [
+        49154,
+        -128,
+        0
+      ],
+      "source_support": 1
+    },
+    "63": {
+      "N_old_first": [
+        1784,
+        16715531679694848000,
+        0
+      ],
+      "N_old_support": 177,
+      "q3_support": 64,
+      "q8_support": 0,
+      "source_first": [
+        49214,
+        -128,
+        0
+      ],
+      "source_support": 1
+    }
+  },
+  "highest_weight_doubled": [
+    3,
+    3,
+    3,
+    1
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-common-parameter-selector-preflight.json": "86a7f5eed17aed7ec586da5a8a96e3b127da60929669214aaaf5a89fc884eae4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-h1-type768-correction.json": "9cf9d451ed23e8cce50ac9193ccb84e7b9c217203ea3319f3b40fc79ce10d216",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-adapter-independent-audit.json": "e480210e3611ff28c29dc9c95514ac7494d428fbfb27f94b87c09d41759c3a0d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/direct_splitting_grade14_weyl_20261031/receipt.json": "bd202702127f1e69d297eb83c9ce932003e60925fd185b7a3c1f8bbd6aa78b07",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+  },
+  "passed": true,
+  "physical84_terms": [
+    [
+      52,
+      -1,
+      0
+    ],
+    [
+      53,
+      0,
+      -1
+    ],
+    [
+      57,
+      0,
+      -1
+    ],
+    [
+      58,
+      1,
+      0
+    ],
+    [
+      73,
+      0,
+      -1
+    ],
+    [
+      74,
+      1,
+      0
+    ],
+    [
+      78,
+      1,
+      0
+    ],
+    [
+      79,
+      0,
+      1
+    ]
+  ],
+  "rank_argument": "The unique Spin9 type768 in physical84 tensor radical16 has one source copy at N1. N_old is Spin9-equivariant and acts in the left Morita factor. The nonzero exact residual at dual column15 proves its restriction to that irreducible source is injective. Thus C_plus and C_minus have no N1 type768 correction at h1. Physical44 tensor radical16 has dimension704 and cannot contain type768.",
+  "schema": "p06-grade22-h1-type768-nold-rank-v1",
+  "selector_scope": "Combined with the separate nonzero h2 right-Q target, this excludes the grade22 constrained line on the tested physical-null 84 highest input, subject to independent source/row replay. No other grade or mixed architecture is excluded.",
+  "superseded_diagnostic": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-h1-type768-correction.json"
+}

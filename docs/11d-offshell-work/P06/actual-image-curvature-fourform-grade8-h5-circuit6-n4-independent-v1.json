@@ -1,0 +1,137 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 13286,
+      "sector": "44x128",
+      "unit_input_output": [
+        0,
+        [
+          [
+            21131,
+            "1"
+          ],
+          [
+            9881,
+            "1"
+          ],
+          [
+            33641,
+            "1/2"
+          ],
+          [
+            33731,
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 25932,
+      "sector": "84x128",
+      "unit_input_output": [
+        0,
+        [
+          [
+            21131,
+            "1"
+          ],
+          [
+            9881,
+            "1"
+          ],
+          [
+            33641,
+            "1/2"
+          ],
+          [
+            33731,
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 13286,
+      "sector": "128x44",
+      "unit_input_output": [
+        0,
+        [
+          [
+            21131,
+            "1"
+          ],
+          [
+            9881,
+            "1"
+          ],
+          [
+            33641,
+            "1/2"
+          ],
+          [
+            33731,
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 25932,
+      "sector": "128x84",
+      "unit_input_output": [
+        0,
+        [
+          [
+            21131,
+            "1"
+          ],
+          [
+            9881,
+            "1"
+          ],
+          [
+            33641,
+            "1/2"
+          ],
+          [
+            33731,
+            "1"
+          ]
+        ]
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h5-circuit6-n4-indexed-v1.json": "bac2bc1cae1ffe202633492f49b94430a356b252d510c789ba00f4c9bcd1465c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h5-seven-n0-circuits-v1.json": "084a047b9b4cdc5118ef78e22649595d2a20c9fa80429d40385dbbe5c74a20fb",
+    "docs/11d-offshell-work/P06/actual-image-selector-n4-radial-wedge-independent-audit.json": "8da19f09dcab6e0712c0f1772204d4ca0870c13b2c992da75c70570a07a20b19",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "scripts/offshell11/p06_grade8_h5_circuit_n4_independent_v1.py": "b54913d2927520a2df2e03ae278d69297de21bed15bd05e560fe6587461b10b0"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade8-h5-circuit-n4-independent-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay of the selected N0-null first-h5 circuit, using Chevalley Wick recurrence independently checked against direct 24-permutation action. Zero on the full raw tensor weight basis covers every highest type768 N4 correction for this row. N2, N0 and the full selector remain separate.",
+  "unrestricted_positive_control": {
+    "exact_row": [
+      "0",
+      "165/4"
+    ],
+    "left_physical": 52,
+    "quadruple": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "right_physical": 128
+  }
+}

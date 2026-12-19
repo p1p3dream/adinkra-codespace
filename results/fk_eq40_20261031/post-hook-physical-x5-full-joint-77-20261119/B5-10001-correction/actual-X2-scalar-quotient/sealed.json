@@ -1,0 +1,185 @@
+{
+  "X5_receipt_sha256": "b49e81797fb7fd88b8207a0bdcede9d1fdf5df4401bdbc562b9e77521bf5a802",
+  "frame_not_scalar_before_taking_vector_gauge_quotient": {
+    "basis": "charge normalized, p0^2 exterior mask 4160513, row 0",
+    "coefficient": "-1760i/21",
+    "common_denominator": 84,
+    "scaled_numerator_bound": 50171483648
+  },
+  "input_sha256": {
+    "route-0.bin": "8a1163729cd299064ef99953af290068b43f020418ca236f38d833a9078d01b3",
+    "route-1.bin": "caa5a7b82318d60ba29e6fc5df1e198e8b1a8630706bc2c744a51accfb3e72f6",
+    "route-2.bin": "56c9cd1c4035cadf10e1eb5de16044f0cd51d8b372f9e8489dba956aaff828e8",
+    "route-3.bin": "2e191ff235bb631fa641d216391de5a03658574d05f977be42b15506c94d2dee",
+    "route-4.bin": "e9225e17aa3ded064b0afa01877bf679ddec83ce06bdadafd5d51f8a886ae693",
+    "route-5.bin": "1b5a7dc9b3b4d4807401628f2b2ef74aada6105c3a1d713fe804cff99046982f",
+    "route-6.bin": "b962e6e177acbc9eddce53587565d65369e0fefb8f77beea5eebc36f8608b310",
+    "route-7.bin": "5276af5651cdf2074b86463c94bdd9f95e5e4b6235e4c00475c52f4c94c75b8b",
+    "tables.bin": "0032c48bb8c76ff4aa6f43faebf2c54c05f80fb02b7bd18bf60f4113892c0aa9"
+  },
+  "reference_sha256": "67f2a4892c92acd0a9e2fad9217d1853d74b97886c96654b65ae461f4a0a8498",
+  "runs": {
+    "mutation": {
+      "fields": [
+        {
+          "cubic_residual": 74,
+          "cubic_witness": {
+            "imaginary": 560358993,
+            "mask": 10450945,
+            "momentum": [
+              0,
+              0,
+              0
+            ],
+            "real": 0,
+            "row": 0
+          },
+          "device_ms": 25.151,
+          "errors": 0,
+          "leading_residual": 20,
+          "leading_witness": {
+            "imaginary": 0,
+            "mask": 10483715,
+            "momentum": [
+              0,
+              0,
+              255
+            ],
+            "real": 513382790,
+            "row": 1
+          },
+          "multiplier_support": 64064,
+          "prime": 1073741783,
+          "routed_terms": 5045040,
+          "used_multiplier_slots": 182864,
+          "used_residual_slots": 7931176
+        },
+        {
+          "cubic_residual": 74,
+          "cubic_witness": {
+            "imaginary": 493250104,
+            "mask": 10450945,
+            "momentum": [
+              0,
+              0,
+              0
+            ],
+            "real": 0,
+            "row": 0
+          },
+          "device_ms": 22.822,
+          "errors": 0,
+          "leading_residual": 20,
+          "leading_witness": {
+            "imaginary": 0,
+            "mask": 10483715,
+            "momentum": [
+              0,
+              0,
+              255
+            ],
+            "real": 580491619,
+            "row": 1
+          },
+          "multiplier_support": 64064,
+          "prime": 1073741723,
+          "routed_terms": 5045040,
+          "used_multiplier_slots": 182864,
+          "used_residual_slots": 7931176
+        },
+        {
+          "cubic_residual": 74,
+          "cubic_witness": {
+            "imaginary": 130862272,
+            "mask": 10450945,
+            "momentum": [
+              0,
+              0,
+              0
+            ],
+            "real": 0,
+            "row": 0
+          },
+          "device_ms": 11.277,
+          "errors": 0,
+          "leading_residual": 20,
+          "leading_witness": {
+            "imaginary": 0,
+            "mask": 10483715,
+            "momentum": [
+              0,
+              0,
+              255
+            ],
+            "real": 942879447,
+            "row": 1
+          },
+          "multiplier_support": 64064,
+          "prime": 1073741719,
+          "routed_terms": 5045040,
+          "used_multiplier_slots": 182864,
+          "used_residual_slots": 7931176
+        }
+      ],
+      "sha256": "61e4db12e36e35d997bc10eb36003a94c321f95e9c97301de30d7a8de27bd672",
+      "timing": {
+        "multiplier_capacity": 1048576,
+        "mutated": true,
+        "residual_capacity": 16777216,
+        "wall_ms": 228.876
+      }
+    },
+    "normal": {
+      "fields": [
+        {
+          "cubic_residual": 0,
+          "cubic_witness": null,
+          "device_ms": 25.578,
+          "errors": 0,
+          "leading_residual": 0,
+          "leading_witness": null,
+          "multiplier_support": 64064,
+          "prime": 1073741783,
+          "routed_terms": 5045040,
+          "used_multiplier_slots": 182864,
+          "used_residual_slots": 7931176
+        },
+        {
+          "cubic_residual": 0,
+          "cubic_witness": null,
+          "device_ms": 23.301,
+          "errors": 0,
+          "leading_residual": 0,
+          "leading_witness": null,
+          "multiplier_support": 64064,
+          "prime": 1073741723,
+          "routed_terms": 5045040,
+          "used_multiplier_slots": 182864,
+          "used_residual_slots": 7931176
+        },
+        {
+          "cubic_residual": 0,
+          "cubic_witness": null,
+          "device_ms": 22.863,
+          "errors": 0,
+          "leading_residual": 0,
+          "leading_witness": null,
+          "multiplier_support": 64064,
+          "prime": 1073741719,
+          "routed_terms": 5045040,
+          "used_multiplier_slots": 182864,
+          "used_residual_slots": 7931176
+        }
+      ],
+      "sha256": "2e1e2981454e3fd47b9ce1e7c7108d570f58aaa275836628ea3d4cf0373c32a5",
+      "timing": {
+        "multiplier_capacity": 1048576,
+        "mutated": false,
+        "residual_capacity": 16777216,
+        "wall_ms": 260.835
+      }
+    }
+  },
+  "schema": "11d-corrected-actual-x2-scalar-quotient-verified-v1",
+  "scope": "Exact actual highest X2 readout on the sole corrected scalar-preserving candidate. The matched geometric vector-gauge quotient is not the complete frozen physical K."
+}

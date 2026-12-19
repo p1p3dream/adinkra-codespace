@@ -1,0 +1,11 @@
+# Grade-ten h12 selected11 target-projection correction
+
+The previously published h12 rank-nine and joint h12+h14 rank-eleven **selected11 raw target claims are withdrawn**. Their nine h12 channel calculations are valid individually, but the selected11 source vectors also have nonzero coefficients on twelve other h12 channels. The target maps of those channels were omitted from the source-family projection.
+
+There is an exact countercheck at literal full-PBW row `0→2`. The independently audited **complete 21-channel** h12 row vanishes on every selected11 source basis vector, as required by the earlier correction-clean h12 gate. The truncated nine-channel row instead has value `334098631184969830400000/743771309057` on selected11 basis vector 1 in both sign branches. Therefore the nine-channel rank-nine minor does not establish h12 raw rank nine on selected11, and its derived joint 11×11 determinant is not a certificate for that family.
+
+The conditional nine-output Fhat image-factor relation is also invalid as a selected11 inference. Its exact ambient raw-weight scans remain arithmetic data about that literal output combination, but they cannot imply an image-rank reduction without a corrected full21 source projection. The independently certified **h14 selected11 global raw rank two** remains unchanged. All earlier correction-clean selected h10/h12/h14 necessary gates remain unchanged.
+
+Next required gate: compute all 21 h12 channel target maps on the same literal input/output rows, project the complete map onto the selected11 basis, and re-evaluate raw rank and the ambient correction quotient. No grade-ten selector or nonzero-image exclusion follows from the withdrawn receipts.
+
+See the [versioned rejection sidecar](actual-image-curvature-fourform-grade10-h12-nine-pivot-projection-retraction-v1.json) SHA `a3f936c19bb5bf0345fd36ad41ea30c3c9a4bdfcdc14174f4dba16f84e541e9c`, [complete full21 row audit](actual-image-curvature-fourform-grade10-h12-full21-row0-2-dual-independent-v1.json), and [unaffected h14 global-rank audit](actual-image-curvature-fourform-grade10-h14-selected11-global-raw-rank-independent-v1.json) SHA `42ee847a5461fb771eb2cc5b7ab927358e443eff1bafc9baf4059530cea5a181`.

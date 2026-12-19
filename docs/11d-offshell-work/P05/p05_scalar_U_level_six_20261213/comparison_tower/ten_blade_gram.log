@@ -1,0 +1,14 @@
+G4 V0 dim 16 row [1, 1, 1, 1, 1]/126
+G4 V1 dim 128 row [20, 11, 2, -7, -16]/315
+G4 V2 dim 432 row [15, 3, -2, 0, 9]/70
+G4 V3 dim 768 row [40, -2, -2, 5, -16]/105
+G4 V4 dim 672 row [10, -2, 1, -1, 2]/30
+transpose 0 [30, 30, -40, -40, 80]/630
+transpose 1 [240, -246, -176, 184, 64]/630
+transpose 2 [-1080, -594, 414, 54, 216]/630
+transpose 3 [-1920, 1104, 96, 306, 144]/630
+transpose 4 [3360, 336, 336, 126, 126]/630
+V2 V3 determinant 50
+V2 V4 determinant -13
+V3 V4 determinant 12
+high max 13392/630 gap -635040/79380

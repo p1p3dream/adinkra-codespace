@@ -41,9 +41,9 @@ use super::gmatrix_full::{
     cls_a_blocks, hash_intmat, int_of_g, slot_int_of_g, slot_solutions,
 };
 use super::{IntMat, gmatrix, imm};
-use std::collections::HashMap;
-use std::sync::Arc;
+use std::collections::{HashMap, HashSet};
 use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
+use std::sync::{Arc, Mutex};
 use std::time::Instant;
 
 // ===========================================================================
@@ -152,10 +152,22 @@ struct PairTable {
     ny: usize,
     re: Vec<[f64; 4]>,
     im: Vec<[f64; 4]>,
+    /// Interleaved [re0..re3, im0..im3] per product: 64 bytes per entry
+    /// (one cache line). The SIMD term_box_tight path reads this instead of
+    /// the separate re/im vecs; those remain for the exact-residual scanner.
+    reim: Vec<[f64; 8]>,
     flo_re: [f64; 4],
     fhi_re: [f64; 4],
     flo_im: [f64; 4],
     fhi_im: [f64; 4],
+    /// Per-row min/max over the full y domain (raw, unpadded).
+    /// row_lo[x] = [min_y re[x*ny+y][0..4], min_y im[x*ny+y][0..4]].
+    /// Enables O(|L|) row-summary filtering: the box formed by aggregating
+    /// row bounds over dom[l] is a sound superset of the tight box (tight on
+    /// x, full on y). When that superset already fails the bracket check, the
+    /// expensive O(|L|*|R|) tight scan is skipped.
+    row_lo: Vec<[f64; 8]>,
+    row_hi: Vec<[f64; 8]>,
 }
 
 pub struct Shared {
@@ -178,6 +190,10 @@ pub struct Shared {
     /// Per diagonal slot: per-value trace (re, im) as f64.
     tr_re: Vec<Vec<f64>>,
     tr_im: Vec<Vec<f64>>,
+    /// Optional class-filtered solution dump (Garden-class materialization
+    /// Phase 1). None in every preexisting path; set only by cls-g-csp-shard
+    /// when --dump-class is given.
+    dump: Option<Arc<DumpCtl>>,
 }
 
 /// Compact total-order key for one exact K2 product: the 12 normalized
@@ -281,6 +297,26 @@ fn build_pair(a: &[K2], b: &[K2], square: bool) -> (PairTable, PMap) {
             im.push(pi);
         }
     }
+    // Build the interleaved layout: [re0..re3, im0..im3] per product entry.
+    let reim: Vec<[f64; 8]> = re
+        .iter()
+        .zip(im.iter())
+        .map(|(r, i)| [r[0], r[1], r[2], r[3], i[0], i[1], i[2], i[3]])
+        .collect();
+    // Per-row min/max over the full y domain (raw, unpadded).
+    let nx = a.len();
+    let mut row_lo = vec![[f64::INFINITY; 8]; nx];
+    let mut row_hi = vec![[f64::NEG_INFINITY; 8]; nx];
+    for x in 0..nx {
+        let base = x * ny;
+        for y in 0..ny {
+            let ri = &reim[base + y];
+            for e in 0..8 {
+                row_lo[x][e] = row_lo[x][e].min(ri[e]);
+                row_hi[x][e] = row_hi[x][e].max(ri[e]);
+            }
+        }
+    }
     for e in 0..4 {
         flo_re[e] -= pad(flo_re[e]);
         fhi_re[e] += pad(fhi_re[e]);
@@ -292,10 +328,13 @@ fn build_pair(a: &[K2], b: &[K2], square: bool) -> (PairTable, PMap) {
             ny,
             re,
             im,
+            reim,
             flo_re,
             fhi_re,
             flo_im,
             fhi_im,
+            row_lo,
+            row_hi,
         },
         PMap::from_hash(pmap),
     )
@@ -349,6 +388,7 @@ fn build_shared(coords: Coords, alph: &Alphabets) -> Shared {
         shared_table,
         tr_re,
         tr_im,
+        dump: None,
     }
 }
 
@@ -434,6 +474,97 @@ pub struct ClassRec {
     pub checksum: u64,
     pub rep_hash: u64,
     pub rep: IntMat,
+}
+
+/// Phase 1 dump request: which taxonomy classes to materialize, and the
+/// directory that receives one JSONL file per searched item.
+pub struct DumpSpec {
+    pub filter: HashSet<ClassKey>,
+    pub dir: String,
+}
+
+/// Class-filtered solution dump control. Every leaf whose class key is in
+/// `filter` is buffered (item-tagged); `flush_item` then writes one atomic
+/// per-item file (dump_<item>.jsonl, tmp plus rename) right after that
+/// item's search completes. Because the search is deterministic per item,
+/// a resumed rerun rewrites byte-identical content, so an interrupted run
+/// never leaves a dump that disagrees with a completed search. An item with
+/// zero matching solutions gets an empty file, which distinguishes "no
+/// members of the class" from "item never searched".
+pub struct DumpCtl {
+    filter: HashSet<ClassKey>,
+    dir: String,
+    buf: Mutex<Vec<(u32, ClassKey, IntMat)>>,
+}
+
+impl DumpCtl {
+    pub fn new(spec: DumpSpec) -> DumpCtl {
+        DumpCtl {
+            filter: spec.filter,
+            dir: spec.dir,
+            buf: Mutex::new(Vec::new()),
+        }
+    }
+
+    fn record(&self, item: u32, key: &ClassKey, g: &IntMat) {
+        if self.filter.contains(key) {
+            self.buf
+                .lock()
+                .unwrap()
+                .push((item, key.clone(), g.clone()));
+        }
+    }
+
+    /// Atomically write (or rewrite) dir/dump_<item>.jsonl holding every
+    /// buffered record of `item`; records of other in-flight items stay
+    /// buffered for their own flush.
+    fn flush_item(&self, item: u32) -> std::io::Result<()> {
+        let mut buf = self.buf.lock().unwrap();
+        let mut lines = String::new();
+        let mut kept = Vec::new();
+        for (it, key, g) in buf.drain(..) {
+            if it != item {
+                kept.push((it, key, g));
+                continue;
+            }
+            let rows: Vec<String> = g
+                .iter()
+                .map(|r| {
+                    format!(
+                        "[{}]",
+                        r.iter()
+                            .map(|x| x.to_string())
+                            .collect::<Vec<_>>()
+                            .join(",")
+                    )
+                })
+                .collect();
+            lines.push_str(&format!(
+                "{{\"item\":{},\"nnz\":{},\"support\":{},\"ranks\":[{}],\"hash\":\"{:016x}\",\"matrix\":[{}]}}\n",
+                item,
+                key.nnz,
+                key.support,
+                key.ranks
+                    .iter()
+                    .map(|r| r.to_string())
+                    .collect::<Vec<_>>()
+                    .join(","),
+                hash_intmat(&g),
+                rows.join(","),
+            ));
+        }
+        *buf = kept;
+        std::fs::create_dir_all(&self.dir)?;
+        let tmp = format!(
+            "{}/dump_{:04}.jsonl.tmp.{}.{}",
+            self.dir,
+            item,
+            pod_name(),
+            std::process::id()
+        );
+        std::fs::write(&tmp, lines)?;
+        std::fs::rename(&tmp, format!("{}/dump_{:04}.jsonl", self.dir, item))
+    }
 }
 
 fn class_key(gi: &IntMat, m: usize) -> ClassKey {
@@ -523,6 +654,42 @@ impl TermBox {
 
 fn b_subset(a: &Bits, b: &Bits) -> bool {
     a.iter().zip(b.iter()).all(|(x, y)| x & !y == 0)
+}
+
+/// O(|L|) row-summary box: aggregates precomputed per-row bounds (tight on x,
+/// full on y). The result is a sound superset of the tight box: for every entry,
+/// min_{x in dom_l} row_lo[x] <= min_{x in dom_l, y in dom_r} re[x*ny+y].
+/// When this box already fails the bracket check, the expensive O(|L|*|R|)
+/// tight scan can be skipped. Returns a padded TermBox (snap fields are unused
+/// since this is only for one-shot bracket checks, not caching).
+fn row_summary_box(t: &PairTable, dl: &Bits) -> TermBox {
+    let mut lo = [f64::INFINITY; 8];
+    let mut hi = [f64::NEG_INFINITY; 8];
+    b_each(dl, |x| {
+        for e in 0..8 {
+            lo[e] = lo[e].min(t.row_lo[x][e]);
+            hi[e] = hi[e].max(t.row_hi[x][e]);
+        }
+    });
+    let mut lo_re = [lo[0], lo[1], lo[2], lo[3]];
+    let mut hi_re = [hi[0], hi[1], hi[2], hi[3]];
+    let mut lo_im = [lo[4], lo[5], lo[6], lo[7]];
+    let mut hi_im = [hi[4], hi[5], hi[6], hi[7]];
+    for e in 0..4 {
+        lo_re[e] -= pad(lo_re[e]);
+        hi_re[e] += pad(hi_re[e]);
+        lo_im[e] -= pad(lo_im[e]);
+        hi_im[e] += pad(hi_im[e]);
+    }
+    TermBox {
+        have: true,
+        snap_l: [0; SW],
+        snap_r: [0; SW],
+        lo_re,
+        hi_re,
+        lo_im,
+        hi_im,
+    }
 }
 
 /// Widened f64 bracket test for one block equation: assigned exact sum plus
@@ -967,6 +1134,14 @@ fn spawn_heartbeat(
 
 struct Search {
     dom: Vec<Bits>,
+    /// Maintained domain sizes: dom_size[i] = b_popc(&dom[i]).
+    /// Avoids recomputing popcount in MRV and eq_check cost estimates.
+    dom_size: Vec<u32>,
+    /// Number of non-empty domains. Enables O(1) empty-domain checks
+    /// instead of scanning all m*m bitsets (m*m * SW words).
+    nonempty_count: u32,
+    /// Cached K::lambda() to avoid per-eq_check reconstruction.
+    lambda: K,
     /// Tight boxes: recomputed over small domains, invalidated by backtracks.
     tcache: Vec<TermBox>, // (bi*m+bj)*m+bk
     /// Wide boxes: seeded once per worker over its base domains (plus the
@@ -982,6 +1157,11 @@ struct Search {
     /// full-scan propagation, at a fraction of the cost.
     dirty: Vec<bool>,
     queue: Vec<usize>,
+    /// Backtrack stack: (slot_index, old_domain, old_size) triples pushed
+    /// before each domain modification during propagation. On backtrack,
+    /// entries are popped in reverse to restore only the slots that actually
+    /// changed, replacing the full 9-slot memcpy of the clone/restore cycle.
+    undo: Vec<(usize, Bits, u32)>,
     hist: HashMap<ClassKey, ClassRec>,
     samples: Vec<IntMat>,
     /// Live observability handle; None in tests and standalone searches.
@@ -991,6 +1171,195 @@ struct Search {
     wid: usize,
     /// Current recursion depth (root call = 0). Display-only.
     depth: u32,
+    /// Item (slot-0 value) this search is running; tags dump records.
+    item: u32,
+}
+
+// ---------------------------------------------------------------------------
+// AVX min/max accumulation over the interleaved product table.
+// ---------------------------------------------------------------------------
+
+/// Scans the interleaved reim table using 256-bit AVX min/max intrinsics.
+/// Returns (lo_re, hi_re, lo_im, hi_im) WITHOUT the pad widening (caller adds
+/// the pad). The manual bitset iteration avoids closure capture issues with
+/// __m256d accumulators, and the raw-pointer arithmetic bypasses bounds checks
+/// in the inner loop.
+///
+/// # Safety
+/// Requires AVX. Universal on x86_64 macOS (Sandy Bridge minimum).
+#[cfg(target_arch = "x86_64")]
+#[target_feature(enable = "avx")]
+unsafe fn tight_box_avx(
+    dom_l: &Bits,
+    dom_r: &Bits,
+    reim: &[[f64; 8]],
+    ny: usize,
+    square: bool,
+) -> ([f64; 4], [f64; 4], [f64; 4], [f64; 4]) {
+    use std::arch::x86_64::*;
+
+    let mut lo_re = _mm256_set1_pd(f64::INFINITY);
+    let mut hi_re = _mm256_set1_pd(f64::NEG_INFINITY);
+    let mut lo_im = _mm256_set1_pd(f64::INFINITY);
+    let mut hi_im = _mm256_set1_pd(f64::NEG_INFINITY);
+    let base_ptr = reim.as_ptr() as *const f64;
+
+    if square {
+        for (wi, &w0) in dom_l.iter().enumerate() {
+            let mut w = w0;
+            while w != 0 {
+                let tz = w.trailing_zeros() as usize;
+                let x = wi * 64 + tz;
+                let ptr = base_ptr.add((x * ny + x) * 8);
+                let re_v = _mm256_loadu_pd(ptr);
+                let im_v = _mm256_loadu_pd(ptr.add(4));
+                lo_re = _mm256_min_pd(lo_re, re_v);
+                hi_re = _mm256_max_pd(hi_re, re_v);
+                lo_im = _mm256_min_pd(lo_im, im_v);
+                hi_im = _mm256_max_pd(hi_im, im_v);
+                w &= w - 1;
+            }
+        }
+    } else {
+        for (wi_l, &w0_l) in dom_l.iter().enumerate() {
+            let mut wl = w0_l;
+            while wl != 0 {
+                let tz_l = wl.trailing_zeros() as usize;
+                let x = wi_l * 64 + tz_l;
+                let row_base = x * ny;
+                for (wi_r, &w0_r) in dom_r.iter().enumerate() {
+                    let mut wr = w0_r;
+                    while wr != 0 {
+                        let tz_r = wr.trailing_zeros() as usize;
+                        let y = wi_r * 64 + tz_r;
+                        let ptr = base_ptr.add((row_base + y) * 8);
+                        // Software prefetch: bring the next iteration's 64-byte
+                        // entry into L1 while we process the current one.
+                        let next_wr = wr & (wr - 1);
+                        if next_wr != 0 {
+                            let ny2 = wi_r * 64 + next_wr.trailing_zeros() as usize;
+                            _mm_prefetch(
+                                base_ptr.add((row_base + ny2) * 8) as *const i8,
+                                _MM_HINT_T0,
+                            );
+                        }
+                        let re_v = _mm256_loadu_pd(ptr);
+                        let im_v = _mm256_loadu_pd(ptr.add(4));
+                        lo_re = _mm256_min_pd(lo_re, re_v);
+                        hi_re = _mm256_max_pd(hi_re, re_v);
+                        lo_im = _mm256_min_pd(lo_im, im_v);
+                        hi_im = _mm256_max_pd(hi_im, im_v);
+                        wr = next_wr;
+                    }
+                }
+                wl &= wl - 1;
+            }
+        }
+    }
+
+    let mut out_lo_re = [0f64; 4];
+    let mut out_hi_re = [0f64; 4];
+    let mut out_lo_im = [0f64; 4];
+    let mut out_hi_im = [0f64; 4];
+    _mm256_storeu_pd(out_lo_re.as_mut_ptr(), lo_re);
+    _mm256_storeu_pd(out_hi_re.as_mut_ptr(), hi_re);
+    _mm256_storeu_pd(out_lo_im.as_mut_ptr(), lo_im);
+    _mm256_storeu_pd(out_hi_im.as_mut_ptr(), hi_im);
+    (out_lo_re, out_hi_re, out_lo_im, out_hi_im)
+}
+
+/// Scans the interleaved reim table using 128-bit NEON fminnm/fmaxnm.
+/// Each [f64; 8] entry is processed as four float64x2_t loads (re_lo, re_hi,
+/// im_lo, im_hi), giving 2x throughput over scalar on Apple Silicon.
+/// Returns (lo_re, hi_re, lo_im, hi_im) WITHOUT pad widening.
+#[cfg(target_arch = "aarch64")]
+unsafe fn tight_box_neon(
+    dom_l: &Bits,
+    dom_r: &Bits,
+    reim: &[[f64; 8]],
+    ny: usize,
+    square: bool,
+) -> ([f64; 4], [f64; 4], [f64; 4], [f64; 4]) {
+    use std::arch::aarch64::*;
+
+    let mut lo_re_0 = vdupq_n_f64(f64::INFINITY);
+    let mut lo_re_1 = vdupq_n_f64(f64::INFINITY);
+    let mut hi_re_0 = vdupq_n_f64(f64::NEG_INFINITY);
+    let mut hi_re_1 = vdupq_n_f64(f64::NEG_INFINITY);
+    let mut lo_im_0 = vdupq_n_f64(f64::INFINITY);
+    let mut lo_im_1 = vdupq_n_f64(f64::INFINITY);
+    let mut hi_im_0 = vdupq_n_f64(f64::NEG_INFINITY);
+    let mut hi_im_1 = vdupq_n_f64(f64::NEG_INFINITY);
+    let base_ptr = reim.as_ptr() as *const f64;
+
+    if square {
+        for (wi, &w0) in dom_l.iter().enumerate() {
+            let mut w = w0;
+            while w != 0 {
+                let tz = w.trailing_zeros() as usize;
+                let x = wi * 64 + tz;
+                let ptr = base_ptr.add((x * ny + x) * 8);
+                let r0 = vld1q_f64(ptr); // re[0..2]
+                let r1 = vld1q_f64(ptr.add(2)); // re[2..4]
+                let i0 = vld1q_f64(ptr.add(4)); // im[0..2]
+                let i1 = vld1q_f64(ptr.add(6)); // im[2..4]
+                lo_re_0 = vminnmq_f64(lo_re_0, r0);
+                lo_re_1 = vminnmq_f64(lo_re_1, r1);
+                hi_re_0 = vmaxnmq_f64(hi_re_0, r0);
+                hi_re_1 = vmaxnmq_f64(hi_re_1, r1);
+                lo_im_0 = vminnmq_f64(lo_im_0, i0);
+                lo_im_1 = vminnmq_f64(lo_im_1, i1);
+                hi_im_0 = vmaxnmq_f64(hi_im_0, i0);
+                hi_im_1 = vmaxnmq_f64(hi_im_1, i1);
+                w &= w - 1;
+            }
+        }
+    } else {
+        for (wi_l, &w0_l) in dom_l.iter().enumerate() {
+            let mut wl = w0_l;
+            while wl != 0 {
+                let tz_l = wl.trailing_zeros() as usize;
+                let x = wi_l * 64 + tz_l;
+                let row_base = x * ny;
+                for (wi_r, &w0_r) in dom_r.iter().enumerate() {
+                    let mut wr = w0_r;
+                    while wr != 0 {
+                        let tz_r = wr.trailing_zeros() as usize;
+                        let y = wi_r * 64 + tz_r;
+                        let ptr = base_ptr.add((row_base + y) * 8);
+                        let r0 = vld1q_f64(ptr);
+                        let r1 = vld1q_f64(ptr.add(2));
+                        let i0 = vld1q_f64(ptr.add(4));
+                        let i1 = vld1q_f64(ptr.add(6));
+                        lo_re_0 = vminnmq_f64(lo_re_0, r0);
+                        lo_re_1 = vminnmq_f64(lo_re_1, r1);
+                        hi_re_0 = vmaxnmq_f64(hi_re_0, r0);
+                        hi_re_1 = vmaxnmq_f64(hi_re_1, r1);
+                        lo_im_0 = vminnmq_f64(lo_im_0, i0);
+                        lo_im_1 = vminnmq_f64(lo_im_1, i1);
+                        hi_im_0 = vmaxnmq_f64(hi_im_0, i0);
+                        hi_im_1 = vmaxnmq_f64(hi_im_1, i1);
+                        wr &= wr - 1;
+                    }
+                }
+                wl &= wl - 1;
+            }
+        }
+    }
+
+    let mut out_lo_re = [0f64; 4];
+    let mut out_hi_re = [0f64; 4];
+    let mut out_lo_im = [0f64; 4];
+    let mut out_hi_im = [0f64; 4];
+    vst1q_f64(out_lo_re.as_mut_ptr(), lo_re_0);
+    vst1q_f64(out_lo_re.as_mut_ptr().add(2), lo_re_1);
+    vst1q_f64(out_hi_re.as_mut_ptr(), hi_re_0);
+    vst1q_f64(out_hi_re.as_mut_ptr().add(2), hi_re_1);
+    vst1q_f64(out_lo_im.as_mut_ptr(), lo_im_0);
+    vst1q_f64(out_lo_im.as_mut_ptr().add(2), lo_im_1);
+    vst1q_f64(out_hi_im.as_mut_ptr(), hi_im_0);
+    vst1q_f64(out_hi_im.as_mut_ptr().add(2), hi_im_1);
+    (out_lo_re, out_hi_re, out_lo_im, out_hi_im)
 }
 
 impl Search {
@@ -999,6 +1368,9 @@ impl Search {
         let nvals = sh.slots[0].len();
         Search {
             dom: (0..mm).map(|_| b_full(nvals)).collect(),
+            dom_size: vec![nvals as u32; mm],
+            nonempty_count: mm as u32,
+            lambda: K::lambda(),
             tcache: (0..mm * sh.m).map(|_| TermBox::empty()).collect(),
             wcache: (0..mm * sh.m).map(|_| TermBox::empty()).collect(),
             nodes: 0,
@@ -1007,11 +1379,26 @@ impl Search {
             tight_computes: 0,
             dirty: vec![false; mm],
             queue: Vec::new(),
+            undo: Vec::with_capacity(128),
             hist: HashMap::new(),
             samples: Vec::new(),
             live: None,
             wid: 0,
             depth: 0,
+            item: 0,
+        }
+    }
+
+    /// Recompute dom_size and nonempty_count from scratch (used after bulk
+    /// domain overwrites such as run_worker's base_dom setup).
+    fn recompute_sizes(&mut self) {
+        self.nonempty_count = 0;
+        for i in 0..self.dom.len() {
+            let s = b_popc(&self.dom[i]);
+            self.dom_size[i] = s;
+            if s > 0 {
+                self.nonempty_count += 1;
+            }
         }
     }
 
@@ -1024,41 +1411,60 @@ impl Search {
 
     /// Exact achievable box over the CURRENT domains (outward-widened).
     /// Stored in the tight cache with the current domains as snapshot.
+    ///
+    /// x86_64: dispatches to tight_box_avx (256-bit min/max on the interleaved
+    /// reim layout, software prefetch in the inner loop). aarch64: dispatches
+    /// to tight_box_neon (128-bit fminnm/fmaxnm, 2x f64 per register).
+    /// Other arches: scalar fallback.
     fn term_box_tight(&mut self, sh: &Shared, l: usize, r: usize, ci: usize) -> TermBox {
         self.tight_computes += 1;
         if let Some(live) = &self.live {
             live.tight.fetch_add(1, Ordering::Relaxed);
         }
         let t = sh.table(l, r);
-        let mut lo_re = [f64::INFINITY; 4];
-        let mut hi_re = [f64::NEG_INFINITY; 4];
-        let mut lo_im = [f64::INFINITY; 4];
-        let mut hi_im = [f64::NEG_INFINITY; 4];
-        if l == r {
-            // Square term: only diagonal (x, x) products are achievable.
-            b_each(&self.dom[l], |x| {
-                let i = x * t.ny + x;
-                for e in 0..4 {
-                    lo_re[e] = lo_re[e].min(t.re[i][e]);
-                    hi_re[e] = hi_re[e].max(t.re[i][e]);
-                    lo_im[e] = lo_im[e].min(t.im[i][e]);
-                    hi_im[e] = hi_im[e].max(t.im[i][e]);
-                }
-            });
-        } else {
-            b_each(&self.dom[l], |x| {
-                let base = x * t.ny;
-                b_each(&self.dom[r], |y| {
-                    let i = base + y;
+        let square = l == r;
+
+        #[cfg(target_arch = "x86_64")]
+        let (mut lo_re, mut hi_re, mut lo_im, mut hi_im) =
+            unsafe { tight_box_avx(&self.dom[l], &self.dom[r], &t.reim, t.ny, square) };
+
+        #[cfg(target_arch = "aarch64")]
+        let (mut lo_re, mut hi_re, mut lo_im, mut hi_im) =
+            unsafe { tight_box_neon(&self.dom[l], &self.dom[r], &t.reim, t.ny, square) };
+
+        #[cfg(not(any(target_arch = "x86_64", target_arch = "aarch64")))]
+        let (mut lo_re, mut hi_re, mut lo_im, mut hi_im) = {
+            let mut lo_re = [f64::INFINITY; 4];
+            let mut hi_re = [f64::NEG_INFINITY; 4];
+            let mut lo_im = [f64::INFINITY; 4];
+            let mut hi_im = [f64::NEG_INFINITY; 4];
+            if square {
+                b_each(&self.dom[l], |x| {
+                    let ri = &t.reim[x * t.ny + x];
                     for e in 0..4 {
-                        lo_re[e] = lo_re[e].min(t.re[i][e]);
-                        hi_re[e] = hi_re[e].max(t.re[i][e]);
-                        lo_im[e] = lo_im[e].min(t.im[i][e]);
-                        hi_im[e] = hi_im[e].max(t.im[i][e]);
+                        lo_re[e] = lo_re[e].min(ri[e]);
+                        hi_re[e] = hi_re[e].max(ri[e]);
+                        lo_im[e] = lo_im[e].min(ri[e + 4]);
+                        hi_im[e] = hi_im[e].max(ri[e + 4]);
                     }
                 });
-            });
-        }
+            } else {
+                b_each(&self.dom[l], |x| {
+                    let base = x * t.ny;
+                    b_each(&self.dom[r], |y| {
+                        let ri = &t.reim[base + y];
+                        for e in 0..4 {
+                            lo_re[e] = lo_re[e].min(ri[e]);
+                            hi_re[e] = hi_re[e].max(ri[e]);
+                            lo_im[e] = lo_im[e].min(ri[e + 4]);
+                            hi_im[e] = hi_im[e].max(ri[e + 4]);
+                        }
+                    });
+                });
+            }
+            (lo_re, hi_re, lo_im, hi_im)
+        };
+
         for e in 0..4 {
             lo_re[e] -= pad(lo_re[e]);
             hi_re[e] += pad(hi_re[e]);
@@ -1117,7 +1523,7 @@ impl Search {
     /// own incident equations.
     fn eq_check(&mut self, sh: &Shared, bi: usize, bj: usize) -> bool {
         let m = sh.m;
-        let lam = K::lambda();
+        let lam = self.lambda;
         if let Some(live) = &self.live {
             live.eq_checks.fetch_add(1, Ordering::Relaxed);
         }
@@ -1169,15 +1575,59 @@ impl Search {
         if !bracket_ok(&sum, &tbs[..nun], bi, bj, lam) {
             return false;
         }
+        // Row-summary fast filter: for non-tight cross terms that the tight
+        // scan would process, substitute the O(|L|) row-summary box (tight on
+        // x, full on y). The row summary is strictly tighter than the wide box
+        // but strictly looser than the tight box, so any prune it catches would
+        // also be caught by the tight scan. On pass, restore tbs so the tight
+        // scan sees the same state as in the original flow.
+        {
+            let mut any_sub = false;
+            let mut saves: [TermBox; 3] = [TermBox::empty(); 3];
+            for (i, &bk) in un.iter().take(nun).enumerate() {
+                if was_tight[i] {
+                    continue;
+                }
+                let (l, r) = (bi * m + bk, bk * m + bj);
+                if l == r {
+                    continue;
+                }
+                let cost = self.dom_size[l] as usize * self.dom_size[r] as usize;
+                if cost <= tight_max_pairs() {
+                    let t = sh.table(l, r);
+                    saves[i] = tbs[i];
+                    tbs[i] = row_summary_box(t, &self.dom[l]);
+                    any_sub = true;
+                }
+            }
+            if any_sub {
+                if !bracket_ok(&sum, &tbs[..nun], bi, bj, lam) {
+                    return false;
+                }
+                for (i, &bk) in un.iter().take(nun).enumerate() {
+                    if was_tight[i] {
+                        continue;
+                    }
+                    let (l, r) = (bi * m + bk, bk * m + bj);
+                    if l == r {
+                        continue;
+                    }
+                    let cost = self.dom_size[l] as usize * self.dom_size[r] as usize;
+                    if cost <= tight_max_pairs() {
+                        tbs[i] = saves[i];
+                    }
+                }
+            }
+        }
         for (i, &bk) in un.iter().take(nun).enumerate() {
             if was_tight[i] {
                 continue;
             }
             let (l, r) = (bi * m + bk, bk * m + bj);
             let cost = if l == r {
-                b_popc(&self.dom[l]) as usize
+                self.dom_size[l] as usize
             } else {
-                b_popc(&self.dom[l]) as usize * b_popc(&self.dom[r]) as usize
+                self.dom_size[l] as usize * self.dom_size[r] as usize
             };
             if cost > tight_max_pairs() {
                 continue;
@@ -1315,11 +1765,15 @@ impl Search {
             }
         }
         if nl != dl {
+            self.undo.push((l, dl, self.dom_size[l]));
             self.dom[l] = nl;
+            self.dom_size[l] = b_popc(&nl);
             self.mark_dirty(l);
         }
         if nr != dr {
+            self.undo.push((r, dr, self.dom_size[r]));
             self.dom[r] = nr;
+            self.dom_size[r] = b_popc(&nr);
             self.mark_dirty(r);
         }
         true
@@ -1362,12 +1816,13 @@ impl Search {
     /// equations incident to a shrunk slot are re-checked. Same fixpoint as
     /// full scanning (monotone operators, chaotic iteration), much cheaper.
     fn propagate(&mut self, sh: &Shared) -> bool {
+        let mm = (sh.m * sh.m) as u32;
         while let Some(p) = self.queue.pop() {
             if let Some(live) = &self.live {
                 live.props.fetch_add(1, Ordering::Relaxed);
             }
             self.dirty[p] = false;
-            if self.dom.iter().any(b_empty) {
+            if self.nonempty_count < mm {
                 return false;
             }
             let (a, b) = (p / sh.m, p % sh.m);
@@ -1387,7 +1842,7 @@ impl Search {
                 return false;
             }
         }
-        !self.dom.iter().any(b_empty)
+        self.nonempty_count == mm
     }
 
     /// Leaf: assemble g, verify g^2 = lambda I exactly, map back to integer G,
@@ -1410,7 +1865,7 @@ impl Search {
                 }
             }
         }
-        let lam = K::lambda();
+        let lam = self.lambda;
         for i in 0..n {
             for j in 0..n {
                 let mut acc = K::zero();
@@ -1434,6 +1889,9 @@ impl Search {
         }
         self.checksum = self.checksum.wrapping_add(h);
         let key = class_key(&gi, m);
+        if let Some(dc) = &sh.dump {
+            dc.record(self.item, &key, &gi);
+        }
         match self.hist.entry(key) {
             std::collections::hash_map::Entry::Occupied(mut e) => {
                 let r = e.get_mut();
@@ -1464,11 +1922,12 @@ impl Search {
                 return;
             }
         }
-        // MRV: smallest surviving domain bigger than one.
+        // MRV: smallest surviving domain bigger than one. Uses maintained
+        // dom_size (9 u32s) instead of recomputing b_popc over 9 bitsets.
         let mut pick = None;
         let mut best = u32::MAX;
         for s in 0..sh.m * sh.m {
-            let p = b_popc(&self.dom[s]);
+            let p = self.dom_size[s];
             if p > 1 && p < best {
                 best = p;
                 pick = Some(s);
@@ -1487,28 +1946,46 @@ impl Search {
             self.leaf(sh);
             return;
         };
-        let save_dom = self.dom.clone();
-        let mut xs = Vec::new();
-        b_each(&self.dom[s], |x| xs.push(x));
-        for x in xs {
-            self.dom[s] = [0u64; SW];
-            b_set(&mut self.dom[s], x);
-            self.mark_dirty(s);
-            if self.propagate(sh) {
-                self.depth += 1;
-                self.recurse(sh, cap);
-                self.depth -= 1;
-            }
-            // Backtrack: restore domains and the (empty-at-branch-time)
-            // propagation queue. Tight boxes from the abandoned branch fail
-            // their snapshot-subset test automatically; wide boxes stay
-            // valid throughout.
-            self.dom.clone_from_slice(&save_dom);
-            self.queue.clear();
-            self.dirty.fill(false);
-            if let Some(c) = cap {
-                if self.count >= c {
-                    return;
+        // Save the branch slot's domain and size on the stack. Propagation-
+        // induced domain changes are recorded in the undo stack (pushed in
+        // eq_check before each overwrite) and reversed on backtrack.
+        let save_branch = self.dom[s];
+        let save_branch_size = self.dom_size[s];
+        let undo_base = self.undo.len();
+        // Iterate branch values directly from the saved bitset (identical
+        // LSB-first order as b_each) instead of collecting into a heap Vec.
+        for wi in 0..SW {
+            let mut word = save_branch[wi];
+            while word != 0 {
+                let tz = word.trailing_zeros() as usize;
+                let x = wi * 64 + tz;
+                word &= word - 1;
+                self.dom[s] = [0u64; SW];
+                b_set(&mut self.dom[s], x);
+                self.dom_size[s] = 1;
+                self.mark_dirty(s);
+                if self.propagate(sh) {
+                    self.depth += 1;
+                    self.recurse(sh, cap);
+                    self.depth -= 1;
+                }
+                // Backtrack: reverse only the propagation-induced domain
+                // changes (undo stack), then restore the branch slot. Tight
+                // boxes from the abandoned branch fail their snapshot-subset
+                // test automatically; wide boxes stay valid throughout.
+                while self.undo.len() > undo_base {
+                    let (slot, bits, size) = self.undo.pop().unwrap();
+                    self.dom[slot] = bits;
+                    self.dom_size[slot] = size;
+                }
+                self.dom[s] = save_branch;
+                self.dom_size[s] = save_branch_size;
+                self.queue.clear();
+                self.dirty.fill(false);
+                if let Some(c) = cap {
+                    if self.count >= c {
+                        return;
+                    }
                 }
             }
         }
@@ -1540,9 +2017,11 @@ fn run_worker(
     }
     s.live = live.clone();
     s.wid = wid;
+    s.item = x0 as u32;
     s.dom.clone_from_slice(base_dom);
     s.dom[0] = [0u64; SW];
     b_set(&mut s.dom[0], x0);
+    s.recompute_sizes();
     // Seed wide boxes once; they stay valid for the worker's whole subtree.
     let full = b_full(sh.slots[0].len());
     let m = sh.m;
@@ -2051,10 +2530,16 @@ struct Canonical {
 }
 
 fn canonical_run(side: Side, m: usize) -> Canonical {
+    canonical_run_with_dump(side, m, None)
+}
+
+fn canonical_run_with_dump(side: Side, m: usize, dump: Option<DumpSpec>) -> Canonical {
     let coords = build_coords(m, side);
     let (_, blocks) = cls_a_blocks(m, side);
     let alph = build_alphabets(&coords, &blocks);
-    let sh = Arc::new(build_shared(coords, &alph));
+    let mut base = build_shared(coords, &alph);
+    base.dump = dump.map(|d| Arc::new(DumpCtl::new(d)));
+    let sh = Arc::new(base);
     let mut root = Search::new(&sh);
     let full = b_full(sh.slots[0].len());
     for bi in 0..sh.m {
@@ -2129,6 +2614,7 @@ pub fn run_shards(
     threads: usize,
     dir: &str,
     stride: usize,
+    dump: Option<DumpSpec>,
 ) -> bool {
     println!(
         "cls-g-csp-shard: side={} blocks={} start={} count={} threads={} dir={} stride={}",
@@ -2146,8 +2632,15 @@ pub fn run_shards(
     }
     sweep_stale_tmps(dir);
     let t_build = Instant::now();
-    let canon = canonical_run(side, m);
+    let canon = canonical_run_with_dump(side, m, dump);
     let sh = Arc::clone(&canon.sh);
+    if let Some(dc) = &sh.dump {
+        println!(
+            "class-filtered dump: {} class key(s) -> {}/dump_XXXX.jsonl",
+            dc.filter.len(),
+            dc.dir
+        );
+    }
     let build_secs = t_build.elapsed().as_secs_f64();
     let t0 = Instant::now();
     let table_bytes: usize = sh
@@ -2305,6 +2798,19 @@ pub fn run_shards(
                         Some(Arc::clone(&live)),
                         wid,
                     );
+                    // Dump before the shard install: a failed install leaves
+                    // the item for resume, whose deterministic rerun rewrites
+                    // the identical dump file. The shard remains the
+                    // durability gate for item-completion accounting.
+                    if let Some(dc) = &sh.dump {
+                        if let Err(e) = dc.flush_item(x0 as u32) {
+                            eprintln!(
+                                "shard {x0:04}: dump flush failed: {e}; item left for resume"
+                            );
+                            live.item_abandon(wid);
+                            continue;
+                        }
+                    }
                     let json = shard_json(side, m, &st, &hist);
                     let path = shard_path(dir, x0 as u32);
                     // Fleet-safe durable install (see install_shard). Completion

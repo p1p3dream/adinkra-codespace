@@ -1,0 +1,641 @@
+{
+  "PG_kernel": "P_G=epsilon_p i_p. If P_G A=0, applying i_p gives s i_p A=0; s is a non-zero-divisor over R, hence ker P_G=ker i_p.",
+  "chain": "R tensor Lambda6(V) --i_p--> R tensor Lambda5(V) --i_p--> R tensor Lambda4(V) --i_p--> R tensor Lambda3(V)",
+  "chain_exactness": "The eleven momentum coordinates are a regular sequence. Their Koszul complex has H_k=0 for k>0, so ker(i_p:Lambda4->Lambda3)=im(i_p:Lambda5->Lambda4) over R.",
+  "chain_square_zero": "i_p\u00b2=0 by antisymmetry",
+  "coefficient_ring": "R=Q[p_0,...,p_10], s=p\u00b2; character counts are after complexification and carry the same split rational rank",
+  "dual_cochain": "E_k=Hom_R^Spin11(R tensor Lambda^k V,R tensor Lambda^*S), \u03b4_k(T)=T\u2218i_p; \u03b4_(k+1)\u03b4_k=0, \u03b4_k raises momentum degree q by one and source grade g=n\u22122q falls by two.",
+  "dual_exactness": "The target is R-free, so Ext_R^k(R/(p),R tensor Lambda^*S)=0 for k<11. The dual Koszul cochain is exact there. Taking Spin11 invariants preserves graded exactness in characteristic zero. Thus ker \u03b44=im \u03b43 and ker \u03b43=im \u03b42.",
+  "free_C_s_ranks_E0_to_E5": {
+    "0": 35,
+    "1": 61,
+    "2": 103,
+    "3": 231,
+    "4": 310,
+    "5": 296
+  },
+  "grade_controls": {
+    "20": {
+      "hom": 13,
+      "regular_descent": 6,
+      "rows": [
+        {
+          "hom": 1,
+          "q": 0,
+          "regular_descent": 0,
+          "theta": 20
+        },
+        {
+          "hom": 1,
+          "q": 1,
+          "regular_descent": 1,
+          "theta": 22
+        },
+        {
+          "hom": 5,
+          "q": 2,
+          "regular_descent": 1,
+          "theta": 24
+        },
+        {
+          "hom": 2,
+          "q": 3,
+          "regular_descent": 2,
+          "theta": 26
+        },
+        {
+          "hom": 3,
+          "q": 4,
+          "regular_descent": 1,
+          "theta": 28
+        },
+        {
+          "hom": 1,
+          "q": 5,
+          "regular_descent": 1,
+          "theta": 30
+        },
+        {
+          "hom": 0,
+          "q": 6,
+          "regular_descent": 0,
+          "theta": 32
+        }
+      ]
+    },
+    "22": {
+      "hom": 9,
+      "regular_descent": 4,
+      "rows": [
+        {
+          "hom": 1,
+          "q": 0,
+          "regular_descent": 0,
+          "theta": 22
+        },
+        {
+          "hom": 1,
+          "q": 1,
+          "regular_descent": 1,
+          "theta": 24
+        },
+        {
+          "hom": 4,
+          "q": 2,
+          "regular_descent": 1,
+          "theta": 26
+        },
+        {
+          "hom": 1,
+          "q": 3,
+          "regular_descent": 1,
+          "theta": 28
+        },
+        {
+          "hom": 2,
+          "q": 4,
+          "regular_descent": 1,
+          "theta": 30
+        },
+        {
+          "hom": 0,
+          "q": 5,
+          "regular_descent": 0,
+          "theta": 32
+        }
+      ]
+    },
+    "24": {
+      "hom": 6,
+      "regular_descent": 3,
+      "rows": [
+        {
+          "hom": 1,
+          "q": 0,
+          "regular_descent": 0,
+          "theta": 24
+        },
+        {
+          "hom": 1,
+          "q": 1,
+          "regular_descent": 1,
+          "theta": 26
+        },
+        {
+          "hom": 3,
+          "q": 2,
+          "regular_descent": 1,
+          "theta": 28
+        },
+        {
+          "hom": 1,
+          "q": 3,
+          "regular_descent": 1,
+          "theta": 30
+        },
+        {
+          "hom": 0,
+          "q": 4,
+          "regular_descent": 0,
+          "theta": 32
+        }
+      ]
+    },
+    "26": {
+      "hom": 4,
+      "regular_descent": 2,
+      "rows": [
+        {
+          "hom": 1,
+          "q": 0,
+          "regular_descent": 0,
+          "theta": 26
+        },
+        {
+          "hom": 1,
+          "q": 1,
+          "regular_descent": 1,
+          "theta": 28
+        },
+        {
+          "hom": 2,
+          "q": 2,
+          "regular_descent": 1,
+          "theta": 30
+        },
+        {
+          "hom": 0,
+          "q": 3,
+          "regular_descent": 0,
+          "theta": 32
+        }
+      ]
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-source-hom-exact-inventory.json": "1494cbc7b040a010103c2f2cb78d2599948c3cecf5de6dad32fa620d3d1893bb",
+    "src/eleven_dimensional_prepotential.rs": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+  },
+  "matrix_contract": "The finite exact cochain is E3(rank231) --\u03b43--> E4(rank310) --\u03b44--> E5(rank296) over Q[s], with \u03b44\u03b43=0 and im\u03b43=ker\u03b44. Exact CG coefficients for individual matrix columns, C_sigma, Fhat, and the intrinsic selector remain to be exported; the rank/graded presentation is complete.",
+  "passed": true,
+  "primitive_counts_E0_to_E5": {
+    "0": [
+      18,
+      1,
+      1,
+      1,
+      10,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "1": [
+      1,
+      19,
+      2,
+      11,
+      11,
+      11,
+      2,
+      2,
+      1,
+      1
+    ],
+    "2": [
+      0,
+      19,
+      4,
+      31,
+      20,
+      20,
+      4,
+      4,
+      1,
+      0
+    ],
+    "3": [
+      18,
+      21,
+      42,
+      43,
+      59,
+      23,
+      16,
+      6,
+      3,
+      0
+    ],
+    "4": [
+      18,
+      22,
+      70,
+      58,
+      72,
+      38,
+      22,
+      7,
+      3,
+      0
+    ],
+    "5": [
+      1,
+      38,
+      38,
+      86,
+      62,
+      44,
+      16,
+      10,
+      1,
+      0
+    ]
+  },
+  "regular_G4_module_rank": 154,
+  "regular_G4_primitive_by_theta_and_momentum": [
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 2
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 2
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 4
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 4
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 6
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 6
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 1,
+      "theta": 6
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 1,
+      "theta": 6
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 8
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 8
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 1,
+      "theta": 8
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 2,
+      "theta": 8
+    },
+    {
+      "momentum_degree": 5,
+      "multiplicity": 1,
+      "theta": 8
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 10
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 10
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 2,
+      "theta": 10
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 4,
+      "theta": 10
+    },
+    {
+      "momentum_degree": 5,
+      "multiplicity": 3,
+      "theta": 10
+    },
+    {
+      "momentum_degree": 6,
+      "multiplicity": 1,
+      "theta": 10
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 12
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 12
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 2,
+      "theta": 12
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 4,
+      "theta": 12
+    },
+    {
+      "momentum_degree": 5,
+      "multiplicity": 3,
+      "theta": 12
+    },
+    {
+      "momentum_degree": 6,
+      "multiplicity": 1,
+      "theta": 12
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 2,
+      "theta": 14
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 3,
+      "theta": 14
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 4,
+      "theta": 14
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 6,
+      "theta": 14
+    },
+    {
+      "momentum_degree": 5,
+      "multiplicity": 5,
+      "theta": 14
+    },
+    {
+      "momentum_degree": 6,
+      "multiplicity": 3,
+      "theta": 14
+    },
+    {
+      "momentum_degree": 7,
+      "multiplicity": 2,
+      "theta": 14
+    },
+    {
+      "momentum_degree": 8,
+      "multiplicity": 1,
+      "theta": 14
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 2,
+      "theta": 16
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 3,
+      "theta": 16
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 4,
+      "theta": 16
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 6,
+      "theta": 16
+    },
+    {
+      "momentum_degree": 5,
+      "multiplicity": 5,
+      "theta": 16
+    },
+    {
+      "momentum_degree": 6,
+      "multiplicity": 3,
+      "theta": 16
+    },
+    {
+      "momentum_degree": 7,
+      "multiplicity": 2,
+      "theta": 16
+    },
+    {
+      "momentum_degree": 8,
+      "multiplicity": 1,
+      "theta": 16
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 2,
+      "theta": 18
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 3,
+      "theta": 18
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 4,
+      "theta": 18
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 6,
+      "theta": 18
+    },
+    {
+      "momentum_degree": 5,
+      "multiplicity": 5,
+      "theta": 18
+    },
+    {
+      "momentum_degree": 6,
+      "multiplicity": 3,
+      "theta": 18
+    },
+    {
+      "momentum_degree": 7,
+      "multiplicity": 2,
+      "theta": 18
+    },
+    {
+      "momentum_degree": 8,
+      "multiplicity": 1,
+      "theta": 18
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 20
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 20
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 2,
+      "theta": 20
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 4,
+      "theta": 20
+    },
+    {
+      "momentum_degree": 5,
+      "multiplicity": 3,
+      "theta": 20
+    },
+    {
+      "momentum_degree": 6,
+      "multiplicity": 1,
+      "theta": 20
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 22
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 22
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 2,
+      "theta": 22
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 4,
+      "theta": 22
+    },
+    {
+      "momentum_degree": 5,
+      "multiplicity": 3,
+      "theta": 22
+    },
+    {
+      "momentum_degree": 6,
+      "multiplicity": 1,
+      "theta": 22
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 24
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 24
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 1,
+      "theta": 24
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 2,
+      "theta": 24
+    },
+    {
+      "momentum_degree": 5,
+      "multiplicity": 1,
+      "theta": 24
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 26
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 26
+    },
+    {
+      "momentum_degree": 3,
+      "multiplicity": 1,
+      "theta": 26
+    },
+    {
+      "momentum_degree": 4,
+      "multiplicity": 1,
+      "theta": 26
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 28
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 28
+    },
+    {
+      "momentum_degree": 1,
+      "multiplicity": 1,
+      "theta": 30
+    },
+    {
+      "momentum_degree": 2,
+      "multiplicity": 1,
+      "theta": 30
+    }
+  ],
+  "regular_G4_primitive_counts_by_momentum_degree": {
+    "1": 18,
+    "2": 21,
+    "3": 24,
+    "4": 40,
+    "5": 29,
+    "6": 13,
+    "7": 6,
+    "8": 3
+  },
+  "schema": "p06-fourform-regular-G4-Koszul-C[s]-presentation-v1",
+  "scope": "Complete regular polynomial source-relation presentation for the single four-form parent. No constrained-source, image-only, physical selector, or universal parent conclusion follows from Koszul exactness alone.",
+  "source_descent": "Every polynomial equivariant four-form source map T killing regular old relations has T=U\u2218i_p for a polynomial equivariant three-form map U. This is source-level factorization only; U itself need not obey C_sigma."
+}

@@ -1,0 +1,44 @@
+{
+  "common_parameter": "A'=w1 wedge(v2 wedge v3 wedge v4); i_p A'=B/2",
+  "complete_abstract_regular_source_dimension": 38,
+  "full_Fhat_T_right_Q_row": {
+    "Fhat_output_support": 2,
+    "after_T_support": 48,
+    "literal_input_output": [
+      32389,
+      28566
+    ],
+    "value": 473932800
+  },
+  "h0_split_terms": 34,
+  "h0_unit_terms": 34816,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-common-h0-split.bin": "33f046e3b97163e9261d3e5378b8aa78188cd18ecb9c49f726878033fb534585",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-h0-filtered-jet.json": "588c470a6edf9271134461f3d03b07ff8aaed5c7d6f51bd3dbb9337ca7a94401",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-longitudinal.json": "9825c00545c3e6eef0f01b168eaf2171b5edc807b228e4b0190b0639a1987237",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-regular-hom-inventory.json": "6ae7105904d6a4781cff3319cede911b4a40d362ca82703fc44790ff1e6d4bf7",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "negative_height_regular_correction_absent": true,
+  "one_coefficient_mutation": {
+    "delta_if_plus_one": 21120,
+    "original_coefficient": 22440,
+    "split_mask": 3739287552
+  },
+  "operator_order": "right Q on input, then T, then full left Fhat",
+  "passed": true,
+  "schema": "p06-grade10-q6-40010-h0-selector-gate-v1",
+  "scope": "A necessary first-selector gate on the complete abstract 38-channel homogeneous grade10 strict regular-G4 family: the unique q6 theta22 40010 h0 coefficient must vanish for any selector-compatible source on this common physical parameter. The full C_sigma kernel and remaining 37 channels have not been built, so no family-level no-go or off-shell conclusion follows.",
+  "unique_possible_h0_source": {
+    "first_height_lower_bound": 0,
+    "hom_multiplicity": 1,
+    "irrep": "40010",
+    "momentum_degree": 6,
+    "primitive_momentum_degree": 6,
+    "s_power": 0,
+    "source_multiplicity": 1,
+    "target_multiplicity": 1,
+    "theta": 22
+  }
+}

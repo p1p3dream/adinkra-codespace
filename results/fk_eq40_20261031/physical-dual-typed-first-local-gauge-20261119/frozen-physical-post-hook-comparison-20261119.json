@@ -1,0 +1,165 @@
+{
+  "schema": "11d-frozen-normalized-physical-post-hook-bridge-test-v2",
+  "input_sha256": {
+    "highest_rows": "f9785339ac0cb81095f863136d64caa444244f8b49a3ad73a93388e094a73010",
+    "strict_full_lift": "bbced573145821edafbf9a2cc090a867843e7dbbb1111a49d58dec1ac56f2bc5",
+    "normalized_trial": "919f53e234e01f0d7f77400623cb3858a93eb0f2c8b75856f758c12f05d4a547",
+    "old_normalized_trial": "efb990323e9161fbca7f94d4881cf9f1dc5ff2e5ebd60ae04130b51d163c4e08",
+    "translation": "a53d22f86dad4833e72c30563a72b866610eb5cd0e58760b97a8bccf3c7c5be4",
+    "strict_A3_plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+    "seed": "30c6484f474c59b4f8c4bcd27faa84c541c2b5d39874872dd4050e691f5f0868",
+    "descendant": "7c662f07ad9ba81912057b40f974af1280e89e7f3ae12201c4a4ac9d0802fb3b",
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "physical": "9e2e779c76293c87deddc7c8a23351b3033d0badb4870fdb4334e65a7f4f9372",
+    "verified": "e89f2cef5ea778064852bdab19de7722de299eaacff0e924bda4f35aa8910fa3",
+    "null_gauge": "691759fc9475fa129294c27adcb65daebbde77543df6cde7f404d5215c1d50ce",
+    "geometry": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c"
+  },
+  "previous_candidate_metric_class_residual_cells": [
+    5632,
+    0
+  ],
+  "rotations": {
+    "identity": {
+      "null_momentum": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "post_hook_rows": [
+        {
+          "degree": 2,
+          "exact_radical_degree15_nonzero_cells": 0,
+          "exact_radical_degree16_nonzero_cells_grade29_only": 0,
+          "signed_bound": 0
+        },
+        {
+          "degree": 5,
+          "exact_radical_degree15_nonzero_cells": 0,
+          "exact_radical_degree16_nonzero_cells_grade29_only": 0,
+          "signed_bound": 0,
+          "curvature_invisible_source": null
+        }
+      ]
+    },
+    "reverse": {
+      "null_momentum": [
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "post_hook_rows": [
+        {
+          "degree": 2,
+          "exact_radical_degree15_nonzero_cells": 0,
+          "exact_radical_degree16_nonzero_cells_grade29_only": 0,
+          "signed_bound": 124065792
+        },
+        {
+          "degree": 5,
+          "exact_radical_degree15_nonzero_cells": 0,
+          "exact_radical_degree16_nonzero_cells_grade29_only": 0,
+          "signed_bound": 15508224,
+          "curvature_invisible_source": {
+            "free_H_spatial_axis": 1,
+            "raw_spinor": 14,
+            "input_Fock_state": 0,
+            "radical_degree": 16,
+            "metric_nonzero_exact_scalar_cells": 3,
+            "literal_metric_is_p_outer_p": true,
+            "Riemann_zero": true,
+            "raw_strict_A3_terms_contracted": 35712,
+            "literal_strict_A3_zero": true,
+            "strict_Rarita_zero_from_derivative_of_A3": true,
+            "actual_highest_X5_nonzero": true,
+            "output_Fock_state": 128,
+            "exact_rho5_value": [
+              "0",
+              "4"
+            ]
+          }
+        }
+      ]
+    },
+    "swap": {
+      "null_momentum": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "post_hook_rows": [
+        {
+          "degree": 2,
+          "exact_radical_degree15_nonzero_cells": 160,
+          "exact_radical_degree16_nonzero_cells_grade29_only": 9,
+          "signed_bound": 153953280,
+          "lower_witness": {
+            "omitted_radical_raw_label": 16,
+            "Fock_state": 22,
+            "literal_coefficient": [
+              "0",
+              "-2263/2866977792"
+            ]
+          }
+        },
+        {
+          "degree": 5,
+          "exact_radical_degree15_nonzero_cells": 30,
+          "exact_radical_degree16_nonzero_cells_grade29_only": 1,
+          "signed_bound": 19244160,
+          "lower_witness": {
+            "omitted_radical_raw_label": 16,
+            "Fock_state": 152,
+            "literal_coefficient": [
+              "2263/2150233344",
+              "0"
+            ]
+          },
+          "curvature_invisible_source": {
+            "free_H_spatial_axis": 1,
+            "raw_spinor": 14,
+            "input_Fock_state": 0,
+            "radical_degree": 16,
+            "metric_nonzero_exact_scalar_cells": 3,
+            "literal_metric_is_p_outer_p": true,
+            "Riemann_zero": true,
+            "raw_strict_A3_terms_contracted": 35712,
+            "literal_strict_A3_zero": true,
+            "strict_Rarita_zero_from_derivative_of_A3": true,
+            "actual_highest_X5_nonzero": true,
+            "output_Fock_state": 128,
+            "exact_rho5_value": [
+              "0",
+              "-1"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "scope": "Exact original routed highest row after two-spinor transport. A curvature-invisible null source changes the row. The unique invariant normalized matter lift in radical degrees 15 and 16 has nonzero degree-15 hook response. No claim about the full 77-column ansatz's source image, lower source radical degrees, or other extractions."
+}

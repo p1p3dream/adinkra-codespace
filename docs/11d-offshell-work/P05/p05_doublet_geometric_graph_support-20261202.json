@@ -1,0 +1,41 @@
+{
+  "schema": "p05-geometric-rarita-graph-silent-support-v1",
+  "source_digests": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion32_320_duplicate_identity.json": "1b39eec69bef2ce98046662d3a407abfba2bc853345e2f9fd6c900eea01dc85f",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion32_320_gauge_graph.json": "d4fcbfb3b6ecdb99f18300de0d0311afe8e847beee906376923534d4e9248594",
+    "docs/11d-offshell-work/P05/six-new-fermion-support-20261202.json": "af2101ef72103359dbd49a0926ccd1db67157ff701f4a7ac44caa0e3edec0e1d"
+  },
+  "new_field": "independent gamma-traceless vector-spinor plus its spinor trace, with pullback of p tensor epsilon gauge",
+  "ordinary_section_rows": "negative metric-only part of the archived B-to-F maps; trace correction zero at signed +1",
+  "gauge_coefficient_checks": 168,
+  "extra_gauges": "independent signed spinor gradient",
+  "timelike_diagnostics": {
+    "specified_metric_connection": {
+      "common_silent_input_dimension": 32,
+      "old_image_dimension_from_silent_inputs": 80,
+      "simple_Hom_dimension_upper_bounds": [
+        6,
+        0
+      ],
+      "max_stacked_rank_capped_by_old_odd_image": 48,
+      "excluded": true
+    },
+    "same_graph_after_shear_to_flux": {
+      "common_silent_input_dimension": 12,
+      "old_image_dimension_from_silent_inputs": 64,
+      "simple_Hom_dimension_upper_bounds": [
+        28,
+        24
+      ],
+      "max_stacked_rank_capped_by_old_odd_image": 64,
+      "excluded": false
+    }
+  },
+  "primes": [
+    1009,
+    1013
+  ],
+  "stronger_generic_verdict": "new rows supported only on metric inputs modulo a shared old-output redefinition cannot suffice",
+  "augmented_fit_launched": false,
+  "scope": "fixed ordinary B-to-F arrows and unchanged signed old pre-Euler gauge quotient; source-specific graph plus a support obstruction"
+}

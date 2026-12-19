@@ -1,0 +1,30 @@
+{
+  "schema": "fourd_chiral_splitting_benchmark-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.4428590669995174,
+  "binary_sha256": "594fc7eb621ddce4b810d2bfd9d54d43df2001786b79b8317f720354b8520bbd",
+  "runner_sha256": "444c9749678e4691dda5a2811560266786abbab8a276351edff9f255f57b7603",
+  "sources": [
+    {
+      "path": "cuda/fourd_chiral_splitting_benchmark.cu",
+      "sha256": "72038736b9b5b092d89e67c7f073c50b67bc932db96746d852cf38d13de53b96"
+    }
+  ],
+  "physical_join_report_sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79",
+  "physical_basis_sha256": null,
+  "artifacts": [
+    {
+      "path": "results/fourd_chiral_splitting_benchmark_v1/device_report.json",
+      "sha256": "8c5263ab3a1dacd81f88f9bcfbeb62d7c4dedbb257e15cc9ec1d1863cc31ff46"
+    },
+    {
+      "path": "results/fourd_chiral_splitting_benchmark_v1/replay_report.json",
+      "sha256": "8c5263ab3a1dacd81f88f9bcfbeb62d7c4dedbb257e15cc9ec1d1863cc31ff46"
+    }
+  ],
+  "reference": {
+    "url": "https://arxiv.org/pdf/2101.05524",
+    "scope": "Flat limits of scalar projectors (3.13)-(3.16) and supergravity prepotential/Weyl relations (3.17)-(3.18). Normalizations in the implementation are explicitly rephased and unnormalized."
+  },
+  "full_11D_irreducibility_proven": false
+}

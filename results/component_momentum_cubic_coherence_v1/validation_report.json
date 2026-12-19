@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 7.763361873978283,
+      "report_sha256": "7b03654c96354f3ba706e16f027aa0f9d0a63b0c4f0b4264c30410a7fe0172c1",
+      "log_sha256": "599ff111ccc8fcd8544b0a167eb5adb9515768e3e402b96dab93db0b56aa9b33",
+      "payload_sha256": "b254075cc0a5646ec725d3dcdcb4298675c33e5c7724657dee8afe5355904802",
+      "result": {
+        "passed": true,
+        "momentum_cubic_coherence_verified": true,
+        "bad": 0,
+        "nonzero": 0,
+        "coefficient_checks": 15205344,
+        "expected_checks": 15205344,
+        "wrong_sign_controls": 702784,
+        "input_checks": [
+          28621824,
+          743424,
+          8049888,
+          5947392
+        ],
+        "support_shifts": [
+          17,
+          17,
+          17,
+          17
+        ],
+        "physical_BV_pairing_joined": false,
+        "spacetime_dependent_source_comparison_verified": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.5416979750152677,
+      "report_sha256": "7b03654c96354f3ba706e16f027aa0f9d0a63b0c4f0b4264c30410a7fe0172c1",
+      "log_sha256": "599ff111ccc8fcd8544b0a167eb5adb9515768e3e402b96dab93db0b56aa9b33",
+      "payload_sha256": "b254075cc0a5646ec725d3dcdcb4298675c33e5c7724657dee8afe5355904802",
+      "result": {
+        "passed": true,
+        "momentum_cubic_coherence_verified": true,
+        "bad": 0,
+        "nonzero": 0,
+        "coefficient_checks": 15205344,
+        "expected_checks": 15205344,
+        "wrong_sign_controls": 702784,
+        "input_checks": [
+          28621824,
+          743424,
+          8049888,
+          5947392
+        ],
+        "support_shifts": [
+          17,
+          17,
+          17,
+          17
+        ],
+        "physical_BV_pairing_joined": false,
+        "spacetime_dependent_source_comparison_verified": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.39009758504107594,
+      "report_sha256": "7b03654c96354f3ba706e16f027aa0f9d0a63b0c4f0b4264c30410a7fe0172c1",
+      "log_sha256": "c714feb4031994bfe74e981070daa7d68100ab337524e8b83931a465901c0a32",
+      "payload_sha256": "b254075cc0a5646ec725d3dcdcb4298675c33e5c7724657dee8afe5355904802",
+      "result": {
+        "passed": true,
+        "momentum_cubic_coherence_verified": true,
+        "bad": 0,
+        "nonzero": 0,
+        "coefficient_checks": 15205344,
+        "expected_checks": 15205344,
+        "wrong_sign_controls": 702784,
+        "input_checks": [
+          28621824,
+          743424,
+          8049888,
+          5947392
+        ],
+        "support_shifts": [
+          17,
+          17,
+          17,
+          17
+        ],
+        "physical_BV_pairing_joined": false,
+        "spacetime_dependent_source_comparison_verified": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.3893825830309652,
+      "report_sha256": "7b03654c96354f3ba706e16f027aa0f9d0a63b0c4f0b4264c30410a7fe0172c1",
+      "log_sha256": "c714feb4031994bfe74e981070daa7d68100ab337524e8b83931a465901c0a32",
+      "payload_sha256": "b254075cc0a5646ec725d3dcdcb4298675c33e5c7724657dee8afe5355904802",
+      "result": {
+        "passed": true,
+        "momentum_cubic_coherence_verified": true,
+        "bad": 0,
+        "nonzero": 0,
+        "coefficient_checks": 15205344,
+        "expected_checks": 15205344,
+        "wrong_sign_controls": 702784,
+        "input_checks": [
+          28621824,
+          743424,
+          8049888,
+          5947392
+        ],
+        "support_shifts": [
+          17,
+          17,
+          17,
+          17
+        ],
+        "physical_BV_pairing_joined": false,
+        "spacetime_dependent_source_comparison_verified": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/component_momentum_cubic_coherence.cu": "93da59d9de7e8a70d55b4dd6739194ce4c7b97c8a3f8887eca8fa76bd778b197",
+    "cuda/null_offshell_closure_defect.cu": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6",
+    "cuda/physical_null_graviton_arrow.cu": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43",
+    "cuda/physical_null_susy_closure.cu": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6",
+    "results/component_boson_closure_gauge_homotopy_v1/device.json.bin": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "results/component_boson_closure_gauge_homotopy_v1/validation_report.json": "f04d2d23c5a5ab40a47526f5ad018be90ded8ab60481b17b6f2a5d1d0e13fafd",
+    "results/component_fermion_closure_euler_homotopy_v1/device.json.bin": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "results/component_fermion_closure_euler_homotopy_v1/validation_report.json": "0cb071bb3801cf6606d96403ef131de923ebdb0162c93a933f18c08b23748025",
+    "results/component_momentum_cubic_coherence_v1/probe": "3fc79c2209a541d0dfae45a173c05e309e6ea7de7c28d894f68411cdd0cf2404",
+    "results/component_reducibility_closure_homotopy_v1/device.json.bin": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd",
+    "results/component_reducibility_closure_homotopy_v1/validation_report.json": "b04afa1fe7f38637071a6b6739ae7cb7389805d93d4a8cc994341fad995c8ece",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/component_susy_gauge_polynomial_v1/validation_report.json": "cbe8b70b53497961913b566b43b035e17b313e415b7438e71f09d89173c19006",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/pure_spinor_component_global_products_v1/validation_report.json": "b15badf3630ad5575edf38210e22dd52b9a984e8ccc7246f76c20478f2aa81f0",
+    "results/pure_spinor_explicit_resolution_v1/report.json": "ab348218138d9817bc7a35a4d2b41ae5172853f8cc5567d389e57205d612c5cc",
+    "scripts/run_component_momentum_cubic_coherence.py": "6ed57c02bba141b7db8acd0047626b327b891f68076f770051784e9989a6a15a"
+  },
+  "column_order": [
+    "six Qg_FB(p) HB - HF six Q_FB(p), all cubic charge monomials"
+  ],
+  "prototype_only": true,
+  "momentum_cubic_coherence_verified": true,
+  "boundary": "All momentum-linear cubic charge coefficients of Qg_FB HB - HF Q_FB vanish. A separate proof combines this with the prior constant cubic, quartic and binary identities. Physical BV pairing and source equivalence remain open."
+}

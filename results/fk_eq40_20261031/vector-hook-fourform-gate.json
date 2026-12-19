@@ -1,0 +1,94 @@
+{
+  "boundary": "The matched relative-variance vector trial has metric and X hook descent, not certification as full physical K. The leading exclusion assumes that trial must descend and only H and independent Psi are available at the specified grading. No higher-band physical adapter or full 77-column decision is claimed.",
+  "byte_identical_modes": [
+    "normal",
+    "replay",
+    "memcheck",
+    "racecheck",
+    "synccheck"
+  ],
+  "compiled_probe_sha256": "b84ab6206696e2c69378741ff3ce3ce1562e9d1d09ba2a8ec60a38789f48bb38",
+  "cuda_rows_mode_degree_checked_nonzero": [
+    [
+      0,
+      2,
+      212960,
+      82720
+    ],
+    [
+      0,
+      5,
+      1788864,
+      1049664
+    ],
+    [
+      1,
+      2,
+      212960,
+      0
+    ],
+    [
+      1,
+      5,
+      1788864,
+      0
+    ],
+    [
+      2,
+      2,
+      212960,
+      7520
+    ],
+    [
+      2,
+      5,
+      1788864,
+      95424
+    ]
+  ],
+  "device": "RTX 4090 / 590.48.01, sm_89",
+  "device_entries_total": 6005472,
+  "file_sha256": {
+    "cuda/fk_vector_gradient_hook_variance_v1.cu": "18b8e3f4ad3ca418c7e5c9cc758263d837925d1526cef54902bc997850312fce",
+    "results/fk_eq40_20261031/eq40-vector-gradient-leading-obstruction.json": "faadafd1eccf0c8dfa204fed9d7073db096bdb7a126d90558220ce485baf6b70",
+    "results/fk_eq40_20261031/first-jet-threeform-hom.json": "29ef8f93d8b25a5c662537bb82aebd25bfa9573d67e8653c52359ab0a9306538",
+    "results/fk_eq40_20261031/vector-hook-gpu/memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/vector-hook-gpu/memcheck.txt": "ac876f2c7c0e9fe3a70a73e791e4d1972e7d18a6359e7441e0e3feea5e2e2360",
+    "results/fk_eq40_20261031/vector-hook-gpu/normal.txt": "ac876f2c7c0e9fe3a70a73e791e4d1972e7d18a6359e7441e0e3feea5e2e2360",
+    "results/fk_eq40_20261031/vector-hook-gpu/racecheck.log": "91dbb142f8feb8786cd6fde6ac035e816b67db14e4b7b400a01386ec106b75c4",
+    "results/fk_eq40_20261031/vector-hook-gpu/racecheck.txt": "ac876f2c7c0e9fe3a70a73e791e4d1972e7d18a6359e7441e0e3feea5e2e2360",
+    "results/fk_eq40_20261031/vector-hook-gpu/replay.txt": "ac876f2c7c0e9fe3a70a73e791e4d1972e7d18a6359e7441e0e3feea5e2e2360",
+    "results/fk_eq40_20261031/vector-hook-gpu/synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/vector-hook-gpu/synccheck.txt": "ac876f2c7c0e9fe3a70a73e791e4d1972e7d18a6359e7441e0e3feea5e2e2360",
+    "scripts/fk/seal_vector_hook_fourform_gate.py": "0bf740143fc7c6f9a9708605d6a503b4a3ccc025f28b863d503a07c0b3ce5451"
+  },
+  "first_closed_fourform_symbol": {
+    "complete_candidate_H_pD_dim": 1,
+    "complete_closed_candidate_Psi_dim": 0,
+    "grading": "weight(H)=0, weight(Psi)=weight(D)=1, weight(p)=2; target weight 3",
+    "koszul": "For eps=p wedge and h=sum_a iota_a d/dp_a, eps h + h eps = 11 + r - k at momentum degree r and form degree k. The momentum-degree-zero closed terms are zero. The Dp block of a closed 4-form factors through the constant-in-p one-D potential A=h G/8.",
+    "matched_variance_vector_curl_kernel_dim": 0,
+    "witness": "-1/88 coefficient of p_0 D_16 D_0 Xi^0 in (d P40 K)_0123"
+  },
+  "matched_relative_variance_vector_trial_annihilated_by_X2_X5": true,
+  "next_hom_inventory_weight3_potential_weight5_curvature": {
+    "boundary": "Character multiplicities only. The eight higher-band potential channels are not yet joined through the equivariant coefficient and gauge equations.",
+    "counts": {
+      "H_D3": 4,
+      "H_pD": 3,
+      "Psi_D2": 1,
+      "Psi_p": 0
+    },
+    "spinor_channel_multiplicity_in_H_tensor_A3": {
+      "00001": 1,
+      "00101": 1,
+      "01001": 2,
+      "10001": 2
+    },
+    "sum": 8
+  },
+  "packed_gamma_input_sha256": "4981725b3d061cf692aab784d3173be06efc1bcc2fffa81bb609f94e4fceb4bd",
+  "passed": true,
+  "proof_of_hook_coverage": "The bare D Xi contribution is zero by the literal symmetric bilinear and translation projection checks. The GPU checks all 32 input spinor columns for each tensor output and vector parameter in each mode. The trace/exterior summands share the exact signed-permutation support, so one signed entry covers the complete spinor output column. Every matched-variance hook projection of the correction vanishes before PBW reduction.",
+  "schema": "fk-vector-hook-fourform-gate-v1"
+}

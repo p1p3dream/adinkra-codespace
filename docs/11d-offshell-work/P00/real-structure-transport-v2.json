@@ -1,0 +1,88 @@
+{
+  "all_four_branches_consistent": true,
+  "branches": [
+    {
+      "bosonic_BF_variations_real": true,
+      "fermionic_FB_variation_has_psi_parity": true,
+      "fourier_sign": 1,
+      "interaction_sign": 1,
+      "internal_star_signs": {
+        "A3": 1,
+        "Lambda2": -1,
+        "epsilon": -1,
+        "epsilon_gauge": -1,
+        "h": 1,
+        "p_operator": -1,
+        "psi": 1,
+        "xi": -1
+      },
+      "three_gauge_variations_match_field_parity": true,
+      "translation_even_real": true
+    },
+    {
+      "bosonic_BF_variations_real": true,
+      "fermionic_FB_variation_has_psi_parity": true,
+      "fourier_sign": 1,
+      "interaction_sign": -1,
+      "internal_star_signs": {
+        "A3": 1,
+        "Lambda2": -1,
+        "epsilon": -1,
+        "epsilon_gauge": -1,
+        "h": 1,
+        "p_operator": -1,
+        "psi": 1,
+        "xi": -1
+      },
+      "three_gauge_variations_match_field_parity": true,
+      "translation_even_real": true
+    },
+    {
+      "bosonic_BF_variations_real": true,
+      "fermionic_FB_variation_has_psi_parity": true,
+      "fourier_sign": -1,
+      "interaction_sign": 1,
+      "internal_star_signs": {
+        "A3": 1,
+        "Lambda2": -1,
+        "epsilon": 1,
+        "epsilon_gauge": 1,
+        "h": 1,
+        "p_operator": -1,
+        "psi": -1,
+        "xi": -1
+      },
+      "three_gauge_variations_match_field_parity": true,
+      "translation_even_real": true
+    },
+    {
+      "bosonic_BF_variations_real": true,
+      "fermionic_FB_variation_has_psi_parity": true,
+      "fourier_sign": -1,
+      "interaction_sign": -1,
+      "internal_star_signs": {
+        "A3": 1,
+        "Lambda2": -1,
+        "epsilon": 1,
+        "epsilon_gauge": 1,
+        "h": 1,
+        "p_operator": -1,
+        "psi": -1,
+        "xi": -1
+      },
+      "three_gauge_variations_match_field_parity": true,
+      "translation_even_real": true
+    }
+  ],
+  "schema": "offshell11-real-structure-transport-v2",
+  "scope": "conditional ordinary-Grassmann real-space star transported through formal scalar adapters; p star=-p as -/+i partial operator, not fixed-momentum conjugation; no source-imposed reality or full action/closure bridge",
+  "source_star_signs": {
+    "A3": -1,
+    "Lambda2": -1,
+    "epsilon": 1,
+    "epsilon_gauge": 1,
+    "h": 1,
+    "psi": 1,
+    "xi": 1
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "all_six_pairs_identity_ratio_verified": true,
+  "alpha": null,
+  "formula": "parent = intercept - alpha * subtracted_slope; scalar remainder only plus known correction; no terminal or fold performed",
+  "geometry": {
+    "assembler_conventions": [
+      [
+        "/private/tmp/p05-117-twelve.0YGFvRWu/assemble-twelve.py",
+        "e8a0fbce3a06a57ea198c0d4d66c4b07eb717fed9248f11871a2280cfd1b9640"
+      ],
+      [
+        "/private/tmp/p05-117-thirteen.Sqw39T2t/assemble13.py",
+        "89eda5fd3c681440c07f293ebd2f2a20a4fa26c0823913fa55abbd45dd3d3e48"
+      ],
+      [
+        "/private/tmp/p05-117-L11.VCOqvMvu/x11-read.py",
+        "e47866024ffa80f8c7ae4fc7a4d70a8bc8e84146b32ade99b3638ba47deab0af"
+      ]
+    ],
+    "c": 41224,
+    "identity_factor": 1,
+    "laurent_operators": [
+      "/private/tmp/p05-117-Ward-Laurent.vgo0jjMu/laurent-operators.json",
+      "3aa7fd4dd17134f751a910b561d6c38a8f3e28e9adc2a5815dde1a05a9cee858"
+    ],
+    "nonidentity_factor": "1/(4 eta[a])",
+    "seed_binding_hash_only": "8bc08b2b8c8f35552da80034b46aba42b36656c26b884a326570bd55d2ff1796",
+    "tables": [
+      "/private/tmp/p05-casimir-rust.Sk1lqTY5/tables.json",
+      "7bb4bb4a264597999a56524e0bb1ee63e213e92c7bf6c644717b80a4404363b1"
+    ],
+    "ward_audit_sha": "9b99441468d2fa5b9d75f84d80db0687e38403f63b29c616d1dad7aa52ae7fdc",
+    "ward_db_sha": "8741ef6e3fc085a3bbda0c5711286ac167d5bdbe13e351e671e2d85e65795675",
+    "ward_equivalence": [
+      "/private/tmp/p05-117-Ward-Laurent.vgo0jjMu/equivalence-receipt.json",
+      "375b5d97b662d6765e210723324ffc60233b165184860cc8109afb2ec6c56511"
+    ],
+    "ward_finish_sha": "6bb4f86fc0be3a9fc6f0567a3c6ebd5390b3d761d3a54da843a32b18481436a1",
+    "ward_logical": "2921dc4dafd37cd05a2e86d1f250ce0b26d4c9e3a19ec7b66bf7d4d1514b2553"
+  },
+  "known_term": {
+    "intercept": [
+      0,
+      0,
+      0,
+      52313,
+      13924,
+      298,
+      43163,
+      9052,
+      31133,
+      18330,
+      36009,
+      56684,
+      49247
+    ],
+    "known_scalar_intercept": 45346,
+    "known_scalar_subtracted_slope": 52694,
+    "subtracted_slope": [
+      0,
+      0,
+      0,
+      21172,
+      53166,
+      34829,
+      63953,
+      37575,
+      38819,
+      11750,
+      2587,
+      50013,
+      3639
+    ]
+  },
+  "outputs": [
+    {
+      "actual_alpha_mix_row_touch_cap": 14100,
+      "actual_alpha_support_caps": {
+        "I": 3525,
+        "K": 3525
+      },
+      "center_sign": 1,
+      "intercept": {
+        "I": {
+          "keys": 3525,
+          "logical": "9e379659896272dcc21173b5f3e77187bdd218b1b2a1978f3b8c6a9bb6d47595",
+          "path": "plus-intercept-I.json",
+          "sha": "a2c60bcfaa696c2e114a0d5f5c4c461bee2037cd3a0288f157c0d983edf39ba6"
+        },
+        "K": {
+          "keys": 3525,
+          "logical": "e7b7ab0aa4170b8bfe8392be9676113691f03326fa848be16875ae659fee38ca",
+          "path": "plus-intercept-K.json",
+          "sha": "46c48bb982951012e37ca330859de836c656eec1fc4db967d5c40d3df007c43c"
+        }
+      },
+      "parent_merge_input_rows": [
+        37322,
+        37322
+      ],
+      "sector": "plus",
+      "subtracted_slope": {
+        "I": {
+          "keys": 3525,
+          "logical": "4a65c83615415d21b2ac1cc4d5f05b65210419052828b7083ada439ac9f401f7",
+          "path": "plus-subtracted-slope-I.json",
+          "sha": "ad7473fa57fe3d0c83c0e081bbcf7ac7b8234a71294c25207e5f90d238486943"
+        },
+        "K": {
+          "keys": 3525,
+          "logical": "b83097118e3b43cdb7e1ad3d66319bf81b6b203a6cabdd240c0c97200020e2fe",
+          "path": "plus-subtracted-slope-K.json",
+          "sha": "81722b51bda63ee474ae0fca0bb36a0e88ee1c3e183b549a06c36c780e71571f"
+        }
+      }
+    },
+    {
+      "actual_alpha_mix_row_touch_cap": 43436,
+      "actual_alpha_support_caps": {
+        "I": 10859,
+        "K": 10859
+      },
+      "center_sign": -1,
+      "intercept": {
+        "I": {
+          "keys": 10859,
+          "logical": "607897dd0ee1d9989448c17e6cc977ce295ae6723c298e6231879932d02072f2",
+          "path": "minus-intercept-I.json",
+          "sha": "eaa57c4f790b0ce363b3b97d47bc1cb39e66653f97e04d290d11dfbb419cf0d2"
+        },
+        "K": {
+          "keys": 10859,
+          "logical": "ac8f9541c2382a909ff8aa57335181117d5943fa90ab70609109524c680e426e",
+          "path": "minus-intercept-K.json",
+          "sha": "99987f6d1018287b172d85bf6b1c2b31e500449b2f80e3def295a333b50073c1"
+        }
+      },
+      "parent_merge_input_rows": [
+        96616,
+        96616
+      ],
+      "sector": "minus",
+      "subtracted_slope": {
+        "I": {
+          "keys": 10859,
+          "logical": "1af40e2aa0ca0271fa9f412a79e079ffacc4953f7a2e42b1c128c35507424285",
+          "path": "minus-subtracted-slope-I.json",
+          "sha": "5cc31e925bd90bc677e7ab0fcfed9b522455780b7d3497e2914d806a8493300b"
+        },
+        "K": {
+          "keys": 10859,
+          "logical": "0ee06485f63753c6f4fea932b11baf87ed027aa00b923d2af54f2430a54df689",
+          "path": "minus-subtracted-slope-K.json",
+          "sha": "0661183e121efe233512fd448c700071ce6ea5d68e735d5cf87e9117eede7dcd"
+        }
+      }
+    }
+  ],
+  "parent_plan_sha": "02f0c8a8740b3dd05b7f5f79b2ecf8d0e167bff192acde629cb344dce8de2129",
+  "site": [
+    1,
+    1,
+    254,
+    61435
+  ],
+  "unit_raw_and_gated_counts": {
+    "e10": [
+      4152,
+      2874
+    ],
+    "e11": [
+      2314,
+      2314
+    ],
+    "e12": [
+      3152,
+      3152
+    ],
+    "e6": [
+      17045,
+      9894
+    ],
+    "e7": [
+      2841,
+      1983
+    ],
+    "e8": [
+      2990,
+      2086
+    ],
+    "e9": [
+      4297,
+      2960
+    ]
+  },
+  "x11_exact_replay": [
+    {
+      "I": "264017a62475dee08e0255d6192d3103f39434ed7e4223e5ac7c5d1c1de26cf7",
+      "K": "0b582fa1142e389eeb6fd7574d522c69ff281420275dd82aa0effaa74b430a40",
+      "archive": "x11:plus",
+      "keys": [
+        3225,
+        3225
+      ]
+    },
+    {
+      "I": "5af22ad5df95639ba8dc34ae12be54d8bf8e71f00e064b9e9e734a731139c826",
+      "K": "dbf772a5d5d8a54b5f99b041b4425cd7c4cf3880dee881e7f86c80bd0ee499fe",
+      "archive": "x11:minus",
+      "keys": [
+        10586,
+        10586
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "11d-grade27-cartesian-exact-rank-paired-timings-v1",
+  "host": "stonkbot",
+  "cpu": [
+    {
+      "rows": 6720,
+      "columns": 33088,
+      "prime": 257,
+      "rank": 6248,
+      "threads": 16,
+      "iteration": 0,
+      "load_seconds": 0.1588,
+      "setup_seconds": 0.002461,
+      "pack_seconds": 0.094684,
+      "solve_seconds": 19.778767,
+      "pack_and_solve_wall_seconds": 19.873451
+    },
+    {
+      "rows": 6720,
+      "columns": 33088,
+      "prime": 257,
+      "rank": 6248,
+      "threads": 16,
+      "iteration": 1,
+      "load_seconds": 0.1588,
+      "setup_seconds": 0.002461,
+      "pack_seconds": 0.093739,
+      "solve_seconds": 19.912602,
+      "pack_and_solve_wall_seconds": 20.006341
+    }
+  ],
+  "gpu": "RTX 4090",
+  "cpu_requested_threads": 16,
+  "second_cubic_worker_remained_active": true,
+  "packed_input_byte_count": 444702720,
+  "packed_input_sha256": "16d1ebf0b46e369b30c30837e9c72273cc838c460239c85f08b26665aadd8a8c",
+  "gpu_runs": [
+    {
+      "rows": 6720,
+      "columns": 33088,
+      "prime": 257,
+      "rank": 6248,
+      "iteration": 0,
+      "load_seconds": 0.457541,
+      "setup_seconds": 0.140149,
+      "upload_seconds": 0.023624,
+      "solve_event_seconds": 2.551662,
+      "upload_and_solve_wall_seconds": 2.575363
+    },
+    {
+      "rows": 6720,
+      "columns": 33088,
+      "prime": 257,
+      "rank": 6248,
+      "iteration": 1,
+      "load_seconds": 0.457541,
+      "setup_seconds": 0.140149,
+      "upload_seconds": 0.024553,
+      "solve_event_seconds": 2.464624,
+      "upload_and_solve_wall_seconds": 2.489242
+    }
+  ],
+  "warm_speedup": 7.874215659464063,
+  "cold_wall_seconds": {
+    "cpu": 20.034712,
+    "gpu": 3.173053
+  },
+  "cold_speedup": 6.31401744628911,
+  "logs": {
+    "mod509-resolve.json": "68cc932177d173ff1b12f1bb98949686a8d830eee3e03449501accaa52e41af8",
+    "gpu-w-zero.log": "f87d3ae715b19a879f3e2d9ce94a78d7009aee8be2194741463cc01822f360b2",
+    "gpu-rank-controls-sanitizer.log": "30b6e383d54927ccce394de3546605911e2211b9798c94bd5e7f3fc842034189",
+    "synthetic-parity.json": "97f32325cb3a4de63b2f0d13cecdc2ac543140f054e9a0d9278c5a9a12c1b90e",
+    "mod257-stage.json": "7001d24fee37fef985d7d570c4e385c8a721b8a8ed79d65a65ba5dcb32ba9563",
+    "cpu-w-zero.log": "9a23ae6eca8db8ba49afc3b7aed01660786fa355002f0e5fdeff8e3caae5e0d4"
+  }
+}

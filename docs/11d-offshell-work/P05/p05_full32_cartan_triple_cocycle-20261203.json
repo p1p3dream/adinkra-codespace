@@ -1,0 +1,159 @@
+{
+  "schema": "p05-full32-cartan-triple-cocycle-v1",
+  "sealed_inputs": {
+    "multidimensional_overlap": "3f947cff4555b7b26c8e74939f22bdf8a89de5124a9c8b63990c7934a916413a",
+    "finite_charge_equivariance": "ff8006352808d149cf51ef7e3b384b7455a826afbd53ff26c8cdd4d8ea4b332d",
+    "ambient_rotation_pairs": "e1607f917506eaeea0aadb1e485757a1cebb5042c7c7409178a94ecceed0fe21",
+    "ambient_rotation_pullback_audit": "0eea163e7424a98d4213d765990cba2b0b0550e9c98afd1c5fc3316c3ced820a",
+    "ambient_mixed_pullback_audit": "b6cc93c6540e8527aec31319a5c780cd886e64b755a651bc46d833360d818776",
+    "triangular_36_pullback_audit": "f1a618cfd9b5d17dd0d776555fa6daf4d2191d0c22e12bf26e2371793a44eae8"
+  },
+  "third_frame_and_null_witness": {
+    "constant_frame_G_sha256": "701eed221154832c25120fb5e2cf8a7ed214eaa50d9b61cace69275eb7b65b75",
+    "new_anchor_kc": "4k+v_*+ell/4",
+    "new_anchor_ellc": "4k+2v_*+ell",
+    "alpha_c": "alpha+4beta+2<v,v_*>",
+    "nonempty_null_witness": "p=k+v_*+ell, s_a=s_b=s_c=+1",
+    "alpha_c_at_witness": 1,
+    "beta_c_at_witness": "9/4",
+    "third_section_distinct_from_both_at_witness": true,
+    "all_three_edges_directly_formed_at_witness": {
+      "ab": {
+        "edge_sha256": "24a487520e7d9ed89d31163bd60bfa3c97416a0244dc6c63c4977774668a8e57",
+        "upper_compact_block_support": 16,
+        "eta_at_null": 1
+      },
+      "bc": {
+        "edge_sha256": "f22e32939c4c8aee2de3cf854ceb7c0370943ebf7fc955a9127422fd1623af94",
+        "upper_compact_block_support": 16,
+        "eta_at_null": 1
+      },
+      "ac": {
+        "edge_sha256": "6238edd010ba5b4c06fa8ec161578b904602bd91f356dcf7ca689c4de5a553e2",
+        "upper_compact_block_support": 16,
+        "eta_at_null": 1
+      }
+    },
+    "spin_product_at_witness": true
+  },
+  "symbolic_factor_and_raw_bracket": {
+    "matrix_form_on_every_edge": "[[D,T],[uT,D]], u=t/2",
+    "adjoint": "D^dagger=h^-1 D^t h",
+    "normalization": "DD^dagger=D^dagger D=eta I, TT^dagger=tau I, eta=1+u tau",
+    "transverse_numerator": "Y=D^dagger T, Y^2=eta tau I",
+    "direct_shear": "X_upper=Y/rho, X_lower=u X_upper, rho^2=eta, X^2=eta-1",
+    "quartic_signed_reference_checked": true
+  },
+  "finite_nilpotent_group_test": {
+    "free_BCH3_identity_nonzero_terms": 10,
+    "normal_filtration_types": [
+      [
+        [
+          "C",
+          1
+        ],
+        [
+          "S",
+          0
+        ],
+        [
+          "S",
+          1
+        ]
+      ],
+      [
+        [
+          "C",
+          1
+        ],
+        [
+          "S",
+          1
+        ]
+      ],
+      [
+        [
+          "S",
+          1
+        ]
+      ],
+      []
+    ],
+    "compact_reduction_kernel_lie_nilpotence_class_at_most": 3,
+    "ambient_associative_nilpotence_bound_mod_delta2": 4,
+    "pullback_associative_nilpotence_bound_mod_delta2": 78,
+    "strict_compact_intersection": "C=I mod delta is exp(delta Z); strict lift is its exponential",
+    "independent_decompositions": "near-identity compact correction is absorbed by BCH3, no extra sheet"
+  },
+  "weighted_two_sided_ideal": {
+    "source_target_parity_shift_checks": [
+      [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        -1,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        -1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "weighted_sources": {
+      "2": 10,
+      "1": 68
+    },
+    "jet_parameter_divided_difference_needed_degree": 74,
+    "J1_zero": true,
+    "parameter_divides_in_J": "cancel in free Cartan once both coordinates divisible",
+    "even_K_e": "+Delta(s)/delta^m; dK_e=Delta(e) exactly"
+  },
+  "triple_open": "unit spin roots a,b,c with c^2=alpha_c; invert product over ab,bc,ac of eta*u2(z)*det M_shear,s",
+  "three_edges": "each exact transition uses its own U_ij=S_i^-1*S_j and direct compact+shear+division; U_ab U_bc=U_ac",
+  "scope": "One nonempty multidimensional triple. Exact cocycle modulo genuine gauge on arbitrary fields. No global cover, higher gluing, or kinetic claim."
+}

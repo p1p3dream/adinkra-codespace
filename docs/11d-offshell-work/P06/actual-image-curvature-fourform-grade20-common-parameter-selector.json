@@ -1,0 +1,150 @@
+{
+  "common_parameter": "A'=w1 wedge v2 wedge v3 wedge v4, p(s)=v1+s w1, p\u00b2=s, i_p A'=B/2, P_G A'=p wedge B/2",
+  "constrained_preimage": "At h1 only regular N0 correction is available and it contains no type768, so nonzero K2 fails. With K2=0, the displayed rank2 h3 target forces K0=K1=0 because N0 has no768 and both N2 type768 copies are N_old-injective in C_plus/C_minus.",
+  "h1_K2_type768_canary": [
+    54817,
+    31638,
+    302016000
+  ],
+  "h1_q3_F_T_r": [
+    [
+      26898,
+      -3294720
+    ],
+    [
+      31638,
+      686400
+    ],
+    [
+      38433,
+      3294720
+    ],
+    [
+      46953,
+      -686400
+    ]
+  ],
+  "h1_q3_after_T_support": 114,
+  "h1_q3_direct_term_checks": 3676,
+  "h1_q3_unit_source_terms": 3676,
+  "h1_source_mutation": "Changing K2 q3 coefficient 440 to 441 moves the type768 cell by +686400",
+  "h3_K0_K1_actions": {
+    "54817": [
+      {
+        "F_T_r": [
+          [
+            26898,
+            -10137600
+          ],
+          [
+            38433,
+            10137600
+          ]
+        ],
+        "after_T_support": 4,
+        "direct_term_checks": 1512
+      },
+      {
+        "F_T_r": [
+          [
+            26898,
+            814387200
+          ],
+          [
+            38433,
+            -814387200
+          ]
+        ],
+        "after_T_support": 4,
+        "direct_term_checks": 1512
+      }
+    ],
+    "5864": [
+      {
+        "F_T_r": [
+          [
+            27070,
+            14192640
+          ],
+          [
+            38635,
+            -14192640
+          ]
+        ],
+        "after_T_support": 2,
+        "direct_term_checks": 1512
+      },
+      {
+        "F_T_r": [
+          [
+            27070,
+            -404152320
+          ],
+          [
+            38635,
+            404152320
+          ]
+        ],
+        "after_T_support": 2,
+        "direct_term_checks": 1512
+      }
+    ]
+  },
+  "h3_K0_K1_two_by_two_determinant": -7461169790976000,
+  "h3_K0_K1_two_by_two_rows": [
+    [
+      -10137600,
+      814387200
+    ],
+    [
+      14192640,
+      -404152320
+    ]
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q1-longitudinal-source.json": "00b141490bd9f90d60b6844828d6327ecbc4cb93d21f6572a15d451fecafbcf0",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-20100-field-pairing-independent-audit.json": "6b5ff8ab34bbfc2bbffc0d6b5f742ead80dde2e2bdecd2627bed8898dc59572b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-20100-longitudinal.bin": "73d6519a2b6ed20ee66d152b9752504f8b89c7499ad3888109390f2c27ceb57f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-six-column-join.json": "f2775b8da4b73716c3308138d189ac45ca84a8f3dea07549e3f6984f8c662bb0",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-nold-rank.json": "2652bac94dd56d839a9a0e28e803e553690f9c16606beda7c5ee8e612ee3e9c7",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "old_composition_h3_scale": "K0/K1 h3 source equals one half of the archived T(p wedge B) source on the same parameter A'",
+  "passed": false,
+  "q1_theta22_first_h": 5,
+  "q1_theta22_formal_N": 5,
+  "q3_inverse_rotor_roundtrip": true,
+  "q3_on_common_parameter_h_blocks": {
+    "N1": 1,
+    "N3": 5,
+    "N5": 9
+  },
+  "q3_on_p_wedge_B_s_orders": {
+    "N1": 1,
+    "N3": 2,
+    "N5": 3
+  },
+  "q3_relation_identity": "S_q3(p wedge B)=2s S_q3(A') because S_q3 factors through the regular P_G image",
+  "q3_split_N_support": {
+    "1": 320,
+    "3": 1186,
+    "5": 320
+  },
+  "q3_split_source_scale": 8,
+  "q3_theta26_D5_lowering_path": [
+    2,
+    1,
+    0
+  ],
+  "raw_target_arithmetic_passed": true,
+  "rejected_receipts": [
+    "actual-image-curvature-fourform-grade20-q1-h3-selector-span.json",
+    "actual-image-curvature-fourform-grade20-q3-h3-selector-span.json"
+  ],
+  "schema": "p06-grade20-fourform-common-parameter-selector-v1",
+  "scope": "Raw common-parameter F\u00b7T\u00b7right-Q target calculation only. The prior selector no-go claim is withdrawn pending full triple-factor correction classification.",
+  "spectator_completeness_gap": "The correction argument classified type768 only in the first two Morita factors. The third 256-dimensional dual spectator carries Spin9 and can couple other reduced types to total type768; its complete C_sigma correction image was not tested.",
+  "status": "UNDER_REVIEW",
+  "valid_selector_inference": false
+}

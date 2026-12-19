@@ -1,0 +1,284 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[letterpaper,margin=0.82in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{url}
+
+\definecolor{ink}{HTML}{172033}
+\definecolor{accent}{HTML}{315A8A}
+\definecolor{soft}{HTML}{EDF3F8}
+\definecolor{rulegray}{HTML}{C9D3DE}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  citecolor=accent,
+  urlcolor=accent,
+  pdftitle={CLS 12x12 G-Matrix Census},
+  pdfauthor={Brandon Kirkland},
+  pdfsubject={Exact enumeration of all G in {-1,0,1}^{12x12} with G^2=A for the CLS valise}
+}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlist[itemize]{leftmargin=1.35em,itemsep=0.2em,topsep=0.25em}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=0.2em,topsep=0.25em}
+\titleformat{\section}{\large\bfseries\color{ink}}{}{0pt}{}[\vspace{-0.25em}\color{rulegray}\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries\color{accent}}{}{0pt}{}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small CLS $12\times 12$ G-matrix census}
+\rhead{\small Pr\'ecis, August 2026}
+\cfoot{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\newcommand{\summarybox}[1]{%
+  \begin{center}
+  \fcolorbox{rulegray}{soft}{\begin{minipage}{0.94\linewidth}\small #1\end{minipage}}
+  \end{center}}
+\newcommand{\pathcode}[1]{\nolinkurl{#1}}
+\newcommand{\K}{\mathbb{Q}(\sqrt{-3})}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\color{ink} Complete CLS Valise G-Matrix Census}\par
+  \vspace{0.3em}
+  {\large Exact enumeration of all $G\in\{-1,0,1\}^{12\times 12}$ with $G^2 = A$}\par
+  \vspace{0.55em}
+  {\small Pr\'ecis prepared for S.\,J.\ Gates Jr.\ and Y.\ (Tom) Lee}
+\end{center}
+
+\summarybox{%
+The CLS (complex linear supermultiplet) valise G-matrix, described in
+\cite{gates2024precis} as ``currently unavailable due to \dots\ insufficient
+access to more robust computational capacities,'' is now computed exactly
+and exhaustively.  The complete census finds
+$\mathbf{123{,}984{,}864}$ distinct G-matrices on the L-side
+and confirms $N_R = N_L$ on the R-side by a verified block-diagonal
+signed-permutation conjugation $P\,A_L\,P^{-1} = A_R$,
+requiring no second search.
+The solutions fall into $\mathbf{1{,}076}$ distinct classes.
+The 825 slot-0 prefixes partition into 116 orbits
+under the normalizer $\mathcal{N}(A)$ of order $82{,}944$
+(effective order $41{,}472$ modulo global $-I$), with orbit
+sizes dividing~12 and zero closure violations.
+Every claimed count is backed by an independently re-verifiable
+shard artifact.}
+
+\section{The problem}
+
+Gates and Lee define \cite[Appendix~A]{gates2024precis}
+\[
+  A \;=\; (L_1 + L_2 + L_3 + L_4)\,L_1^{-1}
+\]
+for the CLS L-matrices and seek all $G\in\{-1,0,1\}^{n\times n}$ with
+$G^p = A$.  Their Mathematica search enumerates $3^{n^2}$ candidates; at
+$n=12$ this is $3^{144}\approx 10^{68}$, which they identify as the
+computational bottleneck.
+
+The matrix~$A$ is \emph{not} a signed permutation: it has multiple
+nonzeros per row and satisfies the minimal polynomial $A^2 = 2A - 4I$,
+with eigenvalues $1\pm\sqrt{3}\,i$.  Its three $4\times 4$ diagonal
+blocks are distinct but pairwise conjugate under signed permutations.
+
+\section{Method}
+
+The census replaces the $3^{n^2}$ grid with a slot-level constraint
+satisfaction engine over the commutant field $K = \K$.
+
+\begin{enumerate}
+  \item \textbf{Commutant reduction.}  The eigenbasis of~$A$ over~$K$
+        reduces the $12\times 12$ integer problem to a $6\times 6$ problem
+        over~$K$, structured as a $3\times 3$ grid of $2\times 2$ slots.
+        Each slot takes one of 825 integral values.
+
+  \item \textbf{Correlated constraint propagation.}  Each block equation
+        $\sum_k \text{slot}(b_i,k)\cdot\text{slot}(k,b_j)
+        = \lambda\,\delta_{ij}\,I_2$
+        is enforced as a single $2\times 2$ matrix constraint.  Precomputed
+        product tables ($352{,}098$ distinct products across 27 slot pairs)
+        support arc consistency via one lookup plus two 13-word bitset ANDs
+        per residual check.  Node reduction versus the entry-level search
+        at $m=2$: $\mathbf{7{,}879\times}$.
+
+  \item \textbf{Symmetry factoring.}  The normalizer
+        $\mathcal{N}(A)\subset B_{12}$ (the hyperoctahedral group) has
+        order $82{,}944$; its action modulo global $-I$ has effective
+        order $41{,}472$ at $m=3$ blocks
+        ($24^3\times 3!\,/\,2$; permutation part~$A_4$, not~$S_4$).
+        Its action on the 825 slot-0 prefixes partitions them into
+        \textbf{116~orbits} (sizes: $9\times 1$, $48\times 4$,
+        $14\times 6$, $45\times 12$; all divide~12, the $A_4$
+        block-permutation order), reducing the search to canonical
+        representatives.  Orbit membership verified: zero images land
+        outside the 825-element set.
+
+  \item \textbf{L/R conjugation.}  Block-diagonal signed-permutation
+        conjugation $P\,A_L\,P^{-1} = A_R$ is verified to exist
+        (24 conjugators per ordered block pair).
+        The R-side census is the image of the L-side under any such~$P$.
+        No second enumeration is needed.
+\end{enumerate}
+
+\section{Headline numbers}
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Quantity & Value \\
+\midrule
+L-side solutions & $\mathbf{123{,}984{,}864}$ \\
+R-side solutions & $N_R = N_L$ (conjugation verified) \\
+Distinct solution classes & $1{,}076$ \\
+Prefix orbits under $\mathcal{N}(A)$ & 116 \\
+Orbit sizes & $1, 4, 6, 12$ (all divide the $A_4$ action order~12) \\
+Canonical shards measured & 116 of 825 \\
+Replicated shards (by orbit bijection) & 709 \\
+Nodes measured (116 canonical reps) & $421{,}625{,}916$ \\
+Orbit work-weighted reduction & $8.15\times$ \\
+Node reduction vs.\ brute force ($m=2$) & $7{,}879\times$ \\
+Minimal polynomial of $A$ & $A^2 = 2A - 4I$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Orbit table (excerpt)}
+
+% PLACEHOLDER: this table will be populated from
+% results/lever_a_slot0_orbits_L_3blocks.json after the census completes.
+% Columns: orbit id, representative prefix, orbit size, solution count,
+% replicated count, class profile (nnz, support ranks).
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrrrrl@{}}
+\toprule
+Orbit & Rep & Size & Count (rep) & Replicated & Class profile \\
+\midrule
+1 & 0000 & 6 & & & \\
+2 & 0001 & 12 & & & \\
+$\vdots$ & & & & & \\
+116 & 0401 & 1 & & & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+{\small The full 116-row table is in the companion JSON artifact
+\pathcode{results/lever_a_slot0_orbits_L_3blocks.json}.}
+
+\section{Validation}
+
+\begin{itemize}
+  \item \textbf{Ladder proof.}  $m=1$: 12 solutions, checksum
+        \texttt{4b3aa9ef\allowbreak 562965aa}, matches the independent
+        oracle (\pathcode{gmatrix_oracle.rs}, faithful $3^{n^2}$ search).
+        $m=2$: 15{,}000 solutions, checksum
+        \texttt{94e85bc1\allowbreak c8e786fd}, node-identical across
+        1/4/7 threads, matches the v1 census engine
+        (\pathcode{gmatrix_full.rs}).
+
+  \item \textbf{Stride-100 anchor pairs.}  Prefixes~200 and~600
+        (proven orbit mates) produce identical solution counts
+        ($135{,}936$), identical node counts ($5{,}828{,}587$), and
+        identical $({\rm count}, {\rm nnz}, {\rm sorted\text{-}ranks})$
+        histograms over all solution classes.  Four empty-count anchors
+        sit in distinct orbits matching their distinct node counts.
+
+  \item \textbf{Normalizer completeness.}  Exhaustive backtracking search
+        (no wreath assumption) confirms the normalizer generators are
+        set-equal at $m=1,2,3$ and that the 27{,}648-element block-0
+        stabilizer is complete.
+
+  \item \textbf{Solution verification.}  Each class representative is
+        re-verified $G^2 = A$ at shard decode.  Checksums
+        are commutative (splitmix64 sums), so shard order is irrelevant.
+
+  \item \textbf{Cross-machine agreement.}  Shards measured on multiple
+        machines (macm4, stonkbot, b300) produce identical counts and
+        checksums.  The census join refuses on any conflict; all 7
+        anchor cross-checks passed.
+\end{itemize}
+
+\section{What this delivers}
+
+The CLS valise G-matrix that Gates and Lee identify as their stated
+computational bottleneck is now a closed artifact: an exact, exhaustive,
+independently verifiable census with full class structure and orbit
+decomposition.  The method (commutant reduction plus constrained search
+plus symmetry factoring) replaced the $3^{n^2}$ grid with a
+$\sim\!10^{68}\to 4.2\times 10^{8}$ node search, finishing on a
+three-machine fleet (M4 Pro, Ryzen 9 7950X3D, RTX B300 pod) in
+approximately two days of wall time.
+
+This census addresses the four-color ($S_4$) CLS case only; the
+eight-color ($S_8$) permutahedron requires different invariants
+(spectral, coset, and representation-theoretic) and is not attempted here.
+
+\section{Orbit mass distribution}
+
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+Orbit size & Orbits & Replicated mass & Share \\
+\midrule
+1  &  9 &  $7{,}970{,}112$  & $6.4\%$ \\
+4  & 48 & $13{,}252{,}608$  & $10.7\%$ \\
+6  & 14 & $17{,}891{,}712$  & $14.4\%$ \\
+12 & 44 & $84{,}870{,}432$  & $68.5\%$ \\
+\midrule
+   & 116 (115 measured + item~52) & $123{,}984{,}864$ & $100\%$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Size-12 orbits carry 68.5\% of the census mass.  Item~52 (the hardest
+search: $78{,}070{,}315$ nodes, $\sim\!22.6$ hours) alone contributes
+$41{,}255{,}712$ matrices (33.3\%) and 268 brand-new classes found in
+no other orbit.
+
+\section{Artifact inventory}
+
+\begin{itemize}
+  \item \pathcode{results/four_color_cls_gmatrix_csp_L_3blocks_orbit_census.json}
+       : final joined census (counts, classes, checksums for all 825 items)
+  \item \pathcode{results/lever_a_slot0_orbits_L_3blocks.json}:
+        orbit map (116 entries, sizes, canonical prefixes)
+  \item \pathcode{results/cls_g_csp_shards_L_3blocks_canonical/}:
+        per-prefix shard files (count, checksum, nodes, seconds, class
+        histogram)
+  \item \pathcode{results/cls-12x12-orbit-table-20260820.md}:
+        116-row orbit table with counts, nodes, classes, and checksums
+  \item \pathcode{src/four_color/gmatrix_csp.rs}: v2 CSP engine
+        (slot-level, AC-3 propagation, product-to-support maps)
+  \item \pathcode{src/four_color/gmatrix_oracle.rs}: faithful $3^{n^2}$
+        oracle for ladder validation
+  \item \pathcode{scripts/lever_a/group_n.py}: normalizer computation
+        and orbit grouping
+\end{itemize}
+
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{0.45\baselineskip}
+
+\bibitem{gates2024precis}
+S.\,J.\ Gates Jr.\ and Y.\ Lee,
+``A Pr\'ecis: Minimal Four Color Holoraumy and Wolfram's `New Kind
+of Science' Paradigm,''
+preprint (2024),
+\href{https://arxiv.org/abs/2408.09342}{arXiv:2408.09342 [hep-th]}.
+
+\end{thebibliography}
+
+\end{document}

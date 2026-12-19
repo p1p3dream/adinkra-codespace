@@ -1,0 +1,7 @@
+# Independent check via the last syzygy
+
+For a termwise quotient the elementary kernel comparison gives N=C: every target equation lifts, and a cokernel class lost at the origin alone would give a point-supported submodule of C. The [archived Tor table](../../../p05_117_origin_derived_20261209/README.md) has dim Tor₁₀(C,k) = 244838. Since T is reflexive over a regular local ring of dimension 11, its projective dimension is at most nine. The Tor exact sequence then forces Tor₉(F,k) to contain this entire space. In particular F is not free. Conversely the lower exact sequence gives pd F ≤ max(pd T, pd C − 1) ≤ 9.
+
+For the alternative free-field case take sections on U. H¹(U,F) vanishes by depth, while T and F equal their sections. Hence T/F consists of all punctured wave sections, namely W. Modding out by the projection of the old equations gives W/C if f is onto. Right exactness after tensor with k computes the missing generators, without assuming kernels commute with specialization.
+
+The control reads only the archived highest occupied layers and top Tor dimensions. The socle of each tower tail quotient is its last nonzero layer: lower layers are irreducible and multiplication onto the next layer is nonzero. The socle count agrees with the top Tor count by the ambient Koszul complex since W has depth at least two. These are checks of the implications, not a construction of a free replacement.

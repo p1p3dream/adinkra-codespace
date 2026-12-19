@@ -1,0 +1,69 @@
+{
+  "state": "stage_passed",
+  "completed": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 1.3805632089497522,
+      "report_sha256": "9954bad5d1d53c35ff098aa0ed3416152fe0b986b0be87345a88245c4d39089b",
+      "log_sha256": "4ca20e19b4d95cfd2a9bf9ba82c7b9c0807fac5aa8f9773372dd155c2ad87b17",
+      "payload_sha256": "96e24a338578b032b853b9cc270d7d8786e80cb0b84924f77baa85c4191a1ee5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fold_checks": 7260,
+        "fold_residuals": 0,
+        "valid_query_rows": 488,
+        "mutated_coefficient_residuals": 1,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.440688876027707,
+      "report_sha256": "9954bad5d1d53c35ff098aa0ed3416152fe0b986b0be87345a88245c4d39089b",
+      "log_sha256": "4ca20e19b4d95cfd2a9bf9ba82c7b9c0807fac5aa8f9773372dd155c2ad87b17",
+      "payload_sha256": "96e24a338578b032b853b9cc270d7d8786e80cb0b84924f77baa85c4191a1ee5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fold_checks": 7260,
+        "fold_residuals": 0,
+        "valid_query_rows": 488,
+        "mutated_coefficient_residuals": 1,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.2535914329928346,
+      "report_sha256": "9954bad5d1d53c35ff098aa0ed3416152fe0b986b0be87345a88245c4d39089b",
+      "log_sha256": "50d20c758e04a552ff4ecf800d548882936e8608dca0b998ab668a65c1cdc806",
+      "payload_sha256": "96e24a338578b032b853b9cc270d7d8786e80cb0b84924f77baa85c4191a1ee5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fold_checks": 7260,
+        "fold_residuals": 0,
+        "valid_query_rows": 488,
+        "mutated_coefficient_residuals": 1,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.24772007495630533,
+      "report_sha256": "9954bad5d1d53c35ff098aa0ed3416152fe0b986b0be87345a88245c4d39089b",
+      "log_sha256": "50d20c758e04a552ff4ecf800d548882936e8608dca0b998ab668a65c1cdc806",
+      "payload_sha256": "96e24a338578b032b853b9cc270d7d8786e80cb0b84924f77baa85c4191a1ee5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "fold_checks": 7260,
+        "fold_residuals": 0,
+        "valid_query_rows": 488,
+        "mutated_coefficient_residuals": 1,
+        "irreducibility_proved": false
+      }
+    }
+  ]
+}

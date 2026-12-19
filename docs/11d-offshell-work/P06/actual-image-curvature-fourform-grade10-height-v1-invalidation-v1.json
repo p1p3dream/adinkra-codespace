@@ -1,0 +1,16 @@
+{
+  "schema": "p06-grade10-height-v1-invalidation-v1",
+  "status": "invalidated",
+  "invalid_receipts": {
+    "actual-image-curvature-fourform-grade10-remaining-height-independent-inventory-v1.json": "580017ca8097c79aa02843437683560035b8dfbc571e79ee79c5210685701579",
+    "actual-image-curvature-fourform-grade10-high-height-residual-projection-audit-v1.json": "7f1420daea04cd566e4ff6f53136ffb74af130057c3a3f6eb53af45858fbee58"
+  },
+  "error": "The old fixed-N enumeration checked 0<=N<=16 but omitted the complementary active exterior occupancy 0<=d-N<=16, where d=32-theta. Its h28..h40 blocks are impossible. The high-height residual-coordinate ranks therefore refer to nonexistent blocks.",
+  "corrected_receipt": {
+    "path": "actual-image-curvature-fourform-grade10-remaining-height-independent-inventory-v2.json",
+    "sha256": "db78ea6a163e8fa0fc7064919ad6976540a065e7009b9edcd90aff8d5c788d8d"
+  },
+  "corrected_maximum_generic_height": 26,
+  "h12_candidate_count_unchanged": 21,
+  "instruction": "Do not cite or use either invalid receipt for a finite-height or selector inference."
+}

@@ -1,0 +1,701 @@
+{
+  "schema": "ph24-degree-correct-factor-manifest-v1",
+  "passed": true,
+  "status": "calibrated target factors complete; source and coupled assembly incomplete",
+  "equation": "Fh(D_plus Ph_q2 + D_minus Ph_q1 - Q_hpsi Ppsi_q2)",
+  "sector_columns": [
+    24,
+    14,
+    109
+  ],
+  "output_bidegree": {
+    "momentum": 4,
+    "exterior": 14
+  },
+  "source_join_complete": false,
+  "coupled_rank": null,
+  "irreducibility_proven": false,
+  "gauge_zero_source_ordinals_at_null": [
+    0,
+    2,
+    8,
+    13
+  ],
+  "factor_receipts": [
+    {
+      "system": 289,
+      "highest": {
+        "schema": "adynkra-11d-q2-ph24-sym2-highest-device-v1",
+        "passed": true,
+        "system": 289,
+        "intermediate": "00000",
+        "target": "20000",
+        "mid_dimension": 1,
+        "natural_ambient": 1,
+        "endpoint_weight_spaces": 1,
+        "domain": 1,
+        "ranks": [
+          0,
+          0,
+          0
+        ],
+        "nullity": 1,
+        "exact_residuals": [
+          0,
+          0
+        ],
+        "mutation_residuals": [
+          0,
+          0
+        ],
+        "carrier_weight_spaces": 1,
+        "max_frontier_candidates": 0,
+        "peak_bytes": 2640
+      },
+      "reciprocal": {
+        "schema": "adynkra-11d-q2-ph24-sym2-full-frame-device-v3",
+        "passed": true,
+        "system": 289,
+        "target_dimension": 65,
+        "pair_count": 4225,
+        "scalar": "1/1",
+        "inverse_denominator": 396,
+        "inverse_and_re_mutations": 5,
+        "mutations": 292,
+        "inclusion_workspace_bytes": 35904,
+        "cross_jobs": 90,
+        "raw_cross_terms": 70,
+        "reciprocal_terms": 90,
+        "null_unique": 65,
+        "null_support": 1,
+        "null_zero": 64,
+        "gram_derived_reciprocal_identity_residuals": 0,
+        "reciprocal_table_ready": true,
+        "legacy_weight_support_diagnostic_only": true
+      },
+      "physical": {
+        "schema": "ph24-physical-null-join-v1",
+        "passed": true,
+        "system": 289,
+        "physical_routes": 0,
+        "alternate_weight0_routes": 1,
+        "mutated_routes": 1,
+        "scatter_comparison_residuals": 0,
+        "coordinate_and_trace_residuals": 0,
+        "kernel_ms": [
+          0.011392,
+          0.0105813,
+          0.012288
+        ],
+        "selected_block": 256,
+        "source_join_complete": false
+      },
+      "highest_replay_sha256_equal": true
+    },
+    {
+      "system": 291,
+      "highest": {
+        "schema": "adynkra-11d-q2-ph24-sym2-highest-device-v1",
+        "passed": true,
+        "system": 291,
+        "intermediate": "01000",
+        "target": "20000",
+        "mid_dimension": 55,
+        "natural_ambient": 55,
+        "endpoint_weight_spaces": 10,
+        "domain": 14,
+        "ranks": [
+          13,
+          13,
+          13
+        ],
+        "nullity": 1,
+        "exact_residuals": [
+          0,
+          0
+        ],
+        "mutation_residuals": [
+          2,
+          0
+        ],
+        "carrier_weight_spaces": 26,
+        "max_frontier_candidates": 5,
+        "peak_bytes": 145200
+      },
+      "reciprocal": {
+        "schema": "adynkra-11d-q2-ph24-sym2-full-frame-device-v3",
+        "passed": true,
+        "system": 291,
+        "target_dimension": 65,
+        "pair_count": 4225,
+        "scalar": "88/1",
+        "inverse_denominator": 396,
+        "inverse_and_re_mutations": 5,
+        "mutations": 292,
+        "inclusion_workspace_bytes": 1974720,
+        "cross_jobs": 1900,
+        "raw_cross_terms": 1310,
+        "reciprocal_terms": 1266,
+        "null_unique": 1216,
+        "null_support": 10,
+        "null_zero": 1206,
+        "gram_derived_reciprocal_identity_residuals": 0,
+        "reciprocal_table_ready": true,
+        "legacy_weight_support_diagnostic_only": true
+      },
+      "physical": {
+        "schema": "ph24-physical-null-join-v1",
+        "passed": true,
+        "system": 291,
+        "physical_routes": 0,
+        "alternate_weight0_routes": 69,
+        "mutated_routes": 1,
+        "scatter_comparison_residuals": 0,
+        "coordinate_and_trace_residuals": 0,
+        "kernel_ms": [
+          0.0324267,
+          0.0320853,
+          0.03072
+        ],
+        "selected_block": 512,
+        "source_join_complete": false
+      },
+      "highest_replay_sha256_equal": true
+    },
+    {
+      "system": 292,
+      "highest": {
+        "schema": "adynkra-11d-q2-ph24-sym2-highest-device-v1",
+        "passed": true,
+        "system": 292,
+        "intermediate": "02000",
+        "target": "20000",
+        "mid_dimension": 1144,
+        "natural_ambient": 3025,
+        "endpoint_weight_spaces": 51,
+        "domain": 160,
+        "ranks": [
+          159,
+          159,
+          159
+        ],
+        "nullity": 1,
+        "exact_residuals": [
+          0,
+          0
+        ],
+        "mutation_residuals": [
+          7,
+          0
+        ],
+        "carrier_weight_spaces": 231,
+        "max_frontier_candidates": 40,
+        "peak_bytes": 7986000
+      },
+      "reciprocal": {
+        "schema": "adynkra-11d-q2-ph24-sym2-full-frame-device-v3",
+        "passed": true,
+        "system": 292,
+        "target_dimension": 65,
+        "pair_count": 4225,
+        "scalar": "1710720/1",
+        "inverse_denominator": 396,
+        "inverse_and_re_mutations": 5,
+        "mutations": 292,
+        "inclusion_workspace_bytes": 108609600,
+        "cross_jobs": 17880,
+        "raw_cross_terms": 9490,
+        "reciprocal_terms": 8734,
+        "null_unique": 8067,
+        "null_support": 54,
+        "null_zero": 8013,
+        "gram_derived_reciprocal_identity_residuals": 0,
+        "reciprocal_table_ready": true,
+        "legacy_weight_support_diagnostic_only": true
+      },
+      "physical": {
+        "schema": "ph24-physical-null-join-v1",
+        "passed": true,
+        "system": 292,
+        "physical_routes": 1084,
+        "alternate_weight0_routes": 1153,
+        "mutated_routes": 1085,
+        "scatter_comparison_residuals": 0,
+        "coordinate_and_trace_residuals": 0,
+        "kernel_ms": [
+          0.474453,
+          0.480939,
+          0.504832
+        ],
+        "selected_block": 128,
+        "source_join_complete": false
+      },
+      "highest_replay_sha256_equal": true
+    },
+    {
+      "system": 296,
+      "highest": {
+        "schema": "adynkra-11d-q2-ph24-sym2-highest-device-v1",
+        "passed": true,
+        "system": 296,
+        "intermediate": "21000",
+        "target": "20000",
+        "mid_dimension": 2025,
+        "natural_ambient": 3630,
+        "endpoint_weight_spaces": 60,
+        "domain": 287,
+        "ranks": [
+          286,
+          286,
+          286
+        ],
+        "nullity": 1,
+        "exact_residuals": [
+          0,
+          0
+        ],
+        "mutation_residuals": [
+          7,
+          0
+        ],
+        "carrier_weight_spaces": 266,
+        "max_frontier_candidates": 65,
+        "peak_bytes": 9583200
+      },
+      "reciprocal": {
+        "schema": "adynkra-11d-q2-ph24-sym2-full-frame-device-v3",
+        "passed": true,
+        "system": 296,
+        "target_dimension": 65,
+        "pair_count": 4225,
+        "scalar": "40772160/1",
+        "inverse_denominator": 396,
+        "inverse_and_re_mutations": 5,
+        "mutations": 292,
+        "inclusion_workspace_bytes": 130331520,
+        "cross_jobs": 29540,
+        "raw_cross_terms": 14834,
+        "reciprocal_terms": 13644,
+        "null_unique": 12589,
+        "null_support": 111,
+        "null_zero": 12478,
+        "gram_derived_reciprocal_identity_residuals": 0,
+        "reciprocal_table_ready": true,
+        "legacy_weight_support_diagnostic_only": true
+      },
+      "physical": {
+        "schema": "ph24-physical-null-join-v1",
+        "passed": true,
+        "system": 296,
+        "physical_routes": 2116,
+        "alternate_weight0_routes": 2201,
+        "mutated_routes": 2117,
+        "scatter_comparison_residuals": 0,
+        "coordinate_and_trace_residuals": 0,
+        "kernel_ms": [
+          0.977237,
+          0.962901,
+          0.972587
+        ],
+        "selected_block": 256,
+        "source_join_complete": false
+      },
+      "highest_replay_sha256_equal": true
+    },
+    {
+      "system": 297,
+      "highest": {
+        "schema": "adynkra-11d-q2-ph24-sym2-highest-device-v1",
+        "passed": true,
+        "system": 297,
+        "intermediate": "40000",
+        "target": "20000",
+        "mid_dimension": 935,
+        "natural_ambient": 1001,
+        "endpoint_weight_spaces": 61,
+        "domain": 140,
+        "ranks": [
+          139,
+          139,
+          139
+        ],
+        "nullity": 1,
+        "exact_residuals": [
+          0,
+          0
+        ],
+        "mutation_residuals": [
+          4,
+          0
+        ],
+        "carrier_weight_spaces": 271,
+        "max_frontier_candidates": 25,
+        "peak_bytes": 2642640
+      },
+      "reciprocal": {
+        "schema": "adynkra-11d-q2-ph24-sym2-full-frame-device-v3",
+        "passed": true,
+        "system": 297,
+        "target_dimension": 65,
+        "pair_count": 4225,
+        "scalar": "315057600/1",
+        "inverse_denominator": 396,
+        "inverse_and_re_mutations": 5,
+        "mutations": 292,
+        "inclusion_workspace_bytes": 35939904,
+        "cross_jobs": 12150,
+        "raw_cross_terms": 6696,
+        "reciprocal_terms": 6184,
+        "null_unique": 5689,
+        "null_support": 67,
+        "null_zero": 5622,
+        "gram_derived_reciprocal_identity_residuals": 0,
+        "reciprocal_table_ready": true,
+        "legacy_weight_support_diagnostic_only": true
+      },
+      "physical": {
+        "schema": "ph24-physical-null-join-v1",
+        "passed": true,
+        "system": 297,
+        "physical_routes": 1161,
+        "alternate_weight0_routes": 1177,
+        "mutated_routes": 1161,
+        "scatter_comparison_residuals": 0,
+        "coordinate_and_trace_residuals": 0,
+        "kernel_ms": [
+          0.43456,
+          0.432437,
+          0.448917
+        ],
+        "selected_block": 256,
+        "source_join_complete": false
+      },
+      "highest_replay_sha256_equal": true
+    }
+  ],
+  "gauge_polynomial_receipt": {
+    "schema": "q2-ph24-gauge-channel-polynomial-gpu-v1",
+    "passed": true,
+    "basis_vectors": 56,
+    "riemann_rows_per_vector": 3025,
+    "overflow": 0,
+    "two_form_polynomial_curvature_zero": true,
+    "scalar_curvature_equals_minus_p2_F_eta": true,
+    "null_curvature_residuals": 0,
+    "source_manifest_ordinals_closed_at_null": [
+      0,
+      2,
+      8,
+      13
+    ],
+    "coherent_mutations_detected": 56,
+    "scalar_nonzero_polynomial_coordinates": 12045,
+    "kernel_ms": [
+      0.0862208,
+      0.107725,
+      0.123494
+    ],
+    "selected_block": 128,
+    "wall_seconds": 0.149383,
+    "boundary": "Two-form Sym2 target channel has identically zero curvature; scalar Sym2 target channel vanishes at null momentum only. Four of 24 recorded source channels close without descendant expansion. Not a coupled rank or parent exclusion."
+  },
+  "negative_metadata_tests": [
+    {
+      "name": "truncated_header",
+      "rejected": true,
+      "stderr": "PH24_PHYSICAL_JOIN_FAIL unsupported reciprocal header"
+    },
+    {
+      "name": "wrong_magic",
+      "rejected": true,
+      "stderr": "PH24_PHYSICAL_JOIN_FAIL unsupported reciprocal header"
+    },
+    {
+      "name": "wrong_version",
+      "rejected": true,
+      "stderr": "PH24_PHYSICAL_JOIN_FAIL unsupported reciprocal header"
+    },
+    {
+      "name": "wrong_target_dimension",
+      "rejected": true,
+      "stderr": "PH24_PHYSICAL_JOIN_FAIL unsupported reciprocal header"
+    },
+    {
+      "name": "truncated_terms",
+      "rejected": true,
+      "stderr": "PH24_PHYSICAL_JOIN_FAIL truncated payload"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system289_highest.bin",
+      "bytes": 112,
+      "sha256": "bdb959ba9c72fb12e2af83bd7a348fbf634e8cbcd14af65be18779c5533960f2"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system289_highest_replay.bin",
+      "bytes": 112,
+      "sha256": "bdb959ba9c72fb12e2af83bd7a348fbf634e8cbcd14af65be18779c5533960f2"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system289_highest_replay.log",
+      "bytes": 436,
+      "sha256": "95b581539b85158f70c2c3924d204f4aaa3bf2b2860206aa90a5607316d28730"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system289_sym2_frobenius_v2.bin",
+      "bytes": 176516,
+      "sha256": "63f99020c07ac97e102283b53c34b5a4e4977b2e60d1ce17ce0b1f7dadb0ee49"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system289_frobenius_full.log",
+      "bytes": 1406,
+      "sha256": "2d65171bf59dc890183e00c016482755c65dfc7b4f47097684819f218d2abf96"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system289_physical_join.bin",
+      "bytes": 32,
+      "sha256": "a86c98d5246fe8b5a5bb8d6bc7147a7e9547fe865a63b2642dd4af18cc3888fe"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system289_physical_join.json",
+      "bytes": 295,
+      "sha256": "21fd9b014c3852ddd0dd7b60c5a4a1d25b27adc5570fee3182f040d7d4401461"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system291_highest.bin",
+      "bytes": 320,
+      "sha256": "fb88575958347e14905aad459723241d2f1cc699f1f5e5c6c544ffd020f6f54a"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system291_highest_replay.bin",
+      "bytes": 320,
+      "sha256": "fb88575958347e14905aad459723241d2f1cc699f1f5e5c6c544ffd020f6f54a"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system291_highest_replay.log",
+      "bytes": 648,
+      "sha256": "abe98306c08a630caa4b65b5c77053ee7df170bbbda8adeb234b0837cd0e5ee4"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system291_sym2_frobenius_v2.bin",
+      "bytes": 244217,
+      "sha256": "747516103ecc1d350b37c7d48fe49d2da2b7d25a72b17f3e4c5f0e8b8c74c989"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system291_frobenius_full.log",
+      "bytes": 1922,
+      "sha256": "4d3ef7ea13588bfc6160466324d63548cf93f75847fcb89191d304285707d673"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system291_physical_join.bin",
+      "bytes": 32,
+      "sha256": "4e9ade8a4d70eb1c3aece935d4c1c056d76987f2c092c011f1fd168054f3daf8"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system291_physical_join.json",
+      "bytes": 296,
+      "sha256": "911b69629ede9410f58c7f1bc954cdbce34c73af135fa2cbfabcd72e317d8a5d"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system292_highest.bin",
+      "bytes": 2656,
+      "sha256": "6d889ed0a7a5fd84b3ab94dd92618d970a792228584313154b5e8aaf5c79a5e1"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system292_highest_replay.bin",
+      "bytes": 2656,
+      "sha256": "6d889ed0a7a5fd84b3ab94dd92618d970a792228584313154b5e8aaf5c79a5e1"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system292_highest_replay.log",
+      "bytes": 809,
+      "sha256": "f213c8d96de1d72bc2d2796928374402d0f610729145171ec56b9e119301d43e"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system292_sym2_frobenius_v2.bin",
+      "bytes": 709747,
+      "sha256": "b7a9107fa0dbcc23caca9dd5e24506b56d1850ecf7905d1195b26f78c62964ef"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system292_frobenius_full.log",
+      "bytes": 2494,
+      "sha256": "c7f87f6601843d3bdde08e535f38cbdd68c736cb7e201740a2307a303e0a190b"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system292_physical_join.bin",
+      "bytes": 34720,
+      "sha256": "2ccd77ef52d3d6719a9c2dde8fae53d1cbe4750583e61b2344acbab3b9b7482e"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system292_physical_join.json",
+      "bytes": 303,
+      "sha256": "9d23902eb96ddbf5e0b7afff44f143eca2e0f8a584b43b2cd0f56dad0946bcab"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system296_highest.bin",
+      "bytes": 4688,
+      "sha256": "f4087cf6fcde1348d8fc70e5b1db780a9e4d7e9fa68e7c23052db982efda92b2"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system296_highest_replay.bin",
+      "bytes": 4688,
+      "sha256": "f4087cf6fcde1348d8fc70e5b1db780a9e4d7e9fa68e7c23052db982efda92b2"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system296_highest_replay.log",
+      "bytes": 811,
+      "sha256": "750ef681552f9a5404704939a4b392d26b36d09f08f231030ca33eda84009259"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system296_sym2_frobenius_v2.bin",
+      "bytes": 1024615,
+      "sha256": "e99536a72f6b11c1074ebba052f720463f4b0ad9a2ccb08a4fbcf7eb22582d38"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system296_frobenius_full.log",
+      "bytes": 2506,
+      "sha256": "2de3d5029c2d507f0d2545fba7a43fff61a85bd96fb6be939923c0a9c00703ee"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system296_physical_join.bin",
+      "bytes": 67744,
+      "sha256": "9349dc61ef8d4416592566fe41917fd9f23819efb38694f76e75e8d5a7fe1562"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system296_physical_join.json",
+      "bytes": 303,
+      "sha256": "59ed95d2ecb537b7c593f3962425d5286543e8209a7b10c5df5f91ccff02752d"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system297_highest.bin",
+      "bytes": 2336,
+      "sha256": "10ac100329c890b8413d136cbdb097f26fc6a059d39ac8b784c07eb2eb0dbdc3"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system297_highest_replay.bin",
+      "bytes": 2336,
+      "sha256": "10ac100329c890b8413d136cbdb097f26fc6a059d39ac8b784c07eb2eb0dbdc3"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system297_highest_replay.log",
+      "bytes": 808,
+      "sha256": "f59336303c493d6f3c9ea20bdd5e8bc1bf8338546453983af431b697c9086670"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system297_sym2_frobenius_v2.bin",
+      "bytes": 559830,
+      "sha256": "dda8f6d7215ffc2487f219cfd183cf1c1b09e917edda9b8ce0b844306798ba63"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system297_frobenius_full.log",
+      "bytes": 2563,
+      "sha256": "9894da7b16309c0c6c72935546fe91e142f6dc6e3a9590541f01d08a9bca15d4"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system297_physical_join.bin",
+      "bytes": 37184,
+      "sha256": "4fe34b5bf5d544b5b908bd50f0708051a64e70d00bada6cc4eb2d31a9eac56ce"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/system297_physical_join.json",
+      "bytes": 302,
+      "sha256": "95869576e3202402439e7156182af173edce7fa80ff4f2418a578dd50d0d409b"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/gauge_channels.json",
+      "bytes": 720,
+      "sha256": "89b1ed7e16e8e16ffe12a915d2f85585d4e3b66c25e1fde31958b021be2f1a0e"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/highest_calibrated",
+      "bytes": 6345392,
+      "sha256": "f659395541a248ef61b5c2b6a936194244b58ae4be20263e3249bf3dd1485c5f"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/frobenius_all_device",
+      "bytes": 14404312,
+      "sha256": "39fe9ffd40ca5418f7f4ec7d951232ac4d8c7e280ae91de8c30cdf1163a42d1e"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/physical_join",
+      "bytes": 7198616,
+      "sha256": "597e70e35b1913f92ca0f2a80296d3e6b331757af334fd80e2a56ce2198cea8d"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/gauge_channels",
+      "bytes": 1758864,
+      "sha256": "b1e7f693be76f25a8b297f0965dd3c758271e3acdd4119ecffbf5fa6c935a82b"
+    }
+  ],
+  "sources": [
+    {
+      "path": "cuda/q2_ph24_gauge_channel_certificate.cu",
+      "bytes": 6202,
+      "sha256": "7e55caa961f4204c444dac77e4b88625c7294b4210394746642779bcdf7938fd"
+    },
+    {
+      "path": "cuda/q2_ph24_sym2_highest.cu",
+      "bytes": 31567,
+      "sha256": "1cacfa489d95efc0016a119e9247cd3f5112e36d61d99c5850ce06a95cd98209"
+    },
+    {
+      "path": "cuda/q2_ph24_sym2_frobenius.cu",
+      "bytes": 51696,
+      "sha256": "36a11ff7761b6e806fff8d48231531ea48702ca900359fc72a6f8d187832c9e5"
+    },
+    {
+      "path": "cuda/q2_ph24_physical_join.cu",
+      "bytes": 10017,
+      "sha256": "9e0ba3d574e217525c06a81d37f42dcea0a72b9563c6a8a1f4992931d7876582"
+    },
+    {
+      "path": "cuda/common_parent_q2_dense_basis_cuda.cu",
+      "bytes": 12800,
+      "sha256": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13"
+    },
+    {
+      "path": "cuda/common_parent_q2_recoupler_sparse_solver_cuda.cu",
+      "bytes": 26010,
+      "sha256": "fcc6c7e1915f2aa893fb0129cc88c763a5f1a72e8923afd8be48cd84bb4e9e0f"
+    },
+    {
+      "path": "cuda/common_parent_q2_recoupler_sparse_solver.cuh",
+      "bytes": 911,
+      "sha256": "65d88a6179426d7e36c60c806f91a3b3a6e01d21303504606545fb59b1c6371d"
+    },
+    {
+      "path": "scripts/seal_q2_ph24_factors.py",
+      "bytes": 6377,
+      "sha256": "d378f5d308c1cc743e2d613a200dd69789cae06f67c778b7ac3dfc377d308136"
+    }
+  ],
+  "authorities": [
+    {
+      "path": "results/q2_stage/q2_source_descendant_streams_v1.tsv",
+      "bytes": 17487,
+      "sha256": "848bd30331575a98d4618d26ad00cef739a400c2b5defa80167ecc44ff685024"
+    },
+    {
+      "path": "results/adynkra_11d_common_parent_q2_source_descendant_device_ingest_gpu_v1.json",
+      "bytes": 23627,
+      "sha256": "f2f8448dd0554db36636dd6cb22be42449df27a2ceb82decc886ed67e362f38d"
+    },
+    {
+      "path": "results/q1_null_post_operator/q1_null_post_operator_targets_v1.bin",
+      "bytes": 7486184,
+      "sha256": "50e3db53249cefed7059455597eb6f77afa370f69b5d3df778ca10f385e894be"
+    }
+  ],
+  "diagnostics_not_accepted": [
+    "system*_sym2_frobenius_v1.bin: endpoint-only intermediate frame",
+    "Frobenius null_support: historical weight-functional substitution, not calibrated physical vector coordinates"
+  ],
+  "boundaries": [
+    "No source embedding/dual-projection pairing certificate yet",
+    "No Ph q1 torsion or Ppsi q2 target contribution assembled",
+    "147 columns describe the physical h/psi sector, not an unrestricted off-shell category",
+    "Gram-derived reciprocal identity is not a serialized-table replay",
+    "Coefficient arithmetic is GPU; host orchestration, hashing, I/O and compilation remain CPU"
+  ]
+}

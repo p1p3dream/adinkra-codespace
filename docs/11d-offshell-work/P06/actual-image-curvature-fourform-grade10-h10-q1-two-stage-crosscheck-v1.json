@@ -1,0 +1,33 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-q1-common-formal-v1.bin": "17a5a9f14344ccdca935aac7aa9d5ab6cc14cfbc84ff7d1962cb889fc8ff73a5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-q1-dual-2452-1641-split-independent-v1.bin": "7990f2490fc1cb90e4b2ba0cb3fec285965d999dd74b000ffa280c9373dd951a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-q1-dual-2452-1641-unit-v1.bin": "f5d225cd28ac0b66728baf0017062ed7cad563a4e7b1a972c78942d9f178d8da",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-q1-dual-27031-5739-split-independent-v1.bin": "3da16e7dcf4eb0e9397591de35ad81250119d771d758c049ed8cbe3e51622c57",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-q1-dual-27031-5739-unit-v1.bin": "068dab1097c648606693b167016681375f142cb795f13223c75670cda956e7fd",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-q1-pair-dual-v1.json": "3f1676d5b0a7272530d29d8bb316315c07c56d9f3913a220090e3632a1684841",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-q1-split-n10-independent-v1.bin": "15693df68108e8f4ce95ffec273aac61b173dd35bb158b50518144f7e4e302bd",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-dual-options.bin": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-h6-inverse-rotor-options.bin": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70"
+  },
+  "method": "Separate local-pair exterior expansion of formal source to split N10 and unit dual to split N10, then exact inner product /2048; agrees with direct pair-polynomial contractor.",
+  "passed": true,
+  "rows": [
+    {
+      "dual_split_support": 3266,
+      "row": "2452-1641",
+      "source_split_support": 4004,
+      "source_value": 14868480,
+      "two_stage_numerator": "30450647040"
+    },
+    {
+      "dual_split_support": 2002,
+      "row": "27031-5739",
+      "source_split_support": 4004,
+      "source_value": -2706063360,
+      "two_stage_numerator": "-5542017761280"
+    }
+  ],
+  "schema": "p06-grade10-h10-q1-two-stage-rotor-crosscheck-v1",
+  "scope": "Independent-method arithmetic cross-check for two raw q1 selected h10 values, not a separate source provenance or ambient correction audit."
+}

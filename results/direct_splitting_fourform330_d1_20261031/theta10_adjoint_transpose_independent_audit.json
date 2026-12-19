@@ -1,0 +1,180 @@
+{
+  "copy17_direct_vs_adjoint_trials": [
+    {
+      "checked_target_words": 300,
+      "direct_support": 20576,
+      "first_direct_coefficient": 138,
+      "first_direct_target": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "path": [
+        3
+      ]
+    },
+    {
+      "checked_target_words": 300,
+      "direct_support": 20576,
+      "first_direct_coefficient": 138,
+      "first_direct_target": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "path": [
+        3,
+        2
+      ]
+    },
+    {
+      "checked_target_words": 300,
+      "direct_support": 14265,
+      "first_direct_coefficient": 276,
+      "first_direct_target": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "path": [
+        3,
+        3
+      ]
+    },
+    {
+      "checked_target_words": 300,
+      "direct_support": 27792,
+      "first_direct_coefficient": 138,
+      "first_direct_target": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "path": [
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "checked_target_words": 300,
+      "direct_support": 25372,
+      "first_direct_coefficient": 276,
+      "first_direct_target": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "path": [
+        3,
+        3,
+        2
+      ]
+    }
+  ],
+  "copy17_seed_support": 14265,
+  "exterior_factor_exhaustive_transpose": {
+    "3": {
+      "dimension": 560,
+      "transpose_edge_counts": [
+        364,
+        364,
+        364,
+        728
+      ]
+    },
+    "7": {
+      "dimension": 11440,
+      "transpose_edge_counts": [
+        12012,
+        12012,
+        12012,
+        24024
+      ]
+    }
+  },
+  "highest_sha256": "847bcf6081a599fc0afcaf04251c9f441317325f58ae1d9f8aee1dd28ba72db7",
+  "passed": true,
+  "schema": "direct-splitting-fourform330-theta10-adjoint-transpose-independent-v1",
+  "scope": "Exact abstract exterior adjoint identity and bounded nonconsecutive copy17 source control. Physical Hodge pairing, charge-dual transport, and complete 56-row direct physical copy17 remain separate.",
+  "tensor_product_transpose_reason": "L=L_rad tensor I + I tensor L_act, so transpose is the sum of the factor transposes; path order reverses.",
+  "wrong_word_order_mutation": {
+    "correct": 138,
+    "path": [
+      3,
+      2
+    ],
+    "reversed_word": 0,
+    "target": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        12,
+        13,
+        14,
+        15
+      ]
+    ]
+  }
+}

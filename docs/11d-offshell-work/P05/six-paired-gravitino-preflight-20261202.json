@@ -1,0 +1,83 @@
+{
+  "schema": "p05-paired-gravitino-preflight-v1",
+  "temporal_ordinary_fermion_multiplicities": {
+    "(0, 0)": 40,
+    "(0, 1)": 28,
+    "(0, 2)": 4,
+    "(1, 0)": 28,
+    "(1, 1)": 8,
+    "(2, 0)": 4
+  },
+  "external_spin_3half_multiplicities_at_null": {
+    "(0, 0)": 2,
+    "(0, 1)": 1,
+    "(1, 0)": 1
+  },
+  "unique_40_oscillator_multiplicity": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      2,
+      2
+    ]
+  ],
+  "paired_character_cases": [
+    {
+      "number_of_two_forms": 0,
+      "ordinary_boson_dimension": 16,
+      "contained_at_40": true,
+      "ungauged_aux_lifts_scalar_vector_twoform_sym0": [],
+      "deficit": {
+        "(1, 1)": 5,
+        "(1, 3)": 1,
+        "(2, 2)": 1,
+        "(3, 1)": 1,
+        "(3, 3)": 1
+      }
+    },
+    {
+      "number_of_two_forms": 1,
+      "ordinary_boson_dimension": 18,
+      "contained_at_40": true,
+      "ungauged_aux_lifts_scalar_vector_twoform_sym0": [
+        [
+          3,
+          1,
+          0,
+          1
+        ]
+      ],
+      "deficit": {
+        "(1, 1)": 5,
+        "(2, 2)": 2,
+        "(3, 3)": 1
+      }
+    },
+    {
+      "number_of_two_forms": 2,
+      "ordinary_boson_dimension": 20,
+      "contained_at_40": false,
+      "ungauged_aux_lifts_scalar_vector_twoform_sym0": [],
+      "deficit": null
+    },
+    {
+      "number_of_two_forms": 3,
+      "ordinary_boson_dimension": 22,
+      "contained_at_40": false,
+      "ungauged_aux_lifts_scalar_vector_twoform_sym0": [],
+      "deficit": null
+    },
+    {
+      "number_of_two_forms": 4,
+      "ordinary_boson_dimension": 24,
+      "contained_at_40": false,
+      "ungauged_aux_lifts_scalar_vector_twoform_sym0": [],
+      "deficit": null
+    }
+  ],
+  "scope": "ordinary fields plus regular homogeneous auxiliaries; the paired 40 test forgets internal SU3"
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "scalar-theta26-character-inventory-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.5421294789994135,
+  "sources": [
+    {
+      "path": "cuda/scalar_theta26_character_inventory.cu",
+      "sha256": "cf90b351c9e7ed6f6216c0e7f323ff54f0a9a3eacd721c7f91c5eea4a88b9506"
+    },
+    {
+      "path": "scripts/run_scalar_theta26_character_inventory.sh",
+      "sha256": "0ab5197d13039e4aa2c01528d98ee6fc86311621c66628f2bcafaddc3c715241"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/device_report.json",
+      "sha256": "3d442ca81dc847aefe41070e574f2c1c43b36076b8e1a46eca46beda2c3a513a"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/device_report.json.bin",
+      "sha256": "9c587bb5fe5e45701f152203042b20e9d13b6f6f4c30af320c53da115a3d8fc3"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/replay_report.json",
+      "sha256": "3d442ca81dc847aefe41070e574f2c1c43b36076b8e1a46eca46beda2c3a513a"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/replay_report.json.bin",
+      "sha256": "9c587bb5fe5e45701f152203042b20e9d13b6f6f4c30af320c53da115a3d8fc3"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/memcheck_report.json",
+      "sha256": "3d442ca81dc847aefe41070e574f2c1c43b36076b8e1a46eca46beda2c3a513a"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/memcheck.log",
+      "sha256": "6207a72c7569e0e7033faf178f860151177f151e4f6758393f5b6c96912a80a9"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/memcheck_report.json.bin",
+      "sha256": "9c587bb5fe5e45701f152203042b20e9d13b6f6f4c30af320c53da115a3d8fc3"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/solver_racecheck_report.json",
+      "sha256": "3d442ca81dc847aefe41070e574f2c1c43b36076b8e1a46eca46beda2c3a513a"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/solver_racecheck.log",
+      "sha256": "ea23ae139c0d4e0bbfdd84abfbcf43720a0f2ca9823304981a0daf06f02ce5a5"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/solver_racecheck_report.json.bin",
+      "sha256": "9c587bb5fe5e45701f152203042b20e9d13b6f6f4c30af320c53da115a3d8fc3"
+    }
+  ],
+  "binary_sha256": "aaf99ee67093fec6cb3bee0ecae15014ce179115884c4cbb20beb3ce72ef7281",
+  "runner_path": "scripts/run_scalar_theta26_character_inventory.py",
+  "runner_sha256": "85703366e9263ad98ab69667e6f4959d54b8ad5eb448ffb7f639450ed7296745",
+  "racecheck_scope": "Full replay of all custom kernels; no vendor algebra kernels.",
+  "arithmetic": "Exact GPU weight multiplicities, signed Weyl sums, and gcd-cancelled dimensions; host orchestration and serialization only.",
+  "boundary": "Exact source character and bounded ambient-operator multiplicities. Not a full scalar gauge resolution or off-shell formulation."
+}

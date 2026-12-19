@@ -1,0 +1,535 @@
+{
+  "cap": 15000000,
+  "carry": "83ef1587a29a7999221acf6e1d095de0d08762cbdbc241790424b804ca09432f",
+  "missing_kernel_coefficients": [
+    40265,
+    60505,
+    54242,
+    43700,
+    24183,
+    60842
+  ],
+  "missing_kernel_ids": [
+    [
+      "two_form",
+      "31100",
+      0,
+      2,
+      "full"
+    ],
+    [
+      "two_form",
+      "31110",
+      1,
+      0,
+      "full"
+    ],
+    [
+      "two_form",
+      "31110",
+      1,
+      1,
+      "full"
+    ],
+    [
+      "two_form",
+      "31110",
+      1,
+      2,
+      "full"
+    ],
+    [
+      "two_form",
+      "31110",
+      1,
+      3,
+      "full"
+    ],
+    [
+      "scalar",
+      "21111",
+      0
+    ]
+  ],
+  "new_kernel_cells": [
+    {
+      "id": [
+        "two_form",
+        "31100",
+        0,
+        2,
+        "full"
+      ],
+      "row": 80,
+      "value": 23011
+    },
+    {
+      "id": [
+        "two_form",
+        "31110",
+        1,
+        0,
+        "full"
+      ],
+      "row": 80,
+      "value": 18816
+    },
+    {
+      "id": [
+        "two_form",
+        "31110",
+        1,
+        1,
+        "full"
+      ],
+      "row": 80,
+      "value": 61308
+    },
+    {
+      "id": [
+        "two_form",
+        "31110",
+        1,
+        2,
+        "full"
+      ],
+      "row": 80,
+      "value": 37060
+    },
+    {
+      "id": [
+        "two_form",
+        "31110",
+        1,
+        3,
+        "full"
+      ],
+      "row": 80,
+      "value": 5240
+    }
+  ],
+  "no_candidate_reads": true,
+  "parent": "b70e3b4a6124f80cb3e640ae37da14e0233a6a0679d560836490df633b88143f",
+  "preserved_prior_cells": 128,
+  "prime": 65521,
+  "raw_top_coefficients": [
+    36157,
+    13687,
+    49905,
+    64913,
+    21381,
+    46420,
+    49258,
+    38950,
+    20343,
+    38695,
+    57644,
+    7059,
+    50203,
+    5546,
+    28664,
+    64481,
+    55596,
+    18951,
+    53106,
+    22732,
+    51091,
+    19976,
+    58780,
+    24920,
+    33418,
+    30264,
+    60790,
+    17524,
+    1036,
+    23702,
+    23008,
+    48324,
+    15618,
+    52937,
+    42015,
+    30019,
+    62047,
+    16194,
+    54595,
+    50958,
+    0,
+    60164
+  ],
+  "raw_top_count": 41,
+  "recovered_residuals": {},
+  "row_results": {
+    "80": {
+      "kernel": {
+        "31100": {
+          "compressed_packets": 92,
+          "fused_progress": {
+            "cancelled_after_sum": 25485,
+            "completed": true,
+            "dots": 795,
+            "dropped_edges": 246939,
+            "last_node": 111,
+            "nonzero_dots": 494,
+            "peak": 294692,
+            "retained_edges": 252333
+          },
+          "literal_branch": {
+            "compared_nonzero": true,
+            "literal_packet_dots": [
+              [
+                48,
+                768
+              ],
+              [
+                49,
+                0
+              ],
+              [
+                50,
+                0
+              ],
+              [
+                51,
+                0
+              ],
+              [
+                52,
+                768
+              ]
+            ],
+            "node": 1,
+            "root_path": [
+              0
+            ],
+            "unpruned_exterior_support": 1120
+          },
+          "literal_same_axis_control": {
+            "expected": 10749,
+            "id": [
+              "two_form",
+              "31100",
+              0,
+              0,
+              "full"
+            ],
+            "reproduced": 10749
+          },
+          "mask": {
+            "deduplicated_parent_contributions": 1,
+            "distinct_immutable_sets": 259,
+            "literal_cached_edge": {
+              "add_index": 9,
+              "child": 298322448,
+              "drop_index": 8,
+              "literal_signed_coeff": 65520,
+              "parent": 298322192,
+              "root_index": 4,
+              "transpose_signed_coeff": 65520
+            },
+            "live_cache_and_masks": 272107,
+            "logical_mask_entries": 205031,
+            "mask_nodes": 420,
+            "peak_cache_and_masks": 273279,
+            "whole_preimage_hits": 226,
+            "whole_preimage_keys": 193
+          },
+          "mask_progress": {
+            "live_cache_and_masks": 183882,
+            "mask_nodes": 384,
+            "whole_preimage_keys": 144
+          },
+          "meter": {
+            "fixed_left_highest_intersection": 620,
+            "fused_left_packet_dot_terms": 13082,
+            "fused_left_signed_transition_tests": 499272,
+            "intern_probes": 468,
+            "literal_cached_preimage_validation": 3,
+            "literal_validation_dot_terms": 26,
+            "literal_validation_transitions": 1520,
+            "native_norm_terms": 824,
+            "native_right_pairing": 824,
+            "packet_local_mask_entries": 1257,
+            "parent_edge_requests": 419,
+            "parent_expression_probes": 420,
+            "preimage_child_keys": 166558,
+            "preimage_root_probes": 438958,
+            "right_predecessor_root_tests": 18710,
+            "right_seed_assembly": 846,
+            "right_transpose_transitions": 18710,
+            "unique_parent_mask_union_entries": 213887,
+            "whole_preimage_cache_probes": 419
+          },
+          "moves": 1382247,
+          "normalization": {
+            "E": "6922e4c7a60af407c925a950222d2459eaf90c18b881ff82c08debbebde669c9",
+            "R": "d399cd1b515f8d86d327f0bbb7ce5613c8dbea98671066c0fe95895d9e8d6051",
+            "copy_normalization": {
+              "highest_gram": [
+                [
+                  6750,
+                  56909,
+                  48297
+                ],
+                [
+                  56909,
+                  52337,
+                  56776
+                ],
+                [
+                  48297,
+                  56776,
+                  10136
+                ]
+              ],
+              "normalization": [
+                [
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  61426,
+                  1,
+                  0
+                ],
+                [
+                  56953,
+                  59473,
+                  1
+                ]
+              ],
+              "unit_norms": [
+                6750,
+                2658,
+                46389
+              ]
+            }
+          },
+          "packet_sha256": "1057543cc596b8f9c073cfd880e4f52eadcb25679e9703dad9543d61a4d215db",
+          "prep_moves": 5424,
+          "right_seeds": {
+            "largest_seed_entries": 16,
+            "literal_gram_back_substitution": true,
+            "moves": 846,
+            "nonzero_nodes": 123,
+            "right_seed_entries": 760
+          },
+          "right_transpose": {
+            "highest_entries": 534,
+            "paths": 398,
+            "peak": 1821,
+            "sampled_literal_right_coefficients": 129
+          },
+          "values": {
+            "0": 10749,
+            "2": 23011
+          },
+          "weighted_exterior": 13386
+        },
+        "31110": {
+          "compressed_packets": 107,
+          "fused_progress": {
+            "cancelled_after_sum": 12889,
+            "completed": true,
+            "dots": 1694,
+            "dropped_edges": 692987,
+            "last_node": 51,
+            "nonzero_dots": 1612,
+            "peak": 481068,
+            "retained_edges": 744829
+          },
+          "literal_branch": {
+            "compared_nonzero": true,
+            "literal_packet_dots": [
+              [
+                90,
+                25850
+              ],
+              [
+                91,
+                39543
+              ],
+              [
+                92,
+                38007
+              ],
+              [
+                93,
+                25850
+              ],
+              [
+                94,
+                25082
+              ],
+              [
+                95,
+                39543
+              ],
+              [
+                96,
+                38007
+              ]
+            ],
+            "node": 1,
+            "root_path": [
+              0
+            ],
+            "unpruned_exterior_support": 1396
+          },
+          "mask": {
+            "deduplicated_parent_contributions": 4,
+            "distinct_immutable_sets": 387,
+            "literal_cached_edge": {
+              "add_index": 9,
+              "child": 298322448,
+              "drop_index": 8,
+              "literal_signed_coeff": 65520,
+              "parent": 298322192,
+              "root_index": 4,
+              "transpose_signed_coeff": 65520
+            },
+            "live_cache_and_masks": 445838,
+            "logical_mask_entries": 394723,
+            "mask_nodes": 763,
+            "peak_cache_and_masks": 446680,
+            "whole_preimage_hits": 470,
+            "whole_preimage_keys": 292
+          },
+          "mask_progress": {
+            "live_cache_and_masks": 355248,
+            "mask_nodes": 704,
+            "whole_preimage_keys": 220
+          },
+          "meter": {
+            "fixed_left_highest_intersection": 792,
+            "fused_left_packet_dot_terms": 27581,
+            "fused_left_signed_transition_tests": 1437816,
+            "intern_probes": 701,
+            "literal_cached_preimage_validation": 3,
+            "literal_validation_dot_terms": 25,
+            "literal_validation_transitions": 1976,
+            "native_norm_terms": 1550,
+            "native_right_pairing": 1550,
+            "packet_local_mask_entries": 1328,
+            "parent_edge_requests": 762,
+            "parent_expression_probes": 763,
+            "preimage_child_keys": 284946,
+            "preimage_root_probes": 750432,
+            "right_predecessor_root_tests": 36066,
+            "right_seed_assembly": 2388,
+            "right_transpose_transitions": 36066,
+            "unique_parent_mask_union_entries": 358594,
+            "whole_preimage_cache_probes": 762
+          },
+          "moves": 2949692,
+          "normalization": {
+            "E": "2eca7d8d6641050b773af8a9c537dd51e9e90c028f8d66ab4c303e11efaf9945",
+            "R": "d753bd1bc4a3390e787e57ec09c6d122dc3e7db82c6d0dd79ad5b2ce2321f863",
+            "copy_normalization": {
+              "highest_gram": [
+                [
+                  13051,
+                  39286,
+                  0,
+                  0
+                ],
+                [
+                  39286,
+                  56643,
+                  47898,
+                  26235
+                ],
+                [
+                  0,
+                  47898,
+                  49918,
+                  32827
+                ],
+                [
+                  0,
+                  26235,
+                  32827,
+                  7983
+                ]
+              ],
+              "normalization": [
+                [
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  32760,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  15816,
+                  33889,
+                  1,
+                  0
+                ],
+                [
+                  12190,
+                  41141,
+                  1524,
+                  1
+                ]
+              ],
+              "unit_norms": [
+                13051,
+                37000,
+                47986,
+                50510
+              ]
+            }
+          },
+          "packet_sha256": "cbd6c9db5eee2eb1c9c09d3cde7c8874736c3ef9d5b9cdc11243acd754131b4a",
+          "prep_moves": 5591,
+          "right_seeds": {
+            "largest_seed_entries": 17,
+            "literal_gram_back_substitution": true,
+            "moves": 2388,
+            "nonzero_nodes": 250,
+            "right_seed_entries": 2015
+          },
+          "right_transpose": {
+            "highest_entries": 499,
+            "paths": 757,
+            "peak": 3352,
+            "sampled_literal_right_coefficients": 129
+          },
+          "values": {
+            "0": 18816,
+            "1": 61308,
+            "2": 37060,
+            "3": 5240
+          },
+          "weighted_exterior": 27671
+        }
+      },
+      "target": 0,
+      "top_groups": [],
+      "top_scalar": []
+    }
+  },
+  "rows": [
+    80,
+    81,
+    82,
+    83
+  ],
+  "rss_bytes": 261619712,
+  "schema": "p05-d9-panel80-missing-witness-v1",
+  "seconds": 3.7601132499985397,
+  "target": [
+    0,
+    1107,
+    0,
+    13059
+  ],
+  "top_subtraction_verified_once": true,
+  "unit80": 27220
+}

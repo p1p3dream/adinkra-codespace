@@ -1,0 +1,51 @@
+{
+  "abstract_null_source_kernel_line": 10,
+  "abstract_source_null_legs": [
+    9,
+    10
+  ],
+  "boundary": "With the previously pinned null-vector change, the abstract degree-zero source line on null leg 10 has zero raw special-fiber 320 image, while line 9 does not. The null spinor/Clifford phase and common operator denominators still require the complete integral join. A special-fiber kernel vector need not lift to a regular-DVR solution, and no physical scalar readout or irreducibility follows.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_n0_scalar_canary_v1.json": "82e06a4ba9dd23d090ec20231de84df473d109ba103eebb6965e391583ee8bf5",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_n0_source_physical_contraction_v1.json": "6ca27e707196c5872904a241de23ad7d2a8f4413dd440651415772d655c22463",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_fk_n0_abstract_null_join_v1.py": "6da5a1dc07e3ad8f0062ee3ba9b00631394a5ab036cf854a636411045d59b703",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_source_spinor_factor_physical_v1.py": "5ca2a55cab2397a7a53f1214f113c23bc1633ac63ef8bca7d43fe4f5803a8941"
+  },
+  "orthonormal_null_change": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      -1
+    ]
+  ],
+  "passed": true,
+  "raw_joined_coefficient_numerators": [
+    [
+      [
+        0,
+        4928
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  ],
+  "raw_joined_rank": 1,
+  "schema": "coupled-vector-320-fk-n0-abstract-null-join-v1",
+  "transverse_contraction_denominator_suppressed": 4,
+  "transverse_contraction_numerator": -1
+}

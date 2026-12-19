@@ -1,0 +1,59 @@
+{
+  "schema": "p05-full32-cartan-finite-charge-equivariance-v1",
+  "sealed_inputs": {
+    "multidimensional_overlap": "3f947cff4555b7b26c8e74939f22bdf8a89de5124a9c8b63990c7934a916413a",
+    "triangular_36_pullback_audit": "f1a618cfd9b5d17dd0d776555fa6daf4d2191d0c22e12bf26e2371793a44eae8",
+    "ambient_mixed_pullback_audit": "b6cc93c6540e8527aec31319a5c780cd886e64b755a651bc46d833360d818776",
+    "spinor_input_homotopies": "95f9a6422d5c494fc4d976dd73f333d686f4815ccf62c298407e74bcb65d0d71",
+    "missing_36_spinor_regular": "d9d1fdb4c2412f8a6175aa5174f551a024c9d9482063d0ecf4e8975b0ad723a7",
+    "scalar_spinor_charge_gate": "a19e2591be64172c92819dce09eb472663d7ed1e4be0408d07230d69caead2a0",
+    "omega_traceless_full_trait": "8f59b002e2c73363060417aa1c5261c1f86a0b3cc3783231ff2df858eb3d7bd7"
+  },
+  "exact_ambient_cancellation": {
+    "physical_gram": "-C_spin*Gamma(k+t ell)/2=diag(delta*h,h)",
+    "exact_label_matrix_sha256": "8b29adf6a1b77d5faff9127a03b2bff12d9761dcb2b9ba5167aa79ae134e2ff6",
+    "physical_derivative_label_count": 32,
+    "transported_label": "column U*c, by conjugating d_theta+(B theta)",
+    "exact_bilinear_identity": "U^t B U=B for the sealed U and -U"
+  },
+  "sealed_commutator_integration": {
+    "active_columns_per_9_rotations": 144,
+    "radical_columns_per_9_rotations": 144,
+    "raw_bracket": "[Nhat,Qhat(c)]=-Qhat(Xhat*c)+partial Hhat_X(c)",
+    "active_reference_from_strict_brackets": true,
+    "radical_homotopy": "corrected mixed primitive minus sum a_kmu S_k*radical_pair_primitive(mu,j)",
+    "sign_reason": "partial(S K)=-S partial(K) for odd active S; mixed {S,R}=0 strictly"
+  },
+  "jet_and_cutoff": {
+    "hat_N_nilpotence_bound_mod_delta2": 78,
+    "label_X_nilpotence_bound_mod_delta2": 4,
+    "finite_word_endpoint_and_integration_checks": 24336,
+    "highest_divided_difference_degree_that_can_survive_mod_delta2": 74,
+    "sealed_divided_difference_degree_107_agrees_with_dynamics_mod_delta2": true,
+    "exact_M_and_U_match_jet_mod_delta3": true,
+    "field_primitive_required_jet_order_not_assumed": true
+  },
+  "exact_source_division": {
+    "source_length_counts": {
+      "2": 10,
+      "1": 68
+    },
+    "parameter_charge_transfers_by_source_then_target_length": {
+      "1": {
+        "2": 96,
+        "1": 224
+      },
+      "2": {
+        "1": 96
+      }
+    },
+    "transfer_inequality": "delta^m_target q_s(target,src) divisible by delta^m_src exactly",
+    "J1_zero": "pi on degree 1 is the identity and L^1=0",
+    "K_s": "0 for every source, since J^1=0",
+    "K_e": "-Delta(s)/delta^m in J^2; d K_e=Delta(e)",
+    "divisibility_in_actual_J": "divide both coordinates; free B cancels delta^m in pi x-f(l)"
+  },
+  "compact_charge_covariance": "H_s built in genuine compact equivariant panels; H_e follows by signed source division; Casimir lift is compact equivariant",
+  "defect_first_coordinate": "-P_U U_i-V q_i+Q_(U i) V+U_(U i) M; pure x term vanishes",
+  "scope": "All 32 physical labels and both spin sheets on the same named open, modulo actual gauge. No triple-overlap or kinetic statement."
+}

@@ -1,0 +1,57 @@
+{
+  "entries": [
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "44x44",
+      "target_weight_columns_scanned_until_first_hit": 9560
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "44x84",
+      "target_weight_columns_scanned_until_first_hit": 18681
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "84x44",
+      "target_weight_columns_scanned_until_first_hit": 18681
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "84x84",
+      "target_weight_columns_scanned_until_first_hit": 35808
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x128",
+      "target_weight_columns_scanned_until_first_hit": 103949
+    }
+  ],
+  "expected_sector_counts": [
+    9560,
+    18681,
+    18681,
+    35808,
+    103949
+  ],
+  "full_raw_target_weight_basis_zero": true,
+  "input_sha256": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/physical_null_graviton_arrow_v1/device_report.json.bin": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "max_columns_per_sector": 250000,
+  "passed": true,
+  "schema": "p06-grade10-corrected3-h8-n5-two-row-indexed-v1",
+  "scope": "Exact stop-on-first-hit N5 raw type768 target-weight scan on two corrected grade10 h8 rows 1->3 and 1->282 with full PBW reverse. Full zero requires exact sector counts and unrestricted positive controls. Lower sN3/s^2N1 and selector are separate.",
+  "selected_rows": [
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      282
+    ]
+  ]
+}

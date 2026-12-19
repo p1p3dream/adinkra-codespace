@@ -1,0 +1,17 @@
+# P05: The nonzero aligned rank-four chart requires both augmented ranks three
+
+For fixed `c=0`, total and visible rank four, original graph ranks (1,1), and nonzero common middle, neither side can have augmented mismatch rank two. The literal rank-nine cap therefore leaves only augmented (3,3) in this chart. There is no assumed metric, sign allocation, or restricted-core rank in the exclusion.
+
+Let `W` be the three-dimensional kernel of the common middle source covector in the visible space. The physical outer projection of `W` lies in the four-plane `F(g)` determined by the aligned projective lines `g` and `g μ`. Denote this projection by `E`. Its kernel in `W` lies in `TN`, because the middle coframe slots are already zero. Suppose one side has augmented rank two. On that side the original rank-one graph leaves only one probe-only direction. An intersection of `W` with `TN` of dimension at least two would already consume two probe directions by the [literal TN floor](p05_doublet_carrier_rank3_one_side_tn_intersection-20261202.md). Thus the dimension of `E` is at least two.
+
+The middle channel on `W` has zero original graph and so its four outer-probe outputs have rank at most one. On each `F(g)`, this middle-to-outer linear map is a four-square. Its homogeneous determinant is a nonzero scalar times the aligned quartic; the left infinity patch has nonzero determinant. At each root a pinned adjugate entry is a unit modulo the quartic. Thus the kernel of the map has dimension at most one for every `g`, including right infinity in the homogeneous frame. It follows that the dimension of `E` is at most two. Equality forces a quartic point and forces `E` to contain the one-dimensional kernel of the chosen side's middle-to-outer map.
+
+Now `W` contains a `TN` line. Under the one-direction probe budget that line has a nonzero pure-outer response: its outer channels cannot both vanish by the [literal TN line test](six-rank-three-tn-line-20261202.md), and a nonzero middle response would cost a second direction. The entire probe-only line is consequently pure outer. The projection of the augmented mismatch onto the two graph columns and two middle-probe columns must then have rank at most one. This is a bound on all channels, not only on vectors in `W`.
+
+Evaluate that four-column projection in the two outer channels on a lift of the forced kernel generator in `E`. The projection is independent of the `TN` lift and of each invisible coefficient. Its two rows have a pinned 2×2 minor that is a unit modulo the quartic on **both** sides. This contradicts the rank-one bound and excludes both orientations without testing (3,3), the zero-middle chart, or different original graph ranks.
+
+[Exact checker](../../../scripts/offshell11/p05_doublet_carrier_rank4_aligned_aug_two_no.py) · [Receipt with exact field inverses](p05_doublet_carrier_rank4_aligned_aug_two_no-20261202.json).
+
+## Remaining augmented (3,3) chart
+
+The same determinant certificate reduces the **outer-projection rank-three stratum** to four graph lines: a three-plane `E` can map into the two-dimensional probe-only slice on each side only if it contains each side's kernel line. The lines are distinct because the joined middle-to-outer map is injective. For each quartic point the possible `E`'s are therefore a projective line of three-planes containing the span of the two fixed kernels. This only reduces the outer-plane variables; it does not supply a valid TN lift, partner core, or common metric. The lower outer-projection ranks are separate.

@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 1197,
+      "sector": "44x44",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 2447,
+      "sector": "44x84",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 2447,
+      "sector": "84x44",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 4791,
+      "sector": "84x84",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 13602,
+      "sector": "128x128",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h8-n3-row2452-1641.json": "342d47df5d6a377ed0d349d2a480e3f5fc54e4dd4816540d923c7ffb58a24477",
+    "docs/11d-offshell-work/P06/actual-image-selector-n7-wick-independent-audit.json": "f5db6ce7d5a7f814dc647ffc1be9c53277cf72badf046884fb2056d2b07bcca2",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-selector-grade14-h8-n3-row2452-independent-audit-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay of row2452 grade14 h8 ambient N3, using Chevalley Wick recurrence. Zero on the full raw tensor target-weight basis covers all type768 N3 corrections on this row. Other correction sectors are separate."
+}

@@ -1,0 +1,36 @@
+{
+  "Hom_320_Lambda3_S": 0,
+  "Hom_320_Sym2V_tensor_Lambda1_S": 1,
+  "Hom_320_V_tensor_Lambda1_S": 1,
+  "Hom_320_V_tensor_Lambda3_S": 2,
+  "Lambda1_S": [
+    "00001"
+  ],
+  "Lambda3_S": [
+    "00001",
+    "01001",
+    "00101"
+  ],
+  "Lambda5_S_has_320": false,
+  "O_linear_section": "Psi_w1=2z, Psi_H=-2 Gamma_H Gamma_w1 z, Psi_v1=0; gamma trace=0 and p(s) dot Psi=z for p(s)=v1+s*w1",
+  "V_tensor_320": [
+    "00001",
+    "01001",
+    "10001",
+    "20001"
+  ],
+  "boundary": "Exact representation/section gate only. The 01001 Clebsch tensor, full PBW operator, strict-source scalar/odd16 transfer and gauge complex have not been constructed.",
+  "factorizing_channel": "00001: p dot Psi then the unique spinor-parent cubic-D scalar symbol",
+  "first_nonfactorizing_channel": "01001: one cubic-D/one-p channel not through p dot Psi",
+  "gamma_and_section_entry_checks": 5120,
+  "gamma_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+  "inventory_source_sha256": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962",
+  "one_D_two_p_channel": "unique, proportional to D slash(p) (p dot Psi), so it factors through the strict spinor parent",
+  "one_p_three_D_channels": [
+    "00001",
+    "01001"
+  ],
+  "passed": true,
+  "schema": "direct-splitting-320-first-new-grade-v1",
+  "section_sign_mutation_detected": true
+}

@@ -1,0 +1,20 @@
+{
+  "C_orthogonal": true,
+  "Clifford_trace_zero_checks_by_word_length": {
+    "1": 11,
+    "2": 55,
+    "3": 165,
+    "4": 330
+  },
+  "form1_X0_time_component": -32,
+  "full_ten_copy_mode": {
+    "('form1_X0', (0,))": -32
+  },
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/aux_c_mode_gauge_lift.json": "4cdbeb0473ac8bd62ed49783bfa4f787eff0019b36e9eb11790f647ed20f2d2b"
+  },
+  "passed": true,
+  "proof": "C-mode contraction of C Gamma_I equals Tr Gamma_I. Every non-form1-X0 auxiliary source term has a nonempty distinct Clifford word of degree1..4, including hook projector terms; all such traces vanish. Form1-X0 time has eta0 Tr I=-32.",
+  "schema": "p04-auxiliary-C-mode-independent-audit-v1",
+  "scope": "Full ten-copy joint K_A contains the pure longitudinal form11-X0 vector at p=e0. This does not prove a new fermion map is gauge-compatible in every other auxiliary coordinate or at other momenta."
+}

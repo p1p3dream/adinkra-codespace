@@ -1,0 +1,367 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 4.721908394014463,
+      "report_sha256": "76314ae3ff50517bff503943ed6b5e9d48557347f9db7947623141bd628fce5b",
+      "log_sha256": "0a90df1d2b016237884a3431f127326c1f91aa4f80d8b8058836e4d851940a38",
+      "payload_sha256": "4ce25d5879368f20fb1ea05180739cc6681f65a46495a463b72526b90a3b385a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "transpose_residuals": 0,
+        "trace_projector_residuals": 0,
+        "trace_projector_checks": 4602880,
+        "rank_pairs_full_traceless_trace": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "reduced_rows": [
+          [
+            1,
+            65520,
+            1,
+            12480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            12480,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            65520,
+            32762,
+            24960,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            24960,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            65520,
+            32762,
+            11232,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            18720,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "global_polynomial_identity_verified": false,
+        "published_source_normalization_join_complete": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.4878426269860938,
+      "report_sha256": "76314ae3ff50517bff503943ed6b5e9d48557347f9db7947623141bd628fce5b",
+      "log_sha256": "0a90df1d2b016237884a3431f127326c1f91aa4f80d8b8058836e4d851940a38",
+      "payload_sha256": "4ce25d5879368f20fb1ea05180739cc6681f65a46495a463b72526b90a3b385a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "transpose_residuals": 0,
+        "trace_projector_residuals": 0,
+        "trace_projector_checks": 4602880,
+        "rank_pairs_full_traceless_trace": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "reduced_rows": [
+          [
+            1,
+            65520,
+            1,
+            12480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            12480,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            65520,
+            32762,
+            24960,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            24960,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            65520,
+            32762,
+            11232,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            18720,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "global_polynomial_identity_verified": false,
+        "published_source_normalization_join_complete": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.27309089299524203,
+      "report_sha256": "76314ae3ff50517bff503943ed6b5e9d48557347f9db7947623141bd628fce5b",
+      "log_sha256": "85ec31a38f386dfacf2d6149e8bd27d708eea5a17f938fbffd9f81b58fbab6e5",
+      "payload_sha256": "4ce25d5879368f20fb1ea05180739cc6681f65a46495a463b72526b90a3b385a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "transpose_residuals": 0,
+        "trace_projector_residuals": 0,
+        "trace_projector_checks": 4602880,
+        "rank_pairs_full_traceless_trace": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "reduced_rows": [
+          [
+            1,
+            65520,
+            1,
+            12480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            12480,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            65520,
+            32762,
+            24960,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            24960,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            65520,
+            32762,
+            11232,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            18720,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "global_polynomial_identity_verified": false,
+        "published_source_normalization_join_complete": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.2656787130399607,
+      "report_sha256": "76314ae3ff50517bff503943ed6b5e9d48557347f9db7947623141bd628fce5b",
+      "log_sha256": "85ec31a38f386dfacf2d6149e8bd27d708eea5a17f938fbffd9f81b58fbab6e5",
+      "payload_sha256": "4ce25d5879368f20fb1ea05180739cc6681f65a46495a463b72526b90a3b385a",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "transpose_residuals": 0,
+        "trace_projector_residuals": 0,
+        "trace_projector_checks": 4602880,
+        "rank_pairs_full_traceless_trace": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "reduced_rows": [
+          [
+            1,
+            65520,
+            1,
+            12480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            12480,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            65520,
+            32762,
+            24960,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            24960,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            65520,
+            32762,
+            11232,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            18720,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "global_polynomial_identity_verified": false,
+        "published_source_normalization_join_complete": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/gravitino_source_trace_split.cu": "e79adc93ae4b135e6e22ded5adfc12ec333669cf492dd640a5690a50bc3f5d24",
+    "results/gravitino_source_trace_split_v1/probe": "6c66b5caf2465c4b8287f4b0a308f109060e7a8b542edd9260c5f917eabd1bb4",
+    "scripts/run_gravitino_source_trace_split.py": "1cf5cc0bf55e5176ac149d4a8c87567d1f1ce6e745d849b0425a945624e8815d",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/gravitino_source_point_replay_v3/device.json.bin": "7728c26ae77773e025e6cdf3c6a89d67281b7ba5a6e5e65aa1c5eca7f1e5f2fd",
+    "results/gravitino_source_point_replay_v3/sealed_report.json": "46d281b268c27f08cbdba4f638bc9e41ef3792d8b815755ca67b992bca8aa842",
+    "cuda/gravitino_source_point_shared_v3.cuh": "74c272803d92999453b4416b71010fe86277982e5712a3325f2e08ffe497a826",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1"
+  },
+  "bounded_gravitino_source_trace_split_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

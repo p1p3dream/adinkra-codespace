@@ -1,0 +1,49 @@
+   Compiling p05-second-scalar-exact v0.1.0 (/private/tmp/p05-sixth-k-prod.IdwWQ8vO)
+warning: variable does not need to be mutable
+   --> src/bin/rolling.rs:256:9
+    |
+256 |     let mut meter=Meter{moves:0,peak:0,max_moves:80_000_000,res:0};
+    |         ----^^^^^
+    |         |
+    |         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `meter`
+   --> src/bin/rolling.rs:256:9
+    |
+256 |     let mut meter=Meter{moves:0,peak:0,max_moves:80_000_000,res:0};
+    |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_meter`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `C` is never used
+ --> src/bin/rolling.rs:7:7
+  |
+7 | const C: i64 = 4096;
+  |       ^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `GRIDS` is never used
+   --> src/bin/rolling.rs:408:7
+    |
+408 | const GRIDS:[(&str,&str);4]=[
+    |       ^^^^^
+
+warning: function `eligibility` is never used
+   --> src/bin/rolling.rs:414:4
+    |
+414 | fn eligibility(w:&[i64])->[bool;4]{
+    |    ^^^^^^^^^^^
+
+warning: `p05-second-scalar-exact` (bin "rolling" test) generated 5 warnings (run `cargo fix --bin "rolling" -p p05-second-scalar-exact --tests` to apply 2 suggestions)
+    Finished `release` profile [optimized] target(s) in 1.02s
+     Running unittests src/bin/rolling.rs (target/release/deps/rolling-1c5b61368e6c9abd)
+
+running 2 tests
+test streamed_midpoint_exact ... ok
+test stripes_linear ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

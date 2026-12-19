@@ -1,0 +1,17 @@
+// Independent finite-inclusion benchmark with mixed linear/quadratic arrows.
+#include <cuda_runtime.h>
+#include <fstream>
+#include <iostream>
+#include <stdexcept>
+#include <vector>
+namespace mixed_koszul {
+struct Rat {long long n,d;};
+struct Stats {unsigned bad,controls[2],path_checks;unsigned long long checks;};
+void ck(cudaError_t e){if(e!=cudaSuccess)throw std::runtime_error(cudaGetErrorString(e));}
+__device__ long long gcd(long long a,long long b){a=llabs(a);while(b){long long c=a%b;a=b;b=c;}return a;}
+__device__ Rat norm(long long n,long long d){long long g=gcd(n,d);return {n/g,d/g};}
+__device__ Rat add(Rat a,Rat b){return norm(a.n*b.d+b.n*a.d,a.d*b.d);}
+__device__ void compute(int degrees,int source,int mode,Rat*out){for(int i=0;i<256;++i)out[i]={0,1};out[source]={1,1};for(int level=0;level<4;++level){for(int th=0;th<16;++th){if(__popc(unsigned(th))!=level)continue;int eta=source^th;if(th&~source)continue;Rat current=out[th*16+eta];if(!current.n)continue;for(int a=0;a<4;++a){int bit=1<<a;if(!(eta&bit))continue;int next=th|bit,den=0;for(int j=0;j<4;++j)if(next&(1<<j))den+=1+((degrees>>j)&1);if(mode==1)den=2*(level+1);int inversions=__popc(unsigned(eta&(bit-1)))+__popc(unsigned(th&(bit-1)))+(mode==2?0:level);int sign=(inversions&1)?1:-1;Rat contribution=norm(current.n*sign*(1+((degrees>>a)&1)),current.d*den);out[next*16+(eta^bit)]=add(out[next*16+(eta^bit)],contribution);}}}}
+__global__ void check(Stats*z,int*payload){int id=blockIdx.x*blockDim.x+threadIdx.x;if(id>=256)return;int degrees=id/16,source=id%16;Rat values[256];for(int mode=0;mode<3;++mode){compute(degrees,source,mode,values);for(int th=0;th<16;++th)for(int eta=0;eta<16;++eta){int expected=0;if(!(th&eta)&&(th|eta)==source){int inversions=__popc(unsigned(th));for(int a=0;a<4;++a)if(th&(1<<a))inversions+=__popc(unsigned(eta&((1<<a)-1)));expected=(inversions&1)?-1:1;}Rat got=values[th*16+eta];if(got.n!=expected*got.d){if(!mode)atomicAdd(&z->bad,1u);else atomicAdd(&z->controls[mode-1],1u);}if(!mode){payload[id*256+th*16+eta]=int(got.n);atomicAdd(&z->checks,1ull);}}}if(!id){Rat a=norm(8,1*3*5*7),b=norm(8,2*3*5*7);if(a.n!=8||a.d!=105||b.n!=4||b.d!=105)atomicAdd(&z->bad,1u);z->path_checks=2;}}
+}
+int main(int argc,char**argv){using namespace mixed_koszul;try{if(argc!=2)throw std::runtime_error("OUTPUT");ck(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync));Stats*z;int*p;ck(cudaMalloc(&z,sizeof(Stats)));ck(cudaMemset(z,0,sizeof(Stats)));ck(cudaMalloc(&p,65536*4));check<<<8,32>>>(z,p);ck(cudaGetLastError());Stats h{};ck(cudaMemcpy(&h,z,sizeof h,cudaMemcpyDeviceToHost));std::vector<int>data(65536);ck(cudaMemcpy(data.data(),p,data.size()*4,cudaMemcpyDeviceToHost));bool ok=!h.bad&&h.checks==65536&&h.path_checks==2&&h.controls[0]&&h.controls[1];std::ofstream bin(std::string(argv[1])+".bin",std::ios::binary);bin.write("MXKOSZ01",8);bin.write((char*)&h,sizeof h);bin.write((char*)data.data(),data.size()*4);bin.close();std::ofstream out(argv[1]);out<<"{\"passed\":"<<(ok?"true":"false")<<",\"bad\":"<<h.bad<<",\"checks\":"<<h.checks<<",\"path_factor_checks\":"<<h.path_checks<<",\"wrong_denominator_controls\":"<<h.controls[0]<<",\"wrong_super_sign_controls\":"<<h.controls[1]<<",\"full_11d_coefficient_expansion_verified\":false,\"irreducibility_proved\":false}\n";out.close();if(!out||!bin)throw std::runtime_error("write");std::cout<<"passed="<<ok<<" checks="<<h.checks<<" controls="<<h.controls[0]<<","<<h.controls[1]<<"\n";return ok?0:1;}catch(const std::exception&e){std::cerr<<e.what()<<"\n";return 1;}}

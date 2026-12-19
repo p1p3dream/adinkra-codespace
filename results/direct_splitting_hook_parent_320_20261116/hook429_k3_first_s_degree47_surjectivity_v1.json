@@ -1,0 +1,42 @@
+{
+  "active_ranks": [
+    32,
+    37,
+    44,
+    52
+  ],
+  "boundary": "Existence of first-order s corrections for target degrees four through seven for the displayed head, not explicit coefficients, not target degree eight or any second-order s band, and not a complete regular polynomial identity. Componentwise source constraints, gauge descent and irreducibility remain open.",
+  "first_s_target_degree2_and3_previously_canceled": true,
+  "first_s_target_degree4_through7_soluble_for_arbitrary_rhs": true,
+  "input_sha256": {
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_first_s_degree45_surjectivity_v1.json": "0bc79ca45e2019af90600bfecdccd95452890aa4c2a905a4f98ae41437c28000",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k4_first_s_two_band_repair_v2.json": "6bff3199959d0338251021040c4ab151dd9eed0401af1f01b3f5bd487297d742",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k5_second_symbol_lift_v1.json": "c958b87c259329b057737c221e0685b8c1500d27cdfe58b6d3d2f86e51f7cb03",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k6_full_symbol_lift_v1.json": "22745e6ece167b5cae6bd78e833c19b35627410e6f0fa83d35b98fd84fb707f3",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k6_targeted_symbol_repair_v1.json": "f553115e3146f04794dc76e4b0aeb20c3ef13555f60da5961d9dee318c199c6c",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k7_full_symbol_lift_v1.json": "8ffd4eb058939cbe292aa18dc4128a3eb52cc352a0bd69277492e1926fc81c82",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k7_targeted_symbol_repair_v1.json": "ec030a2bebeae7b15574753198978804db3a71eff9356847cd93a354fbd9c456",
+    "scripts/offshell11/certify_hook429_k3_first_s_degree47_surjectivity_v1.py": "3b0be624d611c598cdbcedc940c19106f005feba340f4bf1418df9ef48891d0c"
+  },
+  "passed": true,
+  "proof": "The s=0 correction operator from source degrees four through seven to target degrees four through seven is block lower-bidiagonal, with active diagonal blocks A4..A7 and radical-wedge subdiagonal blocks W4..W6. A4 is onto 32 rows. Each later active cokernel has dimensions 1, 2 and 2, and the preceding wedge maps the kernel of A4, A5 and A6 onto those cokernels with ranks 1, 2 and 2. Sequential exact lifting therefore solves arbitrary target right-hand sides in dimensions 32, 38, 46 and 54, giving total rank 170. The input ranks and response ranks are exact Gaussian-rational with two-prime controls. These new corrections cannot affect already canceled first-s target degrees two and three.",
+  "schema": "hook429_k3_first_s_degree47_surjectivity_v1",
+  "source_correction_column_dimensions": [
+    57,
+    71,
+    85,
+    97
+  ],
+  "successive_active_null_wedge_cokernel_response_ranks": [
+    1,
+    2,
+    2
+  ],
+  "target_band_dimensions": [
+    32,
+    38,
+    46,
+    54
+  ],
+  "triangular_first_s_join_rank": 170
+}

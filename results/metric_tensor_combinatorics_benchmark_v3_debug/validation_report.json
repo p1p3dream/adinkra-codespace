@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.41330583399394527,
+      "report_sha256": "d5106bfbda26776cd24b94ed126b6bac828372a0008b2119931227aa7fa7f52e",
+      "log_sha256": "f9b6245dd93264692fc99f0ae546f999a0337ee6ed0b766bca721a87c14c2972",
+      "payload_sha256": "0e1337563ef9240787c903e18a139a8e78c1ffaaf5b16a0daf602e2ca145646e",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "attachment_checks": 76,
+        "matching_checks": 231,
+        "gauge_partition_checks": 90,
+        "target_partition_checks": 30,
+        "broken_sign_controls": 90,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.38350921898381785,
+      "report_sha256": "d5106bfbda26776cd24b94ed126b6bac828372a0008b2119931227aa7fa7f52e",
+      "log_sha256": "f9b6245dd93264692fc99f0ae546f999a0337ee6ed0b766bca721a87c14c2972",
+      "payload_sha256": "0e1337563ef9240787c903e18a139a8e78c1ffaaf5b16a0daf602e2ca145646e",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "attachment_checks": 76,
+        "matching_checks": 231,
+        "gauge_partition_checks": 90,
+        "target_partition_checks": 30,
+        "broken_sign_controls": 90,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.2303017660160549,
+      "report_sha256": "d5106bfbda26776cd24b94ed126b6bac828372a0008b2119931227aa7fa7f52e",
+      "log_sha256": "6f2f742bf620f085b68067ed9152343c12bd4d267e81ad0c8810e9c70ddb05c5",
+      "payload_sha256": "0e1337563ef9240787c903e18a139a8e78c1ffaaf5b16a0daf602e2ca145646e",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "attachment_checks": 76,
+        "matching_checks": 231,
+        "gauge_partition_checks": 90,
+        "target_partition_checks": 30,
+        "broken_sign_controls": 90,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.24037898500682786,
+      "report_sha256": "d5106bfbda26776cd24b94ed126b6bac828372a0008b2119931227aa7fa7f52e",
+      "log_sha256": "6f2f742bf620f085b68067ed9152343c12bd4d267e81ad0c8810e9c70ddb05c5",
+      "payload_sha256": "0e1337563ef9240787c903e18a139a8e78c1ffaaf5b16a0daf602e2ca145646e",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "attachment_checks": 76,
+        "matching_checks": 231,
+        "gauge_partition_checks": 90,
+        "target_partition_checks": 30,
+        "broken_sign_controls": 90,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/metric_tensor_combinatorics_benchmark_v3.cu": "a149634b070b7a71c646229d95bddc7c506e8c56b107b030e750b8bdab833b8e",
+    "results/metric_tensor_combinatorics_benchmark_v3_debug/probe": "4d430e2c73bdea977b2bb0c9e710d494b148cf7bc5b0e21368bbac3fb36e22a6",
+    "scripts/run_metric_tensor_combinatorics_benchmark_v3_debug.py": "ffe848f765f7ceb8f60bf86195c35bee5391b39b7b8bb06eb9fb6775aac46cb6",
+    "results/first_momentum_metric_homotopy_inventory_v1/sealed_report.json": "a3a972d37e4ee98eb1b2bd9560a13e54505089639da3c2803e062aa09cb7c3d1",
+    "cuda/first_momentum_metric_gauge_basis_shared_v2.cuh": "6b5cb76cac1de79b4d90aa97d725b7712c38e4d0fbf87d9aac244a107fa1944b",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1",
+    "cuda/first_momentum_metric_target_basis_shared_v1.cuh": "3bccea67bdd4fa5a3d07ed775066d7bd32bf450d3d8582f1e16f8dc1b134ff80"
+  },
+  "metric_tensor_combinatorics_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

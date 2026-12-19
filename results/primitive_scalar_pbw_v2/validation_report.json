@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 2.601692449999973,
+      "report_sha256": "ac4cf871de4ba674ce1ed014582d61d438d2116461646cc1cc95f68a5971956d",
+      "log_sha256": "02560bea7635caaad6471cbf503a8db065fb087b55a41a6c7ba85f77d518b10c",
+      "payload_sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "clifford_bad": 0,
+        "matrix_replay_bad": 0,
+        "fock_dimension": 65536,
+        "weight_blocks": 5817,
+        "max_weight_block": 222,
+        "integer_matrix_cells": 3140062,
+        "nonzero_matrix_entries": 747372,
+        "symbol_state_contributions": 1683963102,
+        "max_integer_entry": 1013760,
+        "modulus": 65521,
+        "modular_rank": 23276,
+        "characteristic_zero_rank_lower_bound": 23276,
+        "nonnull_invertibility_certified": false,
+        "exact_kernel_certified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.5546813560067676,
+      "report_sha256": "ac4cf871de4ba674ce1ed014582d61d438d2116461646cc1cc95f68a5971956d",
+      "log_sha256": "02560bea7635caaad6471cbf503a8db065fb087b55a41a6c7ba85f77d518b10c",
+      "payload_sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "clifford_bad": 0,
+        "matrix_replay_bad": 0,
+        "fock_dimension": 65536,
+        "weight_blocks": 5817,
+        "max_weight_block": 222,
+        "integer_matrix_cells": 3140062,
+        "nonzero_matrix_entries": 747372,
+        "symbol_state_contributions": 1683963102,
+        "max_integer_entry": 1013760,
+        "modulus": 65521,
+        "modular_rank": 23276,
+        "characteristic_zero_rank_lower_bound": 23276,
+        "nonnull_invertibility_certified": false,
+        "exact_kernel_certified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.3155450669582933,
+      "report_sha256": "ac4cf871de4ba674ce1ed014582d61d438d2116461646cc1cc95f68a5971956d",
+      "log_sha256": "2cb84199daf6a8293f3985720b9105613a6e900e71a09d3fa82cd34dd2049bce",
+      "payload_sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "clifford_bad": 0,
+        "matrix_replay_bad": 0,
+        "fock_dimension": 65536,
+        "weight_blocks": 5817,
+        "max_weight_block": 222,
+        "integer_matrix_cells": 3140062,
+        "nonzero_matrix_entries": 747372,
+        "symbol_state_contributions": 1683963102,
+        "max_integer_entry": 1013760,
+        "modulus": 65521,
+        "modular_rank": 23276,
+        "characteristic_zero_rank_lower_bound": 23276,
+        "nonnull_invertibility_certified": false,
+        "exact_kernel_certified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.31618839799193665,
+      "report_sha256": "ac4cf871de4ba674ce1ed014582d61d438d2116461646cc1cc95f68a5971956d",
+      "log_sha256": "2cb84199daf6a8293f3985720b9105613a6e900e71a09d3fa82cd34dd2049bce",
+      "payload_sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "clifford_bad": 0,
+        "matrix_replay_bad": 0,
+        "fock_dimension": 65536,
+        "weight_blocks": 5817,
+        "max_weight_block": 222,
+        "integer_matrix_cells": 3140062,
+        "nonzero_matrix_entries": 747372,
+        "symbol_state_contributions": 1683963102,
+        "max_integer_entry": 1013760,
+        "modulus": 65521,
+        "modular_rank": 23276,
+        "characteristic_zero_rank_lower_bound": 23276,
+        "nonnull_invertibility_certified": false,
+        "exact_kernel_certified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/primitive_scalar_pbw_v2.cu": "bee93f0224f6138e8ab1bab66ad8b0b9d2caef4c876b563c5e7c43f3501486b5",
+    "results/primitive_scalar_pbw_v2/probe": "3752e4454b38613a7a6a8d373a5724731dd314365e9e2a48fc7d96237d952f4a",
+    "scripts/run_primitive_scalar_pbw_v2.py": "1696bbc576d7243eaaf154d1305f627aa9276c27cc3972c496871c702efd0df2",
+    "results/primitive_degree16_scalar_v1/device.json.bin": "dffe6228c64d5991aaa91e9c84db17c0c90507ef4c9e93580aaffae0209671fb",
+    "results/primitive_degree16_scalar_v1/sealed_report.json": "d0e2e9ea6ae7fe927c7746eac02823b708082a649ea0bfd51986a26d5c7d4556",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "PBW_matrix_constructed": true,
+  "exact_kernel_certified": false,
+  "irreducibility_proved": false
+}

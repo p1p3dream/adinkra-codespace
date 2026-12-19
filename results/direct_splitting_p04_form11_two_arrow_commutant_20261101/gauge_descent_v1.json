@@ -1,0 +1,20 @@
+{
+  "consequence": "P32 K_psi(e0) is not contained in im K_psi(e0). Thus the X-only trace/traceless projector also fails descent to the frozen old gravitino gauge quotient at momentum degree one. Polynomial projector corrections of positive momentum degree cannot alter this leading gauge residual.",
+  "first_transverse_cell": {
+    "coefficient": "1/11",
+    "epsilon": 0,
+    "spinor": 0,
+    "vector": 1
+  },
+  "gamma_source_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "gauge_map": "K_psi(p) epsilon = p tensor epsilon",
+  "gauge_source_spinors": 32,
+  "mutation": "Changing gamma-trace output vector1 sign changes the first coefficient from +1/11 to -1/11.",
+  "nonzero_transverse_projected_cells": 320,
+  "passed": true,
+  "projector": "P32(v,psi) = (1/11) Gamma_v Gamma^u psi_u",
+  "reference_momentum": "p=e_0",
+  "schema": "direct-splitting-p04-old-gamma-trace-gauge-descent-v1",
+  "scope": "Frozen old gravitino gauge map only. Enlarged fermionic gauge graphs, changed old laws or full P04 closure are not tested.",
+  "script_sha256": "63de3527ac22b4fd0ce0c92322ed78174f47780d6baf185d039fa8aee9748c48"
+}

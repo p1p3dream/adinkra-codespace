@@ -1,0 +1,117 @@
+{
+  "N0_total_type768_highest_multiplicity": 2,
+  "common_parameter": "A'=w1 wedge (v2 wedge v3 wedge v4), p(s)=v1+s w1, i_p A'=B/2",
+  "full13_constrained_source_kernel_dimension_both_branches": 10,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-hook-common-jets.json": "662127012680c97406de9581eaa2f33678e7fdfd7572dd4f107cb8c00e666ebc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-geometric-common-parameter-jets.json": "b54e0d5ccd02283a91a9419f5b6f18784891fa73a10c8ca9bd97b935667d532c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q1-q3-common-parameter-jets.json": "25b25e5457167d172b2da2e05bea285901c1699112fcad10e3219fc37483806c",
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-total768-highest-physical-sources.json": "b937e8e5bd55b24595d54f83f78d418d161ef20302a8126a62579a767e0b0aae",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "one_source_coefficient_mutations": [
+    {
+      "copy": 1,
+      "old_coefficient": 936,
+      "selected_row_delta": -2640,
+      "unit_mask": 2148397056
+    },
+    {
+      "copy": 2,
+      "old_coefficient": -60,
+      "selected_row_delta": -5280,
+      "unit_mask": 1180731408
+    }
+  ],
+  "operator_order": "right radical r on input, then source T, then left Fhat; correction is Fhat C without right r",
+  "passed": true,
+  "q4_coefficient_projection_rank_in_both_C_kernels": 2,
+  "q4_two_copy_target_minor": -125252075520000,
+  "rows": [
+    {
+      "complete_N0_two_highest_correction": [
+        {
+          "sector": "84x128",
+          "selected_row": [
+            0,
+            0
+          ],
+          "split_ket_support": 0,
+          "unit_ket_support": 0
+        },
+        {
+          "sector": "128x84",
+          "selected_row": [
+            0,
+            0
+          ],
+          "split_ket_support": 0,
+          "unit_ket_support": 0
+        }
+      ],
+      "q4_copy1_copy2_target": [
+        98841600,
+        0
+      ],
+      "target_supports": [
+        {
+          "Fhat_output": 4,
+          "after_T": 86
+        },
+        {
+          "Fhat_output": 0,
+          "after_T": 238
+        }
+      ],
+      "unit_input_output": [
+        54817,
+        26898
+      ]
+    },
+    {
+      "complete_N0_two_highest_correction": [
+        {
+          "sector": "84x128",
+          "selected_row": [
+            0,
+            0
+          ],
+          "split_ket_support": 10,
+          "unit_ket_support": 40
+        },
+        {
+          "sector": "128x84",
+          "selected_row": [
+            0,
+            0
+          ],
+          "split_ket_support": 10,
+          "unit_ket_support": 40
+        }
+      ],
+      "q4_copy1_copy2_target": [
+        0,
+        -1267200
+      ],
+      "target_supports": [
+        {
+          "Fhat_output": 0,
+          "after_T": 37
+        },
+        {
+          "Fhat_output": 2,
+          "after_T": 120
+        }
+      ],
+      "unit_input_output": [
+        6169,
+        5739
+      ]
+    }
+  ],
+  "schema": "p06-grade16-q4-h1-selector-gate-v1",
+  "scope": "The two q4 20010 grade16 hook columns have independent h1 selector target rows on common physical84 A', while both complete ambient N0 type768 highest corrections vanish on those rows. Since no other grade16 source column starts at h1, this forces both q4 coefficients zero in the strict regular first-selector category. No higher-height, other-grade, mixed-grade or off-shell inference.",
+  "source_normalization": "actual T(A'), with i_p A'=B/2, not geometric 2T(A')"
+}

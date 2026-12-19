@@ -1,0 +1,49 @@
+{
+  "augmented_rank": 3,
+  "direct_41000": [
+    0,
+    0
+  ],
+  "largest_completed_charge": 578831,
+  "main": "491df62b0fa187caf2622f68d83641c45d010c721122d9ead7331717012ea6ba",
+  "not_read": [
+    {
+      "blocker": {
+        "detail": "RuntimeError(('projected raising work cap', (4, 3, 1, 1, 1), 15000225, 'selected_gram', (4, 4, 0, 2, 2)))",
+        "stage": "L1 folded read"
+      },
+      "highest": "43111",
+      "mode": "weyl"
+    },
+    {
+      "blocker": {
+        "detail": "RuntimeError(('projected raising work cap', (4, 2, 2, 2, 0), 15000280, 'projection_pivot', (4, 2, 2, 2, 0)))",
+        "stage": "L1 folded read"
+      },
+      "highest": "42220",
+      "mode": "weyl"
+    }
+  ],
+  "prime": 65521,
+  "prior": "830c51da24a05d452e8be9ee37d1b8ab935c73dbdfc7a13dc2893928869c0bfb",
+  "projected_rank": 2,
+  "recovered_routes": [
+    {
+      "blocker": {
+        "detail": "AssertionError()",
+        "stage": "native frame"
+      },
+      "highest": "22000",
+      "mode": "direct"
+    }
+  ],
+  "schema": "p05-d9-final-two-functional-offset-audit-v1",
+  "tail": "e992b33dc48f2a68340d9728ecb165cbeda7833a1a291b0ab259088c44f53e67",
+  "target": [
+    51509,
+    25820
+  ],
+  "total_quotient_columns": 43,
+  "two_independent_functionals_verified": true,
+  "unchanged_old_crosses": 400
+}

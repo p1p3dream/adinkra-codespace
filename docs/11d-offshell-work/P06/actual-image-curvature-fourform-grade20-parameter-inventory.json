@@ -1,0 +1,184 @@
+{
+  "schema": "p06-grade20-curvature-parameter-inventory-v1",
+  "passed": true,
+  "grade_definition": "theta degree minus 2 times momentum degree",
+  "context": "A grade24 map on G4 composed with old P_G of momentum degree2 has parameter grade20.",
+  "complete_Hom_inventory": {
+    "20": [
+      {
+        "momentum_degree": 0,
+        "theta_level": 20,
+        "channels": {
+          "00010": 1
+        },
+        "hom_dimension": 1
+      },
+      {
+        "momentum_degree": 1,
+        "theta_level": 22,
+        "channels": {
+          "00100": 1
+        },
+        "hom_dimension": 1
+      },
+      {
+        "momentum_degree": 2,
+        "theta_level": 24,
+        "channels": {
+          "00010": 2,
+          "10002": 1,
+          "20010": 2
+        },
+        "hom_dimension": 5
+      },
+      {
+        "momentum_degree": 3,
+        "theta_level": 26,
+        "channels": {
+          "00100": 1,
+          "20100": 1
+        },
+        "hom_dimension": 2
+      },
+      {
+        "momentum_degree": 4,
+        "theta_level": 28,
+        "channels": {
+          "00010": 2,
+          "10002": 1
+        },
+        "hom_dimension": 3
+      },
+      {
+        "momentum_degree": 5,
+        "theta_level": 30,
+        "channels": {
+          "00100": 1
+        },
+        "hom_dimension": 1
+      },
+      {
+        "momentum_degree": 6,
+        "theta_level": 32,
+        "channels": {},
+        "hom_dimension": 0
+      }
+    ],
+    "22": [
+      {
+        "momentum_degree": 0,
+        "theta_level": 22,
+        "channels": {
+          "00010": 1
+        },
+        "hom_dimension": 1
+      },
+      {
+        "momentum_degree": 1,
+        "theta_level": 24,
+        "channels": {
+          "00100": 1
+        },
+        "hom_dimension": 1
+      },
+      {
+        "momentum_degree": 2,
+        "theta_level": 26,
+        "channels": {
+          "00010": 2,
+          "10002": 1,
+          "20010": 1
+        },
+        "hom_dimension": 4
+      },
+      {
+        "momentum_degree": 3,
+        "theta_level": 28,
+        "channels": {
+          "00100": 1
+        },
+        "hom_dimension": 1
+      },
+      {
+        "momentum_degree": 4,
+        "theta_level": 30,
+        "channels": {
+          "00010": 2
+        },
+        "hom_dimension": 2
+      },
+      {
+        "momentum_degree": 5,
+        "theta_level": 32,
+        "channels": {},
+        "hom_dimension": 0
+      }
+    ],
+    "24": [
+      {
+        "momentum_degree": 0,
+        "theta_level": 24,
+        "channels": {
+          "00010": 1
+        },
+        "hom_dimension": 1
+      },
+      {
+        "momentum_degree": 1,
+        "theta_level": 26,
+        "channels": {
+          "00100": 1
+        },
+        "hom_dimension": 1
+      },
+      {
+        "momentum_degree": 2,
+        "theta_level": 28,
+        "channels": {
+          "00010": 2,
+          "10002": 1
+        },
+        "hom_dimension": 3
+      },
+      {
+        "momentum_degree": 3,
+        "theta_level": 30,
+        "channels": {
+          "00100": 1
+        },
+        "hom_dimension": 1
+      },
+      {
+        "momentum_degree": 4,
+        "theta_level": 32,
+        "channels": {},
+        "hom_dimension": 0
+      }
+    ]
+  },
+  "source_level_old_relation_canaries": {
+    "p": "v1",
+    "transverse_kernel_A": "v1 wedge v2 wedge v3 wedge v4",
+    "mixed_kernel_A": "w1 wedge v1 wedge v2 wedge v3",
+    "twice_P_G_on_both": 0,
+    "q0_theta20_L5_Z4_on_transverse_support": 2002,
+    "q0_first": [
+      3223320576,
+      16
+    ],
+    "q1_theta22_L4_Z3_on_mixed_support": 2002,
+    "q1_first": [
+      1611657216,
+      8
+    ],
+    "inference": "The q0 sample lifts to a regular kernel section and excludes q0 source-level descent. The q1 mixed sample belongs only to the extra pointwise null kernel and does not exclude q1 intrinsic descent.",
+    "q1_regular_kernel_valid": false,
+    "q1_supersession": "The prior q1 exclusion is retracted: over the polynomial/DVR ring ker P_G=ker i_p, so the q1 map i_p A annihilates the actual regular kernel."
+  },
+  "smallest_open_source_level_relation_family": "q1 theta22: the unique i_p A channel is an intrinsic, potentially nonextendable G4 map. Test its C_sigma residual and h3 selector response.",
+  "scope": "Exact character and two null source samples. Only the q0 sample gives a regular-kernel exclusion; the q1 sample is preserved as a rejected pointwise-kernel diagnostic. No C_sigma kernel, Fhat, or selector repair is claimed.",
+  "input_sha256": {
+    "src/eleven_dimensional_prepotential.rs": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  }
+}

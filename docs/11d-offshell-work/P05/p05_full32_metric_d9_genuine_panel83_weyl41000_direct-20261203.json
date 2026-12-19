@@ -1,0 +1,634 @@
+{
+  "alpha": [
+    0,
+    28085
+  ],
+  "beta": [
+    0,
+    7797
+  ],
+  "cap": 15000000,
+  "highest_system": {
+    "highest_multiplicity": 2,
+    "highest_supports": [
+      1568,
+      2488
+    ],
+    "input_sha256": "64be33f3230ab12ba1a9332a405324c59d05dbab51c5d39a0fa34ba80837a56a",
+    "minor": 31367,
+    "output_sha256": "d2b7ba5b399af9540b44b67a5aa7470c8e82a68c7b9f129d9c14b309834b3bbc",
+    "rank": 3910,
+    "row_count": 9164,
+    "sparse_entries": 26816,
+    "weight_size": 3912,
+    "work": 1665017
+  },
+  "ids": [
+    [
+      "weyl",
+      "41000",
+      0,
+      0
+    ],
+    [
+      "weyl",
+      "41000",
+      0,
+      1
+    ]
+  ],
+  "left_highest": "483c581d81f23cfb9bea0967cfc53856216042edba00402593b5629c546c778d",
+  "lower": [
+    {
+      "cached_top_subtraction": 0,
+      "charged": 145703,
+      "direct_raw": 0,
+      "divided_native_copy_coefficients": [
+        46028,
+        0
+      ],
+      "fused_progress": {
+        "cancelled_after_sum": 1402,
+        "completed": true,
+        "dots": 16,
+        "dropped_edges": 12500,
+        "last_node": 38,
+        "nonzero_dots": 16,
+        "peak": 29371,
+        "retained_edges": 25480
+      },
+      "graph_nodes": 27,
+      "literal_branch": {
+        "compared_nonzero": true,
+        "literal_packet_dots": [
+          [
+            2,
+            8497
+          ],
+          [
+            3,
+            8497
+          ]
+        ],
+        "node": 7,
+        "root_path": [
+          1,
+          0,
+          0
+        ],
+        "unpruned_exterior_support": 912
+      },
+      "literal_dot_table": "3d967c1729d6fc95db9ddafc2b59d1907193c110ce3288c29453d9ad9f9a74ce",
+      "mask_progress": {},
+      "masks": {
+        "deduplicated_parent_contributions": 2,
+        "distinct_immutable_sets": 25,
+        "literal_cached_edge": {
+          "add_index": 2,
+          "child": 56262660,
+          "drop_index": 26,
+          "literal_signed_coeff": 1,
+          "parent": 123371520,
+          "root_index": 0,
+          "transpose_signed_coeff": 1
+        },
+        "live_cache_and_masks": 21966,
+        "logical_mask_entries": 27124,
+        "mask_nodes": 27,
+        "peak_cache_and_masks": 22430,
+        "whole_preimage_hits": 5,
+        "whole_preimage_keys": 21
+      },
+      "meter": {
+        "fixed_left_highest_intersection": 152,
+        "fused_left_packet_dot_terms": 10020,
+        "fused_left_signed_transition_tests": 37980,
+        "intern_probes": 55,
+        "literal_cached_preimage_validation": 3,
+        "literal_validation_dot_terms": 808,
+        "literal_validation_transitions": 2680,
+        "packet_local_mask_entries": 4180,
+        "parent_edge_requests": 26,
+        "parent_expression_probes": 27,
+        "preimage_child_keys": 21258,
+        "preimage_root_probes": 39568,
+        "right_native_pairing": 1568,
+        "right_predecessor_root_tests": 1008,
+        "right_seed_assembly": 480,
+        "right_transpose_transitions": 1008,
+        "unique_parent_mask_union_entries": 18488,
+        "whole_preimage_cache_probes": 26
+      },
+      "missing_top_coefficient": 0,
+      "moves_after_masks": 89999,
+      "original_column_coefficients": [
+        1,
+        0
+      ],
+      "packet_sha256": "53753ab2daf012a2f38bfca52e6b6409a31e5b57c77935acddd777701f249b66",
+      "preparation": 6368,
+      "right_seeds": {
+        "largest_seed_entries": 60,
+        "literal_gram_back_substitution": true,
+        "moves": 480,
+        "nonzero_nodes": 8,
+        "right_seed_entries": 480
+      },
+      "right_transpose": {
+        "highest_entries": 17,
+        "paths": 27,
+        "peak": 540,
+        "sampled_literal_right_coefficients": 128
+      },
+      "root_intersections": [
+        152
+      ],
+      "values": [
+        0
+      ],
+      "weighted_exterior": 11732,
+      "z": 0
+    }
+  ],
+  "lower_weights": [
+    0,
+    15572,
+    10049,
+    41429,
+    42341,
+    36087,
+    41940,
+    19808,
+    6799,
+    57062,
+    57003,
+    33274,
+    13919,
+    49490,
+    41774,
+    12673,
+    39539,
+    22610,
+    43657,
+    42711,
+    25988,
+    19182,
+    2497,
+    14483,
+    5505,
+    0,
+    45688,
+    22672,
+    33515,
+    12509,
+    54102,
+    43270,
+    0,
+    27994,
+    37393,
+    0,
+    4748,
+    34151,
+    51161,
+    52466,
+    360,
+    1
+  ],
+  "missing_old_pivot": [
+    "weyl",
+    "40000",
+    0,
+    0
+  ],
+  "native_right_norms": [
+    39441,
+    43241
+  ],
+  "no_old_top_or_source_or_highest_solve": true,
+  "old_unit": 62750,
+  "parent": "1c9a845ab84310709d78d245b09fc0d41d4520fc890e86e2480f49cfbf289811",
+  "prime": 65521,
+  "rss_bytes": 339050496,
+  "schema": "p05-d9-panel83-direct-weyl41000-v1",
+  "seconds": 4.083588166002301,
+  "target": 34630,
+  "top_weights": [
+    [
+      63786,
+      52806,
+      56641,
+      46913,
+      20726,
+      42168,
+      64354,
+      0,
+      58194,
+      55967,
+      869,
+      7672,
+      60527,
+      1813,
+      0,
+      65184,
+      21479,
+      27973,
+      27173,
+      64415,
+      19835,
+      61502,
+      13744,
+      39670,
+      33767,
+      0,
+      6383,
+      17001,
+      48327,
+      65030,
+      6438,
+      0,
+      43663,
+      38198,
+      47230,
+      57886,
+      63708,
+      24263,
+      0,
+      29152,
+      43067,
+      0
+    ],
+    [
+      62551,
+      32220,
+      46985,
+      56440,
+      21188,
+      12557,
+      28469,
+      0,
+      13061,
+      44336,
+      32927,
+      62871,
+      8698,
+      50473,
+      0,
+      33951,
+      26810,
+      10902,
+      34385,
+      57883,
+      23112,
+      34228,
+      42321,
+      10676,
+      33418,
+      0,
+      64878,
+      63102,
+      26766,
+      47721,
+      57583,
+      0,
+      55407,
+      38345,
+      1771,
+      13562,
+      15048,
+      47461,
+      0,
+      42653,
+      7514,
+      0
+    ]
+  ],
+  "upper": [
+    {
+      "charged_at_end": 1840281,
+      "cost_after_right": 1840281,
+      "id": [
+        "weyl",
+        "41000",
+        0,
+        0
+      ],
+      "reads": [
+        {
+          "fold": 0,
+          "proof": {
+            "moves": 0,
+            "nodes": 0,
+            "peak": 0
+          },
+          "value": 0
+        },
+        {
+          "fold": 1,
+          "proof": {
+            "moves": 0,
+            "nodes": 0,
+            "peak": 0
+          },
+          "value": 0
+        }
+      ],
+      "right": {
+        "boost_cuts": 21,
+        "full_highest_norm": 39441,
+        "gram_rhs_checks": [
+          {
+            "all_equal": true,
+            "independent_rhs": [],
+            "packet_count": 1,
+            "rhs_rank": 0,
+            "unit": [],
+            "weight": [
+              4,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "all_equal": true,
+            "independent_rhs": [],
+            "packet_count": 2,
+            "rhs_rank": 0,
+            "unit": [],
+            "weight": [
+              4,
+              4,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "all_equal": true,
+            "independent_rhs": [],
+            "packet_count": 4,
+            "rhs_rank": 0,
+            "unit": [],
+            "weight": [
+              4,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "all_equal": true,
+            "independent_rhs": [],
+            "packet_count": 4,
+            "rhs_rank": 0,
+            "unit": [],
+            "weight": [
+              4,
+              4,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "all_equal": true,
+            "independent_rhs": [],
+            "packet_count": 2,
+            "rhs_rank": 0,
+            "unit": [],
+            "weight": [
+              4,
+              2,
+              2,
+              2,
+              0
+            ]
+          }
+        ],
+        "largest_cut": [
+          45392,
+          0
+        ],
+        "moves": 1835902,
+        "paths": 78,
+        "peak": 94452,
+        "total_abstract_work": 1515,
+        "work_by_phase": {
+          "gram_factor": 127,
+          "projection_pivot": 447,
+          "projection_solve": 86,
+          "raise_probe": 241,
+          "raise_selected": 205,
+          "selected_gram": 409
+        }
+      }
+    },
+    {
+      "charged_at_end": 5101174,
+      "cost_after_right": 4957634,
+      "id": [
+        "weyl",
+        "41000",
+        0,
+        1
+      ],
+      "reads": [
+        {
+          "fold": 0,
+          "proof": {
+            "moves": 25668,
+            "nodes": 44,
+            "peak": 3898
+          },
+          "value": 28085
+        },
+        {
+          "fold": 1,
+          "proof": {
+            "moves": 25668,
+            "nodes": 44,
+            "peak": 3898
+          },
+          "value": 7797
+        }
+      ],
+      "right": {
+        "boost_cuts": 21,
+        "full_highest_norm": 43241,
+        "gram_rhs_checks": [
+          {
+            "all_equal": true,
+            "independent_rhs": [
+              0
+            ],
+            "packet_count": 1,
+            "rhs_rank": 1,
+            "solve_sha256": "0c04f7995f28212d1b2e2853f23497d3dbe67cbf58fc759c2265b282dddd142f",
+            "unit": [
+              [
+                1,
+                0,
+                49779
+              ]
+            ],
+            "weight": [
+              4,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "all_equal": true,
+            "independent_rhs": [
+              1
+            ],
+            "packet_count": 2,
+            "rhs_rank": 1,
+            "solve_sha256": "0e1602be40960107d1ffd2dda5b4945a113912928644078671f8f7247f345498",
+            "unit": [
+              [
+                0,
+                1,
+                49779
+              ]
+            ],
+            "weight": [
+              4,
+              4,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "all_equal": true,
+            "independent_rhs": [
+              0
+            ],
+            "packet_count": 4,
+            "rhs_rank": 1,
+            "solve_sha256": "12a696ee156f72aef6fbc27984961b41504505b7c4a94b53bb7588a8348ffea7",
+            "unit": [
+              [
+                0,
+                0,
+                7871
+              ]
+            ],
+            "weight": [
+              4,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "all_equal": true,
+            "independent_rhs": [
+              0
+            ],
+            "packet_count": 4,
+            "rhs_rank": 1,
+            "solve_sha256": "4732502c8e9b108f7055b213ca20a74960ac580278ec198129f5920ca358ab14",
+            "unit": [
+              [
+                0,
+                0,
+                49779
+              ]
+            ],
+            "weight": [
+              4,
+              4,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "all_equal": true,
+            "independent_rhs": [
+              0
+            ],
+            "packet_count": 2,
+            "rhs_rank": 1,
+            "solve_sha256": "88cdaf63cd9e36567ec985625f7837a748d9082dd781278afb77fcb225d9a207",
+            "unit": [
+              [
+                1,
+                0,
+                7871
+              ]
+            ],
+            "weight": [
+              4,
+              2,
+              2,
+              2,
+              0
+            ]
+          }
+        ],
+        "largest_cut": [
+          76992,
+          56
+        ],
+        "moves": 3117353,
+        "paths": 78,
+        "peak": 160124,
+        "total_abstract_work": 1735,
+        "work_by_phase": {
+          "gram_factor": 127,
+          "projection_pivot": 447,
+          "projection_solve": 86,
+          "raise_probe": 241,
+          "raise_selected": 205,
+          "rhs_Gx_verify": 53,
+          "rhs_rank": 39,
+          "rhs_reconstruct": 30,
+          "rhs_solve": 66,
+          "rhs_span_verify": 32,
+          "selected_gram": 409
+        }
+      }
+    }
+  ],
+  "upper_charged": 5101174,
+  "upper_literal_control": {
+    "backward": {
+      "moves": 25668,
+      "nodes": 44,
+      "peak": 3898
+    },
+    "fold": 0,
+    "forward": {
+      "dot_terms": 4232,
+      "dots": 30,
+      "moves": 87972,
+      "nodes": 44,
+      "peak": 14568
+    },
+    "id": [
+      "weyl",
+      "41000",
+      0,
+      1
+    ],
+    "value": 28085
+  },
+  "upper_plan": {
+    "arrows": "direct B8 curvature polarization",
+    "both_weights_one_packet_compression": true,
+    "chart": "6c8ff3d1e5bef3e3225a8086de07fb87ad3dabc65b4b250bfa1470c8a2c828cc",
+    "chart_top_read_rows": 2,
+    "literal_inverse_packet_checks": 377,
+    "nodes": 115,
+    "preparation": 4379,
+    "upper_packet_hash": "399f3cafe82ea8ae46a6413ad0a9b6347c35741c97a89324961b76c2482e41a4"
+  }
+}

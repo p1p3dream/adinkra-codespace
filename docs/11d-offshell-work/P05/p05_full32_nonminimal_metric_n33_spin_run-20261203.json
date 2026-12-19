@@ -1,0 +1,26 @@
+{
+  "schema": "p05-n33-spin-ordinary-run-v1",
+  "preflight_sha256": "47c5defc222a7a14fde65fe8579127fff47040029900bdf8208785f7bf7c6bd4",
+  "prior_manifest_sha256": "eec9a0cf187f6ea0fbd4ab6d24e94cc8abb5d0d410d30e5cf33feba8d17ec052",
+  "pair_word_cap_per_power": 2500000000,
+  "disk_cap": 6442450944,
+  "cofactor_live_request_cap": 450000,
+  "prime": 65521,
+  "stages": [
+    {
+      "processed_inputs": 601832,
+      "processed_pair_words": 276232293,
+      "peak_folded_keys": 2181197,
+      "output_terms": 2170568,
+      "output_bytes": 26046816,
+      "next_A_pair_words": 440731890,
+      "stage": "A1",
+      "status": "bounded_stop",
+      "reach": 4,
+      "output_byte_allowance": 7000183,
+      "reason": "disk quota on complete checkpoint"
+    }
+  ],
+  "angular_exact_orbit_control": "done 2 1188 178 178 2136 32184",
+  "blocker": "A1: disk quota on complete checkpoint"
+}

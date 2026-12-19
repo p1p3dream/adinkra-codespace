@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.4750753160333261,
+      "report_sha256": "221baa571a4425d79ad82312d408a27d1206bc85508f4b9cefdbb98e28047ff5",
+      "log_sha256": "f04b4c96e9c40a93f03fe55b33b30539b439b9b5184825ce3a91184b269527c2",
+      "payload_sha256": "437f26cb31f455a2c5c2ef2022a49160caa5c6b3540a1e92677a8aeba61e3b88",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "index_checks": 56320,
+        "index_residuals": 0,
+        "polynomial_checks": 226875,
+        "recursion_residuals": 0,
+        "intermediate_residuals": 0,
+        "wrong_index_controls": 1760,
+        "wrong_metric_controls": 1100,
+        "coefficient_mutation_detected": 1,
+        "leading_bosonic_recursion_shorthand_join_verified": true,
+        "full_source_phase_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3051148729864508,
+      "report_sha256": "221baa571a4425d79ad82312d408a27d1206bc85508f4b9cefdbb98e28047ff5",
+      "log_sha256": "f04b4c96e9c40a93f03fe55b33b30539b439b9b5184825ce3a91184b269527c2",
+      "payload_sha256": "437f26cb31f455a2c5c2ef2022a49160caa5c6b3540a1e92677a8aeba61e3b88",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "index_checks": 56320,
+        "index_residuals": 0,
+        "polynomial_checks": 226875,
+        "recursion_residuals": 0,
+        "intermediate_residuals": 0,
+        "wrong_index_controls": 1760,
+        "wrong_metric_controls": 1100,
+        "coefficient_mutation_detected": 1,
+        "leading_bosonic_recursion_shorthand_join_verified": true,
+        "full_source_phase_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.2161125149577856,
+      "report_sha256": "221baa571a4425d79ad82312d408a27d1206bc85508f4b9cefdbb98e28047ff5",
+      "log_sha256": "441ace5850142f1fa0dd2021726e541ca0c259c045787d20e81773205e27250c",
+      "payload_sha256": "437f26cb31f455a2c5c2ef2022a49160caa5c6b3540a1e92677a8aeba61e3b88",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "index_checks": 56320,
+        "index_residuals": 0,
+        "polynomial_checks": 226875,
+        "recursion_residuals": 0,
+        "intermediate_residuals": 0,
+        "wrong_index_controls": 1760,
+        "wrong_metric_controls": 1100,
+        "coefficient_mutation_detected": 1,
+        "leading_bosonic_recursion_shorthand_join_verified": true,
+        "full_source_phase_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.2273192360298708,
+      "report_sha256": "221baa571a4425d79ad82312d408a27d1206bc85508f4b9cefdbb98e28047ff5",
+      "log_sha256": "441ace5850142f1fa0dd2021726e541ca0c259c045787d20e81773205e27250c",
+      "payload_sha256": "437f26cb31f455a2c5c2ef2022a49160caa5c6b3540a1e92677a8aeba61e3b88",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "index_checks": 56320,
+        "index_residuals": 0,
+        "polynomial_checks": 226875,
+        "recursion_residuals": 0,
+        "intermediate_residuals": 0,
+        "wrong_index_controls": 1760,
+        "wrong_metric_controls": 1100,
+        "coefficient_mutation_detected": 1,
+        "leading_bosonic_recursion_shorthand_join_verified": true,
+        "full_source_phase_join_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/published_leading_recursion_index_audit_v1.cu": "085f1d9b91ca4383739b0dd2955b23bf1afd612950309822f1cc1c4b35dded52",
+    "results/published_leading_recursion_index_audit_v1/probe": "98a0b712045b7d4bf20b3fd2ce7f07e9f3851b5dbc2799e7411f358168c26b4b",
+    "scripts/run_published_leading_recursion_index_audit_v1.py": "c08009de385d4b7f153cc7d77f4789051b7cda65b0427b62b75733f75b2fb604",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/published_source_clifford_join_v2/device.json.bin": "601fa0a4d2eb44778e211d8485b48654f18f5ce748e2f6e9984fe992ac76b01f",
+    "results/first_momentum_boson_coaction_inventory_v1/sealed_report.json": "5de1e24c56ce302a390b9df9a3f64a596a6aa0aad28364d2c5092d5cb29c8463",
+    "cuda/published_source_typed_gamma_dictionary_shared_v1.cuh": "9f8bc203055020a4d114dbcafc9f4bd29a6169b6a74f7171aec2ca162e5fd3b9",
+    "cuda/published_source_clifford_join_shared_v2.cuh": "dbf8bb4a8bb3afa78154b6804dd3f462076b56f57826261d26388697fcf58f71",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1"
+  },
+  "typed_source_gamma_dictionary_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

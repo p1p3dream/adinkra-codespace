@@ -1,0 +1,90 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/theta7_residual_sparse.json.gz": "975bf2ef68f05071418d9f5e49ec0fb8481fa174a02788196ddb7b6ce19e484d",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_structural_support.json": "010231e84fc772d9d6f6e3337d88a607432888f4fccc61ebdd76524170845076"
+  },
+  "negative_support_canary": {
+    "added_action_channel": [
+      2,
+      16,
+      21
+    ],
+    "detected": true,
+    "k": 2,
+    "label": "36",
+    "target_coordinate": [
+      2,
+      16,
+      2056192
+    ]
+  },
+  "operator_action_channels": {
+    "126": 5632,
+    "36": 3872,
+    "84": 5280
+  },
+  "passed": true,
+  "positive_support_canaries": {
+    "2/84": [
+      2,
+      16,
+      2056192,
+      21
+    ],
+    "3/126": [
+      0,
+      16,
+      1011712,
+      20
+    ],
+    "3/36": [
+      0,
+      16,
+      1011712,
+      21
+    ],
+    "4/84": [
+      0,
+      0,
+      483712,
+      19
+    ],
+    "5/126": [
+      0,
+      0,
+      483712,
+      0
+    ],
+    "5/36": [
+      0,
+      0,
+      483712,
+      3
+    ]
+  },
+  "possible_residual_coordinates": {
+    "2": {
+      "126": 0,
+      "36": 0,
+      "84": 182208
+    },
+    "3": {
+      "126": 651664,
+      "36": 651664,
+      "84": 0
+    },
+    "4": {
+      "126": 0,
+      "36": 0,
+      "84": 538928
+    },
+    "5": {
+      "126": 69472,
+      "36": 69472,
+      "84": 0
+    }
+  },
+  "residual_rows": 721136,
+  "schema": "direct-splitting-fourform330-theta8-structural-support-independent-audit-v1",
+  "scope": "Independent full existing-residual-coordinate support count using directly rebuilt projected P320 matrices, k/external parity and source-deletion bit rule. Zero support excludes only projection on the existing theta-seven residual coordinates; off-support spill and full theta-eight lift remain open."
+}

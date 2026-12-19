@@ -1,0 +1,68 @@
+{
+  "complete_joint_gauge_inputs_scanned": 1024,
+  "deduction": "The unique fixed-pair hook return admits one additional gamma2 source direction whose return is gauge-valued, even though the source itself is not zero. This is a necessary hook-target condition, not a full auxiliary gauge graph.",
+  "exact_composite_gauge_kernel_dimension": 5,
+  "exact_composite_gauge_response_rank": 2,
+  "extra_non_strict_kernel_line_H1_H2_H3_F1_F2_F3_V": [
+    "-8/7",
+    "36/35",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0"
+  ],
+  "fixed_new_return_charge": [
+    0,
+    0
+  ],
+  "hook_target_gauge_rank": 55,
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_gamma2_aa_span.json": "aa3b2feb48ad727e4196dec3798edc32748239d9dd28778d14a9dd26417eb7be",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_gamma2_completeness.json": "be98b725d2dfc3394b176d5a8cc66c85df3b3a120e360458344a66956d6655e3"
+  },
+  "minor_H1_H2": "-224000/27",
+  "momentum": "e0",
+  "passed": true,
+  "rank_lower_bound": 2,
+  "rank_upper_bound": 2,
+  "rank_upper_bound_reason": "All 1024 joint-gauge generators and every hook quotient coordinate were scanned exactly.",
+  "two_quotient_response_witnesses": [
+    {
+      "X_charge": 0,
+      "gauge_spinor": 0,
+      "seven_channel_response": [
+        "-360",
+        "-400",
+        "-40",
+        "0",
+        "0",
+        "0",
+        "-40/3"
+      ],
+      "target_hook_coord": [
+        1,
+        0,
+        10
+      ]
+    },
+    {
+      "X_charge": 0,
+      "gauge_spinor": 0,
+      "seven_channel_response": [
+        "-12800/27",
+        "-13600/27",
+        "-800/27",
+        "-640/27",
+        "-560/27",
+        "80/27",
+        "0"
+      ],
+      "target_hook_coord": [
+        1,
+        1,
+        10
+      ]
+    }
+  ]
+}

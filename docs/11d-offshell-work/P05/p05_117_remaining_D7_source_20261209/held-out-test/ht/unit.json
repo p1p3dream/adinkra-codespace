@@ -1,0 +1,19 @@
+{
+ "schema":"p05-held-unit-once/v1","label":"h(t)","tuples":[[1,180,30,49023]],"prime":65521,"ell_order":-2,
+ "frozen13_sha":"b12ca6fd9e9388b34c9739e3febca50355346f7ce8d9ba113457d269d2d0dcf6",
+ "expression":"raw14(t) + additive_c14_original_weights dot old(t)",
+ "operands":[
+ {"label":"raw14(t)","scalar_weight":1,"normalized_stencil_sha":"fb1b005b96ec76f4bb87518f60ebef2a3de3446725024c01e5c2ec8b18898bbc","source_receipt_sha":"9a594d1addb40c8b9257dc9ad82e059327a151e0f38454a13d8b71a3c5ffd4a8"},
+ {"label":"additive old(t)","scalar_weight":1,"original_weights":[17088,12183,52647,37103,26510,23925,14550,25342,36067,23318,23265,17954,55688],"normalized_stencil_sha":"a074e70620c0eacad7e5d2dd7a365dd5b0a96358d51998244159fc0af3399203","source_receipt_sha":"64973aa013d54ab9ffe1214eb2e556798541a2e2338f2cdb6c413acb19fa5e05"}],
+ "full_normalized_stencil_sha":"e72173451a3bcf4cbdefdc815c260a7ba60fac76a83977b14b8cd74b0bc9b526","full_normalized_stencil_rows":916051,
+ "full_stencil_logical_sha":"1a2ea448a58e06e9b6e2fdc99a764470fafdac7212f24cf2cdd8dba1d9668b57",
+ "full_stencil_receipt_sha":"da2d6176dbb1146bb2d949f45bfa2f8bb08ccd0bc422e7c719dbf902af29a4cb",
+ "quotient_sha":"6bf533e887bbe43caad0c30d570e1e6d89ba095ba0ca10eb2169696bb5304722",
+ "residual_sha":"93dc1af5b30a4e666a8792f91e1d73e4c96fc6547af669bf5d48a291446f5760","residual_addresses":3828,
+ "affine_constant":52326,"authenticated_mask_slots":105512,"new_native_visits_upper":422048,
+ "historical_cache_sha":"5e28e1fae02093d742d92ae7fff1b3cb7afec045413746ddb7601f864af23491",
+ "sector_pins_sha":"5b9ea7008df29823c6ead919856997533a54287f2f2a88a328bfec14cb2506e7",
+ "overlay_sha":"2d38d18e9a8521b4aaa121b520e2ef08ec7720542b6f2b3c7af59af84bcfe16a",
+ "eligibility":"residual only, awaits independent quotient/compiler and explicit authorization; no physical run by cache lane",
+ "dedup_scope":"all available per-address archived raw b0..12 and admitted lower10..12; historic h(s)=841 scalar is not per-address evidence and never reread"
+}

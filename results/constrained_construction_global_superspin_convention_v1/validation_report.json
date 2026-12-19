@@ -1,0 +1,50 @@
+{
+  "schema": "constrained-construction-global-superspin-convention-validation-v1",
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.36073042399948463,
+      "report_sha256": "48b0a38bd245fa69aed38f3f2db1ef9f46e00cdc85dd254b5f8e26d570ab2d9c",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "da04fd8bdddd40d6610abb64f6fc6f93cbb153911faf1295769529db0e8ea961"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.295339000003878,
+      "report_sha256": "48b0a38bd245fa69aed38f3f2db1ef9f46e00cdc85dd254b5f8e26d570ab2d9c",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "da04fd8bdddd40d6610abb64f6fc6f93cbb153911faf1295769529db0e8ea961"
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.1932967120083049,
+      "report_sha256": "48b0a38bd245fa69aed38f3f2db1ef9f46e00cdc85dd254b5f8e26d570ab2d9c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "da04fd8bdddd40d6610abb64f6fc6f93cbb153911faf1295769529db0e8ea961"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.21150773798581213,
+      "report_sha256": "48b0a38bd245fa69aed38f3f2db1ef9f46e00cdc85dd254b5f8e26d570ab2d9c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "da04fd8bdddd40d6610abb64f6fc6f93cbb153911faf1295769529db0e8ea961"
+    }
+  ],
+  "negative_controls": 73920,
+  "bad": 0,
+  "clifford_checks": 123904,
+  "source_metric_checks": 11264,
+  "gamma3_antisymmetry_checks": 168960,
+  "covariance_checks": 1858560,
+  "wedge_pivot_checks": 2025,
+  "wedge_kernel_checks": 1650,
+  "slash_rank": 16,
+  "delta_QQ_coefficient": "+1/48",
+  "wedge_rank": 45,
+  "wedge_kernel_dimension": 10,
+  "transverse_rotation_components": 36,
+  "null_rotation_components": 9,
+  "joint_kernel_on_actual_image_computed": false,
+  "off_shell_irreducibility_proved": false
+}

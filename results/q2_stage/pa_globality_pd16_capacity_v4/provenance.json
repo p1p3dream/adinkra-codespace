@@ -1,0 +1,21 @@
+{
+  "reason": "The 33492-column sketch overlapped transient source memory and exhausted VRAM even with two-endpoint shards.",
+  "binary_sha256": "31855f6405f04e235addb6fa387925808929216ccc8e7a9922680d626643c1e0",
+  "compile_definitions": [
+    "PA_PROJECTOR_MAX_DOMAIN=40000",
+    "PA_ENDPOINT_SHARD_SIZE=2",
+    "PA_STREAM_SKETCH_SLABS=1"
+  ],
+  "changes": [
+    "GPU constructs one exact sketch slab after each source shard is built.",
+    "Host transports unmodified coefficients through a bounded 64 MiB buffer to a temporary disk spool. No coefficient arithmetic runs on host.",
+    "After source construction completes, the exact full sketch is loaded onto GPU for unchanged three-prime selection, reconstruction, and replay.",
+    "Spool length, descriptor ordering, column coverage, read/write/flush errors and disk space are checked."
+  ],
+  "validation": "run_regressions.py compares complete mathematical headers and payloads against resident-sketch v3 fixtures for ordinals 1,2,36. Memory and timing telemetry excluded.",
+  "source_hashes": {
+    "results/q2_stage/pa_globality_pd16_capacity_v4/common_parent_q1_pa_globality_streamed_source_projectors_cuda.cu": "998b8033eebf7d3e6a3ad95e9af69ce43fd0162eed9773da53a7eb7625de9716",
+    "results/q2_stage/pa_globality_pd16_capacity_v4/source_support/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "results/q2_stage/pa_globality_pd16_capacity_v4/source_support/common_parent_q1_source_spinor_dag_cuda.cu": "87bc7b70fab3f7965b917c76a12af4142920079cb55e6fb1a24742e206b39c1c"
+  }
+}

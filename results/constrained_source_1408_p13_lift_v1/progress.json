@@ -1,0 +1,341 @@
+{
+  "state": "stage_passed",
+  "completed": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.6580125429900363,
+      "report_sha256": "bcb9fbaa775bd4237d9204b5af0bdb05f89e0f7f6cf990861ad79c907435c5ac",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "5d105263a460308836e904c6b09aaa7c2f227c4ca6aa5e6726d8234e4107f13b",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "lambda_bad": 0,
+        "highest_bad": 0,
+        "gather_bad": 0,
+        "pair_bad": 0,
+        "control_bad": 0,
+        "wedge_checks": 665756,
+        "lambda_checks": 665756,
+        "highest_checks": 2462260,
+        "weyl_pair_checks": 413594,
+        "stages": [
+          {
+            "degree": 13,
+            "nonzero": 145065,
+            "max_coefficient": 9900
+          },
+          {
+            "degree": 15,
+            "nonzero": 244040,
+            "max_coefficient": 9900
+          },
+          {
+            "degree": 17,
+            "nonzero": 244040,
+            "max_coefficient": 19800
+          },
+          {
+            "degree": 19,
+            "nonzero": 145065,
+            "max_coefficient": 59400
+          }
+        ],
+        "tests": [
+          {
+            "degree": 17,
+            "dot": [
+              0,
+              0
+            ],
+            "invariant_pair": [
+              0,
+              0
+            ],
+            "changed_dot": [
+              -230400,
+              0
+            ],
+            "selected_coordinate": 4,
+            "nonzero_terms": 139077,
+            "source_checks": 293816
+          },
+          {
+            "degree": 19,
+            "dot": [
+              0,
+              0
+            ],
+            "invariant_pair": [
+              0,
+              0
+            ],
+            "changed_dot": [
+              0,
+              614400
+            ],
+            "selected_coordinate": 1,
+            "nonzero_terms": 66476,
+            "source_checks": 293816
+          }
+        ],
+        "physical1408_normalization_joined": false,
+        "equals_existing560_row_on_source": false,
+        "gauge_quotient_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.4526023479993455,
+      "report_sha256": "bcb9fbaa775bd4237d9204b5af0bdb05f89e0f7f6cf990861ad79c907435c5ac",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "5d105263a460308836e904c6b09aaa7c2f227c4ca6aa5e6726d8234e4107f13b",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "lambda_bad": 0,
+        "highest_bad": 0,
+        "gather_bad": 0,
+        "pair_bad": 0,
+        "control_bad": 0,
+        "wedge_checks": 665756,
+        "lambda_checks": 665756,
+        "highest_checks": 2462260,
+        "weyl_pair_checks": 413594,
+        "stages": [
+          {
+            "degree": 13,
+            "nonzero": 145065,
+            "max_coefficient": 9900
+          },
+          {
+            "degree": 15,
+            "nonzero": 244040,
+            "max_coefficient": 9900
+          },
+          {
+            "degree": 17,
+            "nonzero": 244040,
+            "max_coefficient": 19800
+          },
+          {
+            "degree": 19,
+            "nonzero": 145065,
+            "max_coefficient": 59400
+          }
+        ],
+        "tests": [
+          {
+            "degree": 17,
+            "dot": [
+              0,
+              0
+            ],
+            "invariant_pair": [
+              0,
+              0
+            ],
+            "changed_dot": [
+              -230400,
+              0
+            ],
+            "selected_coordinate": 4,
+            "nonzero_terms": 139077,
+            "source_checks": 293816
+          },
+          {
+            "degree": 19,
+            "dot": [
+              0,
+              0
+            ],
+            "invariant_pair": [
+              0,
+              0
+            ],
+            "changed_dot": [
+              0,
+              614400
+            ],
+            "selected_coordinate": 1,
+            "nonzero_terms": 66476,
+            "source_checks": 293816
+          }
+        ],
+        "physical1408_normalization_joined": false,
+        "equals_existing560_row_on_source": false,
+        "gauge_quotient_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.20765706797828898,
+      "report_sha256": "bcb9fbaa775bd4237d9204b5af0bdb05f89e0f7f6cf990861ad79c907435c5ac",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "5d105263a460308836e904c6b09aaa7c2f227c4ca6aa5e6726d8234e4107f13b",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "lambda_bad": 0,
+        "highest_bad": 0,
+        "gather_bad": 0,
+        "pair_bad": 0,
+        "control_bad": 0,
+        "wedge_checks": 665756,
+        "lambda_checks": 665756,
+        "highest_checks": 2462260,
+        "weyl_pair_checks": 413594,
+        "stages": [
+          {
+            "degree": 13,
+            "nonzero": 145065,
+            "max_coefficient": 9900
+          },
+          {
+            "degree": 15,
+            "nonzero": 244040,
+            "max_coefficient": 9900
+          },
+          {
+            "degree": 17,
+            "nonzero": 244040,
+            "max_coefficient": 19800
+          },
+          {
+            "degree": 19,
+            "nonzero": 145065,
+            "max_coefficient": 59400
+          }
+        ],
+        "tests": [
+          {
+            "degree": 17,
+            "dot": [
+              0,
+              0
+            ],
+            "invariant_pair": [
+              0,
+              0
+            ],
+            "changed_dot": [
+              -230400,
+              0
+            ],
+            "selected_coordinate": 4,
+            "nonzero_terms": 139077,
+            "source_checks": 293816
+          },
+          {
+            "degree": 19,
+            "dot": [
+              0,
+              0
+            ],
+            "invariant_pair": [
+              0,
+              0
+            ],
+            "changed_dot": [
+              0,
+              614400
+            ],
+            "selected_coordinate": 1,
+            "nonzero_terms": 66476,
+            "source_checks": 293816
+          }
+        ],
+        "physical1408_normalization_joined": false,
+        "equals_existing560_row_on_source": false,
+        "gauge_quotient_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.23066357296193019,
+      "report_sha256": "bcb9fbaa775bd4237d9204b5af0bdb05f89e0f7f6cf990861ad79c907435c5ac",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "5d105263a460308836e904c6b09aaa7c2f227c4ca6aa5e6726d8234e4107f13b",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "lambda_bad": 0,
+        "highest_bad": 0,
+        "gather_bad": 0,
+        "pair_bad": 0,
+        "control_bad": 0,
+        "wedge_checks": 665756,
+        "lambda_checks": 665756,
+        "highest_checks": 2462260,
+        "weyl_pair_checks": 413594,
+        "stages": [
+          {
+            "degree": 13,
+            "nonzero": 145065,
+            "max_coefficient": 9900
+          },
+          {
+            "degree": 15,
+            "nonzero": 244040,
+            "max_coefficient": 9900
+          },
+          {
+            "degree": 17,
+            "nonzero": 244040,
+            "max_coefficient": 19800
+          },
+          {
+            "degree": 19,
+            "nonzero": 145065,
+            "max_coefficient": 59400
+          }
+        ],
+        "tests": [
+          {
+            "degree": 17,
+            "dot": [
+              0,
+              0
+            ],
+            "invariant_pair": [
+              0,
+              0
+            ],
+            "changed_dot": [
+              -230400,
+              0
+            ],
+            "selected_coordinate": 4,
+            "nonzero_terms": 139077,
+            "source_checks": 293816
+          },
+          {
+            "degree": 19,
+            "dot": [
+              0,
+              0
+            ],
+            "invariant_pair": [
+              0,
+              0
+            ],
+            "changed_dot": [
+              0,
+              614400
+            ],
+            "selected_coordinate": 1,
+            "nonzero_terms": 66476,
+            "source_checks": 293816
+          }
+        ],
+        "physical1408_normalization_joined": false,
+        "equals_existing560_row_on_source": false,
+        "gauge_quotient_constructed": false,
+        "irreducibility_proved": false
+      }
+    }
+  ]
+}

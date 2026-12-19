@@ -1,0 +1,11 @@
+# Independent grade-eight H2 charge and full-entry dual
+
+Use node 0 of the pinned Jhat.checked.tsv in the marked low-creator Fock frame. Decode the ascending antisymmetrized grade-eight coefficients with denominator 2097152. At raw Γ0, q=1, so this is J=Jhat/q there; rescaling the axis to physical squared length −2 cancels between the quadratic numerator and q.
+
+Direct reconstruction gives ordinary normalized trace norm 546 and orthogonality to I, K and Ω. Literal paired top-wedge adjoint is + for both shifts; the wrong sign fails 656 nonzero comparisons. Signed active double commutator gives ΔJ=32J and rejects an unsigned H. The full-even dual reads tr_norm(J Z)/546. For divided charge coefficients C_i=[S_i,Z] on the equal null active frame, the charge dual reads −Σ tr_norm([S^i,J] C_i)/(32·546), with S^i=h_i S_(15−i). TSV columns use literal out/in and local active label.
+
+For native low S0 (raw active label16), the single **charge** entry [out61,in90] is Z[60,90]−Z[61,91] with responses (Ω,K,J)=(0,0,12); it also annihilates scalars. If the signed residual has coefficient 2d5 of J, the entry is 24d5. There is no single even off-diagonal cell pure J against both K and Ω. The independent K witness S0[out22,in24]=−Z[22,25] responds by (0,2,0).
+
+With the actual count law, fifth order has at most ten directional replacements. A grade-eight projection forces eight common left legs with at most two directional spectators. On a nonnull fixed axis the eight legs pull through the co-rotating test with q^4 and the even Spin axis-stabilizer action. That action fixes the equivariant test; full-sphere Harm4 is orthogonal to constant and quadratic spectators. A ten-left contraction to grade eight supplies q times an axis-independent signed H pairing instead of spectators, and a scalar normal correction also supplies q only. Pure grade ten has grade-six character by Clifford duality and no allowed even angular harmonic. These exclusions justify the raw entry isolation only with the same compensated multiplicity Reynolds, full compact-scalar cochain and common frames; a frozen left detector would not.
+
+Build cargo build --release --offline; executable arguments JHAT_CHECKED_TSV THIRD_KHAT_TSV OMEGA_NATIVE_TSV. All three SHA-256 digests checked internally. No seed data, physical coefficient or prior jet read.

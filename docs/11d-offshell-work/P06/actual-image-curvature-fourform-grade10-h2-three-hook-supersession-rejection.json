@@ -1,0 +1,19 @@
+{
+  "corrected_four_source_gate_sha256": "cc8055f316f4e9f6b1ff5ba66f4d9292e4f97d2039a71e1211984454bed8de22",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h0-h2-exact-height-correction-v2.json": "3f34790cf0a10ec39d95ab4e8f77e5b1dceebacf58e708025398f1824d1fcce1",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h2-complete-four-source-dual-target.json": "84c282ddddf932a96dba675b70b01be9d39b34802f78f5f7f796bd0583a0776c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h2-complete-four-source-necessary-gate-v2.json": "cc8055f316f4e9f6b1ff5ba66f4d9292e4f97d2039a71e1211984454bed8de22",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h2-filtered-height-inventory.json": "3e86a908f82dda7500ac750d855b2e5dc8658f60336bdd3f1bd4d1cdb6f26f0c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-h2-three-hook-necessary-gate.json": "33dca33ccbfbe79259bae5309cba61389f6892a2e0e6b69ca12ce717aaedc05a"
+  },
+  "old_three_source_gate_sha256": "33dca33ccbfbe79259bae5309cba61389f6892a2e0e6b69ca12ce717aaedc05a",
+  "old_three_source_height_sha256": "3e86a908f82dda7500ac750d855b2e5dc8658f60336bdd3f1bd4d1cdb6f26f0c",
+  "passed": false,
+  "reason": "The old h2 height receipt omitted the actual fourth h2 source, s-dressed q7 theta24 30010, because the archived generic formula double counted s dressing. A nonzero three-column minor does not force three coefficients to zero in a four-source family.",
+  "schema": "p06-grade10-h2-three-hook-supersession-rejection-v1",
+  "scope": "Historical rejection and supersession only. The corrected four-source gate still requires independent source and target replay before promotion.",
+  "status": "SUPERSEDED_INCOMPLETE_SOURCE_INVENTORY",
+  "valid_all_source_coefficient_inference": false,
+  "valid_three_source_arithmetic_submatrix": true
+}

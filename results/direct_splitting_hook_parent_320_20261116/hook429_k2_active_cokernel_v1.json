@@ -1,0 +1,31 @@
+{
+  "boundary": "This functional is a potential obstruction to an s-linear lower-degree correction of a degree-three head. No degree-three-to-two contraction has yet been paired with it. Its existence alone does not obstruct regular lifting or prove a physical image.",
+  "exact_functional_times_matrix_zero": true,
+  "exact_rank": 15,
+  "independent_modular_ranks": {
+    "65521": 15,
+    "65537": 15
+  },
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_active_diagonal_v1.json": "8b7def03f7451395d0193cdf5b5562c38d7773bb368d50c806f49b17b5c88ae3",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_band_index_v1.json": "0d85d3fbe76a18b0006f3e92635fe7c5212ea4f5cd25ca2a241347ec622d5538",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k2_active_factor_v1.json": "b67005156c84729bd99beec13faef00609290cb5f514e2e32908aee9d8a25f02",
+    "scripts/offshell11/certify_hook429_k2_active_cokernel_v1.py": "50aa3d98a7746ccb088eccf9ad9ca16c0056d7d37ad9f3e58a1c7d3c770d9c17"
+  },
+  "left_cokernel_functional": [
+    [
+      12,
+      1,
+      1,
+      0,
+      1
+    ]
+  ],
+  "matrix_shape": [
+    16,
+    29
+  ],
+  "passed": true,
+  "proof": "The archived old 16-by-13 degree-two active block and the certified hook 16-by-16 block are joined in the common target order. Exact Gaussian-rational elimination gives rank 15 and a one-dimensional left kernel, verified at two Gaussian primes. The displayed primitive functional annihilates every one of the 29 source columns exactly.",
+  "schema": "hook429_k2_active_cokernel_v1"
+}

@@ -1,0 +1,28 @@
+{
+  "chart": "U1234-R5-L1",
+  "field": "Q(i)",
+  "normal_coordinates": 6,
+  "pretarget_equations": {"correction": 7, "amplitude": 3},
+  "pretarget_slimgb_input": "rank1-U1234-R5-L1-pretarget-slimgb.sing",
+  "pretarget_slimgb_sha256": "42aa30ad5a41b3bc86d6cae8c5c8589b7c92825678917fe3ffe745601085e9cf",
+  "pretarget_sba_input": "rank1-U1234-R5-L1-pretarget-sba.sing",
+  "pretarget_sba_sha256": "617bdf5077e1214ebb265a21f002297c85553e7944f88bc51acbb3de9d64a9ca",
+  "slimgb": {
+    "sample_count": 86,
+    "gmp_integer_multiplication_samples": 84,
+    "sample_peak_physical_footprint_display": "3.5G",
+    "last_completed_marker": "3M[100,bbbbbbbbbbbbbbbbbbbbbbbb100](70085)",
+    "basis_returned": false
+  },
+  "sba": {
+    "wall_seconds": 58.29,
+    "user_cpu_seconds": 56.50,
+    "system_cpu_seconds": 1.61,
+    "peak_footprint_bytes": 13320070840,
+    "sample_count": 86,
+    "syzCriterionInc_samples": 44,
+    "stopped_after_progress_check": true,
+    "basis_returned": false
+  },
+  "qualification": "Exact identical-ideal engine comparison, not a normal dimension, unit, survivor, or binary coefficient-rank test."
+}

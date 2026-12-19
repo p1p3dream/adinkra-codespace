@@ -1,0 +1,59 @@
+{
+  "boundary": "Exact nonzero and gamma-trace-zero canaries in the pinned physical gamma frame. This is not the source-superfield derivative or normalized scalar matrix.",
+  "input_sha256": {
+    "results/direct_splitting_hook_parent_320_20261116/channels_v1.json": "84a2401b82f153ffd161165b0529b42dc4f5a74db530efdf41081b1d358f5b28",
+    "scripts/offshell11/certify_hook_parent_320_physical_gamma_canary_v1.py": "8b11d56e9b5bd3ab12d5af32bb0000e3a1d71ce60a9d63bdd1bfc8dbe60d764f",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_gamma_trace_identity_v1.py": "14cf9be6429c4fd19d58a7b32a8cdef44a617a4e9d00bf065ac3554628b63009",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_jet_witness.py": "29fa56131dfa08be6bab80c772ed9aca7e42190012b4e29a48c670cc16d6099d"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "gamma_trace_nonzero_cells": 0,
+      "hook_form_degree": 2,
+      "nonzero_operator_cells": 64,
+      "spatial_hook_form_slots": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "spatial_hook_vector_slots": [
+        2,
+        3
+      ],
+      "wrong_sign_mutation_trace_nonzero_cells": 32
+    },
+    {
+      "gamma_trace_nonzero_cells": 0,
+      "hook_form_degree": 5,
+      "nonzero_operator_cells": 64,
+      "spatial_hook_form_slots": [
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "spatial_hook_vector_slots": [
+        2,
+        3
+      ],
+      "wrong_sign_mutation_trace_nonzero_cells": 32
+    }
+  ],
+  "schema": "hook-parent-320-physical-gamma-canary-v1"
+}

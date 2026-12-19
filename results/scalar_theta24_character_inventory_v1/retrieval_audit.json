@@ -1,0 +1,71 @@
+{
+  "schema": "supersymmetry-certificate-retrieval-audit-v1",
+  "passed": true,
+  "report_sha256": "bb50b39bae9bd21a555f490b1e8bb9414633c73457e2f12fca1bc9bb77ca324b",
+  "binary_sha256": "a50b0b0cf41ff1b2178778d8576b136a994f05ec1d6a651f0108d458d25d7843",
+  "verified_artifacts": [
+    {
+      "path": "cuda/scalar_theta24_character_inventory.cu",
+      "sha256": "ecd23f42a7df8ece631a3c41c2e4a2b1ecf7d7f69927ee503da0efe2f44ed13c"
+    },
+    {
+      "path": "scripts/run_scalar_theta24_character_inventory.sh",
+      "sha256": "08d2d753bb825b62b1fe9826bd093df662153cfdfba8beb9290fdd8e51f2fdf0"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/device_report.json",
+      "sha256": "de7af948f0bfbe6022c7255eba6acf5ab2a42da196c27c529528f0749089ed3d"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/device_report.json.bin",
+      "sha256": "b7672788dd0cd3622a753c823280eeb7d97c08ede0ba31a82f2239560a9a9cdf"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/replay_report.json",
+      "sha256": "de7af948f0bfbe6022c7255eba6acf5ab2a42da196c27c529528f0749089ed3d"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/replay_report.json.bin",
+      "sha256": "b7672788dd0cd3622a753c823280eeb7d97c08ede0ba31a82f2239560a9a9cdf"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/memcheck_report.json",
+      "sha256": "de7af948f0bfbe6022c7255eba6acf5ab2a42da196c27c529528f0749089ed3d"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/memcheck.log",
+      "sha256": "e581719d953b31c096a4220036c896edf115d6fed9560584ca456437557ecd74"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/memcheck_report.json.bin",
+      "sha256": "b7672788dd0cd3622a753c823280eeb7d97c08ede0ba31a82f2239560a9a9cdf"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/solver_racecheck_report.json",
+      "sha256": "de7af948f0bfbe6022c7255eba6acf5ab2a42da196c27c529528f0749089ed3d"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/solver_racecheck.log",
+      "sha256": "4a95789e473c1fffd85a29b1aa5dc275b8fffc00fbca9e7875b29acf3068f107"
+    },
+    {
+      "path": "results/scalar_theta24_character_inventory_v1/solver_racecheck_report.json.bin",
+      "sha256": "b7672788dd0cd3622a753c823280eeb7d97c08ede0ba31a82f2239560a9a9cdf"
+    }
+  ],
+  "sanitizer": [
+    {
+      "tool": "memcheck",
+      "log_sha256": "e581719d953b31c096a4220036c896edf115d6fed9560584ca456437557ecd74",
+      "report_sha256": "de7af948f0bfbe6022c7255eba6acf5ab2a42da196c27c529528f0749089ed3d",
+      "scope": "full replay"
+    },
+    {
+      "tool": "solver_racecheck",
+      "log_sha256": "4a95789e473c1fffd85a29b1aa5dc275b8fffc00fbca9e7875b29acf3068f107",
+      "report_sha256": "de7af948f0bfbe6022c7255eba6acf5ab2a42da196c27c529528f0749089ed3d",
+      "scope": "Full replay of all custom kernels; no vendor algebra kernels."
+    }
+  ],
+  "boundary": "Integrity and exact-replay audit. Mathematical scope remains the scope of each receipt and its accompanying proof."
+}

@@ -1,0 +1,103 @@
+{
+  "common_integer_source_scale": 1024,
+  "complete_sN0_two_highest_rows": [
+    {
+      "Fhat_row": [
+        "0",
+        "0"
+      ],
+      "sector": "84x128",
+      "split_ket_support": 0
+    },
+    {
+      "Fhat_row": [
+        "0",
+        "0"
+      ],
+      "sector": "128x84",
+      "split_ket_support": 0
+    }
+  ],
+  "details": [
+    {
+      "after_T_support": 108,
+      "common_scale_row": 1779148800,
+      "copy": 1,
+      "direct_term_checks": 105462,
+      "full_Fhat_output": [
+        [
+          27058,
+          1779148800
+        ],
+        [
+          45673,
+          1779148800
+        ]
+      ],
+      "label": "q3",
+      "raw_row": 1779148800
+    },
+    {
+      "after_T_support": 173,
+      "common_scale_row": 41604710400,
+      "copy": 3,
+      "direct_term_checks": 194044,
+      "full_Fhat_output": [
+        [
+          27058,
+          41604710400
+        ],
+        [
+          45673,
+          41604710400
+        ]
+      ],
+      "label": "q3",
+      "raw_row": 41604710400
+    },
+    {
+      "after_T_support": 108,
+      "common_scale_row": 65894400,
+      "copy": 1,
+      "direct_term_checks": 3676,
+      "full_Fhat_output": [
+        [
+          27058,
+          4118400
+        ],
+        [
+          45673,
+          4118400
+        ]
+      ],
+      "label": "q5",
+      "raw_row": 4118400
+    }
+  ],
+  "hook_row": [
+    1779148800,
+    41604710400,
+    65894400
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-hook-target-preflight.json": "3256c315e1bd7c3a2522dc975f170805eff38b91dfb7656f4c184e658b5cf063",
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-total768-highest-physical-sources.json": "b937e8e5bd55b24595d54f83f78d418d161ef20302a8126a62579a767e0b0aae",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "q5_unit_coefficient_mutation": {
+    "common_scale_target_delta": -84480,
+    "mask": 2453668992,
+    "new_coefficient": -779,
+    "old_coefficient": -780,
+    "raw_target_delta": -5280
+  },
+  "schema": "p06-grade16-h3-third-row-target-v1",
+  "scope": "Third common-A' h3 target row and complete s*N0 two-line zero correction. N2 raw weight-basis correction is separately audited; no full selector inference here.",
+  "unit_input_output": [
+    46241,
+    45673
+  ]
+}

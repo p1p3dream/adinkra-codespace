@@ -1,0 +1,44 @@
+{
+  "schema": "p06-grade20-q4-q5-old-relation-rank-v1",
+  "passed": true,
+  "q4_theta28_channels": {
+    "00010": 2,
+    "10002": 1
+  },
+  "q5_theta30_channels": {
+    "00100": 1
+  },
+  "q4_00010_basis": [
+    "(p\u00b2)^2 A",
+    "p\u00b2 P_G A"
+  ],
+  "q4_00010_relation": "At generic nonnull p=z, a transverse A is in ker P_G but (p\u00b2)^2 A=A and its unique theta28 00010 image is nonzero. Hence only p\u00b2 P_G A descends.",
+  "q4_00010_nonzero_source_canary": {
+    "first_cell": 10607,
+    "first_value": -199680,
+    "nonzero_cells": 24128
+  },
+  "q4_10002_basis": "p\u00b2 times the q2 domain 10002 projection, followed by the independent nonzero theta28 target embedding; q4 source and target multiplicities are each one",
+  "q4_10002_source_target_multiplicities": [
+    1,
+    1
+  ],
+  "q4_10002_schur_step": "The nonzero p\u00b2 times q2 domain 10002 projection spans the unique q4 source copy; the independent theta28 target embedding is injective on that irrep. Its nonzero s1 relation coefficient therefore forces the channel coefficient to zero.",
+  "q4_10002_relation": "Along p(s)=v1+s w1, A=v2 wedge v3 wedge v4 wedge v5 lies in ker P_G for every s. The q2 10002 highest overlap at s0 is nonzero, so the q4 source is s times a nonzero series and fails the full polynomial/DVR relation despite vanishing pointwise at s0.",
+  "q5_00100_basis": "(p\u00b2)^2 i_p A = p\u00b2 i_p P_G A by i_p\u00b2=0",
+  "q5_00100_source_target_multiplicities": [
+    1,
+    1
+  ],
+  "q5_result": "unique channel descends and is already a P_G composition",
+  "effective_source_level_descending_dimensions": {
+    "q4": 1,
+    "q5": 1
+  },
+  "scope": "Complete q4/q5 source-level relation test in the scalar parent, conditional on polynomial momentum dependence. Image-only relation descent modulo ker Fhat remains separate.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-parameter-inventory.json": "419319e540e9481d01eefe882a3099ad67f866d0228d1d016eb790aa46595e17",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q2-relation-rank.json": "398fc0591e4e14d7244f673d078de4f0aa81dec1a9d8ecc7038a110589c9edbc",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/seal.json": "81900acdc1d8867f35a011b0fa86598c90daf41bea04f8652aa40c8f61bb408a"
+  }
+}

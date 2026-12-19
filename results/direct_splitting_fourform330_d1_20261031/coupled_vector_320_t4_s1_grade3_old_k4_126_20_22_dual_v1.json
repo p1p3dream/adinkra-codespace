@@ -1,0 +1,39 @@
+{
+  "all_dual_responses_zero": true,
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_grade3_old84_dual_v1.json": "f6fc2d3f6990916192a0d02d6325c3d52594313afd0d0b34de0e87e3ead14236",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_old_transport_k4_126_20_22_v1.json": "4b7b43913a758ada8abdb781f112a1f6350b5727fc7e8f4d43e707b1f969861c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_old_transport_k4_126_20_22_v1.json.gz": "787f94b913ba72ea523868a9c989e3a92814529267cf7727db86a42b4ccef156",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s1_grade3_old_k4_dual_response_v1.py": "09a119d285e92975a5b7d4dd84a75b850a42a8c6371efd366f7b6b12e5d4b8a8"
+  },
+  "boundary": "One exact selected-row functional. A nonzero response permits possible correction; all-zero responses exclude only these channels when combined with the nonzero residual response.",
+  "copies": [
+    20,
+    21
+  ],
+  "dual_terms": 42,
+  "external_type": "126",
+  "passed": true,
+  "responses": [
+    {
+      "branch": "126",
+      "copy": 20,
+      "dual_image_support": 0,
+      "filtered_source_support": 2470,
+      "response": 0,
+      "source_assembly_L1_bound": 110140489728,
+      "target_intermediate_L1_bound": 658616
+    },
+    {
+      "branch": "126",
+      "copy": 21,
+      "dual_image_support": 0,
+      "filtered_source_support": 2857,
+      "response": 0,
+      "source_assembly_L1_bound": 412163309568,
+      "target_intermediate_L1_bound": 1517152
+    }
+  ],
+  "schema": "coupled-vector-320-t4-s1-grade3-old-k4-dual-response-v1"
+}

@@ -1,0 +1,83 @@
+{
+  "schema": "adynkra-pa15-proof-bundle-provenance-v1",
+  "passed": true,
+  "host_hashes_match_device_receipts": true,
+  "all_eight_source_archives_verified_locally": true,
+  "executed_gpu_checks": [
+    "candidate hash,shape,free-column identity,denominator admissibility",
+    "eight archive hashes and complete modular factor-run replay",
+    "restricted rank15 at three primes",
+    "retained minor independent elimination",
+    "duplicate-row mutation rank14 at three primes",
+    "null translation bilinear nonzero and symmetric"
+  ],
+  "expanded_negative_test_script_executed": false,
+  "expanded_test_blocker": "LAN SSH became unreachable after successful completed GPU run",
+  "files": [
+    {
+      "path": "cuda/common_parent_q1_pa_candidate_restriction_cuda.cu",
+      "bytes": 14544,
+      "sha256": "f3657148f65f916f5da1bac2e62430ece1662c90f8c1a8619c75a868831e4ca3"
+    },
+    {
+      "path": "scripts/validate_pa15_restriction.py",
+      "bytes": 5253,
+      "sha256": "97bed7ca0711cd08c7e70ee4d65ca533216ce43d3c357f44c939fb97fe6898a6"
+    },
+    {
+      "path": "docs/adynkra-11d-pa15-global-zero-exclusion-20260908.md",
+      "bytes": 7777,
+      "sha256": "ffdb5e6bd672394a91a0bdcc955a46fdf1a920077e2bdabc21a35d8b37955e68"
+    },
+    {
+      "path": "results/pa15_restriction_v1/degree17_exact_kernel_candidate_v2.bin",
+      "bytes": 21704,
+      "sha256": "2f008f49e78fa0e0f7615d60948e1ab31a5a11e38653d81fbfdc419309034707"
+    },
+    {
+      "path": "results/pa15_restriction_v1/restrict_gpu",
+      "bytes": 1361080,
+      "sha256": "b5b300b30b8cff15d34f6550e59e776f37cef0db0b0f9382c0c3ba46ff1fb793"
+    },
+    {
+      "path": "results/pa15_restriction_v1/archives.tsv",
+      "bytes": 1174,
+      "sha256": "2560852e2d309e57532b88a74dcb44f183ed84188e5677148b6d3915c66f9d3e"
+    },
+    {
+      "path": "results/pa15_restriction_v1/restricted.bin",
+      "bytes": 11544,
+      "sha256": "47441a9249063a15406866dc7a61c33c23683c845af825ce0bde103f5ac920f4"
+    },
+    {
+      "path": "results/pa15_restriction_v1/adynkra_11d_superderivative_normal_form.json",
+      "bytes": 1394,
+      "sha256": "c6707ffd207c7caaa99a1e15ad5677b80f2702f70502d0afb3f5639383fffff5"
+    },
+    {
+      "path": "results/pa15_restriction_v1/adynkra_11d_common_parent_q1_pa_degree17_exact_image_kernel_gpu_v2.json",
+      "bytes": 7328,
+      "sha256": "4878ddd3570fa7a4acbb7361029558ee466cdcc72be5b888ae89bc94b1b102a9"
+    },
+    {
+      "path": "results/pa15_restriction_v1/adynkra_11d_common_parent_q1_pa_degree17_exact_kernel_candidate_gpu_v2.json",
+      "bytes": 1615,
+      "sha256": "ee957cb03471a0fc8a1646cf988c98a813d5827ebd79027ffe8d80da80bd1cc1"
+    },
+    {
+      "path": "results/pa15_restriction_v1/restricted.json",
+      "bytes": 4186,
+      "sha256": "dace532ec5ec0891d89ef005bf23fd7f667f22afd5b652e2aa907a743c2d884d"
+    },
+    {
+      "path": "results/pa15_restriction_v1/adynkra_11d_common_parent_q1_full_lossless_replay_v2.json",
+      "bytes": 1386850,
+      "sha256": "6edbcb70f6d4738c5ff1403539855f57e6faa15f5f2428472d57a4db588747ae"
+    },
+    {
+      "path": "results/pa15_restriction_v1/source_support/common_parent_q2_coefficient_readiness_cuda.cu",
+      "bytes": 11140,
+      "sha256": "84602c1db7a09413f41190a4f527ab1a4d401a400c34922dd2461042e379013a"
+    }
+  ]
+}

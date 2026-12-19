@@ -1,0 +1,105 @@
+{
+  "command": "adynkra-11d-second-momentum-gpu-fx",
+  "cpu_parity_terms": 128,
+  "device": 0,
+  "elapsed_seconds": 366.180809771,
+  "error": null,
+  "event": "terminal",
+  "global_column_ordinal": 74,
+  "gpu_batches": {
+    "average_batch_milliseconds": 228.9145566929134,
+    "completed": 1270,
+    "last_batch_milliseconds": 310.167,
+    "last_stage_milliseconds": {
+      "contract": 231.945,
+      "download": 0.211,
+      "reduce": 0.027,
+      "sort": 77.33,
+      "upload": 0.654
+    },
+    "total_batch_milliseconds": 290721.487,
+    "total_stage_milliseconds": {
+      "contract": 222341.528,
+      "download": 245.069,
+      "reduce": 523.507,
+      "sort": 66756.539,
+      "upload": 854.844
+    }
+  },
+  "heartbeat_interval_seconds": 5,
+  "local_column_ordinal": 12,
+  "message": "received termination signal 15",
+  "paths": {
+    "binary_output_path": "/workspace/adynkra-b300-parallel/output/column74/second_momentum_30001_column_74_p1073741783.bin",
+    "output_directory": "/workspace/adynkra-b300-parallel/output/column74",
+    "report_output_path": "/workspace/adynkra-b300-parallel/output/column74/second_momentum_30001_column_74_p1073741783.json",
+    "status_snapshot_path": "/workspace/adynkra-b300-parallel/output/column74/status.json"
+  },
+  "phase": "terminal",
+  "phase_elapsed_seconds": 0.000024829,
+  "pid": 4333,
+  "prime": 1073741783,
+  "progress": {
+    "batches_flushed": 1270,
+    "columns_completed": 0,
+    "columns_total": 1,
+    "gpu_batches_completed": 1270,
+    "gpu_batches_total": null,
+    "prime_index": 0,
+    "primes_completed": 0,
+    "primes_total": 1
+  },
+  "resources": {
+    "gpu": {
+      "available": true,
+      "device_name": "NVIDIA B300 SXM6 AC",
+      "gpu_utilization_percent": 100,
+      "memory_free_bytes": 275758710784,
+      "memory_used_bytes": 11670650880,
+      "memory_utilization_percent": 0,
+      "power_watts": 299.4,
+      "source": "nvidia-smi",
+      "temperature_celsius": 44
+    },
+    "process": {
+      "available": true,
+      "peak_rss_bytes": 453570560,
+      "reason": null,
+      "rss_bytes": 453443584,
+      "source": "/proc/self/status"
+    }
+  },
+  "result": null,
+  "schema_version": "adynkra-11d-second-momentum-gpu-progress-v2",
+  "state": "terminated",
+  "status_snapshot": {
+    "path": "/workspace/adynkra-b300-parallel/output/column74/status.json",
+    "resumable": false,
+    "semantics": "atomic observational status only; it cannot resume computation"
+  },
+  "streaming": {
+    "batches_flushed": 1270,
+    "current_batch_bytes": 0,
+    "current_batch_terms": 0,
+    "eta_sample_count": 1270,
+    "hard_memory_cap_bytes": 268435456,
+    "memory_cap_exceeded": false,
+    "memory_cap_utilization": 0.0,
+    "raw_terms_emitted": 166461440,
+    "root": 3,
+    "word": 31
+  },
+  "termination_signal": 15,
+  "throughput": {
+    "batches_flushed_per_second": 3.468231993900022,
+    "batches_per_second": 3.468231993900022,
+    "columns_per_second": 0.0,
+    "expanded_contributions_per_second": null,
+    "primes_per_second": 0.0,
+    "rolling_raw_terms_per_second": 537195.8212961458,
+    "source_terms_per_second": 454588.1039044637
+  },
+  "timestamp_unix_ms": 1787184510673,
+  "tranche": "30001",
+  "tranche_columns_total": 15
+}

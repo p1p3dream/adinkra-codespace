@@ -1,0 +1,55 @@
+{
+  "full_unconstrained_N1_row_basis_dimension": 4096,
+  "passed": false,
+  "producer_sha256": "19e654c7feeba27c44fa56d947341236623c755885b0297f84db180d9eb8fd49",
+  "raw_unit_fock_row_arithmetic_passed": true,
+  "reassembled_h2_target": [
+    [
+      26898,
+      93265920
+    ],
+    [
+      38433,
+      -93265920
+    ]
+  ],
+  "right_spectator_contract": "A rank-one active operator a y^T acts on fixed active input u by y(u) a; y cannot change the zero reduced-left Fhat row.",
+  "rows": [
+    {
+      "basis_actions": 2048,
+      "input_state": 54817,
+      "nonzero_hits": [],
+      "output_state": 26898
+    },
+    {
+      "basis_actions": 2048,
+      "input_state": 5864,
+      "nonzero_hits": [],
+      "output_state": 27070
+    },
+    {
+      "basis_actions": 2048,
+      "input_state": 5992,
+      "nonzero_hits": [],
+      "output_state": 27543
+    },
+    {
+      "basis_actions": 2048,
+      "input_state": 5737,
+      "nonzero_hits": [
+        [
+          22,
+          14,
+          660
+        ]
+      ],
+      "output_state": 5739
+    }
+  ],
+  "schema": "p06-grade22-h1-full-n1-row-independent-audit-v1",
+  "scope": "The tested 8-bit split-radial basis gives zero Fhat rows when identified directly with unit Fock labels, but that identification is false. Formal r0=(g0-g16)/sqrt2 creates unit vacuum, whereas the 8-bit radial prime annihilates tensor vacuum. Rotor transport is missing; no selector exclusion follows.",
+  "selected_radial_basis_actions": 2048,
+  "selector_equation": "Fhat C_h1 = R Fhat B_h2; right-r acts only on the geometric target, not on the correction C.",
+  "status": "REJECTED_FRAME_MISMATCH",
+  "valid_selector_inference": false
+}

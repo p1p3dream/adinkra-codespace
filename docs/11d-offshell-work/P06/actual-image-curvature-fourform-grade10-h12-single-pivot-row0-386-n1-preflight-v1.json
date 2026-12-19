@@ -1,0 +1,98 @@
+{
+  "all_sectors_zero": true,
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "first_nonzero_raw_weight_basis": null,
+      "integer_input_scale": 65536,
+      "literal_rows": [
+        [
+          0,
+          386
+        ]
+      ],
+      "raw_target_weight_columns": 24,
+      "sector": "44x44"
+    },
+    {
+      "all_rows_zero": true,
+      "first_nonzero_raw_weight_basis": null,
+      "integer_input_scale": 65536,
+      "literal_rows": [
+        [
+          0,
+          386
+        ]
+      ],
+      "raw_target_weight_columns": 63,
+      "sector": "44x84"
+    },
+    {
+      "all_rows_zero": true,
+      "first_nonzero_raw_weight_basis": null,
+      "integer_input_scale": 65536,
+      "literal_rows": [
+        [
+          0,
+          386
+        ]
+      ],
+      "raw_target_weight_columns": 63,
+      "sector": "84x44"
+    },
+    {
+      "all_rows_zero": true,
+      "first_nonzero_raw_weight_basis": null,
+      "integer_input_scale": 65536,
+      "literal_rows": [
+        [
+          0,
+          386
+        ]
+      ],
+      "raw_target_weight_columns": 135,
+      "sector": "84x84"
+    },
+    {
+      "all_rows_zero": true,
+      "first_nonzero_raw_weight_basis": null,
+      "integer_input_scale": 65536,
+      "literal_rows": [
+        [
+          0,
+          386
+        ]
+      ],
+      "raw_target_weight_columns": 351,
+      "sector": "128x128"
+    }
+  ],
+  "full_pbw_reverse_by_input": {
+    "0": [
+      [
+        386,
+        660
+      ]
+    ],
+    "1": []
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-full21-input0-raw-rank-v2.json": "94f8ae6acea1082b92b76fd801c2e4e9e1d27a8c1dc2f4372e219779cdbda28a",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "literal_output": 386,
+  "literal_rows": [
+    [
+      0,
+      386
+    ]
+  ],
+  "passed": true,
+  "primitive_weights": [
+    1
+  ],
+  "radical_degree": 1,
+  "schema": "p06-grade10-h12-single-pivot-n1-preflight-v1",
+  "scope": "Bounded exact raw type768 N1 ambient scan of one literal h12 input-zero pivot output under the complete PBW reverse. A nonzero raw tensor hit disproves correction-clean status for this row. Zero at N1 alone does not establish correction cleanliness at higher N or selector compatibility. No unrestricted positive control or independent replay is claimed."
+}

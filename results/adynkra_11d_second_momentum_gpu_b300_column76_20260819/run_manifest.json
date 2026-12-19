@@ -1,0 +1,99 @@
+{
+  "base_git_head": "e489818996b8fe7ed2c9a8fbed6f09adc7c86536",
+  "command": [
+    "adynkra-11d-second-momentum-gpu-fx",
+    "30001",
+    "14",
+    "1073741783",
+    "OUTPUT",
+    "128",
+    "0",
+    "STATUS"
+  ],
+  "cuda_arch": "sm_100",
+  "cuda_toolkit": "12.8",
+  "deployed_source_sha256": {
+    "cuda/second_momentum_fx_cuda.cu": "8cc1c7d12c51cb4daf7f67abfbc7ac119e96c471b481883decf611a91487c9aa",
+    "src/eleven_dimensional_second_momentum_20001_fx.rs": "47fa414257b7c3e00bb42eb04ede605ff46362245570ccd9c93034e1b6e00776",
+    "src/eleven_dimensional_second_momentum_30001_fx.rs": "98c2e30c5160a13d8f6c2259d0f289777ab628afc821065955939c7d1593ba9e",
+    "src/eleven_dimensional_second_momentum_gpu.rs": "73843263b3fc06a792e8abcb5f9e254f26a11216207a7c324a25a2bf364f222d"
+  },
+  "environment": {
+    "ADYNKRA_GPU_FX_BATCH_TERMS": "131072",
+    "ADYNKRA_GPU_FX_DEVICE_CAP_BYTES": "17179869184",
+    "ADYNKRA_GPU_FX_HOST_CAP_BYTES": "268435456",
+    "ADYNKRA_GPU_FX_PERSISTENT_LOWERING": "1"
+  },
+  "files": {
+    "B300_SOURCE_MANIFEST.txt": {
+      "bytes": 256,
+      "sha256": "3cc8e38856707948877715a489d6246ec8ba23a6fa712acbc84d00faa23b329a"
+    },
+    "README.md": {
+      "bytes": 627,
+      "sha256": "124dbc7bd3bf10f92bdea5397686dfc1e719f629645023c12c5e75f6d6fdfd76"
+    },
+    "run.log": {
+      "bytes": 2511496,
+      "sha256": "54939a114e9d795d6ea50d57abc9c7731d8d436ab7da2213cfe307f74177b211"
+    },
+    "runpod_metadata.json": {
+      "bytes": 470,
+      "sha256": "e37db8a02c065898c61bb9b5bf49bb9b1f75074c23eeb34a682254b8d99faa9e"
+    },
+    "second_momentum_30001_column_76_p1073741783.bin": {
+      "bytes": 202908,
+      "sha256": "9a33f0ca15c990a8d1f8f74c5f4b5e55b6a13cb3ecc835e9c8a037e033f8c194"
+    },
+    "second_momentum_30001_column_76_p1073741783.json": {
+      "bytes": 3758,
+      "sha256": "4600ebe520ae91fd0d08ff3ded44301999fbe29bdd507615875fd2c5e0071eac"
+    },
+    "started_at.txt": {
+      "bytes": 21,
+      "sha256": "8063e61bf050e365f85a384956ccf2625218d64e88fc899937be5eefbd4ce756"
+    },
+    "status.json": {
+      "bytes": 7173,
+      "sha256": "57c155a7ff9e94142a82e18b39bb293482b6a44b9b2f6044ace3a5f0950749b8"
+    }
+  },
+  "gpu_reported_compute_capability": "10.3",
+  "observed_balance_decrease_usd": 9.074923,
+  "release_binary_sha256": "a3e4ee58867a65386487c5e9cf527121cf7fde1719586860580427ca17346539",
+  "result_summary": {
+    "binary_sha256": "9a33f0ca15c990a8d1f8f74c5f4b5e55b6a13cb3ecc835e9c8a037e033f8c194",
+    "cpu_parity_passed": true,
+    "cuda_batches": 19302,
+    "end_to_end_milliseconds": 2455488,
+    "global_ordinal": 76,
+    "passed": true,
+    "prime": 1073741783,
+    "raising_residuals": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "single_column_rank": 1,
+    "source_copy": 3,
+    "source_label": "30002",
+    "source_terms": 2529935358
+  },
+  "runpod": {
+    "account_balance_after_delete_usd": 19.2600313251,
+    "account_balance_after_run_usd": 19.8815578297,
+    "cost_per_hour_usd": 7.89,
+    "created_at": "2026-08-19 21:03:19.34 +0000 UTC",
+    "current_spend_per_hour_after_delete_usd": 0,
+    "current_spend_per_hour_before_delete_usd": 7.904,
+    "data_center_id": "EU-NL-1",
+    "gpu_count": 1,
+    "gpu_id": "NVIDIA B300 SXM6 AC",
+    "name": "adynkra-b300-column62-20260819",
+    "pod_id": "19e55ushdxoe7d",
+    "secure_cloud": true
+  },
+  "schema_version": "adynkra-11d-second-momentum-b300-run-manifest-v1"
+}

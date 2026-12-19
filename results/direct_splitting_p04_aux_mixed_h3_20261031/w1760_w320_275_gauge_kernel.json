@@ -1,0 +1,44 @@
+{
+  "W320_coefficient_minus_one_mutation_detected": true,
+  "covariance_extension": "Both source basis tensors lie in the irreducible Spin10 STF54. All maps and the old-plus-new gauge quotient are stabilizer-equivariant, so complete 32x32 cancellation on one nonzero source implies cancellation on the entire STF54 module. The second independent source is an exact holdout.",
+  "gauge_hook_rank": 109,
+  "gauge_kernel_coefficients": [
+    1,
+    -1,
+    -3
+  ],
+  "momentum": "e0",
+  "passed": true,
+  "raw_combined_return_terms": 3584,
+  "samples": [
+    {
+      "charge_pairs": 1024,
+      "nonnull_two_row_values_U0_U1_W320": [
+        [
+          "-800/3",
+          "-560/3",
+          "-80/3"
+        ],
+        [
+          "-90",
+          "-180",
+          "30"
+        ]
+      ],
+      "source": "offdiagonal_h12"
+    },
+    {
+      "charge_pairs": 1024,
+      "nonnull_two_row_values_U0_U1_W320": [],
+      "source": "diagonal_h11_minus_h1010"
+    }
+  ],
+  "scope": "Gauge-valued hook return for this concrete W1760+W320 coefficient combination at p=e0. It is not full fermion-gauge descent, A-A closure, a new irreducible sector, or a complete off-shell formulation.",
+  "source_channels": [
+    "W1760 Pi(p.T)",
+    "W1760 Pi(T slash(p) Gamma)",
+    "W320 p.T.Gamma"
+  ],
+  "source_sha256": "48bd4a1fe53e07712cdd5e54c24f689532e21fc675199bef9137c5509d6369fc",
+  "tested_charge_pairs": 2048
+}

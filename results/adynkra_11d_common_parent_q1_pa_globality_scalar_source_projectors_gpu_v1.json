@@ -1,0 +1,17 @@
+{
+ "schema":"adynkra-11d-pa-globality-scalar-source-projectors-gpu-v1",
+ "passed":true,
+ "device":"NVIDIA GeForce RTX 4090",
+ "branch":"pD16",
+ "source_irrep":"00000",
+ "source_copies":2,
+ "coefficient_projectors":4,
+ "target_projectors":[{"label":"00001","rank":[32,32,32],"raising_residuals":0,"mutation_residuals":1,"inclusion_sha256_device":"7852af792062c47bafd414e45b2100a0149cee5db5c339a6521b44da439125b9"},{"label":"10001","rank":[320,320,320],"raising_residuals":0,"mutation_residuals":1,"inclusion_sha256_device":"e1bc2370d5c2566a1a8aabc97f73300daa9225571a2ac199bff4e64c977d5529"}],
+ "payload":{"path":"results/q2_stage/pa_globality_scalar_source_projectors_v1.bin","bytes":7220,"sha256_device":"e50a235965fd590d98853dbb45f221046566fdb8d441992dc9f365b4bd2121d5"},
+ "bindings":{"cuda_source_sha256_device":"9e99077b9f8ca6162c487f6ee3d28fde0dd0251ce5a63ae78e7e3c186d4829ea","dg4_projector_source_sha256_device":"0fdcad3b40cefc79a4ddaeb4917abdb965a4a7b93c7abd087555e0a4cdc99ab9","binary_sha256_device":"8ab3b59fd0e8a9d2e843e6a31c304ae9bc86359a7ece16776651c64af3c428c9"},
+ "coverage":{"pD16_ready":4,"pD16_total":430,"p2D14_ready":0,"p2D14_total":932},
+ "ambient_d_emitter_ready":false,
+ "wall_seconds":0.708182,
+ "host_role_counters":{"coefficient_construction_calls":0,"matrix_construction_calls":0,"rank_calls":0,"hash_calls":0},
+ "boundary":"First real coefficient-projector block only. The two level16 scalar exterior copies share the certified V tensor S recouplers; remaining source irreps and the ambient-D differential stay fail closed."
+}

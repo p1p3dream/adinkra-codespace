@@ -1,10 +1,13 @@
 #include <cuda_runtime.h>
 #include <cub/cub.cuh>
+#include "fk_p3_i128_inplace.cuh"
 
 #include <cstddef>
 #include <cstdint>
 #include <cstdio>
+#include <cstdlib>
 #include <cstring>
+#include <type_traits>
 #include <vector>
 
 namespace {
@@ -254,8 +257,12 @@ struct Context {
   uint32_t p3_three_prime_active_columns = 0;
   uint32_t *p3_three_prime_output_real = nullptr;
   uint32_t *p3_three_prime_output_imaginary = nullptr;
+  unsigned long long *p3_three_prime_wide_real = nullptr;
+  unsigned long long *p3_three_prime_wide_imaginary = nullptr;
+  uint64_t p3_three_prime_unique_since_fold = 0;
   unsigned long long *p3_three_prime_expanded = nullptr;
   uint32_t *p3_three_prime_invalid = nullptr;
+  uint32_t *p3_three_prime_source_counts = nullptr;
   bool legacy_contraction = false;
   SourceEntry *sources = nullptr;
   uint32_t *output_real = nullptr;
@@ -339,8 +346,11 @@ void destroy(Context *context) {
   cudaFree(context->p3_output_imaginary);
   cudaFree(context->p3_three_prime_output_real);
   cudaFree(context->p3_three_prime_output_imaginary);
+  cudaFree(context->p3_three_prime_wide_real);
+  cudaFree(context->p3_three_prime_wide_imaginary);
   cudaFree(context->p3_three_prime_expanded);
   cudaFree(context->p3_three_prime_invalid);
+  cudaFree(context->p3_three_prime_source_counts);
   cudaFree(context->expanded);
   cudaFree(context->recoupling_keys[0]);
   cudaFree(context->recoupling_keys[1]);
@@ -982,17 +992,18 @@ __global__ void accumulate_p3_multicol_kernel(
 // pinned fields only during the column flush. Rows and contribution counts
 // remain disjoint by prime while all plan traversal and shared atomics are
 // reused.
+template <class Output>
 __global__ void accumulate_p3_three_prime_multicol_kernel(
     const uint64_t *__restrict__ keys,
     const uint32_t *__restrict__ key_prime_column_coefficients,
-    uint32_t unique_count, uint32_t active_columns,
+    uint32_t unique_count, uint32_t active_columns, uint32_t coefficient_stride,
     const uint32_t *__restrict__ plan_pair_offsets,
     const P3ThreePrimeDeviceEntry *__restrict__ plan_entries,
     const uint64_t *__restrict__ pair_salts, uint32_t prime0,
     uint32_t prime1, uint32_t prime2, uint32_t inverse_scale0,
     uint32_t inverse_scale1, uint32_t inverse_scale2,
-    uint32_t *__restrict__ output_real,
-    uint32_t *__restrict__ output_imaginary,
+    Output *__restrict__ output_real,
+    Output *__restrict__ output_imaginary,
     unsigned long long *__restrict__ expanded,
     uint32_t *__restrict__ invalid) {
   constexpr uint32_t kThreads = 128;
@@ -1043,9 +1054,7 @@ __global__ void accumulate_p3_three_prime_multicol_kernel(
     const uint32_t prime_slot = index / active_columns;
     const uint32_t column = index % active_columns;
     const uint32_t coefficient = key_prime_column_coefficients[
-        (static_cast<uint64_t>(source_index) * kPrimeCount + prime_slot) *
-            active_columns +
-        column];
+        static_cast<uint64_t>(source_index) * coefficient_stride + index];
     shared_coefficients[prime_slot][column] = coefficient;
     if (coefficient >= primes[prime_slot]) atomicExch(invalid, 2U);
   }
@@ -1162,9 +1171,17 @@ __global__ void accumulate_p3_three_prime_multicol_kernel(
             local_row;
         const uint64_t output =
             static_cast<uint64_t>(prime_column) * kP3Rows + row;
-        atomic_add_mod(&output_real[output], contribution.real, prime);
-        atomic_add_mod(&output_imaginary[output], contribution.imaginary,
-                       prime);
+        if constexpr (std::is_same_v<Output, unsigned long long>) {
+          // Each block contributes at most once per output cell. The
+          // checked launch bound makes a native add exact without CAS.
+          if (contribution.real != 0)
+            atomicAdd(&output_real[output], static_cast<unsigned long long>(contribution.real));
+          if (contribution.imaginary != 0)
+            atomicAdd(&output_imaginary[output], static_cast<unsigned long long>(contribution.imaginary));
+        } else {
+          atomic_add_mod(&output_real[output], contribution.real, prime);
+          atomic_add_mod(&output_imaginary[output], contribution.imaginary, prime);
+        }
       }
       __syncthreads();
     }
@@ -1194,6 +1211,41 @@ __global__ void accumulate_p3_three_prime_multicol_kernel(
       }
     }
   }
+}
+
+template <bool Fold>
+__global__ void convert_p3_three_prime_output(
+    uint32_t *real, uint32_t *imaginary, unsigned long long *wide_real,
+    unsigned long long *wide_imaginary, uint32_t rows_per_prime,
+    uint32_t prime0, uint32_t prime1, uint32_t prime2) {
+  const uint32_t index = blockIdx.x * blockDim.x + threadIdx.x;
+  if (index >= 3 * rows_per_prime) return;
+  if constexpr (Fold) {
+    const uint32_t slot = index / rows_per_prime;
+    const uint32_t prime = slot == 0 ? prime0 : (slot == 1 ? prime1 : prime2);
+    real[index] = reduce_u64_mod(wide_real[index], prime);
+    imaginary[index] = reduce_u64_mod(wide_imaginary[index], prime);
+    wide_real[index] = real[index];
+    wide_imaginary[index] = imaginary[index];
+  } else {
+    wide_real[index] = real[index];
+    wide_imaginary[index] = imaginary[index];
+  }
+}
+
+template <bool Fold>
+bool enqueue_p3_three_prime_output_conversion(
+    Context *context, uint32_t active_columns, char *error, size_t error_capacity) {
+  constexpr uint32_t threads = 256;
+  const uint32_t rows_per_prime = active_columns * kP3Rows;
+  convert_p3_three_prime_output<Fold>
+      <<<(3 * rows_per_prime + threads - 1) / threads, threads, 0, context->stream>>>(
+      context->p3_three_prime_output_real, context->p3_three_prime_output_imaginary,
+      context->p3_three_prime_wide_real, context->p3_three_prime_wide_imaginary,
+      rows_per_prime, context->p3_three_prime_values[0],
+      context->p3_three_prime_values[1], context->p3_three_prime_values[2]);
+  return check_cuda(cudaGetLastError(), error, error_capacity,
+                    "launch CUDA p3 three-prime wide-output conversion");
 }
 
 // Retained only as an exact canary for flat-plan parity and benchmarking.
@@ -2252,8 +2304,13 @@ bool persistent_growth_allowed(PersistentLoweringContext *context,
   }
   const uint64_t peak = resident + additional;
   if (peak > context->hard_cap_bytes) {
-    set_error(error, error_capacity,
-              "persistent sparse workspace exceeds configured hard cap");
+    char details[192];
+    std::snprintf(details, sizeof(details),
+                  "persistent sparse workspace exceeds configured hard cap: resident=%llu additional=%llu cap=%llu",
+                  static_cast<unsigned long long>(resident),
+                  static_cast<unsigned long long>(additional),
+                  static_cast<unsigned long long>(context->hard_cap_bytes));
+    set_error(error, error_capacity, details);
     return false;
   }
   size_t free_bytes = 0;
@@ -2272,16 +2329,40 @@ bool persistent_growth_allowed(PersistentLoweringContext *context,
   return true;
 }
 
+bool tight_persistent_workspace() {
+  static const bool enabled = []{
+    const char *p = std::getenv("ADYNKRA_GPU_TIGHT_SPARSE_WORKSPACE");
+    return p && p[0] == '1' && p[1] == '\0';
+  }();
+  return enabled;
+}
+
+uint32_t persistent_workspace_capacity(uint32_t required) {
+  if (!tight_persistent_workspace()) return growth_capacity(required);
+  // A small rounding block reduces allocation churn without padding to the
+  // next power of two. The kernels still use the exact required item count.
+  const uint64_t rounded = (uint64_t(required) + 65535) & ~65535ULL;
+  return rounded > UINT32_MAX ? required : uint32_t(rounded);
+}
+
 bool ensure_persistent_sources(PersistentLoweringContext *context,
                                uint32_t required, char *error,
                                size_t error_capacity) {
   if (required <= context->source_capacity) {
     return true;
   }
-  const uint32_t capacity = growth_capacity(required);
+  const uint32_t capacity = persistent_workspace_capacity(required);
   const uint64_t new_bytes =
       static_cast<uint64_t>(capacity) * 2 * sizeof(uint32_t) +
       sizeof(uint32_t);
+  if (tight_persistent_workspace() && context->source_capacity) {
+    if (!check_cuda(cudaStreamSynchronize(context->stream), error, error_capacity,
+                    "release completed count scratch")) return false;
+    const uint64_t old_bytes = uint64_t(context->source_capacity) * 2 * sizeof(uint32_t) + sizeof(uint32_t);
+    cudaFree(context->counts); cudaFree(context->offsets);
+    context->counts = context->offsets = nullptr;
+    context->source_capacity = 0; context->allocated_bytes -= old_bytes;
+  }
   if (!persistent_growth_allowed(context, new_bytes, error, error_capacity)) {
     return false;
   }
@@ -2318,10 +2399,27 @@ bool ensure_persistent_expanded(PersistentLoweringContext *context,
   if (required <= context->expanded_capacity) {
     return true;
   }
-  const uint32_t capacity = growth_capacity(required);
+  const uint32_t capacity = persistent_workspace_capacity(required);
   const uint64_t bytes = static_cast<uint64_t>(capacity) *
                          (2 * sizeof(uint64_t) + 2 * sizeof(int64_t) +
                           2 * sizeof(SparseEntry) + sizeof(uint8_t));
+  if (tight_persistent_workspace() && context->expanded_capacity) {
+    // Immutable input handles own separate allocations. Expanded data are
+    // scratch and have no live consumer before the next emit.
+    if (!check_cuda(cudaStreamSynchronize(context->stream), error, error_capacity,
+                    "release completed expanded scratch")) return false;
+    const uint64_t old_bytes = uint64_t(context->expanded_capacity) *
+        (2 * sizeof(uint64_t) + 2 * sizeof(int64_t) + 2 * sizeof(SparseEntry) + sizeof(uint8_t));
+    cudaFree(context->keys[0]); cudaFree(context->keys[1]);
+    cudaFree(context->values[0]); cudaFree(context->values[1]);
+    cudaFree(context->reduced_entries); cudaFree(context->selected_entries);
+    cudaFree(context->nonzero_flags);
+    context->keys[0] = context->keys[1] = nullptr;
+    context->values[0] = context->values[1] = nullptr;
+    context->reduced_entries = context->selected_entries = nullptr;
+    context->nonzero_flags = nullptr;
+    context->expanded_capacity = 0; context->allocated_bytes -= old_bytes;
+  }
   if (!persistent_growth_allowed(context, bytes, error, error_capacity)) {
     return false;
   }
@@ -2385,6 +2483,13 @@ bool ensure_persistent_cub(PersistentLoweringContext *context,
                            size_t error_capacity) {
   if (required <= context->cub_temporary_capacity) {
     return true;
+  }
+  if (tight_persistent_workspace() && context->cub_temporary_capacity) {
+    if (!check_cuda(cudaStreamSynchronize(context->stream), error, error_capacity,
+                    "release completed sort scratch")) return false;
+    cudaFree(context->cub_temporary); context->cub_temporary = nullptr;
+    context->allocated_bytes -= context->cub_temporary_capacity;
+    context->cub_temporary_capacity = 0;
   }
   if (!persistent_growth_allowed(context, required, error, error_capacity)) {
     return false;
@@ -2978,8 +3083,13 @@ int adynkra_fx_cuda_configure_p3_three_prime(
       static_cast<size_t>(kP3PairOffsetCount) * sizeof(uint32_t);
   const size_t output_bytes =
       3ULL * 2ULL * kP3Rows * kMaxColumns * sizeof(uint32_t);
+  const char *native_option = std::getenv("ADYNKRA_P3_NATIVE_GLOBAL_ATOMICS");
+  const bool use_native_output = native_option != nullptr && std::strcmp(native_option, "1") == 0;
+  const size_t wide_bytes = use_native_output
+      ? 3ULL * 2ULL * kP3Rows * kMaxColumns * sizeof(unsigned long long)
+      : 0;
   const size_t auxiliary_bytes =
-      3ULL * kMaxColumns * sizeof(unsigned long long) + sizeof(uint32_t);
+      wide_bytes + 3ULL * kMaxColumns * sizeof(unsigned long long) + sizeof(uint32_t);
   if (offset_bytes > SIZE_MAX - pair_offset_bytes ||
       offset_bytes + pair_offset_bytes > SIZE_MAX - entry_bytes ||
       offset_bytes + pair_offset_bytes + entry_bytes >
@@ -3019,6 +3129,8 @@ int adynkra_fx_cuda_configure_p3_three_prime(
   P3ThreePrimeDeviceEntry *new_plan_entries = nullptr;
   uint32_t *new_output_real = nullptr;
   uint32_t *new_output_imaginary = nullptr;
+  unsigned long long *new_wide_real = nullptr;
+  unsigned long long *new_wide_imaginary = nullptr;
   unsigned long long *new_expanded = nullptr;
   uint32_t *new_invalid = nullptr;
   const auto rollback = [&]() {
@@ -3027,6 +3139,8 @@ int adynkra_fx_cuda_configure_p3_three_prime(
     cudaFree(new_plan_entries);
     cudaFree(new_output_real);
     cudaFree(new_output_imaginary);
+    cudaFree(new_wide_real);
+    cudaFree(new_wide_imaginary);
     cudaFree(new_expanded);
     cudaFree(new_invalid);
   };
@@ -3045,6 +3159,11 @@ int adynkra_fx_cuda_configure_p3_three_prime(
       !check_cuda(cudaMalloc(&new_output_imaginary, output_bytes / 2), error,
                   error_capacity,
                   "allocate CUDA p3 three-prime imaginary output") ||
+      (use_native_output &&
+       (!check_cuda(cudaMalloc(&new_wide_real, wide_bytes / 2), error,
+                    error_capacity, "allocate CUDA p3 three-prime wide real output") ||
+        !check_cuda(cudaMalloc(&new_wide_imaginary, wide_bytes / 2), error,
+                    error_capacity, "allocate CUDA p3 three-prime wide imaginary output"))) ||
       !check_cuda(cudaMalloc(&new_expanded,
                              3ULL * kMaxColumns *
                                  sizeof(unsigned long long)),
@@ -3078,6 +3197,8 @@ int adynkra_fx_cuda_configure_p3_three_prime(
   context->p3_three_prime_plan_entries = new_plan_entries;
   context->p3_three_prime_output_real = new_output_real;
   context->p3_three_prime_output_imaginary = new_output_imaginary;
+  context->p3_three_prime_wide_real = new_wide_real;
+  context->p3_three_prime_wide_imaginary = new_wide_imaginary;
   context->p3_three_prime_expanded = new_expanded;
   context->p3_three_prime_invalid = new_invalid;
   std::memcpy(context->p3_three_prime_values, primes, sizeof(pinned_primes));
@@ -3170,11 +3291,14 @@ int adynkra_fx_cuda_reset_p3_three_prime_columns(
                                 bytes, context->stream),
                             error, error_capacity,
                             "clear CUDA p3 three-prime imaginary columns")) ||
+      (context->p3_three_prime_wide_real != nullptr &&
+       !enqueue_p3_three_prime_output_conversion<false>(context, active_columns, error, error_capacity)) ||
       !check_cuda(cudaStreamSynchronize(context->stream), error,
                   error_capacity,
                   "finish CUDA p3 three-prime persistent reset")) {
     return 1;
   }
+  context->p3_three_prime_unique_since_fold = 0;
   context->p3_three_prime_active_columns = active_columns;
   return 0;
 }
@@ -3361,13 +3485,14 @@ int adynkra_fx_cuda_download_p3_columns(
 }
 
 int adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
-    void *opaque, const uint64_t *keys,
-    const uint32_t *key_prime_column_coefficients, uint32_t unique_count,
-    uint32_t active_columns, uint64_t *expanded_contributions,
+    void *opaque, const uint64_t *keys, const void *coefficients,
+    uint32_t unique_count, uint32_t active_columns, uint32_t *source_counts,
+    uint64_t *expanded_contributions,
     float *kernel_milliseconds, char *error, size_t error_capacity) {
   Context *context = static_cast<Context *>(opaque);
+  const bool pack_i128 = source_counts != nullptr;
   if (context == nullptr || keys == nullptr ||
-      key_prime_column_coefficients == nullptr || unique_count == 0 ||
+      coefficients == nullptr || unique_count == 0 ||
       active_columns == 0 || active_columns > 32 ||
       active_columns != context->p3_three_prime_active_columns ||
       expanded_contributions == nullptr || kernel_milliseconds == nullptr ||
@@ -3381,13 +3506,47 @@ int adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
               "invalid CUDA p3 three-prime multi-column input");
     return 1;
   }
+  if (pack_i128) {
+    if (active_columns > 3 || context->p3_three_prime_values[0] != 1073741783U ||
+        context->p3_three_prime_values[1] != 1073741723U ||
+        context->p3_three_prime_values[2] != 1073741719U) {
+      set_error(error, error_capacity, "unsupported CUDA p3 signed packing layout");
+      return 1;
+    }
+    if (context->p3_three_prime_source_counts == nullptr) {
+      constexpr size_t bytes = 9 * sizeof(uint32_t);
+      size_t free_bytes = 0;
+      size_t total_bytes = 0;
+      if (context->allocated_bytes > UINT64_MAX - bytes ||
+          context->allocated_bytes + bytes > context->recoupling_hard_cap_bytes) {
+        set_error(error, error_capacity, "CUDA p3 source counts exceed device cap");
+        return 1;
+      }
+      if (!check_cuda(cudaMemGetInfo(&free_bytes, &total_bytes), error,
+                      error_capacity, "query CUDA p3 source-count memory")) {
+        return 1;
+      }
+      if (free_bytes < bytes + kDeviceHeadroomBytes) {
+        set_error(error, error_capacity, "insufficient CUDA p3 source-count memory");
+        return 1;
+      }
+      if (!check_cuda(cudaMalloc(&context->p3_three_prime_source_counts, bytes),
+                      error, error_capacity, "allocate CUDA p3 source counts")) {
+        return 1;
+      }
+      context->allocated_bytes += bytes;
+      context->buffer_high_water_bytes =
+          max(context->buffer_high_water_bytes, context->allocated_bytes);
+    }
+  }
   if (!ensure_multicol_workspace(context, unique_count, active_columns, error,
                                  error_capacity)) {
     return 1;
   }
+  const uint32_t coefficient_stride = (pack_i128 ? 4U : 3U) * active_columns;
   size_t coefficient_count = 0;
   size_t coefficient_bytes = 0;
-  if (!checked_multiply_size(unique_count, 3ULL * active_columns,
+  if (!checked_multiply_size(unique_count, coefficient_stride,
                              &coefficient_count) ||
       !checked_multiply_size(coefficient_count, sizeof(uint32_t),
                              &coefficient_bytes)) {
@@ -3402,6 +3561,20 @@ int adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
               "CUDA p3 three-prime coefficient workspace is undersized");
     return 1;
   }
+  // Each cell starts below 2^32 and gains at most p-1 per CTA.
+  // All three configured primes are below 2^30. This conservative
+  // integer comparison proves the wide accumulator never wraps.
+  constexpr uint64_t max_increment = (1ULL << 30) - 1;
+  constexpr uint64_t max_ctas_between_folds = (UINT64_MAX - UINT32_MAX) / max_increment;
+  const bool use_native_output = context->p3_three_prime_wide_real != nullptr;
+  if (use_native_output) {
+    if (context->p3_three_prime_unique_since_fold > max_ctas_between_folds - unique_count) {
+      if (!enqueue_p3_three_prime_output_conversion<true>(context, active_columns, error, error_capacity))
+        return 1;
+      context->p3_three_prime_unique_since_fold = 0;
+    }
+    context->p3_three_prime_unique_since_fold += unique_count;
+  }
   if (!check_cuda(cudaMemcpyAsync(context->multicol_keys, keys,
                                   unique_count * sizeof(uint64_t),
                                   cudaMemcpyHostToDevice, context->stream),
@@ -3409,7 +3582,7 @@ int adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
                   "upload CUDA p3 three-prime keys") ||
       !check_cuda(cudaMemcpyAsync(
                       reinterpret_cast<uint32_t *>(context->multicol_values),
-                      key_prime_column_coefficients, coefficient_bytes,
+                      coefficients, coefficient_bytes,
                       cudaMemcpyHostToDevice, context->stream),
                   error, error_capacity,
                   "upload CUDA p3 three-prime coefficients") ||
@@ -3422,27 +3595,59 @@ int adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
       !check_cuda(cudaMemsetAsync(context->p3_three_prime_invalid, 0,
                                   sizeof(uint32_t), context->stream),
                   error, error_capacity,
-                  "clear CUDA p3 three-prime validity") ||
-      !check_cuda(cudaEventRecord(context->started, context->stream), error,
-                  error_capacity,
-                  "record CUDA p3 three-prime start")) {
+                  "clear CUDA p3 three-prime validity")) {
+    return 1;
+  }
+  const size_t source_count_bytes = 3ULL * active_columns * sizeof(uint32_t);
+  if (pack_i128) {
+    auto *counts = context->p3_three_prime_source_counts;
+    auto *data = reinterpret_cast<uint32_t *>(context->multicol_values);
+    if (!check_cuda(cudaMemsetAsync(counts, 0, source_count_bytes, context->stream),
+                    error, error_capacity, "clear CUDA p3 source counts")) {
+      return 1;
+    }
+    const uint32_t blocks = (unique_count - 1U) / 256U + 1U;
+    switch (active_columns) {
+      case 1:
+        fk_p3_i128::pack<1><<<blocks, 256, 0, context->stream>>>(data, unique_count, counts);
+        break;
+      case 2:
+        fk_p3_i128::pack<2><<<blocks, 256, 0, context->stream>>>(data, unique_count, counts);
+        break;
+      default:
+        fk_p3_i128::pack<3><<<blocks, 256, 0, context->stream>>>(data, unique_count, counts);
+        break;
+    }
+    if (!check_cuda(cudaGetLastError(), error, error_capacity,
+                    "launch CUDA p3 signed packing")) {
+      return 1;
+    }
+  }
+  if (!check_cuda(cudaEventRecord(context->started, context->stream), error,
+                  error_capacity, "record CUDA p3 three-prime start")) {
     return 1;
   }
   constexpr uint32_t threads = 128;
-  accumulate_p3_three_prime_multicol_kernel<<<unique_count, threads, 0,
-                                               context->stream>>>(
-      context->multicol_keys,
-      reinterpret_cast<const uint32_t *>(context->multicol_values),
-      unique_count, active_columns, context->p3_plan_pair_offsets,
-      context->p3_three_prime_plan_entries, context->pair_salts,
-      context->p3_three_prime_values[0], context->p3_three_prime_values[1],
-      context->p3_three_prime_values[2],
-      context->p3_three_prime_inverse_scale[0],
-      context->p3_three_prime_inverse_scale[1],
-      context->p3_three_prime_inverse_scale[2],
-      context->p3_three_prime_output_real,
-      context->p3_three_prime_output_imaginary,
-      context->p3_three_prime_expanded, context->p3_three_prime_invalid);
+  const auto launch = [&](auto *real, auto *imaginary) {
+    accumulate_p3_three_prime_multicol_kernel<<<unique_count, threads, 0,
+                                                 context->stream>>>(
+        context->multicol_keys,
+        reinterpret_cast<const uint32_t *>(context->multicol_values),
+        unique_count, active_columns, coefficient_stride,
+        context->p3_plan_pair_offsets,
+        context->p3_three_prime_plan_entries, context->pair_salts,
+        context->p3_three_prime_values[0], context->p3_three_prime_values[1],
+        context->p3_three_prime_values[2],
+        context->p3_three_prime_inverse_scale[0],
+        context->p3_three_prime_inverse_scale[1],
+        context->p3_three_prime_inverse_scale[2], real, imaginary,
+        context->p3_three_prime_expanded, context->p3_three_prime_invalid);
+  };
+  if (use_native_output) {
+    launch(context->p3_three_prime_wide_real, context->p3_three_prime_wide_imaginary);
+  } else {
+    launch(context->p3_three_prime_output_real, context->p3_three_prime_output_imaginary);
+  }
   uint32_t invalid = 0;
   if (!check_cuda(cudaGetLastError(), error, error_capacity,
                   "launch CUDA p3 three-prime multi-column kernel") ||
@@ -3462,6 +3667,12 @@ int adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
                                   context->stream),
                   error, error_capacity,
                   "download CUDA p3 three-prime validity") ||
+      (pack_i128 &&
+       !check_cuda(cudaMemcpyAsync(source_counts,
+                                  context->p3_three_prime_source_counts,
+                                  source_count_bytes, cudaMemcpyDeviceToHost,
+                                  context->stream),
+                   error, error_capacity, "download CUDA p3 source counts")) ||
       !check_cuda(cudaStreamSynchronize(context->stream), error,
                   error_capacity,
                   "finish CUDA p3 three-prime accumulation") ||
@@ -3494,7 +3705,9 @@ int adynkra_fx_cuda_download_p3_three_prime_columns(
   }
   const size_t bytes =
       3ULL * active_columns * kP3Rows * sizeof(uint32_t);
-  if (!check_cuda(cudaMemcpyAsync(output_real,
+  if ((context->p3_three_prime_wide_real != nullptr &&
+       !enqueue_p3_three_prime_output_conversion<true>(context, active_columns, error, error_capacity)) ||
+      !check_cuda(cudaMemcpyAsync(output_real,
                                   context->p3_three_prime_output_real, bytes,
                                   cudaMemcpyDeviceToHost, context->stream),
                   error, error_capacity,
@@ -3510,6 +3723,7 @@ int adynkra_fx_cuda_download_p3_three_prime_columns(
                   "finish CUDA p3 three-prime column download")) {
     return 1;
   }
+  context->p3_three_prime_unique_since_fold = 0;
   return 0;
 }
 
@@ -4380,6 +4594,24 @@ uint32_t adynkra_fx_cuda_sparse_handle_count(const void *opaque) {
   const PersistentSparseHandle *handle =
       static_cast<const PersistentSparseHandle *>(opaque);
   return handle == nullptr ? 0 : handle->count;
+}
+
+// The successful producer operations synchronize their stream before
+// returning the immutable handle. The caller must keep that handle borrowed
+// until its consuming stream has finished reading this view.
+int adynkra_fx_cuda_sparse_handle_device_view(
+    const void *context_opaque, const void *handle_opaque,
+    const void **entries, uint32_t *count, int *device) {
+  const auto *context = static_cast<const PersistentLoweringContext *>(context_opaque);
+  const auto *handle = static_cast<const PersistentSparseHandle *>(handle_opaque);
+  if (!context || !handle || !entries || !count || !device ||
+      handle->owner != context || handle->device != context->device ||
+      (handle->count && !handle->entries)) return 1;
+  static_assert(sizeof(SparseEntry) == 16 && offsetof(SparseEntry, value) == 8);
+  *entries = handle->entries;
+  *count = handle->count;
+  *device = handle->device;
+  return 0;
 }
 
 uint64_t adynkra_fx_cuda_sparse_handle_max_abs(const void *opaque) {

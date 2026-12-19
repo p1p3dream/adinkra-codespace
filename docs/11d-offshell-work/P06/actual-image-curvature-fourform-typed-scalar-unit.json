@@ -1,0 +1,57 @@
+{
+  "BZ_diagonal": -16,
+  "BZ_mutation_zeroed_pivot": 0,
+  "inputs_sha256": {
+    "results/constrained_construction_weyl_theta22_overlap_v2/preflight.json": "8e62996ebb3731cbb6d43464106620ff02a174aa4f0f54806e10954c0dcf752b",
+    "results/constrained_construction_weyl_theta22_overlap_v2/preflight.json.bin": "aada604fdd7453de3a56d757d6688e47c56b1f27cc6d3b5b860762845e8cfd9c",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "src/eleven_dimensional_prepotential.rs": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+  },
+  "lower_B_support": [
+    [
+      30,
+      31,
+      1
+    ]
+  ],
+  "metric": "g(v_i,w_j)=delta_ij/2; Gamma_upper(v_i)=2 Gamma_lower(w_i)",
+  "passed": true,
+  "physical_parameter": "upper A=v1 wedge v2 wedge v3 wedge v4; lower input components paired with Gamma_upperI",
+  "schema": "p06-curvature-fourform-typed-scalar-unit-gate-v1",
+  "scope": "Typed BZ duality and complete scalar beta row give nonzero N3 scalar coefficients after formal radical exterior words from the physical A330 highest source. This is a unit in the full intrinsic scalar image lattice, conditional on the standard radical-word interpretation; raw source membership in C_sigma, curvature-generator relations, and a physical module map remain untested. The old Gamma-v zero receipt is superseded as a physical screen but retained as a formal diagnostic.",
+  "source_theta28_radical_degree": 1,
+  "source_theta28_terms": 14,
+  "source_theta30": "-16 D30 wedge D31, radical N0",
+  "theta28_first_nonzero": {
+    "beta_hits": 1,
+    "first_row": [
+      2,
+      32,
+      0
+    ],
+    "radical_pair": [
+      0,
+      7
+    ],
+    "terms": 13
+  },
+  "theta28_two_radical_nonzero_cases": 46,
+  "theta30_first_nonzero": {
+    "beta_hits": 1,
+    "first_row": [
+      2,
+      -32,
+      0
+    ],
+    "radical_mask": 16513
+  },
+  "theta30_three_radical_nonzero_cases": 26,
+  "upper_Z_support": [
+    [
+      30,
+      31,
+      -16
+    ]
+  ],
+  "word_direct_checks": 519680
+}

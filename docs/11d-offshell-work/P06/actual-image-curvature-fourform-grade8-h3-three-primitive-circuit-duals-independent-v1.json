@@ -1,0 +1,228 @@
+{
+  "PBW_reverse_diagonal": 660,
+  "PBW_reverse_outputs_checked": [
+    15422,
+    26942,
+    26987,
+    27035,
+    27047,
+    43607,
+    49982,
+    50027
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-full47-source-manifest-v1.json": "d039ca18cf9a3a195caeb1340970f394437c836240d2ee80d0151ef536810db0",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h3-full8-input0-outputs-v1.json": "bdce0d933afa31e2ecd20bf3cf8b63e71e9ccd2e56300cb70d860e504eeb2d85",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h3-three-primitive-n0-circuits-v1.json": "b58e55f9b6f95fbc3d2302118329425d04afd8e14709da047bcd60422ae8294a",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/p06_grade8_h3_three_primitive_circuit_duals_independent_v1.py": "3dba9ec2d1e68a4e09dd7aedb423a51733cf76fc3bb30535a800e67ea6efb300"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "circuit": [
+        [
+          43607,
+          "1"
+        ],
+        [
+          26987,
+          "1"
+        ],
+        [
+          26942,
+          "-1/2"
+        ],
+        [
+          15422,
+          "-1"
+        ],
+        [
+          49982,
+          "-1"
+        ]
+      ],
+      "dual_supports": {
+        "10": {
+          "formal": 6016,
+          "split": 724,
+          "unit": 19
+        },
+        "14": {
+          "formal": 57264,
+          "split": 517,
+          "unit": 157
+        }
+      },
+      "source_values": [
+        [
+          17,
+          "-2772000"
+        ],
+        [
+          18,
+          "0"
+        ],
+        [
+          19,
+          "-28908000"
+        ],
+        [
+          20,
+          "7068600"
+        ],
+        [
+          21,
+          "16717800"
+        ],
+        [
+          34,
+          "-8316000"
+        ],
+        [
+          35,
+          "0"
+        ],
+        [
+          36,
+          "2356200"
+        ]
+      ]
+    },
+    {
+      "circuit": [
+        [
+          50027,
+          "1"
+        ],
+        [
+          26987,
+          "-1"
+        ],
+        [
+          49982,
+          "1"
+        ],
+        [
+          15422,
+          "-2"
+        ]
+      ],
+      "dual_supports": {
+        "10": {
+          "formal": 5244,
+          "split": 604,
+          "unit": 18
+        },
+        "14": {
+          "formal": 47572,
+          "split": 367,
+          "unit": 142
+        }
+      },
+      "source_values": [
+        [
+          17,
+          "-7920000"
+        ],
+        [
+          18,
+          "-396000"
+        ],
+        [
+          19,
+          "-792000"
+        ],
+        [
+          20,
+          "-7405200"
+        ],
+        [
+          21,
+          "-15034800"
+        ],
+        [
+          34,
+          "3168000"
+        ],
+        [
+          35,
+          "-396000"
+        ],
+        [
+          36,
+          "-673200"
+        ]
+      ]
+    },
+    {
+      "circuit": [
+        [
+          27047,
+          "1"
+        ],
+        [
+          26987,
+          "-4"
+        ],
+        [
+          27035,
+          "1"
+        ],
+        [
+          26942,
+          "1"
+        ]
+      ],
+      "dual_supports": {
+        "10": {
+          "formal": 1540,
+          "split": 204,
+          "unit": 4
+        },
+        "14": {
+          "formal": 23100,
+          "split": 195,
+          "unit": 60
+        }
+      },
+      "source_values": [
+        [
+          17,
+          "-19008000"
+        ],
+        [
+          18,
+          "0"
+        ],
+        [
+          19,
+          "69696000"
+        ],
+        [
+          20,
+          "-673200"
+        ],
+        [
+          21,
+          "26703600"
+        ],
+        [
+          34,
+          "19008000"
+        ],
+        [
+          35,
+          "0"
+        ],
+        [
+          36,
+          "-5610000"
+        ]
+      ]
+    }
+  ],
+  "schema": "p06-grade8-h3-three-primitive-circuit-duals-independent-v1",
+  "scope": "Independent two-rotor dual and direct monomial charge action for three N0-null primitive h3 circuits. N2 correction and C_sigma remain separate."
+}

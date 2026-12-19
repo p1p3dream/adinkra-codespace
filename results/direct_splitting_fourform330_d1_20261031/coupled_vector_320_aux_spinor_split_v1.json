@@ -1,0 +1,22 @@
+{
+  "boundary": "Exact constant Clifford split. It proves the auxiliary-spinor presentation algebraically but not source syzygies, image support, gauge descent, or off-shell closure.",
+  "gamma_trace_dimension": 32,
+  "gamma_traceless_dimension": 320,
+  "identities": [
+    "tau gamma=11 I32",
+    "P gamma=0",
+    "tau P=0",
+    "P^2=11 P",
+    "P+gamma tau=11 I352"
+  ],
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_gamma_trace_identity_v1.json": "3d8879980572f770ed205ef4543bfbdbe3f7cca388356e790ee2b298864718e6",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_aux_spinor_split_v1.py": "f1f6ca4814ab2f84c7f271c86823e8cafffaa48b2769392ba9cd82d6c284e703",
+    "scripts/offshell11/direct_splitting_fourform330_scalar_gate.py": "d4dca89b55b33abc0483a3c89fe4f7b3fa9448fd4b5fc9882b6a6c2e8ef5feea"
+  },
+  "passed": true,
+  "schema": "coupled-vector-320-aux-spinor-split-v1",
+  "vector_spinor_dimension": 352,
+  "wrong_ten_coefficient_mutation_detected": true
+}

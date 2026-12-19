@@ -1,0 +1,55 @@
+{
+  "allowed_source_masks": 83828,
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s12_reduced_inventory_v1.json": "243eeec3e90f36ac154dcd9e0c376c51a2afe46c21614f9f5b6d6147d870c7f1",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s2_defect_sparse_v1.json.gz": "eef8cfedec5490f496a88a7a5b9b309d83df6fe6f32b8505ec17a5f93de25e3b",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k3_126_3_6.json": "d8ffa71277c90653b3ef45f88835d368496047052bf6c920139d2b0b59f1c030",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k3_126_3_6.json.gz": "10efbf713c4721cea1d386e3bb7561fcfd987fc1cb4b70e297c6eb5fcdc54c9b",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_transverse_third_s2_old_image_batch_v1.py": "cc54e8f5937f78db3f7436238f8d9deac6cb3810615bf0f30aafc98d373c7bbb"
+  },
+  "boundary": "Exact-representable selected old four-form theta8 image for one operator-eligible s-squared transport batch. Off-support spill, vector theta8 columns, full lift and physical quotient remain separate.",
+  "branches": [
+    "126"
+  ],
+  "copies": [
+    3,
+    4,
+    5
+  ],
+  "external_type": "126",
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_transverse_third_s2_selected_k3_theta8_transport_k3_126_3_6.json.gz",
+  "payload_sha256": "389471102dc1f8d9df4d74c382af4b74b84f7290d9582d997c5bdec74506bfdf",
+  "schema": "direct-splitting-coupled-vector-320-transverse-third-s2-old-image-batch-v1",
+  "selected_target_keys": 98128,
+  "source_radical_degree": 3,
+  "stats": [
+    {
+      "actual_filtered_source_L1": 6562600,
+      "branch": "126",
+      "copy": 3,
+      "filtered_source_support": 405356,
+      "selected_image_support": 7318,
+      "source_assembly_L1_bound": 8899055616,
+      "target_intermediate_L1_bound": 45938200
+    },
+    {
+      "actual_filtered_source_L1": 27232656,
+      "branch": "126",
+      "copy": 4,
+      "filtered_source_support": 407903,
+      "selected_image_support": 7060,
+      "source_assembly_L1_bound": 32629063680,
+      "target_intermediate_L1_bound": 190628592
+    },
+    {
+      "actual_filtered_source_L1": 27547544,
+      "branch": "126",
+      "copy": 5,
+      "filtered_source_support": 458739,
+      "selected_image_support": 7344,
+      "source_assembly_L1_bound": 24130732032,
+      "target_intermediate_L1_bound": 192832808
+    }
+  ]
+}

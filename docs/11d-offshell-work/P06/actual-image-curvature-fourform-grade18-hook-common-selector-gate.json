@@ -1,0 +1,90 @@
+{
+  "common_parameter": "A\u2032=w1 wedge (v2 wedge v3 wedge v4), p(s)=v1+s w1, i_p A\u2032=B/2",
+  "hook_gates": {
+    "q3-20100": {
+      "F_T_right_r": [
+        [
+          26898,
+          131788800
+        ],
+        [
+          31638,
+          -27456000
+        ],
+        [
+          38433,
+          -131788800
+        ],
+        [
+          46953,
+          27456000
+        ]
+      ],
+      "F_T_right_r_input": 54817,
+      "after_T_support": 114,
+      "direct_PBW_term_checks": 26768,
+      "formal_degree": 8,
+      "height": 2,
+      "one_coefficient_mutation": [
+        2148397056,
+        208,
+        209,
+        -2640
+      ],
+      "split_payload_sha256": "1110c3e59f1b08a9a9f4ad9b1c299a8a1f66730948678fbdaf1154362d9a5e8f",
+      "split_source_terms": 2660,
+      "unit_source_terms": 26768
+    },
+    "q4-20010": {
+      "F_T_right_r": [
+        [
+          26898,
+          -2471040
+        ],
+        [
+          31638,
+          617760
+        ],
+        [
+          38433,
+          2471040
+        ],
+        [
+          46953,
+          -617760
+        ]
+      ],
+      "F_T_right_r_input": 54817,
+      "after_T_support": 86,
+      "direct_PBW_term_checks": 2176,
+      "formal_degree": 6,
+      "height": 0,
+      "one_coefficient_mutation": [
+        2148298752,
+        -234,
+        -233,
+        -2640
+      ],
+      "split_payload_sha256": "e66be6084627b6ed4ada99b26729cef7a4a3ef17b47afc7c2704821dbb9fba4c",
+      "split_source_terms": 34,
+      "unit_source_terms": 2176
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-full-eight-stream-rank.json": "7fe043d29ef143804fb565c49ec34fa79702018190b8beadaabcec7a5d3efe1c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-hook-common-parameter-jets.json": "18a927a0dbae2d573764b1cf0dae361ab1b0e1f4fb0ed360565014f610199e9f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-h1-type768-nold-independent-audit.json": "487fdfa81bdcf7d8b226f84e20df4d6b746b69e640dcd10c156155bb70e71726",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-h1-type768-nold-rank.json": "603acb597b47a791ea4a43670c736e0960cca2804b10cb55d6c9d8bdbc4b5aad",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": false,
+  "q3_h2_correction_contract": "UNDER REVIEW: tested reduced-left N1 type768 copy is N_old-nonzero, but third Morita spectator supplies other total-type768 corrections. K3 is not excluded.",
+  "q4_h0_consequence": "No regular source correction has height -1. The nonzero type768 h0 right-Q target forces K4=0.",
+  "raw_target_arithmetic_passed": true,
+  "remaining_span": "K0,K1,K2, the three geometric constrained lines; their h4 selector and complete h3 correction module are untested.",
+  "right_Q_order": "Fhat left times source T times radical right; charge numerator g0-g16 is applied to the Fock input first",
+  "schema": "p06-grade18-hook-common-selector-gate-v2",
+  "scope": "Exact q4 h0 exclusion and q3 h2 raw target. The earlier triangular K3 exclusion is withdrawn pending triple-factor h1 correction analysis.",
+  "valid_triangular_selector_inference": false
+}

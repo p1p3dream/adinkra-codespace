@@ -1,0 +1,116 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n1-44-left576-128-source-screen.json": "b05fb82b53fe75ce87b6235cfce7a74f31102373ce69da3a72ec1fea17800826",
+    "docs/11d-offshell-work/P06/actual-image-selector-n1-44-right84-total768-highest.json": "108770cc8dfdb3ef212c571991ad1c549408ad25094f6f8e404dd2651e5e87dc",
+    "docs/11d-offshell-work/P06/actual-image-selector-split-to-unit-fock-adapter.json": "3463928b6921626d327b50dce3c3a2a82076f7d3df5e6de316cfde5dd4ee75b9",
+    "docs/11d-offshell-work/P06/actual-image-selector-split-to-unit-physical-adapter-independent-audit.json": "bea269f080f9c9159e042749e1b273b2f9f7812f3b3f49c7b11b3f4e2be2d6d0",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "left576_abstract_support": 53,
+  "left576_highest_combination": [
+    1,
+    -3
+  ],
+  "left576_typed_record_count": 900,
+  "left_gamma_trace_rank": 1,
+  "native_M_screen_right101_dual127": [
+    {
+      "M_q8_support": 128,
+      "first_M_q8": [
+        255,
+        -6170381811449856000,
+        0
+      ],
+      "source_support": 11
+    },
+    {
+      "M_q8_support": 128,
+      "first_M_q8": [
+        255,
+        -2056793937149952000,
+        0
+      ],
+      "source_support": 4
+    },
+    {
+      "M_q8_support": 0,
+      "first_M_q8": null,
+      "source_support": 11
+    }
+  ],
+  "nonzero_control_Fhat_first_real": [
+    27540,
+    -237895680
+  ],
+  "nonzero_control_Fhat_real_support": 8,
+  "nonzero_control_split_input": [
+    3,
+    127
+  ],
+  "nonzero_control_split_ket_support": 1,
+  "nonzero_control_unit_ket_support": 64,
+  "passed": true,
+  "schema": "p06-selector-n1-44-total768-physical-frame-v1",
+  "scope": "The unique physical44 N1 left576\u00d7right84 total-type768 highest source is the gamma-trace-free combination seed0\u22123 seed1. Native split M/N and U_phys unit-Fock operator columns are kept in their typed frames. Selected rows are a bounded diagnostic, not a full selector obstruction.",
+  "selected_unit_operator_columns": [
+    {
+      "contracted_split_ket_support": 0,
+      "first_Fhat_real": null,
+      "integer_scale": 1,
+      "selected_Fhat_row26898": [
+        0,
+        0
+      ],
+      "split_inverse_support": 32,
+      "unit_Fhat_imag_support": 0,
+      "unit_Fhat_real_support": 0,
+      "unit_input": 54817,
+      "unit_ket_support": 0
+    },
+    {
+      "contracted_split_ket_support": 53,
+      "first_Fhat_real": null,
+      "integer_scale": 1,
+      "selected_Fhat_row26898": [
+        0,
+        0
+      ],
+      "split_inverse_support": 128,
+      "unit_Fhat_imag_support": 0,
+      "unit_Fhat_real_support": 0,
+      "unit_input": 27031,
+      "unit_ket_support": 188
+    },
+    {
+      "contracted_split_ket_support": 53,
+      "first_Fhat_real": null,
+      "integer_scale": 2,
+      "selected_Fhat_row26898": [
+        0,
+        0
+      ],
+      "split_inverse_support": 128,
+      "unit_Fhat_imag_support": 0,
+      "unit_Fhat_real_support": 0,
+      "unit_input": 5737,
+      "unit_ket_support": 188
+    },
+    {
+      "contracted_split_ket_support": 14,
+      "first_Fhat_real": null,
+      "integer_scale": 1,
+      "selected_Fhat_row26898": [
+        0,
+        0
+      ],
+      "split_inverse_support": 128,
+      "unit_Fhat_imag_support": 0,
+      "unit_Fhat_real_support": 0,
+      "unit_input": 5992,
+      "unit_ket_support": 44
+    }
+  ],
+  "total_type768_highest_dimension": 2
+}

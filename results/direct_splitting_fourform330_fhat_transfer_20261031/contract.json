@@ -1,0 +1,44 @@
+{
+  "acceptance_criteria": {
+    "fiber": "Use I=Fhat(U_O) and the intrinsic quotient I/sI, not im(Fhat mod s) or a unit-p2 Fock specialization. Transport source and Fhat by the same split-null Clifford/Morita bridge and retain all right-spectator columns.",
+    "odd16": "A direct Fhat Smith computation would compare two image columns after established common powers. It is not necessary when the saved universal type16 transfer lemma applies: Fhat factors through P6, N2 overlaps are units, N0 type16 is absent, and higher even N images are s-multiples. The exact new P6 rank-two minor then gives intrinsic lattice equality by Nakayama, provided source typing/integrality/parity hold.",
+    "scalar": "Compute the complete Spin9-singlet source in the archived 14-mode basis through s^4, then verify v3(source)/16 is an O-unit multiple of v3(b)/16. Equivalently compute Fhat(source) in the intrinsic scalar image basis and compare its s^3 coefficient; four selected Morita coordinates do not suffice without a certified full-basis adapter."
+  },
+  "bindings": {
+    "results/constrained_construction_scalar14_image_generator_v1/normal.json": "023d7fe36314d8dbb2c588bd3f9916acf4c39f3e6460a7ea5022e4bbf8b31ef8",
+    "results/direct_splitting_fourform330_high_20261031/receipt.json": "1afee41a5e10f22499693c7deaa7ee163102dee1dd5aec056f2f5c671bc062d2",
+    "results/direct_splitting_fourform330_scalar_20261031/receipt.json": "b6fba71495d3a1347d671a3142f10b66b645fb7f1ae4ab32076d5a7961370239",
+    "results/direct_splitting_grade14_strict_source_high_row_20261031/receipt.json": "5325434e7b0804e2b4d5a33b467f9660eb05337e4af8a27cb18d452506afdddd"
+  },
+  "new_high_probe": {
+    "operator_actually_computed": "q6 projector applied to L0 source symbol, not Fhat",
+    "projected_support": [
+      64,
+      64
+    ],
+    "rank_two_minor": [
+      1,
+      110,
+      1,
+      158,
+      -1634991299832044904210401364273423974400000000,
+      0
+    ]
+  },
+  "new_scalar_four_coordinate_ratios": {
+    "44x36": "-9/8",
+    "84x84": "9/8"
+  },
+  "old_scalar14_primitive_first_coefficient": {
+    "coefficient": "-27/16",
+    "fhat_scalar14_mod_s_squared": "zero on the entire scalar14 source lattice",
+    "first_nonzero_basis_coordinate": 6,
+    "image_component": 13,
+    "v3_pairing_with_b": "16",
+    "valuation": 3
+  },
+  "passed": true,
+  "schema": "strict-fourform330-fhat-transfer-contract-v1",
+  "scope": "Exact scalar transfer gap and direct-jet limitation. The high16 intrinsic transfer follows separately from the saved universal lemma plus the new P6 rank-two source witness; this contract alone does not prove failure of transfer, physical head, or off-shell closure.",
+  "squared_jet_attempt": "Direct Fhat comparison modulo s^2 is identically zero on the old scalar14 source, since its first Smith valuation is 3. A meaningful scalar comparison must first divide in the intrinsic image lattice, or retain coefficients through at least s^3 (preferably s^4 for a unit test). A direct high16 Fhat jet adapter is absent, but the saved universal transfer lemma can replace it."
+}

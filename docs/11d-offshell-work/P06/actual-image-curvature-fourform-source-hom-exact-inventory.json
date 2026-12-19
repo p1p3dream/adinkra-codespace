@@ -1,0 +1,258 @@
+{
+  "analytic_bound": "A highest constituent of H^m(V) tensor Lambda4(V) has first orthogonal coordinate at least m\u22121. For m>=10 this exceeds every scalar-superfield target, whose first coordinate is at most 8.",
+  "exact_m9_stop": "The four exact H^9(V) tensor Lambda4(V) irreps have zero Hom overlap with every target level, so primitive momentum degree is at most 8.",
+  "fischer_decomposition": "Sym^q(V)=direct_sum_{k=0..floor(q/2)} s^k H^(q\u22122k)(V)",
+  "free_C_s_rank": 310,
+  "global_target_lambda1_max": 8,
+  "input_sha256": {
+    "src/eleven_dimensional_prepotential.rs": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+  },
+  "max_primitive_momentum_degree": 8,
+  "passed": true,
+  "presentation": "E=direct_sum_{n=0..32,m=0..8} C[s] tensor Hom_Spin11(H^m(V) tensor Lambda4(V), Lambda^n(S)). Each matching channel is a free generator at bidegree (n,m); all polynomial source Hom maps are C[s]-linear combinations of these 310 generators.",
+  "remaining_relations": "This is only the source-Hom free module. The finite matrices for restriction to regular ker i_p, M_sigma, N_old, Fhat, and the intrinsic selector still need exact CG entries and integral lattice normalization before a complete stopping theorem follows.",
+  "ring": "C[s] with s=p\u00b2, deg_p(s)=2; source grade n\u22122q shifts by \u22124 under s",
+  "rows": [
+    {
+      "generator_count": 18,
+      "harmonic_momentum_degree": 0,
+      "source_irreps": {
+        "00010": 1
+      },
+      "target_level_counts": {
+        "10": 1,
+        "12": 1,
+        "14": 2,
+        "16": 2,
+        "18": 2,
+        "2": 1,
+        "20": 1,
+        "22": 1,
+        "24": 1,
+        "26": 1,
+        "28": 1,
+        "30": 1,
+        "4": 1,
+        "6": 1,
+        "8": 1
+      }
+    },
+    {
+      "generator_count": 22,
+      "harmonic_momentum_degree": 1,
+      "source_irreps": {
+        "00002": 1,
+        "00100": 1,
+        "10010": 1
+      },
+      "target_level_counts": {
+        "10": 1,
+        "12": 1,
+        "14": 3,
+        "16": 4,
+        "18": 3,
+        "2": 1,
+        "20": 1,
+        "22": 1,
+        "24": 1,
+        "26": 1,
+        "28": 1,
+        "30": 1,
+        "4": 1,
+        "6": 1,
+        "8": 1
+      }
+    },
+    {
+      "generator_count": 70,
+      "harmonic_momentum_degree": 2,
+      "source_irreps": {
+        "00010": 1,
+        "10002": 1,
+        "10100": 1,
+        "20010": 1
+      },
+      "target_level_counts": {
+        "10": 5,
+        "12": 6,
+        "14": 9,
+        "16": 10,
+        "18": 9,
+        "2": 1,
+        "20": 6,
+        "22": 5,
+        "24": 4,
+        "26": 3,
+        "28": 2,
+        "30": 1,
+        "4": 2,
+        "6": 3,
+        "8": 4
+      }
+    },
+    {
+      "generator_count": 58,
+      "harmonic_momentum_degree": 3,
+      "source_irreps": {
+        "10010": 1,
+        "20002": 1,
+        "20100": 1,
+        "30010": 1
+      },
+      "target_level_counts": {
+        "10": 5,
+        "12": 6,
+        "14": 9,
+        "16": 10,
+        "18": 9,
+        "20": 6,
+        "22": 5,
+        "24": 3,
+        "26": 1,
+        "6": 1,
+        "8": 3
+      }
+    },
+    {
+      "generator_count": 72,
+      "harmonic_momentum_degree": 4,
+      "source_irreps": {
+        "20010": 1,
+        "30002": 1,
+        "30100": 1,
+        "40010": 1
+      },
+      "target_level_counts": {
+        "10": 7,
+        "12": 8,
+        "14": 11,
+        "16": 12,
+        "18": 11,
+        "20": 8,
+        "22": 7,
+        "24": 3,
+        "26": 1,
+        "6": 1,
+        "8": 3
+      }
+    },
+    {
+      "generator_count": 38,
+      "harmonic_momentum_degree": 5,
+      "source_irreps": {
+        "30010": 1,
+        "40002": 1,
+        "40100": 1,
+        "50010": 1
+      },
+      "target_level_counts": {
+        "10": 3,
+        "12": 4,
+        "14": 7,
+        "16": 8,
+        "18": 7,
+        "20": 4,
+        "22": 3,
+        "24": 1,
+        "8": 1
+      }
+    },
+    {
+      "generator_count": 22,
+      "harmonic_momentum_degree": 6,
+      "source_irreps": {
+        "40010": 1,
+        "50002": 1,
+        "50100": 1,
+        "60010": 1
+      },
+      "target_level_counts": {
+        "10": 1,
+        "12": 2,
+        "14": 5,
+        "16": 6,
+        "18": 5,
+        "20": 2,
+        "22": 1
+      }
+    },
+    {
+      "generator_count": 7,
+      "harmonic_momentum_degree": 7,
+      "source_irreps": {
+        "50010": 1,
+        "60002": 1,
+        "60100": 1,
+        "70010": 1
+      },
+      "target_level_counts": {
+        "14": 2,
+        "16": 3,
+        "18": 2
+      }
+    },
+    {
+      "generator_count": 3,
+      "harmonic_momentum_degree": 8,
+      "source_irreps": {
+        "60010": 1,
+        "70002": 1,
+        "70100": 1,
+        "80010": 1
+      },
+      "target_level_counts": {
+        "14": 1,
+        "16": 1,
+        "18": 1
+      }
+    },
+    {
+      "generator_count": 0,
+      "harmonic_momentum_degree": 9,
+      "source_irreps": {
+        "70010": 1,
+        "80002": 1,
+        "80100": 1,
+        "90010": 1
+      },
+      "target_level_counts": {}
+    }
+  ],
+  "schema": "p06-fourform-source-hom-exact-C[s]-inventory-v1",
+  "scope": "Complete primitive source-Hom generation for this single four-form parent and scalar-superfield target, not a universal construction or selector theorem.",
+  "target_max_twice_first_orthogonal_coordinate": {
+    "0": 0,
+    "1": 1,
+    "10": 10,
+    "11": 11,
+    "12": 12,
+    "13": 13,
+    "14": 14,
+    "15": 15,
+    "16": 16,
+    "17": 15,
+    "18": 14,
+    "19": 13,
+    "2": 2,
+    "20": 12,
+    "21": 11,
+    "22": 10,
+    "23": 9,
+    "24": 8,
+    "25": 7,
+    "26": 6,
+    "27": 5,
+    "28": 4,
+    "29": 3,
+    "3": 3,
+    "30": 2,
+    "31": 1,
+    "32": 0,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9
+  }
+}

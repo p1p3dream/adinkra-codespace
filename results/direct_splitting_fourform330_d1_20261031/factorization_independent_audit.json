@@ -1,0 +1,33 @@
+{
+  "all_11_clifford_momentum_metrics_symmetric": true,
+  "all_330_gamma4_skew_checked": true,
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/factorization.json": "37ec4df63072c6927c8fb60bf78e1f527b1bb55445300a5faeac8afc0ec133dc",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "consequence": "For the exact spinor32 first-D constraint T=0 tied to the same B, L330(A)=0 over the polynomial momentum ring. Therefore Fhat L330(A)=0, independent of old C_sigma membership, null specialization, and scalar lattice normalization.",
+  "identity": "For B_ij=(C Gamma4)_ij skew and T_i=B_ij D_j A, sum_i D_i T_i=sum_(i<j) B_ij(D_iD_j-D_jD_i) A=2 sum_(i<j) B_ij W(D_i wedge D_j) A. The momentum anticommutator cancels identically, since B is skew and G_ij(p) symmetric.",
+  "nonzero_wedge_witness_form_a_b_24B_48B": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    28,
+    31,
+    -24,
+    -48
+  ],
+  "ordered_spinor_pair_coefficients_checked": 163680,
+  "passed": true,
+  "schema": "strict-fourform330-d1-factorization-independent-audit-v1",
+  "scope": "Factor 2 uses the upper-pair normalization of L330. An all-ordered Einstein sum convention gives factor 1; either way ker T lies in ker L330. Other projected D constraints, mixed parent maps, and changed L operators are not excluded.",
+  "signed_charge_dual_T_both_spinor_slots_canary": true,
+  "symmetric_mutation_offdiag_metric_i_j_g_2g": [
+    0,
+    31,
+    -1,
+    -2
+  ]
+}

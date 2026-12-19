@@ -1,0 +1,62 @@
+{
+  "D5_path_count": 35,
+  "entries": [
+    {
+      "D5_divisor": 4,
+      "D5_support": 326214,
+      "copy": 1,
+      "cyclic_phase": [
+        -1
+      ],
+      "formal_degree": 14,
+      "highest_payload_sha256": "2ad31c0f856f7d9b73ec76f860221bb171eff5bdca18570330cb7a05897efab8",
+      "highest_support": 12044,
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-30100-copy1-longitudinal.bin",
+      "payload_sha256": "d0d0c369aad1370692868e734235099a8189556c5522be649cfa95ce29367c8e",
+      "positive_D5": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-30100-copy1-positive-D5.bin",
+      "positive_D5_sha256": "77da26e14df313ab0c47213c76fdd68a6b822934ba3be42286b714c7a27e1b72"
+    },
+    {
+      "D5_divisor": 12,
+      "D5_support": 278268,
+      "copy": 2,
+      "cyclic_phase": [
+        -1
+      ],
+      "formal_degree": 14,
+      "highest_payload_sha256": "191b55eb8a706e3c694ff0c03c2edab7e06d776a2ff9f88ea514c2272cf8aff5",
+      "highest_support": 10148,
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-30100-copy2-longitudinal.bin",
+      "payload_sha256": "319b73593427d6ee280fc3ac7c9d8179306f5ffce84808966411432c594bca89",
+      "positive_D5": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-30100-copy2-positive-D5.bin",
+      "positive_D5_sha256": "4b739a9a0593c509d1003c51ac8b9eb296c325a8f2f2ee5a2873d252308b1c40"
+    }
+  ],
+  "field_pairing": "-9",
+  "independence_witness": {
+    "determinant": 9600,
+    "masks": [
+      16776966,
+      25149384
+    ],
+    "rows": [
+      [
+        3120,
+        80
+      ],
+      [
+        660,
+        20
+      ]
+    ]
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-30100-highest-preflight.json": "d3dfb861094e631eb0e8395c2045d029c3ade21931c90e9467076e59cce9b33e",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-30100-source.json": "2c408450d907acfa7359359abbcf56cd3208a85a58c711edee3d3eaf12fbdec6"
+  },
+  "passed": true,
+  "schema": "p06-grade10-q4-theta18-30100-two-copy-v1",
+  "scope": "Two exact primitive q4 theta18 30100 D5 and cyclic longitudinal lines. Common null jets, C_sigma, Fhat and selector remain open.",
+  "source_domain": "H3(V) tensor Lambda3(V), then U composed with i_p",
+  "weight_space_columns": 12292
+}

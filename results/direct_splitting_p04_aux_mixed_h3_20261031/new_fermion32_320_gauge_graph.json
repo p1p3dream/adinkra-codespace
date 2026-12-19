@@ -1,0 +1,23 @@
+{
+  "W_to_A_gauge": "The chosen W-to-A map has image only in form11-X0; its mixed gauge residual is longitudinal e0 and the exact C-mode lift proves pure e0 lies in full joint K_A.",
+  "W_to_old_B_gauge": "Choosing BF composed with iota maps K_W into old Kpsi and hence old B gauge, with 179200 exact quotient zero cells.",
+  "candidate_W": "W320 plus W32, diagonally embedded into a second F_old=V tensor S",
+  "diagonal_embedding": "iota(w,chi)=w+j chi, j_u=eta_u Gamma_u chi",
+  "embedded_old_fermion_longitudinal_nonzero": 352,
+  "embedded_old_fermion_transverse_nonzero": 0,
+  "embedding_scale": "22 times actual U, integer arithmetic",
+  "gauge_graph": "K_W=span of U_alpha K_B(e0) over all 32 charges and 11 metric diffeomorphism gauge basis vectors h0u; old threeform-gauge source U is set to zero in this bounded test",
+  "h00_charge_to_spinor_block": "-11 I_32 after scale22; K_W rank32",
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/aux_c_mode_gauge_lift.json": "4cdbeb0473ac8bd62ed49783bfa4f787eff0019b36e9eb11790f647ed20f2d2b",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion32_320_mixed_gauge.json": "3e4692c557f29be5d12911da0b728cf181ebb297ee158621f94829a73a3a698c"
+  },
+  "momentum": "e0 nonnull",
+  "old_BF_Kpsi_quotient_cells": 179200,
+  "old_BF_Kpsi_quotient_nonzero": 0,
+  "old_metric_gauge_input_cells": 123904,
+  "passed": true,
+  "scope": "Gauge graph and return descent at p=e0 for the displayed mixed metric-source/form11-target maps only. No old threeform-to-W map, reverse cross cancellation, other auxiliary copies, B-to-B or A-to-A closure is claimed."
+}

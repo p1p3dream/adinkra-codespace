@@ -1,0 +1,48 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_theta4_highest_v1.json": "9d9ca1473fcd848090f848116196c3c21e0539c1c7a2f3ec26e8e8bfa25ca97a",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_theta2_leading_v1.py": "d555cc2c12ebd14424cd1a9f9a79313fd6b69deb81a0494face2479a3799ce9a"
+  },
+  "boundary": "The vector theta2 leading map has been computed by itself. Its joint kernel with the ten four-form theta2 channels and momentum first lift has not been computed; no scalar-retention or irreducibility conclusion follows.",
+  "channels": [
+    {
+      "label": [
+        "vector9",
+        1,
+        0
+      ],
+      "projected_support": 352,
+      "source_support": 144
+    },
+    {
+      "label": [
+        "scalar",
+        1,
+        0,
+        0
+      ],
+      "projected_support": 352,
+      "source_support": 16
+    },
+    {
+      "label": [
+        "scalar",
+        1,
+        0,
+        1
+      ],
+      "projected_support": 352,
+      "source_support": 16
+    }
+  ],
+  "exact_kernel": [],
+  "exact_rank": 3,
+  "passed": true,
+  "projected_coordinate_rows": 704,
+  "schema": "direct-splitting-coupled-vector-320-theta2-leading-v1",
+  "two_prime_ranks": {
+    "65521": 3,
+    "65537": 3
+  },
+  "vector_lowering_dependent_paths_checked": 0
+}

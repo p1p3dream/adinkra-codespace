@@ -1,0 +1,37 @@
+{
+  "combined_with_copy0_rows_checked": 337920,
+  "exact_particular_identity_coefficients_times22": [
+    45,
+    63,
+    45,
+    0,
+    0,
+    0,
+    126,
+    0
+  ],
+  "identity_scaling": "sum(coefficients_times22 * eight candidate columns) = 22 * (8 BF_old Y_old) on every checked copy1 row",
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_a3_mixed_reverse_form3_copy0_slice_v1.json": "4a85b608ab770e4197de46fef022c45ab1a3ef3d423d69277472395f4f94bfa9",
+    "scripts/offshell11/direct_p04_w320_a3_mixed_reverse_form3_copy1_v1.py": "572a80f53713693e02c43a89360ee244671303035cad4b43a3416e07c88c8676",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "max_abs_old_reverse_cross_times8": 54,
+  "momentum": "e0",
+  "nonzero_rows": 5280,
+  "old_spatial_A3_output": {
+    "boson": 175,
+    "triple": [
+      3,
+      4,
+      5
+    ]
+  },
+  "passed": true,
+  "schema": "direct-p04-w320-a3-mixed-reverse-form3-copy1-slice-v1",
+  "scope": "Exact reverse-only identity on all form3-copy1 source/return charge and auxiliary input rows at one representative spatial old-A3 output and p=e0. The two form3 copies are independently solved at this quotient slice. Gauge descent, other outputs and full closure are not tested.",
+  "source_charge_return_charge_auxiliary_input_rows_checked": 168960
+}

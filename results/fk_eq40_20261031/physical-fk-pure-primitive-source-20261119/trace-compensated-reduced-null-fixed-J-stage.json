@@ -1,0 +1,498 @@
+{
+  "schema": "11d-trace-compensated-reduced-null-fixed-J-sparse-v1",
+  "prime": 257,
+  "inputs": {
+    "Clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "combined_gauge_and_symbol": "6cb0ebbe61a735895aac0aa1afd498d2451a8df5807a0ccca9ca7ec4e0a1631c",
+    "compatible_timelike_formula": "4f70b671473502945152215bdd1e64ab340445a439d9e4b814a4e1310eb3f68b",
+    "null_trace_section": "9da43ad4238b7a61fc26ab12c0b7e28f9e35bdb8ba86bf38f52a61a79cbe5730"
+  },
+  "algebraic_kernel_sha256": "6c91b250bcde0657a5c9f01b56d94c6aa10b4a11419fcb61c106d045186b1a08",
+  "J_rank": 320,
+  "algebraic_connection_kernel_dimension": 1440,
+  "active_Fock_dimension": 256,
+  "complete_target_rows": 42240,
+  "scope": "Reduced null algebra: literal three-form potential at fixed bare connection, not ordinary curl after dropping a gauge tail.",
+  "blocks": [
+    {
+      "doubled_weight": [
+        0,
+        0,
+        0
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "4d6fa3a11ac1d424ff5b2aeb0606a441906f664ebd3d8b20a39cc175e772c4c5",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        0,
+        1
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "3e03d017b7885f85738ae4def3386f1b3a8c05d73d5e4316be8db8bb18a107a3",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        1,
+        0
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "48a4ae9c42f842083be290acb61213416fc9da56b148c2bb0ef63502812f5176",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        1,
+        1
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "1f8e970a06a0f96fda0205e1a843c237f146c3e7cd901455a3422136fc916516",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        2,
+        0
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "789a28b9953c1503a6c89bd5e7049c903fbc18c591016a8d5c0fbd8cc47fec44",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        2,
+        1
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "83c42f64f83ed567778c53c0eed3ce54f54625c867a2df8a7c891cef4e765f5c",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        3,
+        0
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "9f38b9e503736a689c40ac7521bdb24c741be0cf8b037decef2d08a8cd797e3e",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        3,
+        1
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "06afe4e554f4cccf6974f7601d80803e73b45ede0fe97835ba74919588eb0b03",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        4,
+        0
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "6be423d49c0e1a530d36c01643c927402ff3e3b728fc9edfd8c38154c3745799",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        4,
+        1
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "952698c5a1f461a5c89fec7f31f38f52b07173e8bfca63d4f068e447fee50436",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        5,
+        0
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "e82c38125179a1ea7abb54df6ab336a341d367192cc068593eebc2ca310a0ecf",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        5,
+        1
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "48dd8960951f9bad02bc733211ebfc15933a753145ebf11404e0891f8b98feaa",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        6,
+        0
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "8dc84066813f493d7fc10c05d9b77ace76023e9efec63863d125ff5f21a7bb46",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        6,
+        1
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "e5fac290fd9e5e866ca226b77c4e71a05284dc05457a8729b1a0b441ba493a68",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        7,
+        0
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "3dea6a31c080373230a3bef6c636206a8455d67682bcaaec3ae7dcbda323abd5",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        0,
+        7,
+        1
+      ],
+      "projection_rows": 1488,
+      "source_columns": 11520,
+      "target_rows": 1488,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "341565734099427f724bc8a817fc3cf31f0c58951d98d74cfcab74b951ed1a7f",
+      "rank_lower_bound": null,
+      "nnz": 493312,
+      "wire_bytes": 3946512
+    },
+    {
+      "doubled_weight": [
+        1,
+        0,
+        0
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "ab7258efa4ebc679340d0a51fcc5bc39670c67f47cdd3c486891bb631095aa89",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        0,
+        1
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "359cffe5062866dcaa146ef05456ee513a215e2c18cafd63bccb6c41b5b75a54",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        1,
+        0
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "4e2e2aee5779eeca4b459721a5f581462c212bd1138d7bd80b75851c05d013d6",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        1,
+        1
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "ec0c7d209862a059816c3812172d5e5c87cffaa90b283fa6fead4a92bc64d6c5",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        2,
+        0
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "7a85df858b0ce8894a7a1b80cf91f579bd77b38fcf7bcf238fc8db5abcb1cb48",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        2,
+        1
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "1f887dfb15551a3b903302469bdbe0313a6447beab2beb41a45188cbf3b4cec2",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        3,
+        0
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "e7a906b7ab644b922bb4fad0ec9e69c7dc8d3736da62e667372fe544cde4ab0e",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        3,
+        1
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "1bbc1a330e53a5d8c6699db7b254ac7694eae337364d1705d6783b348b20d49b",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        4,
+        0
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "a1085653cbd8bfaa78233d90f6a6c0d23570ec6f542fa9d924acc8f08f049d2d",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        4,
+        1
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "bc4a3597796450d02623b32c5b3db4881c22258a93c542e9fed456332942efab",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        5,
+        0
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "c2be764af74d70191e1b167d30ad3287e229c613b4442c99fd34bcf1fbbe0d17",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        5,
+        1
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "2a62a66857e8e98f5edfc4eb9ef3cf2d90c264b3d0cb56b378e3b4bf74850cf0",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        6,
+        0
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "07821f19fc3a5069a1fd01f7b88d8705d325c3ce52d4194dbc49b417c8800552",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        6,
+        1
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "28143833f2901f785e0d1d4fe65ff40d3e5a1eebde065d6260235f3084704aba",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        7,
+        0
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "f6bf250d6468d1b3197171f3623561f2eb20c93e06cac6b3ed5de82d8c2b4372",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    },
+    {
+      "doubled_weight": [
+        1,
+        7,
+        1
+      ],
+      "projection_rows": 1152,
+      "source_columns": 11520,
+      "target_rows": 1152,
+      "wire_format": "FKRCOO01",
+      "residue_matrix_sha256": "05b7f2cd9200397ad00ee791f2a5b0716a362a818e259d26adabd9d38b971c31",
+      "rank_lower_bound": null,
+      "nnz": 502784,
+      "wire_bytes": 4022288
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "any_tensor_gain": false,
+  "augmented_rank": 1,
+  "axis_preflights": [
+    {
+      "graph_nodes": 764,
+      "outgoing_mask_id": "c33e5e4186b98e601667b4caeec0ecafc80537582567e30826236b8a5e370658",
+      "packet_sha256": "7bff12ba01005ae444a5a7f66d7ee8267dd4f26c7f46a1594258f5c06703d3a7",
+      "preparation": 1021911,
+      "row": 81,
+      "weights": 19
+    },
+    {
+      "graph_nodes": 764,
+      "outgoing_mask_id": "1970a614e38f90e96dba51c5f42493600878b9c8e0190180b8313d345408576c",
+      "packet_sha256": "ce4ce06637a81a5ddf40cc9357ef5b5c059607a98335c80de2aef31f2edbe1ec",
+      "preparation": 1023671,
+      "row": 83,
+      "weights": 19
+    }
+  ],
+  "axis_results": {
+    "81": {
+      "charged": 5963527,
+      "empty_root_intersection": true,
+      "fused_progress": {},
+      "mask": {
+        "deduplicated_parent_contributions": 29,
+        "distinct_immutable_sets": 318,
+        "literal_cached_edge": {
+          "add_index": 21,
+          "child": 53264400,
+          "drop_index": 20,
+          "literal_signed_coeff": 1,
+          "parent": 52215824,
+          "root_index": 4,
+          "transpose_signed_coeff": 1
+        },
+        "live_cache_and_masks": 1172965,
+        "logical_mask_entries": 2888379,
+        "mask_nodes": 764,
+        "peak_cache_and_masks": 1173807,
+        "whole_preimage_hits": 481,
+        "whole_preimage_keys": 282
+      },
+      "mask_progress": {
+        "live_cache_and_masks": 1075895,
+        "mask_nodes": 704,
+        "whole_preimage_keys": 214
+      },
+      "meter": {
+        "intern_probes": 681,
+        "literal_cached_preimage_validation": 3,
+        "packet_local_mask_entries": 78275,
+        "parent_edge_requests": 763,
+        "parent_expression_probes": 764,
+        "preimage_child_keys": 1047326,
+        "preimage_root_probes": 2524588,
+        "unique_parent_mask_union_entries": 1288453,
+        "whole_preimage_cache_probes": 763
+      },
+      "moves_after_masks": 5963527,
+      "new_columns": [
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            0,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            1,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            2,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            3,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            4,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            2,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            3,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            4,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            5,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            6,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        }
+      ],
+      "reused_literal_masks": false,
+      "root_intersections": [
+        0
+      ],
+      "skipped_right": true
+    },
+    "83": {
+      "charged": 5953138,
+      "empty_root_intersection": true,
+      "fused_progress": {},
+      "mask": {
+        "deduplicated_parent_contributions": 29,
+        "distinct_immutable_sets": 318,
+        "literal_cached_edge": {
+          "add_index": 21,
+          "child": 53264400,
+          "drop_index": 20,
+          "literal_signed_coeff": 1,
+          "parent": 52215824,
+          "root_index": 4,
+          "transpose_signed_coeff": 1
+        },
+        "live_cache_and_masks": 1170946,
+        "logical_mask_entries": 2876098,
+        "mask_nodes": 764,
+        "peak_cache_and_masks": 1171788,
+        "whole_preimage_hits": 481,
+        "whole_preimage_keys": 282
+      },
+      "mask_progress": {
+        "live_cache_and_masks": 1074024,
+        "mask_nodes": 704,
+        "whole_preimage_keys": 214
+      },
+      "meter": {
+        "intern_probes": 681,
+        "literal_cached_preimage_validation": 3,
+        "packet_local_mask_entries": 77111,
+        "parent_edge_requests": 763,
+        "parent_expression_probes": 764,
+        "preimage_child_keys": 1044925,
+        "preimage_root_probes": 2518820,
+        "unique_parent_mask_union_entries": 1285637,
+        "whole_preimage_cache_probes": 763
+      },
+      "moves_after_masks": 5953138,
+      "new_columns": [
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            0,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            1,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            2,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            3,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "two_form",
+            "31111",
+            0,
+            4,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            2,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            3,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            4,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            5,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        },
+        {
+          "id": [
+            "symmetric_traceless",
+            "31111",
+            0,
+            6,
+            "full"
+          ],
+          "structural": true,
+          "value": 0
+        }
+      ],
+      "reused_literal_masks": false,
+      "root_intersections": [
+        0
+      ],
+      "skipped_right": true
+    }
+  },
+  "cap": 15000000,
+  "carry": "4baa836f4f8e524dd61b3c52ae74debb6d6529da66de3700b635c84ee085d669",
+  "common_each_axis": {
+    "abstract_grams": true,
+    "literal_highest": true,
+    "literal_lowering": true,
+    "transported_packets": true
+  },
+  "complete_ids": [
+    [
+      "two_form",
+      "31111",
+      0,
+      0,
+      "full"
+    ],
+    [
+      "two_form",
+      "31111",
+      0,
+      1,
+      "full"
+    ],
+    [
+      "two_form",
+      "31111",
+      0,
+      2,
+      "full"
+    ],
+    [
+      "two_form",
+      "31111",
+      0,
+      3,
+      "full"
+    ],
+    [
+      "two_form",
+      "31111",
+      0,
+      4,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      2,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      3,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      4,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      5,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      6,
+      "full"
+    ]
+  ],
+  "current_axes": [
+    81,
+    83
+  ],
+  "ids": [
+    [
+      "two_form",
+      "31111",
+      0,
+      0,
+      "full"
+    ],
+    [
+      "two_form",
+      "31111",
+      0,
+      1,
+      "full"
+    ],
+    [
+      "two_form",
+      "31111",
+      0,
+      2,
+      "full"
+    ],
+    [
+      "two_form",
+      "31111",
+      0,
+      3,
+      "full"
+    ],
+    [
+      "two_form",
+      "31111",
+      0,
+      4,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      2,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      3,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      4,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      5,
+      "full"
+    ],
+    [
+      "symmetric_traceless",
+      "31111",
+      0,
+      6,
+      "full"
+    ]
+  ],
+  "left_seed_sha256": "344b5ee86205b10ad51deffd3218fbc750ce35bc889db1eb562a361b95b6cefa",
+  "natural_columns": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "old_row82_preserved_without_replay": true,
+  "old_unit": 16507,
+  "outgoing_masks_equal": false,
+  "parent": "95417fbfd629d7ee6068c10d72727cf263d2a09f63d02cd3702d1855310e7dc1",
+  "prime": 65521,
+  "rank": 0,
+  "residual": [
+    49903,
+    53691,
+    42927
+  ],
+  "rss_bytes": 850067456,
+  "schema": "p05-d9-panel81-31111-crosses-v1",
+  "seconds": 20.983845416994882
+}

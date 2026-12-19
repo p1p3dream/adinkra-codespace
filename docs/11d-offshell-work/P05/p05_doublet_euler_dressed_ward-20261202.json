@@ -1,0 +1,74 @@
+{
+  "schema": "p05-six-euler-dressed-origin-ward-v1",
+  "fixed_taylor_orders": {
+    "K_B": 2,
+    "K_F": 1,
+    "K_X": 0,
+    "K_Y": 0,
+    "Q_F_from_B": 1,
+    "Q_Y_from_B_minimum": 3,
+    "Q_X_from_F_minimum_from_Ward": 1,
+    "Q_B_from_Y_minimum_from_Ward": 1
+  },
+  "old_kinetic_ranks_on_quotient": [
+    44,
+    80
+  ],
+  "old_charge_gram": "4 I_8",
+  "condition_shape": [
+    1584,
+    640
+  ],
+  "condition_rank_checks": [
+    {
+      "prime": 1009,
+      "image_of_i": 469,
+      "condition_rank": 630,
+      "condition_nullity": 10
+    },
+    {
+      "prime": 1013,
+      "image_of_i": 45,
+      "condition_rank": 630,
+      "condition_nullity": 10
+    }
+  ],
+  "exact_tuple_dimension": 10,
+  "evaluation_rank_bounds_per_charge": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "required_repair_rank_per_charge": 36,
+  "max_rank_of_old_odd_square_coefficient": [
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54
+  ],
+  "quadratic_escape_minimum_mixed_residual_row_rank": 26,
+  "leading_diagonal_fails_for_charges": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "source_receipts": {
+    "six-nr-full-forward-20261202.json": "368e9eb63d9ed73ec69c79bc9893e71f9ac78d4eb8d53376c93340ef5c94f141",
+    "six-full-signed-boson-brackets-20261202.json": "d2ad8815bf606efb679a965eb6452ed52fabb9d04933cd5dc393a410d4e99502"
+  },
+  "scope": "ordinary odd auxiliary outputs delayed at least cubic on stationary section; regular maps and nondegenerate algebraic auxiliary blocks; no new ray gauge"
+}

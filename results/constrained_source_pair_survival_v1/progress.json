@@ -1,0 +1,605 @@
+{
+  "state": "stage_passed",
+  "completed": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 9.19800433301134,
+      "report_sha256": "a140b9de0e1d89510a7583f77209b3a0a07f14063fbc302f14d6bf6e6ed9bd4c",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "f2ae13e69721027ca94c1ae53e99d16add1e209d6d79851929066dd5550e2767",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pair_bad": 0,
+        "gather_bad": 0,
+        "control_bad": 0,
+        "primitive_bad": 0,
+        "pair_checks": 2258680,
+        "primitive_checks": 817472,
+        "pair_algebra_checks": 512,
+        "max_pair": 17600,
+        "max_term": 1233280,
+        "pair_nonzero": [
+          17943,
+          74308,
+          113502,
+          42366,
+          186604,
+          293208
+        ],
+        "gates": [
+          {
+            "fixture": 0,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 26,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 248520
+          },
+          {
+            "fixture": 0,
+            "total_word_length": 8,
+            "tail_words": 136,
+            "nonzero": 76,
+            "first_word_mask": 92160,
+            "controls": 118,
+            "piece_nonzero": [
+              76,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -400,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              11,
+              13,
+              14,
+              16
+            ],
+            "nonzero_terms": 3713600
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 25,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 471176
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 8,
+            "tail_words": 208,
+            "nonzero": 126,
+            "first_word_mask": 16957440,
+            "controls": 196,
+            "piece_nonzero": [
+              126,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -60,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              14,
+              15,
+              17,
+              24
+            ],
+            "nonzero_terms": 9252628
+          }
+        ],
+        "fixed_pairs": [
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            30
+          ]
+        ],
+        "source_row_denominator": 8279040,
+        "momentum_physical_axis": 10,
+        "both_560_pieces_retained": true,
+        "h10_included": false,
+        "constrained_source_560_witness": false,
+        "constrained_source_45_witness": true,
+        "both_sign_branches": true,
+        "physical_gauge_descent_proved": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.9118460390018299,
+      "report_sha256": "a140b9de0e1d89510a7583f77209b3a0a07f14063fbc302f14d6bf6e6ed9bd4c",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "f2ae13e69721027ca94c1ae53e99d16add1e209d6d79851929066dd5550e2767",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pair_bad": 0,
+        "gather_bad": 0,
+        "control_bad": 0,
+        "primitive_bad": 0,
+        "pair_checks": 2258680,
+        "primitive_checks": 817472,
+        "pair_algebra_checks": 512,
+        "max_pair": 17600,
+        "max_term": 1233280,
+        "pair_nonzero": [
+          17943,
+          74308,
+          113502,
+          42366,
+          186604,
+          293208
+        ],
+        "gates": [
+          {
+            "fixture": 0,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 26,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 248520
+          },
+          {
+            "fixture": 0,
+            "total_word_length": 8,
+            "tail_words": 136,
+            "nonzero": 76,
+            "first_word_mask": 92160,
+            "controls": 118,
+            "piece_nonzero": [
+              76,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -400,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              11,
+              13,
+              14,
+              16
+            ],
+            "nonzero_terms": 3713600
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 25,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 471176
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 8,
+            "tail_words": 208,
+            "nonzero": 126,
+            "first_word_mask": 16957440,
+            "controls": 196,
+            "piece_nonzero": [
+              126,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -60,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              14,
+              15,
+              17,
+              24
+            ],
+            "nonzero_terms": 9252628
+          }
+        ],
+        "fixed_pairs": [
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            30
+          ]
+        ],
+        "source_row_denominator": 8279040,
+        "momentum_physical_axis": 10,
+        "both_560_pieces_retained": true,
+        "h10_included": false,
+        "constrained_source_560_witness": false,
+        "constrained_source_45_witness": true,
+        "both_sign_branches": true,
+        "physical_gauge_descent_proved": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.7735120200086385,
+      "report_sha256": "a140b9de0e1d89510a7583f77209b3a0a07f14063fbc302f14d6bf6e6ed9bd4c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "f2ae13e69721027ca94c1ae53e99d16add1e209d6d79851929066dd5550e2767",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pair_bad": 0,
+        "gather_bad": 0,
+        "control_bad": 0,
+        "primitive_bad": 0,
+        "pair_checks": 2258680,
+        "primitive_checks": 817472,
+        "pair_algebra_checks": 512,
+        "max_pair": 17600,
+        "max_term": 1233280,
+        "pair_nonzero": [
+          17943,
+          74308,
+          113502,
+          42366,
+          186604,
+          293208
+        ],
+        "gates": [
+          {
+            "fixture": 0,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 26,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 248520
+          },
+          {
+            "fixture": 0,
+            "total_word_length": 8,
+            "tail_words": 136,
+            "nonzero": 76,
+            "first_word_mask": 92160,
+            "controls": 118,
+            "piece_nonzero": [
+              76,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -400,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              11,
+              13,
+              14,
+              16
+            ],
+            "nonzero_terms": 3713600
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 25,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 471176
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 8,
+            "tail_words": 208,
+            "nonzero": 126,
+            "first_word_mask": 16957440,
+            "controls": 196,
+            "piece_nonzero": [
+              126,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -60,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              14,
+              15,
+              17,
+              24
+            ],
+            "nonzero_terms": 9252628
+          }
+        ],
+        "fixed_pairs": [
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            30
+          ]
+        ],
+        "source_row_denominator": 8279040,
+        "momentum_physical_axis": 10,
+        "both_560_pieces_retained": true,
+        "h10_included": false,
+        "constrained_source_560_witness": false,
+        "constrained_source_45_witness": true,
+        "both_sign_branches": true,
+        "physical_gauge_descent_proved": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.778861369995866,
+      "report_sha256": "a140b9de0e1d89510a7583f77209b3a0a07f14063fbc302f14d6bf6e6ed9bd4c",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "f2ae13e69721027ca94c1ae53e99d16add1e209d6d79851929066dd5550e2767",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "pair_bad": 0,
+        "gather_bad": 0,
+        "control_bad": 0,
+        "primitive_bad": 0,
+        "pair_checks": 2258680,
+        "primitive_checks": 817472,
+        "pair_algebra_checks": 512,
+        "max_pair": 17600,
+        "max_term": 1233280,
+        "pair_nonzero": [
+          17943,
+          74308,
+          113502,
+          42366,
+          186604,
+          293208
+        ],
+        "gates": [
+          {
+            "fixture": 0,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 26,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 248520
+          },
+          {
+            "fixture": 0,
+            "total_word_length": 8,
+            "tail_words": 136,
+            "nonzero": 76,
+            "first_word_mask": 92160,
+            "controls": 118,
+            "piece_nonzero": [
+              76,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -400,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              11,
+              13,
+              14,
+              16
+            ],
+            "nonzero_terms": 3713600
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 7,
+            "tail_words": 13,
+            "nonzero": 0,
+            "first_word_mask": 4294967295,
+            "controls": 25,
+            "piece_nonzero": [
+              0,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              0,
+              0
+            ],
+            "witness_den": 0,
+            "witness_tail": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "nonzero_terms": 471176
+          },
+          {
+            "fixture": 5,
+            "total_word_length": 8,
+            "tail_words": 208,
+            "nonzero": 126,
+            "first_word_mask": 16957440,
+            "controls": 196,
+            "piece_nonzero": [
+              126,
+              0
+            ],
+            "piece_cancellations": 0,
+            "witness_num": [
+              -60,
+              0
+            ],
+            "witness_den": 539,
+            "witness_tail": [
+              14,
+              15,
+              17,
+              24
+            ],
+            "nonzero_terms": 9252628
+          }
+        ],
+        "fixed_pairs": [
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            30
+          ]
+        ],
+        "source_row_denominator": 8279040,
+        "momentum_physical_axis": 10,
+        "both_560_pieces_retained": true,
+        "h10_included": false,
+        "constrained_source_560_witness": false,
+        "constrained_source_45_witness": true,
+        "both_sign_branches": true,
+        "physical_gauge_descent_proved": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ]
+}

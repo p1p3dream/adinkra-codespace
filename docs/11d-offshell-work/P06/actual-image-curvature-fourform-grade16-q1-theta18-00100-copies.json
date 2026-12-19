@@ -1,0 +1,51 @@
+{
+  "copy1_has_support_outside_geometric": true,
+  "entries": [
+    {
+      "archive": "data/eleven_dimensional_spinor_bridge/level18_00100_highest_weight_kernel_1.i16le",
+      "archive_sha256": "4cda9f551ddad96d56a2d707b6bae9876cc318e02c1610cbe72c5e6b835859b5",
+      "copy": 1,
+      "cyclic_phase": [
+        -1
+      ],
+      "max_abs": 4620,
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q1-theta18-00100-copy1-longitudinal.bin",
+      "payload_sha256": "6be27d38113708f644d3c11d1a3e9943aa9a9d4dcaaf8006d601666e32a4e968",
+      "payload_support": 275808,
+      "source_support": 275808
+    },
+    {
+      "archive": "data/eleven_dimensional_spinor_bridge/level18_00100_highest_weight_kernel_2.i16le",
+      "archive_sha256": "d85dd3017f64d142dcb81a317204cec77cba85e251357bb0e3d0de292127e317",
+      "copy": 2,
+      "cyclic_phase": [
+        -1
+      ],
+      "max_abs": 1,
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q1-theta18-00100-copy2-longitudinal.bin",
+      "payload_sha256": "275db91672faf0edcd316a32b5eac5751b72522c318292c6f23a527e2568c8a3",
+      "payload_support": 6006,
+      "source_support": 6006
+    }
+  ],
+  "field_input": "p=z, A=z wedge v1 wedge v2 wedge v3, i_p A=v1 wedge v2 wedge v3",
+  "geometric_payload_sha256": "b8d2feb60d25c7d383bcc20689fe2806231b1acb6267b9485db24e5109f9a456",
+  "geometric_q1_equals_eight_times_copy2_on_all_masks": true,
+  "independence_witness": [
+    29359686,
+    -36,
+    0
+  ],
+  "passed": true,
+  "schema": "p06-grade16-q1-theta18-00100-two-copy-cyclic-v1",
+  "scope": "Both exact theta18 00100 target copies are exported as formal-degree14 CUDA payloads. The existing geometric q1 payload is exactly eight times copy2 on every mask, so copy1 supplies the one missing independent q1 column. Physical Hom scale is free; C_sigma and selector are not claimed.",
+  "source_irrep": "00100",
+  "source_weight": [
+    2,
+    2,
+    2,
+    0,
+    0
+  ],
+  "source_weight_basis_columns": 348240
+}

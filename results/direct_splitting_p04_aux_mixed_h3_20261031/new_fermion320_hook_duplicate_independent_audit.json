@@ -1,0 +1,51 @@
+{
+  "X_hook_j_sampled_zero_cells": 9,
+  "direct_cross_cells": [
+    {
+      "new_minus_P320Y_cross": "729",
+      "old_cross": "-729",
+      "six_order_parts": [
+        "-129033/121",
+        "129033/121",
+        "-729",
+        "0",
+        "0",
+        "0"
+      ],
+      "source_copy": "form1-X0",
+      "target_hook": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "new_minus_P320Y_cross": "-45",
+      "old_cross": "45",
+      "six_order_parts": [
+        "-23355/242",
+        "12465/242",
+        "90",
+        "0",
+        "0",
+        "0"
+      ],
+      "source_copy": "form2-X0",
+      "target_hook": [
+        1,
+        2,
+        10
+      ]
+    }
+  ],
+  "full_X_hook_j_cells_primary_bound": 19360,
+  "full_form11_gauge_charge_pairs_primary_bound": 1024,
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_form11_to_hook_gauge.json": "e8d3eb0410aa2e46a17362689586039614ce9a1faa9ac4203082aac3d5640435",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_hook_cross_duplicate.json": "db1a9bc3a419421400f3cc86ec6d4f3079ab42521ee9dafe1e826e668c2bbecc",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_hook_duplicate_identity.json": "3d3cb06448632df0ddd1585f6f9128c46ec6fc4ca7fec7b06cea0da96244aaed"
+  },
+  "passed": true,
+  "schema": "p04-w320-hook-duplicate-independent-audit-v1",
+  "scope": "For hook429 return, W320 is operator-span duplicate: X_hook P320=X_hook. Two direct frozen cross cells -729 and +45 can be canceled by -P320 Y_old. This does not prove a full auxiliary block basis change, complete gauge graph or off-shell closure."
+}

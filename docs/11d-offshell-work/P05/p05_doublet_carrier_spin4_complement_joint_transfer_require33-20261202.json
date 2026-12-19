@@ -1,0 +1,100 @@
+{
+  "schema": "p05-six-mandatory-33-transfer-floor-v1",
+  "joint_transfer_receipt_sha256": "2b95cc39f83be665f4a7abf886c886ad931dad9430c32491e5b4500cc96ff1b5",
+  "fixed_minors_exclude_33_zero_for_all_three": true,
+  "necessities": [
+    {
+      "c": 1,
+      "detector": "1,1",
+      "rank_at_zero_33": 16,
+      "cap": 12,
+      "rank_33_cap": 6,
+      "inverse_norm_squared_bound": "165671379613182758300722217826617281/122715131408653426049051619060915462209536",
+      "transfer_norm_squared_bound": "1392640",
+      "necessary_33_squared_operator_norm": "14979874439532888922003371467396907008/42246201801361603366684165545787406655"
+    },
+    {
+      "c": 2,
+      "detector": "1,1",
+      "rank_at_zero_33": 16,
+      "cap": 3,
+      "rank_33_cap": 5,
+      "inverse_norm_squared_bound": "165671379613182758300722217826617281/122715131408653426049051619060915462209536",
+      "transfer_norm_squared_bound": "1392640",
+      "necessary_33_squared_operator_norm": "97369183856963777993021914538079895552/70410336335602672277806942576312344425"
+    },
+    {
+      "c": 0,
+      "detector": "1,3",
+      "rank_at_zero_33": 14,
+      "cap": 9,
+      "rank_33_cap": 7,
+      "inverse_norm_squared_bound": "944577000439541932986414511817761257528657601/4554318124971254224176096247440998400000000",
+      "transfer_norm_squared_bound": "4800",
+      "necessary_33_squared_operator_norm": "4744081380178389816850100257751040000000/6612039003076793530904901582724328802700603207"
+    },
+    {
+      "c": 1,
+      "detector": "1,3",
+      "rank_at_zero_33": 14,
+      "cap": 12,
+      "rank_33_cap": 6,
+      "inverse_norm_squared_bound": "944577000439541932986414511817761257528657601/4554318124971254224176096247440998400000000",
+      "transfer_norm_squared_bound": "4800",
+      "necessary_33_squared_operator_norm": "316272092011892654456673350516736000000/944577000439541932986414511817761257528657601"
+    },
+    {
+      "c": 0,
+      "detector": "3,1",
+      "rank_at_zero_33": 14,
+      "cap": 9,
+      "rank_33_cap": 7,
+      "inverse_norm_squared_bound": "944577000439541932986414511817761257528657601/4554318124971254224176096247440998400000000",
+      "transfer_norm_squared_bound": "4800",
+      "necessary_33_squared_operator_norm": "4744081380178389816850100257751040000000/6612039003076793530904901582724328802700603207"
+    },
+    {
+      "c": 1,
+      "detector": "3,1",
+      "rank_at_zero_33": 14,
+      "cap": 12,
+      "rank_33_cap": 6,
+      "inverse_norm_squared_bound": "944577000439541932986414511817761257528657601/4554318124971254224176096247440998400000000",
+      "transfer_norm_squared_bound": "4800",
+      "necessary_33_squared_operator_norm": "316272092011892654456673350516736000000/944577000439541932986414511817761257528657601"
+    }
+  ],
+  "strongest_by_roster": [
+    {
+      "c": 0,
+      "detector": "1,3",
+      "rank_at_zero_33": 14,
+      "cap": 9,
+      "rank_33_cap": 7,
+      "inverse_norm_squared_bound": "944577000439541932986414511817761257528657601/4554318124971254224176096247440998400000000",
+      "transfer_norm_squared_bound": "4800",
+      "necessary_33_squared_operator_norm": "4744081380178389816850100257751040000000/6612039003076793530904901582724328802700603207"
+    },
+    {
+      "c": 1,
+      "detector": "1,1",
+      "rank_at_zero_33": 16,
+      "cap": 12,
+      "rank_33_cap": 6,
+      "inverse_norm_squared_bound": "165671379613182758300722217826617281/122715131408653426049051619060915462209536",
+      "transfer_norm_squared_bound": "1392640",
+      "necessary_33_squared_operator_norm": "14979874439532888922003371467396907008/42246201801361603366684165545787406655"
+    },
+    {
+      "c": 2,
+      "detector": "1,1",
+      "rank_at_zero_33": 16,
+      "cap": 3,
+      "rank_33_cap": 5,
+      "inverse_norm_squared_bound": "165671379613182758300722217826617281/122715131408653426049051619060915462209536",
+      "transfer_norm_squared_bound": "1392640",
+      "necessary_33_squared_operator_norm": "97369183856963777993021914538079895552/70410336335602672277806942576312344425"
+    }
+  ],
+  "scope": "nonzero high test on fixed W, forces (3,3) nonzero and an exact norm floor with actual rank caps even under arbitrary chiral values; not a full rank-only exclusion"
+}

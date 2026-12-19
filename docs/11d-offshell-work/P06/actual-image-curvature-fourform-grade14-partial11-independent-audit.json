@@ -1,0 +1,30 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-theta18-hook-transverse-highest.bin": "823c260ff6aaffcfdcf56193efb2c5ce1a6e5904e6c4781ef449fa89601d4740",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-partial11-rank.json": "54602cd0f4f781f64df526fd5d7c040ec85089ba3fd232b83558a96f32be6370",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-10100-hook.json": "9a72889c7bc4dafbf3e9f932f85a81aae0c0298eecfdff2160df43c60ea168ed"
+  },
+  "branches": {
+    "minus": {
+      "constraint_rank": 3,
+      "constraint_rows": 60612,
+      "image_rank_on_kernel": 3,
+      "joint_rank": 6,
+      "joint_rows": 62888,
+      "kernel_dim": 8
+    },
+    "plus": {
+      "constraint_rank": 3,
+      "constraint_rows": 60612,
+      "image_rank_on_kernel": 3,
+      "joint_rank": 6,
+      "joint_rows": 62888,
+      "kernel_dim": 8
+    }
+  },
+  "passed": true,
+  "q2_10100_cyclic_all_mask_roundtrip": 274318,
+  "regular_hook_field_identity": "At p=z, A=z wedge B with B transverse, i_p A=B, so the archived p tensor B hook field source is the regular U i_p longitudinal120 input; target Hom scale remains free.",
+  "schema": "p06-grade14-partial11-independent-audit-v1",
+  "scope": "Independent sparse ABI and all-row exact kernel/rank replay for 11 of 20 grade14 regular source columns. q2 theta18 10100 cyclic payload is independently checked on every mask against the old A3 transverse hook. Nine source channels remain; no complete grade14 or selector result."
+}

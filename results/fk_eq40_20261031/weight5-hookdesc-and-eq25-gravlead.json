@@ -1,0 +1,169 @@
+{
+  "boundary": "The hook result identifies the entire H-only subspace in the higher-band vector trial. The Eq. (25) obstruction is for the same matched trial with fixed Eq. (39)-(40) holonomy and arbitrary homogeneous equivariant two-form compensator. It is not an obstruction to other gravitino extractions or source gauge maps. No physical F, K or physical 77-column calculation is completed.",
+  "eq25": {
+    "binary_sha256": "866bb62db0c350cc9d654efa0cf06dd60cd215247f045005f7d7a2edd6469a91",
+    "coefficient": "p_0 exterior D^3 in p_0 psi_1 - p_1 psi_0",
+    "complete_homogeneous_Lorentz_compensator_counts_D2_then_p": [
+      1,
+      1
+    ],
+    "determinant": 733181271736379793997824,
+    "exact_gram": [
+      [
+        4655616,
+        507526656,
+        790272
+      ],
+      [
+        507526656,
+        196170127872,
+        -20374272
+      ],
+      [
+        790272,
+        -20374272,
+        1332864
+      ]
+    ],
+    "formal_row_count": 1745920,
+    "independent_raw_projection_canaries": [
+      {
+        "D_descending": [
+          23,
+          3,
+          0
+        ],
+        "spinor": 7,
+        "values": [
+          0,
+          -1912,
+          0
+        ],
+        "xi": 8
+      },
+      {
+        "D_descending": [
+          18,
+          17,
+          12
+        ],
+        "spinor": 30,
+        "values": [
+          8,
+          0,
+          8
+        ],
+        "xi": 10
+      },
+      {
+        "D_descending": [
+          24,
+          21,
+          11
+        ],
+        "spinor": 31,
+        "values": [
+          -8,
+          -1912,
+          -8
+        ],
+        "xi": 4
+      }
+    ],
+    "literal_gamma_sha256": "4981725b3d061cf692aab784d3173be06efc1bcc2fffa81bb609f94e4fceb4bd",
+    "ordinary_Eq25_weight2_gravitino_descent_exists_with_this_vector_trial_and_these_compensators": false,
+    "raw_columns": [
+      "Re(16 Delta from 11K)",
+      "Im(16 Delta from 11K)",
+      "unique D^2 Lorentz compensator"
+    ],
+    "uncancelable_physical_normalization_coefficient": "239/704 on Xi^8, spinor 7, D23 D3 D0",
+    "weight2_alternative_gravitino_hom_dimensions_to_spinor_then_H": {
+      "H_D2": [
+        2,
+        5
+      ],
+      "H_p": [
+        1,
+        1
+      ],
+      "Psi_D": [
+        1,
+        0
+      ]
+    }
+  },
+  "inputs_sha256": {
+    "cuda/fk_eq25_vector_gravitino_leading_v1.cu": "8210c9fb9d59e8d63b8cc4f89255e5c90e29c3a094faa9b298ba2e0f8ed4dabc",
+    "results/fk_eq40_20261031/eq25-gravlead-gpu/memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/eq25-gravlead-gpu/memcheck.txt": "389d98e364bb702d5837125d85a723e265f844b3d233659c4b2559ae0770c5b7",
+    "results/fk_eq40_20261031/eq25-gravlead-gpu/normal.txt": "389d98e364bb702d5837125d85a723e265f844b3d233659c4b2559ae0770c5b7",
+    "results/fk_eq40_20261031/eq25-gravlead-gpu/racecheck.log": "91dbb142f8feb8786cd6fde6ac035e816b67db14e4b7b400a01386ec106b75c4",
+    "results/fk_eq40_20261031/eq25-gravlead-gpu/racecheck.txt": "389d98e364bb702d5837125d85a723e265f844b3d233659c4b2559ae0770c5b7",
+    "results/fk_eq40_20261031/eq25-gravlead-gpu/replay.txt": "389d98e364bb702d5837125d85a723e265f844b3d233659c4b2559ae0770c5b7",
+    "results/fk_eq40_20261031/eq25-gravlead-gpu/synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/eq25-gravlead-gpu/synccheck.txt": "389d98e364bb702d5837125d85a723e265f844b3d233659c4b2559ae0770c5b7",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/sketch.txt": "2d688f0da571070ef7e67a62533c1cb5eada73208c0b96ba7527fb7b4c8b5e18",
+    "results/fk_eq40_20261031/weight5-fourform-vector-gauge-kernel.json": "5231e87829e3477982573e16014166ef835fbf942816a707dd39055bdcece3e9",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/desc-index.json": "4f41ee181ef3df9b9be4a8e66a000b04b8ca82d6b176fc8f501e0bf7648d613f",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/desc.txt": "898fc9136f74ea42dac7e65fda21267f2924dddf55769dfeb32de3a1ba5195d5",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/memcheck.txt": "898fc9136f74ea42dac7e65fda21267f2924dddf55769dfeb32de3a1ba5195d5",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/mut-index.json": "5204bb61876109fd992ead860ae7f321e03a912c0aab83ad5a214cf9d2f53c79",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/mut.txt": "e50bcdeb336b049e1d2990d71964e2a1fb4642b2e42572a80297e11492592b4e",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/racecheck.log": "91dbb142f8feb8786cd6fde6ac035e816b67db14e4b7b400a01386ec106b75c4",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/racecheck.txt": "898fc9136f74ea42dac7e65fda21267f2924dddf55769dfeb32de3a1ba5195d5",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/replay.txt": "898fc9136f74ea42dac7e65fda21267f2924dddf55769dfeb32de3a1ba5195d5",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/weight5-hookdesc-gpu/synccheck.txt": "898fc9136f74ea42dac7e65fda21267f2924dddf55769dfeb32de3a1ba5195d5",
+    "scripts/fk/eq25_vector_gravitino_leading_canary.py": "e2e34d9846a10901e42ff6b7cc9147ca01475709b6ec879b3c4c46fd6b4e5abc",
+    "scripts/fk/seal_weight5_hookdesc_eq25_gate.py": "72484886df5f688aa11f653264f3feed453884fce847322d0f438a1188baf318",
+    "scripts/fk/weight5_hook_descendant_templates.py": "d2cf8d2fcd0b1f023571ca039b609c1b6e87862c4b911dcf6244678f8f4dcc9b"
+  },
+  "passed": true,
+  "schema": "fk-weight5-hookdesc-and-eq25-gravlead-v1",
+  "weight5": {
+    "exact_change_of_basis_rows_H_only_kernel_then_columns_hook_descendants": [
+      [
+        "81/2",
+        "7/2",
+        "-13"
+      ],
+      [
+        "63/10",
+        "-1/10",
+        "-3/5"
+      ],
+      [
+        "-612/5",
+        "39/5",
+        "-31/5"
+      ]
+    ],
+    "hook_ids": [
+      9,
+      14,
+      25
+    ],
+    "packed_input_sha256_normal_then_mutant": [
+      "5bdcda5361cf8a439b71cbf5eba4e3d30a66c214c3815c12093bb366db4aa76a",
+      "219dcf6b0e379bbcade1f05a7ccb1832479805844ee5bcdbaf5453d55eeee49b"
+    ],
+    "remaining_curvature_dimension_modulo_hook_descendants": 1,
+    "remaining_representative": [
+      242,
+      -253,
+      -11,
+      0,
+      0,
+      0,
+      0,
+      1440
+    ],
+    "sketch_atomic_sum_conservative_bounds": [
+      1771241472,
+      1771241472
+    ],
+    "x_hook_span_curvature_dimension": 3
+  }
+}

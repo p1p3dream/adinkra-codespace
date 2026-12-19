@@ -1,0 +1,103 @@
+{
+  "antisymmetrization": "weighted 3 epsilon-bar Gamma_[ab psi_c]=cyclic sum; d=p wedge with ordered unit-weight signs",
+  "boundary": "Joint hypothesis A3=c*P40 and physical psi=Eq25 frame on the tested scalar-zero, p2-gauge-zero section only. A mismatch excludes this joint branch, not a general physical bridge.",
+  "calibrated_c": {
+    "imaginary": "-5/16",
+    "real": "921/70"
+  },
+  "calibration_pivot": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cases": [
+    {
+      "checked_fourform_cells": 330,
+      "epsilon_spinor": 0,
+      "first_residual": null,
+      "left_nonzero": 4,
+      "momentum_axis": 0,
+      "residual_nonzero": 0,
+      "right_nonzero": 4
+    },
+    {
+      "checked_fourform_cells": 330,
+      "epsilon_spinor": 16,
+      "first_residual": null,
+      "left_nonzero": 0,
+      "momentum_axis": 0,
+      "residual_nonzero": 0,
+      "right_nonzero": 0
+    },
+    {
+      "checked_fourform_cells": 330,
+      "epsilon_spinor": 0,
+      "first_residual": {
+        "axes": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "left": {
+          "imaginary": "0",
+          "real": "1/48"
+        },
+        "right": {
+          "imaginary": "1/256",
+          "real": "-1357/1680"
+        },
+        "right_minus_c_left": {
+          "imaginary": "1/96",
+          "real": "-727/672"
+        }
+      },
+      "left_nonzero": 6,
+      "momentum_axis": 2,
+      "residual_nonzero": 3,
+      "right_nonzero": 6
+    },
+    {
+      "checked_fourform_cells": 330,
+      "epsilon_spinor": 16,
+      "first_residual": {
+        "axes": [
+          0,
+          1,
+          2,
+          10
+        ],
+        "left": {
+          "imaginary": "0",
+          "real": "1/24"
+        },
+        "right": {
+          "imaginary": "1/768",
+          "real": "3579/4480"
+        },
+        "right_minus_c_left": {
+          "imaginary": "11/768",
+          "real": "1123/4480"
+        }
+      },
+      "left_nonzero": 1,
+      "momentum_axis": 2,
+      "residual_nonzero": 1,
+      "right_nonzero": 1
+    }
+  ],
+  "clifford_payload_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "conditional_joint_hypothesis_survives_both_momenta": false,
+  "epsilon": "basis row e_0 or e_16, bar epsilon=epsilon^T C_I",
+  "fourier_p": "formal p_axis=1; no Fourier i is inserted; a common Fourier phase is absorbable into c",
+  "gamma_pair": "Gamma_ab=Gamma_[a Gamma_b] using lower vector gamma_a=eta_aa Gamma^a",
+  "hypotheses": [
+    "A3=c*P40",
+    "psi=Eq25 fermionic frame",
+    "D Psi scale=0",
+    "p2 derivative Lorentz gauge=0"
+  ],
+  "input_eq25_receipt_sha256": "9e849301bd9c7c2ce8653a4e82913a4842f1a9ab70f2b2fe8e74dc2547688171",
+  "schema": "fk-conditional-eq25-p40-curl-v1"
+}

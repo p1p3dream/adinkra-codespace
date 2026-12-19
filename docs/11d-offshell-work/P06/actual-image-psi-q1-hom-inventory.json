@@ -1,0 +1,28 @@
+{
+  "alternating_input_dimension": 1760,
+  "alternating_vector_pair_channels": {
+    "00001": 1,
+    "01001": 1,
+    "10001": 1
+  },
+  "boundary": "Count and gauge support only. No theta19 Clebsch maps, source-constraint residuals, or curvature image ranks are exported.",
+  "complete_first_derivative_hom_dimension": 4,
+  "gauge_active_symmetric_columns": 1,
+  "gauge_argument": "At psi=p tensor epsilon, the momentum and field-vector factors equal p; their alternating product vanishes identically.",
+  "gauge_inert_alternating_columns": 3,
+  "grading": "theta degree minus twice momentum degree = 17, so q1 belongs to theta19; the earlier theta15 count was inadmissible.",
+  "schema": "p06-psi-q1-hom-inventory-v1",
+  "source": "src/eleven_dimensional_prepotential.rs:LOWER_LEVEL_FIXTURES",
+  "symmetric_input_dimension": 2112,
+  "symmetric_vector_pair_channels": {
+    "00001": 1,
+    "10001": 1,
+    "20001": 1
+  },
+  "theta19_multiplicities": {
+    "00001": 1,
+    "01001": 2,
+    "10001": 0,
+    "20001": 0
+  }
+}

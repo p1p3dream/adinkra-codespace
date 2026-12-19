@@ -1,0 +1,19 @@
+# All six ordinary gravitino symbol coefficients on the extremal weight
+
+The [quadratic candidate](p05_omega_quadratic_wave-20261202.md) passed its native pole/rank test and its literal bosonic Hessian comparison. Candidate-only and full modes were replayed; the full receipt was byte-identical. The [independent ordinary bosonic target](ordinary-root-kinetic-20261202.md) uses the unstripped archive convention: multiply its action by -1/4 and reorder its scalar columns to recover the candidate convention. This new check compares the **fermionic equations**, not only their characteristic polynomial.
+
+## Lock the field coordinates without a transverse-momentum fit
+
+Work on the complex stabilizer weight +2 for momenta supported on axes 0,1,2,3,4,7. A constant basis U of vector-spinors is obtained by tensoring the vectors z1 and bar(z3) with the eight spinors of weight +1. All 16 columns are gamma-traceless; their vector indices are transverse for every momentum on this plane. The spinor gauge parameter has no weight +2, so this weight requires no fermion gauge fixing.
+
+Use the native component ordering (lambda=chi/2, Psi), each with two four-spinor isospin slots. For the unit gauge scalar b7 the response of lambda is read directly from its degree-one analytic coefficient. For the unit vector a2 read Psi from its degree-three Wess-Zumino response, including compensation, by undoing the 4 theta² theta factor. Use the actual eight projected labels, the same component units, and the ordinary six_FB/6 arrows. The two future null covectors (p0,p1)=(1,1) and (1,-1), with opposite spatial directions but not formally opposite momenta, give eight independent response directions each, spanning all 16 between them. A **single constant invertible** field map T agrees on all these columns, including dependencies. It also passes a holdout with momentum along axis 2 and the vector polarized along axis 3. At this stage no p7 derivative or ordinary fermion kinetic matrix was used.
+
+## Compare the first-order differential operators
+
+Let V=UT and let R_a be the six literal coefficient matrices from the 352-component ordinary Rarita-Schwinger symbol. Put K_a=V†R_aV, pairing with the opposite root. All ambient response rows reconstruct from K_a using V(V†V)^(-1); no equation outside the retained rows has been discarded. Let N_a be the corresponding native coefficient in the previously fixed block operator with diagonal (-i slash, i slash) and off-diagonal partial_7. Fix the equation basis once, L=K_0 N_0^(-1). This nonsingular constant uses the time coefficient only.
+
+All six differences K_a−L N_a vanish exactly. Reversing the sign of the native transverse coefficient alone instead gives a rank-16 difference. Thus the ordinary and candidate fermion wave equations in this one weight agree at arbitrary momentum on the declared plane by momentum-independent equivalence. This is stronger than matching poles or kernels at a chosen wave. L is a left equation normalization; it is **not** an independently derived identification of the two Grassmann action pairings. This test does not match the full 11D gravitino operator, establish a finite-tilt charge intertwiner, or assert off-shell irreducibility.
+
+[Exact receipt](six-root-fermion-equations-20261202.json); [checker](../../../scripts/offshell11/p05_six_root_fermion_equations.py).
+
+**Independent read-only review:** The reviewer found no counterexample under the bound component conventions. The time coefficient defines the left equation map; the other five coefficients test it. The future null pair calibrates field coordinates and does not test a Grassmann action at p and −p. A field-induced adjoint pairing and the physical real-action sign must not be inferred from the invertible left map alone. No receipt was rerun by the reviewer.

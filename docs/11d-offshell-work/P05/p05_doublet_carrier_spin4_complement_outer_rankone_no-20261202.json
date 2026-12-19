@@ -1,0 +1,48 @@
+{
+  "schema": "p05-six-forced-TN-outer-rankone-middle-zero-no-v1",
+  "source_outer_zero_receipt_sha256": "39ae07a405cd91d59d6e8d7f294c3a63ed9c7fbaa508d37d0593eb0608eb0e2d",
+  "source_graph_receipt_sha256": "627af12e90ff11e460d9f617e58a6ac871b4861a22507a5b9fe24dcba4cac3da",
+  "source_graph_matrix_sha256": "78cbdc2834269e364da6fbc191c648bbf69611a87a7f93680a4e1a1c0fb3dff7",
+  "source_joint_transfer_receipt_sha256": "2b95cc39f83be665f4a7abf886c886ad931dad9430c32491e5b4500cc96ff1b5",
+  "source_joint_transfer_matrix_sha256": "2b8148437bd4d7aa71ff6453a8042c4b5640fb9d00bb0f027c9729d769d1aca6",
+  "rank_two_signature_arbitrary": true,
+  "normalized_q_basis_forced_by_rank6_cancellation": true,
+  "scopes_tested": [
+    {
+      "isotype": "1,3",
+      "outer_lambdas": [
+        "-1",
+        "1",
+        "-I",
+        "-I"
+      ],
+      "middle_cancel_identity": "R1 Vmid = i G11",
+      "q_normalization_annihilator_rank": 6,
+      "q_normalization_annihilator_determinant": "-162673272991225835201014171/432606796171211501603352000",
+      "final_stacked_annihilator_rank": 12,
+      "final_stacked_annihilator_determinant": "-24772821522357918522847742017740416475680362/29602286147658851823376884513049458139209375",
+      "both_parity_columns_literal": true,
+      "all_cross_rectangles_using_shared_physical_W": true
+    },
+    {
+      "isotype": "3,1",
+      "outer_lambdas": [
+        "1",
+        "-1",
+        "-I",
+        "-I"
+      ],
+      "middle_cancel_identity": "R1 Vmid = i G11",
+      "q_normalization_annihilator_rank": 6,
+      "q_normalization_annihilator_determinant": "-162673272991225835201014171/432606796171211501603352000",
+      "final_stacked_annihilator_rank": 12,
+      "final_stacked_annihilator_determinant": "-24772821522357918522847742017740416475680362/29602286147658851823376884513049458139209375",
+      "both_parity_columns_literal": true,
+      "all_cross_rectangles_using_shared_physical_W": true
+    }
+  ],
+  "rank_assumptions_on_invisible_or_chiral": false,
+  "previous_and_current_branch_combination": "all rank-two H33 fail the fixed-return rank-nine c=0 tensor gate",
+  "certificate_matrix_sha256": "819133169ac03e9a17e183b5111d17d1293e9d47854d6ae46395471d7726c8a4",
+  "scope": "fixed original W returns and c=0 rank-nine tensor caps. Neither higher H33 ranks nor other W return families are excluded."
+}

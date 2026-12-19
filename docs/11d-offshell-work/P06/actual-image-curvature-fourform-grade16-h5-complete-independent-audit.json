@@ -1,0 +1,110 @@
+{
+  "ambient_h4_correction_rows_zero": true,
+  "branch_results": {
+    "minus": {
+      "minor_K0_K1_K2": 109912892075596051944302293549056000,
+      "necessary_kernel_basis": [
+        [
+          0,
+          -17,
+          0,
+          59,
+          0
+        ],
+        [
+          0,
+          -240,
+          0,
+          0,
+          59
+        ]
+      ],
+      "three_by_five_matrix": [
+        [
+          343283466240,
+          10526883840,
+          5313489223680,
+          3033169920,
+          42821222400
+        ],
+        [
+          -204114493440,
+          -68424744960,
+          -1749469962240,
+          -19715604480,
+          -278337945600
+        ],
+        [
+          -807180042240,
+          -684247449600,
+          -2687120916480,
+          -197156044800,
+          -2783379456000
+        ]
+      ]
+    },
+    "plus": {
+      "minor_K0_K1_K2": 109912892075596051944302293549056000,
+      "necessary_kernel_basis": [
+        [
+          0,
+          -17,
+          0,
+          59,
+          0
+        ],
+        [
+          0,
+          240,
+          0,
+          0,
+          59
+        ]
+      ],
+      "three_by_five_matrix": [
+        [
+          343283466240,
+          10526883840,
+          5313489223680,
+          3033169920,
+          -42821222400
+        ],
+        [
+          -204114493440,
+          -68424744960,
+          -1749469962240,
+          -19715604480,
+          278337945600
+        ],
+        [
+          -807180042240,
+          -684247449600,
+          -2687120916480,
+          -197156044800,
+          2783379456000
+        ]
+      ]
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-27031-n2-independent-audit.json": "0e922115a287e3cf413ee7770fc005757e7fcb4c50eb0a9312fd674bfe694049",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-complete-ambient-three-row-rank.json": "9b5101d5e9f7b586e72a07e1058b2d33aeae5ece634a8c7f0e9d3eeb831413c4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-geometric-independent-audit.json": "0b1b076c232db1051bc5f5b4f4493f1dbdb7d85b411178af424f8fda6f80bf8c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-n0-correction-rows.json": "149dfe54c3fb2e4d77ca5f73be4fdbf726e7f667c313843b5a2bbd851f23b4b0",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-n4-controls-independent-audit.json": "1d1815005e1227be7f49dacf48fe3a307ad6b31c730a1f4be24ec4da4f5d6b98",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-n4-early-hit.json": "f8ae9a48015e938da004ae886ce3e0d6a969ce3e75724073bce87abbe76799f9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-n4-indexed-row1.json": "72cc31cf7df6e1f45b9ca36566fce37b03e58f41f9ea9a4b6ed5078398ea8986",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-n4-indexed-row2.json": "fbcd76b60fd3268d3a26ccf9d37dae60deb7da95406c043246870975f21a454d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-n4-indexed-row3.json": "8251cc9dd9460cf08e5fd3823e819c063036bce3bf52f2f42f03da45b45276f6",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-weight-rows-independent-audit.json": "5948799c57a8083b5b66e67cbcdcd6265269fb8296cc922d749a842367196cc9",
+    "docs/11d-offshell-work/P06/actual-image-selector-n4-radial-wedge-independent-audit.json": "8da19f09dcab6e0712c0f1772204d4ca0870c13b2c992da75c70570a07a20b19"
+  },
+  "passed": true,
+  "primary_sha256": "9b5101d5e9f7b586e72a07e1058b2d33aeae5ece634a8c7f0e9d3eeb831413c4",
+  "remaining_source_dimension_after_selected_h5_tests": 2,
+  "schema": "p06-grade16-h5-complete-independent-audit-v1",
+  "scope": "Independent exact rank/nullspace replay from sealed geometric rows and source kernel, plus all three indexed N4 raw-weight scans, a separate unindexed complete first-row replay, W4 all-state normalization, sN2/s\u00b2N0 zero rows and nonzero unrestricted controls. Only selected h5 necessary conditions are established; h7 and full selector remain open.",
+  "unindexed_first_row_sha256": "f8ae9a48015e938da004ae886ce3e0d6a969ce3e75724073bce87abbe76799f9",
+  "valid_full_grade16_selector_inference": false
+}

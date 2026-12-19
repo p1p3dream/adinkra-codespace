@@ -1,0 +1,39 @@
+{
+  "all_cell_bindings": {
+    "forward": 633600,
+    "gauge_source": 506880,
+    "reverse_per_copy": 696960
+  },
+  "boundary": "The auxiliary-to-W source M0 is not shown to preserve the full archived ten-copy gauge image. Time-containing old A3 outputs, other auxiliary copies, auxiliary-auxiliary and old-boson diagonal closure, new-fermion gauge and all-momentum law remain open.",
+  "consequence": "Both restricted old-A3/form1 cross products have compatible rational coefficient normalizations for one added W320 field. The old A3-to-W source is gauge-null. This is a bounded algebraic two-cross fit, not a complete supersymmetry closure or gauge-compatible auxiliary-to-W source.",
+  "first_forward_cell": {
+    "corrected_sum": "0",
+    "new_unscaled": "48/11",
+    "old_actual": "-1/3"
+  },
+  "first_reverse_cell": {
+    "corrected_sum": "0",
+    "new_unscaled": "-24/11",
+    "old_actual": "-81/5"
+  },
+  "forward_old_over_P320_U0plus3U2": "-11/144",
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/old_boson_cross_gate.json": "79ab76fbd84c0b340d8787be7528c81490eeb65abda8185313fa9fda6c52ba84",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/old_a3_w320_form1_cross_v1.json": "1a52cbab188abcdecda1086e69ee400f0b67d94a76a901a4c7cd365f8cfb2143",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/old_a3_w320_gauge_null_v1.json": "d0c61f8ec6cdd94e6f80f777b1d6cd55f37e57be4cc905f62cd494f646ada60c",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_reverse_spatial_full_v2.json": "f96affd9e59353e30ddd7edbc692ebd810ee3d306dda8a0c4788a9cfb159165f",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_reverse_spatial_separator_v1_invalidation.json": "e02ea84cdca33fde5d2b03bd1a20893152e4f0ad2ad67897fcd8e119913be138",
+    "scripts/offshell11/direct_splitting_p04_w320_two_cross_normalization.py": "babe92aa5003b8d77008754aed154cbf72a468e3cf313dae407da2781443c072"
+  },
+  "mutation": "Changing b or d by +1 makes the corresponding first-cell corrected sum nonzero.",
+  "one_exact_coefficient_choice": {
+    "A3_to_W_U0plus3U2": "1",
+    "W_to_aux_form1_X0": "11/144",
+    "W_to_old_A3_BF_restricted": "-297/40",
+    "aux_form1_copy0_to_W": "0",
+    "aux_form1_copy1_to_W_P320_M0": "1"
+  },
+  "passed": true,
+  "reverse_old_over_BF_P320_M0": "297/40",
+  "schema": "direct-splitting-p04-w320-two-cross-normalization-v1"
+}

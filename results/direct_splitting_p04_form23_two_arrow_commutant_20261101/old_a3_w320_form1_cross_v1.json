@@ -1,0 +1,61 @@
+{
+  "boundary": "Only the e0, form1-copy0 transverse cross projection is checked. Gauge descent, return cross blocks, all auxiliary copies, auxiliary-auxiliary closure and all-charge full supersymmetry remain open. The three Clebsch maps may differ on those other blocks.",
+  "checked_cells": 633600,
+  "consequence": "The rank-eight equal-charge old A3-to-form1 X0 cross remnant is reproduced, up to a nonzero rational coefficient, by every one of the three independent W320 A3 source maps on all 633600 tested e0 transverse cells. It is not a source-level obstruction in this bounded cross block.",
+  "first_nonzero": [
+    0,
+    16,
+    10,
+    111,
+    [
+      1,
+      2,
+      3
+    ],
+    -2,
+    [
+      12,
+      -12,
+      12
+    ]
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_six_clebsch.json": "381d1c7f64e6b52a989b8da109145dfb6ff5b286ee7ed42be5109092f2fcf061",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/old_a3_form1_cross_remnant_v1.json": "96cbe2256d7ca6ca714d95f3b23392d9627eaced2c5eb36ee9c302b90a6cf9a5",
+    "scripts/offshell11/direct_splitting_p04_old_a3_w320_form1_cross.py": "c8ea1f5e39b7b3de4f66216ee891231ee62c1b9bb12c83faf65cfb65fb891066",
+    "scripts/offshell11/p04_aux_form_degree01_screen.py": "4949868c68f9e1ca7491ea3ce070d3e6c5e2c5eea4c45b452fbed921e79de65d",
+    "scripts/offshell11/p04_new_fermion320_six_clebsch.py": "0fa7edb59731c48e136b4bdc54b22eb9588780ee4a4264650b1bf8b3b0423efb"
+  },
+  "mismatches": [
+    0,
+    0,
+    0
+  ],
+  "mutation": {
+    "first_cell": [
+      0,
+      16,
+      10,
+      111,
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "old_after_plus_one": -1,
+    "old_before": -2,
+    "ratio0_rhs": "-2"
+  },
+  "nonzero_old_cells": 14336,
+  "normalization": "Old entries are the archived six_FB integer numerator and new entries use 11 P320 of each of the three complete A3-to-W320 degree-one Clebsch maps. The same form1 X0 charge-dual/eta pairing is applied to both.",
+  "passed": true,
+  "ratios_old_sixFB_to_11P320_sources": [
+    "-1/6",
+    "1/6",
+    "-1/6"
+  ],
+  "schema": "direct-splitting-p04-old-a3-w320-form1-cross-v1"
+}

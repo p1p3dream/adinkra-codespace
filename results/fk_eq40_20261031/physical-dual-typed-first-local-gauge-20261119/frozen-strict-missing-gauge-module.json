@@ -1,0 +1,59 @@
+{
+  "schema": "11d-frozen-strict-missing-ordinary-gauge-module-v1",
+  "polynomial_base": "Q(i)[p0,...,p10]",
+  "basis_grading": "ordinary momentum degree with all target potentials unshifted",
+  "minimal_Betti_by_homological_degree": [
+    {
+      "homological": 0,
+      "generator_shift": 1,
+      "free_rank": 87
+    },
+    {
+      "homological": 1,
+      "generator_shift": 2,
+      "free_rank": 11
+    },
+    {
+      "homological": 2,
+      "generator_shift": 3,
+      "free_rank": 1
+    }
+  ],
+  "generic_component_rank_exact": 77,
+  "generic_matter_ranks": [
+    45,
+    32
+  ],
+  "minimum_added_generic_field_rank_if_old_extraction_retained": 77,
+  "PBW_basis_multiplicity": 4294967296,
+  "minimum_added_generic_rank_as_central_PBW_coefficients": 330712481792,
+  "polynomial_amplitude_Hilbert_numerator": {
+    "1": 87,
+    "2": -11,
+    "3": 1
+  },
+  "polynomial_amplitude_Hilbert_dimensions_degree_0_through_10": [
+    0,
+    87,
+    946,
+    5622,
+    24167,
+    84007,
+    250536,
+    664664,
+    1606891,
+    3601026,
+    7574996
+  ],
+  "null_target_module_base_change_preserves_presentation": true,
+  "source_after_nonflat_null_base_change_not_covered": true,
+  "identities": {
+    "literal_exterior_square_zero_source_masks": 562,
+    "literal_exterior_interior_coefficient_identities": 68002
+  },
+  "inputs": {
+    "frozen-flat-A3-timelike-gram.json": "809c652cc7a9f3a961cf36fbaa39634c773b014b6fafb2846aa233b609ba9e89",
+    "chart-checks.json": "3b418ffaa50d8158facc9c89b1dd292b003db8a023c0f430dcb9002e7870b6ea"
+  },
+  "scope": "Cokernel of the ordinary curvature-preserving shifts of the unchanged strict source into the independent component gauge image on polynomial PBW amplitudes. Not a no-go for a modified extraction or all conceivable parents."
+}

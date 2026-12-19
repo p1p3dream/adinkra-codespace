@@ -11,10 +11,11 @@
 //! local gamma-trace redundancy, but do not print an exact `K` from a declared
 //! target-gauge parameter domain.  This module therefore supplies a strict
 //! specification and validation boundary.  It cannot manufacture the missing
-//! convention.  A map reaches the existing exact quotient machinery only
-//! after its provenance, bases, and induced routing have all been bound.  A
-//! separate exact `F K = 0` certificate is required before promoting it into
-//! the completed equation complex.
+//! convention. A map reaches the existing finite checkpoint quotient machinery
+//! only after its specification and induced routing pass the checks below.
+//! This is not verification of a polynomial K, the physical quotient, or
+//! `F K = 0`: the specification supplies digest strings, not the operands and
+//! coefficientwise identities needed for those conclusions.
 
 use num_bigint::BigInt;
 use num_traits::Zero;
@@ -124,6 +125,7 @@ pub struct PhysicalKSpecification {
 
 #[derive(Clone, Debug, Eq, PartialEq, Serialize)]
 pub struct ValidatedPhysicalKSummary {
+    pub schema_version: &'static str,
     pub specification_sha256: String,
     pub typed_incidence_basis_sha256: String,
     pub target_gauge_parameter_domain: String,
@@ -131,8 +133,11 @@ pub struct ValidatedPhysicalKSummary {
     pub active_incidence_blocks: usize,
     pub gauge_image_rank: u64,
     pub target_quotient_dimension: u64,
+    pub checkpoint_quotient_constructed: bool,
+    pub exact_fk_zero_claimed: bool,
     pub exact_fk_zero: bool,
     pub physical_target_gauge_quotient_complete: bool,
+    pub scope: &'static str,
 }
 
 #[derive(Clone, Debug)]
@@ -275,6 +280,7 @@ impl PhysicalKSpecification {
                 .map_err(|error| format!("serialize physical K specification: {error}"))?,
         );
         let summary = ValidatedPhysicalKSummary {
+            schema_version: "adynkra-11d-physical-k-checkpoint-preflight-v1",
             specification_sha256,
             typed_incidence_basis_sha256: actual_basis_sha256,
             target_gauge_parameter_domain: self.target_gauge_parameter_domain.clone(),
@@ -282,9 +288,11 @@ impl PhysicalKSpecification {
             active_incidence_blocks: quotient.analysis.active_blocks,
             gauge_image_rank: quotient.analysis.rank,
             target_quotient_dimension: quotient.analysis.quotient_dimension,
-            exact_fk_zero: self.fk_is_exactly_zero,
-            physical_target_gauge_quotient_complete: quotient.analysis.physical_routing
-                && quotient.analysis.physical_coefficients,
+            checkpoint_quotient_constructed: true,
+            exact_fk_zero_claimed: self.fk_is_exactly_zero,
+            exact_fk_zero: false,
+            physical_target_gauge_quotient_complete: false,
+            scope: "Exact finite incidence quotient under the supplied routing. No polynomial K, exact F K composition, or full physical quotient is validated by this preflight.",
         };
         Ok(ValidatedPhysicalK { summary, quotient })
     }
@@ -610,20 +618,22 @@ mod tests {
     }
 
     #[test]
-    fn complete_bound_specification_reaches_exact_quotient_backend() {
+    fn digest_only_fk_claim_reaches_checkpoint_but_is_not_certified() {
         let basis = real_basis();
         let validated = valid_test_specification(&basis)
             .validate_against(&basis)
             .unwrap();
-        assert!(validated.summary.physical_target_gauge_quotient_complete);
-        assert!(validated.summary.exact_fk_zero);
+        assert!(validated.summary.checkpoint_quotient_constructed);
+        assert!(validated.summary.exact_fk_zero_claimed);
+        assert!(!validated.summary.physical_target_gauge_quotient_complete);
+        assert!(!validated.summary.exact_fk_zero);
         assert_eq!(validated.summary.active_incidence_blocks, 77);
         assert_eq!(validated.summary.gauge_image_rank, 439_904);
         assert_eq!(validated.summary.target_quotient_dimension, 0);
     }
 
     #[test]
-    fn source_authorized_k_can_define_quotient_before_complete_f() {
+    fn declared_source_authority_does_not_promote_checkpoint_quotient() {
         let basis = real_basis();
         let mut specification = valid_test_specification(&basis);
         specification.authority = PhysicalKAuthority::AuthorConfirmedConvention;
@@ -631,7 +641,9 @@ mod tests {
         specification.fk_zero_certificate_sha256.clear();
         specification.fk_is_exactly_zero = false;
         let validated = specification.validate_against(&basis).unwrap();
-        assert!(validated.summary.physical_target_gauge_quotient_complete);
+        assert!(validated.summary.checkpoint_quotient_constructed);
+        assert!(!validated.summary.exact_fk_zero_claimed);
+        assert!(!validated.summary.physical_target_gauge_quotient_complete);
         assert!(!validated.summary.exact_fk_zero);
     }
 

@@ -1,0 +1,74 @@
+{
+  "bindings": {
+    "results/direct_splitting_grade14_h_screen_join_20261031/receipt.json": "f2098e579ef966cfabdc9592e76394dda8b9d11b5176b434af44f14285038a68",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "boundary": "Only this exact spinor32 first-D constraint tied to B=C Gamma4. Other 320/1408/3520/5280 projections, coupled parent constraints, and altered L operators are not excluded.",
+  "consequence": "ker T is contained in ker L330, hence Fhat L330(ker T intersect external330 tensor C_sigma)=0 over the full polynomial ring and every fiber.",
+  "identity": "sum_alpha D_alpha T_alpha(A)=2 L330(A), T_alpha(A)=sum_beta B_alpha_beta D_beta A, B=C Gamma4 and L330=sum_alpha<beta B_alpha_beta W(D_alpha wedge D_beta) A",
+  "null_branch_canaries": {
+    "126_H4": {
+      "ordered_pairs_checked": 496,
+      "scalar_contraction_by_s_degree": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ]
+      },
+      "skew_entries_checked": 1024
+    },
+    "36_pnH2": {
+      "ordered_pairs_checked": 496,
+      "scalar_contraction_by_s_degree": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ]
+      },
+      "skew_entries_checked": 1024
+    },
+    "84_nH3": {
+      "ordered_pairs_checked": 496,
+      "scalar_contraction_by_s_degree": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ]
+      },
+      "skew_entries_checked": 1024
+    },
+    "84_pH3": {
+      "ordered_pairs_checked": 496,
+      "scalar_contraction_by_s_degree": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ]
+      },
+      "skew_entries_checked": 1024
+    }
+  },
+  "passed": true,
+  "proof": "B is skew, the Clifford pairing g_alpha_beta is symmetric, and W_ab=D_a D_b-g_ab. Pairing the alpha,beta and beta,alpha ordered terms gives B_ab(D_aD_b-D_bD_a)=2 B_ab W_ab. The identity is polynomial in momentum and holds before either old source constraint or Fhat.",
+  "schema": "direct-splitting-fourform330-d1-factorization-v1",
+  "wrong_symmetric_coefficient_mutation_scalar": [
+    -2,
+    0
+  ]
+}

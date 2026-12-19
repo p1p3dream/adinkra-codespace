@@ -1,0 +1,157 @@
+{
+  "schema": "p05-full32-nonminimal-metric-global-top-two-seeds-v1",
+  "bound_receipts_sha256": {
+    "global_top_seed": "3fafa24a936896e349f4219bcc41a81ad028ce522985ee0a32adc74433439793",
+    "five_radical_euler": "159157d121885f6838ae1d9b97269303da76b8bd76337f44e2c1457461333316"
+  },
+  "prime": 65521,
+  "sqrt_minus_one": 24297,
+  "top_word": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    14,
+    31
+  ],
+  "top_rows": [
+    "v=e16+i e18",
+    "v=e16"
+  ],
+  "primitive_columns": [
+    "K partial_{lambda,v} tilde Phi0(eta)",
+    "K partial_{lambda,v} tilde Phi0(raw transverse Euler metric)"
+  ],
+  "new_transverse_cofactor_residue": 54395,
+  "contraction_terms_second_row": [
+    {
+      "contracted": 16,
+      "K_pair": [
+        1,
+        16
+      ],
+      "word": [
+        2,
+        3,
+        4,
+        7,
+        14,
+        31
+      ],
+      "signed_multiplier": 1,
+      "derivatives": [
+        38742,
+        14372
+      ]
+    },
+    {
+      "contracted": 16,
+      "K_pair": [
+        14,
+        31
+      ],
+      "word": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        16
+      ],
+      "signed_multiplier": -1,
+      "derivatives": [
+        47847,
+        13831
+      ]
+    },
+    {
+      "contracted": 18,
+      "K_pair": [
+        3,
+        18
+      ],
+      "word": [
+        1,
+        2,
+        4,
+        7,
+        14,
+        31
+      ],
+      "signed_multiplier": 24297,
+      "derivatives": [
+        32094,
+        37461
+      ]
+    },
+    {
+      "contracted": 18,
+      "K_pair": [
+        14,
+        31
+      ],
+      "word": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        18
+      ],
+      "signed_multiplier": -24297,
+      "derivatives": [
+        36338,
+        56120
+      ]
+    }
+  ],
+  "minor": [
+    [
+      16689,
+      23181
+    ],
+    [
+      4481,
+      48138
+    ]
+  ],
+  "determinant": 64346,
+  "compact_invariant_B8_C2_ambient_safe_nodes": [
+    0,
+    10,
+    18,
+    22,
+    30,
+    36,
+    40,
+    44,
+    52,
+    54,
+    60,
+    66,
+    70,
+    78,
+    82,
+    88,
+    90,
+    96,
+    98,
+    100,
+    108,
+    114,
+    120,
+    130,
+    134,
+    150,
+    168
+  ],
+  "compact_invariant_B8_C2_keep": [
+    0,
+    18,
+    22,
+    40
+  ],
+  "projector_degree_bound": 26,
+  "scope": "Nonzero minor certifies rank at least two of the genuine global B8 top image, not full coverage or prescribed-source membership."
+}

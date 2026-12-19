@@ -1,0 +1,73 @@
+{
+  "amplitude_maxima": {
+    "BF": 2,
+    "J9": 96,
+    "KF": 1,
+    "boson_lift": 108,
+    "fermion_lift": 108,
+    "six_FB": 3
+  },
+  "charge_pair": [
+    0,
+    0
+  ],
+  "conservative_first_slice_residual_bounds": {
+    "boson_form_scaled": 540,
+    "boson_metric_scaled": 792,
+    "fermion_scaled": 1512,
+    "scope": "absolute per-cell bounds at charge pair (0,0), p0 only; not bounds for later slices or arbitrary compositions"
+  },
+  "degree_maxima": {
+    "BF_column": 4,
+    "BF_row": 3,
+    "J9_row": 11,
+    "KF_column": 9,
+    "six_FB_column": 11,
+    "six_FB_row": 8
+  },
+  "full_grid_adjacency_lookups": {
+    "BF_column_into_six_FB_dense": 216832,
+    "BF_row_into_six_FB_dense": 142296,
+    "J9_row_into_KF_dense": 438592,
+    "charge_pair_symmetry": "alpha=beta=0, so evaluate one path and double the exact integer product",
+    "combined": 797720
+  },
+  "gauge_support": {
+    "active_boson_rows": 56,
+    "active_fermion_rows": 32,
+    "boson_lift_nonzeros_on_active_rows": 130,
+    "fermion_lift_nonzeros": 136,
+    "inactive_boson_rows": 175,
+    "inactive_fermion_rows": 320
+  },
+  "input_sha256": {
+    "BOSGAUH1": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "EQSUSYP1": "478137027af1a25e2582b7519317a6786700c3f84e45b12c4f3385320bd14b3e",
+    "FERMEUH1": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "QGAUGEP1": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600"
+  },
+  "momentum_axis": 0,
+  "output_cells": {
+    "boson": 53361,
+    "fermion": 123904,
+    "total": 177265
+  },
+  "product_contributions": {
+    "J9_KF": 9918,
+    "boson_one_path": 2988,
+    "boson_two_paths": 5976,
+    "fermion_one_path": 4170,
+    "fermion_two_paths": 8340
+  },
+  "schema": "offshell11-first-slice-sparse-work-v1",
+  "scope": "selected-slice adjacency and support census only; not runtime, GPU benchmark, complete residual support or closure replay",
+  "selected_nonzeros": {
+    "BF": 616,
+    "J9": 1246,
+    "KF": 2880,
+    "boson_active_gauge_lift": 130,
+    "fermion_gauge_lift": 136,
+    "six_FB": 1430
+  },
+  "translation_diagonal_cells": 583
+}

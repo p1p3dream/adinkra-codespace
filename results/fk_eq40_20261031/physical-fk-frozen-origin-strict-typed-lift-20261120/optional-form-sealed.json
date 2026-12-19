@@ -1,0 +1,56 @@
+{
+  "constant_form_axes": [
+    0,
+    1,
+    2
+  ],
+  "correction_source_pbw_word": 2147483646,
+  "input_sha256": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "target": "8df7eaad37a052aaf66438ba7d184161a9bf474bc10381a9d0c1a5749629c5c5",
+    "translation": "a53d22f86dad4833e72c30563a72b866610eb5cd0e58760b97a8bccf3c7c5be4"
+  },
+  "rows": [
+    {
+      "antisymmetric_residual": "0",
+      "form_mask": 7,
+      "p_axis": 2,
+      "untransported_rows": [
+        [
+          0,
+          31,
+          "0",
+          "-1/2"
+        ],
+        [
+          31,
+          0,
+          "0",
+          "-1/2"
+        ]
+      ]
+    },
+    {
+      "antisymmetric_residual": "-1",
+      "form_mask": 11,
+      "p_axis": 3,
+      "untransported_rows": [
+        [
+          0,
+          31,
+          "-1/2",
+          "0"
+        ],
+        [
+          31,
+          0,
+          "1/2",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "schema": "11d-uniform-square-zero-uncurled-form-two-row-obstruction-v1",
+  "scope": "For the independent uniform square-zero target, including both actual uncurled gravity laws, the optional uncurled form law removes the entire curled 165. The two rows cannot be repaired by a single polynomial form gauge parameter. There is no assertion about higher uniform or arbitrary nonuniform jets.",
+  "shared_gauge_twoform_mask": 3
+}

@@ -1,0 +1,143 @@
+{
+  "gamma_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+  "manifest_sha256": "e993d4e0c1085d93e4113e7b9396e3eb9a657a15b0b0a3c832e3f782e1ac881a",
+  "parameter": "A'=w1 wedge B, B=v2 wedge v3 wedge v4, p=v1+s w1, s=p\u00b2, i_p A'=B/2",
+  "passed": true,
+  "rows": [
+    {
+      "h_blocks": {
+        "6": {
+          "max_abs": 8,
+          "radical_degrees": [
+            6
+          ],
+          "terms": 4004
+        }
+      },
+      "lowest_h": 6,
+      "name": "q1-theta20-00100",
+      "s_jet_supports": [
+        4004
+      ],
+      "source_law": "Z3(i_p A)"
+    },
+    {
+      "h_blocks": {
+        "4": {
+          "max_abs": 16,
+          "radical_degrees": [
+            4
+          ],
+          "terms": 1001
+        },
+        "8": {
+          "max_abs": 16,
+          "radical_degrees": [
+            6
+          ],
+          "terms": 1001
+        }
+      },
+      "lowest_h": 4,
+      "name": "q2-theta22-00010",
+      "s_jet_supports": [
+        1001,
+        1001
+      ],
+      "source_law": "Z4(p wedge i_p A)"
+    },
+    {
+      "h_blocks": {
+        "6": {
+          "max_abs": 8,
+          "radical_degrees": [
+            4
+          ],
+          "terms": 728
+        }
+      },
+      "lowest_h": 6,
+      "name": "q3-theta24-00100",
+      "s_jet_supports": [
+        0,
+        728
+      ],
+      "source_law": "s Z3(i_p A)"
+    },
+    {
+      "h_blocks": {
+        "4": {
+          "max_abs": 16,
+          "radical_degrees": [
+            2
+          ],
+          "terms": 91
+        },
+        "8": {
+          "max_abs": 16,
+          "radical_degrees": [
+            4
+          ],
+          "terms": 91
+        }
+      },
+      "lowest_h": 4,
+      "name": "q4-theta26-00010",
+      "s_jet_supports": [
+        0,
+        91,
+        91
+      ],
+      "source_law": "s Z4(p wedge i_p A)"
+    },
+    {
+      "h_blocks": {
+        "6": {
+          "max_abs": 8,
+          "radical_degrees": [
+            2
+          ],
+          "terms": 28
+        }
+      },
+      "lowest_h": 6,
+      "name": "q5-theta28-00100",
+      "s_jet_supports": [
+        0,
+        0,
+        28
+      ],
+      "source_law": "s^2 Z3(i_p A)"
+    },
+    {
+      "h_blocks": {
+        "4": {
+          "max_abs": 16,
+          "radical_degrees": [
+            0
+          ],
+          "terms": 1
+        },
+        "8": {
+          "max_abs": 16,
+          "radical_degrees": [
+            2
+          ],
+          "terms": 1
+        }
+      },
+      "lowest_h": 4,
+      "name": "q6-theta30-00010",
+      "s_jet_supports": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "source_law": "s^2 Z4(p wedge i_p A)"
+    }
+  ],
+  "schema": "p06-grade18-geometric-common-parameter-jets-v1",
+  "scope": "Exact split-source jets and radical filtration for six geometric maps. No right-Q/Fhat selector or hook contribution yet.",
+  "source_scale": "2*T(A')"
+}

@@ -1,0 +1,834 @@
+{
+  "schema": "11d-frozen-null-literal-spin9-highest-GPU-v2",
+  "prime": 257,
+  "source_grade": 23,
+  "inputs": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "metric": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "A3_plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+    "baseline": "fd3138fa4b2d57c63b3511bdb4a35735eb79f86cee7d409b81299454efd24cb1",
+    "capacity": "6445e6ad14a19d7f99174f6d61c5888d5ac1a4b6db1c530024af9f96578dd905"
+  },
+  "blocks": [
+    {
+      "doubled_highest_weight": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "irrep_dimension": 768,
+      "Cartan_target_weight_dimension": 29579,
+      "Cartan_H1_H3_source_dimensions": [
+        92104,
+        19139
+      ],
+      "highest_weight_target_multiplicities": {
+        "head": 60,
+        "T_b": 64,
+        "U": 54
+      },
+      "highest_weight_source_multiplicties": [
+        242,
+        78
+      ],
+      "highest_weight_joint_target_ceiling": 178,
+      "raw_target_with_redundant_U": 32450,
+      "sampled_source_count": 2392,
+      "graph_count": 94,
+      "input_sha256": "4449aa12e724799866a37f248f7ad7257ee91e2897ba3c0fbced777385188467",
+      "plan_sha256": "6591c33976f179a4e49d215c814fda9940a4116d96714f01e9dc8054dc86a54f",
+      "added_Hminus1_columns": 256,
+      "literal_nT_annihilator_verified": true,
+      "exact_nT_rows_checked_over_Fock_blocks": 693,
+      "max_nT_rows_per_one_Fock_metric_pivot": 81,
+      "metric_pivot_replays": [
+        {
+          "fock": 15,
+          "rank": 11,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "2a5922dec8ee24e749d6c9ac359d71e88ced77000436654642b1f1269157fcde"
+        },
+        {
+          "fock": 219,
+          "rank": 11,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "8b6c3da960995c2742fe648cad2ba10c54c1d7fc6a1aaa11e5edefbfea72fde2"
+        },
+        {
+          "fock": 63,
+          "rank": 81,
+          "source_sample_count": 13,
+          "pivot_columns_sha256": "d37fa74f8cfc871c85bfa707efaf7fec94a8eeae7fe0e8b4f0e9a2c3f3b1b01d"
+        },
+        {
+          "fock": 39,
+          "rank": 32,
+          "source_sample_count": 10,
+          "pivot_columns_sha256": "443c07b1e8a9e28f065e574b6e31a9881dca4ab9a6837c257ae7ee4f281ea083"
+        },
+        {
+          "fock": 183,
+          "rank": 32,
+          "source_sample_count": 8,
+          "pivot_columns_sha256": "82cddc4f2da720efe9460b3b94620f7dc463f1ae0f9f4666bc32468fcee44f79"
+        },
+        {
+          "fock": 187,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "81032a3518c856f5e017ddbc0cf7c8fb28c51e888596bba9057a9b1f50660740"
+        },
+        {
+          "fock": 231,
+          "rank": 11,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "d374f7be09155940cff6038c63b09ef3e7c37070dc960729076a9329548022de"
+        },
+        {
+          "fock": 159,
+          "rank": 32,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "5f038908b132cf35a4960deb537dc1259f3ade3ff16537928c20e29c17017980"
+        },
+        {
+          "fock": 123,
+          "rank": 32,
+          "source_sample_count": 9,
+          "pivot_columns_sha256": "ac529b31b7f6bff9bc4253a099a0a8f351e3de1ce92a0a454a2e5f75ff446147"
+        },
+        {
+          "fock": 83,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "628ee78eb87f4bc92de5320c189a2f0a766e86c234b439bc5184f27260943800"
+        },
+        {
+          "fock": 43,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "5f81891b07fd3e70da91ec8028525cb93e2fa229b21889f393c0101e56626cd9"
+        },
+        {
+          "fock": 189,
+          "rank": 11,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "b22823d2dee3425bdd14359b00dc239c7c81d5d87e23d04687b1b14824a5920c"
+        },
+        {
+          "fock": 190,
+          "rank": 3,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "63aaa1de49cc23af99b696a2141754ff215a33c7e507fa09a4b6abc1b45c8299"
+        },
+        {
+          "fock": 126,
+          "rank": 11,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "f26b28b42a7d9dce7cf2eea109c45173f3dc5661101e12132fe4040cbad40bd3"
+        },
+        {
+          "fock": 3,
+          "rank": 4,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "c31849435b20b73a777f694c040ebb190467fb5220617127c3d0026687003ab2"
+        },
+        {
+          "fock": 99,
+          "rank": 11,
+          "source_sample_count": 9,
+          "pivot_columns_sha256": "fdfd262b8c11de424ece0484850cbc96bf7ac10110b47c434d41c5f25448c2b9"
+        },
+        {
+          "fock": 175,
+          "rank": 11,
+          "source_sample_count": 6,
+          "pivot_columns_sha256": "d80d8175500dd1a48cacc72dafdc9ce0722940b3e292d5797823fe102339ccad"
+        },
+        {
+          "fock": 255,
+          "rank": 11,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "da7821f7a30ac0052ac8b349c1c1cc5c6eccee5b31cbfbed8a0327933f4af0fb"
+        },
+        {
+          "fock": 111,
+          "rank": 32,
+          "source_sample_count": 8,
+          "pivot_columns_sha256": "22ede560ebd50274fcf49f32ae3d5a700261e3c7691244aedabaa36740758679"
+        },
+        {
+          "fock": 102,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "c12f5412d682da9e01b79d1ccbe687b7b24408b7573b25f7655ec02b2bf2c6c0"
+        },
+        {
+          "fock": 249,
+          "rank": 1,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "9641beffb2907873bd5284181c9130ca8dc4680037c0c709373a4f23aa08e1cf"
+        },
+        {
+          "fock": 105,
+          "rank": 3,
+          "source_sample_count": 6,
+          "pivot_columns_sha256": "2dcde9928c007cd6914bc8e0170864ab5c246c459eb318c78cf031cc36ca544d"
+        },
+        {
+          "fock": 30,
+          "rank": 11,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "1ebc0a950498bdcdc5e1a208bcc353c409ca42d7d0d41df848a56432955b0f9f"
+        },
+        {
+          "fock": 101,
+          "rank": 3,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "33fd085b4fe74ae798c17a2e53219b9ee6e47526eed246f58e514e0ba787108d"
+        },
+        {
+          "fock": 54,
+          "rank": 11,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "a4424bd3ee45a18323919d290ad0b32f0e77a4a108e016b300ba16acfc4e30c3"
+        },
+        {
+          "fock": 75,
+          "rank": 11,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "718e9e877d1026ba3fdd22f6490f39c139909efb6d9ac0f04c0bb4a866bcc93a"
+        },
+        {
+          "fock": 57,
+          "rank": 11,
+          "source_sample_count": 8,
+          "pivot_columns_sha256": "628afe27355bed319d737e2c5b30b57ad0452164e4a6ca66849a919cb4f98235"
+        },
+        {
+          "fock": 135,
+          "rank": 11,
+          "source_sample_count": 7,
+          "pivot_columns_sha256": "eb7bef9c5d23539093356ded7faddc830acb21b6264a47b62353a3502fdf162b"
+        },
+        {
+          "fock": 147,
+          "rank": 11,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "03edb939cccf85e6bc8cb82afa9b1c94c79731c7678ee39a8ca9a71216dcd9e8"
+        },
+        {
+          "fock": 71,
+          "rank": 11,
+          "source_sample_count": 7,
+          "pivot_columns_sha256": "f38410ebf3825fe3a34ea8a97466e2bc37160e8ee7704acb56ea2fed5475c26e"
+        },
+        {
+          "fock": 125,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "560af42e41a0c2ccb85c414e39c098a351acab978bb28d7411ef2469de701b22"
+        },
+        {
+          "fock": 58,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "8772244d896fa3221d5250b4af0fec1a46314b6b1bc3d71287d1b337024200e4"
+        },
+        {
+          "fock": 139,
+          "rank": 3,
+          "source_sample_count": 4,
+          "pivot_columns_sha256": "8c33fe4c4c7720f035814155f57abb4deefbf595b7570e0c3093a5845700caaa"
+        },
+        {
+          "fock": 29,
+          "rank": 11,
+          "source_sample_count": 6,
+          "pivot_columns_sha256": "6b509e2a0df8d9d8138e05f373f09cf477090ea16cab261ff4d7cd013b9ec58c"
+        },
+        {
+          "fock": 90,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "b41671dbf1c8534a76f576a3bfc70b6e0a8b152e239d1d7e9e10f7eb9b234f94"
+        },
+        {
+          "fock": 150,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "fbd625beac32ec700b67dde20c24907214dd843fa1f9b1dd593f8ec135a44a1f"
+        },
+        {
+          "fock": 195,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "f2f42344669ec72bff52147c5f10262c65418c222402da212dae49cca0bebf36"
+        },
+        {
+          "fock": 222,
+          "rank": 1,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "d0ad3975ef9ef4d38b218e2eb91e00123d833b1403a17df0826a4cff3c6f4fb3"
+        },
+        {
+          "fock": 51,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "23fe39fd718f51c0dcbb4232de34d8d8b256318e1ab6abd194fde12fcb47793b"
+        },
+        {
+          "fock": 215,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "83d6ed3b62c286cb49ec9c938897419700733ae1279d7763111e641d84a98861"
+        },
+        {
+          "fock": 235,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "c650ff856033c4bea08eaffbddf79a72723cdf450844cea1abdb33544f7b683a"
+        },
+        {
+          "fock": 60,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "5b6575ecac942f755812f76461fd3117eabbdaa4641bf85567923ed2ad2524b5"
+        },
+        {
+          "fock": 45,
+          "rank": 11,
+          "source_sample_count": 4,
+          "pivot_columns_sha256": "31310e58ec6b8c00ccd22300656f042e6d61f1648dc8282b1b2b19e0d70a2a39"
+        },
+        {
+          "fock": 23,
+          "rank": 32,
+          "source_sample_count": 8,
+          "pivot_columns_sha256": "307e36b9020e1ffd67117f5732de5c8bf92e01cd268c181adbf23308dc8e22f1"
+        },
+        {
+          "fock": 95,
+          "rank": 32,
+          "source_sample_count": 9,
+          "pivot_columns_sha256": "c28e61e7a196e22024e44bfeb1d581a7426ac2058881cab8d8d147073c8c4b28"
+        },
+        {
+          "fock": 163,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "97dc8ec6234d46bef2ab1221b97ba87bd3782f9b0c4bb465b6b831ef443f8789"
+        },
+        {
+          "fock": 27,
+          "rank": 32,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "44af676d6e8b64d750f99e01c2e82957a4a0e2ac42486a171cf5acad0c3abf55"
+        },
+        {
+          "fock": 119,
+          "rank": 32,
+          "source_sample_count": 7,
+          "pivot_columns_sha256": "f795b053c5117a19b4c69ab94beab3b7177f174ce42fe227e33f8bae29918344"
+        },
+        {
+          "fock": 33,
+          "rank": 1,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "977d1a863cf97921a76b1f8414af65c7463cdab40d64c174cead35ad54c4ddb3"
+        },
+        {
+          "fock": 149,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "03054c07544b958f4f09d5c8556f14375734df28d56e6a778a4b7b643a6f9075"
+        },
+        {
+          "fock": 89,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "5e9cc9fc512cd1e087c292f73b6235cc69ea18050e3fd3bdee94f863157bc13a"
+        },
+        {
+          "fock": 243,
+          "rank": 4,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "373fd636821d024bcc341efdf3ce82cf99e6c8a60732c8d7437337457f9e6833"
+        },
+        {
+          "fock": 207,
+          "rank": 4,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "b866b5845394f8feea3b7e110db0575bcab3c7e0dd028a2e53f5c972a97e1d5c"
+        },
+        {
+          "fock": 53,
+          "rank": 11,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "7430674ae347c5135d9a85fc38dd5f88d15e3d3ece947b3d71b37c21feba3cb9"
+        },
+        {
+          "fock": 113,
+          "rank": 1,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "d4661c2ebe5a3b9fc5f7f6a5f6273143d954135d35457e90530bf5c0187c18d2"
+        },
+        {
+          "fock": 245,
+          "rank": 1,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "395e2d1f734741ce0522484efb7a1e52952320e3c0dc3fefbe089053cf5ad5aa"
+        },
+        {
+          "fock": 141,
+          "rank": 1,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "ab3ac27c3338025c2befb04c595d09705c7f98a74cc5265c79042a304fcf8473"
+        }
+      ],
+      "joint_rank_lower_bound": 178,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 54,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 32450,
+        "columns": 2392,
+        "graphs": 94,
+        "seconds": 0.190793,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2392,
+        "columns": 32450,
+        "prime": 257,
+        "rank": 178,
+        "iteration": 0,
+        "load_seconds": 0.153777,
+        "setup_seconds": 0.179309,
+        "upload_seconds": 0.008354,
+        "solve_event_seconds": 3.962813,
+        "upload_and_solve_wall_seconds": 3.971264
+      },
+      "projected_u16_sha256": "bf7c5f5e4348066c1c1ddf9de4f7c402dac7d5ff3bd65ba9f989b6d7076606bd"
+    },
+    {
+      "doubled_highest_weight": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "irrep_dimension": 924,
+      "Cartan_target_weight_dimension": 29751,
+      "Cartan_H1_H3_source_dimensions": [
+        92425,
+        19231
+      ],
+      "highest_weight_target_multiplicities": {
+        "head": 80,
+        "T_b": 77,
+        "U": 67
+      },
+      "highest_weight_source_multiplicties": [
+        304,
+        98
+      ],
+      "highest_weight_joint_target_ceiling": 224,
+      "raw_target_with_redundant_U": 32619,
+      "sampled_source_count": 2944,
+      "graph_count": 92,
+      "input_sha256": "5846bd8d83bc2e7266f296bb25139ee8dfbbab038af7f3c5dd8bf7ea5bc0b206",
+      "plan_sha256": "58ff62db61c0faa4d39f23b2ae6772e7890fc707aa92fe4ac5b5b7ca39d501db",
+      "added_Hminus1_columns": 256,
+      "literal_nT_annihilator_verified": true,
+      "exact_nT_rows_checked_over_Fock_blocks": 699,
+      "max_nT_rows_per_one_Fock_metric_pivot": 81,
+      "metric_pivot_replays": [
+        {
+          "fock": 157,
+          "rank": 11,
+          "source_sample_count": 4,
+          "pivot_columns_sha256": "6abdd64e6f3c20a1cccd7d06c9d5fdbc060b3c9beb633eed81d1dc0a041e4c5b"
+        },
+        {
+          "fock": 247,
+          "rank": 32,
+          "source_sample_count": 11,
+          "pivot_columns_sha256": "2211a2a23b74663941f2e2c16d74da0d334d9c2e7946b5051485e5581656a87a"
+        },
+        {
+          "fock": 191,
+          "rank": 32,
+          "source_sample_count": 7,
+          "pivot_columns_sha256": "67c3c5b2818271648cf96e55896c4b0ebb6ee72213ed2f1ba137c52fbd5aabcd"
+        },
+        {
+          "fock": 182,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "65a7bfd36768ff7705f2875d2c2bc7825645562f55b6ed96f9a089bcd83ed9e2"
+        },
+        {
+          "fock": 179,
+          "rank": 3,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "18a93aa1d0756e1acbf138b4fbd0ebe57c9ea5adb52488a76eeba2d05fff276c"
+        },
+        {
+          "fock": 87,
+          "rank": 32,
+          "source_sample_count": 8,
+          "pivot_columns_sha256": "75d89c42651a7a19dc2b7d6f4546e4f4034a2243d86eeba21a7249ce73ac78c7"
+        },
+        {
+          "fock": 143,
+          "rank": 3,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "3a77be771e7216c627e22442e0d117e18a0b54b76c351545eddb2f2efba09eb3"
+        },
+        {
+          "fock": 223,
+          "rank": 32,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "00a0d3b7ad9223254d9943c3e252dd07439321b6842b0216afbacd62d3169f29"
+        },
+        {
+          "fock": 127,
+          "rank": 81,
+          "source_sample_count": 7,
+          "pivot_columns_sha256": "95074a7ae6d560b812f7ca3f15807584475b4c5d1c89904c8ea8583d4849e40d"
+        },
+        {
+          "fock": 181,
+          "rank": 11,
+          "source_sample_count": 5,
+          "pivot_columns_sha256": "3ab3b7ea0cd3adfd66593254efb545880325017030b5777dfb64c64519d5418e"
+        },
+        {
+          "fock": 121,
+          "rank": 11,
+          "source_sample_count": 10,
+          "pivot_columns_sha256": "a4b46362bcc347960b3212c46d80045867448ffbfe423f4daf6f819a63cd4a68"
+        },
+        {
+          "fock": 214,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "b6e5afedc54344740a8aed9a366a01a628ed9bd1257e2cf444a61bd4f8b40997"
+        },
+        {
+          "fock": 91,
+          "rank": 32,
+          "source_sample_count": 14,
+          "pivot_columns_sha256": "781984900f86fadb6cc3b3f07e48b4635f027c68374e2ad9375623ca4e70c69a"
+        },
+        {
+          "fock": 151,
+          "rank": 32,
+          "source_sample_count": 10,
+          "pivot_columns_sha256": "cce8a3f4afa2f00d6a6cdb276f85d8feb8f0bf971c7332549307601fa4062677"
+        },
+        {
+          "fock": 239,
+          "rank": 11,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "ab2a1c2a8f8061f661eb22f3fa9c7a441b8df0d96417334b0c3f0e29585117e0"
+        },
+        {
+          "fock": 118,
+          "rank": 11,
+          "source_sample_count": 7,
+          "pivot_columns_sha256": "df108b086c7908ef1f86db7afd7fc35b7d86291af41581d489bd8b8c58049828"
+        },
+        {
+          "fock": 62,
+          "rank": 11,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "7da273335c4d98da74bf6e8f5ca0021c1bec9066926457eb0aa8cb84c576822a"
+        },
+        {
+          "fock": 55,
+          "rank": 32,
+          "source_sample_count": 11,
+          "pivot_columns_sha256": "ac710c0709a9856991402dbccfd337592667a9d117a0b93df5f86452e0b848d5"
+        },
+        {
+          "fock": 61,
+          "rank": 32,
+          "source_sample_count": 9,
+          "pivot_columns_sha256": "177b2df6cf2ea2a9c341bb53b44ebf0f74043e3fa9dc6a53438a9a63b054e505"
+        },
+        {
+          "fock": 173,
+          "rank": 3,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "a2c75eb6467b7fec9123df4e4bd0106fae311dd84e92a062536e7c684c42c299"
+        },
+        {
+          "fock": 31,
+          "rank": 32,
+          "source_sample_count": 8,
+          "pivot_columns_sha256": "67e660e8c8ac7229eba18978fb63812df3c6c53185f075756df570b0c1a5c2f3"
+        },
+        {
+          "fock": 93,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "df767732534c6429e43391f7f38a0e51406aca84850d42d9a414c2baf41ff67e"
+        },
+        {
+          "fock": 185,
+          "rank": 3,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "24654a35fcfc9eb96722f052adb504e9ab49d59097f331cb2abe1e782e867374"
+        },
+        {
+          "fock": 253,
+          "rank": 11,
+          "source_sample_count": 7,
+          "pivot_columns_sha256": "1786f1082e6d4f1b61fe9bb96b3cecd63884a16d7f5abaaeceb73164623b74e1"
+        },
+        {
+          "fock": 103,
+          "rank": 32,
+          "source_sample_count": 8,
+          "pivot_columns_sha256": "6dbee676ad0b557ab0cdb652fac30fbd830e1d2828acbafff44fdb8e9212b40b"
+        },
+        {
+          "fock": 69,
+          "rank": 1,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "303725fa269a586429937efb1a178f6b5faf619d5450861482eb9fe4a5ef9273"
+        },
+        {
+          "fock": 81,
+          "rank": 1,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "0750704287b7ada46d7010af7c2e4c49ea779d5d36274405e850d76b1e8bb597"
+        },
+        {
+          "fock": 73,
+          "rank": 1,
+          "source_sample_count": 4,
+          "pivot_columns_sha256": "39bb93b95ee2b56f5729a244b90f62bd3c75ab14d3c141f076737b9ea9348e02"
+        },
+        {
+          "fock": 211,
+          "rank": 11,
+          "source_sample_count": 7,
+          "pivot_columns_sha256": "853f2909771147fba4478cceec2de4d82ac11565d2b898ac27254845f8271fd2"
+        },
+        {
+          "fock": 227,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "ea29b42ad028b3d65155de1da107c19725b66b7a909fd02de22d6b4812ceb98b"
+        },
+        {
+          "fock": 21,
+          "rank": 4,
+          "source_sample_count": 4,
+          "pivot_columns_sha256": "9684cdf6f423294fd3b90df6d682436e1f54bd929d3ecc7abde965f7fe1956ad"
+        },
+        {
+          "fock": 94,
+          "rank": 11,
+          "source_sample_count": 6,
+          "pivot_columns_sha256": "8b00ff54c769424d9df669cbee95e78daf18a01aaf3c1afdea03d1d96c69d9ba"
+        },
+        {
+          "fock": 229,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "a3d000b27cb9df11e7b1f7eb1734077ac664154a7662a46fb8d3f3b2de73ac94"
+        },
+        {
+          "fock": 109,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "05e96b1be54da1f7bea98b87f042bd54e732d05b7fbe1ea84a9e6403e29db82c"
+        },
+        {
+          "fock": 124,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "dec851d6c1ea59e7566c210c2a3cfbcf1d1c2472be52079310ce813e579a2a0d"
+        },
+        {
+          "fock": 203,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "705cbd501a8af924410c6ec5181e75f50d07834b0c6fe2f2e5793f15dde7a4c4"
+        },
+        {
+          "fock": 205,
+          "rank": 1,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "7255b3ce83a75f4d6f13513f56db57229ed61a0775438923799f7050c505ecda"
+        },
+        {
+          "fock": 199,
+          "rank": 11,
+          "source_sample_count": 7,
+          "pivot_columns_sha256": "77d6a67284c2beeca455f0f4b6e4b577a91e182ce8be98ab17fd530c3b1ed99b"
+        },
+        {
+          "fock": 82,
+          "rank": 1,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "dcd1430b981b4550707e196a4954598d6bd8a4f078fd0ab883eb9e857242811d"
+        },
+        {
+          "fock": 122,
+          "rank": 3,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "1399f7d3f945c0c06f44c442e196a537e3f4634332284bd009a72b5301a66c9c"
+        },
+        {
+          "fock": 241,
+          "rank": 1,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "d16a7ad80717a9e74a2a28d29899854f2faa6b889f774043e6a25b6f020ff3a7"
+        },
+        {
+          "fock": 7,
+          "rank": 4,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "7aa72f01b9e796897de4204af5349dfe5900fec501582be6fb9ee90d0090f0b1"
+        },
+        {
+          "fock": 158,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "ccfad71eb2afee3ebe1e134347f85bba9b5cdba63361a8ebb20b1ce7c19166fb"
+        },
+        {
+          "fock": 47,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "af699f580bad813ef21ec0c66c706ccd7d934d56df635f7777a49ddd8ccc101a"
+        },
+        {
+          "fock": 251,
+          "rank": 11,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "c1db996c25a3a40fe53c7ff3e9777c85d9062e3ceffaeac6e4b64638ec890f65"
+        },
+        {
+          "fock": 79,
+          "rank": 11,
+          "source_sample_count": 6,
+          "pivot_columns_sha256": "3d57ebaf7b44ccfe917c5aa1d0e68da72ffd574f7efc1f1097c4cb7e60be6fc2"
+        },
+        {
+          "fock": 107,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "1a4bad22448606b23abb2a94d860b2c77113a60b9841efd5ae5cb5b9bacf95da"
+        },
+        {
+          "fock": 115,
+          "rank": 11,
+          "source_sample_count": 4,
+          "pivot_columns_sha256": "28cfe4cc7be502801f91bd500baeb0e495983a8019e1c89cae0af3af7ec39df5"
+        },
+        {
+          "fock": 49,
+          "rank": 1,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "87e44776d6916f7ab2e80aaa0320138009b6efe7dbfdf733eb55166ef969346e"
+        },
+        {
+          "fock": 28,
+          "rank": 1,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "a77802d8305178be2db1ab04fdd5ca3b8c03ad5d45ca35132ff6a04c7faec115"
+        },
+        {
+          "fock": 41,
+          "rank": 1,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "de778509e6ef0d59357742561f29cf6c6087d9de78e04c266d77434d443bb779"
+        },
+        {
+          "fock": 217,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "833958151cf3b438944cab4cee8e793ae4dee2502cc9e866b7924845c007ee2c"
+        },
+        {
+          "fock": 37,
+          "rank": 4,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "3f866f1828073876f545fd4824176ca56e4bf71471f885c691663d2d3cd6ecb5"
+        },
+        {
+          "fock": 110,
+          "rank": 3,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "7714173d52ed89e3808574d088f8e213a3e02eed5a6d568228ce651be5c52b1c"
+        },
+        {
+          "fock": 59,
+          "rank": 11,
+          "source_sample_count": 3,
+          "pivot_columns_sha256": "91f7fc967ffaed3e4f76be53626381ec2c0f9871af1579410e5d46ca6d593c56"
+        },
+        {
+          "fock": 167,
+          "rank": 11,
+          "source_sample_count": 4,
+          "pivot_columns_sha256": "2ba3bd49cec565ceb2fb8f0d9af80c86e5933f36a1b158bb6a0bcd7684b455c5"
+        },
+        {
+          "fock": 155,
+          "rank": 11,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "6f461f2225b108c879ca74df07ab1f310f3aed164d2bf6896642c11410fdb89b"
+        },
+        {
+          "fock": 117,
+          "rank": 11,
+          "source_sample_count": 4,
+          "pivot_columns_sha256": "20d78e15c34b632ccaa94b167fb0294a856d1c888672759fc455a76da7c1a023"
+        },
+        {
+          "fock": 213,
+          "rank": 3,
+          "source_sample_count": 2,
+          "pivot_columns_sha256": "0cae3f57f6b33b57b5f64c45cec88da13c1b0185153804d79e38b55b2e4cc60c"
+        },
+        {
+          "fock": 35,
+          "rank": 1,
+          "source_sample_count": 1,
+          "pivot_columns_sha256": "0e6aea4b834ca3c505373c4d9ef1bb6f5e4f44e5a878a9f26004cec2f39803d4"
+        }
+      ],
+      "joint_rank_lower_bound": 224,
+      "rank_omitting_U": null,
+      "actual_U_conditioned_rank_lower_bound": 67,
+      "all_simple_raising_residuals_verified": true,
+      "GPU_projector": {
+        "rows": 32619,
+        "columns": 2944,
+        "graphs": 92,
+        "seconds": 0.24158,
+        "simple_raising_residual": 0
+      },
+      "GPU_rank": {
+        "rows": 2944,
+        "columns": 32619,
+        "prime": 257,
+        "rank": 224,
+        "iteration": 0,
+        "load_seconds": 0.19342,
+        "setup_seconds": 0.197722,
+        "upload_seconds": 0.010352,
+        "solve_event_seconds": 4.416089,
+        "upload_and_solve_wall_seconds": 4.426544
+      },
+      "projected_u16_sha256": "6308393dcefa1fe22d470bce3d65018dd6cee27b7b34127e77b976fafb212cd8"
+    }
+  ]
+}

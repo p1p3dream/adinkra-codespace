@@ -1,0 +1,542 @@
+{
+  "checkpoint_bundle_sha256": "3138f17cfc9520b507940974310c90820c234de5fd3a6e4c0e3cfc8eda382870",
+  "checkpoint_file_sha256": "3b8bf0f17632410c19c85e240fe4311204416977dca1aeb8b6cf726b4ee90284",
+  "completed_batches": 32521,
+  "completed_words": 752,
+  "group": 29,
+  "independent_cubic_artifact_records": [
+    {
+      "artifact_sha256": "a9a813dbf36c64c169312867b5a17506d4a67fc925a705309e2316f289edb91e",
+      "expanded_contributions": 159023421700128,
+      "file_bytes": 2230428,
+      "header_semantic_sha256": "1a11aa56f307b2019a33808feb98c64933d988da7b24f36444bbd2801c9fec25",
+      "ordinal": 47,
+      "prime": 1073741783,
+      "relative_path": "columns/p3-c47-p0.adfxp3",
+      "row_count": 278784,
+      "semantic_sha256": "19851342a46de5a83151efdeb7eea584f5707c6ee64afae7acff620ae622bbe5"
+    },
+    {
+      "artifact_sha256": "d9af47d440d60ef2e47293aec7f24c12e7a37645b7262dbeec4d917bf5f78142",
+      "expanded_contributions": 159023421700128,
+      "file_bytes": 2230428,
+      "header_semantic_sha256": "eca7a54f001cf8eaf23ac333b2600176196c645c2e72f6be4b4abf1a3c9ac67c",
+      "ordinal": 47,
+      "prime": 1073741723,
+      "relative_path": "columns/p3-c47-p1.adfxp3",
+      "row_count": 278784,
+      "semantic_sha256": "44ec0afce88e4f09d6eb5dfd538449564bb3de3d448f8d5b8022144e2641e1c6"
+    },
+    {
+      "artifact_sha256": "8f3892fed376f99e451b735fd8a28f9dad8efb6e87da70647054592d8b32522a",
+      "expanded_contributions": 159023421700128,
+      "file_bytes": 2230428,
+      "header_semantic_sha256": "12003a649d36fed094ba81fb363155e3527638eb029289f3a9fdc2ea7420a17e",
+      "ordinal": 47,
+      "prime": 1073741719,
+      "relative_path": "columns/p3-c47-p2.adfxp3",
+      "row_count": 278784,
+      "semantic_sha256": "210fd8239f557fbdb80c9427f234a2dd17ba824f664aac40c707e8e1c41bec77"
+    }
+  ],
+  "independent_embedded_p2": [
+    {
+      "independent_p2_rows_sha256": [
+        "2ac37b6542c179245c87fd84327c025d6c675b71689628957f0f7d8204fe23d7"
+      ],
+      "prime": 1073741783
+    },
+    {
+      "independent_p2_rows_sha256": [
+        "6414d42d62403ee3d335667ca3ac59292d012bfd9e9cdb925e3ee344ffacdcc0"
+      ],
+      "prime": 1073741723
+    },
+    {
+      "independent_p2_rows_sha256": [
+        "94f0c79254b54df443bd2b025ad4f955f904ce4dcd96dc84a472a4e32f9752ab"
+      ],
+      "prime": 1073741719
+    }
+  ],
+  "independent_remote_artifact_hashes": {
+    "columns/p3-c47-p0.adfxp3": "a9a813dbf36c64c169312867b5a17506d4a67fc925a705309e2316f289edb91e",
+    "columns/p3-c47-p1.adfxp3": "d9af47d440d60ef2e47293aec7f24c12e7a37645b7262dbeec4d917bf5f78142",
+    "columns/p3-c47-p2.adfxp3": "8f3892fed376f99e451b735fd8a28f9dad8efb6e87da70647054592d8b32522a"
+  },
+  "last_unpublished_word_sha256": "0fd2fe62dd8631019f03f72b1b5d8394c4768a96cd0520dfd24cf6b60405761d",
+  "remote_root": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En",
+  "schema": "11d-primal-p3-publication-independent-byte-and-semantic-replay-v2",
+  "terminal": {
+    "command": "adynkra-11d-second-momentum-p3-gpu-three-prime-worker",
+    "cpu_parity_terms": 0,
+    "device": 0,
+    "elapsed_seconds": 8229.724202044,
+    "error": null,
+    "event": "terminal",
+    "global_column_ordinal": 47,
+    "gpu_batches": {
+      "average_batch_milliseconds": 114.3925135758433,
+      "completed": 32521,
+      "last_batch_milliseconds": 146.692,
+      "last_stage_milliseconds": {
+        "contract": 146.692,
+        "download": 0.0,
+        "reduce": 0.0,
+        "sort": 0.0,
+        "upload": 0.0
+      },
+      "total_batch_milliseconds": 3720158.934,
+      "total_stage_milliseconds": {
+        "contract": 3720158.934,
+        "download": 0.0,
+        "reduce": 0.0,
+        "sort": 0.0,
+        "upload": 0.0
+      }
+    },
+    "group": {
+      "active_columns": 1,
+      "checkpoint_path": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En/probe-output/jobs/p3-g29-mp012/checkpoint.json",
+      "event_log_path": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En/probe-output/jobs/p3-g29-mp012/events.jsonl",
+      "group_id": "pending-preflight:p3-g29-mp012",
+      "job_id": "p3-g29-mp012",
+      "ordered_global_ordinals": [
+        47
+      ],
+      "ordered_local_ordinals": [
+        47
+      ],
+      "ordered_source_copies": [
+        4
+      ],
+      "resumable": true
+    },
+    "group_progress": {
+      "aggregate_device_cap_bytes": 21474836480,
+      "aggregate_host_cap_bytes": 1073741824,
+      "checkpoint_generation": 752,
+      "checkpoint_sha256": "0fd2fe62dd8631019f03f72b1b5d8394c4768a96cd0520dfd24cf6b60405761d",
+      "checkpoint_written_unix_ms": 1795171118332,
+      "cumulative_union_keys": 0,
+      "device_high_water_bytes": 936142108,
+      "device_resident_bytes": 936142108,
+      "global_batch_ordinal": 32521,
+      "group_id": "p3-g29-mp012",
+      "host_capacity_bytes": 0,
+      "keys_by_present_lane_count": [],
+      "last_union_key_count": 0,
+      "raw_terms_per_column": [
+        4212549992
+      ],
+      "words_completed": 752,
+      "words_total": 752
+    },
+    "heartbeat_interval_seconds": 5,
+    "hostname": "stonkbot",
+    "local_column_ordinal": 47,
+    "message": "GPU column completed and artifacts were published",
+    "paths": {
+      "binary_output_path": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En/probe-output/jobs/p3-g29-mp012/bundle-result.json",
+      "checkpoint_path": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En/probe-output/jobs/p3-g29-mp012/checkpoint.json",
+      "event_log_path": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En/probe-output/jobs/p3-g29-mp012/events.jsonl",
+      "output_directory": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En/probe-output",
+      "report_output_path": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En/probe-output/jobs/p3-g29-mp012/bundle-result.json",
+      "status_snapshot_path": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En/probe-output/jobs/p3-g29-mp012/status.json"
+    },
+    "phase": "terminal",
+    "phase_elapsed_seconds": 8.251e-06,
+    "pid": 1143177,
+    "prime": 1073741783,
+    "progress": {
+      "batches_flushed": 32521,
+      "columns_completed": 1,
+      "columns_total": 1,
+      "gpu_batches_completed": 32521,
+      "gpu_batches_total": null,
+      "prime_index": 0,
+      "primes_completed": 1,
+      "primes_total": 1
+    },
+    "resources": {
+      "gpu": {
+        "available": true,
+        "device_name": "NVIDIA GeForce RTX 4090",
+        "gpu_utilization_percent": 100,
+        "memory_free_bytes": 17729323008,
+        "memory_used_bytes": 7515144192,
+        "memory_utilization_percent": 4,
+        "power_watts": 415.56,
+        "source": "nvidia-smi",
+        "temperature_celsius": 64
+      },
+      "process": {
+        "available": true,
+        "peak_rss_bytes": 1345359872,
+        "reason": null,
+        "rss_bytes": 979341312,
+        "source": "/proc/self/status"
+      }
+    },
+    "result": [
+      {
+        "artifacts": [
+          {
+            "artifact_sha256": "a9a813dbf36c64c169312867b5a17506d4a67fc925a705309e2316f289edb91e",
+            "column_semantic_sha256": "19851342a46de5a83151efdeb7eea584f5707c6ee64afae7acff620ae622bbe5",
+            "expanded_contributions": 159023421700128,
+            "global_ordinal": 47,
+            "relative_path": "columns/p3-c47-p0.adfxp3"
+          }
+        ],
+        "batches_completed": 32521,
+        "completed_unix_ms": 1795171118400,
+        "completed_words": 752,
+        "expanded_contributions_per_column": [
+          159023421700128
+        ],
+        "flat_plan_sha256": "0ce875fb9b22ddcb64fadc72e74b44be2425275a127569053a33695b6172238c",
+        "group_plan_sha256": "165fc7c1047ca5a1311817e555a11013a032f7709e40c226ddd6a6152754df7b",
+        "job": {
+          "group_index": 29,
+          "prime_index": 0
+        },
+        "kernel_milliseconds": 3720158.9343481064,
+        "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4",
+        "p2_batches_folded": 32521,
+        "p2_rows_sha256": [
+          "2ac37b6542c179245c87fd84327c025d6c675b71689628957f0f7d8204fe23d7"
+        ],
+        "passed": true,
+        "pbw_plan_sha256": "d6ddfeae60c79353bc4ca35f82b8e086ce8daf95ea96d2b5c3b3a293dd53d101",
+        "prime": 1073741783,
+        "raw_terms_per_column": [
+          4212549992
+        ],
+        "reduced_expanded_contributions_per_column": [
+          159023421700128
+        ],
+        "schema_version": "adynkra-11d-second-momentum-p3-production-run-v2",
+        "source_copies": [
+          4
+        ],
+        "source_group_sha256": "4c18f98a4dbc0bb3cc5d0e593623500ea437b47167d6b05ac81a5f512d48efb2",
+        "source_label": "11010",
+        "source_terms_sha256": [
+          "471dde0a52c1d73410f7025760b5420e88e4f1c5ba95f60d6a5ac57db09b8eae"
+        ],
+        "total_words": 752
+      },
+      {
+        "artifacts": [
+          {
+            "artifact_sha256": "d9af47d440d60ef2e47293aec7f24c12e7a37645b7262dbeec4d917bf5f78142",
+            "column_semantic_sha256": "44ec0afce88e4f09d6eb5dfd538449564bb3de3d448f8d5b8022144e2641e1c6",
+            "expanded_contributions": 159023421700128,
+            "global_ordinal": 47,
+            "relative_path": "columns/p3-c47-p1.adfxp3"
+          }
+        ],
+        "batches_completed": 32521,
+        "completed_unix_ms": 1795171118400,
+        "completed_words": 752,
+        "expanded_contributions_per_column": [
+          159023421700128
+        ],
+        "flat_plan_sha256": "e601cb3cd94a8a201a30fb1262a0ba2fbb9afdd1dfd362e9090dd4822a6e48bb",
+        "group_plan_sha256": "55caeebaed4245422a059f373f709711c615999009ff52629c8fc83b2d86fd6c",
+        "job": {
+          "group_index": 29,
+          "prime_index": 1
+        },
+        "kernel_milliseconds": 3720158.9343481064,
+        "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4",
+        "p2_batches_folded": 32521,
+        "p2_rows_sha256": [
+          "6414d42d62403ee3d335667ca3ac59292d012bfd9e9cdb925e3ee344ffacdcc0"
+        ],
+        "passed": true,
+        "pbw_plan_sha256": "d6ddfeae60c79353bc4ca35f82b8e086ce8daf95ea96d2b5c3b3a293dd53d101",
+        "prime": 1073741723,
+        "raw_terms_per_column": [
+          4212549992
+        ],
+        "reduced_expanded_contributions_per_column": [
+          159023421700128
+        ],
+        "schema_version": "adynkra-11d-second-momentum-p3-production-run-v2",
+        "source_copies": [
+          4
+        ],
+        "source_group_sha256": "4c18f98a4dbc0bb3cc5d0e593623500ea437b47167d6b05ac81a5f512d48efb2",
+        "source_label": "11010",
+        "source_terms_sha256": [
+          "471dde0a52c1d73410f7025760b5420e88e4f1c5ba95f60d6a5ac57db09b8eae"
+        ],
+        "total_words": 752
+      },
+      {
+        "artifacts": [
+          {
+            "artifact_sha256": "8f3892fed376f99e451b735fd8a28f9dad8efb6e87da70647054592d8b32522a",
+            "column_semantic_sha256": "210fd8239f557fbdb80c9427f234a2dd17ba824f664aac40c707e8e1c41bec77",
+            "expanded_contributions": 159023421700128,
+            "global_ordinal": 47,
+            "relative_path": "columns/p3-c47-p2.adfxp3"
+          }
+        ],
+        "batches_completed": 32521,
+        "completed_unix_ms": 1795171118400,
+        "completed_words": 752,
+        "expanded_contributions_per_column": [
+          159023421700128
+        ],
+        "flat_plan_sha256": "a6ecd4fb8b9dc3fdb19b3540527088a54eb4ee5bbeac7c112915a17ba463a4c2",
+        "group_plan_sha256": "a8c892addf7c2bb684fb2da48b44eeda13f04b09e0534deed996dd7429ea706b",
+        "job": {
+          "group_index": 29,
+          "prime_index": 2
+        },
+        "kernel_milliseconds": 3720158.9343481064,
+        "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4",
+        "p2_batches_folded": 32521,
+        "p2_rows_sha256": [
+          "94f0c79254b54df443bd2b025ad4f955f904ce4dcd96dc84a472a4e32f9752ab"
+        ],
+        "passed": true,
+        "pbw_plan_sha256": "d6ddfeae60c79353bc4ca35f82b8e086ce8daf95ea96d2b5c3b3a293dd53d101",
+        "prime": 1073741719,
+        "raw_terms_per_column": [
+          4212549992
+        ],
+        "reduced_expanded_contributions_per_column": [
+          159023421700128
+        ],
+        "schema_version": "adynkra-11d-second-momentum-p3-production-run-v2",
+        "source_copies": [
+          4
+        ],
+        "source_group_sha256": "4c18f98a4dbc0bb3cc5d0e593623500ea437b47167d6b05ac81a5f512d48efb2",
+        "source_label": "11010",
+        "source_terms_sha256": [
+          "471dde0a52c1d73410f7025760b5420e88e4f1c5ba95f60d6a5ac57db09b8eae"
+        ],
+        "total_words": 752
+      }
+    ],
+    "schema_version": "adynkra-11d-second-momentum-gpu-progress-v2",
+    "state": "succeeded",
+    "status_snapshot": {
+      "path": "/mnt/data/fk-resume-20261119.d84iRB/native-full-g29.uG6386En/probe-output/jobs/p3-g29-mp012/status.json",
+      "resumable": true,
+      "semantics": "observational snapshot plus separately durable word-boundary checkpoint"
+    },
+    "streaming": {
+      "batches_flushed": 32521,
+      "current_batch_bytes": 0,
+      "current_batch_terms": 0,
+      "eta_sample_count": 32521,
+      "hard_memory_cap_bytes": 1073741824,
+      "memory_cap_exceeded": false,
+      "memory_cap_utilization": 0.0,
+      "raw_terms_emitted": 4212549992,
+      "root": null,
+      "word": 751
+    },
+    "termination_signal": null,
+    "throughput": {
+      "batches_flushed_per_second": 3.951651258486016,
+      "batches_per_second": 3.951651258486016,
+      "columns_per_second": 0.00012151075485028186,
+      "expanded_contributions_per_second": null,
+      "primes_per_second": 0.00012151075485028186,
+      "rolling_raw_terms_per_second": 361069.1248202996,
+      "source_terms_per_second": 511870.12937246874
+    },
+    "timestamp_unix_ms": 1795171118473,
+    "tranche": "11001",
+    "tranche_columns_total": 30
+  },
+  "terminal_transition_event_checks": {
+    "bundle_complete": {
+      "bundle_id": "p3-g29-mp012",
+      "bundle_sha256": "3138f17cfc9520b507940974310c90820c234de5fd3a6e4c0e3cfc8eda382870",
+      "event": "bundle_complete",
+      "reports": [
+        {
+          "artifacts": [
+            {
+              "artifact_sha256": "a9a813dbf36c64c169312867b5a17506d4a67fc925a705309e2316f289edb91e",
+              "column_semantic_sha256": "19851342a46de5a83151efdeb7eea584f5707c6ee64afae7acff620ae622bbe5",
+              "expanded_contributions": 159023421700128,
+              "global_ordinal": 47,
+              "relative_path": "columns/p3-c47-p0.adfxp3"
+            }
+          ],
+          "batches_completed": 32521,
+          "completed_unix_ms": 1795171118400,
+          "completed_words": 752,
+          "expanded_contributions_per_column": [
+            159023421700128
+          ],
+          "flat_plan_sha256": "0ce875fb9b22ddcb64fadc72e74b44be2425275a127569053a33695b6172238c",
+          "group_plan_sha256": "165fc7c1047ca5a1311817e555a11013a032f7709e40c226ddd6a6152754df7b",
+          "job": {
+            "group_index": 29,
+            "prime_index": 0
+          },
+          "kernel_milliseconds": 3720158.9343481064,
+          "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4",
+          "p2_batches_folded": 32521,
+          "p2_rows_sha256": [
+            "2ac37b6542c179245c87fd84327c025d6c675b71689628957f0f7d8204fe23d7"
+          ],
+          "passed": true,
+          "pbw_plan_sha256": "d6ddfeae60c79353bc4ca35f82b8e086ce8daf95ea96d2b5c3b3a293dd53d101",
+          "prime": 1073741783,
+          "raw_terms_per_column": [
+            4212549992
+          ],
+          "reduced_expanded_contributions_per_column": [
+            159023421700128
+          ],
+          "schema_version": "adynkra-11d-second-momentum-p3-production-run-v2",
+          "source_copies": [
+            4
+          ],
+          "source_group_sha256": "4c18f98a4dbc0bb3cc5d0e593623500ea437b47167d6b05ac81a5f512d48efb2",
+          "source_label": "11010",
+          "source_terms_sha256": [
+            "471dde0a52c1d73410f7025760b5420e88e4f1c5ba95f60d6a5ac57db09b8eae"
+          ],
+          "total_words": 752
+        },
+        {
+          "artifacts": [
+            {
+              "artifact_sha256": "d9af47d440d60ef2e47293aec7f24c12e7a37645b7262dbeec4d917bf5f78142",
+              "column_semantic_sha256": "44ec0afce88e4f09d6eb5dfd538449564bb3de3d448f8d5b8022144e2641e1c6",
+              "expanded_contributions": 159023421700128,
+              "global_ordinal": 47,
+              "relative_path": "columns/p3-c47-p1.adfxp3"
+            }
+          ],
+          "batches_completed": 32521,
+          "completed_unix_ms": 1795171118400,
+          "completed_words": 752,
+          "expanded_contributions_per_column": [
+            159023421700128
+          ],
+          "flat_plan_sha256": "e601cb3cd94a8a201a30fb1262a0ba2fbb9afdd1dfd362e9090dd4822a6e48bb",
+          "group_plan_sha256": "55caeebaed4245422a059f373f709711c615999009ff52629c8fc83b2d86fd6c",
+          "job": {
+            "group_index": 29,
+            "prime_index": 1
+          },
+          "kernel_milliseconds": 3720158.9343481064,
+          "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4",
+          "p2_batches_folded": 32521,
+          "p2_rows_sha256": [
+            "6414d42d62403ee3d335667ca3ac59292d012bfd9e9cdb925e3ee344ffacdcc0"
+          ],
+          "passed": true,
+          "pbw_plan_sha256": "d6ddfeae60c79353bc4ca35f82b8e086ce8daf95ea96d2b5c3b3a293dd53d101",
+          "prime": 1073741723,
+          "raw_terms_per_column": [
+            4212549992
+          ],
+          "reduced_expanded_contributions_per_column": [
+            159023421700128
+          ],
+          "schema_version": "adynkra-11d-second-momentum-p3-production-run-v2",
+          "source_copies": [
+            4
+          ],
+          "source_group_sha256": "4c18f98a4dbc0bb3cc5d0e593623500ea437b47167d6b05ac81a5f512d48efb2",
+          "source_label": "11010",
+          "source_terms_sha256": [
+            "471dde0a52c1d73410f7025760b5420e88e4f1c5ba95f60d6a5ac57db09b8eae"
+          ],
+          "total_words": 752
+        },
+        {
+          "artifacts": [
+            {
+              "artifact_sha256": "8f3892fed376f99e451b735fd8a28f9dad8efb6e87da70647054592d8b32522a",
+              "column_semantic_sha256": "210fd8239f557fbdb80c9427f234a2dd17ba824f664aac40c707e8e1c41bec77",
+              "expanded_contributions": 159023421700128,
+              "global_ordinal": 47,
+              "relative_path": "columns/p3-c47-p2.adfxp3"
+            }
+          ],
+          "batches_completed": 32521,
+          "completed_unix_ms": 1795171118400,
+          "completed_words": 752,
+          "expanded_contributions_per_column": [
+            159023421700128
+          ],
+          "flat_plan_sha256": "a6ecd4fb8b9dc3fdb19b3540527088a54eb4ee5bbeac7c112915a17ba463a4c2",
+          "group_plan_sha256": "a8c892addf7c2bb684fb2da48b44eeda13f04b09e0534deed996dd7429ea706b",
+          "job": {
+            "group_index": 29,
+            "prime_index": 2
+          },
+          "kernel_milliseconds": 3720158.9343481064,
+          "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4",
+          "p2_batches_folded": 32521,
+          "p2_rows_sha256": [
+            "94f0c79254b54df443bd2b025ad4f955f904ce4dcd96dc84a472a4e32f9752ab"
+          ],
+          "passed": true,
+          "pbw_plan_sha256": "d6ddfeae60c79353bc4ca35f82b8e086ce8daf95ea96d2b5c3b3a293dd53d101",
+          "prime": 1073741719,
+          "raw_terms_per_column": [
+            4212549992
+          ],
+          "reduced_expanded_contributions_per_column": [
+            159023421700128
+          ],
+          "schema_version": "adynkra-11d-second-momentum-p3-production-run-v2",
+          "source_copies": [
+            4
+          ],
+          "source_group_sha256": "4c18f98a4dbc0bb3cc5d0e593623500ea437b47167d6b05ac81a5f512d48efb2",
+          "source_label": "11010",
+          "source_terms_sha256": [
+            "471dde0a52c1d73410f7025760b5420e88e4f1c5ba95f60d6a5ac57db09b8eae"
+          ],
+          "total_words": 752
+        }
+      ],
+      "schema_version": "adynkra-11d-second-momentum-p3-three-prime-bundle-v1",
+      "timestamp_unix_ms": 1795171118420
+    },
+    "bundle_word_checkpoint": {
+      "aggregate_device_cap_bytes": 21474836480,
+      "aggregate_device_high_water_bytes": 936142108,
+      "aggregate_device_resident_bytes": 936142108,
+      "bundle_id": "p3-g29-mp012",
+      "bundle_sha256": "0fd2fe62dd8631019f03f72b1b5d8394c4768a96cd0520dfd24cf6b60405761d",
+      "checkpoint_generation": 752,
+      "event": "bundle_word_checkpoint",
+      "fast_raw_accounting": false,
+      "next_batch_ordinal": 32521,
+      "next_word_ordinal": 752,
+      "p2_high_water_bytes_by_prime": [
+        58345412,
+        58345412,
+        58345412
+      ],
+      "p2_resident_bytes_by_prime": [
+        58345412,
+        58345412,
+        58345412
+      ],
+      "p3_high_water_bytes": 761105872,
+      "p3_resident_bytes": 761105872,
+      "raw_observation_milliseconds": 124.921555,
+      "schema_version": "adynkra-11d-second-momentum-p3-three-prime-bundle-v1",
+      "timestamp_unix_ms": 1795171118332
+    }
+  }
+}

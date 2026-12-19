@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "prototype_only": true,
+  "new_suite_sealed": false,
+  "source_and_binary_hashes": {
+    "cuda/vector_parent_inventory.cu": "23f5784e4bad713dd2cab47c062fb612cefc506b7bab68cd7e0b6d208a8cf018",
+    "results/vector_parent_inventory_v1/probe": "d4da1ef906a5b4675befb23b21eae03170b413f4a1b7132c3ca4c7006c1cb6ac",
+    "scripts/run_vector_parent_inventory.py": "4a73d589852fda247b5ca5e5733bc266167a144763207a71e58b08eb4ec17877",
+    "results/vector_parent_inventory_v1/input.bin": "28ec23c926d2f96f84cc8910718e2cd7d4f5576332af38089321188430788865",
+    "results/vector_parent_inventory_v1/input_manifest.json": "674553bc5f9475a742f16ca1540038b2560cc11ca0ea9d8ac8cb1f72ed0e51b7",
+    "results/vector_parent_inventory_v1/scalar_inventory_source.rs": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+  },
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.4284780499874614,
+      "report_sha256": "356638b55e2d035ef23640be82869a979b1055069f1b7faac83f5d579c578873",
+      "log_sha256": "96b1e763250beef6beb096ac5c267230f55b36981ca0e3a5293708cdcaec1a76",
+      "payload_sha256": "eddb88c9e81a317c519502bca7f20ca9a87e6a8df9bcdbc5d5c9eea1040b8b0e"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3643805190222338,
+      "report_sha256": "356638b55e2d035ef23640be82869a979b1055069f1b7faac83f5d579c578873",
+      "log_sha256": "96b1e763250beef6beb096ac5c267230f55b36981ca0e3a5293708cdcaec1a76",
+      "payload_sha256": "eddb88c9e81a317c519502bca7f20ca9a87e6a8df9bcdbc5d5c9eea1040b8b0e"
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.20001388603122905,
+      "report_sha256": "356638b55e2d035ef23640be82869a979b1055069f1b7faac83f5d579c578873",
+      "log_sha256": "37b2f15939f82b20680bdc8fe4f3776d2c50aa8c58895efff3a53a3700b3ff07",
+      "payload_sha256": "eddb88c9e81a317c519502bca7f20ca9a87e6a8df9bcdbc5d5c9eea1040b8b0e"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.20396368397632614,
+      "report_sha256": "356638b55e2d035ef23640be82869a979b1055069f1b7faac83f5d579c578873",
+      "log_sha256": "37b2f15939f82b20680bdc8fe4f3776d2c50aa8c58895efff3a53a3700b3ff07",
+      "payload_sha256": "eddb88c9e81a317c519502bca7f20ca9a87e6a8df9bcdbc5d5c9eea1040b8b0e"
+    }
+  ],
+  "boundary": "Lorentz channel inventory only. No prepotential, gauge structure, SUSY operator, or off-shell existence theorem."
+}

@@ -1,0 +1,43 @@
+{
+  "binary_sha256": "42d1644e45ce84d59d49aba02d487c3cfe6443687b34a181ffccf34ea546e9c8",
+  "field_to_D_reversal_sign_theta19": -1,
+  "gpu": "RTX 4090",
+  "gpu_lock": "results/scalar_source_certificate_queue/queue.lock",
+  "host": "stonkbot",
+  "input_bindings": {
+    "cuda/p06_psi_q1_mixed_source_membership_v1.cu": "ec40bcf480d5c61d0268afa533b1013e6b241b239753861268b5e269c373cb2e",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "ca13d749c9617b4d0bab9c8af4bb5964879fec56d5d7082d719677562fb5f966",
+    "docs/11d-offshell-work/P06/actual-image-psi-q1-full320-exclusion-20261031.md": "142b4b8139fed2617d434a3738c9d543a87a2f002d5c3122a084c5b1e38e9cb4",
+    "docs/11d-offshell-work/P06/actual-image-psi-q1-hom-inventory.json": "5eb989bea79c4ffc4e2364652480c2b6ab69fc9eeee6ac70844169dd9212949a",
+    "docs/11d-offshell-work/P06/actual-image-psi-q1-theta19-gauge-highest.bin": "c173b608b5d4832d517a7fcd60bce99e3f7d84becc81f005740063e47c439af5",
+    "docs/11d-offshell-work/P06/actual-image-psi-q1-theta19-spinor-mutation.bin": "ea2f403f3523d7b45fbccc97fd04b2079a20a45713670052efa35bff09f133d0",
+    "results/momentum_quartic_scalar_spectrum_v1/device.json.bin": "3458b4f558c1b1b3574b7c168b83446849e71e92f3c131cf2339564ab81c4d99",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "membership_first_value": [
+    19819800,
+    19819800,
+    135200
+  ],
+  "membership_nonzero": [
+    2,
+    2,
+    58368
+  ],
+  "mutation_detected": true,
+  "mutation_report_sha256": "fcebdd472f0b098d415f3941a8d6fbf0a824107727878bfbec4cd9a31b708d5f",
+  "passed": true,
+  "sanitizer_errors": {
+    "memcheck": 0,
+    "synccheck": 0
+  },
+  "schema": "p06-psi-q1-spinor-alternating-membership-seal-v1",
+  "scope": "At p=z the unique theta19 00001 source highest, nonzero on transverse old gamma-trace16, fails M_plus, M_minus and N_old. This rules out complete generic-nonnull320 retention in the homogeneous q<=1 scalar-source family after the gauge-active obstruction. 01001-only 288 and q2+ remain open.",
+  "stages": {
+    "memcheck": "f64d825ca055622548c1906efc1e2c25b086412003f9823f96d089eac89819e7",
+    "normal": "f64d825ca055622548c1906efc1e2c25b086412003f9823f96d089eac89819e7",
+    "replay": "f64d825ca055622548c1906efc1e2c25b086412003f9823f96d089eac89819e7",
+    "synccheck": "f64d825ca055622548c1906efc1e2c25b086412003f9823f96d089eac89819e7"
+  }
+}

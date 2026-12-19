@@ -1,0 +1,751 @@
+{
+  "abstract_gram_work": 350676,
+  "affine_axis_raw_values": [
+    0,
+    18145,
+    1205,
+    51864
+  ],
+  "charged": 14009304,
+  "conditioned_column_combination": [
+    -43368,
+    -12680,
+    1
+  ],
+  "costed_affine_axis": {
+    "A_coeff": 37084,
+    "B_coeff": 63462,
+    "literal_functional": [
+      0,
+      30833,
+      0,
+      51251,
+      27699,
+      47337,
+      3292,
+      23805,
+      3443,
+      57869,
+      62694,
+      62572,
+      61667,
+      48070,
+      52155,
+      13717,
+      4077,
+      705,
+      3722,
+      33756,
+      6048,
+      63744,
+      0,
+      64780,
+      36773,
+      0,
+      58937,
+      2569,
+      48070,
+      9614,
+      13932,
+      57383,
+      0,
+      36679,
+      35025,
+      0,
+      57581,
+      17451
+    ],
+    "profile": {
+      "best_alternatives": [
+        [
+          15695128,
+          32,
+          2,
+          [
+            37084,
+            63462
+          ]
+        ],
+        [
+          15695128,
+          32,
+          2,
+          [
+            38504,
+            18110
+          ]
+        ],
+        [
+          15695128,
+          32,
+          2,
+          [
+            39387,
+            50631
+          ]
+        ],
+        [
+          15695128,
+          32,
+          2,
+          [
+            45435,
+            16935
+          ]
+        ]
+      ],
+      "candidates": 294,
+      "measured_cost_not_solver_bound": true,
+      "plain_cost": 16636800,
+      "selected_cost": 15695128,
+      "selected_support": 32,
+      "weight_costs": [
+        909480,
+        909480,
+        909480,
+        909480,
+        909480,
+        312900,
+        312900,
+        909480,
+        909480,
+        312900,
+        135466,
+        346372,
+        293708,
+        329956,
+        258912,
+        337212,
+        727864,
+        361264,
+        132674,
+        485640,
+        844140,
+        994712,
+        481260,
+        535728,
+        754312,
+        246020,
+        340652,
+        241592,
+        59204,
+        233720,
+        899528,
+        481260,
+        481260,
+        291804
+      ]
+    },
+    "q79_coeff": 1
+  },
+  "dot_digest": "964c0088ad3d277c8d9f4f39f1f7f520a2011f29e587d63844d60af456e9cbb7",
+  "fixed_left": 1,
+  "fused_progress": {
+    "cancelled_after_sum": 64149,
+    "completed": true,
+    "dots": 3119,
+    "dropped_edges": 1946156,
+    "last_node": 51,
+    "nonzero_dots": 3106,
+    "peak": 1243512,
+    "retained_edges": 4675610
+  },
+  "literal_check": {
+    "compared_nonzero": true,
+    "literal_packet_dots": [
+      [
+        165,
+        47817
+      ],
+      [
+        166,
+        28348
+      ],
+      [
+        167,
+        56092
+      ],
+      [
+        168,
+        54778
+      ],
+      [
+        169,
+        55016
+      ],
+      [
+        170,
+        61001
+      ],
+      [
+        171,
+        29523
+      ],
+      [
+        172,
+        26899
+      ],
+      [
+        173,
+        9060
+      ],
+      [
+        174,
+        13448
+      ],
+      [
+        175,
+        29523
+      ],
+      [
+        176,
+        61001
+      ]
+    ],
+    "node": 1,
+    "root_path": [
+      0
+    ],
+    "unpruned_exterior_support": 1396
+  },
+  "memoized_masks": {
+    "deduplicated_parent_contributions": 27,
+    "distinct_immutable_sets": 321,
+    "literal_cached_edge": {
+      "add_index": 21,
+      "child": 53264400,
+      "drop_index": 20,
+      "literal_signed_coeff": 1,
+      "parent": 52215824,
+      "root_index": 4,
+      "transpose_signed_coeff": 1
+    },
+    "live_cache_and_masks": 1155809,
+    "logical_mask_entries": 2757623,
+    "mask_nodes": 764,
+    "peak_cache_and_masks": 1156651,
+    "whole_preimage_hits": 481,
+    "whole_preimage_keys": 282
+  },
+  "meter": {
+    "axis_affine_line_probes": 24,
+    "axis_line_pair_probes": 276,
+    "axis_score_columns": 9996,
+    "axis_score_packet_records": 16568,
+    "chosen_axis_polynomial_compression": 881787,
+    "fixed_left_highest_intersection": 792,
+    "fused_left_packet_dot_terms": 1552197,
+    "fused_left_signed_transition_tests": 6621766,
+    "intern_probes": 682,
+    "literal_cached_preimage_validation": 3,
+    "literal_native_right_norm_entries": 1550,
+    "literal_validation_dot_terms": 1963,
+    "literal_validation_transitions": 1976,
+    "native_right_projection_terms": 1550,
+    "packet_local_mask_entries": 69466,
+    "parent_edge_requests": 763,
+    "parent_expression_probes": 764,
+    "preimage_child_keys": 1022888,
+    "preimage_root_probes": 2468300,
+    "right_predecessor_root_tests": 42501,
+    "right_seed_assembly": 5713,
+    "right_transpose_transitions": 42501,
+    "unique_parent_mask_union_entries": 1264515,
+    "whole_preimage_cache_probes": 763
+  },
+  "moves_before_fused": 5736795,
+  "natural_rows": [
+    76,
+    78,
+    79
+  ],
+  "natural_triple_det": 62053,
+  "natural_triple_screen": {
+    "coefficients": [
+      54242,
+      43700,
+      24183
+    ],
+    "exact_rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      78,
+      79
+    ],
+    "minor": [
+      [
+        26735,
+        2737,
+        32045
+      ],
+      [
+        51682,
+        51071,
+        44271
+      ],
+      [
+        58131,
+        31519,
+        55739
+      ]
+    ],
+    "minor_det": 62053,
+    "modular_augmented_rank": 3,
+    "natural_row_sort_sign": 1,
+    "rank": 3,
+    "residual": [
+      0,
+      0,
+      0
+    ],
+    "selected_natural_rows": [
+      76,
+      78,
+      79
+    ],
+    "selected_raw_rights": [
+      1,
+      2,
+      3
+    ],
+    "unit_natural": 20923
+  },
+  "natural_values": [
+    [
+      26735,
+      2737,
+      32045
+    ],
+    [
+      51682,
+      51071,
+      44271
+    ],
+    [
+      58131,
+      31519,
+      55739
+    ]
+  ],
+  "no_A_B_or_old47_replay": true,
+  "old_projection": [
+    [
+      38988,
+      3903,
+      18343
+    ],
+    [
+      19516,
+      56818,
+      18455
+    ]
+  ],
+  "one_bounded_q79_route": true,
+  "only_missing_natural_row_in_four_panel": 77,
+  "packet_compression": {
+    "arithmetic_work": [
+      22675,
+      859112
+    ],
+    "compressed_packet_digest": "ab27e153ddb45d55b791bb01000a418664f9e20f10c21271ec5060b1eb1efff9",
+    "multiplicity_weighted_entries_after": [
+      1552541
+    ],
+    "multiplicity_weighted_entries_before": [
+      12522738
+    ],
+    "packet_count_before": 8669,
+    "shared_packets_after": 200,
+    "weight_groups": [
+      {
+        "compressed_exterior": [
+          1629
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 2,
+        "multiplicity": 68,
+        "original_exterior": [
+          7880
+        ],
+        "raw_packets": 80,
+        "right_rank": 2,
+        "weight": 2
+      },
+      {
+        "compressed_exterior": [
+          729
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 2,
+        "multiplicity": 28,
+        "original_exterior": [
+          6796
+        ],
+        "raw_packets": 60,
+        "right_rank": 2,
+        "weight": 4
+      },
+      {
+        "compressed_exterior": [
+          7912
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 12,
+        "multiplicity": 58,
+        "original_exterior": [
+          72476
+        ],
+        "raw_packets": 598,
+        "right_rank": 12,
+        "weight": 66
+      },
+      {
+        "compressed_exterior": [
+          2220
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 10,
+        "multiplicity": 13,
+        "original_exterior": [
+          13228
+        ],
+        "raw_packets": 176,
+        "right_rank": 10,
+        "weight": 68
+      },
+      {
+        "compressed_exterior": [
+          1099
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 4,
+        "multiplicity": 13,
+        "original_exterior": [
+          8624
+        ],
+        "raw_packets": 192,
+        "right_rank": 4,
+        "weight": 130
+      },
+      {
+        "compressed_exterior": [
+          412
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 4,
+        "multiplicity": 3,
+        "original_exterior": [
+          6132
+        ],
+        "raw_packets": 132,
+        "right_rank": 4,
+        "weight": 132
+      },
+      {
+        "compressed_exterior": [
+          15394
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 26,
+        "multiplicity": 29,
+        "original_exterior": [
+          138926
+        ],
+        "raw_packets": 1358,
+        "right_rank": 26,
+        "weight": 2114
+      },
+      {
+        "compressed_exterior": [
+          6154
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 20,
+        "multiplicity": 11,
+        "original_exterior": [
+          20072
+        ],
+        "raw_packets": 370,
+        "right_rank": 20,
+        "weight": 2116
+      },
+      {
+        "compressed_exterior": [
+          3998
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 12,
+        "multiplicity": 11,
+        "original_exterior": [
+          56628
+        ],
+        "raw_packets": 1018,
+        "right_rank": 12,
+        "weight": 2178
+      },
+      {
+        "compressed_exterior": [
+          1808
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 10,
+        "multiplicity": 1,
+        "original_exterior": [
+          12328
+        ],
+        "raw_packets": 412,
+        "right_rank": 10,
+        "weight": 2180
+      },
+      {
+        "compressed_exterior": [
+          405
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 3,
+        "multiplicity": 1,
+        "original_exterior": [
+          3646
+        ],
+        "raw_packets": 172,
+        "right_rank": 3,
+        "weight": 4226
+      },
+      {
+        "compressed_exterior": [
+          11173
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 25,
+        "multiplicity": 26,
+        "original_exterior": [
+          74424
+        ],
+        "raw_packets": 978,
+        "right_rank": 25,
+        "weight": 67650
+      },
+      {
+        "compressed_exterior": [
+          5396
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 21,
+        "multiplicity": 4,
+        "original_exterior": [
+          17394
+        ],
+        "raw_packets": 355,
+        "right_rank": 21,
+        "weight": 67652
+      },
+      {
+        "compressed_exterior": [
+          4939
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 14,
+        "multiplicity": 4,
+        "original_exterior": [
+          62624
+        ],
+        "raw_packets": 1312,
+        "right_rank": 14,
+        "weight": 67714
+      },
+      {
+        "compressed_exterior": [
+          1963
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 12,
+        "multiplicity": 1,
+        "original_exterior": [
+          9646
+        ],
+        "raw_packets": 416,
+        "right_rank": 12,
+        "weight": 67716
+      },
+      {
+        "compressed_exterior": [
+          696
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 4,
+        "multiplicity": 1,
+        "original_exterior": [
+          12994
+        ],
+        "raw_packets": 509,
+        "right_rank": 4,
+        "weight": 69762
+      },
+      {
+        "compressed_exterior": [
+          1519
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 6,
+        "multiplicity": 10,
+        "original_exterior": [
+          5697
+        ],
+        "raw_packets": 134,
+        "right_rank": 6,
+        "weight": 2164802
+      },
+      {
+        "compressed_exterior": [
+          637
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 6,
+        "multiplicity": 4,
+        "original_exterior": [
+          5232
+        ],
+        "raw_packets": 109,
+        "right_rank": 6,
+        "weight": 2164804
+      },
+      {
+        "compressed_exterior": [
+          1383
+        ],
+        "compressed_shared_exterior_keys": 0,
+        "live_right_rank": 7,
+        "multiplicity": 4,
+        "original_exterior": [
+          11592
+        ],
+        "raw_packets": 288,
+        "right_rank": 7,
+        "weight": 2164866
+      }
+    ]
+  },
+  "parent": "a3c3037e82280485ba1c95941c802fc5d9be6e7b21745f06e43022ad1c00f02a",
+  "prime": 65521,
+  "q77_not_measured": true,
+  "remaining_original_cap": 990696,
+  "retained76": 57032,
+  "retained_transformed_unit": 7735,
+  "right": {
+    "highest_entries": 511,
+    "paths": 764,
+    "peak": 4435,
+    "sampled_literal_right_coefficients": 128
+  },
+  "right0_control": 0,
+  "right_ids": [
+    [
+      "two_form",
+      "31110",
+      1,
+      1,
+      "full"
+    ],
+    [
+      "two_form",
+      "31110",
+      1,
+      2,
+      "full"
+    ],
+    [
+      "two_form",
+      "31110",
+      1,
+      3,
+      "full"
+    ]
+  ],
+  "right_seeds": {
+    "largest_seed_entries": 26,
+    "literal_gram_back_substitution": true,
+    "moves": 5713,
+    "nonzero_nodes": 290,
+    "right_seed_entries": 3186
+  },
+  "rss_bytes": 653197312,
+  "schema": "p05-d9-folded-panel76-q79-v1",
+  "second_axis_forced_old_mask_floor": 5537818,
+  "seconds": 16.967522584003746,
+  "third_column_q79": 33707
+}

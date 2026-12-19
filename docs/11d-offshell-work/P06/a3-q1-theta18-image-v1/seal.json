@@ -1,0 +1,97 @@
+{
+  "binary_sha256": "4928bd08e019e71322353a1f1e56bfa8aee0b2b9b278041e1dd9655b5bed13a5",
+  "candidate_image_minor": [
+    "0",
+    "10551149199360000"
+  ],
+  "candidate_image_nonzero": [
+    [
+      0,
+      272
+    ],
+    [
+      2276,
+      2276
+    ]
+  ],
+  "candidate_image_rank": [
+    1,
+    2
+  ],
+  "exact_minor3": [
+    "98478191856844800000",
+    "98478191856844800000"
+  ],
+  "field_to_D_reversal_sign_theta18": -1,
+  "gpu": "RTX 4090",
+  "gpu_lock": "results/scalar_source_certificate_queue/queue.lock",
+  "host": "stonkbot",
+  "input_bindings": {
+    "cuda/p06_a3_q1_theta18_image_v1.cu": "3a5fec78f6b362f4af438c0b98838614166bb7e52e81e67964f429d26442657a",
+    "cuda/p06_a3_rank120_gauge_highest_v1.cu": "8f3487312e1835a1b3b6e45f88c341382ff7ce83c05816e7a2c735520dc0c950",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "ca13d749c9617b4d0bab9c8af4bb5964879fec56d5d7082d719677562fb5f966",
+    "data/eleven_dimensional_spinor_bridge/level18_00010_highest_weight_kernel_1.i16le": "0f44032a1a0b21effcfa7de72e00b79892dbbbbb80fdda16cc431db5d1ccfa90",
+    "data/eleven_dimensional_spinor_bridge/level18_00010_highest_weight_kernel_2.i16le": "3b7c0b9504726d6b91a3d4346d91312be041efb9343c10fce28303871430fde6",
+    "data/eleven_dimensional_spinor_bridge/level18_10100_highest_weight_kernel.i16le": "1ba1482e16f7a8a5c4d1ff477d03e44fba2a9719f5d88a447940bcb51b447331",
+    "docs/11d-offshell-work/P06/actual-image-a3-gauge-highest-two-copy.bin": "8c1a25df77c2a8349dea0a1eb1e4e404447f81546a5bd52977f1d49353e4ad1b",
+    "docs/11d-offshell-work/P06/actual-image-a3-homogeneous-constrained-bridge-20261031.md": "70cccd5b8ae31d94819d3b03e64747927107fd22abd71e1a6069259a1df3c3ee",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-hook-gauge-pbw.json": "bfdd735b11d6b696ca62faa8ed5dca05e19cf9b405dd80ccdd6deff6e292bb77",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-hook-transverse-pbw.json": "c84e3ceb49ef20bc7ce938f54862b0ca2e76d8e3c816a9ade3c9f48a5cbbcc4e",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-theta18-fourform-transverse-two-copy.bin": "1e9b49d96de4d1035debdbcfd5ef93ef2104dd6c5dda9a555b8de03222845b9d",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-theta18-hook-gauge-highest.bin": "97d618183f80d5b5f07680337ee85594afb1677cc057cf40a0ab405f98cbebcd",
+    "docs/11d-offshell-work/P06/actual-image-a3-q1-theta18-hook-transverse-highest.bin": "823c260ff6aaffcfdcf56193efb2c5ce1a6e5904e6c4781ef449fa89601d4740",
+    "docs/11d-offshell-work/P06/actual-image-a3-transverse-highest-two-copy.bin": "76ba1377526add35443c97be88a08ca803b402d76609dbe58f0583e2e430c747",
+    "results/adynkra_11d_level18_momentum_validation.json": "93c04e639ab1f8eaa58dfac35c77fdbc0f3f82bcc77cdd8e9fc7db09a3942cdc",
+    "results/momentum_quartic_scalar_spectrum_v1/device.json.bin": "3458b4f558c1b1b3574b7c168b83446849e71e92f3c131cf2339564ab81c4d99",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "scripts/offshell11/p06_a3_q1_hook_pbw.py": "5a6887ae4dc9713acfb3d9de955c527006eb9246a618358224ef458d69396d31",
+    "scripts/offshell11/p06_a3_q1_theta18_fourform_export.py": "0dfeaef6358725d49360e7d9a1b719e203f28fdb719e6188b44bff2aa858b689",
+    "scripts/offshell11/p06_a3_q1_theta18_hook_export.py": "5199a5d56df2f99a216177775d5de7d34ea85de10c1be9573f11ece17e6ac48d"
+  },
+  "null_checks": [
+    {
+      "cells": 6127584,
+      "maximum": [
+        0,
+        0,
+        0
+      ],
+      "nonzero": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cells": 4919880,
+      "maximum": [
+        0,
+        0,
+        836352000
+      ],
+      "nonzero": [
+        0,
+        0,
+        8
+      ]
+    }
+  ],
+  "passed": true,
+  "rank": [
+    3,
+    3
+  ],
+  "sanitizer_errors": {
+    "memcheck": 0,
+    "synccheck": 0
+  },
+  "schema": "p06-a3-q1-theta18-image-seal-v1",
+  "scope": "Correctly graded theta18 A3 source lift. S1 has zero gauge and nonzero transverse Fhat120 image at p=z; S2 fails gauge descent. Global polynomial extension by covariance/grade is in proof note. Null physical and off-shell remain open.",
+  "stages": {
+    "memcheck": "aab13390eb6b86d32df1774f1de898d5ecffc2eec93f9dc78ca14d253de1998f",
+    "normal": "aab13390eb6b86d32df1774f1de898d5ecffc2eec93f9dc78ca14d253de1998f",
+    "replay": "aab13390eb6b86d32df1774f1de898d5ecffc2eec93f9dc78ca14d253de1998f",
+    "synccheck": "aab13390eb6b86d32df1774f1de898d5ecffc2eec93f9dc78ca14d253de1998f"
+  }
+}

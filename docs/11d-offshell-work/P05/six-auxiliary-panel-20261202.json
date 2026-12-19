@@ -1,0 +1,79 @@
+{
+  "schema": "p05-three-transverse-inputs-four-radical-charges-v1",
+  "inputs": {
+    "H": {
+      "triplet": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "ordinary_nonzero_rows_by_charge": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "input_curvature_rank": 2,
+      "residual_rank": 0
+    },
+    "metric_w_squared": {
+      "triplet": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "ordinary_nonzero_rows_by_charge": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "input_curvature_rank": 2,
+      "residual_rank": 0
+    },
+    "b8": {
+      "triplet": [
+        [
+          "0",
+          "I"
+        ],
+        [
+          "I",
+          "0"
+        ]
+      ],
+      "ordinary_nonzero_rows_by_charge": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "input_curvature_rank": 4,
+      "residual_rank": 0
+    }
+  },
+  "ordinary_finite_tilt_root": {
+    "boson_dim": 8,
+    "fermion_dim": 8,
+    "annihilator_at_slice": 4,
+    "anticommutators_in_t": "checked t^0,t^1,t^2 for all 64 ordered charge pairs",
+    "scope": "ordinary physical highest SU(2) root only: one 6D Maxwell and four scalars in bosonic wave content"
+  },
+  "rows": 288,
+  "columns": 12,
+  "zero_residual": true,
+  "ordinary_rank": 4,
+  "candidate_rank": 4,
+  "wrong_auxiliary_sign_residual_rank": 4,
+  "scope": "one complex root, linear in p7; auxiliary eliminated"
+}

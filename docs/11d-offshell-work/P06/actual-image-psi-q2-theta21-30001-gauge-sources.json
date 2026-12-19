@@ -1,0 +1,70 @@
+{
+  "abstract_recipe_sha256": "3a90e41473ccd9936a409ccd51f47fcc2a276bf465f92443d5a6d0009223f7a7",
+  "field_target_support_each_chirality": 36,
+  "field_target_z3_coefficient": 5,
+  "field_to_D_reversal_sign_theta21": 1,
+  "gpu_membership_i64_max_H_for_block222": 2885188950467,
+  "normalization_argument": "The generated 30001 weight-(1,1,1,1,1) space has dimension 35 and its D5-spinor highest kernel is one-dimensional. The primitive PBW vector has z^3 e0 coefficient 5. The monogenic projector on (z dot x)^3 e0 evaluates at x=t z to (64/13)t^3 e0 when z^2=2, so its z^3 coefficient is 8/13 and its ratio to the primitive vector is 8/65.",
+  "opposite_chirality_argument": "The B5 short-root Weyl element sends z to -z and e0 to e1. Equivariance gives Y_minus=-w5 Y_plus. The induced signed permutation of the 32 spinor generators gives the exact theta21 opposite payload without a second PBW solve.",
+  "output": [
+    {
+      "chirality": "plus",
+      "coefficient_gcd": 16,
+      "copy": 1,
+      "max_abs": 4320,
+      "maximum_cached_terms": 2059203,
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-30001-gauge-plus-copy1.bin",
+      "sha256": "79d5dede48a4e586f593e934b99faf8431cf8fd5130c086d78373f63b59c82a2",
+      "terms": 60303
+    },
+    {
+      "chirality": "minus",
+      "coefficient_gcd": 16,
+      "copy": 1,
+      "max_abs": 4320,
+      "maximum_cached_terms": 2059203,
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-30001-gauge-minus-copy1.bin",
+      "sha256": "d91adcb382c3e5c1c1c633567280018212d76fdfd78e79196910585a1f7f6560",
+      "terms": 60303
+    },
+    {
+      "chirality": "plus",
+      "coefficient_gcd": 32,
+      "copy": 2,
+      "max_abs": 35520,
+      "maximum_cached_terms": 3396678,
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-30001-gauge-plus-copy2.bin",
+      "sha256": "80ad9655f2a6a79c303c7a601c9d754b8e96a6b67de748bc5577c4713fe0b9b1",
+      "terms": 116743
+    },
+    {
+      "chirality": "minus",
+      "coefficient_gcd": 32,
+      "copy": 2,
+      "max_abs": 35520,
+      "maximum_cached_terms": 3396678,
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-30001-gauge-minus-copy2.bin",
+      "sha256": "a839f607faede5651a2ee6a57d11f48fcde47fc7ee785e6109ce534cdc654906",
+      "terms": 116743
+    }
+  ],
+  "projected_pure_gauge_relative_to_field_target": [
+    8,
+    65
+  ],
+  "rank_two_witness": {
+    "minus": {
+      "copy1": 832,
+      "copy2": 0,
+      "mask": 448789862
+    },
+    "plus": {
+      "copy1": 832,
+      "copy2": 0,
+      "mask": 396360421
+    }
+  },
+  "raw_PBW_source_to_projected_gauge_divisor": 780,
+  "schema": "p06-psi-q2-theta21-30001-gauge-sources-v1",
+  "scope": "Two exact q2 30001 gauge-highest source copies on both Spin10 chiralities. No M/N, Fhat, or Ward conclusion."
+}

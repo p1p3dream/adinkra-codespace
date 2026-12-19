@@ -1,0 +1,9 @@
+# Positive indices 12 and 11 and constant site 97: exact joint fit
+
+The immutable 117-row carry (1ce506f9) has eight free directions. The literal order +1 index 12 target is -833233334220053544960; the distinct index 11 target is -638219981356652298240. The order-zero singleton 97 target is -16337655967139370106880. The three restrictions on the old kernel have a minor of 44605 modulo 65521, so all three add independent equations. The independent rational particular satisfies all 120 literal equations. Each of the five supplied homogeneous directions annihilates them; the identity on the last five old kernel parameters proves independence. Rank and augmented rank are both 120 over the rationals.
+
+This ledger covers 26 negative-order, 77 constant-order and 17 positive-order equations. The 17 positive chart functionals have exact minor -62903590147205125392826368 on the recorded columns. Seven chart coordinates remain, versus five adjustable parameters. On this family their coefficient restrictions have at least two independent left relations; each must annihilate the remaining target residuals for the candidate to survive. Neither a mismatch nor full membership has been proved. Nineteen constant coordinates also remain outside this ledger.
+
+* [p05_full32_cartan_three_root_positive12_11_constant97-20261205-witness.json](p05_full32_cartan_three_root_positive12_11_constant97-20261205-witness.json): `93747a3eac2736c5d5965ed3f405e27285012a4bf300b9c0acc789d8c21a03c2`
+* [p05_full32_cartan_three_root_positive12_11_constant97-20261205-chart.json](p05_full32_cartan_three_root_positive12_11_constant97-20261205-chart.json): `2fcf1639fd226ae284a7588b9e7c09f80085cd9b7e5eea8a99ac0cbf771c9fea`
+* [p05_full32_cartan_three_root_positive12_11_constant97-20261205-evidence.tar.gz](p05_full32_cartan_three_root_positive12_11_constant97-20261205-evidence.tar.gz): `421d841e909dad380fe4581c7f048b7db7d15b7da56a6cf3febcd90d7f62a3de`

@@ -1,0 +1,9 @@
+# Site 0 fits; site 8 has new pair prefixes and a native cursor
+
+The run finished the remaining **465** inputs for site 0, assembled the full three-root stencil and completed all signed field contractions. It reused all six ordered pair terms and five finished cubic factors. The previous recovery accounting is preserved separately; the failed attempt was not rerun.
+
+Site 0 has literal target **74,325,553,149,612,294,799,360**. Every one of the **112** inherited directions has a nonzero read. The exact coefficient and augmented ranks are **14/14**, both up by one. The checkpoint contains one common rational solution on all **14** rows and the complete **111-direction** homogeneous kernel, with all **125** source IDs and both pole tails. The audit independently checks both ordered count-nine reads.
+
+Site **8** has its own zero minus outer mode and its own ordered pair prefixes with supports **(99,840,1748)**. Materializing its nonzero outer covectors cost **8,433** work units. Its literal pair work cost **752,796**. The run stopped at **14,999,998 of 15,000,000**; the next increment costs **6**. Resume **triple:2;0** at native index **781** of **1,748** (zero-based, inclusive), key **(1,123,59107)**, coefficient **+16**, with the **5,579-entry** exact accumulator. All six pair terms and four cubic factors are complete. The final cubic factor and all field contractions at site 8 remain unread. No earlier site or pricing was replayed.
+
+[Joint checkpoint and witness](p05_full32_cartan_cumulative_85_117_133_negative_resume0-20261204.json) · [Audit](p05_full32_cartan_cumulative_85_117_133_negative_resume0_audit-20261204.json) · [Site 0 stencils](p05_full32_cartan_cumulative_85_117_133_negative_resume0-20261204-site0-stencils.json.gz) · [Site 8 local pairs](p05_full32_cartan_cumulative_85_117_133_negative_resume0-20261204-site8-pairs.json.gz) · [Site 8 partial](p05_full32_cartan_cumulative_85_117_133_negative_resume0-20261204-partial.json.gz)

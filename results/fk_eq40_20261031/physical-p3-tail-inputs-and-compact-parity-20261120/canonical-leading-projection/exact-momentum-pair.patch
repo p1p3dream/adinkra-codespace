@@ -1,0 +1,98 @@
+--- src/p3_weyl_stream.rs.original	2026-11-20 06:54:08.909861155 -0700
++++ src/p3_weyl_stream.rs	2026-11-20 06:54:08.910112127 -0700
+@@ -574,6 +574,21 @@
+     {
+         return Err("resident canonical leading requires its leading-only command and flag".into());
+     }
++    let canonical_pairs = match std::env::var("ADYNKRA_GPU_CANONICAL_LEADING_PAIRS") {
++        Ok(v) => {
++            if !canonical_resident_leading || v.is_empty() {
++                return Err("momentum-pair projection requires resident canonical leading".into());
++            }
++            let ids = v.split(',').map(str::parse::<usize>).collect::<Result<Vec<_>,_>>()
++                .map_err(|_| "bad canonical momentum-pair list")?;
++            if ids.iter().any(|&i|i>=66) || !ids.windows(2).all(|w|w[0]<w[1]) {
++                return Err("canonical momentum-pair list must be strictly increasing in 0..66".into());
++            }
++            Some(ids)
++        }
++        Err(std::env::VarError::NotPresent) => None,
++        Err(_) => return Err("invalid canonical momentum-pair environment".into()),
++    };
+     let resident_quartic = symbols.contains(&Symbol::Quartic);
+     let resident = resident_leading || resident_cubic || resident_quartic;
+     if (refine || transverse!=Profile::Cartesian) && !(resident_leading && resident_cubic) {
+@@ -960,6 +975,7 @@
+             "cuda_lowering_ms_all_lanes":gpu_lowering_ms,
+             "prepared_pbw_cache":std::env::var_os("ADYNKRA_GPU_CACHE_PREPARED_PBW").is_some_and(|v|v=="1"),
+             "resident_leading_hook":resident_leading,
++            "canonical_momentum_pair_projection":canonical_pairs,
+             "resident_cubic_hook":resident_cubic,
+             "resident_quartic_hook":resident_quartic,
+             "integer_plan_denominator":if symbol==Symbol::Quartic {QUARTIC_INTEGER_DENOMINATOR} else {super::p3_weyl_hook_response::CUBIC_PLAN_DENOMINATOR},
+--- cuda/fk_cubic_hook_stream.cu.original	2026-11-20 06:54:08.909931245 -0700
++++ cuda/fk_cubic_hook_stream.cu	2026-11-20 06:54:08.910281088 -0700
+@@ -24,6 +24,9 @@
+   fk_quadratic_hook::Gaussian64 *striped = nullptr;
+   fk_quadratic_hook::ResidentMomentum *resident_momentum = nullptr;
+   uint32_t sparse_max_entries = 0;
++  uint64_t selected_pairs_low = UINT64_MAX;
++  uint32_t selected_pairs_high = 3;
++  bool select_canonical_pairs = false;
+   bool compact_leading = false;
+   bool used = false;
+   uint64_t allocated_bytes = 0;
+@@ -130,6 +133,31 @@
+                        (sparse_leading && request_sparse[0] == '2');
+   s->compact_leading = compact_leading;
+   if (transverse && !striped) return msg(err, len, "transverse plan requires the resident stripe path");
++  if (const char *pairs = std::getenv("ADYNKRA_GPU_CANONICAL_LEADING_PAIRS")) {
++    const char *resident = std::getenv("ADYNKRA_GPU_RESIDENT_CANONICAL_LEADING");
++    if (leading != 1 || transverse || !striped || compact_leading || !resident ||
++        resident[0] != '1' || resident[1] != '\0' || !*pairs)
++      return msg(err, len, "pair projection requires canonical resident leading stripes");
++    s->select_canonical_pairs = true;
++    s->selected_pairs_low = s->selected_pairs_high = 0;
++    int previous = -1;
++    while (*pairs) {
++      uint32_t n = 0;
++      if (*pairs < '0' || *pairs > '9')
++        return msg(err, len, "bad pair projection list");
++      while (*pairs >= '0' && *pairs <= '9') {
++        n = n * 10 + uint32_t(*pairs++ - '0');
++        if (n >= 66) return msg(err, len, "canonical pair out of range");
++      }
++      if (int(n) <= previous)
++        return msg(err, len, "canonical pairs are not strictly increasing");
++      previous = n;
++      if (n < 64) s->selected_pairs_low |= 1ULL << n;
++      else s->selected_pairs_high |= 1U << (n - 64);
++      if (*pairs && (*pairs++ != ',' || !*pairs))
++        return msg(err, len, "bad pair projection separator");
++    }
++  }
+   std::array<uint32_t, 6 * 32 + 1> sparse_offsets{};
+   const size_t sparse_offsets_bytes = (compact_leading ? sparse_offsets.size() : 33) * sizeof(uint32_t);
+   std::unique_ptr<fk_quadratic_hook::SparseEntry[]> sparse_entries;
+@@ -319,7 +347,20 @@
+       if (m.weights[k] >= kPrimes[k])
+         return msg(err, len, "invalid resident momentum residue");
+   }
+-  if (!count) return 0;
++  std::array<fk_quadratic_hook::ResidentMomentum,66> projected;
++  if (s->select_canonical_pairs) {
++    uint32_t kept = 0;
++    for (uint32_t i = 0; i < momentum_count; ++i) {
++      const auto m = momenta[i];
++      const uint32_t a = m.pair & 15, b = m.pair >> 4;
++      const uint32_t j = a * (23 - a) / 2 + b - a;
++      if ((j < 64 ? (s->selected_pairs_low >> j) : (s->selected_pairs_high >> (j - 64))) & 1)
++        projected[kept++] = m;
++    }
++    momenta = projected.data();
++    momentum_count = kept;
++  }
++  if (!count || !momentum_count) return 0;
+   CHECK(cudaSetDevice(s->device));
+   constexpr uint64_t max_products = UINT64_MAX / (kPrime0 - 1) - 1;
+   // For the same output component, every accepted source/plan/momentum

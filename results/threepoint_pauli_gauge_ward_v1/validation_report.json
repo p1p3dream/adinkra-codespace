@@ -1,0 +1,136 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.49620914401020855,
+      "report_sha256": "809a33550b521b7687d6833dcb2394c3da0000ffe82753afafa83c248d6ade45",
+      "log_sha256": "1b90981a41581d35ee40baf431303466e7ddd34ab38e954b9ee74829dfc7b68b",
+      "payload_sha256": "2dadeba7463aed53a305b57314e3bc5f169809a244e41465e3df0051dcde7add",
+      "result": {
+        "passed": true,
+        "scope": "Two covariant Pauli structures tested under a pure-gauge gravitino leg with complete physical three-form and gravitino bases at declared complex three-point kinematics",
+        "bad": 0,
+        "complex_coefficient_rows": 344064,
+        "proportionality_residuals": 0,
+        "fitted_y_over_x": [
+          -1,
+          1
+        ],
+        "nonzero_wrong_coefficient_controls": 7872,
+        "max_column_components": [
+          8,
+          8
+        ],
+        "column_norm": 374784,
+        "column_dot": -374784,
+        "rank_one": true,
+        "familiar_relative_coefficient_12_verified": true,
+        "full_supersymmetric_cubic_verified": false,
+        "chern_simons_coupling_derived": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3560081669711508,
+      "report_sha256": "809a33550b521b7687d6833dcb2394c3da0000ffe82753afafa83c248d6ade45",
+      "log_sha256": "1b90981a41581d35ee40baf431303466e7ddd34ab38e954b9ee74829dfc7b68b",
+      "payload_sha256": "2dadeba7463aed53a305b57314e3bc5f169809a244e41465e3df0051dcde7add",
+      "result": {
+        "passed": true,
+        "scope": "Two covariant Pauli structures tested under a pure-gauge gravitino leg with complete physical three-form and gravitino bases at declared complex three-point kinematics",
+        "bad": 0,
+        "complex_coefficient_rows": 344064,
+        "proportionality_residuals": 0,
+        "fitted_y_over_x": [
+          -1,
+          1
+        ],
+        "nonzero_wrong_coefficient_controls": 7872,
+        "max_column_components": [
+          8,
+          8
+        ],
+        "column_norm": 374784,
+        "column_dot": -374784,
+        "rank_one": true,
+        "familiar_relative_coefficient_12_verified": true,
+        "full_supersymmetric_cubic_verified": false,
+        "chern_simons_coupling_derived": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.19805658201221377,
+      "report_sha256": "809a33550b521b7687d6833dcb2394c3da0000ffe82753afafa83c248d6ade45",
+      "log_sha256": "7519ce8c8fcb6b51f82e6af36b8475035d3cb906ad2804006e0ddddf9a4387d8",
+      "payload_sha256": "2dadeba7463aed53a305b57314e3bc5f169809a244e41465e3df0051dcde7add",
+      "result": {
+        "passed": true,
+        "scope": "Two covariant Pauli structures tested under a pure-gauge gravitino leg with complete physical three-form and gravitino bases at declared complex three-point kinematics",
+        "bad": 0,
+        "complex_coefficient_rows": 344064,
+        "proportionality_residuals": 0,
+        "fitted_y_over_x": [
+          -1,
+          1
+        ],
+        "nonzero_wrong_coefficient_controls": 7872,
+        "max_column_components": [
+          8,
+          8
+        ],
+        "column_norm": 374784,
+        "column_dot": -374784,
+        "rank_one": true,
+        "familiar_relative_coefficient_12_verified": true,
+        "full_supersymmetric_cubic_verified": false,
+        "chern_simons_coupling_derived": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.19052812800509855,
+      "report_sha256": "809a33550b521b7687d6833dcb2394c3da0000ffe82753afafa83c248d6ade45",
+      "log_sha256": "7519ce8c8fcb6b51f82e6af36b8475035d3cb906ad2804006e0ddddf9a4387d8",
+      "payload_sha256": "2dadeba7463aed53a305b57314e3bc5f169809a244e41465e3df0051dcde7add",
+      "result": {
+        "passed": true,
+        "scope": "Two covariant Pauli structures tested under a pure-gauge gravitino leg with complete physical three-form and gravitino bases at declared complex three-point kinematics",
+        "bad": 0,
+        "complex_coefficient_rows": 344064,
+        "proportionality_residuals": 0,
+        "fitted_y_over_x": [
+          -1,
+          1
+        ],
+        "nonzero_wrong_coefficient_controls": 7872,
+        "max_column_components": [
+          8,
+          8
+        ],
+        "column_norm": 374784,
+        "column_dot": -374784,
+        "rank_one": true,
+        "familiar_relative_coefficient_12_verified": true,
+        "full_supersymmetric_cubic_verified": false,
+        "chern_simons_coupling_derived": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/threepoint_pauli_gauge_ward.cu": "86d29fd3b8845e0f9257277f2143c384b7bfe8ae3c956a17409699627319158d",
+    "results/threepoint_pauli_gauge_ward_v1/probe": "8eac2248cc11a5fb8e4089c05b5f4ca24681bcf1f803878d44b3e5c3b9455f1f",
+    "scripts/run_threepoint_pauli_gauge_ward.py": "9be467c45b0cec7f20bbb78cbee7e4257369fe47a93d83a7cbd5614cfd1d8f7c",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/threepoint_physical_frame_preflight_v1/device.json.bin": "c8824ee114f664a4ef6c3408281321c87d18a50670b8db0be3be81fae6502da3",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1"
+  },
+  "pauli_gauge_ward_diagnostic_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

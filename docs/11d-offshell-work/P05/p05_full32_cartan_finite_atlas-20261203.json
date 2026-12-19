@@ -1,0 +1,242 @@
+{
+  "schema": "p05-full32-cartan-finite-atlas-v1",
+  "sealed_inputs": {
+    "multidimensional_overlap": "3f947cff4555b7b26c8e74939f22bdf8a89de5124a9c8b63990c7934a916413a",
+    "finite_charge_equivariance": "ff8006352808d149cf51ef7e3b384b7455a826afbd53ff26c8cdd4d8ea4b332d",
+    "triple_cocycle": "68286be117b0c47f5ddf6d1243dd4ebe5e391ace6000849b0eafb194d23526af",
+    "literal_radical_class": "6f5392cba695a7e5b5879f138f2d5436be0f24e82cec500e78944f58e7919bca",
+    "changed_vector_complex": "35024ddbb971b4a953bb56a0772e3035d89e7a91a73c31f4a0b9a1bf6c95b473",
+    "boundary_minor": "affb4db62273381a175b5cf7323306591bc8c51b50f77b6fbbbce7d293d0bb39"
+  },
+  "finite_null_anchor_cover": {
+    "spin_chart_count": 11,
+    "anchor_linear_form_rank": 11,
+    "linear_form_determinant": "1024",
+    "cover_equation": "span(ell,k,k+u_i-u_i^2 ell/2)=whole Witt space",
+    "frame_equations": "I, W, N_ell(u_i) W send ell to the 11 anchors, with inverse and spin pairing checked",
+    "root_cover": "s_i^2=p.anchor_i on D(p.anchor_i), finite etale and faithfully flat",
+    "anchors": {
+      "ell": {
+        "anchor_sha256": "6f2a60c255031324d8d35c0eae2a3bc814fc5345f234cb7590e2c5f5c3232e87",
+        "frame_sha256": "4fbf0a76454eac359c468af6f684d763f3d9f62f9b42dc5b983395d36d4864eb",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "k": {
+        "anchor_sha256": "3f6577b3e89d97379a148b6948704139dd33b98e04dffbaf37ebf1c5175c1b78",
+        "frame_sha256": "47c02694475ef1187b22229369258e56f763ec0bb387e662109011712188a9fc",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "0": {
+        "anchor_sha256": "7a1d910eb17069d4456561c225b48b536dc17786df08bc57870afcb04b6f7ba6",
+        "frame_sha256": "e9de9e4aefb611aa2d29c07ccef0f140888b0820dffbc84be6f4fe80de2e53e4",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "-2",
+          "1",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "2": {
+        "anchor_sha256": "50943202280c48198f1b1f6fbfe92972f4e3dc736facb327c4278fc8bea8d336",
+        "frame_sha256": "455ab87cca0aca7691ab20827c942c67af82151120d684d2b17564874d6c3954",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "3": {
+        "anchor_sha256": "89846826d5178b657ef3ab4c0063946371404f3d92e92969bf28a3e59a8e38a8",
+        "frame_sha256": "fce6bdfca98c9f8ecb59314ab8448755357dc06ebacffa1f59a50a991ce70e65",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "4": {
+        "anchor_sha256": "70238ce961096bf824d638323c9a144ad6db3bcb114ac25b95adb82025ef67dc",
+        "frame_sha256": "c7dd62ce9e0f1ede6acf4b1915f8d0e5c46f22ac913e91d135013c0b1ab52158",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0"
+        ]
+      },
+      "5": {
+        "anchor_sha256": "a6fd75b2bb0dd1676f9add62ef3ffad60cc2329e45b0ded265ee7eaf83f5353d",
+        "frame_sha256": "6064a25ce9ffc77e44f4238ccaf756a182aa9ec06918a7ef0c46b17a05fc7e5a",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2"
+        ]
+      },
+      "7": {
+        "anchor_sha256": "1c80e25061c234ea1b400356b62ba68cef65cc018a43e9779336843bcfc1cc6e",
+        "frame_sha256": "3c230596f98c5ce83b171c95d73b46ba40361a4456283d6579d849a985f98405",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "0",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "8": {
+        "anchor_sha256": "23fe160ed7e5340f9399e97cc628f272de122b9715a90b14fda4a1ef88e78a3c",
+        "frame_sha256": "3dad3f7dd90decd80776b702120ce880e355216e1fe11f96df264ecd70a270a0",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "9": {
+        "anchor_sha256": "0fca8c583e023c513b3d69033b648d74467f11886dbaecb1763ab1029ad41af0",
+        "frame_sha256": "57d550304b74c36037672a7761b785d82c43d82711adfe198eea6fae83d57d1c",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "10": {
+        "anchor_sha256": "90b1d5c88d2bb8e49b7d95b6e26f9b6199e1b18934e1891f0810d34c6dd492a8",
+        "frame_sha256": "aca0bc66f5cef43938b5567e993844bbfc582a6693513584eeb012e0626b580f",
+        "p_anchor_coefficients_in_Witt_basis": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    }
+  },
+  "frame_independent_edges_and_triples": "reuse closed stabilizer-block factorization near t=0 and weighted BCH on every edge/triple and deck overlap",
+  "contractible_complement_and_deck": {
+    "length_contracting_matrices": [
+      {
+        "length": 1,
+        "d_h_plus_h_d": "identity",
+        "h_squared_zero": true
+      },
+      {
+        "length": 2,
+        "d_h_plus_h_d": "identity",
+        "h_squared_zero": true
+      }
+    ],
+    "pullback_splitting": "g=partial lift(f h); pi g=f; J=I direct_sum g(L)",
+    "closed_operator_difference_formula": "T i=0 implies T=(-1)^parity(T) partial(T H)",
+    "ordered_pair_and_triple_comparison_on_D_t": "canonical ideal inclusion and retraction; any differences with equal ambient restriction are genuine homotopies",
+    "deck_transition": "same frame, sign switch yields U=-I; X=0 and strict compact central action, no correction",
+    "charged_deck_action": "central sign changes physical charge label, not momentum"
+  },
+  "descent": "coherent spin-equivariant algebraic field/gauge sheaf on punctured momentum base via an atlas of finite etale root charts; not strict complexes",
+  "equivariant_invariant_kernel": {
+    "exact_sequence": "0 -> I^3/dI^2 -> J^3/dJ^2 -> L^3/d_LL^2 -> 0 as sheaves",
+    "relative_null_length_distribution_with_left_active_factor": {
+      "1": 17408,
+      "2": 2560
+    },
+    "old_field_kernel_witness": "x_0=X-d_A lift(b) at k, with exact pi X=d_B b and X nonboundary on A; extend as a coefficient section in I^3",
+    "old_field_receipt_digest": "6f5392cba695a7e5b5879f138f2d5436be0f24e82cec500e78944f58e7919bca",
+    "no_field_equation_required_on_extension": true,
+    "relative_quotient_vanishes_on_D_t": true,
+    "torsion_kernel_claim_as_sheaves_not_flat_fibre_exactness": true
+  },
+  "scope": "Whole field/gauge sheaf has a nonzero proper invariant subsheaf. Does not decide ordinary physical solution irreducibility, p=0, a kinetic or a spectrum."
+}

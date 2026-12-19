@@ -1,0 +1,96 @@
+{
+  "entries": [
+    {
+      "forward_integer_scale": 32,
+      "name": "q4-theta22-00010",
+      "numerator_sha256": "6d8627fcf3802ec04e9f524d3a9943aa8b70166050e1c08c6bd997d034d1cc41",
+      "rows": [
+        {
+          "after_T_support": 4,
+          "input": 54817,
+          "output": 26898,
+          "value": -20444160
+        },
+        {
+          "after_T_support": 2,
+          "input": 5864,
+          "output": 27070,
+          "value": 18120960
+        },
+        {
+          "after_T_support": 1,
+          "input": 27031,
+          "output": 5739,
+          "value": -96645120
+        }
+      ],
+      "split_terms": 1001,
+      "unit_terms": 4004
+    },
+    {
+      "forward_integer_scale": 8,
+      "name": "q6-theta26-00010",
+      "numerator_sha256": "f1e9660478836070f3825c55d762e2c5dde0854250dba6361f6274254946f8bb",
+      "rows": [
+        {
+          "after_T_support": 4,
+          "input": 54817,
+          "output": 26898,
+          "value": -1816320
+        },
+        {
+          "after_T_support": 2,
+          "input": 5864,
+          "output": 27070,
+          "value": 686400
+        },
+        {
+          "after_T_support": 1,
+          "input": 27031,
+          "output": 5739,
+          "value": -1098240
+        }
+      ],
+      "split_terms": 91,
+      "unit_terms": 364
+    },
+    {
+      "forward_integer_scale": 2,
+      "name": "q8-theta30-00010",
+      "numerator_sha256": "c4afd0323bb3c372f2f159dd8c66efd3499abf8ced468aad1954c4c1b0fb0162",
+      "rows": [
+        {
+          "after_T_support": 4,
+          "input": 54817,
+          "output": 26898,
+          "value": -10560
+        },
+        {
+          "after_T_support": 2,
+          "input": 5864,
+          "output": 27070,
+          "value": 2640
+        },
+        {
+          "after_T_support": 0,
+          "input": 27031,
+          "output": 5739,
+          "value": 0
+        }
+      ],
+      "split_terms": 1,
+      "unit_terms": 4
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-forward-options.bin": "2c35b7f2ba4ef8b03bb9dc21ef81e46b44b8393a88645edf98863059c131b0ef",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-geometric-jets.json": "c34bf622c74f8717eb84585a2728daab0a69225099b633e99b50176cf1f7c5bf",
+    "results/p06_grade14_filtered_rotor_generic": "4b66855566b17384549c7e700e83372a30be4ce2dafc1e0bf90aca14a5855305",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "operator_order": "right radical on input, then T, then left Fhat",
+  "passed": true,
+  "schema": "p06-grade14-h6-geometric-target-preflight-v1",
+  "scope": "Three small geometric h6 target columns on three selected type768 rows. The three q2 theta18 h6 source columns, complete rank and h5 correction remain open."
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "p05-six-form-only-ward-gram-relaxation-v1",
+  "fixed_old_digest": "2ce2137dbe651f6ec7b70a346842bc499e32641513b83c80fab4111dec242309",
+  "metric_input_dimension": 12,
+  "old_kinetic_scales": [
+    "1/2 metric",
+    "1 form",
+    "-2 fermion"
+  ],
+  "opposite_sign_basis": "conjugate",
+  "metric_condition_shape": [
+    432,
+    640
+  ],
+  "metric_condition_rank_checks": [
+    {
+      "prime": 65521,
+      "i_image": 24297,
+      "rank": 362,
+      "opposite_i_rank": 362
+    },
+    {
+      "prime": 65537,
+      "i_image": 256,
+      "rank": 362,
+      "opposite_i_rank": 362
+    }
+  ],
+  "full_D_tuple_dimension": 278,
+  "projected_D_ranks": [
+    68,
+    68,
+    68,
+    68,
+    68,
+    68,
+    68,
+    68
+  ],
+  "paired_factor_checks": [
+    {
+      "charge": 0,
+      "right": {
+        "projected_D_rank": 68,
+        "fixed_defect_rank": 36,
+        "combined_row_rank": 68,
+        "factors": true
+      },
+      "left": {
+        "projected_D_rank": 68,
+        "fixed_defect_rank": 36,
+        "combined_row_rank": 68,
+        "factors": true
+      }
+    },
+    {
+      "charge": 1,
+      "right": {
+        "projected_D_rank": 68,
+        "fixed_defect_rank": 36,
+        "combined_row_rank": 68,
+        "factors": true
+      },
+      "left": {
+        "projected_D_rank": 68,
+        "fixed_defect_rank": 36,
+        "combined_row_rank": 68,
+        "factors": true
+      }
+    }
+  ],
+  "individual_witness": null,
+  "diagonal_overlap_checks": [
+    {
+      "charges": [
+        0,
+        1
+      ],
+      "intersection_dimension": 12,
+      "overlap_residual_rank": 0
+    }
+  ],
+  "overlap_witness": null,
+  "verdict": "consistent on charges 0/1 only",
+  "scope": "arbitrary form-only quadratic auxiliary rows, fixed old arrows and gauges, regular paired Ward setup, zero tilt"
+}

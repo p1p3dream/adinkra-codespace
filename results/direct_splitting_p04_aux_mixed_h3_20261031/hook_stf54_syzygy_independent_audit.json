@@ -1,0 +1,37 @@
+{
+  "alternative_Singular_output": [
+    "COUNTS",
+    "1144",
+    "5005",
+    "11583",
+    "DEGREES",
+    "1144",
+    "5005",
+    "COMPOSE",
+    "0",
+    "NULLRANK",
+    "54"
+  ],
+  "alternative_basis_order": "55 offdiagonal, then 10 tracefree diagonal forms",
+  "alternative_constraint_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    56
+  ],
+  "alternative_null_constraint_rank": 11,
+  "alternative_pivot_determinant": 1,
+  "natural_275_null_rank_reason": "Multiplication by nonzero p_cov is injective in the symmetric polynomial algebra, so the 54-dimensional null kernel maps injectively.",
+  "passed": true,
+  "primary_global_sha256": "83f22484491728e3783b3a8ccb6551fb6021ad0687f0ee39deb80ec2dc571460",
+  "primary_local_sha256": "817a6dc9c7f9deab883db6b3980d670fe121b6e1bb1d336f9d44b4037743ea49",
+  "schema": "p04-hook-stf54-syzygy-independent-audit-v1",
+  "scope": "Independent offdiagonal-first 11x65 presentation, exact null minor and fresh Singular syzygy computation. It confirms 1144 quadratic generators, 5005 linear first relations, 11583 next syzygies and null fiber rank54. It does not establish global Q closure or identify a complete 275 action."
+}

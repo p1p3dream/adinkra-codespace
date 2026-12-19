@@ -1,0 +1,38 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q3-20100-longitudinal.json": "8072d981d9d17fa1fa7d6dd8ebd1c4e8afed476ced2b7e8125883f082a578dc5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q4-theta26-20010-longitudinal.json": "8efbe4433bdab1b7cc6c00782e823dd267a734f536241d1eb8a67c8c091fd8ad",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-20100-pbw-path-basis.json": "3b0b7c154a5ec2da4f84d2716ba3584cf77bfca7131a012637b9428b18291b46"
+  },
+  "passed": true,
+  "q3_20100": {
+    "opposite_invariant_pairing": "9",
+    "pairing_hits": [
+      [
+        [
+          5,
+          5
+        ],
+        [
+          8,
+          9,
+          10
+        ],
+        -72,
+        "-1/8"
+      ]
+    ],
+    "physical_same_weight_coordinate": 72,
+    "source_five_raising_checks": true,
+    "support": 30,
+    "target_five_D5_raising_checks": true
+  },
+  "q4_20010": {
+    "correct_domain": "H3(V) tensor Lambda3(V)",
+    "opposite_invariant_pairing": "21",
+    "physical_same_weight_coordinate": -168
+  },
+  "regular_descent": "Both T maps are U(p,i_p A), so they annihilate the polynomial relation ker(i_p).",
+  "schema": "p06-grade18-hook-regular-field-independent-audit-v1",
+  "scope": "Correct field-side nonzero longitudinal Clebsch for both hook target lines. Overall Hom scales free; no C_sigma/Fhat or selector conclusion."
+}

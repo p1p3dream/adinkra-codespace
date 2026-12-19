@@ -1,0 +1,81 @@
+ring r=13,(u,h0,h1,h2,k0,k1,k2,bL,bR,sL,sR,tL,x1,x2,x3,y1,y2,y3,v00,v01,v02,v03,v10,v11,v12,v13,w0,w1,w2,w3,w4,w5,w6,w7,iT,iz,it,is0),dp;
+short=0;
+matrix J[8][8]=0,8,12,4,10,6,8,0,6,2,0,4,6,4,12,5,5,8,3,9,3,2,12,3,3,3,12,5,9,3,9,2,5,0,3,7,1,9,0,5,1,8,7,9,0,9,7,11,1,10,10,11,10,4,8,5,4,11,4,10,1,8,10,10;
+matrix Jinv[8][8]=4,9,10,10,11,10,3,5,12,1,1,8,0,2,3,3,11,8,2,0,7,6,9,12,12,10,1,2,0,5,0,7,6,7,4,1,2,5,11,0,0,8,0,6,1,3,12,11,2,3,10,8,9,4,3,3,0,11,10,10,1,12,12,5;
+matrix N[8][2]=8,5,8,1,10,7,2,1,2,7,6,2,1,0,0,1;
+matrix P00[4][4]=1,0,3,7,0,1,11,9,0,0,2,8,0,0,2,8;
+matrix P01[4][4]=1,0,12,9,0,1,2,8,0,0,5,8,0,0,8,5;
+matrix P10[4][4]=0,0,8,5,0,0,5,8,1,0,1,4,0,1,11,5;
+matrix P11[4][4]=0,0,11,5,0,0,11,5,1,0,10,6,0,1,2,4;
+matrix C00[2][4]=6,0,9,0,0,6,0,9;
+matrix C01[2][4]=6,0,4,0,0,6,0,4;
+matrix C10[2][4]=6,0,4,0,0,6,0,4;
+matrix C11[2][4]=6,0,9,0,0,6,0,9;
+matrix n0[4][1]=1,x1,x2,x3;matrix n1[4][1]=1,y1,y2,y3;matrix na[4][1]=1,u,0,0;
+
+proc block(matrix x,int a,int b,int c,int d){
+ matrix w[c][d];int i,j;for(i=1;i<=c;i++){for(j=1;j<=d;j++){w[i,j]=x[a+i-1,b+j-1];}}return(w);}
+proc stack(matrix x,matrix y){matrix z[4][ncols(x)];int i,j;
+for(i=1;i<=2;i++){for(j=1;j<=ncols(x);j++){z[i,j]=x[i,j];z[i+2,j]=y[i,j];}}return(z);}
+proc stackcol(matrix a,matrix b,matrix c,matrix d){matrix z[4][4];int k;
+for(k=1;k<=4;k++){z[k,1]=a[k,1];z[k,2]=b[k,1];z[k,3]=c[k,1];z[k,4]=d[k,1];}return(z);}
+proc xy(matrix a,matrix b){matrix z[4][2];int k;
+for(k=1;k<=4;k++){z[k,1]=a[k,1];z[k,2]=b[k,1];}return(z);}
+proc topnull(matrix M){
+ // If M=[A;B], this is [-B adj(A) | det(A) I].
+ matrix A=block(M,1,1,2,2);matrix B=block(M,3,1,2,2);
+ matrix C[2][2]=A[2,2],-A[1,2],-A[2,1],A[1,1];
+ C=-B*C;poly d=det(A);
+ matrix V[2][4]=C[1,1],C[1,2],d,0,C[2,1],C[2,2],0,d;
+ return(V);
+}
+matrix H0[1][4]=h0,h1,h2,1;matrix H1[1][4]=k0,k1,k2,1;
+matrix HH[2][8]=h0,h1,h2,1,0,0,0,0,0,0,0,0,k0,k1,k2,1;
+matrix E=HH*J;
+matrix E0=block(E,1,1,2,4);matrix E1=block(E,1,5,2,4);
+matrix U00=P00*n0;matrix U10=P10*n1;matrix U01=P01*n0;matrix U11=P11*n1;
+matrix W0=xy(U00,U10);matrix W1=xy(U01,U11);
+matrix HL0=block(J,1,1,4,4);matrix HL1=block(J,1,5,4,4);
+matrix HR0=block(J,5,1,4,4);matrix HR1=block(J,5,5,4,4);
+matrix MA0=stackcol(HL0*U00,HL1*U01,HL0*P10*na,HL1*P11*na);
+matrix MA1=stackcol(HR0*U00,HR1*U01,HR0*P10*na,HR1*P11*na);
+matrix M0=stackcol(HL0*U00,HL1*U01,HL0*U10,HL1*U11);
+matrix M1=stackcol(HR0*U00,HR1*U01,HR0*U10,HR1*U11);
+matrix L=stack(E0*P00,E1*P01);matrix R=stack(E1*P11,E0*P10);
+matrix GL=block(L,1,1,4,2);matrix GR=block(R,1,1,4,2);
+matrix T[4][4];int i,j;
+for(i=1;i<=4;i++){for(j=1;j<=2;j++){T[i,j]=GL[i,j];T[i,j+2]=GR[i,j];}}
+matrix z0[2][2]=1,bL,0,0;matrix z1[2][2]=0,0,1,bR;
+matrix YL=sL*block(L,1,3,4,1)*H0-tL*stack(z0*C00,z0*C01);
+matrix YR=sR*block(R,1,3,4,1)*H1-stack(z1*C11,z1*C10);
+matrix V0[2][2]=v00,v01,v02,v03;matrix V1[2][2]=v10,v11,v12,v13;
+matrix N0=topnull(W0);matrix N1=topnull(W1);
+matrix Z0[2][4]=w0,w1,v00,v01,w2,w3,v02,v03;matrix Z1[2][4]=w4,w5,v10,v11,w6,w7,v12,v13;matrix pins0=Z0*W0;matrix pins1=Z1*W1;
+matrix U[2][8];for(i=1;i<=2;i++){for(j=1;j<=4;j++){U[i,j]=Z0[i,j];U[i,j+4]=Z1[i,j];}}
+matrix Q=U*Jinv;
+matrix QL=block(Q,1,1,2,4);matrix QR=block(Q,1,5,2,4);
+matrix Eqs=GL*QL+GR*QR+YL-YR;
+matrix O=GL*QL+YL;
+matrix K=block(O,1,1,2,4)*block(N,1,1,4,2)+block(O,3,1,2,4)*block(N,5,1,4,2);
+matrix PH0=E0*W0;matrix PH1=E1*W1;
+ideal I=bL*x3+x2,bR*y3+y2,sR-sL*tL,det(MA0),det(MA1);
+for(i=1;i<=2;i++){for(j=1;j<=2;j++){I[size(I)+1]=PH0[i,j];I[size(I)+1]=PH1[i,j];I[size(I)+1]=K[i,j];}}
+for(i=1;i<=4;i++){for(j=1;j<=4;j++){I[size(I)+1]=Eqs[i,j];}}
+poly chartT=det(T);
+poly chartZ=x3*y3;
+poly chartW0=det(block(W0,1,1,2,2));poly chartW1=det(block(W1,1,1,2,2));
+poly chartH0=det(block(M0,1,1,3,3));poly chartH1=det(block(M1,1,1,3,3));
+for(i=1;i<=2;i++){for(j=1;j<=2;j++){I[size(I)+1]=pins0[i,j];I[size(I)+1]=pins1[i,j];}}
+I=I,iT*chartT-1,iz*chartZ-1,it*tL-1,is0*sL-1;
+
+// Solver envelope omits further profile, slot and axis units; this only enlarges it.
+
+print("input");print(nvars(basering));print(size(I));
+int n,d;int f;for(i=1;i<=size(I);i++){n=n+size(I[i]);if(deg(I[i])>d){d=deg(I[i]);}}
+print(d);print(n);
+
+timer=1;option(prot);
+print("basis-start");
+ideal basis=slimgb(I);
+print("basis-returned");print(size(basis));print(dim(basis));print(vdim(basis));print(reduce(1,basis)==0);print(timer);
+quit;

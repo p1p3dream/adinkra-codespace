@@ -1,0 +1,43 @@
+--- original-p3-weyl-stream.rs	2026-11-20 06:44:06.359523540 -0700
++++ src/p3_weyl_stream.rs	2026-11-20 06:44:06.374516837 -0700
+@@ -562,6 +562,18 @@
+         std::env::var_os("ADYNKRA_GPU_RESIDENT_LEADING_HOOK").is_some_and(|v| v == "1");
+     let resident_cubic =
+         std::env::var_os("ADYNKRA_GPU_RESIDENT_CUBIC_HOOK").is_some_and(|v| v == "1");
++    let canonical_resident_leading = match std::env::var("ADYNKRA_GPU_RESIDENT_CANONICAL_LEADING") {
++        Ok(v) if v == "1" => true,
++        Ok(v) if v == "0" => false,
++        Err(std::env::VarError::NotPresent) => false,
++        _ => return Err("resident canonical leading mode must be 0 or 1".into()),
++    };
++    if canonical_resident_leading
++        && (args[1] != "adynkra-11d-second-momentum-p3-gpu-leading-stream"
++            || !resident_leading || resident_cubic)
++    {
++        return Err("resident canonical leading requires its leading-only command and flag".into());
++    }
+     let resident_quartic = symbols.contains(&Symbol::Quartic);
+     let resident = resident_leading || resident_cubic || resident_quartic;
+     if (refine || transverse!=Profile::Cartesian) && !(resident_leading && resident_cubic) {
+@@ -576,7 +588,7 @@
+         symbols.iter().map(|&symbol| (transverse,symbol)).collect()
+     };
+     if resident
+-        && (!physical_x5
++        && (!(physical_x5 || canonical_resident_leading)
+             || resident_leading != symbols.contains(&Symbol::Leading)
+             || resident_cubic != symbols.contains(&Symbol::Cubic)
+             || !std::env::var_os("ADYNKRA_GPU_CACHE_PREPARED_PBW").is_some_and(|v| v == "1")
+@@ -680,6 +692,12 @@
+         .zip(&common)
+         .map(|(&(_,s), c)| plan_sha(s, c))
+         .collect::<Vec<_>>();
++    if canonical_resident_leading
++        && (digests.len() != 1
++            || digests[0] != "dbf9090328db81486dd3f2c158591f97fba3673bb44bdbc12c09c72ee24dff6e")
++    {
++        return Err("resident canonical leading integer plan changed".into());
++    }
+     for ((&(profile,symbol), plan), digest) in bands.iter().zip(&common).zip(&digests) {
+         println!(
+             "{}",

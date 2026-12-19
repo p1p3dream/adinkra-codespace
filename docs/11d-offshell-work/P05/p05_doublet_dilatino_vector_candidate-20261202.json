@@ -1,0 +1,92 @@
+{
+  "schema": "p05-six-nishino-rajpoot-form-spinor-projection-v1",
+  "source": "https://arxiv.org/pdf/hep-th/0011066v2",
+  "equations": [
+    "2.1",
+    "2.4",
+    "3.19",
+    "3.20",
+    "3.22"
+  ],
+  "external_translation_bilinear_checks": 5,
+  "prior_tensor_envelope_receipt_sha256": "1a3d5554e89b0cb9bcffee1db547710728bca54eff62a72c7897a58dd01c64cc",
+  "source_rows": "Nishino-Rajpoot dilatino and one matter gaugino on each of two signed Cartan copies",
+  "curvature_labels": [
+    "dC_ab7u",
+    "dC_ab8u",
+    "dC_abcu",
+    "internal scalar gradient",
+    "dC_a78u"
+  ],
+  "six_axis_gauge_checks_curvature_and_new_rows": [
+    210,
+    168
+  ],
+  "embedding": {
+    "pure_form_inputs": 32,
+    "native_curvature_readout_rank_on_inputs": 32,
+    "old_generated_odd": 80,
+    "standalone_new_generated_odd": 32,
+    "augmented_generated_odd": 96,
+    "rank_A_on_ker_H": 16,
+    "exact_simple_Hom_dimensions": [
+      22,
+      24
+    ],
+    "stacked_odd_rank": 96,
+    "stacked_even_rank": 32,
+    "odd_injection_passes": true,
+    "even_injection_passes": true
+  },
+  "native_spectrum": {
+    "euler_and_gauge_ranks_at_time_and_null": [
+      [
+        4,
+        1,
+        6,
+        4,
+        1,
+        4
+      ],
+      [
+        1,
+        1,
+        3,
+        4,
+        0,
+        2
+      ]
+    ],
+    "ranks_order": [
+      "Maxwell Euler",
+      "Maxwell gauge",
+      "tensor Euler",
+      "tensor gauge",
+      "scalar Euler",
+      "Dirac per 4"
+    ],
+    "literal_old_form_null_waves": 22,
+    "native_readout_rank_on_those_waves": 22,
+    "individual_curvature_readout_ranks_per_cartan_copy": [
+      [
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        1
+      ]
+    ],
+    "native_boson_waves_per_copy": 11,
+    "native_dilatino_plus_gaugino_waves_per_copy": 8,
+    "extra_odd_waves_if_appended_with_native_kinetic": 16,
+    "algebraic_auxiliary_spinors": 0
+  },
+  "scope": "native action only on the zero-tilt slice; six-axis curvature pullback descends but no native finite-tilt identification, reciprocal solve or auxiliary completion"
+}

@@ -1,0 +1,140 @@
+{
+  "boundary": "Representation-complete first special-fibre lift for each of the two degree-two 84 leaders. This is an exact highest-contraction and covariance proof, not an independent raw-ambient-cell replay. Degree-four continuation, regular-DVR lift, physical readout, and irreducibility remain open.",
+  "cases": [
+    {
+      "channels": [
+        {
+          "degree3_source_coefficient": "i/2688",
+          "highest_contraction_equals_scaled_source_seed": true,
+          "highest_contraction_nonzero_terms": 129,
+          "highest_residual_after_correction_nonzero": 0,
+          "source_scalar_support": 102272,
+          "target_highest_coordinates": [
+            0,
+            1716,
+            0,
+            1848,
+            0,
+            -1080,
+            0,
+            0,
+            0,
+            0,
+            -1980,
+            120,
+            0,
+            0
+          ],
+          "weight_doubled": [
+            3,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "degree3_source_coefficient": "i/5376",
+          "highest_contraction_equals_scaled_source_seed": true,
+          "highest_contraction_nonzero_terms": 58,
+          "highest_residual_after_correction_nonzero": 0,
+          "source_scalar_support": 111264,
+          "target_highest_coordinates": [
+            0,
+            13200,
+            0,
+            1122,
+            0,
+            -66,
+            0,
+            0,
+            792,
+            0
+          ],
+          "weight_doubled": [
+            3,
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "leading_case": "kernel_84_a"
+    },
+    {
+      "channels": [
+        {
+          "degree3_source_coefficient": "i/5376",
+          "highest_contraction_equals_scaled_source_seed": true,
+          "highest_contraction_nonzero_terms": 126,
+          "highest_residual_after_correction_nonzero": 0,
+          "source_scalar_support": 101504,
+          "target_highest_coordinates": [
+            0,
+            -264,
+            0,
+            1056,
+            0,
+            -432,
+            0,
+            0,
+            0,
+            0,
+            -2376,
+            48,
+            0,
+            0
+          ],
+          "weight_doubled": [
+            3,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "degree3_source_coefficient": "i/5376",
+          "highest_contraction_equals_scaled_source_seed": true,
+          "highest_contraction_nonzero_terms": 58,
+          "highest_residual_after_correction_nonzero": 0,
+          "source_scalar_support": 110880,
+          "target_highest_coordinates": [
+            0,
+            5280,
+            0,
+            264,
+            0,
+            -528,
+            0,
+            0,
+            -2376,
+            0
+          ],
+          "weight_doubled": [
+            3,
+            3,
+            1,
+            1
+          ]
+        }
+      ],
+      "leading_case": "kernel_84_b"
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_128_even_covariance_v1.json": "33dfbfe582ac4befa5acce93e49b2069112df17fc689b45230858930f7f24264",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_degree2_84_preimage_v1.json": "8b637204e0403df580bac86be6f8c9f71eea49d68605d40bf7b4739e75a97500",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_degree2_84_scalar_first_correction_basis_v1.json": "f6dbe05c91dccbc66c6420a80371e17d52b750c6766841ce0a23fc521f680b9f",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_degree2_84_scalar_first_correction_basis_v1.json.gz": "e06a13963586ae2fd5702fe039b79b1838d466a15ae585c0e3fb35018637d3bb",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_degree3_factor_block_v1.json": "757f32139ecf1a5f4c420a2991d51368885044113718dffd44150189ff3a0c04",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_n0_third_lift_affine_obstruction_v1.json": "21cf6f722dd68000cafc125d7d7f5328acc9bfdb1c2dcb1ae54f700eedf497aa",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_radical_charge_split_v1.json": "ccdd3481e193665d0219965621fbff641b81b7bc5520c25d2d8a2f4d9c88a633",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_odd_factor_degree3_highest_v1.json": "71c58388f99623eb9e0572f80bed6e853307e78ad7fe67da60a2ae26e869c6a6",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k3_v1.json": "c8a46b4a09f1067d429dd8acba1cc9307179f712bfc49f6ee4893114ef37d0a4",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_fk_degree2_84_first_lift_by_highest_v1.py": "ae503c461f8f55153975505816f893457916f18f3d7111d2c98dcaf1bab9297c",
+    "scripts/offshell11/p06_grade24_h3_type768_highest_gate.py": "3e6e611bddeac4225762422212355601aee70934bf8932dbed14c89b449f3fad"
+  },
+  "passed": true,
+  "proof_method": "Both source correction vectors are invariant, the coupled map is Spin9-equivariant, and radical degree three is exactly the multiplicity-free 128 plus 432. The invariant target is therefore determined by its two highest contractions. Exact contractions and factor matrices give zero in both types.",
+  "raw_ambient_cell_replay": false,
+  "schema": "coupled-vector-320-fk-degree2-84-first-lift-by-highest-v1"
+}

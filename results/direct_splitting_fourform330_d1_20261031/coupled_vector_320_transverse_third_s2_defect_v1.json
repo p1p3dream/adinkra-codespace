@@ -1,0 +1,41 @@
+{
+  "arithmetic": "Python arbitrary-precision integer pairs for every selected target accumulator",
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_mixed_second_exact_v1.json": "b6eb52b11b5214d2ca55c08fa0912ba649989925e106d6001c48693e93d2d6d8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_pure_second_exact_v1.json": "08d93c8a7626652999f9a100af89bbee90c1ffc5bd2ed7c1b8243c82e071120c",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_image.json": "f85bb73e4170ac118af797192756ac49e4aa302fd635a33a069c8d4d4cee8e3b",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_intertwiners.json.gz": "66009129744df14b0f1079c7df5021cd066b042234ebe5c5378f5f0a2f6de7ca",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_theta2_third_source_integer_bound_v1.py": "985155e8c3d04bc59ceae12d8a6d62f231e1f2b9580319c6ddda14d9659bbe92",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_transverse_third_s12_defect_v1.py": "46b10878797954ea7e39b79bd9b14dc71f775cff89627a7b77cfb52e899c6287"
+  },
+  "boundary": "Exact selected third-order transverse defect only. The correction image, off-sample rows, full lift, source constraints and physical quotient are separate.",
+  "branches": [
+    {
+      "momentum": "w1",
+      "second_source": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_mixed_second_exact_v1.json",
+      "source_records": 10317760,
+      "terms": 22
+    },
+    {
+      "momentum": "v1",
+      "second_source": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_pure_second_exact_v1.json",
+      "source_records": 4082880,
+      "terms": 9
+    }
+  ],
+  "forward_records": 2122762048,
+  "integer_scale": 41817600,
+  "maximum_absolute_selected_coefficient": 13767174144,
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s2_defect_sparse_v1.json.gz",
+  "payload_sha256": "eef8cfedec5490f496a88a7a5b9b309d83df6fe6f32b8505ec17a5f93de25e3b",
+  "schema": "direct-splitting-coupled-vector-320-transverse-third-s2-defect-v1",
+  "selected_forward_records": 66493251,
+  "selected_nonzero_by_radical_degree": {
+    "3": 7389,
+    "4": 58698,
+    "5": 32041
+  },
+  "selected_nonzero_target_keys": 98128,
+  "source_records": 14400640
+}

@@ -1,0 +1,32 @@
+{
+  "allowed_source_masks": 158,
+  "any_nonzero_response": true,
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s4_old_joint_nogo_v1.json": "3e99f159e7c32804f034e2cb689b9ade6f4147a8c24e21b6e2a7b51f57c0969d",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_vector_descent_k9_v1.json": "9fe5c705e19ee47f084bd5f0efbf7dcad8741f205ed0f44deab42a83dce2c2ba",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_vector_descent_k9_v1.json.gz": "c8dae90e7bc9431fe1dcce952f0994cc3dfef4427246f61b2d6804b634211385",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s4_vector_k9_dual_v1.py": "a85bc52d53cba8749294c8dbf210d1da777039f61ae7fe0bb743961eb679e7fc"
+  },
+  "boundary": "The two vector9 theta-ten k9 columns are tested only on the old-only 29-row dual. A nonzero response removes this particular obstruction, not the complete fourth-order defect or irreducibility. Other vector source grades remain untested.",
+  "dual_rows": 29,
+  "passed": true,
+  "results": [
+    {
+      "copy": 0,
+      "exact_dual_response": -3193344,
+      "filtered_source_support": 54,
+      "selected_image_support": 13,
+      "target_intermediate_L1_bound": 26560
+    },
+    {
+      "copy": 1,
+      "exact_dual_response": -3991680,
+      "filtered_source_support": 74,
+      "selected_image_support": 16,
+      "target_intermediate_L1_bound": 35520
+    }
+  ],
+  "schema": "coupled-vector-320-t4-s4-vector-k9-dual-v1",
+  "source_radical_grade": 9
+}

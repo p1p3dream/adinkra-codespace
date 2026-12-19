@@ -1,0 +1,179 @@
+{
+  "schema": "scalar-theta26-dressed-obstruction-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.8454970860038884,
+  "sources": [
+    {
+      "path": "cuda/scalar_theta26_dressed_obstruction.cu",
+      "sha256": "d09ddcb136e6308c2fb7809be871655c08d0eb90f2a6a8d4014fca17d10b0c2b"
+    },
+    {
+      "path": "cuda/scalar_theta29_operator_library.cuh",
+      "sha256": "d6aa6d26ef491643f07d10db57fd4fcd562bfa9e474b4ecbc367f52e0b79c356"
+    },
+    {
+      "path": "cuda/scalar_theta28_ambient_operator_library.cuh",
+      "sha256": "7061315b694600e9771b6c7ec9575654e82437da3df6bc72fe66f9c3d67d5ea5"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "scripts/run_scalar_theta26_dressed_obstruction.sh",
+      "sha256": "6cfdfb8044ad16598fc9711598d0be2de9c957577e5eb0a8e4402f70e7cb80ee"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/device_report.json",
+      "sha256": "16e105880fd4e6610d85cf18b39d2723f023fdb9604ede5081bcf4e0afc9c705"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/device_report.json.bin",
+      "sha256": "4888a2c3e1c6ced451f62b767c7d8d9d234c290950ac0ffc7a3116b5ef43be66"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/replay_report.json",
+      "sha256": "16e105880fd4e6610d85cf18b39d2723f023fdb9604ede5081bcf4e0afc9c705"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/replay_report.json.bin",
+      "sha256": "4888a2c3e1c6ced451f62b767c7d8d9d234c290950ac0ffc7a3116b5ef43be66"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/memcheck_report.json",
+      "sha256": "16e105880fd4e6610d85cf18b39d2723f023fdb9604ede5081bcf4e0afc9c705"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/memcheck.log",
+      "sha256": "8f42d8327a3ff497ebc0dca70689c5c0ea1e68555a318dd9eca29175a7513c62"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/memcheck_report.json.bin",
+      "sha256": "4888a2c3e1c6ced451f62b767c7d8d9d234c290950ac0ffc7a3116b5ef43be66"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/solver_racecheck_report.json",
+      "sha256": "16e105880fd4e6610d85cf18b39d2723f023fdb9604ede5081bcf4e0afc9c705"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/solver_racecheck.log",
+      "sha256": "75cf0582c26e520a7625b188c1bc6d581291bf634d05b8c54fcd92d1be76eb8a"
+    },
+    {
+      "path": "results/scalar_theta26_dressed_obstruction_v1/solver_racecheck_report.json.bin",
+      "sha256": "4888a2c3e1c6ced451f62b767c7d8d9d234c290950ac0ffc7a3116b5ef43be66"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/device_report.bin",
+      "sha256": "b35e8dee0b2b6327011c3892efa6a92d6e1aa4af9bbbf4aa932aa11c964f80fc"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/report.json",
+      "sha256": "d0c145599fe47d2de14d1aeebb021c5096cd4c5d36d86454ef6c39f15bc82c53"
+    },
+    {
+      "path": "results/scalar_theta27_ambient_obstruction_v1/report.json",
+      "sha256": "a159d7b47da60acfbaed7c7018f5a466c61ceffc41ebb9d145fe7e702bb38cab"
+    },
+    {
+      "path": "results/scalar_theta26_character_inventory_v1/report.json",
+      "sha256": "c01707d067fdeb2ede1c5587812fc2acb854eb5399844671ed9fd82ccf9da58f"
+    },
+    {
+      "path": "cuda/scalar_theta26_fourform_operator_export.cu",
+      "sha256": "27d8b331b3c5702221d268d2e267e79094d8391727f51a84fed03cdb20a6b1ba"
+    },
+    {
+      "path": "scripts/run_scalar_theta26_fourform_operator_export.sh",
+      "sha256": "eab9d04d7e868ddb58621ff8e5998b8dfb4be6d8c8640701fcd701be459e1f67"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/report.json",
+      "sha256": "90c0072b0cbc84ad92b7072663c17287de1a1419b3ceff98127948ce468efb86"
+    },
+    {
+      "path": "results/scalar_theta27_ambient_obstruction_v1/report.json",
+      "sha256": "a159d7b47da60acfbaed7c7018f5a466c61ceffc41ebb9d145fe7e702bb38cab"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/report.json",
+      "sha256": "b02930eb3ffdf9f2431f218b5320ba49933d718d377c8bf7df6f4b8a2bf5c9e6"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/device_report.json",
+      "sha256": "ad227bdcbaa79db65b7fa1a90109a8084dc8c8b47c2a90a8599d4e53904a20b7"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/memcheck.bin",
+      "sha256": "b35e8dee0b2b6327011c3892efa6a92d6e1aa4af9bbbf4aa932aa11c964f80fc"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/racecheck.json",
+      "sha256": "ad227bdcbaa79db65b7fa1a90109a8084dc8c8b47c2a90a8599d4e53904a20b7"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/device_report.log",
+      "sha256": "2d23a52eb51a355c31745f7fc3879b324c0238ddb7fb001c7b2898354de49cde"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/racecheck.log",
+      "sha256": "4b0a349ad50b5a54bf83a46bf6f87c26cb7b86c6d647c38aad762716c1c2cb5f"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/device_report.bin",
+      "sha256": "b35e8dee0b2b6327011c3892efa6a92d6e1aa4af9bbbf4aa932aa11c964f80fc"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/replay_report.bin",
+      "sha256": "b35e8dee0b2b6327011c3892efa6a92d6e1aa4af9bbbf4aa932aa11c964f80fc"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/replay_report.json",
+      "sha256": "ad227bdcbaa79db65b7fa1a90109a8084dc8c8b47c2a90a8599d4e53904a20b7"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/memcheck.json",
+      "sha256": "ad227bdcbaa79db65b7fa1a90109a8084dc8c8b47c2a90a8599d4e53904a20b7"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/racecheck.bin",
+      "sha256": "b35e8dee0b2b6327011c3892efa6a92d6e1aa4af9bbbf4aa932aa11c964f80fc"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/replay_report.log",
+      "sha256": "2d23a52eb51a355c31745f7fc3879b324c0238ddb7fb001c7b2898354de49cde"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/memcheck.log",
+      "sha256": "949404ea5ae75b12cfbeb93068293e55520a7dd2c98e4090efe8fab9aa446a56"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/operator_export",
+      "sha256": "a1c3262d717148ca91b10c7ee83cf36d4ac10463504c9e9ecd4774bef4582692"
+    }
+  ],
+  "binary_sha256": "7ae62086151a8d0752680912d461891401e6a850bd38b38b4c496a04c5e2db75",
+  "runner_path": "scripts/run_scalar_theta26_dressed_obstruction.py",
+  "runner_sha256": "f787ed55e7d56c66d74d516855ec9296a94454c418260ed6fda78402be6fc376",
+  "racecheck_scope": "Full replay of all custom kernels; no vendor algebra kernels.",
+  "arithmetic": "Exact int64 GPU projected coefficients and seven-by-seven Gram minor on 118 constrained source samples, with full source-support construction and solvable-target control; host orchestration and serialization only.",
+  "boundary": "Complete degree-three 3003-sector obstruction to an ambient polynomial extension of one derivative of the theta-26 four-form comparison. Does not exclude two derivatives or other sources/targets."
+}

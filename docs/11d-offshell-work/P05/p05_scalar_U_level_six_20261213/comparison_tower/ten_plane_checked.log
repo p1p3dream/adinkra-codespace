@@ -1,0 +1,10 @@
+rustc 1.94.1 (e408947bf 2026-03-25)
+rustc --edition 2021 -Awarnings -O -C overflow-checks=on ten_smalljet.rs
+472a2feee61e8f83f791e91d713778f8e91ad91a6b5a5f0cb86b242de34b6f90  ten_smalljet
+472a2feee61e8f83f791e91d713778f8e91ad91a6b5a5f0cb86b242de34b6f90  check-compiled/ten_smalljet
+rustc --edition 2021 -Awarnings -O -C overflow-checks=on ten_small_read.rs
+2576b2987204aa4922585f2eec67d49cc52804e74b029651685078445c4e6985  ten_small_read
+2576b2987204aa4922585f2eec67d49cc52804e74b029651685078445c4e6985  check-compiled/ten_small_read
+rustc --edition 2021 -Awarnings -O -C overflow-checks=on ten_plane_verify.rs
+245697dbbf21c84cc45d4730d3e3b28bd03b020aec1dc163dae120c5e193d640  ten_plane_verify
+245697dbbf21c84cc45d4730d3e3b28bd03b020aec1dc163dae120c5e193d640  check-compiled/ten_plane_verify

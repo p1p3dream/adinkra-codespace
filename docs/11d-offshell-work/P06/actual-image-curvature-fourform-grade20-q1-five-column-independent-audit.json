@@ -1,0 +1,74 @@
+{
+  "Fhat_canaries": [
+    [
+      77186,
+      1140480,
+      25470720
+    ],
+    [
+      892950,
+      -7983360,
+      172972800
+    ]
+  ],
+  "Fhat_common_ratio_67_over_3_cells": 544,
+  "Fhat_exceptional_ratio_minus_65_over_3_cells": [
+    892950,
+    892964,
+    895820,
+    895834
+  ],
+  "Fhat_image_rank": 2,
+  "Fhat_support": 548,
+  "branches": {
+    "C_minus": {
+      "all_row_support": {
+        "M_sigma": 4,
+        "N_old": 60608
+      },
+      "exact_rank": 3,
+      "minor": 594381404897280000,
+      "nullity": 2
+    },
+    "C_plus": {
+      "all_row_support": {
+        "M_sigma": 4,
+        "N_old": 60608
+      },
+      "exact_rank": 3,
+      "minor": -594381404897280000,
+      "nullity": 2
+    }
+  },
+  "four_mode_byte_identity": true,
+  "globality": "All five polynomial Lorentz-equivariant maps have parameter grade20. They kill generic nonnull transverse210; longitudinal120 is a single Spin10 irrep. The fixed-frame highest source identities and two-image independence therefore extend over the nonnull orbit, and polynomial density extends the source identities to null/origin.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q1-five-column-join.json": "a56ac1a0103a8e5e901f5b5c0892bf90f2955aaede671f048e7c8e8f6bde7531",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q1-longitudinal-source.json": "00b141490bd9f90d60b6844828d6327ecbc4cb93d21f6572a15d451fecafbcf0",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade20-q1-longitudinal-stream-v1/q1-theta22.bin": "fffe69885b15e8c05710dcffef1664a414ecbf6872046110c8859a1f6821ede8",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24.bin": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26.bin": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010.bin": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30.bin": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e"
+  },
+  "kernel_vectors": [
+    [
+      -3,
+      -10,
+      24,
+      154,
+      0
+    ],
+    [
+      43,
+      -62,
+      52,
+      0,
+      22
+    ]
+  ],
+  "passed": true,
+  "sanitizer_errors": 0,
+  "schema": "p06-grade20-q1-five-column-independent-audit-v1",
+  "scope": "Independent complete row and image replay for the five tested channels, not the full six-channel regular-relation family. The q3 theta26 20100 channel remains untested."
+}

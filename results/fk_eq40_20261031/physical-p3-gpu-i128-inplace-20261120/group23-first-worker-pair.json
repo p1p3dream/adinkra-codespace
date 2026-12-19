@@ -1,0 +1,184 @@
+{
+  "all_lane_hash_counts_and_artifact_bytes_match": true,
+  "cases": {
+    "base1": {
+      "aggregate_device_high_water_bytes": 1023132956,
+      "artifact_hashes": [
+        [
+          1073741783,
+          32,
+          "fe5a780dd152277b29450c1cd42219b63f16b4fdc8b10fc06255425e7707f8a9",
+          2230428
+        ],
+        [
+          1073741783,
+          33,
+          "e9da2604689438ea39f14710e94564d167bc5fa6867ce1638763b033fb16a7ea",
+          2230428
+        ],
+        [
+          1073741783,
+          34,
+          "26d0f1c8b86b257627cbd0813360392502dde7f9b31ad4cbded6936d23072582",
+          2230428
+        ],
+        [
+          1073741723,
+          32,
+          "468f0802ec3bdd585f8a8defe7a256d703a8a8b9b9778595e5347752d2580376",
+          2230428
+        ],
+        [
+          1073741723,
+          33,
+          "f170251db36c195ab11ab878a364b6ac9d5438fc248af00c11367d7683b92948",
+          2230428
+        ],
+        [
+          1073741723,
+          34,
+          "cc29e03a3a88659529e4e8dfd8e9bd9d04d84bc098d91d3baec03a41c93f5c06",
+          2230428
+        ],
+        [
+          1073741719,
+          32,
+          "abfa5f8c85ca27b4ddd9b71813a026b65776b92787359fbaccb1a9fc0c049688",
+          2230428
+        ],
+        [
+          1073741719,
+          33,
+          "3227e5c92f9e71c3ada28471122853ccf235984f330bb9e2fbe3e5e21e3a8e7b",
+          2230428
+        ],
+        [
+          1073741719,
+          34,
+          "363bcbd7146364e5250e87902c50fad2038a11f200a14890e9310023c1b22321",
+          2230428
+        ]
+      ],
+      "between_two_durable_commits_seconds": 14.162,
+      "checkpoint_bundle_sha256": "e4ed08d22597e863e3913d32b6862af4ec3ba70f0734bfb299f1ee991846b8ab",
+      "checkpoint_sha256": "16bf1f365a40a6ba257d1882d6ebdf29ba8ba539e85bc77f93a1254e71e4d4d4",
+      "cubic_context_resident_bytes": 785999312,
+      "durable_batch_cursors": [
+        18516,
+        18538,
+        18572
+      ],
+      "kernel_event_seconds": 11.969282882690429,
+      "new_batches": 56,
+      "new_raw_terms": 21833713,
+      "raw_observer_seconds": 1.035387748,
+      "semantic_lane_state_sha256": "e04e5a4cd0bf667156cc7d82f98b34d6501659a2d4b66518bb77fce05273f2b8",
+      "worker_wall_seconds": 49.35297877
+    },
+    "fast1": {
+      "aggregate_device_high_water_bytes": 1023132992,
+      "artifact_hashes": [
+        [
+          1073741783,
+          32,
+          "fe5a780dd152277b29450c1cd42219b63f16b4fdc8b10fc06255425e7707f8a9",
+          2230428
+        ],
+        [
+          1073741783,
+          33,
+          "e9da2604689438ea39f14710e94564d167bc5fa6867ce1638763b033fb16a7ea",
+          2230428
+        ],
+        [
+          1073741783,
+          34,
+          "26d0f1c8b86b257627cbd0813360392502dde7f9b31ad4cbded6936d23072582",
+          2230428
+        ],
+        [
+          1073741723,
+          32,
+          "468f0802ec3bdd585f8a8defe7a256d703a8a8b9b9778595e5347752d2580376",
+          2230428
+        ],
+        [
+          1073741723,
+          33,
+          "f170251db36c195ab11ab878a364b6ac9d5438fc248af00c11367d7683b92948",
+          2230428
+        ],
+        [
+          1073741723,
+          34,
+          "cc29e03a3a88659529e4e8dfd8e9bd9d04d84bc098d91d3baec03a41c93f5c06",
+          2230428
+        ],
+        [
+          1073741719,
+          32,
+          "abfa5f8c85ca27b4ddd9b71813a026b65776b92787359fbaccb1a9fc0c049688",
+          2230428
+        ],
+        [
+          1073741719,
+          33,
+          "3227e5c92f9e71c3ada28471122853ccf235984f330bb9e2fbe3e5e21e3a8e7b",
+          2230428
+        ],
+        [
+          1073741719,
+          34,
+          "363bcbd7146364e5250e87902c50fad2038a11f200a14890e9310023c1b22321",
+          2230428
+        ]
+      ],
+      "between_two_durable_commits_seconds": 14.75,
+      "checkpoint_bundle_sha256": "7ef77f93070af3577b01aa3878543c32ffd0293eb789f49d624a643a0f0b4671",
+      "checkpoint_sha256": "c98cce4c8777695ea04217b5e732da29049839a196418679ddba0423d93276d4",
+      "cubic_context_resident_bytes": 785999348,
+      "durable_batch_cursors": [
+        18516,
+        18538,
+        18572
+      ],
+      "kernel_event_seconds": 12.964444732666015,
+      "new_batches": 56,
+      "new_raw_terms": 21833713,
+      "raw_observer_seconds": 1.0444325670000003,
+      "semantic_lane_state_sha256": "e04e5a4cd0bf667156cc7d82f98b34d6501659a2d4b66518bb77fce05273f2b8",
+      "worker_wall_seconds": 50.590350346
+    }
+  },
+  "columns": [
+    32,
+    33,
+    34
+  ],
+  "common_start_sha256": "53dac3b28322cf533e03c76e86d0215c564631058ce9181daed2b3db8e6bb751",
+  "group": 23,
+  "live_canonical_worker_untouched": true,
+  "native_global_atomics_both_modes": true,
+  "original_production_binary_shadow_compared": false,
+  "schema": "11d-canonical-p3-i128-pack-shadow-replay-v1",
+  "timing": {
+    "between_two_durable_commits_seconds": {
+      "baseline_mean": 14.162,
+      "fast_mean": 14.75
+    },
+    "kernel_event_seconds": {
+      "baseline_mean": 11.969282882690429,
+      "fast_mean": 12.964444732666015
+    },
+    "raw_observer_seconds": {
+      "baseline_mean": 1.035387748,
+      "fast_mean": 1.0444325670000003
+    },
+    "worker_wall_seconds": {
+      "baseline_mean": 49.35297877,
+      "fast_mean": 50.590350346
+    }
+  },
+  "word_after": 433,
+  "word_before": 431
+}

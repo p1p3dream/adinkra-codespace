@@ -1,0 +1,86 @@
+{
+  "schema": "physical-spin9-covariance-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.42467798601137474,
+  "binary_sha256": "54513f5f5889ea56ef3e3ecc2b6477c7eae01fea0fd23cc4d9bcbf4c5a45ebc1",
+  "runner_path": "scripts/run_physical_spin9_covariance.py",
+  "runner_sha256": "ef87ea63efad1c27408b2bf75eb14edd829e831f52db6b84187fbeaefb7f83af",
+  "sources": [
+    {
+      "path": "cuda/physical_spin9_covariance.cu",
+      "sha256": "8d6e57af58457173293053fad4ac2085a6585200cde0a68efd250ff4907bbd0b"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/physical_spin9_covariance_v1/device_report.json",
+      "sha256": "70e357d5b30c1a75d24b84980d0a4571615785e96a596a75f616a42233e1a992"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/device_report.json.bin",
+      "sha256": "a508fae7bd3f1b9a95ceddeeda13ecb63855ee8510ef089c2f67827ab66830fd"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/replay_report.json",
+      "sha256": "70e357d5b30c1a75d24b84980d0a4571615785e96a596a75f616a42233e1a992"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/replay_report.json.bin",
+      "sha256": "a508fae7bd3f1b9a95ceddeeda13ecb63855ee8510ef089c2f67827ab66830fd"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/memcheck_report.json",
+      "sha256": "70e357d5b30c1a75d24b84980d0a4571615785e96a596a75f616a42233e1a992"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/memcheck.log",
+      "sha256": "68ba9b10b5502fb93ec3700fb00996a8a6f7adc787b196a4ec36e8a1eda27ba2"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/solver_racecheck_report.json",
+      "sha256": "70e357d5b30c1a75d24b84980d0a4571615785e96a596a75f616a42233e1a992"
+    },
+    {
+      "path": "results/physical_spin9_covariance_v1/solver_racecheck.log",
+      "sha256": "727a34b3c8e4bcf4187b3a94fae774fd9ea5fcf0d3c752c2461ddd22eb374396"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/report.json",
+      "sha256": "b02930eb3ffdf9f2431f218b5320ba49933d718d377c8bf7df6f4b8a2bf5c9e6"
+    },
+    {
+      "path": "results/physical_null_susy_closure_v1/report.json",
+      "sha256": "b7e8d361998bd0977cdfb4a5a3555ddbdca4b265858dbe7ab831b27ff1fefb60"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/device_report.json.bin",
+      "sha256": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378"
+    },
+    {
+      "path": "results/physical_null_susy_closure_v1/device_report.json.bin",
+      "sha256": "69891cf1e52815a03b0140617985204440de16c8b6acbf8e1d6a9b8b774482a6"
+    }
+  ],
+  "racecheck_scope": "Only covariance_race_probe: one rotation, one supercharge, both parity blocks, all entries.",
+  "boundary": "Complete Spin9 covariance of the physical 128|128 supercharge module."
+}

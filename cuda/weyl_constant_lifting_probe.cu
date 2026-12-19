@@ -1,0 +1,15 @@
+// Exploratory eigenvalue witnesses for constant Weyl lifting operators.
+#include "weyl_biform_operator_library.cuh"
+namespace weyl_constant_probe {
+using namespace biform;
+constexpr int CAP=2048;
+__device__ long long gcd(long long a,long long b){a=llabs(a);b=llabs(b);while(b){auto c=a%b;a=b;b=c;}return a;}
+__global__ void probe(Tensor<CAP>* scratch,Stats* stats,long long* eigen){int c=blockIdx.x*blockDim.x+threadIdx.x;if(c>=12)return;WorkStats work{};auto* t=scratch+10*c;int r=c<2?3:c<5?4:c;int first[5]={3,2,4,3,2},second[5]={2,1,2,1,0},metric[5]={0,1,0,1,2};t[0].count=0;add(t[0],0,1,0,&work);
+    if(c<5){auto* cur=&t[0];auto* next=&t[1];for(int j=1;j<=first[c];++j){null_wedge(*cur,*next,t[2],t[3],0,j,&work);auto* swap=cur;cur=next;next=swap;}for(int j=1;j<=second[c];++j){null_wedge(*cur,*next,t[2],t[3],1,j,&work);auto* swap=cur;cur=next;next=swap;}for(int j=0;j<metric[c];++j){act(*cur,*next,G,&work);auto* swap=cur;cur=next;next=swap;}if(cur!=&t[0])assign(t[0],*cur,1,&work);}else{t[0].count=0;add(t[0],(((1<<r)-1)<<11)|3,1,0,&work);}
+    t[6].count=0;for(int a=0;a<11;++a){act(t[0],t[1],DX,&work,a);young(t[1],t[4],t[2],t[3],r-1,&work);if(r==3)weyl(t[4],t[5],t[2],t[3],&work);else if(r==4)remove_vector(t[4],t[5],t[2],t[3],&work);else assign(t[5],t[4],1,&work);act(t[5],t[1],WEDGE_X,&work,a);axpy(t[6],t[1],eta(a),0,&work);}
+    young(t[6],t[7],t[2],t[3],r,&work);if(r==3)remove_vector(t[7],t[8],t[2],t[3],&work);else assign(t[8],t[7],1,&work);
+    long long den=2*(r-1)*r*2*r*(r+1)*(r<=4?180:1)*(r==3?180:1),num=0,factor=0;auto v=t[0].entry[0];for(int k=0;k<t[8].count;++k)if(t[8].entry[k].key==v.key){factor=v.re?v.re:v.im;num=v.re?t[8].entry[k].re:t[8].entry[k].im;break;}if(!factor||!num)++work.bad;else{den*=factor;auto g=gcd(num,den);num/=g;den/=g;if(den<0){num=-num;den=-den;}long long scale=2*(r-1)*r*2*r*(r+1)*(r<=4?180:1)*(r==3?180:1);assign(t[9],t[8],den,&work);axpy(t[9],t[0],-num*scale,0,&work);if(t[9].count)++work.bad;}
+    eigen[2*c]=num;eigen[2*c+1]=den;merge_work(work,stats);atomicAdd(&stats->witnesses,1u);
+}
+}
+int main(int argc,char** argv){using namespace weyl_constant_probe;try{ck(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync));if(argc!=2)throw std::runtime_error("usage: weyl_constant_probe OUTPUT");auto* scratch=alloc<Tensor<CAP>>(120);auto* stats=alloc<Stats>(1);auto* eigen=alloc<long long>(24);probe<<<1,12>>>(scratch,stats,eigen);ck(cudaGetLastError());ck(cudaDeviceSynchronize());Stats st{};long long e[24];ck(cudaMemcpy(&st,stats,sizeof(st),cudaMemcpyDeviceToHost));ck(cudaMemcpy(e,eigen,sizeof(e),cudaMemcpyDeviceToHost));printf("bad=%u witnesses=%u max_sparse=%u max_coefficient=%llu\n",st.bad,st.witnesses,st.max_sparse,st.max_coefficient);for(int c=0;c<12;++c)printf("witness=%d eigen=%lld/%lld\n",c,e[2*c],e[2*c+1]);std::ofstream out(argv[1]);out<<"{\"passed\":"<<(!st.bad&&st.witnesses==12?"true":"false")<<",\"bad\":"<<st.bad<<",\"sealed\":false}\n";out.close();ck(cudaDeviceReset());return st.bad?1:0;}catch(const std::exception& e){fprintf(stderr,"%s\n",e.what());return 1;}}

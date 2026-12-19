@@ -1,0 +1,119 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j6_k7_84_raw_dual_audit_v1.json": "c5ad114770b86240be70a5769e2ca6dc05fb8fcbac7b72ec1de2e1b2529a881d",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_j7_selected_permutation_preflight_v1.json": "2c7bcc309b4e08624202f30b5a5e0efa746609569bb7b2e4fe6e01c8ac368c1d",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_lift_preflight.json": "076b40140fd9967d5a607bff15098fcf1d7b30aa3be191e357e20937cebe1279"
+  },
+  "omitted_unique_highest_columns": {
+    "k7_84n": 47,
+    "k7_84p": 47,
+    "k8_126": 43,
+    "k8_36": 22,
+    "k9_126": 23,
+    "k9_36": 15,
+    "k9_84n": 20,
+    "k9_84p": 20,
+    "total": 237
+  },
+  "passed": true,
+  "positive_control_actual_cells": {
+    "k7_84n_old_j6": 1040,
+    "k8_126_j8_W1": 328,
+    "k8_36_j8_W1": 130,
+    "k8_84n_selected_j8": 238
+  },
+  "schema": "strict330-j6-missing-correction-family-support-v1",
+  "scope": "Every omitted k7/84\u00b1, k8/36+126, and k9/36+84\u00b1+126 correction branch has zero physical preadjoint coefficient support on the saved 113 omitted-j6, 89 complementary-j7, and 12 selected-j8 target channels it can reach. This proves zero extension on the later 428 selected rows independently of old-row compatibility; it does not prove full target closure or physical quotient.",
+  "script_sha256": "236c93c98e982fe453c74b47e3dceb58c929efe1ba70d354b184891157459843",
+  "target_complex_dimensions": {
+    "j6": 113,
+    "j7": 89,
+    "j8": 12
+  },
+  "zero_support_checks": [
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "84p",
+      "source_copies": 47,
+      "source_degree": 7,
+      "target_degree": 6
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "84p",
+      "source_copies": 47,
+      "source_degree": 7,
+      "target_degree": 7
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "84n",
+      "source_copies": 47,
+      "source_degree": 7,
+      "target_degree": 6
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "84n",
+      "source_copies": 47,
+      "source_degree": 7,
+      "target_degree": 7
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "36",
+      "source_copies": 22,
+      "source_degree": 8,
+      "target_degree": 7
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "36",
+      "source_copies": 22,
+      "source_degree": 8,
+      "target_degree": 8
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "126",
+      "source_copies": 43,
+      "source_degree": 8,
+      "target_degree": 7
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "126",
+      "source_copies": 43,
+      "source_degree": 8,
+      "target_degree": 8
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "36",
+      "source_copies": 15,
+      "source_degree": 9,
+      "target_degree": 8
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "84p",
+      "source_copies": 20,
+      "source_degree": 9,
+      "target_degree": 8
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "84n",
+      "source_copies": 20,
+      "source_degree": 9,
+      "target_degree": 8
+    },
+    {
+      "actual_preadjoint_cells": 0,
+      "branch": "126",
+      "source_copies": 23,
+      "source_degree": 9,
+      "target_degree": 8
+    }
+  ]
+}

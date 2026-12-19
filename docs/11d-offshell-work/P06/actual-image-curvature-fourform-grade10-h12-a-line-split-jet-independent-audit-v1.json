@@ -1,0 +1,76 @@
+{
+  "A_only_h12_actual_split_jet_nonzero": true,
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-source-guided-independent-audit-v1.json": "4810ff1302fe5f3aed2af0b29efe37f7ea89bbb54890ee3eea137ceaaa072738",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-filtered-jets.json": "78eb3686a653619730e1af6d2b4af6297d4856c9b48c5a706c7679fe4a136e52",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-00010-copies.json": "42cf1f9bb62e9b2dcbcc4f2cff321e4f5f0df5670495e2f8a6392a9f34a27d85",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "combined_split_support": 4096,
+  "no_cross_degree_cancellation": true,
+  "passed": true,
+  "schema": "p06-grade10-h12-a-line-split-jet-independent-audit-v1",
+  "scope": "Independent local-pair inverse exterior rotor canaries on the four nonzero inherited A-only h12 source blocks, with exact /2 common-parameter normalization and geometric copy2 factor -8. Their radical degrees 8/6/4/2 are distinct, and all 4096 saved split cells have nonzero line coefficients, so the A-only actual split-radical jet is nonzero. Five deterministic cells per block are recomputed from formal source; full all-mask rotor output and Fhat target remain separate.",
+  "source_blocks": [
+    {
+      "first_split_cell": [
+        16580352,
+        -512
+      ],
+      "first_weighted_cell": "9000/91",
+      "formal_sha256": "af16b2c3aa2bdb1d9a1a838fe9fc19ecc18573207b00a61031753469870e0252",
+      "formal_support": 6006,
+      "line_coefficient_on_archived_source": "-1125/5824",
+      "radical_degree": 8,
+      "source_name": "q2-theta18-00010",
+      "split_sha256": "1965b976d8be025f9d73b4d73c62992f0af254319aa77292c5ab8bf5357ddd18",
+      "split_support": 3003,
+      "transpose_rotor_canaries": 5
+    },
+    {
+      "first_split_cell": [
+        3996672,
+        128
+      ],
+      "first_weighted_cell": "81000/91",
+      "formal_sha256": "ad9379b17d98afda4dd2d4bb740c13e32734480d8e3a00a36ef1605ddbbbb11c",
+      "formal_support": 2002,
+      "line_coefficient_on_archived_source": "10125/1456",
+      "radical_degree": 6,
+      "source_name": "q4-theta22-00010",
+      "split_sha256": "837960e28c462471748104ae10a140258656800a72ff082525b0732517fdc0c5",
+      "split_support": 1001,
+      "transpose_rotor_canaries": 5
+    },
+    {
+      "first_split_cell": [
+        847872,
+        -32
+      ],
+      "first_weighted_cell": "891000/91",
+      "formal_sha256": "050a88c8900b0d9c17f02519f01f883040a51d47440d2ac4d13c11cf82aff0b4",
+      "formal_support": 182,
+      "line_coefficient_on_archived_source": "-111375/364",
+      "radical_degree": 4,
+      "source_name": "q6-theta26-00010",
+      "split_sha256": "4150627691234a9a6c93715db601cd361f19431baf2f84b95e11f128aadd6f98",
+      "split_support": 91,
+      "transpose_rotor_canaries": 5
+    },
+    {
+      "first_split_cell": [
+        49152,
+        8
+      ],
+      "first_weighted_cell": "297000",
+      "formal_sha256": "22a31211fd42a55af42834d503b44cde6e8e6c3e982ce9d4ab6a9aac863f8c2f",
+      "formal_support": 2,
+      "line_coefficient_on_archived_source": "37125",
+      "radical_degree": 2,
+      "source_name": "q8-theta30-00010",
+      "split_sha256": "fabfdbd01f0b3fe2c6c54360df7e2a8cc4dabf95ba1aade5b888c2b3d70c5fcd",
+      "split_support": 1,
+      "transpose_rotor_canaries": 1
+    }
+  ]
+}

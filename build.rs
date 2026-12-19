@@ -4,7 +4,12 @@ use std::process::Command;
 
 fn main() {
     println!("cargo:rerun-if-changed=cuda/second_momentum_fx_cuda.cu");
+    println!("cargo:rerun-if-changed=cuda/fk_p3_i128_inplace.cuh");
     println!("cargo:rerun-if-changed=cuda/complete_f_sparse_cuda.cu");
+    println!("cargo:rerun-if-changed=cuda/fk_cubic_hook_stream.cu");
+    println!("cargo:rerun-if-changed=cuda/fk_cubic_hook_kernel.cuh");
+    println!("cargo:rerun-if-changed=cuda/fk_quadratic_hook_kernel.cuh");
+    println!("cargo:rerun-if-changed=cuda/fk_quartic_hook_kernel.cuh");
     println!("cargo:rerun-if-env-changed=CUDA_HOME");
     println!("cargo:rerun-if-env-changed=CUDA_PATH");
     println!("cargo:rerun-if-env-changed=ADYNKRA_CUDA_ARCH");
@@ -63,15 +68,30 @@ fn main() {
             .arg(&complete_f_object),
         "compile complete-F sparse CUDA backend",
     );
-    run(
-        Command::new(&nvcc)
-            .arg("--lib")
-            .arg(&second_momentum_object)
-            .arg(&complete_f_object)
-            .arg("-o")
-            .arg(&archive),
-        "archive second-momentum CUDA backend",
-    );
+    let mut pack = Command::new(&nvcc);
+    pack.arg("--lib")
+        .arg(&second_momentum_object)
+        .arg(&complete_f_object);
+    if env::var_os("CARGO_FEATURE_FK_PRIMAL_P3").is_some() {
+        let cubic_object = out_dir.join("fk_cubic_hook_stream.o");
+        run(
+            Command::new(&nvcc)
+                .arg("-std=c++17")
+                .arg("-O3")
+                .arg("-lineinfo")
+                .arg("-Xptxas=-warn-spills")
+                .arg(format!("-arch={architecture}"))
+                .arg("-Xcompiler=-fPIC")
+                .arg("-c")
+                .arg("cuda/fk_cubic_hook_stream.cu")
+                .arg("-o")
+                .arg(&cubic_object),
+            "compile exact Weyl cubic hook stream",
+        );
+        pack.arg(cubic_object);
+    }
+    pack.arg("-o").arg(&archive);
+    run(&mut pack, "archive second-momentum CUDA backend");
     println!("cargo:rustc-link-search=native={}", out_dir.display());
     println!("cargo:rustc-link-lib=static=adynkra_second_momentum_fx_cuda");
     println!("cargo:rustc-link-lib=dylib=cudart");

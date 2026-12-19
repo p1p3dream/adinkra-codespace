@@ -1,0 +1,9 @@
+# Site 11 fits; the final order-minus-one site has a native cursor
+
+Site **11** finished the last **183** inputs of **triple:2;1**, assembled the signed stencil and completed all field reads. All six local pair terms and five previously completed cubic factors were preserved. The exact target is **−22,904,444,444,693,405,368,320**. Every one of the **101** inherited directions reads nonzero. The audit verifies both ordered count-nine contractions, cumulative ranks **25/25**, a common rational solution on all **25** rows and the full **100-direction** kernel with all **125** IDs and both tails.
+
+Site **10** is the only remaining order-minus-one coordinate. The run materialized its own three outer modes with supports **(3,49,121)** in **9,281** work units. Its six local ordered pair terms cost **1,206,410**, giving prefix supports **(348,1837,3149)** and a **295-coefficient** minus-plus term.
+
+At the **15,000,000** work-unit cap, resume **triple:2;−1** at index **1,774** of **3,149** (zero-based, inclusive), key **(3,150,54975)**, coefficient **−32**, with the **4,201-entry** exact accumulator. The next increment costs **1**. All six pair terms and two cubic factors at site 10 are complete. No site 10 field reads were started. No earlier site, pricing, pair or completed factor was replayed.
+
+[Joint checkpoint and witness](p05_full32_cartan_cumulative_85_117_133_negative_contract11-20261204.json) · [Audit](p05_full32_cartan_cumulative_85_117_133_negative_contract11_audit-20261204.json) · [Site 11 stencils](p05_full32_cartan_cumulative_85_117_133_negative_contract11-20261204-site11-stencils.json.gz) · [Site 10 pairs](p05_full32_cartan_cumulative_85_117_133_negative_contract11-20261204-site10-pairs.json.gz) · [Site 10 partial](p05_full32_cartan_cumulative_85_117_133_negative_contract11-20261204-partial.json.gz)

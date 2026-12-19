@@ -1,0 +1,62 @@
+{
+  "four_modes_byte_identical": true,
+  "inputs_and_outputs": [
+    {
+      "path": "cuda/primitive_scalar_pbw_rectangular_v1.cuh",
+      "sha256": "f48fc86df00d9e459d6848421e53014a74fc942b37c839823718d9dd0f9a1680"
+    },
+    {
+      "path": "results/primitive_scalar_pbw_v2/device.json.bin",
+      "sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+    },
+    {
+      "path": "scripts/offshell11/p06_psi_trace_opposite_chirality.py",
+      "sha256": "347cc2c33d7293e963d6dfbc612180664af09b19f4ab58ba01f706870d777490"
+    },
+    {
+      "path": "cuda/p06_psi_trace_opposite_rank120_v1.cu",
+      "sha256": "7ac7812ede9cf37e1d5e5fcef4767eb84d37712d985b2fb7bc97f6fa67b586f9"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-trace-opposite-highest.bin",
+      "sha256": "ed08469df42e57666914daf8a9b30f455644561a7b754fee5f2f825d96aac6ef"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/actual-image-psi-trace-opposite-highest.json",
+      "sha256": "1905ee186f09ef767fade406b54d2cb93955dc268c3d5490787d19b116451732"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-trace-opposite-v1/normal.json",
+      "sha256": "b168fbbd7eaf37b68464f245b6282ba34bd3ec04cae155db746fdbc270c83d3f"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-trace-opposite-v1/memcheck.json",
+      "sha256": "b168fbbd7eaf37b68464f245b6282ba34bd3ec04cae155db746fdbc270c83d3f"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-trace-opposite-v1/synccheck.json",
+      "sha256": "b168fbbd7eaf37b68464f245b6282ba34bd3ec04cae155db746fdbc270c83d3f"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-trace-opposite-v1/replay.json",
+      "sha256": "b168fbbd7eaf37b68464f245b6282ba34bd3ec04cae155db746fdbc270c83d3f"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-trace-opposite-v1/memcheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-trace-opposite-v1/synccheck.log",
+      "sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425"
+    },
+    {
+      "path": "docs/11d-offshell-work/P06/rank120-psi-trace-opposite-v1/mutation.json",
+      "sha256": "4a27bc34081f87a666a7b9ca8f3c8c778bbb63f95c37a5e1d7bcb03542ed08ac"
+    }
+  ],
+  "mutation_detected": true,
+  "normal_report_sha256": "b168fbbd7eaf37b68464f245b6282ba34bd3ec04cae155db746fdbc270c83d3f",
+  "passed": true,
+  "schema": "p06-psi-trace-opposite-gauge-highest-v1",
+  "scope": "Ambient Fhat120 on the opposite Spin10 chirality of the 13 Omega plus 2560 L8 psi trace Ward candidate. No constrained-source result."
+}

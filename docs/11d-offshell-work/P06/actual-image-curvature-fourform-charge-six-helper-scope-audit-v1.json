@@ -1,0 +1,266 @@
+{
+  "affected_claims": [
+    "Grade14 h6 geometric all-input full-Fhat identity is false. The charge-six projected identity remains true.",
+    "Grade10 h12 A-line all-input full-Fhat identity is false. The charge-six projected identity remains true.",
+    "Grade14 h8 four-geometric rank2 and five-source rank3 are exact only for the charge-six projected target. Full-Fhat image rank upper bounds are not established by those scans."
+  ],
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-a-line-full-pbw-countercanary-independent-v1.json": "048239ab1386d4013370255e232b831fbd5450dc769f7f64a9196c39f8bec21b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q5-h1-selector-gate.json": "8ccc8939ac6776df3f64e5c88723426311ed12ad296b4715a1636f1c21a83464",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-full-pbw-countercanary-independent-v1.json": "6e1fb0c28baee6d1fcc96f6088ceaa88c73e8b3a3538d9900070beeabae89b7c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-three-row-necessary-independent-audit.json": "ce533cdc2e1a256fbe86202af2f880b17aaa5f0adda83a5187d21a77ccb99223",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-four-geometric-global-rank.json": "96e74aff3cb58c76285daaeffb1a6332d873dd442d1453ad54bc473e5930aae8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-global-raw-rank3.json": "705d1c287bfee4639ed04669296bafcfe598e10e7ea1d4b8e28b8086881033b6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-three-row-necessary-independent-audit.json": "f5dc812158964205b4f68d7cd79da85065a99d6ecd4d4fc2e9b75222bdfec4af",
+    "scripts/offshell11/p06_grade24_h3_right_q_type768_probe.py": "7c1dc7b355db4e37ffbab3b498bd7d9bad9e45826323817bea53a139da51456f"
+  },
+  "class_table": [
+    {
+      "class": "helper definition and its self-check",
+      "count": 1,
+      "files": [
+        "p06_grade24_h3_right_q_type768_probe.py"
+      ]
+    },
+    {
+      "class": "all-65536-input scan, but charge-six output only",
+      "count": 3,
+      "files": [
+        "p06_grade10_h12_a_only_global_target_v1.py",
+        "p06_grade14_h6_geometric_global_identity.py",
+        "p06_grade14_h8_four_geometric_global_rank.py"
+      ]
+    },
+    {
+      "class": "global-rank binder built on projected scan plus literal rows",
+      "count": 1,
+      "files": [
+        "p06_grade14_h8_global_raw_rank3.py"
+      ]
+    },
+    {
+      "class": "literal selected rows, probes, or controls; no full-output upper bound",
+      "count": 44,
+      "files": [
+        "p06_fourform_selector_n1_left16_probe.py",
+        "p06_fourform_selector_n2_left16_probe.py",
+        "p06_grade10_h8_reused_grade14_row2452_target.py",
+        "p06_grade12_q5_h1_independent_audit.py",
+        "p06_grade12_q5_h1_selector_gate.py",
+        "p06_grade14_h10_small_forward_dual_crosscheck.py",
+        "p06_grade14_h2_five_source_target_rank.py",
+        "p06_grade14_h4_three_source_target_rank.py",
+        "p06_grade14_h6_geometric_target_preflight.py",
+        "p06_grade14_h6_q2_target_preflight.py",
+        "p06_grade14_h6_six_source_target_rank.py",
+        "p06_grade14_h8_five_source_target_preflight.py",
+        "p06_grade14_h8_geometric_selected_row_replay.py",
+        "p06_grade14_h8_q1extra_forward_dual_crosscheck.py",
+        "p06_grade16_h3_hook_necessary_independent_audit.py",
+        "p06_grade16_h3_hook_target_preflight.py",
+        "p06_grade16_h3_third_row_target.py",
+        "p06_grade16_h3_three_row_independent_audit.py",
+        "p06_grade16_h5_geometric_independent_audit.py",
+        "p06_grade16_h7_q1extra_target_preflight.py",
+        "p06_grade16_q4_h1_selector_gate.py",
+        "p06_grade18_geometric_h4_correction_free_rank.py",
+        "p06_grade18_h4_correction_zero_columns_independent_audit.py",
+        "p06_grade18_h4_full_geometric_obstruction_independent_audit.py",
+        "p06_grade20_q1_h3_selector_span.py",
+        "p06_grade20_q3_h3_selector_span.py",
+        "p06_grade22_common_parameter_selector_preflight.py",
+        "p06_grade22_h1_full_n1_row_exclusion.py",
+        "p06_selector_grade22_full_n1_corrected_row_witness.py",
+        "p06_selector_grade22_full_n1_physical_row_witness.py",
+        "p06_selector_n1_128_live_total768_unit_rows.py",
+        "p06_selector_n1_128_live_unit_rows_independent_audit.py",
+        "p06_selector_n1_44_left576_128_source_screen.py",
+        "p06_selector_n1_44_left576_physical_fhat.py",
+        "p06_selector_n1_44_total768_constrained_row.py",
+        "p06_selector_n1_44_total768_physical_frame.py",
+        "p06_selector_n1_44_total768_right_covector_independent_audit.py",
+        "p06_selector_n1_left16_grade22_overlap_independent_audit.py",
+        "p06_selector_n1_left16_independent_audit.py",
+        "p06_selector_n1_left16_right_spectator_column_audit.py",
+        "p06_selector_n1_left16_unit_fhat_full256.py",
+        "p06_selector_n1_left768_independent_audit.py",
+        "p06_selector_n1_split_to_unit_transport_audit.py",
+        "p06_selector_unit_fock_adapter_countercanary.py"
+      ]
+    },
+    {
+      "class": "manual PBW all-input scans with the same charge-six filter",
+      "count": 2,
+      "files": [
+        "p06_grade14_h6_global_identity_independent_audit.py",
+        "p06_grade14_h8_four_geometric_global_independent_audit.py"
+      ]
+    }
+  ],
+  "direct_callsite_count": 49,
+  "direct_callsites_with_lines": {
+    "p06_fourform_selector_n1_left16_probe.py": [
+      129
+    ],
+    "p06_fourform_selector_n2_left16_probe.py": [
+      127
+    ],
+    "p06_grade10_h12_a_only_global_target_v1.py": [
+      50
+    ],
+    "p06_grade10_h8_reused_grade14_row2452_target.py": [
+      43
+    ],
+    "p06_grade12_q5_h1_independent_audit.py": [
+      167
+    ],
+    "p06_grade12_q5_h1_selector_gate.py": [
+      101
+    ],
+    "p06_grade14_h10_small_forward_dual_crosscheck.py": [
+      66
+    ],
+    "p06_grade14_h2_five_source_target_rank.py": [
+      47
+    ],
+    "p06_grade14_h4_three_source_target_rank.py": [
+      50
+    ],
+    "p06_grade14_h6_geometric_global_identity.py": [
+      66,
+      85
+    ],
+    "p06_grade14_h6_geometric_target_preflight.py": [
+      80
+    ],
+    "p06_grade14_h6_q2_target_preflight.py": [
+      51
+    ],
+    "p06_grade14_h6_six_source_target_rank.py": [
+      61
+    ],
+    "p06_grade14_h8_five_source_target_preflight.py": [
+      64
+    ],
+    "p06_grade14_h8_four_geometric_global_rank.py": [
+      54
+    ],
+    "p06_grade14_h8_geometric_selected_row_replay.py": [
+      51
+    ],
+    "p06_grade14_h8_global_raw_rank3.py": [
+      64
+    ],
+    "p06_grade14_h8_q1extra_forward_dual_crosscheck.py": [
+      48
+    ],
+    "p06_grade16_h3_hook_necessary_independent_audit.py": [
+      86
+    ],
+    "p06_grade16_h3_hook_target_preflight.py": [
+      47
+    ],
+    "p06_grade16_h3_third_row_target.py": [
+      51
+    ],
+    "p06_grade16_h3_three_row_independent_audit.py": [
+      61
+    ],
+    "p06_grade16_h5_geometric_independent_audit.py": [
+      55
+    ],
+    "p06_grade16_h7_q1extra_target_preflight.py": [
+      54
+    ],
+    "p06_grade16_q4_h1_selector_gate.py": [
+      53
+    ],
+    "p06_grade18_geometric_h4_correction_free_rank.py": [
+      112
+    ],
+    "p06_grade18_h4_correction_zero_columns_independent_audit.py": [
+      33,
+      34
+    ],
+    "p06_grade18_h4_full_geometric_obstruction_independent_audit.py": [
+      45,
+      46
+    ],
+    "p06_grade20_q1_h3_selector_span.py": [
+      47
+    ],
+    "p06_grade20_q3_h3_selector_span.py": [
+      81
+    ],
+    "p06_grade22_common_parameter_selector_preflight.py": [
+      39
+    ],
+    "p06_grade22_h1_full_n1_row_exclusion.py": [
+      70
+    ],
+    "p06_grade24_h3_right_q_type768_probe.py": [
+      80,
+      131,
+      144
+    ],
+    "p06_selector_grade22_full_n1_corrected_row_witness.py": [
+      46
+    ],
+    "p06_selector_grade22_full_n1_physical_row_witness.py": [
+      43
+    ],
+    "p06_selector_n1_128_live_total768_unit_rows.py": [
+      82
+    ],
+    "p06_selector_n1_128_live_unit_rows_independent_audit.py": [
+      69
+    ],
+    "p06_selector_n1_44_left576_128_source_screen.py": [
+      230
+    ],
+    "p06_selector_n1_44_left576_physical_fhat.py": [
+      57
+    ],
+    "p06_selector_n1_44_total768_constrained_row.py": [
+      136
+    ],
+    "p06_selector_n1_44_total768_physical_frame.py": [
+      150
+    ],
+    "p06_selector_n1_44_total768_right_covector_independent_audit.py": [
+      147
+    ],
+    "p06_selector_n1_left16_grade22_overlap_independent_audit.py": [
+      115
+    ],
+    "p06_selector_n1_left16_independent_audit.py": [
+      138
+    ],
+    "p06_selector_n1_left16_right_spectator_column_audit.py": [
+      88,
+      116
+    ],
+    "p06_selector_n1_left16_unit_fhat_full256.py": [
+      68
+    ],
+    "p06_selector_n1_left768_independent_audit.py": [
+      90
+    ],
+    "p06_selector_n1_split_to_unit_transport_audit.py": [
+      113
+    ],
+    "p06_selector_unit_fock_adapter_countercanary.py": [
+      100
+    ]
+  },
+  "helper": "p06_grade24_h3_right_q_type768_probe.py",
+  "helper_output_filter": "abs(charge(output_state)) == 6",
+  "passed": true,
+  "retained_claims": [
+    "Every already computed literal charge-six row value remains valid because the output filter retains that row.",
+    "Grade14 h6 and h8 correction-clean selected-row necessary reductions depend on selected minors and ambient correction zeros, not on full-output image upper bounds.",
+    "Grade12 q5 h1 and grade18/20 selected-row diagnostics do not infer a full-output upper rank from the helper.",
+    "Grade10 h8 inherited selected rows use literal charge-six values, not the false grade14 h6 all-output identity."
+  ],
+  "schema": "p06-charge-six-helper-scope-audit-v1"
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "physical_null_graviton_arrow-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.3424455909989774,
+  "binary_sha256": "eed1720b74aa850319e430febcb0316dd9d656889ba93b7d50eeae1d84967966",
+  "runner_sha256": "444c9749678e4691dda5a2811560266786abbab8a276351edff9f255f57b7603",
+  "sources": [
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    }
+  ],
+  "physical_join_report_sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79",
+  "physical_basis_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "artifacts": [
+    {
+      "path": "results/physical_null_graviton_arrow_v1/device_report.json",
+      "sha256": "b09014b57556762afdbee784ae1986305b506cdbb51dddc773b1a25b7948ff66"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/replay_report.json",
+      "sha256": "b09014b57556762afdbee784ae1986305b506cdbb51dddc773b1a25b7948ff66"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/device_report.json.bin",
+      "sha256": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/replay_report.json.bin",
+      "sha256": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378"
+    }
+  ],
+  "reference": {
+    "url": "https://arxiv.org/abs/hep-th/0101037",
+    "scope": "Metric transformation inferred in the pinned relative-normalization report from equation (41). Historical Euler/gauge dimensions are bound, not freshly replayed here."
+  },
+  "full_11D_irreducibility_proven": false,
+  "historical_sources": [
+    {
+      "path": "results/physical_null_graviton_arrow_v1/source_snapshot/adynkra_11d_physical_component_k.json",
+      "sha256": "4b58938dd9861fc27844caf0c68d04617c80abd43d8c7ee4997f59932792c881"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/source_snapshot/adynkra_11d_graviton_gravitino_relative.json",
+      "sha256": "17f9f227491a1f12bc8449a51f19039522bde86e1a3e1de8250cd9fd01bb11a3"
+    }
+  ]
+}

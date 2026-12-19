@@ -1,0 +1,17 @@
+# Outer rank one: the TN two-plane cannot have unequal middle-probe deviation ranks
+
+Fix the c=0 full-visible rank-four aligned (1,1) chart with augmented ranks (3,3). On the three-dimensional kernel of the nonzero common middle covector take outer projection rank one. Its kernel Q is a TN two-plane. The [two-plane probe floor](p05_doublet_carrier_rank3_one_side_tn_intersection-20261202.md) forces the TN probe rows to fill the entire two-dimensional graph-zero slice on each side. On Q the middle readouts and the two outer channels have disjoint probe support, and the [literal outer maps](six-rank-three-tn-line-20261202.md) cannot both vanish. Thus each middle-probe deviation rank is zero or one.
+
+Suppose the two ranks differ. The TN-only part of the [mixed-deviation calculation](six-rank-four-outer-two-mixed-probe-no-20261202.md) applies: the row killing the nonzero middle deviation produces a nonzero outer line h. On the zero-deviation partner the raw TN maps are the exchanged A,B. Its output plane contains h and the two independent correction rows from the deviating row, so it equals the two-copy row space of its deviation. The common TN plane is then the quadratic frame Q(t), and the two binary quadratics for h force t onto the archived irreducible quartic, excluding infinity. This uses only Q. In particular we do **not** import the earlier contradiction that required a two-dimensional physical outer projection.
+
+Use only the side with zero deviation. Its entire Q in the middle channel lies in its augmented kernel; in the two outer channels, combinations of two copies of Q killing the stacked probes have a two-dimensional coefficient kernel L. The literal middle/outer baseline cross Grams on TN are zero, and the metric is channel diagonal, so these middle and outer core restrictions are orthogonal. Their combined rank cannot exceed one.
+
+Reference the two outer metric blocks to half the middle baseline Gram, so R is the outer restriction when the middle core is zero. At every permitted Q, R has rank two. Thus the middle core cannot vanish. It must have rank one and the actual outer restriction must vanish. The required change X on Q therefore has rank one and must solve, up to an overall sign,
+
+    L diag(X,X) L† = R.
+
+The four-by-four linear map here is invertible, but its unique preimage of R has rank two. This contradiction does not depend on the outer lift, transverse row, or partner metric.
+
+**Exact field check.** The quartic splits into four distinct roots 17, 28, 69, 163 modulo 173. The checker independently allows every root for the frame and every root for its adjoint, reducing i to +80 and −80 respectively. The outer kernel frames always use free coordinates 2,3; the rank-two bound is forced by the probe budget. Across all 16 ordered root pairs and both zero-deviation orientations, the reference, linear-map and preimage determinants are nonzero. All rational divisions are units. This certifies nonvanishing for every characteristic-zero conjugate pairing: reduction of the quartic splitting field above this prime takes its roots to those distinct residues, and every such pairing was tested. No real-root assumption is used.
+
+[Checker](../../../scripts/offshell11/p05_six_rank_four_outer_one_mixed_core_no.py) · [32 determinant triples](six-rank-four-outer-one-mixed-core-no-20261202.json). The equal-deviation pairs (0,0) and (1,1) remain on this chart. These labels are deviation ranks on Q, not original graph ranks.

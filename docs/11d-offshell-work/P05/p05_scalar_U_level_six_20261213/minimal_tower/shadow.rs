@@ -1,0 +1,200 @@
+#[allow(dead_code)]
+mod calc {
+    include!("../../p05_117_transverse_restriction_20261212/regular/scalar_bridge/bridge.rs");
+    fn price(w: W) -> i64 {
+        dim(w, D) * if w[4] != 0 { 2 } else { 1 }
+    }
+    fn types(w: W, start: usize, cap: i64, m: &mut Vec<W>) {
+        if price(w) > cap {
+            return;
+        }
+        m.push(w);
+        for i in start..5 {
+            let mut x = w;
+            if i < 4 {
+                for t in &mut x[..=i] {
+                    *t += 2
+                }
+            } else {
+                for t in &mut x {
+                    *t += 1
+                }
+            }
+            types(x, i, cap, m)
+        }
+    }
+    fn search(
+        cols: &[Vec<i64>],
+        prices: &[i64],
+        cur: &mut Vec<i64>,
+        take: &mut [i64],
+        allow: &mut [bool],
+        total: i64,
+        best: &mut i64,
+        visited: &mut u64,
+    ) {
+        *visited += 1;
+        if total >= *best {
+            return;
+        }
+        let mut branch = None;
+        let mut metric = (usize::MAX, 0i64);
+        for (row, &c) in cur.iter().enumerate() {
+            if c >= 0 {
+                continue;
+            }
+            let mut count = 0;
+            let mut rate = 0;
+            let mut cost = 1;
+            for (i, col) in cols.iter().enumerate() {
+                let x = col[row];
+                if x <= 0 || !allow[i] || prices[i] + total >= *best {
+                    continue;
+                }
+                count += 1;
+                if rate * prices[i] < x * cost {
+                    rate = x;
+                    cost = prices[i]
+                }
+            }
+            if count == 0 || (-c) * cost >= (*best - total) * rate {
+                return;
+            }
+            let val = (count, c * cost / rate);
+            if val < metric {
+                metric = val;
+                branch = Some(row)
+            }
+        }
+        let Some(j) = branch else {
+            println!("candidate right size {total}, {take:?}");
+            *best = total;
+            return;
+        };
+        let mut skipped = Vec::new();
+        for (i, col) in cols.iter().enumerate() {
+            if col[j] <= 0 || !allow[i] || prices[i] + total >= *best {
+                continue;
+            }
+            for (a, b) in cur.iter_mut().zip(col) {
+                *a += b
+            }
+            take[i] += 1;
+            search(
+                cols,
+                prices,
+                cur,
+                take,
+                allow,
+                total + prices[i],
+                best,
+                visited,
+            );
+            take[i] -= 1;
+            for (a, b) in cur.iter_mut().zip(col) {
+                *a -= b
+            }
+            allow[i] = false;
+            skipped.push(i)
+        }
+        for i in skipped {
+            allow[i] = true
+        }
+    }
+    pub fn run() {
+        let cap: i64 = std::env::args().nth(1).unwrap().parse().unwrap();
+        let mut labels = vec![];
+        types([0; 5], 0, cap, &mut labels);
+        labels.sort_by_key(|&w| (price(w), w));
+        let mut ch = C::new();
+        bump(&mut ch, [0; 5], 1);
+        for mask in (0u32..32).filter(|i| i.count_ones() % 2 == 0) {
+            let w = std::array::from_fn(|j| 2 * ((mask >> j) & 1) as i16 - 1);
+            for (v, m) in ch.clone() {
+                bump(&mut ch, add(w, v), m)
+            }
+        }
+        for j in 0..5 {
+            let a = std::mem::take(&mut ch);
+            for (w, m) in a {
+                for s in [-1, 1] {
+                    let mut x = w;
+                    x[j] += s;
+                    bump(&mut ch, x, m * s as i64)
+                }
+            }
+            ch.retain(|_, m| *m != 0);
+        }
+        let mut tags = std::collections::BTreeSet::new();
+        let mut deficit = C::new();
+        // field - old parameter + reducibility - scalar
+        for (w, k) in [
+            ([4, 0, 0, 0, 0], 1),
+            ([2, 2, 2, 0, 0], 1),
+            ([3, 1, 1, 1, 1], 1),
+            ([2, 2, 0, 0, 0], -1),
+        ] {
+            bump(&mut deficit, w, k);
+            tags.insert(w);
+        }
+        let mut ls = vec![];
+        for (i, &w) in labels.iter().enumerate() {
+            let mut a = C::new();
+            for sign in [1, -1] {
+                if w[4] == 0 && sign < 0 {
+                    continue;
+                }
+                let mut y = w;
+                y[4] *= sign;
+                for (&v, &m) in &ch {
+                    if let Some((b, k)) = fold(add(add(y, D), v)) {
+                        bump(&mut a, b, m * k)
+                    }
+                }
+            }
+            a.retain(|_, m| *m != 0);
+            assert_eq!(
+                a.iter().map(|(&v, &k)| dim(v, B) * k).sum::<i64>(),
+                price(w) * 65536
+            );
+            for (&v, &k) in &a {
+                if k < 0 {
+                    tags.insert(v);
+                }
+            }
+            println!("{i} {w:?} {}", price(w));
+            ls.push(a);
+        }
+        for i in [0usize, 2, 9] {
+            assert_eq!(
+                price(labels[i]),
+                match i {
+                    0 => 1,
+                    2 => 32,
+                    _ => 288,
+                }
+            );
+        }
+        let mut a = C::new();
+        for (i, n) in [(0, 1), (2, 2), (9, 2)] {
+            for (&v, &m) in &ls[i] {
+                bump(&mut a, v, m * n);
+            }
+        }
+        for (&v, &m) in &deficit {
+            bump(&mut a, v, -m)
+        }
+        for r in 3..=11 {
+            println!(
+                "r={r}: {:?}",
+                a.iter()
+                    .filter(|(w, k)| w[0] == r && **k > 0)
+                    .map(|(w, k)| (w[1..].iter().fold(0i32, |x, y| 10 * x + *y as i32), *k))
+                    .collect::<Vec<_>>()
+            );
+        }
+    }
+}
+fn main() {
+    calc::run()
+}

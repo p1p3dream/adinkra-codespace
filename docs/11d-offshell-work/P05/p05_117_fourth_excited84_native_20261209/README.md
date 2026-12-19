@@ -1,0 +1,5 @@
+# 181545 native source and formal vacuum transport
+
+All 90 marked vectors are freshly lowered from the exact 181545 atlas. The inherited actual odd one-creator graph, vector/spin bridge, center and compact orbit are operator calibrations, not reused marked data. Native gamma trace, momentum transversality and geometric chirality are checked for every output mask/rail. The formal compiler works on these actual new inputs. The inverse checks recover the complete signed geometry vectors by inverse compact lifting and the literal geometric derivatives, requiring no spurious compact-128 leakage. No seed or terminal reading is used in this packet.
+
+Offline release `highest --native ATLAS ODD_CREATOR_JSON GEOMETRY_BRIDGE_JSON GAMMA HIGHEST_DIR OUT_DIR GRADE` creates the native records from pinned inputs. The common calibrated geometry converter creates transport.tsv. Inverse command: `inverse_transport GAMMA CALIBRATION_LOG NATIVE_DIR TRANSPORT_ROOT GRADE NATIVE_SHA TRANSPORT_SHA`. Grade archive hashes and inverse receipts are included.

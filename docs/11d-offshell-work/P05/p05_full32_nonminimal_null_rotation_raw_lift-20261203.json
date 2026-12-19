@@ -1,0 +1,79 @@
+{
+  "schema": "p05-full32-nonminimal-null-rotation-raw-lift-v1",
+  "bound_comparisons_sha256": {
+    "adynkra-11d-finite-koszul-comparison-20260913.md": "09d044edb61114e55e4ceaaced6f6f38f70a8d78a666c3523026b8e0b691e75b",
+    "adynkra-11d-source-pairing-degree-gate-20260913.md": "a1c9f8f5499761af0e909602b4fe4c2b964ebe11bf62d4ce626e3cfa4c7689d6",
+    "adynkra-11d-complete-curved-resolution-proof-20260912.md": "9fc2ee55335c948bb379775a850595263fcad313729dd711810481c65535c0a3"
+  },
+  "literal_spin_rotation": "(Gamma_(2)+Gamma_(7)) Gamma_k / 4",
+  "literal_vector_action": {
+    "k": {},
+    "ell": {
+      "e": 1
+    },
+    "e": {
+      "k": -1
+    }
+  },
+  "metric_powers_from_ell_tensor_ell": [
+    [
+      [
+        "ell",
+        "ell",
+        1
+      ]
+    ],
+    [
+      [
+        "e",
+        "ell",
+        1
+      ],
+      [
+        "ell",
+        "e",
+        1
+      ]
+    ],
+    [
+      [
+        "e",
+        "e",
+        2
+      ],
+      [
+        "ell",
+        "k",
+        -1
+      ],
+      [
+        "k",
+        "ell",
+        -1
+      ]
+    ],
+    [
+      [
+        "e",
+        "k",
+        -3
+      ],
+      [
+        "k",
+        "e",
+        -3
+      ]
+    ],
+    [
+      [
+        "k",
+        "k",
+        6
+      ]
+    ],
+    []
+  ],
+  "fourth_witness_coefficient": 6,
+  "third_power_kills_actual_metric_gauge": true,
+  "scope": "All U-of-raw-minimal-representative sections fail; no full-polynomial exclusion."
+}

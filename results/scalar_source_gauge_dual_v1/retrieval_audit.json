@@ -1,0 +1,79 @@
+{
+  "schema": "supersymmetry-certificate-retrieval-audit-v1",
+  "passed": true,
+  "report_sha256": "b61331d0f9fa804622b56198cea7a5629cf14a8b9755e654c4d6b46545acb343",
+  "binary_sha256": "64e3cb644c3960afbec57739ef9686b37b2129911166d20aab6c3493194a2364",
+  "verified_artifacts": [
+    {
+      "path": "cuda/scalar_source_gauge_dual.cu",
+      "sha256": "48daff9c09278059d8b784e354d4c0acaeffef1a54bc227d4a1daf1604a8b8bb"
+    },
+    {
+      "path": "scripts/run_scalar_source_gauge_dual.sh",
+      "sha256": "eaad2a5cd5f6b417d3c6af3dde8284348a7f83be0bcce60ba1ab72c7a24d953d"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/device_report.json",
+      "sha256": "24e4c82d957fa97fedd9084215941e7f3eeb9529f37dba33eb8f9ec8ebf03399"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/device_report.json.bin",
+      "sha256": "730f938dad0b0d4aca32384e6fae21306f99fdb3a72dc6044b9eb0ceaa8e7816"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/replay_report.json",
+      "sha256": "24e4c82d957fa97fedd9084215941e7f3eeb9529f37dba33eb8f9ec8ebf03399"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/replay_report.json.bin",
+      "sha256": "730f938dad0b0d4aca32384e6fae21306f99fdb3a72dc6044b9eb0ceaa8e7816"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/memcheck_report.json",
+      "sha256": "24e4c82d957fa97fedd9084215941e7f3eeb9529f37dba33eb8f9ec8ebf03399"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/memcheck.log",
+      "sha256": "e9a9df81c8d2631f197b344fd7dd6452bd9c17bcd49544ca64a49c58062da428"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/memcheck_report.json.bin",
+      "sha256": "730f938dad0b0d4aca32384e6fae21306f99fdb3a72dc6044b9eb0ceaa8e7816"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/solver_racecheck_report.json",
+      "sha256": "24e4c82d957fa97fedd9084215941e7f3eeb9529f37dba33eb8f9ec8ebf03399"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/solver_racecheck.log",
+      "sha256": "25dd843a7329fc84f6fcc9bf3a2f4f38cb6447a342a5e7b26a637d0d569dfa0b"
+    },
+    {
+      "path": "results/scalar_source_gauge_dual_v1/solver_racecheck_report.json.bin",
+      "sha256": "730f938dad0b0d4aca32384e6fae21306f99fdb3a72dc6044b9eb0ceaa8e7816"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    }
+  ],
+  "sanitizer": [
+    {
+      "tool": "memcheck",
+      "log_sha256": "e9a9df81c8d2631f197b344fd7dd6452bd9c17bcd49544ca64a49c58062da428",
+      "report_sha256": "24e4c82d957fa97fedd9084215941e7f3eeb9529f37dba33eb8f9ec8ebf03399",
+      "scope": "full replay"
+    },
+    {
+      "tool": "solver_racecheck",
+      "log_sha256": "25dd843a7329fc84f6fcc9bf3a2f4f38cb6447a342a5e7b26a637d0d569dfa0b",
+      "report_sha256": "24e4c82d957fa97fedd9084215941e7f3eeb9529f37dba33eb8f9ec8ebf03399",
+      "scope": "Full replay of all custom kernels; no vendor algebra kernels."
+    }
+  ],
+  "boundary": "Integrity and exact-replay audit. Mathematical scope remains the scope of each receipt and its accompanying proof."
+}

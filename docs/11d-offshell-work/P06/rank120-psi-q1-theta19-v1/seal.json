@@ -1,0 +1,33 @@
+{
+  "cuda_sha256": "2784efb6c36b71e6c3a9785b8ae8e95c40158a3ace19968c8d83348b6f9c45be",
+  "cuda_source": "cuda/p06_psi_q1_theta19_rank120_gauge_v1.cu",
+  "mode_sha256": {
+    "memcheck": "9dd9f5612547c68d229b47294f5416cac4cd56ca15504ea2a104ead43501dc5b",
+    "normal": "9dd9f5612547c68d229b47294f5416cac4cd56ca15504ea2a104ead43501dc5b",
+    "replay": "9dd9f5612547c68d229b47294f5416cac4cd56ca15504ea2a104ead43501dc5b",
+    "synccheck": "9dd9f5612547c68d229b47294f5416cac4cd56ca15504ea2a104ead43501dc5b"
+  },
+  "pbw_prerequisite_sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+  "remote_binary_sha256": "eee402356262a259692bba79deb03d332c3c26d9f1a8a13f33164d681ea0db49",
+  "result": {
+    "first_nonzero": 61987,
+    "image_max_abs": 660660,
+    "image_nonzero": 360,
+    "matrix_cells": 2400846,
+    "matrix_checks": 2400846,
+    "max_block": 222,
+    "old_pivot_cell_values": [
+      -94380,
+      -330330
+    ],
+    "passed": true,
+    "raw_max_abs": 5005,
+    "raw_nonzero": 32768,
+    "schema": "p06-psi-q1-theta19-rank120-gauge-highest-v1",
+    "scope": "Ambient Fhat120 on the correctly graded theta19 first-derivative spinor gauge-highest source. No combined psi Ward or constrained-source result."
+  },
+  "sanitizers_zero_errors": true,
+  "schema": "p06-psi-q1-rank120-image-seal-v1",
+  "source_payload": "actual-image-psi-q1-theta19-gauge-highest.bin",
+  "source_sha256": "c173b608b5d4832d517a7fcd60bce99e3f7d84becc81f005740063e47c439af5"
+}

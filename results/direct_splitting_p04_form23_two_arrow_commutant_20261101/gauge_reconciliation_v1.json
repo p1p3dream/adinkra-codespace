@@ -1,0 +1,54 @@
+{
+  "boundary": "The full ten-copy minimal gauge cycle does not certify old-boson-to-auxiliary or auxiliary-to-auxiliary closure, other gauge presentations, or a physical quotient projector.",
+  "candidate_solution_sha256": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+  "consequence": "The form3-only return defect is real, but other auxiliary irreps cancel it on these two cells in the full ten-copy solution. The archived independent audit establishes all 10,485,760 transverse cells vanish. The restricted determinant is diagnostic, not a no-gauge-descent obstruction for the complete candidate.",
+  "full_tencopy_audit_sha256": "27e350062301b48dd010f6c6ab47d1fcba89196df934e696832ab24fceedb24e",
+  "legacy_gate_script_sha256": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa",
+  "passed": true,
+  "restricted_canary_sha256": "6dc6cfa4c019abef928878d2f8ffa0e9715da9d12376b97a82701d4c07c1d798",
+  "rows": [
+    {
+      "cell": [
+        0,
+        0,
+        14,
+        1,
+        14
+      ],
+      "denominator": 38720,
+      "per_irrep_integer_numerator": {
+        "form0": 0,
+        "form1": -104544,
+        "form2": -38720,
+        "form3": -406560,
+        "hook1": 0,
+        "hook2": 511104,
+        "hook3": 38720
+      },
+      "sum": 0
+    },
+    {
+      "cell": [
+        0,
+        0,
+        14,
+        3,
+        16
+      ],
+      "denominator": 38720,
+      "per_irrep_integer_numerator": {
+        "form0": 0,
+        "form1": 104544,
+        "form2": 38720,
+        "form3": -58080,
+        "hook1": 0,
+        "hook2": -46464,
+        "hook3": -38720
+      },
+      "sum": 0
+    }
+  ],
+  "schema": "direct-splitting-p04-gauge-interface-reconciliation-v1",
+  "script_sha256": "b53b459923b743c2fa298b4829582deda49af8fef784c268b74edb8a4b511730",
+  "selected_old_Lambda12_bilinear": "(beta,gauge_spin)=(0,14) gives (C Gamma_12)=+1; the old-gauge Lambda_12 has an extra minus sign in the typed A3 chain"
+}

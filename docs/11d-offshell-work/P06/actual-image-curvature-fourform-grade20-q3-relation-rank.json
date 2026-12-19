@@ -1,0 +1,242 @@
+{
+  "schema": "p06-grade20-q3-old-relation-rank-v1",
+  "passed": true,
+  "q3_channels": {
+    "00100": 1,
+    "20100": 1
+  },
+  "domain_irrep_multiplicities": {
+    "00100": 1,
+    "20100": 1
+  },
+  "target_theta26_irrep_multiplicities": {
+    "00100": 1,
+    "20100": 1
+  },
+  "20100_doubled_highest_weight": [
+    6,
+    2,
+    2,
+    0,
+    0
+  ],
+  "20100_weight_columns": [
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        10
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        7
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        4,
+        6
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        9
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        3,
+        7
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        4,
+        6
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        8
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        3,
+        7
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        4,
+        6
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        2,
+        6
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        1,
+        2,
+        5
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        1,
+        2,
+        4
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        7
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ]
+  ],
+  "raising_rows_by_root": [
+    3,
+    3,
+    1,
+    5,
+    5
+  ],
+  "raising_rank": 13,
+  "highest_nullity": 1,
+  "highest_vector": [
+    "1",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1/2",
+    "1",
+    "1"
+  ],
+  "20100_pointwise_diagnostic": "A=p wedge n wedge v2 wedge v3 is in the extra 36-dimensional pointwise null ker P_G but not in the specialization of regular ker i_p. Its nonzero highest projection is retained only as a rejected descent diagnostic.",
+  "20100_regular_kernel_valid_for_pointwise_sample": false,
+  "20100_regular_relation_result": "The regular nonnull kernel is Spin10 transverse Lambda4=210. B5 20100 branches without 210 because interlacing lambda4=0<mu4=1. Hence its equivariant source map annihilates the regular kernel and descends through intrinsic P_G by polynomial density.",
+  "20100_schur_step": "Source and theta26 target each contain one 20100, so their nonzero equivariant embedding remains a genuine new intrinsic G4 channel.",
+  "00100_result": "p\u00b2 i_p A = i_p P_G A by i_p\u00b2=0; source-level relation-compatible, already a P_G composition",
+  "effective_q3_source_level_descending_dimension": 2,
+  "scope": "Complete q3 theta26 regular-kernel descent test. The mixed pointwise-null sample is not an intrinsic relation. C_sigma and image-only relation descent remain separate.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-parameter-inventory.json": "419319e540e9481d01eefe882a3099ad67f866d0228d1d016eb790aa46595e17"
+  }
+}

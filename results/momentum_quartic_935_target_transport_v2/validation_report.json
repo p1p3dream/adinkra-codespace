@@ -1,0 +1,70 @@
+{
+  "schema": "momentum-quartic-935-target-transport-validation-v2",
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 5.582739540026523,
+      "report_sha256": "40486be9bb572c72a5d46f8b0179803d40a49f9af67c6e7bdfa52f9fc677a4db",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 1.083421395975165,
+      "report_sha256": "40486be9bb572c72a5d46f8b0179803d40a49f9af67c6e7bdfa52f9fc677a4db",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840"
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.42016367497853935,
+      "report_sha256": "40486be9bb572c72a5d46f8b0179803d40a49f9af67c6e7bdfa52f9fc677a4db",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.41898629697971046,
+      "report_sha256": "40486be9bb572c72a5d46f8b0179803d40a49f9af67c6e7bdfa52f9fc677a4db",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "b92510d471176cce0f20c4d2e81a84fce77d05a0332ebe2cf60931ec847e9840"
+    }
+  ],
+  "source_and_dependency_hashes": {
+    "cuda/momentum_quartic_935_target_transport_v2.cu": "cbc6b81062fd5a8099f6e7e128e75b66198a2a9bfc5e159a5224467a96381021",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61",
+    "docs/constrained-construction-momentum-quartic-935-source-target-frozen-gate-20260913.md": "dc4fa7032ad7bfae2aeedc43c4ed9dd62ebae02a183e0fc0853e76f06c5221e3",
+    "results/constrained_construction_charge_dual32_v1/normal.json.bin": "d10f0f88760951c7a9a027794472e9b77c5ea442beb04bbf48d3e86d481d60bb",
+    "results/constrained_construction_charge_dual32_v1/sealed_report.json": "3bdae8a7d446be4c9ddc9e77f3e15ec6cbb2972db9a75e74b936d4aea1cd3f9c",
+    "results/constrained_construction_regular_cyclic_source_bridge_v1/sealed_report.json": "f60e0f05db0da65bf9e6258778984b26fc293addbbe5a6f27c8e5803505d64c4",
+    "results/graviton_repair_target_seeds_v1/device.json.bin": "82d35901dc77cfda838a914874f757d88ba40cca61fe282415cb4aee8707c025",
+    "results/graviton_repair_target_seeds_v1/sealed_report.json": "5df6a9fc11ede5946b76706a2095b3473609a0671a4ee74bf5a36b0acade12bc",
+    "results/momentum_quartic_935_source_action_gpu_v2/normal.json.bin": "7f9dc55bf0dd6d1aa75b8d04e5a85d6fb85dcecc7c977d29351bb725bbf2d930",
+    "results/momentum_quartic_935_source_action_gpu_v2/sealed_report.json": "e5e326ee8f2004d8966b4396c9ab72ba471197a13ba055e9cda69a36c1a666e0",
+    "scripts/run_momentum_quartic_935_target_transport_v2.py": "99c985f98b8f5882082f2cef1c97c74d25fcb1371a9d4dc5819b1c466f082117"
+  },
+  "bad": 0,
+  "C_literal_checks": 1024,
+  "source_rank_prime_1000000007": 935,
+  "source_rank_prime_1000000009": 935,
+  "primary_paths": 935,
+  "alternate_edge_paths": 4675,
+  "max_primary_depth": 40,
+  "single_particle_action_checks": 320,
+  "primary_path_transport_checks": 29920,
+  "alternate_path_transport_checks": 149600,
+  "transported_seed_terms": 198,
+  "transported_seed_max_abs": 7,
+  "simple_action_max_abs": 7,
+  "seed_simple_action_route_checks": 10,
+  "corrected_highest_checks": 5,
+  "negative_controls": 4,
+  "source_D_action": "rho_D=Lambda8(C) rho_formal Lambda8(C)^-1",
+  "simple_action_coefficient_bound": 56,
+  "primary_descendant_strict_bit_bound": 123,
+  "alternate_descendant_strict_bit_bound": 126,
+  "dense_ambient_allocated": false,
+  "normalization_joined": false,
+  "source_target_joined": false
+}

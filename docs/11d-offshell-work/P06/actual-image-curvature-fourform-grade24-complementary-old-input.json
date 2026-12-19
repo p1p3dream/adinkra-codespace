@@ -1,0 +1,47 @@
+{
+  "beta_first_nonzero": [
+    86,
+    -960,
+    0
+  ],
+  "beta_hits": 30,
+  "beta_nonzero_components": 8,
+  "beta_word_checks": 46592,
+  "inference": "The old physical input also has a nonzero intrinsic scalar/84 overlap, but this does not repair the same map's nonzero image on the old gauge relation. The map still cannot descend to Pbar.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-full-hom-positive.json": "14e09030d0fc2867e1ce2139033cbe3c6ca6b4ecfcdad86cb7e7b72f69c2ca40",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/constrained_construction_scalar14_image_generator_v1/normal.json": "023d7fe36314d8dbb2c588bd3f9916acf4c39f3e6460a7ea5022e4bbf8b31ef8",
+    "results/constrained_construction_weyl_theta22_overlap_v2/preflight.json.bin": "aada604fdd7453de3a56d757d6688e47c56b1f27cc6d3b5b860762845e8cfd9c",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "leading_scalar_source": "-5 (L\u00b2/2!) Z3(B), the q1 piece at s=0",
+  "new_source_radical_degrees": {
+    "q0": 5,
+    "q1": 3,
+    "q2b": 1
+  },
+  "null_momentum": "p=v1, g(v1,w1)=1/2",
+  "old_gauge_parameter": "A=p wedge B, P_G(A)=0, from the separate gauge-obstruction receipt",
+  "old_physical_parameter": "A'=w1 wedge B, B=v2 wedge v3 wedge v4; i_p A'=B/2 and P_G(A')=p wedge B/2 nonzero",
+  "passed": true,
+  "physical_right_factor_support": [
+    [
+      48,
+      0,
+      15360
+    ],
+    [
+      95,
+      0,
+      15360
+    ],
+    [
+      118,
+      0,
+      15360
+    ]
+  ],
+  "schema": "p06-curvature-fourform-grade24-complementary-old-input-v1",
+  "scope": "One complementary null input and its scalar Morita component only. No full selector membership or full-image 9-jet is claimed."
+}

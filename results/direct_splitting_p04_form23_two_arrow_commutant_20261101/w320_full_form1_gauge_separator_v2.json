@@ -1,0 +1,41 @@
+{
+  "archived_full_tencopy_gauge_input": "Q_beta0 K_psi(e0) epsilon0; its form1 copy1 axis10 component is +1",
+  "boundary": "The archived full ten-copy auxiliary gauge input has nonzero components in other irreps. Allowing their auxiliary-to-W sources can cancel the selected gauge-return row without changing the form1 reverse input. Other new fermions, modified old/auxiliary arrows or gauge presentations can also evade. No full ten-copy no-go or irreducibility claim follows.",
+  "consequence": "In a fixed-old-KA trial with one or more W320 copies, unique constant W320-to-A3 return and auxiliary-to-W sources restricted to form1, enforcing that W gauge images return only to old A3 gauge forces the W320 reverse contribution to vanish on this spatial row. But archived old BF Y is -81/5 there. The form1-only W320 repair is incompatible with this necessary gauge-return equation.",
+  "exact_relation": "reverse row = -2 times spatial gauge-return row on all six raw orders, hence on complete Hom(form1,W320)",
+  "form1_to_W_source": "all six raw projected Clifford orders spanning the complete two-dimensional degree-one Hom(form1,W320)",
+  "gauge_return_six_order_row": [
+    "12/11",
+    "-6/11",
+    "-12/11",
+    "6/11",
+    "0",
+    "0"
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_reverse_spatial_full_v2.json": "f96affd9e59353e30ddd7edbc692ebd810ee3d306dda8a0c4788a9cfb159165f",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_two_cross_normalization_v1.json": "3ab5791606d4d483950c4ec327fd5c918d4c563b9869eab799caef9d945a549f",
+    "scripts/offshell11/direct_splitting_p04_w320_full_form1_gauge_separator_v2.py": "97d04c18b75bb0c2a7c57bbc8752aa619a7c886fac8598d11e97bf37a5fe4b30",
+    "scripts/offshell11/p04_aux_form_degree01_screen.py": "4949868c68f9e1ca7491ea3ce070d3e6c5e2c5eea4c45b452fbed921e79de65d",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa",
+    "scripts/offshell11/p04_w320_form_multiblock_gauge.py": "f0f900e605bf3f3e9b36b807b368ef9ca256002240130b75be4b4b8de5fa9572"
+  },
+  "momentum": "e0",
+  "mutation": "Adding +1 to the first reverse W320 row entry breaks its equality to -2 times the gauge row.",
+  "old_reverse_value": "-81/5",
+  "passed": true,
+  "reverse_six_order_row": [
+    "-24/11",
+    "12/11",
+    "24/11",
+    "-12/11",
+    "0",
+    "0"
+  ],
+  "schema": "direct-splitting-p04-w320-full-form1-gauge-separator-v2",
+  "spatial_gauge_return_row": "BF_W charge2 to old A3 triple (2,3,9), boson152",
+  "symmetric_reverse_cross_row": "charges (0,0), form1 copy1 axis2 to old A3 triple (3,4,5), boson175"
+}

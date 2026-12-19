@@ -1,0 +1,105 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_joint_raw87_separator_v1.json": "22dbff7233912b5fb483a78c94ba013e6b44f908ba2704d0a2390e96a13937ca",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_joint_selected_gauge_preflight_31744_v1.json": "d7482411f9e39ac3ee704e18d713193d9d99e8740a7a5e2ee1725d60a69793ac",
+    "scripts/offshell11/direct_p04_w320_mixed_joint_gauge_rows_replay_v1.py": "edaa6397488504f6ec5e276184366c715a35a1a6540850ebd6d918e1acfe6544",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "charge_tuple": [
+        1,
+        0,
+        15
+      ],
+      "descriptor": "seed:12",
+      "nonzero_source_cells": 36,
+      "rhs": 0,
+      "row_sha256": "67f3eb0b3a7f13612440e5004630b465b8243207a8f74410c2f75d9c0e3faec6"
+    },
+    {
+      "charge_tuple": [
+        0,
+        2,
+        12
+      ],
+      "descriptor": "seed:9",
+      "nonzero_source_cells": 36,
+      "rhs": 0,
+      "row_sha256": "1ae4c425cb9157ff8adeb9bbb3bf4da9c2e8c2d6b6829d3a9a3079c982df2076"
+    },
+    {
+      "charge_tuple": [
+        0,
+        18,
+        28
+      ],
+      "descriptor": "seed:11",
+      "nonzero_source_cells": 36,
+      "rhs": 0,
+      "row_sha256": "13528cb74ab4e5b85e1d87c6ccbed779b83a794f084ef38aac41348f74aaa875"
+    },
+    {
+      "charge_tuple": [
+        0,
+        0,
+        14
+      ],
+      "descriptor": "seed:8",
+      "nonzero_source_cells": 36,
+      "rhs": 0,
+      "row_sha256": "e140519806f09c60a3d6f26c597e8420a563d68062332b2ce78b6744c0a1311f"
+    },
+    {
+      "charge_tuple": [
+        1,
+        18,
+        29
+      ],
+      "descriptor": "seed:15",
+      "nonzero_source_cells": 36,
+      "rhs": 0,
+      "row_sha256": "b39a689a8ae9a329568f0b5ce2c8d303ca869b1a90651858a02d6ded8acb7e8a"
+    },
+    {
+      "charge_tuple": [
+        1,
+        2,
+        13
+      ],
+      "descriptor": "seed:13",
+      "nonzero_source_cells": 36,
+      "rhs": 0,
+      "row_sha256": "2225bb0886655694bb7861a197c3d70ee611245aead4be81713d7cc477d05f1c"
+    },
+    {
+      "charge_tuple": [
+        17,
+        0,
+        31
+      ],
+      "descriptor": "seed:17",
+      "nonzero_source_cells": 44,
+      "rhs": -1372140,
+      "row_sha256": "4d9ac4641a987f05a7120ab9ea0097afc11843b7241c880795c3a9153ea2f17b"
+    },
+    {
+      "charge_tuple": [
+        1,
+        16,
+        31
+      ],
+      "descriptor": "seed:14",
+      "nonzero_source_cells": 36,
+      "rhs": 0,
+      "row_sha256": "fae97334dd2fecbeca16f68080d2f2af9650b23b4427bc2dab7df5fcb3f524c1"
+    }
+  ],
+  "schema": "direct-p04-w320-mixed-joint-gauge-rows-replay-v1",
+  "scope": "Full 87-column replay of the eight gauge rows in the exact separator from pinned source routines and archived BF bytes. This is a separate assembly, not an independent implementation of all underlying Clifford and hook primitives.",
+  "selected_gauge_rows_rebuilt": 8
+}

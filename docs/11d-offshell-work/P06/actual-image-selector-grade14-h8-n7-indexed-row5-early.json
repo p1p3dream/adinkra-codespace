@@ -1,0 +1,50 @@
+{
+  "all_scanned_target_weight_rows_zero": true,
+  "entries": [
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "44x44",
+      "target_weight_columns_scanned_until_first_hit": 24770,
+      "unit_input": 54817,
+      "unit_output": 26898
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "44x84",
+      "target_weight_columns_scanned_until_first_hit": 47835,
+      "unit_input": 54817,
+      "unit_output": 26898
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "84x44",
+      "target_weight_columns_scanned_until_first_hit": 47835,
+      "unit_input": 54817,
+      "unit_output": 26898
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "84x84",
+      "target_weight_columns_scanned_until_first_hit": 91077,
+      "unit_input": 54817,
+      "unit_output": 26898
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x128",
+      "target_weight_columns_scanned_until_first_hit": 266226,
+      "unit_input": 54817,
+      "unit_output": 26898
+    }
+  ],
+  "input_sha256": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/physical_null_graviton_arrow_v1/device_report.json.bin": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378"
+  },
+  "max_columns_per_sector": 500000,
+  "passed": true,
+  "row": 5,
+  "schema": "p06-selector-grade14-h8-n7-indexed-row-early-v1",
+  "scope": "Exact stop-on-first-hit N7 raw target-weight row scan for grade14 h8. A raw hit only defeats the universal vanishing shortcut; zero requires separate full count and positive-control audits. N3/N1 correction sectors and selector remain separate."
+}

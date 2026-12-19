@@ -1,0 +1,99 @@
+{
+  "Hom_bounds": "B5 character gives one constant W320-to-A3 return and two momentum-linear form1-to-W320 sources. Six raw projected Clifford orders span the latter because their displayed rows have rank two.",
+  "boundary": "This is a fixed-old-law, fixed-auxiliary-Y, W320-only reverse-cross obstruction. A new S32 or W1408 fermion, modified old/auxiliary arrows, different gauge presentation or additional derivative order can evade it. It does not rule out an enlarged full supersymmetry module or establish irreducibility.",
+  "candidate_rank_two_minor": "60/121",
+  "candidate_six_order_dual_responses": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "consequence": "For frozen old BF and archived auxiliary form1 Y, no combination of any number of W320 copies with arbitrary Lorentz-equivariant degree-one form1-to-W320 sources and constant W320-to-old-A3 returns can cancel either form1 copy's reverse cross on this spatial old-A3 quotient. The three-row dual annihilates the complete W320 correction class but not the old residual.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "scripts/offshell11/direct_splitting_p04_w320_reverse_spatial_separator.py": "850611c78267896ccfa085ac171e0c89b7a2891df72884a5ccbda448690102f6",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa",
+    "scripts/offshell11/p04_w320_form_multiblock_gauge.py": "f0f900e605bf3f3e9b36b807b368ef9ca256002240130b75be4b4b8de5fa9572"
+  },
+  "momentum": "e0",
+  "mutation": "Adding +1 to any third-row candidate entry changes its dual response from zero to +1.",
+  "old_A3_target": "three spatial triples (1,2,3) and (2,4,10), all outside K_A=p wedge Lambda2",
+  "old_copy0_and_copy1_dual_responses": [
+    "162/5",
+    "-567/100"
+  ],
+  "passed": true,
+  "schema": "direct-splitting-p04-w320-reverse-spatial-separator-v1",
+  "target_dual": [
+    "11/5",
+    "6/5",
+    "1"
+  ],
+  "three_rows": [
+    {
+      "input": [
+        0,
+        0,
+        1,
+        111
+      ],
+      "old_form1_copy0_and_copy1": [
+        "0",
+        "81/20"
+      ],
+      "projected_six_raw_orders": [
+        "0",
+        "6/11",
+        "0",
+        "6/11",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": [
+        0,
+        1,
+        1,
+        111
+      ],
+      "old_form1_copy0_and_copy1": [
+        "27",
+        "-27/5"
+      ],
+      "projected_six_raw_orders": [
+        "10/11",
+        "-16/11",
+        "-10/11",
+        "-6/11",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": [
+        0,
+        1,
+        23,
+        159
+      ],
+      "old_form1_copy0_and_copy1": [
+        "0",
+        "-81/10"
+      ],
+      "projected_six_raw_orders": [
+        "-12/11",
+        "6/11",
+        "12/11",
+        "-6/11",
+        "0",
+        "0"
+      ]
+    }
+  ]
+}

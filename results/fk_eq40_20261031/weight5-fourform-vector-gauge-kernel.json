@@ -1,0 +1,269 @@
+{
+  "bare_curvature_rank": 7,
+  "boundary": "These four independent regular higher-band closed operators pass only this vector gauge trial. They have weight 5, not the missing weight-3 physical curvature. No gravitino descendant, full target K, physical normalization, or decisive physical 77-column solve follows.",
+  "checked_file_sha256": {
+    "cuda/fk_weight5_fourform_v1.cu": "ebae3d75efe4a7d0636b203453c23929b48d540d419a3d9ba68e448c9d69768d",
+    "results/fk_eq40_20261031/vector-hook-fourform-gate.json": "ecfa785e657749a6e04ddf3d779a4b0a6311333f9cb4f21c6ec226be7dc18d07",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/gauge-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/gauge-memcheck.txt": "496077313c2d24ee26f318cd17a37df7c7074e1353d296255c2091ca76e19798",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/gauge-pbw-mutant.txt": "e15a75cc7786f4bd74698bc6f7821560cebaa375f5192c1219101dbfd853a7f5",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/gauge-racecheck.log": "91dbb142f8feb8786cd6fde6ac035e816b67db14e4b7b400a01386ec106b75c4",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/gauge-racecheck.txt": "496077313c2d24ee26f318cd17a37df7c7074e1353d296255c2091ca76e19798",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/gauge-replay.txt": "496077313c2d24ee26f318cd17a37df7c7074e1353d296255c2091ca76e19798",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/gauge-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/gauge-synccheck.txt": "496077313c2d24ee26f318cd17a37df7c7074e1353d296255c2091ca76e19798",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/gauge.txt": "496077313c2d24ee26f318cd17a37df7c7074e1353d296255c2091ca76e19798",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/sketch-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/sketch-memcheck.txt": "2d688f0da571070ef7e67a62533c1cb5eada73208c0b96ba7527fb7b4c8b5e18",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/sketch-replay.txt": "2d688f0da571070ef7e67a62533c1cb5eada73208c0b96ba7527fb7b4c8b5e18",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/sketch.txt": "2d688f0da571070ef7e67a62533c1cb5eada73208c0b96ba7527fb7b4c8b5e18",
+    "results/fk_eq40_20261031/weight5-fourform-gpu/template-index.json": "fbadea310b97a206db7a190a772d6b3e13933ede037effd0e0e22c97a6f9fa8f",
+    "scripts/fk/seal_weight5_fourform_gate.py": "e13c06fb4fcb26d52a1ab00fd24bb0934335f665fc87e63585532768cf3a0771",
+    "scripts/fk/weight5_fourform_templates.py": "bb7a3b9a7f2b3ee31a8d1299a614fd1366017c6763c5fd731c2f248ba1cc12fd"
+  },
+  "closed_curvature_kernel_dimension_in_trial": 4,
+  "column_ids": [
+    0,
+    3,
+    4,
+    6,
+    51,
+    53,
+    54,
+    56
+  ],
+  "column_order": "4 H_D3, 3 H_qD, 1 (i/2) Psi_D2",
+  "complete_formal_rows_in_this_component": 1945482,
+  "coverage": "All PBW orders and formal momenta at the selected four-form component are streamed on all eleven relative-variance vector parameter columns. Irreducibility of Lambda4 over the complexified Lorentz group and equivariance of tensor contractions lift that component identity to all components. The rephasing leaves the kernel dimension invariant.",
+  "cuda_binary_sha256": "f51ac7ba914f9d44091a2f869363b094c3aa0dae27dd977d6ef730940fad020d",
+  "cuda_sm": "89",
+  "curvature_quotient_proof": "At potential weight 3 the Koszul kernel is q wedge B2 with B2 in the unique constant-in-q first-D H to Lambda2 Hom. Candidate 51 is a nonzero element of this line (it contains the explicit q wedge factor). The four other kernel vectors are independent modulo that line.",
+  "exact_gauge_rank": 3,
+  "gauge_entry_peaks": [
+    96,
+    1024,
+    23552,
+    46080,
+    0,
+    192,
+    512,
+    22
+  ],
+  "gauge_exact_gram": [
+    [
+      11943936,
+      8110080,
+      -21086208,
+      -60604416,
+      0,
+      -4165632,
+      -700416,
+      -743424
+    ],
+    [
+      8110080,
+      43270144,
+      -684081152,
+      1161216000,
+      0,
+      11292672,
+      15921152,
+      1013760
+    ],
+    [
+      -21086208,
+      -684081152,
+      15915827200,
+      -31217467392,
+      0,
+      -101437440,
+      -339570688,
+      4933632
+    ],
+    [
+      -60604416,
+      1161216000,
+      -31217467392,
+      63589072896,
+      0,
+      116600832,
+      650612736,
+      -24262656
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -4165632,
+      11292672,
+      -101437440,
+      116600832,
+      0,
+      11750400,
+      4604928,
+      1909248
+    ],
+    [
+      -700416,
+      15921152,
+      -339570688,
+      650612736,
+      0,
+      4604928,
+      7785472,
+      321024
+    ],
+    [
+      -743424,
+      1013760,
+      4933632,
+      -24262656,
+      0,
+      1909248,
+      321024,
+      340736
+    ]
+  ],
+  "gauge_trial": "relative dual projector and delta Psi=p(Xi)/11; use q=i*p/2 and an overall gauge multiply 11; use q wedge A for curvature",
+  "hook_potential_descendant_dimensions_p_then_D2": {
+    "2": [
+      0,
+      1
+    ],
+    "5": [
+      0,
+      2
+    ]
+  },
+  "identically_zero_curvature_potential_line": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "input_sha256": "4cc19b6b19d82987e5115c700bd55151be01de02a5e3fe9d245f193c0547ee54",
+  "literal_template_records": 56064,
+  "passed": true,
+  "pattern_count": 57,
+  "physical_FK_completed": false,
+  "potential_kernel_dimension": 5,
+  "potential_rank": 8,
+  "primitive_independent_curvature_representatives": [
+    [
+      2,
+      25,
+      5,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      464,
+      -481,
+      -17,
+      0,
+      0,
+      480,
+      0,
+      0
+    ],
+    [
+      18,
+      -17,
+      1,
+      0,
+      0,
+      0,
+      80,
+      0
+    ],
+    [
+      242,
+      -253,
+      -11,
+      0,
+      0,
+      0,
+      0,
+      1440
+    ]
+  ],
+  "primitive_potential_kernel_basis": [
+    [
+      2,
+      25,
+      5,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      464,
+      -481,
+      -17,
+      0,
+      0,
+      480,
+      0,
+      0
+    ],
+    [
+      18,
+      -17,
+      1,
+      0,
+      0,
+      0,
+      80,
+      0
+    ],
+    [
+      242,
+      -253,
+      -11,
+      0,
+      0,
+      0,
+      0,
+      1440
+    ]
+  ],
+  "remaining_outside_hook_potential_descendants": {
+    "dimension_lower_bound": 1,
+    "witness": "The fourth curvature representative has coefficient 1440 of the scalar candidate. With H=0 and an independent Psi jet its curvature is nonzero. X2 and X5 are both zero on H=0, so this curvature is not d of a weight-3 potential that factors through just the two hooks."
+  },
+  "schema": "fk-weight5-fourform-vector-gauge-kernel-v1",
+  "sketch_bucket_atomic_sum_bound": 66232320,
+  "source_sha256": "ebae3d75efe4a7d0636b203453c23929b48d540d419a3d9ba68e448c9d69768d",
+  "tested_curvature_component": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

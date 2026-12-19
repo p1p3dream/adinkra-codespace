@@ -1,0 +1,27 @@
+{
+  "schema": "p05-full32-cartan-offline-finite-chain-v1",
+  "spin_chart_receipt_sha256": "5da66e4a2c2e466463afe938d13b6bb998bae87a70c34e3f6c2fa318a2d0b8ba",
+  "degree_checks": {
+    "field": {
+      "lowest_count": 4,
+      "highest_count": 6,
+      "rotation_entries_lowering_count": 34,
+      "radical_entries_lowering_count": 320,
+      "left_active_action_preserves_count": true,
+      "raw_relative_nilpotence_exponent_at_most": 3
+    },
+    "parameter": {
+      "lowest_count": 1,
+      "highest_count": 3,
+      "rotation_entries_lowering_count": 34,
+      "radical_entries_lowering_count": 320,
+      "left_active_action_preserves_count": true,
+      "raw_relative_nilpotence_exponent_at_most": 3
+    }
+  },
+  "raw_spin_derivation_bound_in_relevant_ghosts": 36,
+  "mixed_word_telescoping_pairs_checked": 108,
+  "finite_chain_homotopy": "B_fin=sum (-1)^(i+j+1)/(i+j+1)! N_B^i B_raw n_L^j",
+  "exact_readout": "pi(P_U x - partial(lift B_fin) l) = f exp(-n_L) l",
+  "scope": "Finite exact at the selected null overlap only; no regular finite overlap descent."
+}

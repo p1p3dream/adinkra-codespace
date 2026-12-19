@@ -1,0 +1,598 @@
+{
+  "all_full_tensor_target_basis_residuals_zero": true,
+  "boundary": "Complete first-s radical contraction block from degree three to two in pinned highest bases. Integral coevaluation normalization, remaining bands, Fhat readout, and odd16 block remain open.",
+  "input_sha256": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_even_factor_36_84_physical_v1.json": "3f5cc60d424da9ba25e49e4c454f0df44df66016ff1669c522f67e9f84aa64d3",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_degree2_84_first_dvr_k2_affine_v1.json": "09ec1e36bb61dbd8a360d9384bb65c3957c5dd9fac022a34764fb2dce88e75bd",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_degree3_scalar_kernel_basis_v1.json": "ae471a3733b846ce4fd0415a992c2cb5104ba99a13217b619ce73381d1f28d24",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_radical_dvr_clifford_rule_v1.json": "1666f5b121eb6fbc081726ec16947d264d95d39c2ddf6d01db6d90ffd6a00f24",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_band_index_v1.json": "0d85d3fbe76a18b0006f3e92635fe7c5212ea4f5cd25ca2a241347ec622d5538",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k3_v1.json": "4871445da38286577ad223e7fa83e110b59cd12a7870b76a46468256ef6274b4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k3_v1.json.gz": "64c6c03ec6ad7f63cb10dd8c3aa6f6f1ac74097f134b90abc5324a9333746328",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k2_v1.json": "677f1216f95ec24eb6a449a6f25abc7403db044fbd19a473fa0869fdeabde504",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_full_scalar_contraction_k3_k2_v1.py": "f3193e8003600b0e6604d73ec57c4f84a81c0f26063527425eeaa6ba75353cf7",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_gamma_trace_identity_v1.py": "14cf9be6429c4fd19d58a7b32a8cdef44a617a4e9d00bf065ac3554628b63009",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_source_spinor_factor_physical_v1.py": "5ca2a55cab2397a7a53f1214f113c23bc1633ac63ef8bca7d43fe4f5803a8941"
+  },
+  "max_abs_output_cell": 152040,
+  "passed": true,
+  "schema": "coupled-vector-320-full-scalar-contraction-k3-k2-v1",
+  "shape": [
+    16,
+    19
+  ],
+  "source_column_coordinates_by_radical_type": [
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          804,
+          0,
+          -1416,
+          0,
+          0,
+          2192,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          -88,
+          0,
+          -44,
+          0,
+          0,
+          88,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 192,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          -3300,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 112,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          2684,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          0,
+          1004,
+          0,
+          1560,
+          0,
+          0,
+          -900,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          0,
+          -6,
+          0,
+          -188,
+          0,
+          0,
+          122,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          864,
+          0,
+          480,
+          0,
+          0,
+          1316,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          -62,
+          0,
+          96,
+          0,
+          0,
+          294,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          1200,
+          0,
+          960,
+          0,
+          0,
+          -5200,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          264,
+          0,
+          0,
+          0,
+          0,
+          -440,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 192,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          660,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 112,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          -2860,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          0,
+          -2260,
+          0,
+          -840,
+          0,
+          0,
+          180,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          0,
+          -34,
+          0,
+          20,
+          0,
+          0,
+          -130,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          -180,
+          0,
+          -408,
+          0,
+          0,
+          868,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          34,
+          0,
+          -20,
+          0,
+          0,
+          -42,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          -1056,
+          0,
+          0,
+          0,
+          0,
+          -880,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 808,
+        "numerator": [
+          -88,
+          0,
+          0,
+          0,
+          0,
+          88,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1056,
+        "numerator": [
+          0,
+          24,
+          0,
+          -16,
+          0,
+          0,
+          -72,
+          0
+        ]
+      },
+      {
+        "denominator": 3,
+        "highest_contracted_tensor_nonzero_cells": 616,
+        "numerator": [
+          0,
+          -4,
+          0,
+          -8,
+          0,
+          0,
+          -36,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 192,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          -88,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 112,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          -88,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          -1020,
+          0,
+          -8340,
+          0,
+          0,
+          8160,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          498,
+          0,
+          4890,
+          0,
+          0,
+          -6000,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 192,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          -2508,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 112,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          -17820,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          0,
+          1416,
+          0,
+          1740,
+          0,
+          0,
+          -684,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          0,
+          -508,
+          0,
+          1690,
+          0,
+          0,
+          -810,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          -1460,
+          0,
+          -860,
+          0,
+          0,
+          -2400,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 3,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          -398,
+          0,
+          -70,
+          0,
+          0,
+          -2160,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 192,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          8580,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 112,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          5940,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          0,
+          -120,
+          0,
+          2940,
+          0,
+          0,
+          2340,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          0,
+          -652,
+          0,
+          610,
+          0,
+          0,
+          270,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          3300,
+          0,
+          -3300,
+          0,
+          0,
+          9240,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          198,
+          0,
+          1650,
+          0,
+          0,
+          -4620,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 3,
+        "highest_contracted_tensor_nonzero_cells": 1312,
+        "numerator": [
+          40,
+          0,
+          -56,
+          0,
+          0,
+          -144,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 9,
+        "highest_contracted_tensor_nonzero_cells": 856,
+        "numerator": [
+          -4,
+          0,
+          -140,
+          0,
+          0,
+          -360,
+          0,
+          0
+        ]
+      }
+    ]
+  ],
+  "two_archived_homogeneous_dvr_defect_replays": true
+}

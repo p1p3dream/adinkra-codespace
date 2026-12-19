@@ -117,6 +117,150 @@ fn is_diagonal_not_scalar(m: &SignedPerm) -> bool {
     is_diagonal && has_plus && has_minus
 }
 
+/// The 3 distinct Garden-preserving conjugated representations found by the
+/// census scan. Each is produced by conjugating the CLS L-matrices by one or
+/// more of the 9 bucket-1 G-matrices (G * L_I * G^{-1}). All 3 are verified
+/// signed permutations satisfying transpose-Garden at dim 12.
+///
+/// Source: scripts/lever_a/garden_presentation_scan.py, exact Fraction
+/// arithmetic over all 4,077 stored census representatives.
+pub fn cls_conjugated_reps() -> Vec<crate::lr_matrix::AdinkraRep> {
+    vec![
+        // Target 1: produced by 7 of the 9 bucket-1 G-matrices
+        crate::lr_matrix::AdinkraRep {
+            n: 4,
+            d: 12,
+            l_matrices: vec![
+                super::sp(&[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]),
+                super::sp(&[3, -4, -1, 2, -8, 7, -6, 5, -12, 11, -10, 9]),
+                super::sp(&[4, 3, -2, -1, 6, -5, -8, 7, -10, 9, 12, -11]),
+                super::sp(&[2, -1, 4, -3, -7, -8, 5, 6, 11, 12, -9, -10]),
+            ],
+        },
+        // Target 2: produced by 1 G-matrix
+        crate::lr_matrix::AdinkraRep {
+            n: 4,
+            d: 12,
+            l_matrices: vec![
+                super::sp(&[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]),
+                super::sp(&[4, 3, -2, -1, -8, 7, -6, 5, -10, 9, 12, -11]),
+                super::sp(&[3, -4, -1, 2, 6, -5, -8, 7, -12, 11, -10, 9]),
+                super::sp(&[2, -1, 4, -3, -7, -8, 5, 6, 11, 12, -9, -10]),
+            ],
+        },
+        // Target 3: produced by 1 G-matrix
+        crate::lr_matrix::AdinkraRep {
+            n: 4,
+            d: 12,
+            l_matrices: vec![
+                super::sp(&[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]),
+                super::sp(&[3, -4, -1, 2, -8, 7, -6, 5, -12, 11, -10, 9]),
+                super::sp(&[2, -1, 4, -3, -7, -8, 5, 6, -10, 9, 12, -11]),
+                super::sp(&[4, 3, -2, -1, 6, -5, -8, 7, 11, 12, -9, -10]),
+            ],
+        },
+    ]
+}
+
+/// Compute the full 4x4 holoraumy gadget matrix for the CLS representation
+/// and its 3 conjugated targets. Prints the matrix and returns it.
+pub fn holoraumy_report() -> Vec<Vec<f64>> {
+    use crate::holoraumy::{HoloraumyData, dmin, gadget_matrix};
+    use crate::lr_matrix::AdinkraRep;
+
+    let cls = AdinkraRep {
+        n: 4,
+        d: 12,
+        l_matrices: cls_l_matrices(),
+    };
+    let targets = cls_conjugated_reps();
+
+    let labels = ["CLS", "Target-1 (7G)", "Target-2 (1G)", "Target-3 (1G)"];
+
+    let mut all_reps: Vec<HoloraumyData> = Vec::with_capacity(4);
+    all_reps.push(HoloraumyData::from_rep(&cls));
+    for t in &targets {
+        all_reps.push(HoloraumyData::from_rep(t));
+    }
+
+    let mat = gadget_matrix(&all_reps);
+
+    eprintln!("CLS holoraumy gadget matrix (4 representations, N=4, d=12, dmin=4):");
+    eprintln!("Self-gadget for reducible rep: d/dmin = 12/4 = 3.0");
+    eprintln!();
+    eprint!("{:>16}", "");
+    for l in &labels {
+        eprint!("{:>16}", l);
+    }
+    eprintln!();
+    for i in 0..4 {
+        eprint!("{:>16}", labels[i]);
+        for j in 0..4 {
+            eprint!("{:>16.6}", mat[i][j]);
+        }
+        eprintln!();
+    }
+
+    let n = 4usize;
+    let dmin_val = dmin(n);
+    let pair_labels = ["(1,0)", "(2,0)", "(2,1)", "(3,0)", "(3,1)", "(3,2)"];
+
+    eprintln!("\n--- Per-pair fermionic Vtilde trace products (Tr(Vtilde^A_IJ * Vtilde^B_IJ)) ---");
+    for i in 0..4 {
+        for j in (i + 1)..4 {
+            eprint!("\n  {} vs {}:", labels[i], labels[j]);
+            for (pidx, plbl) in pair_labels.iter().enumerate() {
+                let tr = all_reps[i].vtilde[pidx].trace_product(&all_reps[j].vtilde[pidx]);
+                eprint!("  {}={:+3}", plbl, tr);
+            }
+            let total: i64 = (0..6)
+                .map(|pidx| all_reps[i].vtilde[pidx].trace_product(&all_reps[j].vtilde[pidx]))
+                .sum();
+            eprint!(
+                "  | sum={:+4} gadget={:.6}",
+                total,
+                -2.0 * total as f64 / (n * (n - 1) * dmin_val) as f64
+            );
+        }
+    }
+
+    eprintln!("\n\n--- Per-pair bosonic V trace products (Tr(V^A_IJ * V^B_IJ)) ---");
+    for i in 0..4 {
+        for j in (i + 1)..4 {
+            eprint!("\n  {} vs {}:", labels[i], labels[j]);
+            for (pidx, plbl) in pair_labels.iter().enumerate() {
+                let tr = all_reps[i].v[pidx].trace_product(&all_reps[j].v[pidx]);
+                eprint!("  {}={:+3}", plbl, tr);
+            }
+            let total: i64 = (0..6)
+                .map(|pidx| all_reps[i].v[pidx].trace_product(&all_reps[j].v[pidx]))
+                .sum();
+            eprint!(
+                "  | sum={:+4} bosonic_gadget={:.6}",
+                total,
+                -2.0 * total as f64 / (n * (n - 1) * dmin_val) as f64
+            );
+        }
+    }
+
+    eprintln!("\n\n--- Self trace products (V_IJ^2 should give Tr = -d = -12) ---");
+    for (ri, lbl) in labels.iter().enumerate() {
+        eprint!("\n  {} vtilde:", lbl);
+        for pidx in 0..6 {
+            let tr = all_reps[ri].vtilde[pidx].trace_product(&all_reps[ri].vtilde[pidx]);
+            eprint!("  {}={:+3}", pair_labels[pidx], tr);
+        }
+        eprint!("\n  {} v:     ", lbl);
+        for pidx in 0..6 {
+            let tr = all_reps[ri].v[pidx].trace_product(&all_reps[ri].v[pidx]);
+            eprint!("  {}={:+3}", pair_labels[pidx], tr);
+        }
+    }
+    eprintln!();
+
+    mat
+}
+
 /// One-line status report.
 pub fn report() -> String {
     let l = cls_l_matrices();
@@ -194,6 +338,69 @@ mod tests {
                 m.is_neg_identity(),
                 "CLS W_{} must be -I12 (Table 13), got a non -I12 matrix",
                 n + 1
+            );
+        }
+    }
+
+    #[test]
+    fn conjugated_reps_satisfy_garden_algebra() {
+        let targets = cls_conjugated_reps();
+        assert_eq!(targets.len(), 3);
+        for (i, t) in targets.iter().enumerate() {
+            assert_eq!(t.d, 12);
+            assert_eq!(t.n, 4);
+            assert!(
+                super::super::garden_ok(&t.l_matrices),
+                "conjugated target {} must satisfy Garden algebra",
+                i + 1
+            );
+        }
+    }
+
+    #[test]
+    fn conjugated_reps_holoraumy_self_gadget() {
+        use crate::holoraumy::{HoloraumyData, gadget};
+        let targets = cls_conjugated_reps();
+        for (i, t) in targets.iter().enumerate() {
+            let holo = HoloraumyData::from_rep(t);
+            let g = gadget(&holo, &holo);
+            assert!(
+                (g - 3.0).abs() < 1e-10,
+                "self-gadget for target {} should be d/dmin = 12/4 = 3.0, got {}",
+                i + 1,
+                g
+            );
+        }
+    }
+
+    #[test]
+    fn cls_self_gadget_is_3() {
+        use crate::holoraumy::{HoloraumyData, gadget};
+        use crate::lr_matrix::AdinkraRep;
+        let cls = AdinkraRep {
+            n: 4,
+            d: 12,
+            l_matrices: cls_l_matrices(),
+        };
+        let holo = HoloraumyData::from_rep(&cls);
+        let g = gadget(&holo, &holo);
+        assert!(
+            (g - 3.0).abs() < 1e-10,
+            "CLS self-gadget should be 3.0, got {}",
+            g
+        );
+    }
+
+    #[test]
+    fn conjugated_reps_differ_from_original() {
+        let orig = cls_l_matrices();
+        let targets = cls_conjugated_reps();
+        for (i, t) in targets.iter().enumerate() {
+            let same = t.l_matrices.iter().zip(orig.iter()).all(|(a, b)| a == b);
+            assert!(
+                !same,
+                "target {} must differ from original CLS L-matrices",
+                i + 1
             );
         }
     }

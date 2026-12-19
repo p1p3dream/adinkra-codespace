@@ -1,0 +1,46 @@
+{
+  "dynkin_label": "30001",
+  "exterior_degree": 21,
+  "free_columns": [
+    9498,
+    9535
+  ],
+  "independent_sparse_step_raising_checks": 10,
+  "maximum_pivot_width": 40,
+  "nullity": 2,
+  "one_coefficient_mutation": {
+    "column": 0,
+    "nonzero_raising_rows": 2
+  },
+  "outputs": [
+    {
+      "coefficient_width_bytes": 2,
+      "copy": 1,
+      "max_abs": 7,
+      "path": "data/eleven_dimensional_spinor_bridge/level21_30001_highest_weight_kernel_1.i16le",
+      "sha256": "d15cbc4b7330ddd40225038a9a173c65f64246337e85455d7de7d5c13d42bc41",
+      "support": 3564
+    },
+    {
+      "coefficient_width_bytes": 2,
+      "copy": 2,
+      "max_abs": 112,
+      "path": "data/eleven_dimensional_spinor_bridge/level21_30001_highest_weight_kernel_2.i16le",
+      "sha256": "eb2ecab5a465f51c2b58746d5d195b3ae376adcd515656f2f0451830118f6eed",
+      "support": 8047
+    }
+  ],
+  "passed": true,
+  "prime": 2147483647,
+  "raising_nonzeros": 75779,
+  "raising_rows": 22852,
+  "rank": 9534,
+  "schema": "p06-psi-q2-theta21-30001-kernels-v1",
+  "scope": "Two exact highest seeds with full integer raising verification. No q2 Clebsch map, source membership, or Fhat image.",
+  "seconds": {
+    "build": 0.31028103828430176,
+    "echelon": 1.9888958930969238,
+    "verify": 0.24648404121398926
+  },
+  "source_columns": 9536
+}

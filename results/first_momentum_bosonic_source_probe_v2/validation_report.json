@@ -1,0 +1,157 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 1.842991228972096,
+      "report_sha256": "e423d1c7009bdb184d9de5f166134c2b6c842e4b6f61732ac8aee33ec2463904",
+      "log_sha256": "bb1c2c353272bb94711a868c4df23adc6d37b5c48ac427bfa10030daa4e3f9a8",
+      "payload_sha256": "37aa5e5bdae888159b1775c78bca71fa15f7122a3d6660d492b21e64f826d110",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "seed_pair": [
+          0,
+          1
+        ],
+        "imaginary_unit": 24297,
+        "closure_checks": 2541,
+        "closure_residuals": 0,
+        "nonzero_right_sides": 640,
+        "targeted_nonzero_channels": 640,
+        "zero_rhs_channels_at_this_point": 1901,
+        "mutation_controls": 2513,
+        "coefficient_queries": 16608,
+        "nonzero_path_coefficients": [
+          2565,
+          2822,
+          391
+        ],
+        "field_FB_entry_checks": 28621824,
+        "max_FB_support": 11,
+        "global_coefficient_coverage": false,
+        "published_theta_five_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.5165381580009125,
+      "report_sha256": "e423d1c7009bdb184d9de5f166134c2b6c842e4b6f61732ac8aee33ec2463904",
+      "log_sha256": "bb1c2c353272bb94711a868c4df23adc6d37b5c48ac427bfa10030daa4e3f9a8",
+      "payload_sha256": "37aa5e5bdae888159b1775c78bca71fa15f7122a3d6660d492b21e64f826d110",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "seed_pair": [
+          0,
+          1
+        ],
+        "imaginary_unit": 24297,
+        "closure_checks": 2541,
+        "closure_residuals": 0,
+        "nonzero_right_sides": 640,
+        "targeted_nonzero_channels": 640,
+        "zero_rhs_channels_at_this_point": 1901,
+        "mutation_controls": 2513,
+        "coefficient_queries": 16608,
+        "nonzero_path_coefficients": [
+          2565,
+          2822,
+          391
+        ],
+        "field_FB_entry_checks": 28621824,
+        "max_FB_support": 11,
+        "global_coefficient_coverage": false,
+        "published_theta_five_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.35922828799812123,
+      "report_sha256": "e423d1c7009bdb184d9de5f166134c2b6c842e4b6f61732ac8aee33ec2463904",
+      "log_sha256": "970741b95d0414377661fdbf67a811433ad2f82036fd613e12f9b0f9ae2813b4",
+      "payload_sha256": "37aa5e5bdae888159b1775c78bca71fa15f7122a3d6660d492b21e64f826d110",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "seed_pair": [
+          0,
+          1
+        ],
+        "imaginary_unit": 24297,
+        "closure_checks": 2541,
+        "closure_residuals": 0,
+        "nonzero_right_sides": 640,
+        "targeted_nonzero_channels": 640,
+        "zero_rhs_channels_at_this_point": 1901,
+        "mutation_controls": 2513,
+        "coefficient_queries": 16608,
+        "nonzero_path_coefficients": [
+          2565,
+          2822,
+          391
+        ],
+        "field_FB_entry_checks": 28621824,
+        "max_FB_support": 11,
+        "global_coefficient_coverage": false,
+        "published_theta_five_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.39699109498178586,
+      "report_sha256": "e423d1c7009bdb184d9de5f166134c2b6c842e4b6f61732ac8aee33ec2463904",
+      "log_sha256": "970741b95d0414377661fdbf67a811433ad2f82036fd613e12f9b0f9ae2813b4",
+      "payload_sha256": "37aa5e5bdae888159b1775c78bca71fa15f7122a3d6660d492b21e64f826d110",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "seed_pair": [
+          0,
+          1
+        ],
+        "imaginary_unit": 24297,
+        "closure_checks": 2541,
+        "closure_residuals": 0,
+        "nonzero_right_sides": 640,
+        "targeted_nonzero_channels": 640,
+        "zero_rhs_channels_at_this_point": 1901,
+        "mutation_controls": 2513,
+        "coefficient_queries": 16608,
+        "nonzero_path_coefficients": [
+          2565,
+          2822,
+          391
+        ],
+        "field_FB_entry_checks": 28621824,
+        "max_FB_support": 11,
+        "global_coefficient_coverage": false,
+        "published_theta_five_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/first_momentum_bosonic_source_probe_v2.cu": "c7aecd675e4188b4732a527a9e59f3fe3cbbe35f0d448015a27ab7c47d06ede0",
+    "results/first_momentum_bosonic_source_probe_v2/probe": "bda6b7546744a04b4ea905ac37c4cb02baa9f9b442cba3d61b0fb80c959b6471",
+    "scripts/run_first_momentum_bosonic_source_probe_v2.py": "2f5ed94033b88a2754ec8138b0b603f077adfdecf731c270e17d09edcd805dda",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/component_boson_closure_gauge_homotopy_v1/device.json.bin": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "results/component_fermion_closure_euler_homotopy_v1/device.json.bin": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "results/component_reducibility_closure_homotopy_v1/device.json.bin": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd",
+    "results/published_source_typed_gamma_dictionary_v1/sealed_report.json": "a0ca6944073fbced12c82e7b5328d11d2399aaf8b78ea3785ca0e504c5da1eae",
+    "cuda/leading_source_global_comparison_shared_v1.cuh": "d3a0a344ced6325239234e4e13775e5d7e0109b3c1d9b067f2bacccbca22d8c6",
+    "cuda/leading_gauge_differential_shared_v2.cuh": "9e0b2d2327fe0ca09e8fed57dd7084c04c330bad7ecc4eff46f0786f569ca707",
+    "cuda/leading_gauge_tensor_basis_shared_v2.cuh": "0f273a5f536f544d5f24c601145d1bb77be82c80cb9826bf2d3390ef9f484e84",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1",
+    "cuda/leading_source_target_tensor_basis_shared_v2.cuh": "9d61077c2973b89ee2d713474c9585c635d6669678fb3b0227e08afc2c93aacd"
+  },
+  "bounded_pure_spinor_point_replay_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

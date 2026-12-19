@@ -1,0 +1,26 @@
+{
+  "correction_columns_annihilated": 633,
+  "dual_supports": [
+    199,
+    199
+  ],
+  "exact_pivot_matrix_nonzero_entries": 50243,
+  "exact_pivot_matrix_shape": [
+    1200,
+    683
+  ],
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/theta12_full_j5_exact_allrows_export_v1.json": "213fbe78e114c24faebc2d03914957c5000b6a83dc5f008b1a308abda471cc47",
+    "results/direct_splitting_fourform330_d1_20261031/theta12_full_j5_exact_dual_binder_v3.json": "3460afc704bbae78eb7216a3ebbd41360927d0576c90d26b0d6bba739a571246"
+  },
+  "matrix_sha256": "d5ce048b4205dba1aea525a8524e3b8493c6af78851cee647d67838c4182edb6",
+  "passed": true,
+  "rhs_sha256": "08f0c47bbc36c31b00afb15bb67c8022a6279318616d9591ab0614b5aa22b02b",
+  "schema": "direct-theta12-full-j5-exact-allrows-independent-v1",
+  "scope": "Independent all-1200-row exact rational reassembly from original low/j3/j4/j5 correction and momentum/scalar sector receipts, including one common normalization across each k5 j4+j5 column. The 1200\u00d7683 matrix and RHS match immutable exporter hashes; both 199-row duals and source scalar pullbacks replay. This verifies the complete matrix ABI for the separately checked 42-vector necessary source kernel, not full lift or closure.",
+  "source_relations_pulled_back": 50,
+  "source_scalar_rank_two_determinant": [
+    35362710831753068544,
+    52018441
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "bindings": {
+    "first_v1": {
+      "path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_first_lift_witness_v1.json",
+      "sha256": "cb41791040b05d0a432529aa71990aed3d370236b0ca3f041ab1c1d4d0ce16ae"
+    },
+    "first_v1_independent": {
+      "path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_first_lift_independent_v1.json",
+      "sha256": "538037cb860b21c9229b53fcfb4c2a2c7ab68a015cbfb0184bf0ce075fbc49c5"
+    },
+    "first_w1": {
+      "path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_transverse_first_lift_v1.json",
+      "sha256": "5467304a0848af61bc6b4a42331fe3b5055ecc0fd80e17c9d168542aa8579ab5"
+    },
+    "leading": {
+      "path": "results/direct_splitting_fourform330_d1_20261031/null320_lowtype.json",
+      "sha256": "437e7c13e147434202c8daf325c0c80117017a2b35ce4672d0967ccb0c1193fd"
+    },
+    "second_mixed": {
+      "path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_mixed_second_full_v1.json",
+      "sha256": "4b84d32beae496c1d391739b45c12326b2e18f88e5e64491edfc6a0213ba11fc"
+    },
+    "second_v1_squared": {
+      "path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_second_full_forward_v1.json",
+      "sha256": "1f23cf9cfcbade8e584cb3357d02d65dfc06919fb13586f0749ca9e1359bf3df"
+    },
+    "second_w1_squared": {
+      "path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_pure_second_full_v1.json",
+      "sha256": "e2f4c7bc414d2576da9862b8a456a2a76bcb240e58d1878fcaef81808db9381f"
+    }
+  },
+  "boundary": "An O-integral polynomial source through momentum order two for the projected coupled 320 equation. This does not prove third-order transverse lifting, old C_sigma membership, intrinsic Fhat scalar transfer, gauge quotient, irreducibility, or off-shell supergravity.",
+  "equation_coefficients_zero": [
+    "t^0",
+    "t^1 s^0",
+    "t^1 s^1",
+    "t^2 s^0",
+    "t^2 s^1",
+    "t^2 s^2"
+  ],
+  "formal_source": "a0+t(a1_v+s a1_w)+t^2(a2_vv+s a2_vw+s^2 a2_ww)",
+  "full_second_order_residual_receipts": {
+    "s^0": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_second_full_forward_v1.json",
+    "s^1": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_mixed_second_full_v1.json",
+    "s^2": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_pure_second_full_v1.json"
+  },
+  "leading_scalar_L330": [
+    2112,
+    0
+  ],
+  "momentum_family": "p=t(v1+s w1), p(s)^2=s at t=1",
+  "passed": true,
+  "schema": "direct-splitting-coupled-vector-320-transverse-second-binder-v1"
+}

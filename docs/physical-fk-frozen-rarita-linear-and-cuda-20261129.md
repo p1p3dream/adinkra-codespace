@@ -1,0 +1,39 @@
+# Linear Rarita curvature and exact CUDA literal bank construction
+
+29 November 2026.
+
+## Linear polynomial source
+
+For the complementary-null-pair matter comparison, put the multiplier degree equal to one, not two. Keep the pinned Cartan weight and impose the literal square of the transverse nilpotent generator in place of its cube. The character inventory gives **1,836 frame directions and 28 scale directions**. The higher frame and scale bands of the quadratic packet are not part of this source.
+
+The five middle frame bands reuse only the ungated CUDA Spin(9) projections. Their previous normal-gated basis is discarded. The new literal signed raising and normal rows are applied after solving the new gate, and every surviving column satisfies every row. The exact match to the independent polynomial dimensions certifies full basis coverage. [Source inventory and rebind provenance](../results/fk_eq40_20261031/physical-fk-frozen-selected-extension-multiplier-ideals-20261129/Rarita-linear-complete/linear-provenance.json).
+
+At the top of the linear packet there are 52 directions in all: 50 from the degree-28 frame and two from the degree-29 scale. The 10 reachable top cross-metric rows, one top four-form row and one top strict Rarita row have **rank 12 of 12**, with minor determinants **53 modulo 257** and **307 modulo 509**. The normalized target is in the image. This is a characteristic-zero surjection on those 12 rows, not a conclusion about the lower rows. [Exact upper join](../results/fk_eq40_20261031/physical-fk-frozen-selected-extension-multiplier-ideals-20261129/Rarita-linear-upper-joined.json).
+
+On all 1,864 source directions, the metric packet has exact rank **174**: its two degree-31 rows are identically zero at this exponent. The combined metric and four-form rank is **216**, with a nonzero minor **186 modulo 257**. Thus all 42 four-form rows can be prescribed with zero cross-metric curvature. The completed strict join has **rank 312**, with minor determinant **129 modulo 257**. This attains the characteristic-zero ceiling $174+42+96$ and proves that all matter rows can be prescribed simultaneously with zero cross-metric curvature. Appending the independent normalized target does not increase rank; a 306-term field witness reproduces it. [Complete linear matter seal](../results/fk_eq40_20261031/physical-fk-frozen-selected-extension-multiplier-ideals-20261129/Rarita-linear-complete/physical-membership-257.json). The conclusion is for the Rarita matter packet, not the separate metric packet or the full source quotient. [Metric and four-form join](../results/fk_eq40_20261031/physical-fk-frozen-selected-extension-multiplier-ideals-20261129/Rarita-linear-complete/metric-fourform-join.json).
+
+## Exact CUDA bank path
+
+The CUDA implementation emits the literal antisymmetric cubic, momentum-linear and scalar banks straight from the pinned formal records. Each cubic charge pair is expanded on the device, not shipped from Python. The signed emission bounds cover all orders of atomic addition and the two-term typed frame fold. Pedantic single-precision carrier and spin changes are exact here: every dot product sums nonnegative integers and its checked worst-case sum is below $2^{24}$. The device reduces between index changes. This does not use a floating-point approximation to the physical rank test.
+
+In the initial upper Rarita replay, the new path matched all output and receipt bytes at 257 and 509. For three forms per prime, it additionally matched every transformed cubic, linear and scalar coefficient against the independent CPU oracle. The transform-only implementation, which still emitted literal banks on the CPU, took **51.40 s**. The fused run including those six CPU oracle controls took **10.39 s**. These are two staged runs on Stonkbot with the canonical cubic queue active; they are not a CPU-only speed comparison. The complete quadratic replay then matched every row and receipt byte for **96 strict Rarita rows on 2,663 source directions**, all 165 Cartesian forms and all 5,162 form-word pairs. The fused worker took **173.96 s**. The device bank computation took **0.307 s** and its host interval including transfer took **0.417 s**. The sparse PBW pullback still ran on the host and took **129.53 s**. The exact matched CPU-only timing is reported below. These timings identify the sparse pullback, not modular arithmetic or final rank, as the next acceleration target.
+
+The matched CPU/CUDA/CUDA/CPU wall comparison on the 52-column, one-row upper packet took **111.05 s** and **110.96 s** CPU-only, versus **6.18 s** and **6.20 s** on the fused CUDA path. That is **17.9 times faster** on average for this packet, with identical bytes at both primes. The full-size measurement below is separate; the upper speedup is not extrapolated. [Matched timing seal](../results/fk_eq40_20261031/physical-fk-frozen-selected-extension-multiplier-ideals-20261129/strict-rarita-gpu-benchmark/matched-upper-abba-and-full-parity.json).
+
+## Resident pullback, source projection and rank
+
+The pinned half-bracket has 16 nonzero entries and at most one per row. A transposed charge has at most two terms, so a cubic path has a uniform 14-term capacity including all three Weyl corrections. The device path primitive first matched the CPU transpose on **60,896 cases per prime**. Negating one bracket entry pair changes 2,844 cases in each field. The numerical route bytes stayed identical under CUDA memory checking with zero errors. [Route controls](../results/fk_eq40_20261031/physical-fk-frozen-selected-extension-multiplier-ideals-20261129/strict-rarita-gpu-benchmark/strict-pbw-canary.json).
+
+The full resident worker now applies these paths to both the frame and scale banks, accumulates all requested sparse outputs in bounded integer storage, projects them through the authenticated source bands, and computes exact finite-field rank on-device. It copies back only the projected rows and rank. The host still reads and checks input files, constructs the invariant readout and request data, uploads the basis, and serializes the result. Independent CPU calculation verifies each accepted rank and detects a duplicated-row negative control.
+
+| Full quadratic Rarita, 96 rows and 2,663 inputs | Worker wall |
+|---|---:|
+| Matched CPU | 306.16 s |
+| CUDA banks, host pullback and rank | 173.96 s |
+| CUDA banks and pullback, host basis and rank | 45.73 s |
+| CUDA banks, pullback and basis, host rank | 36.12 s |
+| CUDA banks, pullback, basis and rank | **11.03 s** |
+
+These are staged replays on the same 4090 and host with the full canonical cubic queue active. The final result is **27.8 times faster than the measured CPU path**; the timing does not imply a speedup for unrelated computations. The full resident worker processes **14,988 requests** covering 5,162 distinct form-word pairs. CUDA events measured 0.096 s for bank generation and change of basis, 0.036 s for sparse pullback, 0.076 s for source projection, and 0.018 s for rank. The CPU reference and all three optimized stages produce identical rows and receipt bytes. The same parity holds on both full linear packets: 96 strict rows on 1,864 Rarita inputs and 36 on 628 Einstein inputs. The full quadratic synchronization check and two-prime upper memory check both report zero errors. [Independent parity and timing seal](../results/fk_eq40_20261031/physical-fk-frozen-selected-extension-multiplier-ideals-20261129/strict-rarita-gpu-benchmark/resident-pipeline-exact.json).
+
+[CUDA source](../cuda/fk_strict_curvature_exterior.cu), [matching replay receipts and timings](../results/fk_eq40_20261031/physical-fk-frozen-selected-extension-multiplier-ideals-20261129/strict-rarita-gpu-benchmark/), [paired replay driver](../scripts/fk/run_frozen_strict_gpu_row_bench.sh).

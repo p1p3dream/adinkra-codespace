@@ -1,0 +1,229 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-stream-rank.json": "1381305c0fab8be504e7cc3c5f14144f2795f7f8c936660480a325163633e31a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-formal-source-cache-v1.json": "f116ace5d623f5664508099642dcd1e40c4f8fe6d491ffec8e383d17cc639247",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-row0-2-necessary-binder-v1.json": "fbbed0e0ef2540a09773d23c7b8f2e81af3c0052940e6c14057d4c4daa1b67b4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-nonnull-witness-rectangular-decode-v1.json": "65af5d0a75989ae1a5ad039f7311fdb0431d078ce43e967610d6c9b354a6ec41",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "branch_image_rowspace_intersection": {
+        "minus": 0,
+        "plus": 0
+      },
+      "branch_raw_rank_with_prior_row": {
+        "minus": 0,
+        "plus": 0
+      },
+      "fhat_reverse": [
+        [
+          38632,
+          660
+        ],
+        [
+          59542,
+          660
+        ]
+      ],
+      "full38_raw_target_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input": 59537,
+      "nonnull_witness_cell": 77186,
+      "nonzero_active_sources": {},
+      "output": 38632,
+      "right_q": [
+        [
+          59536,
+          -2
+        ]
+      ]
+    },
+    {
+      "branch_image_rowspace_intersection": {
+        "minus": 0,
+        "plus": 0
+      },
+      "branch_raw_rank_with_prior_row": {
+        "minus": 0,
+        "plus": 0
+      },
+      "fhat_reverse": [
+        [
+          40681,
+          660
+        ],
+        [
+          59806,
+          -660
+        ]
+      ],
+      "full38_raw_target_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input": 40673,
+      "nonnull_witness_cell": 84200,
+      "nonzero_active_sources": {},
+      "output": 40681,
+      "right_q": [
+        [
+          40672,
+          -2
+        ]
+      ]
+    },
+    {
+      "branch_image_rowspace_intersection": {
+        "minus": 0,
+        "plus": 0
+      },
+      "branch_raw_rank_with_prior_row": {
+        "minus": 0,
+        "plus": 0
+      },
+      "fhat_reverse": [
+        [
+          27039,
+          660
+        ],
+        [
+          38511,
+          -660
+        ]
+      ],
+      "full38_raw_target_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input": 27031,
+      "nonnull_witness_cell": 892950,
+      "nonzero_active_sources": {},
+      "output": 27039,
+      "right_q": [
+        [
+          27030,
+          -2
+        ],
+        [
+          59799,
+          1
+        ]
+      ]
+    }
+  ],
+  "schema": "p06-grade10-h12-nonnull-witness-guided-raw-rows-v1",
+  "scope": "Three bounded literal null h12 raw target rows selected from p=z nonnull witness preimages. All21 sources use full unfiltered PBW Fhat and both-branch 14D rowspace comparison. The nonnull witnesses do not automatically transfer to the null selector. Ambient h11 correction on these new rows is untested, so no selector reduction follows."
+}

@@ -1,0 +1,45 @@
+{
+  "Fhat_canary": [
+    77186,
+    1140480
+  ],
+  "Fhat_unique_line_support": 548,
+  "all_row_support_and_exact_minor": {
+    "C_minus": {
+      "kernel": [
+        -3,
+        -10,
+        24,
+        154
+      ],
+      "separating_minor": 594381404897280000,
+      "support": {
+        "M_sigma": 4,
+        "N_old": 60608
+      }
+    },
+    "C_plus": {
+      "kernel": [
+        -3,
+        -10,
+        24,
+        154
+      ],
+      "separating_minor": -594381404897280000,
+      "support": {
+        "M_sigma": 4,
+        "N_old": 60608
+      }
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-complete-source-closure.json": "07ec40c9789bc9b4a9e83c05d24111593eecba9d69633c7fb0e6cfed7fa24e73",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24.bin": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26.bin": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010.bin": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30.bin": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e"
+  },
+  "schema": "p06-grade20-four-column-subfamily-independent-audit-v2",
+  "scope": "Independent sparse-row rank, normalization, and nonzero-image check on only the four tested columns. This is not a complete grade20 source-level classification: regular-kernel analysis leaves at least q1 00100 and q3 20100 open. No selector or image-only claim.",
+  "unit_nonnull_normalization": "P_G(z wedge B)=z wedge B at z\u00b2=1; all four precomposition columns equal the archived grade24 longitudinal columns without extra factors."
+}

@@ -1,0 +1,30 @@
+{
+  "W1408_firstjet_outer_dimension": 32,
+  "W320_firstjet_outer_dimension": 87,
+  "conclusion": "At p=e0, for the complete specified 32-column W1408 equivariant degree-one old-A3 source-return outer envelope, every linear combination whose spatial output lies in the old BF image on all projected physical auxiliary inputs has exactly the same spatial old-A3 response as a linear combination of the 87 existing W320 first-jet outer columns. Thus W1408 does not enlarge the degree-one old-BF-valued spatial old-A3 repair image in this category.",
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/old_a3_spatial_output_cyclicity_v1.json": "9c0093de9698e2b5b6acfbb989b027c47ed45f524c2eff3caeda8947e317a07b",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_a3_return_covariance_v1.json": "fbc43da660bb76a0c2259b974b977c4b9bc03d9599cf4541471a03f645cbfb1d",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_full_firstjet_nonold_quotient_v1.json": "3fd1699768d8939b33a36747fd279cc90c9ac4d66a612bb771efa7d99be151a7",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_full_quotient_kernel_oldcopy_v1.json": "8f5e0b153a4a718de7fd8636bdb59a8582282c7e2ae077aba7204e6be6ab75a1",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_old_overlap_oldcopy_screen_v1.json": "cd8c3c43a6002eb1737ed03412d82d4c23914d0206d31cafb157c67e08f116e1",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_covariance_v1.json": "38233c5b8711b783084cccdb05ddae65ad7ee51c47411eed7d36178844e8eed3",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_a3_return_degree1_explicit_basis_v1.json": "16d57ef10be5907e5857480dc41edb02b3a9aa50705e3dbf81061bee396ee66e",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_constant_source_basis_v1.json": "1910597ece3cfb6faf415f31afecaa76ba961dbd18b170b04942cd66e54c06e1",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_raw69_hom_span_v1.json": "c76c343e1d043243d79f740f0f365d7583bd6856b31f6ccda88adf50614f0a87",
+    "scripts/offshell11/direct_p04_w1408_firstjet_no_new_spatial_a3_binder_v1.py": "bb21dc5b771200413e77b7ea82a375746607cddd1fb7947016eb417e842ce4e3"
+  },
+  "kernel_families": {
+    "degree_one_sources_landing_old_overlap": 9,
+    "momentum_contraction_return_factors_old_BF": 6,
+    "pair_gamma_minus_matched_degree_one": 6
+  },
+  "nonold_quotient_kernel_dimension": 21,
+  "nonold_quotient_rank": 11,
+  "passed": true,
+  "physical_source_rows_replayed_in_old_overlap_screen": 28864,
+  "physical_source_rows_replayed_in_remaining_family_screen": 84480,
+  "proof": "The exact 1120-dimensional non-old quotient test has rank 11, leaving a complete explicit 21-dimensional kernel: nine old-overlap sources, six pair-return relations and six momentum-contraction returns. Complete physical-input screens give exact W320 coefficient identities for every kernel family on the seed output row, with form copies sharing the same typed maps. The seed output generates the 3840-dimensional spatial target under Spin10, and all source/return maps are typed equivariant tensor contractions. Since the complete projected physical auxiliary domain is Spin10-invariant, each seed-row identity propagates to every spatial output. Linearity covers the entire 21-dimensional kernel. The W320 Hom and return-count certificates establish that the comparison columns span the specified W320 first-jet envelope.",
+  "schema": "direct-p04-w1408-firstjet-no-new-spatial-a3-binder-v1",
+  "scope": "Fixed nonzero timelike momentum and spatial old-three-form outputs, degree-one linear outer envelopes with the fixed ten-copy auxiliary source and typed projected physical inputs. This is an old-A3 response-image theorem, not a factorized-field equivalence, gauge-complex theorem, temporal-output identity, full-momentum regularity statement, closure or irreducibility proof. It does not exclude W1408 contributions to other arrows or W1408 terms at higher derivative degrees."
+}

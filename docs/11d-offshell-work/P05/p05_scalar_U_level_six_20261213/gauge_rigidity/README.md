@@ -1,0 +1,49 @@
+# A nonsplit gauge-quotient test on the linear pure-spinor parent
+
+**Decision within a specified category.** No proper further strict quotient of the ambient pure-spinor field module can both preserve the old 583 origin classes by the actual quotient map and retain the ordinary first two parameter counts, if the new module has a finite projective resolution over the full charge order. This tests nonsplit surjections, not only projectors. The finite-resolution premise holds in particular for an exact polynomial incoming tower of finitely many unconstrained superfields with strictly intertwining gauge and reducibility arrows. It is **not** automatic for a finite list of component fields.
+
+## Precise hypotheses
+
+Let T be the characteristic-zero polynomial momentum ring localized at the origin, m its maximal ideal, k the residue field, H the order on all 32 charges with {Qᵢ,Qⱼ}=2Bᵢⱼ(p). Work with underlying modules after the usual degree-dependent charge sign so the differential intertwines. Let M be the literal [ambient field quotient](../../p05_117_transverse_restriction_20261212/regular/strict_parent/README.md), not a Cartan pullback or a scalar superfield. Its raw terms Aʲ are the θ exterior algebra tensored with the degree-j piece Γⱼ of the pure-spinor ring and with T. Its differential is λ·D. It has the exact H-free presentation
+
+    0 → A⁰ → A¹ → A² → A³ → M → 0.
+
+Indeed the top θ form generates the regular Clifford order by triangularity, and the lower polynomial cohomology vanishes by the [underlying comparison](../../../../adynkra-11d-finite-koszul-comparison-20260913.md) with its stated resolution premise. We use no transfer of strict charges to the small component complex.
+
+Suppose f:M→M' is a surjection commuting with all charges. Assume:
+
+1. f mod m is injective on the old H³(0) ⊂ M/mM. This is necessary to preserve those classes, not merely their number.
+2. β₁(M') ≤ 98 and β₂(M') ≤ 11, where βᵢ(X)=dim Torᵢ over T of X with k. For a polynomial exact incoming resolution by free T terms these are precisely the parameter and first reducibility cohomology dimensions after specialization. No condition on β₃(M') is needed.
+3. M' has finite projective dimension over H.
+
+Then **f is an isomorphism**. There is no hypothesis of a splitting or of freeness of M' over T.
+
+## Why the incoming maps cannot silently lose ranks
+
+In minimal T resolutions, reduction of a differential modulo m² gives a first-order map
+
+    bᵢ: Torᵢ → (m/m²) tensor Torᵢ₋₁,        Tor₀ = field quotient fibre.
+
+These maps are natural: lift any module map to a resolution map, reduce the chain identity to first order, and use that minimal differentials have zero constant term. Equivalently, lift a specialized cycle to the resolution, apply the differential and retain the linear coefficient modulo specialized boundaries. This formula works before removing contractible pairs and is natural under comparison.
+
+On M the three bᵢ are the first symbols of the ordinary [gauge tower](../../p05_117_origin_ordinary_comparator_20261209/README.md): symmetric gradient, three-form gauge and spinor gradient together; then exterior multiplication on the one-form; then the scalar gradient. The comparison is polynomial on underlying complexes and specializes by its finite contraction argument. For b₁ its image lands in the old H³(0) inside M/mM: the first-order image is killed by the constant outgoing differential by the chain identity. Thus no identification of the large auxiliary complement is needed.
+
+All three stacked maps are injective. [Exact Gram calculation](strands.log): the nonzero diagonal blocks for b₁ have values 14,9,11 with multiplicities 11,55,32 in the stated unnormalized symmetric coordinates; for b₂ and b₃ they are 10 and 11. [Separate pivots](slots.log) use 98,11,1 distinct signed unit rows. A single momentum direction is insufficient: it misses ten columns of b₁.
+
+By (1) and naturality, Tor₁(f) is injective. Induction gives the same at Tor₂ and Tor₃, even before any upper bounds. Thus (2) forces isomorphisms at the first two stages. In the long exact Tor sequence for N=ker f,
+
+    Tor₂ M → Tor₂ M' → Tor₁ N → Tor₁ M → Tor₁ M' → N/mN → M/mM,
+
+this gives Tor₁ N=0 and N/mN ↪ M/mM. Hence N is T-free by a minimal free cover over the local ring. These conclusions do not use hypothesis (3).
+
+## Why a finite strict superspace resolution is decisive
+
+By (3) and the parent resolution, N has finite projective dimension over H. Base-change a finite H-projective resolution to k over T. It remains exact since N is T-free and H is T-free. Thus N/mN has finite projective dimension over E=H/mH, the exterior algebra on 32 generators. E is Frobenius by the perfect complementary-word pairing; projectives are injective, so a finite projective resolution splits from its left end. E is local, hence N/mN is free over E.
+
+Yet the product ω of all 32 exterior generators annihilates M/mM. Its relations are generated by Σᵢ eᵢ ⊗ λᵢu for u∈Γ₂. Multiply by the complementary 31-word to isolate ω⊗λᵢu up to a unit sign. These span ω⊗Γ₃ since the ring is generated in degree one. This covers all 5984 cubic monomials even before passing to the 5632-dimensional quotient. Thus no nonzero free E-module injects into M/mM. We get N/mN=0 and then N=0 by Nakayama.
+
+As a refinement, keep (1),(3) and only β₂(M') ≤ 11. The same argument gives N T-free with N/mN free of E-rank r. Its r-dimensional top-word subspace maps to zero in M/mM. Exactness then gives β₁(M') ≥ 98+r, with r=rank_T(N)/2³². A purported finite superspace deletion can be checked against the extra parameter classes it must create.
+
+## Limits
+
+This is a statement about the vertex-local parent with the specified comparison, not a determination of the selected 117 raw vertex, and not a claim that every strict charge module has a finite H-resolution. At the nonzero null wave no new probe was used. Passing the ordinary state count without the induced map on classes, changing the reducibility tower, using constrained charge modules of infinite projective dimension, or changing the parent can evade this particular argument. The following question remains distinct: can a T-free but non-H-projective kernel of an honest further quotient preserve the physical data?

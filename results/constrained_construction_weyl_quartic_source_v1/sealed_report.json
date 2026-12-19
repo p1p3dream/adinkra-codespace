@@ -1,0 +1,106 @@
+{
+  "schema": "constrained-construction-weyl-quartic-source-v1",
+  "passed": true,
+  "inputs": [
+    {
+      "path": "cuda/constrained_construction_weyl_quartic_source_v1.cu",
+      "sha256": "402abb0abeb201325f7b3e24fa6ec55acc926bfc0a990a735a7bdade64cd51f4"
+    },
+    {
+      "path": "cuda/primitive_degree16_scalar.cu",
+      "sha256": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050"
+    },
+    {
+      "path": "cuda/scalar_constraint_weight_basis.cuh",
+      "sha256": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+    },
+    {
+      "path": "docs/constrained-construction-weyl-quartic-source-frozen-gate-20260913.md",
+      "sha256": "da98e88e8a18c599070378a005b8c57590712e23a4cab140c0df13c9d3c4bbc4"
+    },
+    {
+      "path": "results/constrained_construction_fock256_join_v1/sealed_report.json",
+      "sha256": "755fb426995529bc33fb01eb413f52a7660929f7b8c25968467078ccdc0e9014"
+    },
+    {
+      "path": "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin",
+      "sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+    },
+    {
+      "path": "scripts/run_constrained_construction_weyl_quartic_source_v1.py",
+      "sha256": "3d253876340650be8d4c32b00a1c1d73fb39e6dea15fcf91f985e811efff3f90"
+    },
+    {
+      "path": "src/eleven_dimensional_prepotential.rs",
+      "sha256": "d1878d7835c1bf683861a876d9c86adad482808f52cfed6e1c14514a4a400962"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/input_bindings.json",
+      "sha256": "36a02fc292ca1cbed5e4818be7a7354ff07f0c5e72dc919277d96fa23707c395"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/memcheck.json",
+      "sha256": "10316ae9b1d2e99a18c804b3f72652d09815eb17f11f233099196c63a92ef8b0"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/memcheck.json.bin",
+      "sha256": "54f8e5025a7defb1003bed790952a055ab272cbddc5172e8500185a2e209f6fa"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/memcheck.log",
+      "sha256": "89ac02220ea35a6368994cf81ea18503fd75ddf8911bb44c3e26f3225a21e663"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/normal.json",
+      "sha256": "10316ae9b1d2e99a18c804b3f72652d09815eb17f11f233099196c63a92ef8b0"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/normal.json.bin",
+      "sha256": "54f8e5025a7defb1003bed790952a055ab272cbddc5172e8500185a2e209f6fa"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/normal.log",
+      "sha256": "23f61a7690fd95fc049b73ac1bf0c246d511e3b6da71bac2a072c88b526952ff"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/preflight.json",
+      "sha256": "10316ae9b1d2e99a18c804b3f72652d09815eb17f11f233099196c63a92ef8b0"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/preflight.json.bin",
+      "sha256": "54f8e5025a7defb1003bed790952a055ab272cbddc5172e8500185a2e209f6fa"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/preflight.log",
+      "sha256": "23f61a7690fd95fc049b73ac1bf0c246d511e3b6da71bac2a072c88b526952ff"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/replay.json",
+      "sha256": "10316ae9b1d2e99a18c804b3f72652d09815eb17f11f233099196c63a92ef8b0"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/replay.json.bin",
+      "sha256": "54f8e5025a7defb1003bed790952a055ab272cbddc5172e8500185a2e209f6fa"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/replay.log",
+      "sha256": "23f61a7690fd95fc049b73ac1bf0c246d511e3b6da71bac2a072c88b526952ff"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/synccheck.json",
+      "sha256": "10316ae9b1d2e99a18c804b3f72652d09815eb17f11f233099196c63a92ef8b0"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/synccheck.json.bin",
+      "sha256": "54f8e5025a7defb1003bed790952a055ab272cbddc5172e8500185a2e209f6fa"
+    },
+    {
+      "path": "results/constrained_construction_weyl_quartic_source_v1/synccheck.log",
+      "sha256": "89ac02220ea35a6368994cf81ea18503fd75ddf8911bb44c3e26f3225a21e663"
+    }
+  ],
+  "binary_sha256": "7f70794d36e38205eb7bd005c542399aceb876639d169a3ee9ec4d73b9a5d08e",
+  "boundary": "Actual covariant-D Weyl1144 quartic embedding; intrinsic physical scalar retention remains untested."
+}

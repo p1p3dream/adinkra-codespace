@@ -1,0 +1,69 @@
+{
+  "all_sampled_real_and_imaginary_residuals_zero": true,
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_second_defect_sparse_v1.json.gz": "f8cdb45138152cfabed445433725997f57060f903ee916e14580c264bb16c90e",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta2_second_defect_v1.json": "03aa8dc71b464d3a60655a805d46b16a6f52b63bde899ed03d0e46217dd774c1",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_image.json": "f85bb73e4170ac118af797192756ac49e4aa302fd635a33a069c8d4d4cee8e3b",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_selected_columns.json.gz": "5e4759ec829e1ce3d96560336a0f4f1b9ea118803c4d36998e8e7f23640e5a7c",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_theta2_second_selected_exact_v1.py": "a3db8f42c89832d4ce574e72d24eca750fddf388636a19960f634e836289fc01"
+  },
+  "boundary": "Exact solution on every archived sampled theta5 target coordinate. It is not a full-row second lift: unsampled target equations and vector theta6 corrections remain open.",
+  "fixed_first_lift_representative": true,
+  "nonzero_old_fourform_theta6_terms": [
+    [
+      1,
+      6,
+      55
+    ],
+    [
+      2,
+      -2214,
+      55
+    ],
+    [
+      24,
+      4128,
+      55
+    ],
+    [
+      55,
+      36,
+      11
+    ],
+    [
+      56,
+      1196,
+      55
+    ],
+    [
+      57,
+      3096,
+      55
+    ],
+    [
+      58,
+      720,
+      11
+    ],
+    [
+      59,
+      -516,
+      11
+    ],
+    [
+      60,
+      2388,
+      55
+    ],
+    [
+      80,
+      -72,
+      11
+    ]
+  ],
+  "passed": true,
+  "sample_rule": "splitmix64 of (theta5 mask,a,alpha), residue zero modulo32",
+  "schema": "direct-splitting-coupled-vector-320-theta2-second-selected-exact-v1",
+  "selected_target_coordinate_keys_checked": 3591,
+  "selected_theta6_correction_columns": 82
+}

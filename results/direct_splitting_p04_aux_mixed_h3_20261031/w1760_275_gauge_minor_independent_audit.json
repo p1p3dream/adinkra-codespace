@@ -1,0 +1,34 @@
+{
+  "actual_null_basis_from_direct_54_parameter_family": {
+    "-1": {
+      "joint_graph_rank": 108,
+      "old_rank": 55,
+      "raw_return_terms": 576,
+      "return_outside_graph_charge_pairs": 0
+    },
+    "1": {
+      "joint_graph_rank": 99,
+      "old_rank": 55,
+      "raw_return_terms": 576,
+      "return_outside_graph_charge_pairs": 0
+    }
+  },
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/w1760_275_gauge_minor.json": "dcd3a4320fb4ddc76dddbb40dbb3cad16ccc08b7a6103c243a4e65a5d2055009"
+  },
+  "nonnull_exact_determinant": "31200",
+  "nonnull_exact_two_source_rows": [
+    [
+      "-800/3",
+      "-560/3"
+    ],
+    [
+      "-90",
+      "-180"
+    ]
+  ],
+  "passed": true,
+  "primary_sha256": "dcd3a4320fb4ddc76dddbb40dbb3cad16ccc08b7a6103c243a4e65a5d2055009",
+  "schema": "p04-w1760-275-gauge-minor-independent-audit-v1",
+  "scope": "Independent Fraction echelon reconstruction of the e0 old+STF54 gauge quotient and nonzero W1760 2\u00d72 minor, plus both actual-null sign branches using a different explicit 54-parameter transverse basis rather than producer RREF. All1024 charge-pair returns lie in the actual null graph. This is bounded one-copy W1760 source/return arithmetic; full auxiliary closure, changed laws and extra copies remain open."
+}

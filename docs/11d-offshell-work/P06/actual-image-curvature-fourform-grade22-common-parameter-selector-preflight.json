@@ -1,0 +1,115 @@
+{
+  "constrained_kernel": [
+    10,
+    -24,
+    -154,
+    3
+  ],
+  "constrained_kernel_column_order": [
+    "q0 theta26 P_G",
+    "q1 theta28 i_p P_G",
+    "q2 theta30 p\u00b2 P_G",
+    "q1 theta24 i_p"
+  ],
+  "correction_gap": "A nonzero h2 type768 right-Q target is not yet a selector obstruction. The h1 correction source has one possible Spin9 type768 channel from physical84 tensor radical16; its C_sigma membership and F image must be checked.",
+  "h2_F_T_right_r": {
+    "54817": [
+      [
+        26898,
+        93265920
+      ],
+      [
+        38433,
+        -93265920
+      ]
+    ],
+    "5864": [
+      [
+        27070,
+        -41902080
+      ],
+      [
+        38635,
+        41902080
+      ]
+    ]
+  },
+  "h2_after_T_support": [
+    4,
+    2
+  ],
+  "h2_direct_term_checks": [
+    368,
+    368
+  ],
+  "h2_projector_rows": [
+    2,
+    2
+  ],
+  "h2_source_mutation_first_target_delta": 14530560,
+  "h2_unit_source_terms": 368,
+  "h_block_supports": {
+    "2": 92,
+    "4": 756,
+    "6": 92
+  },
+  "h_components": {
+    "2": [
+      {
+        "radical_degree": 2,
+        "s_order": 0,
+        "terms": 91
+      },
+      {
+        "radical_degree": 0,
+        "s_order": 1,
+        "terms": 1
+      }
+    ],
+    "4": [
+      {
+        "radical_degree": 4,
+        "s_order": 0,
+        "terms": 728
+      },
+      {
+        "radical_degree": 2,
+        "s_order": 1,
+        "terms": 28
+      }
+    ],
+    "6": [
+      {
+        "radical_degree": 4,
+        "s_order": 1,
+        "terms": 91
+      },
+      {
+        "radical_degree": 2,
+        "s_order": 2,
+        "terms": 1
+      }
+    ]
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-q1-four-column-join.json": "690606a4d879f2baca357e8948b325b4c43f21b8f44056047723c2d75a39309d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-regular-relation-inventory.json": "69f4687f4dcd6d6ed85c423e997c38641852f6cdec0a4f097db0a4b5ee52e40a",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "schema": "p06-grade22-fourform-common-parameter-selector-preflight-v1",
+  "scope": "Complete grade22 constrained source line on one common physical-null 84 highest parameter and exact first right-Q target. Intrinsic selector membership remains open pending the h1 constrained correction solve.",
+  "source_jet_supports": [
+    819,
+    120,
+    1
+  ],
+  "source_jets": [
+    "10 (L\u00b2/2) Z4(v1 wedge B)+3 (L\u00b3/3!) Z3(B)",
+    "10 (L\u00b2/2) Z4(w1 wedge B)-24 L Z3(B)-154 Z4(v1 wedge B)",
+    "-154 Z4(w1 wedge B)"
+  ],
+  "source_relation": "A'=w1 wedge B, i_p A'=B/2, P_G A'=p wedge B/2, p=v1+s w1, p\u00b2=s",
+  "source_scale": "2*T(A')"
+}

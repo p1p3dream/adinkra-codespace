@@ -1,0 +1,175 @@
+{
+  "branch_ranks": {
+    "C_minus": {
+      "channels": [
+        0,
+        2,
+        3
+      ],
+      "first_five_pivot_minor": -8997692172140141211524530176000000,
+      "nullity": 0,
+      "pivot_rows": [
+        {
+          "cell": 61987,
+          "channel": 0,
+          "values": [
+            446054400,
+            -55756800,
+            283140,
+            -94380,
+            -94380
+          ]
+        },
+        {
+          "cell": 820503,
+          "channel": 0,
+          "values": [
+            390297600,
+            27878400,
+            -141570,
+            -330330,
+            -330330
+          ]
+        },
+        {
+          "cell": 782990,
+          "channel": 2,
+          "values": [
+            -23417856000,
+            2007244800,
+            -25482600,
+            19819800,
+            -11891880
+          ]
+        },
+        {
+          "cell": 8511,
+          "channel": 3,
+          "values": [
+            0,
+            0,
+            -93600,
+            135200,
+            -2080
+          ]
+        },
+        {
+          "cell": 10293,
+          "channel": 3,
+          "values": [
+            0,
+            0,
+            -82368,
+            9152,
+            64064
+          ]
+        }
+      ],
+      "rank_by_prefix": [
+        2,
+        3,
+        5
+      ]
+    },
+    "C_plus": {
+      "channels": [
+        0,
+        1,
+        3
+      ],
+      "first_five_pivot_minor": -6131170772166290914047688704000000,
+      "nullity": 0,
+      "pivot_rows": [
+        {
+          "cell": 61987,
+          "channel": 0,
+          "values": [
+            446054400,
+            -55756800,
+            283140,
+            -94380,
+            -94380
+          ]
+        },
+        {
+          "cell": 820503,
+          "channel": 0,
+          "values": [
+            390297600,
+            27878400,
+            -141570,
+            -330330,
+            -330330
+          ]
+        },
+        {
+          "cell": 782990,
+          "channel": 1,
+          "values": [
+            23417856000,
+            -2007244800,
+            -25482600,
+            19819800,
+            -11891880
+          ]
+        },
+        {
+          "cell": 8511,
+          "channel": 3,
+          "values": [
+            0,
+            0,
+            -93600,
+            135200,
+            -2080
+          ]
+        },
+        {
+          "cell": 10293,
+          "channel": 3,
+          "values": [
+            0,
+            0,
+            -82368,
+            9152,
+            64064
+          ]
+        }
+      ],
+      "rank_by_prefix": [
+        2,
+        3,
+        5
+      ]
+    }
+  },
+  "channel_order": [
+    "Fhat120",
+    "M_plus",
+    "M_minus",
+    "N_old"
+  ],
+  "columns": [
+    "q0-1",
+    "q0-2",
+    "q0-3",
+    "q1-symmetric",
+    "spinor"
+  ],
+  "q1_q2_equal_Fhat_nonzero_cells": 360,
+  "q1_symmetric_q2_spinor_Fhat_vectors_equal": true,
+  "schema": "p06-psi-gauge-active-stream-rank-v1",
+  "scope": "Exact p=z gauge-highest row rank of the listed source columns. A complete q<=2 result requires both 30001 columns, field-map normalization, and the opposite gauge chirality.",
+  "stream_sha256": {
+    "q0-1.bin": "7794a0d158ed1eba72032a794e56eabe83f3220498d88a26bf65c07fbeea74c7",
+    "q0-1.json": "742184a020d14d4780598dca442c1b1a3871527c4edd0aacb28c9d8cd05dee09",
+    "q0-2.bin": "b1100637514c87193ae30d8e8280d59cc1b7505fc4c1a5fa4460c6901524b74f",
+    "q0-2.json": "3f4a6c29c5f191d2013ae1b91a6703a1a7de8753d75cb3ddea839d924daf51f7",
+    "q0-3.bin": "7d1a278b78af41f1cc159c402e1fa024604ec29f6a7fe370238f6be63b79df7a",
+    "q0-3.json": "f1d6bc481ee1c59bed6e6412b867fef8a1873f7c78733fc86e191a954d53d65b",
+    "q1-symmetric.bin": "cc02457be0aed973c0ea1bf7b94266b58b3715d7fe50d12ac229aa82e1a5a91b",
+    "q1-symmetric.json": "5c2b94b36fd2aa3959cbdb31d8afe337f4367105ef042a9e46c85546212df19b",
+    "spinor.bin": "6d7026e3098d71e6feb3d32ab007da2cceba7ccfebf9aa0d12a984b761264b3e",
+    "spinor.json": "de74ef18baf51d7e1c8ead8132ce6403d19a1a4d1e63fa78e998ec127898c15a"
+  }
+}

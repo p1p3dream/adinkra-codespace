@@ -1,0 +1,1860 @@
+{
+  "argument": "Each Clifford product order is Spin-equivariant. The nonzero sampled minors give 10,13,14 independent maps. The independently computed character dimensions are 10,13,14, so the selected maps are complete in the stated degree-one Hom spaces.",
+  "candidate_orders": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      0,
+      2,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      3,
+      1
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      3
+    ],
+    [
+      2,
+      0,
+      3,
+      1
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      2
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      0,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "factor_order": [
+    "charge form Clifford word",
+    "momentum vector",
+    "output vector",
+    "input vector"
+  ],
+  "input_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "prime": 65521,
+  "results": [
+    {
+      "character_upper_bound": 10,
+      "charge_form_degree": 1,
+      "exact_modular_lower_rank": 10,
+      "minor_determinant_mod_65521": 4096,
+      "minor_rows": [
+        {
+          "evaluation": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            4
+          ],
+          "input_vector_axis": 1,
+          "momentum_axis": 3,
+          "output_vector_axis": 6,
+          "spinor_input": 2,
+          "spinor_output": 16
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "form_axes": [
+            3
+          ],
+          "input_vector_axis": 3,
+          "momentum_axis": 3,
+          "output_vector_axis": 7,
+          "spinor_input": 10,
+          "spinor_output": 0
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            1
+          ],
+          "input_vector_axis": 0,
+          "momentum_axis": 9,
+          "output_vector_axis": 9,
+          "spinor_input": 17,
+          "spinor_output": 17
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            3
+          ],
+          "input_vector_axis": 9,
+          "momentum_axis": 1,
+          "output_vector_axis": 3,
+          "spinor_input": 30,
+          "spinor_output": 12
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            7
+          ],
+          "input_vector_axis": 7,
+          "momentum_axis": 8,
+          "output_vector_axis": 5,
+          "spinor_input": 23,
+          "spinor_output": 28
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            2
+          ],
+          "input_vector_axis": 0,
+          "momentum_axis": 0,
+          "output_vector_axis": 4,
+          "spinor_input": 3,
+          "spinor_output": 5
+        },
+        {
+          "evaluation": [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            5
+          ],
+          "input_vector_axis": 0,
+          "momentum_axis": 6,
+          "output_vector_axis": 0,
+          "spinor_input": 14,
+          "spinor_output": 3
+        },
+        {
+          "evaluation": [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            6
+          ],
+          "input_vector_axis": 0,
+          "momentum_axis": 6,
+          "output_vector_axis": 0,
+          "spinor_input": 31,
+          "spinor_output": 31
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          "form_axes": [
+            7
+          ],
+          "input_vector_axis": 7,
+          "momentum_axis": 0,
+          "output_vector_axis": 0,
+          "spinor_input": 17,
+          "spinor_output": 17
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "form_axes": [
+            10
+          ],
+          "input_vector_axis": 4,
+          "momentum_axis": 4,
+          "output_vector_axis": 10,
+          "spinor_input": 31,
+          "spinor_output": 31
+        }
+      ],
+      "sampled_form_vector_spinor_inputs": 208,
+      "selected_product_order_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        13,
+        15
+      ],
+      "selected_product_orders": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "character_upper_bound": 13,
+      "charge_form_degree": 2,
+      "exact_modular_lower_rank": 13,
+      "minor_determinant_mod_65521": 65461,
+      "minor_rows": [
+        {
+          "evaluation": [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            5,
+            9
+          ],
+          "input_vector_axis": 1,
+          "momentum_axis": 3,
+          "output_vector_axis": 1,
+          "spinor_input": 9,
+          "spinor_output": 12
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            3,
+            6
+          ],
+          "input_vector_axis": 10,
+          "momentum_axis": 10,
+          "output_vector_axis": 0,
+          "spinor_input": 25,
+          "spinor_output": 3
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            6,
+            9
+          ],
+          "input_vector_axis": 3,
+          "momentum_axis": 5,
+          "output_vector_axis": 0,
+          "spinor_input": 16,
+          "spinor_output": 0
+        },
+        {
+          "evaluation": [
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "form_axes": [
+            5,
+            9
+          ],
+          "input_vector_axis": 9,
+          "momentum_axis": 6,
+          "output_vector_axis": 9,
+          "spinor_input": 30,
+          "spinor_output": 16
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            9,
+            10
+          ],
+          "input_vector_axis": 9,
+          "momentum_axis": 7,
+          "output_vector_axis": 4,
+          "spinor_input": 31,
+          "spinor_output": 18
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            6,
+            7
+          ],
+          "input_vector_axis": 8,
+          "momentum_axis": 7,
+          "output_vector_axis": 1,
+          "spinor_input": 18,
+          "spinor_output": 5
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "form_axes": [
+            5,
+            6
+          ],
+          "input_vector_axis": 8,
+          "momentum_axis": 8,
+          "output_vector_axis": 6,
+          "spinor_input": 17,
+          "spinor_output": 24
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "form_axes": [
+            0,
+            3
+          ],
+          "input_vector_axis": 2,
+          "momentum_axis": 1,
+          "output_vector_axis": 1,
+          "spinor_input": 12,
+          "spinor_output": 28
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            8,
+            10
+          ],
+          "input_vector_axis": 8,
+          "momentum_axis": 10,
+          "output_vector_axis": 3,
+          "spinor_input": 25,
+          "spinor_output": 22
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            4,
+            6
+          ],
+          "input_vector_axis": 6,
+          "momentum_axis": 8,
+          "output_vector_axis": 4,
+          "spinor_input": 28,
+          "spinor_output": 30
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "form_axes": [
+            7,
+            10
+          ],
+          "input_vector_axis": 10,
+          "momentum_axis": 8,
+          "output_vector_axis": 8,
+          "spinor_input": 27,
+          "spinor_output": 30
+        },
+        {
+          "evaluation": [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            2,
+            6
+          ],
+          "input_vector_axis": 6,
+          "momentum_axis": 2,
+          "output_vector_axis": 6,
+          "spinor_input": 0,
+          "spinor_output": 4
+        },
+        {
+          "evaluation": [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            6,
+            7
+          ],
+          "input_vector_axis": 9,
+          "momentum_axis": 6,
+          "output_vector_axis": 9,
+          "spinor_input": 14,
+          "spinor_output": 11
+        }
+      ],
+      "sampled_form_vector_spinor_inputs": 104,
+      "selected_product_order_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16
+      ],
+      "selected_product_orders": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "character_upper_bound": 14,
+      "charge_form_degree": 5,
+      "exact_modular_lower_rank": 14,
+      "minor_determinant_mod_65521": 65041,
+      "minor_rows": [
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "form_axes": [
+            0,
+            4,
+            6,
+            8,
+            9
+          ],
+          "input_vector_axis": 9,
+          "momentum_axis": 3,
+          "output_vector_axis": 0,
+          "spinor_input": 31,
+          "spinor_output": 30
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "form_axes": [
+            2,
+            5,
+            7,
+            8,
+            10
+          ],
+          "input_vector_axis": 10,
+          "momentum_axis": 2,
+          "output_vector_axis": 2,
+          "spinor_input": 13,
+          "spinor_output": 13
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            2,
+            3,
+            4,
+            5,
+            9
+          ],
+          "input_vector_axis": 1,
+          "momentum_axis": 1,
+          "output_vector_axis": 5,
+          "spinor_input": 5,
+          "spinor_output": 15
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            0,
+            4,
+            6,
+            8,
+            10
+          ],
+          "input_vector_axis": 2,
+          "momentum_axis": 1,
+          "output_vector_axis": 8,
+          "spinor_input": 4,
+          "spinor_output": 6
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            0,
+            1,
+            3,
+            5,
+            7
+          ],
+          "input_vector_axis": 8,
+          "momentum_axis": 3,
+          "output_vector_axis": 4,
+          "spinor_input": 0,
+          "spinor_output": 6
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1
+          ],
+          "form_axes": [
+            2,
+            6,
+            8,
+            9,
+            10
+          ],
+          "input_vector_axis": 8,
+          "momentum_axis": 10,
+          "output_vector_axis": 1,
+          "spinor_input": 11,
+          "spinor_output": 19
+        },
+        {
+          "evaluation": [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            0,
+            3,
+            4,
+            6,
+            9
+          ],
+          "input_vector_axis": 6,
+          "momentum_axis": 9,
+          "output_vector_axis": 6,
+          "spinor_input": 8,
+          "spinor_output": 26
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            0,
+            1,
+            5,
+            6,
+            7
+          ],
+          "input_vector_axis": 5,
+          "momentum_axis": 10,
+          "output_vector_axis": 8,
+          "spinor_input": 4,
+          "spinor_output": 7
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            2,
+            4,
+            5,
+            7,
+            9
+          ],
+          "input_vector_axis": 0,
+          "momentum_axis": 1,
+          "output_vector_axis": 6,
+          "spinor_input": 5,
+          "spinor_output": 8
+        },
+        {
+          "evaluation": [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            0,
+            1,
+            2,
+            8,
+            10
+          ],
+          "input_vector_axis": 9,
+          "momentum_axis": 2,
+          "output_vector_axis": 9,
+          "spinor_input": 30,
+          "spinor_output": 28
+        },
+        {
+          "evaluation": [
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          "form_axes": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "input_vector_axis": 7,
+          "momentum_axis": 10,
+          "output_vector_axis": 7,
+          "spinor_input": 26,
+          "spinor_output": 20
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          "input_vector_axis": 2,
+          "momentum_axis": 0,
+          "output_vector_axis": 0,
+          "spinor_input": 23,
+          "spinor_output": 2
+        },
+        {
+          "evaluation": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "form_axes": [
+            0,
+            5,
+            8,
+            9,
+            10
+          ],
+          "input_vector_axis": 10,
+          "momentum_axis": 8,
+          "output_vector_axis": 0,
+          "spinor_input": 10,
+          "spinor_output": 0
+        },
+        {
+          "evaluation": [
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "form_axes": [
+            1,
+            3,
+            5,
+            8,
+            10
+          ],
+          "input_vector_axis": 7,
+          "momentum_axis": 7,
+          "output_vector_axis": 4,
+          "spinor_input": 27,
+          "spinor_output": 6
+        }
+      ],
+      "sampled_form_vector_spinor_inputs": 33,
+      "selected_product_order_indices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18
+      ],
+      "selected_product_orders": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "schema": "offshell11-p04-complete-degree1-clifford-intertwiner-basis-v1",
+  "scope": "complexified Lorentz-equivariant coefficient maps on the unconstrained 352-vector-spinor field; input-gauge descent and output-gauge quotient relations are separate"
+}

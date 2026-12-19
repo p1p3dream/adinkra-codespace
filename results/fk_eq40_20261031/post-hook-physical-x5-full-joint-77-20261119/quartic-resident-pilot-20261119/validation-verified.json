@@ -1,0 +1,36 @@
+{
+  "schema": "11d-physical-x5-resident-quartic-cuda-extra-controls-v1",
+  "pilot_sha256": "65930c3f4ed26de8cbca411bbd4e96b9bd30f942a102575924ab39c4ad77c77f",
+  "width3_partition": {
+    "ords": [
+      11,
+      12,
+      13
+    ],
+    "group": 8,
+    "plan_sha256": "fa4e5f21178fd5a99dd18951e1ea1b555c242d1514aa68209ee5187679b1424b",
+    "gaussian_residues_checked": 1729728,
+    "raw_terms_by_lane": [
+      5710080,
+      5708818,
+      5921522
+    ],
+    "whole_pair_sha256": "2038ae190356e3acec2eb42efe28271f53d3b55c6e31daaaac5f11a6621afa75",
+    "separate_checks": [
+      "eebc4613feb22b36fc14e2e768d9d342140e79143ad8d5b97cb21d005bc43fdd",
+      "d7382229c04f1f6ee84a779557e2d59628d4a521fd1ddca10197106e975d96eb"
+    ]
+  },
+  "sanitizer": {
+    "memcheck": {
+      "log_sha256": "2993f520b6baada37241be6e2ec775d8e497982b564c2b5b00a373f521dad102",
+      "report_sha256": "a480b32d171cc8e1de23de6682638f16a48533e6b56993808df79bc9055eaaf3",
+      "same_byte_hash_as_pilot": true
+    },
+    "synccheck": {
+      "log_sha256": "c16e119153404a503d42541a9d5eebabdd3a57390feb2c0b1d8418fdbe47fee3",
+      "report_sha256": "8ffda2327c8af4d640744d490cc9d4aa464bd245a546dc3fa7a010442791318f",
+      "same_byte_hash_as_pilot": true
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 19.204166590003297,
+      "report_sha256": "7d453c08c5011d5ad9ec61ed59d36f3af27efa444a34f34003489c183d6970dc",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "f74919eb7845878025fe670155bbfe54caecebfb05147ada8d89b5c0bba5dc96",
+      "result": {
+        "branches": [
+          {
+            "target_dimension": 45,
+            "source_weight_dimension": 227528,
+            "highest_bad": 0,
+            "max_abs": 98
+          },
+          {
+            "target_dimension": 10,
+            "source_weight_dimension": 283888,
+            "highest_bad": 0,
+            "max_abs": 552
+          }
+        ],
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "nonzero_branches": 2,
+        "short_checks": 1045792,
+        "highest_checks": 5287152,
+        "max_raw": 17388,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 2.4094515350298025,
+      "report_sha256": "7d453c08c5011d5ad9ec61ed59d36f3af27efa444a34f34003489c183d6970dc",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "f74919eb7845878025fe670155bbfe54caecebfb05147ada8d89b5c0bba5dc96",
+      "result": {
+        "branches": [
+          {
+            "target_dimension": 45,
+            "source_weight_dimension": 227528,
+            "highest_bad": 0,
+            "max_abs": 98
+          },
+          {
+            "target_dimension": 10,
+            "source_weight_dimension": 283888,
+            "highest_bad": 0,
+            "max_abs": 552
+          }
+        ],
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "nonzero_branches": 2,
+        "short_checks": 1045792,
+        "highest_checks": 5287152,
+        "max_raw": 17388,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 1.0977157739689574,
+      "report_sha256": "7d453c08c5011d5ad9ec61ed59d36f3af27efa444a34f34003489c183d6970dc",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "f74919eb7845878025fe670155bbfe54caecebfb05147ada8d89b5c0bba5dc96",
+      "result": {
+        "branches": [
+          {
+            "target_dimension": 45,
+            "source_weight_dimension": 227528,
+            "highest_bad": 0,
+            "max_abs": 98
+          },
+          {
+            "target_dimension": 10,
+            "source_weight_dimension": 283888,
+            "highest_bad": 0,
+            "max_abs": 552
+          }
+        ],
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "nonzero_branches": 2,
+        "short_checks": 1045792,
+        "highest_checks": 5287152,
+        "max_raw": 17388,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 1.1136582209728658,
+      "report_sha256": "7d453c08c5011d5ad9ec61ed59d36f3af27efa444a34f34003489c183d6970dc",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "f74919eb7845878025fe670155bbfe54caecebfb05147ada8d89b5c0bba5dc96",
+      "result": {
+        "branches": [
+          {
+            "target_dimension": 45,
+            "source_weight_dimension": 227528,
+            "highest_bad": 0,
+            "max_abs": 98
+          },
+          {
+            "target_dimension": 10,
+            "source_weight_dimension": 283888,
+            "highest_bad": 0,
+            "max_abs": 552
+          }
+        ],
+        "passed": true,
+        "bad": 0,
+        "gather_bad": 0,
+        "highest_bad": 0,
+        "nonzero_branches": 2,
+        "short_checks": 1045792,
+        "highest_checks": 5287152,
+        "max_raw": 17388,
+        "full_source_extraction_constructed": false,
+        "susy_join_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/constrained_scalar_hook31000_little_group_v1.cu": "aeb885b0d2e3ecea0f36f398827058a11be8471400ffef89a006e6300ee1bf15",
+    "results/constrained_scalar_hook31000_little_group_v1/probe": "60acd1475a4d421654ebc3da7e13f6f41e0b865538dbef6032897ce914e3be78",
+    "scripts/run_constrained_scalar_hook31000_little_group_v1.py": "828fcd44d65636558d7e3ef9d153132fe5a890ef969a0a5847cc9d1a2898e74d",
+    "results/constrained_scalar_hook31000_lift_v2/normal.json.bin": "ca77f285f6d24655bfdc52753f8eb100f9baac70fc4643b418a2d48471af6a0e",
+    "results/constrained_scalar_hook31000_lift_v2/sealed_report.json": "bcc0c9b959315539ca5ee057c2d3f918f3922f8a19b7addaf86644bc5c3156f6",
+    "docs/constrained-construction-hook31000-frozen-gate-20260913.md": "91144eb8ac6ead914b6d6817f6b733e78bd87595d87b7675eaf670bd348374eb",
+    "cuda/graviton_repair_little_group_54_shared_v2.cuh": "1e507be25ecb3fe44978eed10fcbbb1de9ecf045ccfa2c5fee62691c916e6887",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "hook_little_group_source_vectors_verified": true,
+  "general_trace_functional_constructed": false,
+  "source_trace_normalization_joined": false,
+  "irreducibility_proved": false
+}

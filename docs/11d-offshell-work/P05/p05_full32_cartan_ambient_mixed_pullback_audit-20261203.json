@@ -1,0 +1,26 @@
+{
+  "schema": "p05-full32-cartan-ambient-mixed-pullback-audit-v1",
+  "receipt_sha256": {
+    "relative": "e2f49d2ed2b34b2aeb6e4fba758bbbddd70d9cc693097b337529348003d15b2e",
+    "pinned_charge_pullback": "f1a618cfd9b5d17dd0d776555fa6daf4d2191d0c22e12bf26e2371793a44eae8",
+    "scalar": "d5a791098f5af93d3ccc6df1a561fcff3e9d430343e587fe5ff8c0b6d3a604ef",
+    "vector": "7fd54281e2c3a92ac71f3bbb8375cbca7ccb4ea9b54a89c6b4aee675a24ec25e",
+    "length_one": "37e2d1c5f8f9fbeeb78a417ebb26e8332940fe4cfec03319b4db955991738d77"
+  },
+  "all_five_input_families_and_both_mixed_pair_types": true,
+  "mixed_pairs": 144,
+  "relative_K_support_by_input": {
+    "vector": 0,
+    "scalar": 80,
+    "vector_spinor": 640,
+    "scalar_spinor": 144,
+    "36": 640
+  },
+  "coefficient_sections": [
+    "identity in ghost zero and one",
+    "sealed degree-two Cartan Casimir section"
+  ],
+  "genuine_parameter_condition": "pi P_A = -T_B + (d_B J_B + J_B d_L) = f K on each input",
+  "mixed_residual_on_arbitrary_pullback_fields": "d_J(P_A,K) because d_L l=0 in ghost three, without d_A x=0",
+  "scope": "Mixed corrected Lorentz/radical brackets on the transported pinned pullback. Rotation-rotation ambient coherence, global Lorentz descent, kinetic and spectrum not asserted."
+}

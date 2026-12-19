@@ -1,0 +1,42 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta4_intertwiners.json.gz": "a0b165b3c9450683b972319f477b73706e2abe375b80f596c288d893bf97499f",
+    "results/direct_splitting_fourform330_d1_20261031/theta4_lowering.json": "49047bd03798cc4101a7c225ab46c658121be5f4d101a915de336352056bde5c",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_intertwiners.json.gz": "66009129744df14b0f1079c7df5021cd066b042234ebe5c5378f5f0a2f6de7ca",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_lowering.json": "3115bbf9b3e52ac6ae87b28222156e6780daaa2a4a8d3fe7faca92d99093fd9e",
+    "results/direct_splitting_grade14_h_screen_join_20261031/receipt.json": "f2098e579ef966cfabdc9592e76394dda8b9d11b5176b434af44f14285038a68",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "boundary": "One representative external36 source at theta4 and theta6 under all36 Cartesian Spin9 Lie generators, plus all36 target Lie commutators on its corrected P320 image. Wrong primal target-alpha mutation detected. Full30/105 source and map equivariance remain separate.",
+  "old_dual_mutation": {
+    "4": {
+      "H0,H1": 4192,
+      "H0,H8": 0
+    },
+    "6": {
+      "H0,H1": 3392,
+      "H0,H8": 0
+    }
+  },
+  "passed": true,
+  "schema": "direct-splitting-fourform330-320-primal-variance-canary-v1",
+  "sources": {
+    "4": {
+      "lie_generators": 36,
+      "nonzero_lie_residuals": 0,
+      "support": 10304
+    },
+    "6": {
+      "lie_generators": 36,
+      "nonzero_lie_residuals": 0,
+      "support": 8224
+    }
+  },
+  "target_operator_equivariance": {
+    "image_support": 10896,
+    "lie_generators": 36,
+    "nonzero_lie_residuals": 0,
+    "source_support": 10304,
+    "wrong_alpha_H0_H1": 10896
+  }
+}

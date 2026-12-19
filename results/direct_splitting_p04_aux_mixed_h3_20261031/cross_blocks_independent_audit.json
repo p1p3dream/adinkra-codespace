@@ -1,0 +1,43 @@
+{
+  "forward_actual_after_division6": "-1",
+  "forward_exact_cells": 924000,
+  "forward_first": [
+    0,
+    0,
+    1,
+    20,
+    -6
+  ],
+  "forward_first_pair_rank_two_primes": 10,
+  "forward_nonzero_cells": 16096,
+  "forward_old_metric": [
+    1,
+    10
+  ],
+  "forward_raw_six_FB": -3,
+  "input_sha256": {
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/aux_to_old_boson_gate.json": "f97cdf32c0fa6ae60f9f20b2e190a0987cc0d807d663abec5f9b1c2b87c0af4f",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/next_block_independent_audit.json": "2809898a883fcbf49191fcfef41da2b5edcc2ffd127b2673a7c41db467471995",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/old_boson_cross_gate.json": "79ab76fbd84c0b340d8787be7528c81490eeb65abda8185313fa9fda6c52ba84"
+  },
+  "mutation": "Changing the selected raw six_FB coefficient -3 to -2 changes the forward witness; changing the scalar coefficient changes the reverse witness.",
+  "passed": true,
+  "pure_scalar_not_in_minimal_KA": true,
+  "reverse_actual_after_scalar_coefficient": "270/11",
+  "reverse_exact_cells": 92400,
+  "reverse_first": [
+    0,
+    0,
+    11,
+    -4
+  ],
+  "reverse_nonzero_cells": 320,
+  "reverse_old_metric": [
+    1,
+    1
+  ],
+  "schema": "p04-aux-all11-cross-blocks-independent-audit-v1",
+  "scope": "Two exact nonzero cross-block witnesses for the displayed ten-copy factorization with fixed old laws and minimal K_A. Added fermions, compensators, changed gauge graphs, or changed old laws remain open."
+}

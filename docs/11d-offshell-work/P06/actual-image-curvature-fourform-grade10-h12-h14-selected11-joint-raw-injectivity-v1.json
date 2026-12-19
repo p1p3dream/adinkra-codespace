@@ -1,0 +1,106 @@
+{
+  "branches": {
+    "minus": {
+      "h12_nine_literal_rows_rank": 9,
+      "h14_two_literal_rows_rank": 2,
+      "integer_column_denominators": [
+        "24598137641",
+        "201249279369719195059907",
+        "6491912237732877259997",
+        "28749897052817027865701",
+        "28749897052817027865701",
+        "603747838109157585179721",
+        "201249279369719195059907",
+        "18295389033610835914537",
+        "201249279369719195059907",
+        "2616240631806349535778791",
+        "2616240631806349535778791"
+      ],
+      "integer_scaled_eleven_by_eleven_determinant": "-4980859212805271988142075838391592738808674751870489322336864866153312382991303003835498352571511617450420223619345236615552509876556635087836827916969272229464172378688381803032786988421888375959906182916464589697934852396661480141211411393005254110788427999360214991577989069639029347908939939840000000000000000000000000000000000000000000000",
+      "joint_literal_rows_rank": 11,
+      "joint_raw_kernel_dimension": 0,
+      "nonnull_fhat_image_rank_before_raw_rows": 3
+    },
+    "plus": {
+      "h12_nine_literal_rows_rank": 9,
+      "h14_two_literal_rows_rank": 2,
+      "integer_column_denominators": [
+        "5611291",
+        "137726069334802165371",
+        "45908689778267388457",
+        "19675152762114595053",
+        "19675152762114595053",
+        "413178208004406496113",
+        "628886161346128609",
+        "4173517252569762587",
+        "45908689778267388457",
+        "45908689778267388457",
+        "26233537016152793404"
+      ],
+      "integer_scaled_eleven_by_eleven_determinant": "70142904429128921438779556700748604226063434373060729314998843607286020365730167721760044117417061315846515184030691426681194002530307798397506862068584850228602031897880921020068842945651027430923474146524914975074849921033120143993856962821680816902373376000000000000000000000000000000000000000000000",
+      "joint_literal_rows_rank": 11,
+      "joint_raw_kernel_dimension": 0,
+      "nonnull_fhat_image_rank_before_raw_rows": 3
+    }
+  },
+  "h12_literal_rows": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      296
+    ],
+    [
+      0,
+      386
+    ],
+    [
+      0,
+      872
+    ],
+    [
+      0,
+      920
+    ],
+    [
+      0,
+      962
+    ],
+    [
+      0,
+      1976
+    ],
+    [
+      0,
+      2018
+    ],
+    [
+      0,
+      32771
+    ]
+  ],
+  "h14_literal_rows": [
+    [
+      0,
+      296
+    ],
+    [
+      2452,
+      5259
+    ]
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-input0-module-rank-v1.json": "da197994877ea69cd8a23da94a1f0fe0a93eece672e846b514415a1d75a784ce",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-full17-row0-296-dual-v1.json": "73c0465d9f947783d5f69408295ca4e2e7165ee28488aa6138edada7ba2e4d10",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-full17-row2452-5259-dual-v1.json": "bb3edefb19a5b3e472a83c0fad220826cfb426b27e8e333d369b93914c78634d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-selected11-global-raw-rank-independent-v1.json": "42ee847a5461fb771eb2cc5b7ab927358e443eff1bafc9baf4059530cea5a181",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-selected11-global-raw-rank-v1.json": "7722293bae1a8d5de678a4f7507a1a493f26477758d04454540707869f4fe01f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-two-row-necessary-binder-v1.json": "0490608ab2b5d894bca5db635db41eb61bce1c6daca28f0eccc2df773d467d92",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected11-image-quotient-preflight-v1.json": "0b5b0885a39428da027e4e14f32f4a19ecc71cc5bcfc53013173d3a6d37c1fcd"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h12-h14-selected11-joint-raw-injectivity-v1",
+  "scope": "Eleven exact full-PBW literal raw target rows, nine at h12 and two at h14, form an invertible matrix on the certified selected11 source space in both branches. The h12 input-zero scan includes all output Fock charges; the h14 rank-two upper and lower certificate is global over all inputs and charges. This is raw target injectivity, not a correction quotient. Ambient h11 and h13 correction images, full selector compatibility, other source grades and mixed grades remain open."
+}

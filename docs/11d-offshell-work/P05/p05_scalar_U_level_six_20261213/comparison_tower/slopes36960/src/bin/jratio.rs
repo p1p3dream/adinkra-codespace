@@ -1,0 +1,220 @@
+use num_bigint::BigInt;
+use num_integer::Integer;
+use num_traits::Zero;
+use std::collections::BTreeMap as Map;
+type Row = Map<usize, BigInt>;
+type W = [usize; 5];
+fn parse(s: &str) -> Row {
+    let mut row = Row::new();
+    for entry in s
+        .trim_matches(['{', '}'])
+        .split(", ")
+        .filter(|e| !e.is_empty())
+    {
+        let (i, y) = entry.split_once(": ").unwrap();
+        assert!(row.insert(i.parse().unwrap(), y.parse().unwrap()).is_none());
+    }
+    row
+}
+fn ints(s: &str) -> Vec<usize> {
+    s.split(|c: char| !c.is_ascii_digit())
+        .filter(|k| !k.is_empty())
+        .map(|k| k.parse().unwrap())
+        .collect()
+}
+#[derive(Default)]
+struct Bank {
+    rows: [Vec<Row>; 12],
+    raw: [Vec<[Row; 2]>; 2],
+    n: usize,
+    d: Vec<usize>,
+}
+fn load() -> Map<W, Bank> {
+    let mut m = Map::<W, Bank>::new();
+    for line in std::fs::read_to_string("jlow.log").unwrap().lines() {
+        if !(line.starts_with("pencil ")
+            || line.starts_with("row ")
+            || line.starts_with("deficits "))
+        {
+            continue;
+        }
+        let (a, s) = line.split_once("] ").unwrap();
+        let w = ints(a).try_into().unwrap();
+        let b = m.entry(w).or_default();
+        if line.starts_with("row ") {
+            let (i, r) = s.split_once(' ').unwrap();
+            b.rows[i.parse::<usize>().unwrap()].push(parse(r))
+        } else if line.starts_with("pencil ") {
+            let (k, r) = s.split_once(" [").unwrap();
+            let (x, y) = r.strip_suffix(']').unwrap().split_once("}, {").unwrap();
+            b.raw[(ints(k)[0] - 8) / 2].push([parse(x), parse(y)])
+        } else {
+            let d = ints(s);
+            assert_eq!(d.len(), 14);
+            assert!(b.d.is_empty());
+            b.n = d[0];
+            b.d = d[1..13].to_vec();
+            assert!(d[13] < 15000000)
+        }
+    }
+    assert_eq!(m.len(), 19);
+    m
+}
+fn norm(a: &mut Row) {
+    a.retain(|_, v| !v.is_zero());
+    if a.is_empty() {
+        return;
+    }
+    let d = a.values().fold(BigInt::zero(), |g, v| g.gcd(v));
+    for v in a.values_mut() {
+        *v /= &d;
+    }
+}
+#[derive(Default, Clone)]
+struct Hull(Map<usize, Row>);
+impl Hull {
+    fn insert(&mut self, mut a: Row, cost: &mut usize) -> bool {
+        norm(&mut a);
+        while let Some((&j, x)) = a.last_key_value() {
+            let Some(b) = self.0.get(&j) else {
+                self.0.insert(j, a);
+                return true;
+            };
+            *cost += b.len();
+            assert!(*cost < 15000000);
+            let l = x.clone();
+            for v in a.values_mut() {
+                *v *= &b[&j]
+            }
+            for (&i, y) in b {
+                *a.entry(i).or_default() -= y * &l
+            }
+            norm(&mut a)
+        }
+        false
+    }
+    fn add(&mut self, rs: &[Row], cost: &mut usize) -> usize {
+        rs.iter()
+            .rev()
+            .filter(|v| self.insert((*v).clone(), cost))
+            .count()
+    }
+}
+fn main() {
+    let mut cost = 0;
+    let mut cnt = 0;
+    let base = load();
+    for (w, b) in base {
+        let n = b.n;
+        let meta: Vec<_> = include_str!("../../../j10240.log")
+            .lines()
+            .filter(|s| s.starts_with(&format!("case {w:?} ")))
+            .map(ints)
+            .last()
+            .unwrap();
+        let d = meta[7];
+        if d == 0 || b.d[10] > 0 {
+            continue;
+        }
+        let mut h = Hull::default();
+        let mut ps: Vec<Row> = b.raw[1]
+            .iter()
+            .map(|[x, y]| {
+                let mut v = x.clone();
+                v.extend(y.iter().map(|(&j, t)| (j + n, t.clone())));
+                v
+            })
+            .collect();
+        ps.sort_by_key(|r| r.len());
+        // Stop as soon as the known codimension is reached.
+        let mut last = 0;
+        for row in ps {
+            if !h.insert(row, &mut cost) {
+                continue;
+            }
+            let mut pure = h.0.range(..n).count();
+            if pure == last {
+                continue;
+            }
+            loop {
+                let shifted: Vec<Row> =
+                    h.0.range(..n)
+                        .map(|(_, v)| v.iter().map(|(&k, y)| (k + n, y.clone())).collect())
+                        .collect();
+                h.add(&shifted, &mut cost);
+                let p = h.0.range(..n).count();
+                if pure == p {
+                    break;
+                }
+                pure = p;
+            }
+            last = pure;
+            if pure == meta[6] {
+                break;
+            }
+        }
+        let p = Hull(h.0.range(..n).map(|(&i, r)| (i, r.clone())).collect());
+        let mut t = p.clone();
+        assert_eq!(t.add(&b.rows[0], &mut cost), d);
+        let slots: Vec<_> =
+            t.0.keys()
+                .filter(|k| !p.0.contains_key(k))
+                .copied()
+                .collect();
+        let mut hv = Hull::default();
+        hv.add(&b.rows[10], &mut cost);
+        assert_eq!(hv.0.len(), t.0.len());
+        // Project true ordered X,Y to sections dual to the remaining free coordinates.
+        let mut sect: Vec<Row> = vec![];
+        for &slot in &slots {
+            let mut v = Row::from([(slot, BigInt::from(1))]);
+            for (&i, row) in &p.0 {
+                let a: BigInt = row
+                    .iter()
+                    .filter_map(|(k, x)| v.get(k).map(|y| x * y))
+                    .sum();
+                if a.is_zero() {
+                    continue;
+                }
+                for y in v.values_mut() {
+                    *y *= &row[&i];
+                }
+                v.insert(i, -a);
+                norm(&mut v);
+            }
+            sect.push(v)
+        }
+        let mut rr = Hull::default();
+        let mut xr = Hull::default();
+        for pair in &b.raw[1] {
+            let mut z = Row::new();
+            for (i, r) in pair.iter().enumerate() {
+                for (k, v) in sect.iter().enumerate() {
+                    let a: BigInt = v.iter().filter_map(|(t, x)| r.get(t).map(|y| x * y)).sum();
+                    if !a.is_zero() {
+                        z.insert(k + d * i, a);
+                    }
+                }
+            }
+            if z.is_empty() {
+                continue;
+            }
+            xr.insert(
+                z.range(..d).map(|(&i, x)| (i, x.clone())).collect(),
+                &mut cost,
+            );
+            rr.insert(z, &mut cost);
+        }
+        assert_eq!(xr.0.len(), d);
+        // common kernel contains actual incoming and ideal subspace.
+        let a: Vec<_> = include_str!("../../../g_char.txt")
+            .lines()
+            .map(ints)
+            .find(|v| v[..5] == w)
+            .unwrap();
+        assert_eq!(a[5] + b.d[0], t.0.len());
+        cnt += 1;
+        println!("ratio {w:?} width {d} projected {:?} cost {cost}", rr.0);
+    }
+    assert_eq!(cnt, 12);
+}

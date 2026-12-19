@@ -1,0 +1,63 @@
+{
+  "allowed_source_masks": 335517,
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_grade3_probe_residual_v1.json": "9844e451672541edeb3bccdfc381d3aa30c2d39be923b647d13aa8badd083ae2",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_grade3_probe_residual_v1.json.gz": "6b8806682f5882755b76402c742d352ba2c5bfd030ad7bc13a282e9484198ffb",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_old_transport_k4_36_12_16_v1.json": "676fd55ea0ff29a1c9bdf89dff14f36d0098abdcfac1ac11246be4312cb511c3",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_old_transport_k4_36_12_16_v1.json.gz": "60c2dc3ff894e3930c6805cd3ff3513d9c3d2bb9beee1867dcd7f6407f1add41",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s1_grade3_old_k4_probe_v1.py": "0cd28d38788e6cfc29e1554b3943062ec8c6a4c69d0bd670b80e7829248b6441"
+  },
+  "boundary": "Necessary 1/256 probe on nonzero selected grade-three residual rows only. Other rows, grade-two preservation, vector channels, full correction and irreducibility remain open.",
+  "branches": [
+    "36"
+  ],
+  "copies": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "external_type": "36",
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_grade3_old_k4_36_12_16_probe_v1.json.gz",
+  "payload_sha256": "3370df360e021544e5ffb89ab211a4d834a21430735c5ba28be022733d85cf89",
+  "probe_modulus": 256,
+  "radical_degree": 4,
+  "schema": "coupled-vector-320-t4-s1-grade3-old-k4-probe-v1",
+  "selected_target_keys": 26792,
+  "stats": [
+    {
+      "branch": "36",
+      "copy": 12,
+      "filtered_source_support": 435156,
+      "selected_image_support": 0,
+      "source_assembly_L1_bound": 23344828416,
+      "target_intermediate_L1_bound": 321361040
+    },
+    {
+      "branch": "36",
+      "copy": 13,
+      "filtered_source_support": 503901,
+      "selected_image_support": 0,
+      "source_assembly_L1_bound": 51685834752,
+      "target_intermediate_L1_bound": 531816880
+    },
+    {
+      "branch": "36",
+      "copy": 14,
+      "filtered_source_support": 558890,
+      "selected_image_support": 0,
+      "source_assembly_L1_bound": 37513531392,
+      "target_intermediate_L1_bound": 360113712
+    },
+    {
+      "branch": "36",
+      "copy": 15,
+      "filtered_source_support": 610233,
+      "selected_image_support": 0,
+      "source_assembly_L1_bound": 1053592436736,
+      "target_intermediate_L1_bound": 7978482736
+    }
+  ]
+}

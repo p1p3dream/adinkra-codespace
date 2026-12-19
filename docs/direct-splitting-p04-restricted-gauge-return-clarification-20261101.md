@@ -1,0 +1,9 @@
+# P04 restricted gauge-return clarification, 2026-11-01
+
+The form3-only return calculation is a **cross-irrep cancellation diagnostic**, not a gauge-descent obstruction for the full ten-copy candidate.
+
+At (p=e_0), two transverse old-gravitino cells give a nonzero determinant (81/4) when only the two auxiliary form3 shifts are retained. That restricted statement is recorded in [`form3_gauge_return_restricted_v1.json`](../results/direct_splitting_p04_form23_two_arrow_commutant_20261101/form3_gauge_return_restricted_v1.json), SHA-256 `6dc6cfa4c019abef928878d2f8ffa0e9715da9d12376b97a82701d4c07c1d798`.
+
+The archived full ten-copy minimal gauge cycle cancels those same cells. For the first cell, the form3 numerator is `-406560` over `38720`; form1, form2, hook2 and hook3 contribute `-104544`, `-38720`, `+511104` and `+38720`, respectively, summing to zero. The second cell also sums to zero. The exact two-cell reconciliation is [`gauge_reconciliation_v1.json`](../results/direct_splitting_p04_form23_two_arrow_commutant_20261101/gauge_reconciliation_v1.json), SHA-256 `61ebf76f5d2743764195e7af10535eee3a2d4cc23ef4e58bcc6bb37e2657668a`. The [independent full ten-copy gauge-cycle audit](../results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution_independent_audit.json), SHA-256 `27e350062301b48dd010f6c6ab47d1fcba89196df934e696832ab24fceedb24e`, checks all 10,485,760 transverse cells.
+
+This cancellation does **not** establish old-boson-to-auxiliary closure, auxiliary-to-auxiliary closure, full gauge-chain compatibility or irreducibility. Those are the next missing equations. In particular, the archived mixed 32+320 compensator had only an old-metric source, so its old-A3-to-auxiliary-form1 cross block was still a separate test. No restricted form3-only determinant should be cited as a no-go for the full ten-copy candidate.

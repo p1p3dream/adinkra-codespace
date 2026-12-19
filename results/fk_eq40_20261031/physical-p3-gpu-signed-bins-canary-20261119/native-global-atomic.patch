@@ -1,0 +1,205 @@
+--- a/cuda/second_momentum_fx_cuda.cu
++++ b/cuda/second_momentum_fx_cuda.cu
+@@ -254,6 +254,9 @@
+   uint32_t p3_three_prime_active_columns = 0;
+   uint32_t *p3_three_prime_output_real = nullptr;
+   uint32_t *p3_three_prime_output_imaginary = nullptr;
++  unsigned long long *p3_three_prime_wide_real = nullptr;
++  unsigned long long *p3_three_prime_wide_imaginary = nullptr;
++  uint64_t p3_three_prime_unique_since_fold = 0;
+   unsigned long long *p3_three_prime_expanded = nullptr;
+   uint32_t *p3_three_prime_invalid = nullptr;
+   bool legacy_contraction = false;
+@@ -339,6 +342,8 @@
+   cudaFree(context->p3_output_imaginary);
+   cudaFree(context->p3_three_prime_output_real);
+   cudaFree(context->p3_three_prime_output_imaginary);
++  cudaFree(context->p3_three_prime_wide_real);
++  cudaFree(context->p3_three_prime_wide_imaginary);
+   cudaFree(context->p3_three_prime_expanded);
+   cudaFree(context->p3_three_prime_invalid);
+   cudaFree(context->expanded);
+@@ -991,8 +996,8 @@
+     const uint64_t *__restrict__ pair_salts, uint32_t prime0,
+     uint32_t prime1, uint32_t prime2, uint32_t inverse_scale0,
+     uint32_t inverse_scale1, uint32_t inverse_scale2,
+-    uint32_t *__restrict__ output_real,
+-    uint32_t *__restrict__ output_imaginary,
++    unsigned long long *__restrict__ output_real,
++    unsigned long long *__restrict__ output_imaginary,
+     unsigned long long *__restrict__ expanded,
+     uint32_t *__restrict__ invalid) {
+   constexpr uint32_t kThreads = 128;
+@@ -1162,9 +1167,13 @@
+             local_row;
+         const uint64_t output =
+             static_cast<uint64_t>(prime_column) * kP3Rows + row;
+-        atomic_add_mod(&output_real[output], contribution.real, prime);
+-        atomic_add_mod(&output_imaginary[output], contribution.imaginary,
+-                       prime);
++        // Each block contributes at most once to this output cell.
++        // A checked upper bound on launches since the last fold prevents
++        // unsigned overflow without retries or modular CAS on hot rows.
++        if (contribution.real != 0)
++          atomicAdd(&output_real[output], static_cast<unsigned long long>(contribution.real));
++        if (contribution.imaginary != 0)
++          atomicAdd(&output_imaginary[output], static_cast<unsigned long long>(contribution.imaginary));
+       }
+       __syncthreads();
+     }
+@@ -1193,9 +1202,44 @@
+         }
+       }
+     }
++  }
++}
++
++template <bool Fold>
++__global__ void convert_p3_three_prime_output(
++    uint32_t *real, uint32_t *imaginary, unsigned long long *wide_real,
++    unsigned long long *wide_imaginary, uint32_t rows_per_prime,
++    uint32_t prime0, uint32_t prime1, uint32_t prime2) {
++  const uint32_t index = blockIdx.x * blockDim.x + threadIdx.x;
++  if (index >= 3 * rows_per_prime) return;
++  if constexpr (Fold) {
++    const uint32_t slot = index / rows_per_prime;
++    const uint32_t prime = slot == 0 ? prime0 : (slot == 1 ? prime1 : prime2);
++    real[index] = reduce_u64_mod(wide_real[index], prime);
++    imaginary[index] = reduce_u64_mod(wide_imaginary[index], prime);
++    wide_real[index] = real[index];
++    wide_imaginary[index] = imaginary[index];
++  } else {
++    wide_real[index] = real[index];
++    wide_imaginary[index] = imaginary[index];
+   }
+ }
+ 
++template <bool Fold>
++bool enqueue_p3_three_prime_output_conversion(
++    Context *context, uint32_t active_columns, char *error, size_t error_capacity) {
++  constexpr uint32_t threads = 256;
++  const uint32_t rows_per_prime = active_columns * kP3Rows;
++  convert_p3_three_prime_output<Fold>
++      <<<(3 * rows_per_prime + threads - 1) / threads, threads, 0, context->stream>>>(
++      context->p3_three_prime_output_real, context->p3_three_prime_output_imaginary,
++      context->p3_three_prime_wide_real, context->p3_three_prime_wide_imaginary,
++      rows_per_prime, context->p3_three_prime_values[0],
++      context->p3_three_prime_values[1], context->p3_three_prime_values[2]);
++  return check_cuda(cudaGetLastError(), error, error_capacity,
++                    "launch CUDA p3 three-prime wide-output conversion");
++}
++
+ // Retained only as an exact canary for flat-plan parity and benchmarking.
+ __global__ void accumulate_reduced_legacy_kernel(
+     const uint64_t *__restrict__ keys, const WideValue *__restrict__ values,
+@@ -2978,8 +3022,10 @@
+       static_cast<size_t>(kP3PairOffsetCount) * sizeof(uint32_t);
+   const size_t output_bytes =
+       3ULL * 2ULL * kP3Rows * kMaxColumns * sizeof(uint32_t);
++  const size_t wide_bytes =
++      3ULL * 2ULL * kP3Rows * kMaxColumns * sizeof(unsigned long long);
+   const size_t auxiliary_bytes =
+-      3ULL * kMaxColumns * sizeof(unsigned long long) + sizeof(uint32_t);
++      wide_bytes + 3ULL * kMaxColumns * sizeof(unsigned long long) + sizeof(uint32_t);
+   if (offset_bytes > SIZE_MAX - pair_offset_bytes ||
+       offset_bytes + pair_offset_bytes > SIZE_MAX - entry_bytes ||
+       offset_bytes + pair_offset_bytes + entry_bytes >
+@@ -3019,6 +3065,8 @@
+   P3ThreePrimeDeviceEntry *new_plan_entries = nullptr;
+   uint32_t *new_output_real = nullptr;
+   uint32_t *new_output_imaginary = nullptr;
++  unsigned long long *new_wide_real = nullptr;
++  unsigned long long *new_wide_imaginary = nullptr;
+   unsigned long long *new_expanded = nullptr;
+   uint32_t *new_invalid = nullptr;
+   const auto rollback = [&]() {
+@@ -3027,6 +3075,8 @@
+     cudaFree(new_plan_entries);
+     cudaFree(new_output_real);
+     cudaFree(new_output_imaginary);
++    cudaFree(new_wide_real);
++    cudaFree(new_wide_imaginary);
+     cudaFree(new_expanded);
+     cudaFree(new_invalid);
+   };
+@@ -3045,6 +3095,10 @@
+       !check_cuda(cudaMalloc(&new_output_imaginary, output_bytes / 2), error,
+                   error_capacity,
+                   "allocate CUDA p3 three-prime imaginary output") ||
++      !check_cuda(cudaMalloc(&new_wide_real, wide_bytes / 2), error,
++                  error_capacity, "allocate CUDA p3 three-prime wide real output") ||
++      !check_cuda(cudaMalloc(&new_wide_imaginary, wide_bytes / 2), error,
++                  error_capacity, "allocate CUDA p3 three-prime wide imaginary output") ||
+       !check_cuda(cudaMalloc(&new_expanded,
+                              3ULL * kMaxColumns *
+                                  sizeof(unsigned long long)),
+@@ -3078,6 +3132,8 @@
+   context->p3_three_prime_plan_entries = new_plan_entries;
+   context->p3_three_prime_output_real = new_output_real;
+   context->p3_three_prime_output_imaginary = new_output_imaginary;
++  context->p3_three_prime_wide_real = new_wide_real;
++  context->p3_three_prime_wide_imaginary = new_wide_imaginary;
+   context->p3_three_prime_expanded = new_expanded;
+   context->p3_three_prime_invalid = new_invalid;
+   std::memcpy(context->p3_three_prime_values, primes, sizeof(pinned_primes));
+@@ -3170,11 +3226,13 @@
+                                 bytes, context->stream),
+                             error, error_capacity,
+                             "clear CUDA p3 three-prime imaginary columns")) ||
++      !enqueue_p3_three_prime_output_conversion<false>(context, active_columns, error, error_capacity) ||
+       !check_cuda(cudaStreamSynchronize(context->stream), error,
+                   error_capacity,
+                   "finish CUDA p3 three-prime persistent reset")) {
+     return 1;
+   }
++  context->p3_three_prime_unique_since_fold = 0;
+   context->p3_three_prime_active_columns = active_columns;
+   return 0;
+ }
+@@ -3402,6 +3460,17 @@
+               "CUDA p3 three-prime coefficient workspace is undersized");
+     return 1;
+   }
++  // Each cell starts below 2^32 and gains at most p-1 per CTA.
++  // All three configured primes are below 2^30. This conservative
++  // integer comparison proves the wide accumulator never wraps.
++  constexpr uint64_t max_increment = (1ULL << 30) - 1;
++  constexpr uint64_t max_ctas_between_folds = (UINT64_MAX - UINT32_MAX) / max_increment;
++  if (context->p3_three_prime_unique_since_fold > max_ctas_between_folds - unique_count) {
++    if (!enqueue_p3_three_prime_output_conversion<true>(context, active_columns, error, error_capacity))
++      return 1;
++    context->p3_three_prime_unique_since_fold = 0;
++  }
++  context->p3_three_prime_unique_since_fold += unique_count;
+   if (!check_cuda(cudaMemcpyAsync(context->multicol_keys, keys,
+                                   unique_count * sizeof(uint64_t),
+                                   cudaMemcpyHostToDevice, context->stream),
+@@ -3440,8 +3509,8 @@
+       context->p3_three_prime_inverse_scale[0],
+       context->p3_three_prime_inverse_scale[1],
+       context->p3_three_prime_inverse_scale[2],
+-      context->p3_three_prime_output_real,
+-      context->p3_three_prime_output_imaginary,
++      context->p3_three_prime_wide_real,
++      context->p3_three_prime_wide_imaginary,
+       context->p3_three_prime_expanded, context->p3_three_prime_invalid);
+   uint32_t invalid = 0;
+   if (!check_cuda(cudaGetLastError(), error, error_capacity,
+@@ -3494,7 +3563,8 @@
+   }
+   const size_t bytes =
+       3ULL * active_columns * kP3Rows * sizeof(uint32_t);
+-  if (!check_cuda(cudaMemcpyAsync(output_real,
++  if (!enqueue_p3_three_prime_output_conversion<true>(context, active_columns, error, error_capacity) ||
++      !check_cuda(cudaMemcpyAsync(output_real,
+                                   context->p3_three_prime_output_real, bytes,
+                                   cudaMemcpyDeviceToHost, context->stream),
+                   error, error_capacity,
+@@ -3510,6 +3580,7 @@
+                   "finish CUDA p3 three-prime column download")) {
+     return 1;
+   }
++  context->p3_three_prime_unique_since_fold = 0;
+   return 0;
+ }
+ 

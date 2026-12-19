@@ -1,0 +1,27 @@
+# Eight explicit global \(m=3\) symbols and their joined closure pivots
+
+1 December 2026. This is a constructive lower bound for the fixed raw \(N=8\), weight-13 diagnostic. It uses no dense expansion of the mixed \(\lambda\) block.
+
+## Exact global symbols and independence
+
+Use the archive's canonical \(32\)-spinor gamma fixture and spin pairing. The eight exhibited symbols contract five bilinears using an invariant vector metric, with three insertions of the same momentum \(p\), three \(\lambda\) slots, and seven fully antisymmetrized derivative slots. The bilinears use the two patterns \((\lambda,\lambda),(\lambda,D),(D,D)^3\) and \((\lambda,D)^3,(D,D)^2\). The [receipt](scalar-superfield-pure-spinor-raw-n8-m3-gamma-products-20261201.json) encodes the vertex ranks, the three vertices with a momentum leg, and the sorted list of pairwise edge multiplicities for each graph. Identical momentum insertions give the symmetric cubic momentum symbol. Every graph is a Lorentz tensor contraction before specializing; none was inferred from a pointwise transverse-rank count.
+
+Here are the coefficient conventions used by the two local scripts. Gamma forms are Weyl exterior products of \(2\Gamma_i\) in the archived vector frame, with metric correction \(\iota\) for each exterior step. The invariant spinor pairing \(C\) converts a derivative test covector of label \(i\) to the spinor \(C_{31-i,i}e_{31-i}\), so the derivative factors are in the correct dual variance for extracting a coefficient. Vector edges contract with the inverse of the pinned split metric: weight \(1\) on the transverse unit axis and \(2\) on the paired null axes. The sorted edge index subsets count one term per simultaneous permutation on an edge. Equivalently the ordered contraction is divided by the product of the edge factorials. Sorting the slots inside each \(DD\) factor similarly normalizes by its \(2!\) in the full derivative antisymmetrization. These are fixed, nonzero graph normalizations; their denominators are units at the audit prime.
+
+The witness uses 24 coefficient probes at \(p=k\). All pure-spinor quadrics at every selected \(\lambda\) are checked exactly. Thus evaluation annihilates the forbidden quadratic ideal; a nonzero rank proves independence in the actual cubic quotient, not merely in the ambient polynomials. In the eight-column square minor on zero-based rows \(0,1,2,4,6,7,12,14\), the exact integer determinant reduces to **\(24185\bmod65521\)**. A separate exterior-partition enumeration checks all 64 selected minor entries against the optimized assignment evaluator. The [character upper bound](scalar-superfield-pure-spinor-raw-n8-counts-20261201.md) is 11, so this leaves a three-dimensional complement to the certified span. No absence claim is made for that complement. Bounded graph exploration was stopped after its cost rose to minute-scale with no additional certified column; the fixed selected-symbol calculation with closure below takes about 17 seconds and needs no dense tensor.
+
+## Actual joined product tests
+
+Both \(N=8\) source singlets were used with each of the eight global symbols. The 16 products are represented exactly by the normalized symbol and the archived primitive source embeddings, not by linear rank counts. Their three shared closure rows were evaluated in 14,776 selected symbol coordinates, counting the union of \(D\)-word probes per graph and per point. The two parts of each row are exported separately:
+\[
+ q=\ell(y)=\operatorname{eval}\bigl(d_R y_{b=0}+d_A y_{b=1}\bigr).
+\]
+These use the pinned Weyl pair and ordered active Clifford product of the [shared pivot packet](scalar-superfield-pure-spinor-raw-n8-m3-m4-joined-pivots-20261201.md). For example, for the first symbol on the 44 input, the three radical entries are \((425984,-79872,559104)\) and the active entries \((-425984,119808,-559104)\). The sum requires the nonzero \(m=4\) change \((0,-256,0)\). Omitting \(d_A\) changes the result. For each product the receipt carries the exact correction \(\Delta c=-P^{-1}q\) in the original \(m=4\) columns and verifies all three new residuals are zero. The corrected product means \(y+W\Delta c\) with the actual archived \(W\), not just a changed row.
+
+One further closure row is nonzero even after these corrections. At the certified pure point with active label \(A_{15}\) and radical label \(R_9+R_{14}\), take the primitive odd active-dual highest covector of Fock mask 127 and the exterior-15 output mask \((1,\ldots,15)\). This measures \(b=2\), where both \(d_R y_{b=1}\) and \(d_A y_{b=2}\) enter. The former crosses the one active Clifford factor in \(y_{b=1}\) with its minus sign. There is no \(m=4\) contribution to this \(b=2\) row. The only nonzero values among the corrected products are
+\[
+ 268369920,\quad -313098240,\quad 44728320
+\]
+on symbols 6, 7, 8 with the 44 source, respectively. Thus cancelling the three shared rows does not guarantee closure; this extra row is a further necessary condition on a combination.
+
+The full closure kernel of the corrected span, its comparison to the physical class modulo actual exacts, and the one-operator pencil remain untested. In particular there is neither an 11-symbol completeness claim nor a global ambient veto. The [gamma evaluator](../scripts/offshell11/build_quartic_pure_spinor_raw_n8_m3_gamma_rank.py) and [fixed exact checker](../scripts/offshell11/seal_quartic_pure_spinor_raw_n8_m3_gamma_products.py) reproduce the receipt. No new source, gauge, kinetic, or GPU job was introduced.

@@ -1,0 +1,70 @@
+{
+  "schema": "p05-rank-three-t0-vanishing-slot-s11-v1",
+  "source_atlas_sha256": "5fc1aac3b3b4955a564d1d19f5376d439b73bed8ab7281f04026440a8c8ac59e",
+  "source_TN_intersection_sha256": "5ba8843bd5f473772f27c50906f8350dcb3964f1c35e5ee32e024fef7c94c4cf",
+  "reduction_receipt_sha256": "27b7c483fa22607f880dd2b34eefa0ec9a1345c698011fd2b2f66a2e2de5b102",
+  "reduction_matrix_sha256": "d3c91a4071fe494eb35f8a030fab0217eb2dc39534dc2723ed4ac3901fbba379",
+  "joint_transfer_receipt_sha256": "2b95cc39f83be665f4a7abf886c886ad931dad9430c32491e5b4500cc96ff1b5",
+  "joint_transfer_matrix_sha256": "2b8148437bd4d7aa71ff6453a8042c4b5640fb9d00bb0f027c9729d769d1aca6",
+  "checks": [
+    {
+      "isotype": "1,3",
+      "middle_change": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          1,
+          "1"
+        ]
+      ],
+      "top_cross_det": "204271768401140188521329/27497473846417480108851855360000",
+      "top_inertias": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "isotype": "3,1",
+      "middle_change": [
+        [
+          0,
+          0,
+          "-1"
+        ],
+        [
+          1,
+          1,
+          "-1"
+        ]
+      ],
+      "top_cross_det": "204271768401140188521329/27497473846417480108851855360000",
+      "top_inertias": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "either_outer_slot_zero_common_middle_zero": "excluded",
+  "one_outer_slot_zero_common_middle_nonzero": "remaining slot D must have rank two, m belongs to row span D, and J has at most one negative direction",
+  "scope": "necessary for (1,1) with t=0 on at least one side, not a partner core pass. Both slots nonzero and higher core ranks are untested."
+}

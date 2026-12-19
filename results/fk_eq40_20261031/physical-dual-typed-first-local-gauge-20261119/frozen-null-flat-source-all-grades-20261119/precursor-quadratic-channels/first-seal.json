@@ -1,0 +1,729 @@
+{
+  "GPU_report_sha256": {
+    "0:grade13-gpu.json": "05ac452b3a2a0bafefd00d02063b933ddcb210b520f986c1f61b2a0804046dde",
+    "1:grade15-gpu.json": "37fd1b61a6362d5b9f942171b0c28f8bca298b8233ec47c987e75be15d3d30ce",
+    "2:grade17-continuation-gpu.json": "1e968ba1420fd9a52ef9227bb1930a11b9a30d7151a6fc5fdefe3c2eb630530b",
+    "3:grade17-pilot-gpu.json": "51cf42f3f9762bca71c9c584dce5a3f47bb17a779307e1ca8b647d6a1c771dd1",
+    "4:grade19-continuation-gpu.json": "fea5856632ee9e969c371e58d66cf6e60bb931d444904772804e5601127299c5",
+    "5:grade19-pilot-gpu.json": "b95c4cdcb8c2d545e5c13df6e85f6d6153a4635fd9295199403557ee95e3642e"
+  },
+  "exact_types": 1,
+  "input_sha256": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "strict": "6cb42b85d266f02fc1812cb218c5f0a0d91f7d29c31b7b1c96471b3f7c1b8c65",
+    "strict_delta": "058ae05c5a89c9eb43dad6a67bbf2a45e30eae671aa290cccddddc76eb1294a9",
+    "types": "a7b37bd4d425dd74551ac94b98e2c64b52620e3995e8cd739da4e355b8bb02c1"
+  },
+  "q_squared_factor_lower_bound_regular_PBW": 64576512,
+  "q_squared_factor_upper_bound_in_tested_types_regular_PBW": 1579209984,
+  "schema": "11d-frozen-ordinary-quadratic-normal-type-check-v1",
+  "strict_projection_factors_in_tested_types": 0,
+  "types": [
+    {
+      "doubled_highest_weight": [
+        8,
+        8,
+        6,
+        0
+      ],
+      "generic_multiplicity": 4,
+      "irrep_dimension": 252252,
+      "multiplicities_exact": true,
+      "multiplicities_exponents_0_1_2_allowed": [
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "quotient_source_by_grade": {
+        "13": 1,
+        "15": 2,
+        "17": 2,
+        "19": 1
+      },
+      "target_by_grade": {
+        "11": 2,
+        "13": 1,
+        "15": 2
+      },
+      "units": [
+        {
+          "grade": 13,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        },
+        {
+          "grade": 15,
+          "unit_upper_bound": 2,
+          "verified_unit_lower_bound": 2
+        }
+      ]
+    },
+    {
+      "doubled_highest_weight": [
+        8,
+        8,
+        6,
+        2
+      ],
+      "generic_multiplicity": 5,
+      "irrep_dimension": 625482,
+      "multiplicities_exact": false,
+      "multiplicities_exponents_0_1_2_allowed": [
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "quotient_source_by_grade": {
+        "13": 1,
+        "15": 2,
+        "17": 2,
+        "19": 1
+      },
+      "target_by_grade": {
+        "9": 1,
+        "11": 1,
+        "13": 2,
+        "15": 1,
+        "17": 1
+      },
+      "units": [
+        {
+          "grade": 13,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        },
+        {
+          "grade": 15,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 17,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        }
+      ]
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        6,
+        4,
+        4
+      ],
+      "generic_multiplicity": 3,
+      "irrep_dimension": 777546,
+      "multiplicities_exact": false,
+      "multiplicities_exponents_0_1_2_allowed": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "quotient_source_by_grade": {
+        "11": 1,
+        "13": 2,
+        "15": 3,
+        "17": 3,
+        "19": 2,
+        "21": 1
+      },
+      "target_by_grade": {
+        "11": 1,
+        "13": 1,
+        "15": 1
+      },
+      "units": [
+        {
+          "grade": 11,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 13,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        },
+        {
+          "grade": 15,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 0
+        }
+      ]
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        6,
+        6,
+        0
+      ],
+      "generic_multiplicity": 5,
+      "irrep_dimension": 437580,
+      "multiplicities_exact": false,
+      "multiplicities_exponents_0_1_2_allowed": [
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "quotient_source_by_grade": {
+        "13": 1,
+        "15": 2,
+        "17": 2,
+        "19": 1
+      },
+      "target_by_grade": {
+        "9": 1,
+        "11": 1,
+        "13": 2,
+        "15": 2,
+        "17": 1
+      },
+      "units": [
+        {
+          "grade": 13,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        },
+        {
+          "grade": 15,
+          "unit_upper_bound": 2,
+          "verified_unit_lower_bound": 2
+        },
+        {
+          "grade": 17,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        }
+      ]
+    },
+    {
+      "doubled_highest_weight": [
+        10,
+        6,
+        6,
+        2
+      ],
+      "generic_multiplicity": 3,
+      "irrep_dimension": 1072071,
+      "multiplicities_exact": false,
+      "multiplicities_exponents_0_1_2_allowed": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "quotient_source_by_grade": {
+        "13": 1,
+        "15": 2,
+        "17": 2,
+        "19": 1
+      },
+      "target_by_grade": {
+        "11": 1,
+        "13": 1,
+        "15": 1
+      },
+      "units": [
+        {
+          "grade": 13,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        },
+        {
+          "grade": 15,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 0
+        }
+      ]
+    },
+    {
+      "doubled_highest_weight": [
+        12,
+        4,
+        4,
+        2
+      ],
+      "generic_multiplicity": 6,
+      "irrep_dimension": 684684,
+      "multiplicities_exact": false,
+      "multiplicities_exponents_0_1_2_allowed": [
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          4,
+          0,
+          2
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          5,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ]
+      ],
+      "quotient_source_by_grade": {
+        "11": 1,
+        "13": 3,
+        "15": 5,
+        "17": 5,
+        "19": 3,
+        "21": 1
+      },
+      "target_by_grade": {
+        "11": 1,
+        "13": 2,
+        "15": 2,
+        "17": 1
+      },
+      "units": [
+        {
+          "grade": 11,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 13,
+          "unit_upper_bound": 2,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 15,
+          "unit_upper_bound": 2,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 17,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        }
+      ]
+    },
+    {
+      "doubled_highest_weight": [
+        13,
+        3,
+        3,
+        1
+      ],
+      "generic_multiplicity": 10,
+      "irrep_dimension": 336336,
+      "multiplicities_exact": false,
+      "multiplicities_exponents_0_1_2_allowed": [
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          3,
+          7,
+          0
+        ],
+        [
+          4,
+          4,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          1
+        ],
+        [
+          5,
+          5,
+          0
+        ],
+        [
+          6,
+          1,
+          3
+        ],
+        [
+          6,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          1
+        ],
+        [
+          6,
+          4,
+          0
+        ],
+        [
+          7,
+          0,
+          3
+        ],
+        [
+          7,
+          1,
+          2
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          7,
+          3,
+          0
+        ],
+        [
+          8,
+          0,
+          2
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          8,
+          2,
+          0
+        ],
+        [
+          9,
+          0,
+          1
+        ],
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          10,
+          0,
+          0
+        ]
+      ],
+      "quotient_source_by_grade": {
+        "11": 1,
+        "13": 3,
+        "15": 5,
+        "17": 5,
+        "19": 3,
+        "21": 1
+      },
+      "target_by_grade": {
+        "11": 2,
+        "13": 3,
+        "15": 3,
+        "17": 2,
+        "19": 1
+      },
+      "units": [
+        {
+          "grade": 11,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 13,
+          "unit_upper_bound": 3,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 15,
+          "unit_upper_bound": 3,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 17,
+          "unit_upper_bound": 2,
+          "verified_unit_lower_bound": 2
+        },
+        {
+          "grade": 19,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        }
+      ]
+    },
+    {
+      "doubled_highest_weight": [
+        14,
+        2,
+        0,
+        0
+      ],
+      "generic_multiplicity": 5,
+      "irrep_dimension": 33957,
+      "multiplicities_exact": false,
+      "multiplicities_exponents_0_1_2_allowed": [
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "quotient_source_by_grade": {
+        "13": 1,
+        "15": 2,
+        "17": 2,
+        "19": 1
+      },
+      "target_by_grade": {
+        "11": 2,
+        "13": 1,
+        "15": 3,
+        "17": 1,
+        "19": 1
+      },
+      "units": [
+        {
+          "grade": 13,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 15,
+          "unit_upper_bound": 2,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 17,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        },
+        {
+          "grade": 19,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        }
+      ]
+    },
+    {
+      "doubled_highest_weight": [
+        14,
+        2,
+        2,
+        0
+      ],
+      "generic_multiplicity": 5,
+      "irrep_dimension": 98098,
+      "multiplicities_exact": false,
+      "multiplicities_exponents_0_1_2_allowed": [
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          5,
+          0,
+          0
+        ]
+      ],
+      "quotient_source_by_grade": {
+        "13": 1,
+        "15": 2,
+        "17": 2,
+        "19": 1
+      },
+      "target_by_grade": {
+        "11": 1,
+        "13": 2,
+        "15": 2,
+        "17": 1,
+        "19": 1
+      },
+      "units": [
+        {
+          "grade": 13,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 15,
+          "unit_upper_bound": 2,
+          "verified_unit_lower_bound": 0
+        },
+        {
+          "grade": 17,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        },
+        {
+          "grade": 19,
+          "unit_upper_bound": 1,
+          "verified_unit_lower_bound": 1
+        }
+      ]
+    }
+  ]
+}

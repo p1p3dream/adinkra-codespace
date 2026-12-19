@@ -1,0 +1,91 @@
+{
+  "W3_nonvacuum_control": {
+    "W1_hit": [
+      22,
+      14,
+      660
+    ],
+    "W3_hit_count": 7,
+    "first_W3_hit": [
+      22,
+      [
+        0,
+        14,
+        15
+      ],
+      660
+    ],
+    "input": 5737,
+    "output": 5739
+  },
+  "all_unconstrained_W1_W3_correction_rows_zero": true,
+  "geometric_three_by_three_determinant": 450475082463609744865099776000,
+  "passed": false,
+  "raw_unit_fock_row_arithmetic_passed": true,
+  "rows": [
+    {
+      "W1_basis_actions": 2048,
+      "W1_hits": [],
+      "W3_basis_actions": 28672,
+      "W3_hits": [],
+      "geometric": [
+        -12148899840,
+        -94206689280,
+        58279034880
+      ],
+      "input": 54817,
+      "output": 26898,
+      "primitive": [
+        163553280,
+        58122240,
+        1351680
+      ]
+    },
+    {
+      "W1_basis_actions": 2048,
+      "W1_hits": [],
+      "W3_basis_actions": 28672,
+      "W3_hits": [],
+      "geometric": [
+        13073448960,
+        83501383680,
+        -48603709440
+      ],
+      "input": 5864,
+      "output": 27070,
+      "primitive": [
+        -144967680,
+        -21964800,
+        -337920
+      ]
+    },
+    {
+      "W1_basis_actions": 2048,
+      "W1_hits": [],
+      "W3_basis_actions": 28672,
+      "W3_hits": [],
+      "geometric": [
+        -76121210880,
+        -445340712960,
+        252823633920
+      ],
+      "input": 27031,
+      "output": 5739,
+      "primitive": [
+        773160960,
+        35143680,
+        0
+      ]
+    }
+  ],
+  "schema": "p06-grade18-h4-full-w1-w3-row-independent-audit-v1",
+  "scope": "The three geometric rows and determinant are valid. W1/W3 zero tests used split-radial generators directly in unit Fock labels without the sealed Spin rotor. Those zero rows do not classify actual correction sources, so no selector no-go follows.",
+  "selector_equation": "Fhat C_h3 = R Fhat B_h4; right-r acts only on geometric B, not on correction C.",
+  "source_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-full-eight-stream-rank.json": "7fe043d29ef143804fb565c49ec34fa79702018190b8beadaabcec7a5d3efe1c",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "status": "REJECTED_FRAME_MISMATCH",
+  "valid_selector_inference": false
+}

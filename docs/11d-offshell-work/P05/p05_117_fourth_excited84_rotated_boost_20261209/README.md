@@ -1,0 +1,11 @@
+# 181545 rotated boost −4 source and necessary matrix
+
+Use R(Y1,n) on the exact lowest normalized mark, where Y1 is the split metric dual of X1. In native coordinates the exact mark is the four signed outer ell→a7 replacements plus exterior corrections −[2,3,4,7] and +[1,3,4,6] at unchanged outer slots. The latter follow from R(Y1,n)X1=−n and R(Y1,n)ell=Y1; they must not be dropped. The independent literal compact B4 Casimir projects nontrivially to all of 36, 126 and 594, with exact recombination. This is not a compact rotation of the earlier pure-594 probe. The full exact signed D5 PBW atlas also reconstructs the whole rotated tensor.
+
+The production compiler uses the equivalent equivariance route: lower the pinned original input, then apply the literal signed Lie operator to the entire exterior creator tensor geometric map. The action changes every creator slot with exterior ordering, both bivector legs and the spinor. This avoids repeating a large PBW expansion and retains all original 90 IDs, including any structural zeros. The formal inverse must pass for the full actual native payload. P05_LITE=1 on the marked generator emits the inexpensive exact mark and compact decomposition without solving the lowering spaces; full mode emits the marked branch projections and words too.
+
+At boost −4 and reference t⁰, even raw counts d0/d2 pass the positive half-trace and give negative t powers −4/−2. The 24 actual full-mask coordinates have transverse weight (0,1,1,0), even parity, and are disjoint from all previous full-coordinate panels; the other parallel lane uses partial masks. The evaluator restores source-certified zero IDs and appends rows in the exact same signed source order. The combined test preserves the predecessor kernel even if it remains nontrivial. None of these statements provides a positive ordinary membership witness.
+
+## Production result
+
+All 24 new signed residual dots vanish mod 65521. The joint 272×90 matrix still has rank 89 and the same 89-minor determinant 33093. The source-graded matrices, inverse checks and exact append/kernel receipt are included. This excludes neither a characteristic-zero rank increase (a modular zero alone cannot decide it) nor membership; it is a scoped necessary-condition partial rank test. No new ordinary evaluation was performed.

@@ -1,0 +1,59 @@
+{
+  "entries": [
+    {
+      "L_power": 7,
+      "first_GPU_cell": [
+        3229613568,
+        1024
+      ],
+      "physical_to_GPU_scale": -128,
+      "q": 2,
+      "radical_degree": 7,
+      "source_sha256": "d755853be2a866aebffa26be4e569d41736f260168815093d0a4ac255e921230",
+      "support": 3432
+    },
+    {
+      "L_power": 5,
+      "first_GPU_cell": [
+        3223320576,
+        -256
+      ],
+      "physical_to_GPU_scale": -32,
+      "q": 4,
+      "radical_degree": 5,
+      "source_sha256": "9c8228bf12e4d4c0ee13820160ad82aaa20eb6273e9a7de431eb8b7c4c881797",
+      "support": 2002
+    },
+    {
+      "L_power": 3,
+      "first_GPU_cell": [
+        3221741568,
+        -64
+      ],
+      "physical_to_GPU_scale": -8,
+      "q": 6,
+      "radical_degree": 3,
+      "source_sha256": "30e55c1fec90a3457550b942c478830448d19a16dfec8c01fd9f3ada119016fb",
+      "support": 364
+    },
+    {
+      "L_power": 1,
+      "first_GPU_cell": [
+        3221323776,
+        16
+      ],
+      "physical_to_GPU_scale": -2,
+      "q": 8,
+      "radical_degree": 1,
+      "source_sha256": "800a611b89dd62077782ab5e9616ebc400b49ed7d259dd3dfa256febeca1b285",
+      "support": 14
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-geometric-first-jets.json": "d202add4f9d50cebb18397f734aa51428999ac39ba0d3383f958162959824a86",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "schema": "p06-grade12-h7-geometric-scale-independent-audit-v1",
+  "scope": "All-mask q2/q4/q6/q8 GPU cyclic-to-split geometric normalization. The direct divided Lefschetz v4 seed must be scaled by -2^L_power to match the complete grade12 source-column coordinate. No h7 target or correction inference."
+}

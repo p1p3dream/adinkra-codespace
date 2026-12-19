@@ -1,0 +1,9 @@
+# An explicit denominator-free primitive on the active top slice
+
+This is a control for the global top-image calculation, not a lift. Freeze the six exterior radical labels and the radical spectator. The prescribed theta-seven top has one active theta left; call its active one-form P. Its coefficients have active-lambda degree four. In the active ring S/(q) the contraction i_lambda P vanishes: use q0 y6=0 on the pinned source, set the radical lambdas to zero, and take the top radical coefficients. The extra spectator theta at this top is radical. This argument is polynomial and does not invert any spinor coordinate.
+
+Take a homogeneous lift P to S, with i_lambda P=q h. The scalar h is cubic. Put m=M_k restricted to active coordinates (viewed as a one-form) and normalize q so i_lambda m=q/2, as in the [active-quadric certificate](p05_full32_minimal_count_zero_quadric-20261203.md). Then P'=P-2hm satisfies i_lambda P'=0 over S. With d_lambda the ordinary polynomial exterior derivative, using the active theta variables as its formal one-forms, the Euler identity gives i_lambda(d_lambda P'/5)=P'. Hence the pair (2h,d_lambda P'/5) realizes P by m and contraction already over S. Fix one exterior ordering before reading off signs.
+
+There is even a zero-m control modulo q. Set H=d_lambda h/3, so i_lambda H=h. Modulo q, i_lambda(H wedge m)=hm. Therefore B=d_lambda P'/5+2H wedge m satisfies i_lambda B=P modulo q. All divisions here are by nonzero integers or exact polynomial quotients, never a chart denominator.
+
+These are unrestricted active-slice coefficients; they need not be top restrictions of any allowed global B8 or A6. Nor can the lower Y5 conditions be inferred from them. They show that failure of the global comparison, if any, must use the restrictions on the global primitive spaces or on their common lower component, not an intrinsic failure of the one-form to admit an active polynomial primitive.

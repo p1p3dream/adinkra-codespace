@@ -1,0 +1,37 @@
+{
+  "bindings": {
+    "docs/constrained-construction-global-superspin-origin-presentation-prerequisite-20260913.md": "c4d2aecb13913d1c7e6d8a32a5c1ce6176eef505ddbe2e16921378160097829a",
+    "results/direct_splitting_fourform330_d1_20261031/null320_lowtype.json": "437e7c13e147434202c8daf325c0c80117017a2b35ce4672d0967ccb0c1193fd",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_fhat_visibility_v1.py": "94cae69df8aa2d1db31fa68b74c903c3d4e08bfa4ebd33e664bbf6ae75420c8c"
+  },
+  "boundary": "Necessary visibility bound only. It does not compute the t^16 coefficient, the intrinsic s-adic scalar lattice, or source/gauge constraints. A raw L330 scalar at t^0 is not itself a physical Fhat image.",
+  "fhat_weighted_degree": 32,
+  "first_possible_total_t_power": 16,
+  "passed": true,
+  "per_input_grade_minimums": {
+    "0": 16,
+    "1": 16,
+    "10": 16,
+    "11": 16,
+    "12": 16,
+    "13": 16,
+    "14": 16,
+    "15": 16,
+    "16": 16,
+    "2": 16,
+    "3": 16,
+    "4": 16,
+    "5": 16,
+    "6": 16,
+    "7": 16,
+    "8": 16,
+    "9": 16
+  },
+  "proof": "For D^m p^q of weight m+2q=32 acting on t^n theta^(2n), r raising D pieces require 2n+2r-m>=0. The total t power n+q+r is at least 16.",
+  "raw_L330_leading_scalar": [
+    2112,
+    0
+  ],
+  "scalar_input_ladder": "L330(U4) has terms t^n theta^(2n) for theta2-leading U4",
+  "schema": "direct-splitting-coupled-vector-320-fhat-visibility-v1"
+}

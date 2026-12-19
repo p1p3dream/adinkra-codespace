@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.6221054370398633,
+      "report_sha256": "dd6e4d1a0da3aae35d89b0e0f9d409c22a81e1024557c06278177df370aaffe3",
+      "log_sha256": "b4513816912e2afb50a7e84ac6c6dfb7ce96a91f9ea7baa645e6f3efa3131680",
+      "payload_sha256": "d2935f8b828649a116eed4b4f837eb25174fb108d992e1eadbd5daf7fc38c4b8",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "matrix_checks": 6280124,
+        "prime": 65521,
+        "modular_ranks": [
+          65535,
+          65535
+        ],
+        "control_ranks": [
+          0,
+          1
+        ],
+        "rank_65535_attained": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.5081526360008866,
+      "report_sha256": "dd6e4d1a0da3aae35d89b0e0f9d409c22a81e1024557c06278177df370aaffe3",
+      "log_sha256": "b4513816912e2afb50a7e84ac6c6dfb7ce96a91f9ea7baa645e6f3efa3131680",
+      "payload_sha256": "d2935f8b828649a116eed4b4f837eb25174fb108d992e1eadbd5daf7fc38c4b8",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "matrix_checks": 6280124,
+        "prime": 65521,
+        "modular_ranks": [
+          65535,
+          65535
+        ],
+        "control_ranks": [
+          0,
+          1
+        ],
+        "rank_65535_attained": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.21849355002632365,
+      "report_sha256": "dd6e4d1a0da3aae35d89b0e0f9d409c22a81e1024557c06278177df370aaffe3",
+      "log_sha256": "51f9947983e6ebe46dc7bf2786bba96446fafe51db59737f36d97903675a3691",
+      "payload_sha256": "d2935f8b828649a116eed4b4f837eb25174fb108d992e1eadbd5daf7fc38c4b8",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "matrix_checks": 6280124,
+        "prime": 65521,
+        "modular_ranks": [
+          65535,
+          65535
+        ],
+        "control_ranks": [
+          0,
+          1
+        ],
+        "rank_65535_attained": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.2094304829952307,
+      "report_sha256": "dd6e4d1a0da3aae35d89b0e0f9d409c22a81e1024557c06278177df370aaffe3",
+      "log_sha256": "51f9947983e6ebe46dc7bf2786bba96446fafe51db59737f36d97903675a3691",
+      "payload_sha256": "d2935f8b828649a116eed4b4f837eb25174fb108d992e1eadbd5daf7fc38c4b8",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "matrix_checks": 6280124,
+        "prime": 65521,
+        "modular_ranks": [
+          65535,
+          65535
+        ],
+        "control_ranks": [
+          0,
+          1
+        ],
+        "rank_65535_attained": true,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/filtered_scalar_degree30_generated_module_rank_v1.cu": "cf51e28d314ea677107142992bed6e745471461a4a3961632f93b187c22ad5fd",
+    "results/filtered_scalar_degree30_generated_module_rank_v1/probe": "ee750bc4aee15f57afc3a1b6b20aae99fa41bfa0bf02543bdd2928b22fc9afda",
+    "scripts/run_filtered_scalar_degree30_generated_module_rank_v1.py": "8afc8218d1e6a7284eb8f5b9fe47b3a8b3f7d0629ccf609464af46956f92e641",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/primitive_scalar_graviton_raw_image_v1/device.json.bin": "b0e6952de99c3ba969a988bb7ed75bfe760d7c5852acb545c84ca791f60013ac",
+    "results/mixed_primitive_scalar_extreme_gate_v1/sealed_report.json": "88cbb1f552d9efa41e05c46a9afaf54cbed09a3b9af9321a0e1759be0def4d45",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "d91bd660195fbdd3a9b67d4d8acf212341be07d39fc35de860107045d3ef17fa",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "rank_65535_attained": true,
+  "irreducibility_proved": false
+}

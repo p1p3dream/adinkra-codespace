@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 24770,
+      "sector": "44x44",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 47835,
+      "sector": "44x84",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 47835,
+      "sector": "84x44",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 91077,
+      "sector": "84x84",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 8192,
+      "raw_target_weight_columns": 266226,
+      "sector": "128x128",
+      "unit_input_output": [
+        5864,
+        27070
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-n7-two-row-indexed-v1.json": "4cb59b1840ff84c97a52893081ff219bbdb335743ea1fdb4b370d63bb2284620",
+    "docs/11d-offshell-work/P06/actual-image-selector-n7-radial-wedge-audit.json": "230698496738ab004dadeec1774733b4b9fbc4ef7aca4bd4dd6dda6d57b95a8d",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade10-h8-n7-second-row-independent-audit-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay of the second selected grade10 h8 row, using Chevalley Wick recurrence independently checked against direct 5040-permutation action. Zero on the full raw tensor weight basis covers every highest type768 N7 correction for this row. Lower correction sectors and the full selector are separate."
+}

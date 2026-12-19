@@ -1,0 +1,93 @@
+{
+  "channels": [
+    {
+      "charge_chirality": -1,
+      "coefficient": "2",
+      "dual_of_forward_channel": "E(J q) * (tr h/10)",
+      "kinetic_ratio": 4,
+      "source": "spinor_1",
+      "target": "trace"
+    },
+    {
+      "charge_chirality": -1,
+      "coefficient": "-2",
+      "dual_of_forward_channel": "J h0_ij gamma_j q",
+      "kinetic_ratio": 4,
+      "source": "gamma_traceless_vector_spinor_-1",
+      "target": "traceless_metric"
+    },
+    {
+      "charge_chirality": -1,
+      "coefficient": "-3/10",
+      "dual_of_forward_channel": "E(J slash(A) q)",
+      "kinetic_ratio": -18,
+      "source": "spinor_-1",
+      "target": "three_form"
+    },
+    {
+      "charge_chirality": -1,
+      "coefficient": "1",
+      "dual_of_forward_channel": "J contraction_i(A) q + (3/10) E(J slash(A) q)_i",
+      "kinetic_ratio": 2,
+      "source": "gamma_traceless_vector_spinor_1",
+      "target": "three_form"
+    },
+    {
+      "charge_chirality": 1,
+      "coefficient": "2",
+      "dual_of_forward_channel": "E(J q) * (tr h/10)",
+      "kinetic_ratio": 4,
+      "source": "spinor_-1",
+      "target": "trace"
+    },
+    {
+      "charge_chirality": 1,
+      "coefficient": "-2",
+      "dual_of_forward_channel": "J h0_ij gamma_j q",
+      "kinetic_ratio": 4,
+      "source": "gamma_traceless_vector_spinor_1",
+      "target": "traceless_metric"
+    },
+    {
+      "charge_chirality": 1,
+      "coefficient": "-3/10",
+      "dual_of_forward_channel": "E(J slash(A) q)",
+      "kinetic_ratio": -18,
+      "source": "spinor_1",
+      "target": "three_form"
+    },
+    {
+      "charge_chirality": 1,
+      "coefficient": "1",
+      "dual_of_forward_channel": "J contraction_i(A) q + (3/10) E(J slash(A) q)_i",
+      "kinetic_ratio": 2,
+      "source": "gamma_traceless_vector_spinor_-1",
+      "target": "three_form"
+    }
+  ],
+  "duality": "Positive Frobenius on h, ordered wedge norm on A, vector-spinor Euclidean norm; evaluate T at conjugate charge before Hermitian adjoint",
+  "full_raw_Ward_entries_matched_per_block_per_signed_orientation": 2601984,
+  "input_sha256": {
+    "EQSUSYP1": "478137027af1a25e2582b7519317a6786700c3f84e45b12c4f3385320bd14b3e",
+    "H1760MJ1": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "QGAUGEP1": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "forward_receipt": "bd1c90d656f1f5b463f8536315224118b59015de86619130ed4a21ff90796541"
+  },
+  "kinetic_entries_matched": [
+    30625,
+    102400
+  ],
+  "ordinary_rest_pairing_weights": {
+    "embedded_spinor_trace": "-9",
+    "gamma_traceless_vector_spinor": "1",
+    "metric_trace": "-9/4",
+    "metric_traceless": "1/4",
+    "three_form": "1/2"
+  },
+  "raw_BF_entries_matched": 2601984,
+  "schema": "p05-full32-rest-reverse-v1",
+  "scope": "Archived ordinary reverse and Ward pairing on the timelike line. No auxiliary pairing or closure.",
+  "spatial_FB6_entries_matched": 1792000,
+  "spatial_dual_BF_entries_matched": 1792000,
+  "ward_integer_identity": "6 GB4 BF = 4 FB6^T GF; K_B=t^2 GB4/4, K_F=t GF"
+}

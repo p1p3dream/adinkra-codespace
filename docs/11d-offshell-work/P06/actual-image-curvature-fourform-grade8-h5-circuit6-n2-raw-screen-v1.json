@@ -1,0 +1,145 @@
+{
+  "circuit_index": 6,
+  "entries": [
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "44x128",
+      "target_weight_columns_scanned_until_first_hit": 836,
+      "unit_input": 0,
+      "unit_output": [
+        [
+          21131,
+          "1"
+        ],
+        [
+          9881,
+          "1"
+        ],
+        [
+          33641,
+          "1/2"
+        ],
+        [
+          33731,
+          "1"
+        ]
+      ]
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "84x128",
+      "target_weight_columns_scanned_until_first_hit": 1733,
+      "unit_input": 0,
+      "unit_output": [
+        [
+          21131,
+          "1"
+        ],
+        [
+          9881,
+          "1"
+        ],
+        [
+          33641,
+          "1/2"
+        ],
+        [
+          33731,
+          "1"
+        ]
+      ]
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x44",
+      "target_weight_columns_scanned_until_first_hit": 836,
+      "unit_input": 0,
+      "unit_output": [
+        [
+          21131,
+          "1"
+        ],
+        [
+          9881,
+          "1"
+        ],
+        [
+          33641,
+          "1/2"
+        ],
+        [
+          33731,
+          "1"
+        ]
+      ]
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x84",
+      "target_weight_columns_scanned_until_first_hit": 1733,
+      "unit_input": 0,
+      "unit_output": [
+        [
+          21131,
+          "1"
+        ],
+        [
+          9881,
+          "1"
+        ],
+        [
+          33641,
+          "1/2"
+        ],
+        [
+          33731,
+          "1"
+        ]
+      ]
+    },
+    {
+      "unit_input": 0,
+      "unit_output": [
+        [
+          21131,
+          "1"
+        ],
+        [
+          9881,
+          "1"
+        ],
+        [
+          33641,
+          "1/2"
+        ],
+        [
+          33731,
+          "1"
+        ]
+      ],
+      "unrestricted_physical_tensor_positive_control": {
+        "exact_row": [
+          "0",
+          "165/8"
+        ],
+        "left_physical": 9,
+        "radical_pair": [
+          0,
+          1
+        ],
+        "right_physical": 194
+      }
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h5-seven-n0-circuits-v1.json": "084a047b9b4cdc5118ef78e22649595d2a20c9fa80429d40385dbbe5c74a20fb",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-ambient-total768-independent-character.json": "86e823d8035907dc75eaa2b271fe5ddb9f509e4e54025507a0033b4a2fda189b",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/physical_null_graviton_arrow_v1/device_report.json.bin": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378",
+    "scripts/offshell11/p06_grade8_h5_circuit_n2_raw_screen_v1.py": "6a04d2dc83cb7a97f09ba0b35fbf0347663a9bd15779e66069f37499bff7f534"
+  },
+  "passed": true,
+  "schema": "p06-grade8-h5-circuit-n2-raw-screen-v1",
+  "scope": "Exact raw target-weight-basis screen for one N0-null first-h5 row combination on ambient N2. Nonzero on a raw basis vector only means the full-space vanishing shortcut fails; it does NOT imply nonzero on gamma-traceless Spin9 highest kernel or constrained/null-lattice correction. Zero after complete scan would be a stronger bound."
+}

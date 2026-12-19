@@ -1,0 +1,148 @@
+{
+  "circuit_index": 5,
+  "entries": [
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "44x128",
+      "target_weight_columns_scanned_until_first_hit": 13286,
+      "unit_input": 0,
+      "unit_output": [
+        [
+          34403,
+          "1"
+        ],
+        [
+          10601,
+          "4"
+        ],
+        [
+          9881,
+          "4"
+        ],
+        [
+          5738,
+          "1"
+        ]
+      ]
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "84x128",
+      "target_weight_columns_scanned_until_first_hit": 25932,
+      "unit_input": 0,
+      "unit_output": [
+        [
+          34403,
+          "1"
+        ],
+        [
+          10601,
+          "4"
+        ],
+        [
+          9881,
+          "4"
+        ],
+        [
+          5738,
+          "1"
+        ]
+      ]
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x44",
+      "target_weight_columns_scanned_until_first_hit": 13286,
+      "unit_input": 0,
+      "unit_output": [
+        [
+          34403,
+          "1"
+        ],
+        [
+          10601,
+          "4"
+        ],
+        [
+          9881,
+          "4"
+        ],
+        [
+          5738,
+          "1"
+        ]
+      ]
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x84",
+      "target_weight_columns_scanned_until_first_hit": 25932,
+      "unit_input": 0,
+      "unit_output": [
+        [
+          34403,
+          "1"
+        ],
+        [
+          10601,
+          "4"
+        ],
+        [
+          9881,
+          "4"
+        ],
+        [
+          5738,
+          "1"
+        ]
+      ]
+    },
+    {
+      "unit_input": 0,
+      "unit_output": [
+        [
+          34403,
+          "1"
+        ],
+        [
+          10601,
+          "4"
+        ],
+        [
+          9881,
+          "4"
+        ],
+        [
+          5738,
+          "1"
+        ]
+      ],
+      "unrestricted_physical_tensor_positive_control": {
+        "exact_row": [
+          "0",
+          "165/4"
+        ],
+        "left_physical": 0,
+        "radical_quadruple": [
+          0,
+          1,
+          2,
+          14
+        ],
+        "right_physical": 174
+      }
+    }
+  ],
+  "full_raw_target_weight_basis_zero": true,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h5-seven-n0-circuits-v1.json": "084a047b9b4cdc5118ef78e22649595d2a20c9fa80429d40385dbbe5c74a20fb",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/physical_null_graviton_arrow_v1/device_report.json.bin": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378",
+    "scripts/offshell11/p06_grade8_h5_circuit_n4_weight_indexed_v1.py": "4fcd420c2666c2ddfe8d1caa3156cc407454328467b2a224a7b1c7c2f25a4ecd"
+  },
+  "max_columns_per_sector": 100000,
+  "passed": true,
+  "schema": "p06-grade8-h5-circuit-n4-indexed-v1",
+  "scope": "Indexed exact selected-row screen on up to the requested cap of raw target-weight columns per sector for ambient N4 on an N0-null grade8 h5 circuit. A nonzero raw vector only defeats the universal vanishing shortcut; a complete zero scan covers every highest type768 N4 correction. C_sigma and null-lattice membership are not assumed."
+}

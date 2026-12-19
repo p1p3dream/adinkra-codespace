@@ -1,0 +1,68 @@
+{
+  "schema": "p06-grade24-h3-type768-nold-rank-v1",
+  "passed": true,
+  "typed_source_sha256": "b3b1485a13611e9b6be7a6929830790f1504ca499598d6221afa365d78a82664",
+  "q3_projector": "product over m=0..8 except m=3 of ((2q)^2-4m^2)",
+  "N_old_residual": "(B8_Weyl_integer_numerator-15360) P_q3",
+  "B8_terms": 45805,
+  "dual_column_and_output_key_rows": [
+    [
+      15,
+      1196
+    ],
+    [
+      63,
+      764
+    ]
+  ],
+  "matrix_gaussian_integers": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        752198925586268160000
+      ]
+    ],
+    [
+      [
+        0,
+        200586380156338176000
+      ],
+      [
+        0,
+        451319355351760896000
+      ]
+    ]
+  ],
+  "determinant_gaussian_integer": [
+    150880859640836315938977694781276160000000,
+    0
+  ],
+  "statistics": {
+    "c15_seed0": {
+      "fock_source_support": 4,
+      "q3_support": 24,
+      "N_old_residual_support": 0
+    },
+    "c15_seed1": {
+      "fock_source_support": 5,
+      "q3_support": 16,
+      "N_old_residual_support": 32
+    },
+    "c63_seed0": {
+      "fock_source_support": 6,
+      "q3_support": 112,
+      "N_old_residual_support": 177
+    },
+    "c63_seed1": {
+      "fock_source_support": 7,
+      "q3_support": 64,
+      "N_old_residual_support": 177
+    }
+  },
+  "inference": "The two abstract highest seeds span every Spin9 type768 in physical128 tensor Lambda2(S16). The common N_old constraint is injective on this two-copy source; hence either C_sigma has no type768 N2 correction at h=3.",
+  "scope": "Source constraint only. No F(1) target type768 projection or selector obstruction is claimed."
+}

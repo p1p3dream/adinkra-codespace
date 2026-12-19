@@ -1,0 +1,184 @@
+{
+  "Spin10_basis_orbit_argument": "Each gauge source form with one time leg and fixed spatial rank is related by a signed spatial permutation to the tested representative. The typed P320, old-Y and X0 maps are Spin10-equivariant; therefore all-charge zero on one representative implies zero on every coordinate basis form of that rank.",
+  "auxiliary": "original frozen ten-copy A",
+  "blocks": [
+    {
+      "all_charge_target_cells_checked": 10240,
+      "exact_gauge_response_rank_in_six_raw_orders": 1,
+      "gauge_compatible_diagonal_repair_possible": true,
+      "gauge_kernel_dimension": 5,
+      "independent_gauge_rows": [
+        {
+          "gauge_source_form_axes": [
+            0
+          ],
+          "return_charge": 0,
+          "six_raw_order_responses": [
+            "0",
+            "-2/11",
+            "0",
+            "-2/11",
+            "0",
+            "0"
+          ],
+          "source_charge": 0,
+          "spatial_target_form_axes": [
+            1
+          ]
+        }
+      ],
+      "pair00_spatial_diagonal_functional": [
+        "-18/11",
+        "20/11",
+        "18/11",
+        "2/11",
+        "0",
+        "0"
+      ],
+      "source_Hom_after_P320": 2,
+      "source_copy": "form1-X0",
+      "source_gauge_axis_representative": [
+        0
+      ],
+      "spatial_target_forms": 10
+    },
+    {
+      "all_charge_target_cells_checked": 46080,
+      "exact_gauge_response_rank_in_six_raw_orders": 2,
+      "gauge_compatible_diagonal_repair_possible": true,
+      "gauge_kernel_dimension": 4,
+      "independent_gauge_rows": [
+        {
+          "gauge_source_form_axes": [
+            0,
+            1
+          ],
+          "return_charge": 1,
+          "six_raw_order_responses": [
+            "-4/11",
+            "8/11",
+            "4/11",
+            "4/11",
+            "0",
+            "0"
+          ],
+          "source_charge": 0,
+          "spatial_target_form_axes": [
+            2,
+            3
+          ]
+        },
+        {
+          "gauge_source_form_axes": [
+            0,
+            1
+          ],
+          "return_charge": 17,
+          "six_raw_order_responses": [
+            "18/11",
+            "-14/11",
+            "-18/11",
+            "4/11",
+            "0",
+            "0"
+          ],
+          "source_charge": 0,
+          "spatial_target_form_axes": [
+            1,
+            10
+          ]
+        }
+      ],
+      "pair00_spatial_diagonal_functional": [
+        "32/11",
+        "-36/11",
+        "32/11",
+        "-4/11",
+        "0",
+        "0"
+      ],
+      "source_Hom_after_P320": 3,
+      "source_copy": "form2-X0",
+      "source_gauge_axis_representative": [
+        0,
+        1
+      ],
+      "spatial_target_forms": 45
+    },
+    {
+      "all_charge_target_cells_checked": 122880,
+      "exact_gauge_response_rank_in_six_raw_orders": 2,
+      "gauge_compatible_diagonal_repair_possible": true,
+      "gauge_kernel_dimension": 4,
+      "independent_gauge_rows": [
+        {
+          "gauge_source_form_axes": [
+            0,
+            1,
+            2
+          ],
+          "return_charge": 0,
+          "six_raw_order_responses": [
+            "-12/11",
+            "18/11",
+            "-12/11",
+            "6/11",
+            "0",
+            "0"
+          ],
+          "source_charge": 0,
+          "spatial_target_form_axes": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "gauge_source_form_axes": [
+            0,
+            1,
+            2
+          ],
+          "return_charge": 1,
+          "six_raw_order_responses": [
+            "10/11",
+            "-4/11",
+            "10/11",
+            "6/11",
+            "0",
+            "0"
+          ],
+          "source_charge": 0,
+          "spatial_target_form_axes": [
+            2,
+            4,
+            5
+          ]
+        }
+      ],
+      "pair00_spatial_diagonal_functional": [
+        "42/11",
+        "-48/11",
+        "-42/11",
+        "-6/11",
+        "0",
+        "0"
+      ],
+      "source_Hom_after_P320": 3,
+      "source_copy": "form3-X0",
+      "source_gauge_axis_representative": [
+        0,
+        1,
+        2
+      ],
+      "spatial_target_forms": 120
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_inventory.json": "44a69dd3b0c7dd20b09580e91b33933e471f5aeebf75ba355ae79760efe212c4"
+  },
+  "momentum": "e0",
+  "passed": true,
+  "representation": "one additional W320 copy per tested source/target form block",
+  "scope": "Complete all-charge source-gauge rank and pair00 spatial diagonal functional for three separate form-X0 blocks. No mixed inter-copy A-A, old-boson cross closure, W gauge stability or full off-shell result."
+}

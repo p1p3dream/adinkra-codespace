@@ -1,0 +1,59 @@
+{
+  "action_max_gaussian_abs": 7,
+  "action_shape": [
+    330,
+    32,
+    11
+  ],
+  "batch_records": 1048576,
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k0_84p.json": "c799154ffec91be0a966c9cc0638c19af4644f5911b8b3a9539b2ea0ac0eea3f",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k1_126.json": "4eea72b718e53128c43f3fdd3f513651cda1d1c78a5f1e9a90818dbd437b4e2b",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k1_36.json": "5c37693a96085558729228d0bc8a03088c5dc9acc1cf6f9cfcaad823f89b536d",
+    "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k2_84n.json": "2c77efb1bd068a90d3725cf6248910766b2846fc4f3914825aedf2e92ceaa0bc",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_projected_actions.bin": "a4f8dd7342b1bf74719d151e80c466deb819971bec2492aae3616200d8460240",
+    "scripts/offshell11/theta10_19term_full_symbol_cuda.cu": "701ed64ba1ee3d0732e35239a6878ee95c71f392dc56d2779bab1405c9aadbb5"
+  },
+  "boundary": "Exact arithmetic/size preflight only. CUDA output, collision/load checks, replay, sanitizer and independent audit remain separate.",
+  "gpu_hash_capacity": 33554432,
+  "grades": {
+    "0": {
+      "absolute_sum_i64_bound": 5669062705152000,
+      "emissions": 27092736,
+      "fraction_of_i64": 0.0006146410100882349,
+      "group_receipts": [
+        "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k0_84p.json",
+        "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k1_36.json",
+        "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k1_126.json"
+      ],
+      "max_physical_coefficient_abs": 3440640,
+      "records": 2139840
+    },
+    "1": {
+      "absolute_sum_i64_bound": 99026241218150400,
+      "emissions": 984327168,
+      "fraction_of_i64": 0.010736446586179227,
+      "group_receipts": [
+        "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k1_36.json",
+        "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k1_126.json",
+        "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k2_84n.json"
+      ],
+      "max_physical_coefficient_abs": 3440640,
+      "records": 37378368
+    },
+    "2": {
+      "absolute_sum_i64_bound": 45683154955468800,
+      "emissions": 3104150016,
+      "fraction_of_i64": 0.004952977584871121,
+      "group_receipts": [
+        "results/direct_splitting_fourform330_d1_20261031/theta10_19term_physical_k2_84n.json"
+      ],
+      "max_physical_coefficient_abs": 1681920,
+      "records": 35274432
+    }
+  },
+  "passed": true,
+  "per_key_atomic_absolute_bound": "records * max_source_abs * max_theta_deletions(10) * action_width(11) * max_action_abs(7); this bounds every partial signed sum in any atomic order",
+  "schema": "direct-splitting-fourform330-theta10-19term-gpu-preflight-v1",
+  "source_i32_verified": true
+}

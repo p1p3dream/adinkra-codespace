@@ -1,0 +1,108 @@
+{
+  "boundary": "Only the first-s degree-two target band is repaired. The added k1 and k2 source terms may generate target-degree-one, three, and higher residuals. The degree-four source correction, regular full-band lift, physical scalar image, C_sigma membership, gauge quotient and irreducibility remain open.",
+  "complete_degree2_first_s_residual_zero": true,
+  "degree2_active_correction": [
+    [
+      2,
+      0,
+      1,
+      -97,
+      2112
+    ],
+    [
+      3,
+      0,
+      1,
+      -107,
+      256
+    ],
+    [
+      5,
+      0,
+      1,
+      9,
+      256
+    ],
+    [
+      8,
+      0,
+      1,
+      9,
+      64
+    ],
+    [
+      13,
+      0,
+      1,
+      247,
+      1408
+    ],
+    [
+      20,
+      0,
+      1,
+      9,
+      16
+    ],
+    [
+      24,
+      0,
+      1,
+      -9,
+      128
+    ]
+  ],
+  "degree2_active_correction_support": 7,
+  "degree2_active_plus_old_k1_wedge_rank": 16,
+  "degree2_active_rank": 15,
+  "degree2_active_shape": [
+    16,
+    29
+  ],
+  "degree2_pivots": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13,
+    14,
+    16,
+    20,
+    24
+  ],
+  "degree3_contraction_cokernel_coordinate": 11088,
+  "independent_modular_ranks": {
+    "65521": {
+      "active": 15,
+      "with_old_k1_wedge": 16
+    },
+    "65537": {
+      "active": 15,
+      "with_old_k1_wedge": 16
+    }
+  },
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_active_diagonal_v1.json": "8b7def03f7451395d0193cdf5b5562c38d7773bb368d50c806f49b17b5c88ae3",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_contraction_k3_k2_v1.json": "768bbc660404ced28f649cbba6b9c249270b85cfea493cd13bcf34fdca36b0f6",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_wedge_k1_k2_v1.json": "49db635351d224bbe0fe5deddf48132a8e01fef51481d267079009b978c5786a",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_scalar_row_normalization_k0_k5_v1.json": "f3d744052d9850c0f64646ba09f32408fe32c40dc59474b111331040b0a25892",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k2_active_cokernel_v1.json": "3f3e95a444be06b2665b5af43a2964f354714c042f64cf8331d61b4b56afaf85",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k2_active_factor_v1.json": "b67005156c84729bd99beec13faef00609290cb5f514e2e32908aee9d8a25f02",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_full_active_wedge_injectivity_v1.json": "5646648a87005c3aa025593e66538a62a0f9c9cdf66176a1131a06ba7bfc30d4",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_parity_eligible_active_intersection_v1.json": "00841bd07048a905a0d2b7ca470d345f84393f9d909d886fc741c332cb785d5f",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_targeted_k2_contraction_v1.json": "03c7083826622dfae703120f6ff514108614eb332c65d5ad3afdeb5a552c1072",
+    "scripts/offshell11/certify_hook429_k3_k2_first_s_lower_band_repair_v1.py": "cf66851a2f33a0e47ce25ab59cfef4693d720ba7bab69738e8e13edc3eb3f9e9"
+  },
+  "mixed_head_index": 1,
+  "old_k1_first_s_coefficient": -252,
+  "old_k1_global_column": 3,
+  "passed": true,
+  "proof": "The sole degree-two active cokernel row receives 11088 from the displayed k3 head contraction. The archived old k1 source column 3 wedges into that row with coefficient 44, so its first-s coefficient -252 cancels the obstruction. The remaining 15 target rows are solved exactly by degree-two active corrections, with all 16 final residuals zero. Two Gaussian primes confirm that adjoining this k1 wedge raises the degree-two target rank from 15 to 16.",
+  "schema": "hook429_k3_k2_first_s_lower_band_repair_v1"
+}

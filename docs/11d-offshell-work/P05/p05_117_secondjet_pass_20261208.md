@@ -1,0 +1,7 @@
+# Ordinary four-form: the Cartan primitive exists modulo the cube of the vertex ideal
+
+The degree binding in p05_117_secondjet_grade_binding_20261208.md resolves the caveat in p05_117_secondjet_theta8_exactness_20261208.md. Use the actual component curved comparison D=d+S q-H on the 1386-component complex. A term of momentum degree r in Phi on the ordinary three-form antifield has exterior degree 6+2r. Indeed each surviving path from F6 to F0 has index change -6; a component step of momentum degree s changes that index by 2s-1, and each h adds a theta. Each h t step preserves component index and contributes two theta and one momentum degree. The extra i_p in the source raises momentum degree by one without changing exterior degree.
+
+Thus the *whole* quadratic defect of the already established first-order family has bidegree lambda^4 theta^8. It is closed by Q^2=0 and QZ=0. It factors through the span of p tensor i_p v in the four-form and traceless hook only. The exact Koszul ranks give zero middle cohomology for both, with no other cochain degrees left to test. Complete reducibility allows a common equivariant choice of primitive on these defect spaces; composing that choice with the polynomial defect gives w2 simultaneously in every momentum direction. Together with w0=0 and w1 from the first-jet proof this gives Q(w1+w2)=pi Z mod (p)^3.
+
+This proves existence, not a printed primitive in the original coordinates. No order-three, full-polynomial, selected-117, zero-momentum physical spectrum, or kinetic conclusion follows here.

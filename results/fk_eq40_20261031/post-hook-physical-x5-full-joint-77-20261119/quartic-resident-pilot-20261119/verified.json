@@ -1,0 +1,36 @@
+{
+  "schema": "11d-physical-x5-resident-quartic-cuda-pilot-v1",
+  "plan_sha256": "fa4e5f21178fd5a99dd18951e1ea1b555c242d1514aa68209ee5187679b1424b",
+  "readout_sha256": "365b01e6b2a207e18dac5aa53c7be5df014054cfdc6f235e39111d828bca2b42",
+  "quartic_residues_checked": 576576,
+  "full_rows_sha256": "12fa0387c036f025a9f77aed95b6f1ed21e7e870318c7af85784c224156df831",
+  "cpu_oracle_sha256": "e9d0d4d47a3e86eea71716ed0ac2aba23f6a83703dea71415d8ac46ab1d7b9a1",
+  "source_terms": 48048,
+  "partition_replay": {
+    "ords": [
+      0
+    ],
+    "group": 0,
+    "plan_sha256": "fa4e5f21178fd5a99dd18951e1ea1b555c242d1514aa68209ee5187679b1424b",
+    "gaussian_residues_checked": 576576,
+    "raw_terms_by_lane": [
+      48048
+    ],
+    "whole_pair_sha256": "12fa0387c036f025a9f77aed95b6f1ed21e7e870318c7af85784c224156df831",
+    "separate_checks": [
+      "753bc60b8aac98e58bf078c3ecf57d74eb82890ec8af43e28f7fc690335da762",
+      "50158b782bf7619136ebf23c206aaa6cda823b3551fd0e5ed00ff4cc0451dd47"
+    ]
+  },
+  "fused_leading_and_cubic_match_original": {
+    "leading": "88749d850a1e99c92cdcdd0a750775b44de1b13159a06b820b9e97771d8704f7",
+    "cubic": "1ab7187bddbb8ba62c9df50f8fd2581e56514f4040bbe8aa0a11637f8a1f9228"
+  },
+  "split_shard_hashes": [
+    "753bc60b8aac98e58bf078c3ecf57d74eb82890ec8af43e28f7fc690335da762",
+    "50158b782bf7619136ebf23c206aaa6cda823b3551fd0e5ed00ff4cc0451dd47"
+  ],
+  "gpu_kernel_ms": 0.39526400715112686,
+  "fused_wall_ms": 1878.445127,
+  "scope": "Column zero, all six PBW words, highest X5 and all six source gauge degrees."
+}

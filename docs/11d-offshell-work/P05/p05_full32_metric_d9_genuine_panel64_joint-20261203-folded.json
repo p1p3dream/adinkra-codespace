@@ -1,0 +1,968 @@
+{
+  "attempts": [
+    {
+      "gains_minor": true,
+      "id": [
+        "symmetric_traceless",
+        "31110",
+        0,
+        1,
+        "full"
+      ],
+      "literal_read": {
+        "combined_band_moves": 12515374,
+        "folded_before_exterior": true,
+        "folded_packets": 14549,
+        "highest_normalization": {
+          "E": "2eca7d8d6641050b773af8a9c537dd51e9e90c028f8d66ab4c303e11efaf9945",
+          "R": "5aa091adba4df88350c241357f7d287b3e7d8293104fa58f91480ae5d4ef5bea",
+          "copy_normalization": {
+            "change_matrix": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                37967,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                37967,
+                32760,
+                1,
+                0,
+                0
+              ],
+              [
+                64642,
+                28334,
+                8853,
+                1,
+                0
+              ],
+              [
+                14442,
+                9890,
+                45741,
+                64285,
+                1
+              ]
+            ],
+            "original_highest_copy_gram": [
+              [
+                40360,
+                57028,
+                20021,
+                0,
+                0
+              ],
+              [
+                57028,
+                18298,
+                34039,
+                0,
+                0
+              ],
+              [
+                20021,
+                34039,
+                22604,
+                34847,
+                17490
+              ],
+              [
+                0,
+                0,
+                34847,
+                46755,
+                57919
+              ],
+              [
+                0,
+                0,
+                17490,
+                57919,
+                33837
+              ]
+            ],
+            "unit_pivots": [
+              40360,
+              58929,
+              1010,
+              8857,
+              59086
+            ]
+          }
+        },
+        "left": {
+          "dot_terms": 16855392,
+          "dots": 176150,
+          "moves": 6464648,
+          "nodes": 712,
+          "peak": 105214
+        },
+        "normalized_pair": [
+          0,
+          1
+        ],
+        "raw_packets": 12730,
+        "right_copy": {
+          "copy": "raw via cached orthogonal compensation",
+          "lower_raw": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "orthogonal_from_raw": [
+            37967,
+            1,
+            0,
+            0,
+            0
+          ],
+          "orthogonal_norm": 58929,
+          "orthogonal_values": [
+            0,
+            16598,
+            0,
+            21916
+          ],
+          "raw_norm": 18298
+        },
+        "right_moves": 6050726
+      },
+      "projected": [
+        0,
+        35672,
+        0,
+        61944
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('compact left move cap', (3, 1, 1, 1, 0), 2484628, 2484626, 529))",
+      "id": [
+        "symmetric_traceless",
+        "31110",
+        1,
+        1,
+        "full"
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('cap already reached on band', ('symmetric_traceless', '31110', 'full')))",
+      "id": [
+        "symmetric_traceless",
+        "31110",
+        0,
+        2,
+        "full"
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('cap already reached on band', ('symmetric_traceless', '31110', 'full')))",
+      "id": [
+        "symmetric_traceless",
+        "31110",
+        1,
+        2,
+        "full"
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('compact left move cap', (3, 1, 1, 1, 1), 11650353, 11650350, 2383))",
+      "id": [
+        "symmetric_traceless",
+        "31111",
+        0,
+        0,
+        "full"
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('cap already reached on band', ('symmetric_traceless', '31111', 'full')))",
+      "id": [
+        "symmetric_traceless",
+        "31111",
+        0,
+        1,
+        "full"
+      ]
+    },
+    {
+      "id": [
+        "two_form",
+        "31100",
+        0,
+        1,
+        "full"
+      ],
+      "literal_read": {
+        "combined_band_moves": 8779219,
+        "folded_before_exterior": true,
+        "folded_packets": 14549,
+        "highest_normalization": {
+          "E": "6922e4c7a60af407c925a950222d2459eaf90c18b881ff82c08debbebde669c9",
+          "R": "d399cd1b515f8d86d327f0bbb7ce5613c8dbea98671066c0fe95895d9e8d6051",
+          "copy_normalization": {
+            "highest_gram": [
+              [
+                6750,
+                56909,
+                48297
+              ],
+              [
+                56909,
+                52337,
+                56776
+              ],
+              [
+                48297,
+                56776,
+                10136
+              ]
+            ],
+            "normalization": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                61426,
+                1,
+                0
+              ],
+              [
+                56953,
+                59473,
+                1
+              ]
+            ],
+            "unit_norms": [
+              6750,
+              2658,
+              46389
+            ]
+          }
+        },
+        "left": {
+          "dot_terms": 9337922,
+          "dots": 98382,
+          "moves": 4676987,
+          "nodes": 420,
+          "peak": 120568
+        },
+        "normalized_pair": [
+          0,
+          1
+        ],
+        "raw_packets": 12730,
+        "right_copy": {
+          "copy": "orthogonal",
+          "orthogonal_norm": 2658
+        },
+        "right_moves": 4102232
+      },
+      "projected": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('compact left move cap', (3, 1, 1, 0, 0), 1661174, 1661171, 1035))",
+      "id": [
+        "two_form",
+        "31100",
+        0,
+        2,
+        "full"
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('compact left move cap', (3, 2, 1, 0, 0), 5283282, 5283279, 2625))",
+      "id": [
+        "symmetric_traceless",
+        "32100",
+        0,
+        0,
+        "full"
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('cap already reached on band', ('symmetric_traceless', '32100', 'full')))",
+      "id": [
+        "symmetric_traceless",
+        "32100",
+        0,
+        1,
+        "full"
+      ]
+    },
+    {
+      "id": [
+        "two_form",
+        "31110",
+        0,
+        0,
+        "full"
+      ],
+      "literal_read": {
+        "combined_band_moves": 11323170,
+        "folded_before_exterior": true,
+        "folded_packets": 14549,
+        "highest_normalization": {
+          "E": "2eca7d8d6641050b773af8a9c537dd51e9e90c028f8d66ab4c303e11efaf9945",
+          "R": "d753bd1bc4a3390e787e57ec09c6d122dc3e7db82c6d0dd79ad5b2ce2321f863",
+          "copy_normalization": {
+            "highest_gram": [
+              [
+                13051,
+                39286,
+                0,
+                0
+              ],
+              [
+                39286,
+                56643,
+                47898,
+                26235
+              ],
+              [
+                0,
+                47898,
+                49918,
+                32827
+              ],
+              [
+                0,
+                26235,
+                32827,
+                7983
+              ]
+            ],
+            "normalization": [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                32760,
+                1,
+                0,
+                0
+              ],
+              [
+                15816,
+                33889,
+                1,
+                0
+              ],
+              [
+                12190,
+                41141,
+                1524,
+                1
+              ]
+            ],
+            "unit_norms": [
+              13051,
+              37000,
+              47986,
+              50510
+            ]
+          }
+        },
+        "left": {
+          "dot_terms": 16855392,
+          "dots": 176150,
+          "moves": 6464648,
+          "nodes": 712,
+          "peak": 105214
+        },
+        "normalized_pair": [
+          0,
+          0
+        ],
+        "raw_packets": 12730,
+        "right_copy": {
+          "copy": "orthogonal",
+          "orthogonal_norm": 13051
+        },
+        "right_moves": 4858522
+      },
+      "projected": [
+        0,
+        14095,
+        0,
+        6874
+      ]
+    },
+    {
+      "blocker": "RuntimeError(('compact left move cap', (3, 1, 1, 1, 0), 3676831, 3676830, 2087))",
+      "id": [
+        "two_form",
+        "31110",
+        1,
+        0,
+        "full"
+      ]
+    },
+    {
+      "id": [
+        "scalar",
+        "22111",
+        0,
+        1,
+        "radical"
+      ],
+      "literal_read": {
+        "combined_band_moves": 10457049,
+        "folded_before_exterior": true,
+        "folded_packets": 10872,
+        "highest_normalization": {
+          "copy_normalization": "archived_scalar",
+          "left": "14fc64b87ddbecd695c3fca2875006477a271ce7162b9ef649be630038b5f273",
+          "right": "bc99e557f2a2862b64ba4c87ea22c8ceceec6ffa7d36920b9b74cbd10cb37812"
+        },
+        "left": {
+          "dot_terms": 20094396,
+          "dots": 214106,
+          "moves": 10279203,
+          "nodes": 890,
+          "peak": 136048
+        },
+        "normalized_pair": [
+          0,
+          1
+        ],
+        "raw_packets": 8884,
+        "right_copy": null,
+        "right_moves": 177846
+      },
+      "projected": [
+        0,
+        0,
+        0,
+        27455
+      ]
+    },
+    {
+      "id": [
+        "scalar",
+        "22111",
+        1,
+        1,
+        "radical"
+      ],
+      "literal_read": {
+        "combined_band_moves": 13174260,
+        "folded_before_exterior": true,
+        "folded_packets": 10872,
+        "highest_normalization": {
+          "copy_normalization": "archived_scalar",
+          "left": "14fc64b87ddbecd695c3fca2875006477a271ce7162b9ef649be630038b5f273",
+          "right": "bc99e557f2a2862b64ba4c87ea22c8ceceec6ffa7d36920b9b74cbd10cb37812"
+        },
+        "left": {
+          "dot_terms": 20094396,
+          "dots": 214106,
+          "moves": 2717211,
+          "nodes": 890,
+          "peak": 55811
+        },
+        "normalized_pair": [
+          1,
+          1
+        ],
+        "raw_packets": 8884,
+        "right_copy": null,
+        "right_moves": 0
+      },
+      "projected": [
+        0,
+        0,
+        0,
+        30992
+      ]
+    }
+  ],
+  "augmented_scope_units": [
+    [
+      64,
+      39199
+    ],
+    [
+      66,
+      40300
+    ]
+  ],
+  "bounded_screen_exhausted": true,
+  "certified_subset": [
+    65,
+    67
+  ],
+  "certified_subset_unit": 48503,
+  "literal_frozen_nonpivot_reads_replayed": false,
+  "literal_functionals": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      13720,
+      0,
+      0,
+      37052,
+      0,
+      26565,
+      0,
+      0,
+      42229,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      65134,
+      57907,
+      17329,
+      0,
+      12151,
+      65134,
+      5807,
+      65350,
+      27053,
+      0,
+      0,
+      46423,
+      20976,
+      61825,
+      48037,
+      0,
+      8092,
+      32661,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      26180,
+      0,
+      0,
+      31173,
+      0,
+      32905,
+      0,
+      0,
+      15566,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      23735,
+      3,
+      42741,
+      42695,
+      16427,
+      45180,
+      24987,
+      3767,
+      22406,
+      24252,
+      57298,
+      39715,
+      57253,
+      48369,
+      11652,
+      6445,
+      23578,
+      64434,
+      21781,
+      926,
+      27588,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "old_projected_pivots": [
+    {
+      "id": [
+        "scalar",
+        "22100",
+        0,
+        0,
+        "active"
+      ],
+      "projected": [
+        0,
+        0,
+        0,
+        13542
+      ]
+    }
+  ],
+  "old_rank_gain": 1,
+  "old_unit": 55197,
+  "panel_passed_by_unit": false,
+  "parent": "99b98af5979e243ba9e48e988476862b284a4d9a412f59c601b5ac79e6fca8bd",
+  "pivot_columns": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      35672
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      13542,
+      61944
+    ]
+  ],
+  "pivot_ids": [
+    [
+      "scalar",
+      "22100",
+      0,
+      0,
+      "active"
+    ],
+    [
+      "symmetric_traceless",
+      "31110",
+      0,
+      1,
+      "full"
+    ]
+  ],
+  "residual": [
+    40597,
+    23471,
+    33455,
+    10698
+  ],
+  "rss_bytes": 889765888,
+  "schema": "p05-panel64-fresh-folded-gains-v1",
+  "scope_rows": [
+    64,
+    65,
+    66,
+    67
+  ],
+  "seconds": 121.76066216600157,
+  "target_augmented_rank": 3,
+  "target_sha256": "b8082b5afe81725d839f4de8a4841756ebf24d915d6f83d658546c4481538094",
+  "tested_quotient_rank": 2,
+  "word_labels": [
+    [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7,
+      17,
+      19
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      17,
+      20
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      17,
+      22
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      19,
+      20
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      24,
+      29
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      24,
+      31
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      20,
+      22
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      24,
+      26
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      17,
+      20
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      24,
+      29
+    ],
+    [
+      0,
+      1,
+      2,
+      7,
+      8,
+      10,
+      24,
+      26
+    ],
+    [
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      28,
+      31
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      8,
+      9,
+      21,
+      23
+    ],
+    [
+      0,
+      5,
+      6,
+      7,
+      8,
+      9,
+      24,
+      27
+    ],
+    [
+      0,
+      2,
+      4,
+      8,
+      11,
+      13,
+      22,
+      24
+    ],
+    [
+      0,
+      1,
+      3,
+      5,
+      6,
+      8,
+      19,
+      28
+    ],
+    [
+      0,
+      2,
+      6,
+      8,
+      11,
+      12,
+      21,
+      24
+    ],
+    [
+      0,
+      1,
+      3,
+      5,
+      10,
+      13,
+      19,
+      23
+    ],
+    [
+      0,
+      4,
+      8,
+      11,
+      13,
+      14,
+      17,
+      19
+    ],
+    [
+      0,
+      2,
+      5,
+      6,
+      10,
+      11,
+      24,
+      30
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      8,
+      13,
+      27,
+      31
+    ],
+    [
+      0,
+      1,
+      3,
+      4,
+      5,
+      10,
+      21,
+      26
+    ],
+    [
+      0,
+      2,
+      7,
+      8,
+      11,
+      13,
+      23,
+      24
+    ],
+    [
+      0,
+      3,
+      5,
+      6,
+      10,
+      12,
+      24,
+      26
+    ],
+    [
+      0,
+      6,
+      7,
+      10,
+      11,
+      12,
+      19,
+      25
+    ],
+    [
+      0,
+      2,
+      5,
+      7,
+      8,
+      12,
+      17,
+      19
+    ]
+  ]
+}

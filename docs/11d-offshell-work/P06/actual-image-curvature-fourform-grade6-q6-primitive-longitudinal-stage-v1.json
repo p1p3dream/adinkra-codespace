@@ -1,0 +1,58 @@
+{
+  "channels": 2,
+  "entries": [
+    {
+      "D5_gcd_divisor": 64,
+      "D5_max_path_support": 338842,
+      "D5_path_count": 182,
+      "D5_support": 323708,
+      "conditional_i64_bound_14400": 445622515200,
+      "copy": 1,
+      "cyclic_absolute_sum": 30946008,
+      "cyclic_first_cell": [
+        4157376,
+        18
+      ],
+      "cyclic_terms": 323708,
+      "highest_terms": 510,
+      "irrep": "40010",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-q6-theta18-40010-copy1-longitudinal-v1.bin",
+      "payload_bytes": 3884508,
+      "payload_sha256": "ecce87cad0aff63578d3899ca1b9173dd241d2b30965376dc399c3ec9a436c91",
+      "q": 6,
+      "theta": 18
+    },
+    {
+      "D5_gcd_divisor": 320,
+      "D5_max_path_support": 348161,
+      "D5_path_count": 182,
+      "D5_support": 337240,
+      "conditional_i64_bound_14400": 1177606425600,
+      "copy": 2,
+      "cyclic_absolute_sum": 81778224,
+      "cyclic_first_cell": [
+        4157376,
+        -1026
+      ],
+      "cyclic_terms": 337240,
+      "highest_terms": 898,
+      "irrep": "40010",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-q6-theta18-40010-copy2-longitudinal-v1.bin",
+      "payload_bytes": 4046892,
+      "payload_sha256": "93d2ea3070a4e81bc0fb7e38dea447b4a23ebaef2ea311b9ab85aba35469b95e",
+      "q": 6,
+      "theta": 18
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-field-pairing-preflight.json": "deb412f626a193f6e0224ac0c9a59feb444baa993b4d7d9c08f5d0f0f3b825fc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-complete18-highest-manifest-v1.json": "8908a584c9bb2eb124ac78f74c1eae8b4d1de8ca6920593b0c8206757d233e54",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-theta18-40010-copy1-highest-contracted-v1.bin": "25673d4894bce9c2d55448106f23e789eb7ab8f516cc12d6b8711c6cef69f147",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-theta18-40010-copy2-highest-direct-v1.bin": "66edce68bf6ba1e9ce5a7ff9d85511e556a37784ad3ec72746c339db21ac54df"
+  },
+  "passed": true,
+  "q": 6,
+  "schema": "p06-grade6-primitive-longitudinal-stage-v1",
+  "scope": "Guarded exact grade-six primitive D5-to-cyclic source export for available recipes, with raising checks and conditional 14400-times-absolute-sum i64 bound. The q6 50100 route, physical field factors, full GPU capacity, C/Fhat and selector remain open.",
+  "total_payload_bytes": 7931400
+}

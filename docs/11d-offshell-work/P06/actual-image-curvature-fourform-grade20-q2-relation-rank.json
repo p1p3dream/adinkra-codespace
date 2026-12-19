@@ -1,0 +1,134 @@
+{
+  "schema": "p06-grade20-q2-old-relation-rank-v1",
+  "passed": true,
+  "parameter_grade": 20,
+  "q": 2,
+  "theta_level": 24,
+  "five_channels": {
+    "00010": 2,
+    "10002": 1,
+    "20010": 2
+  },
+  "domain_irrep_multiplicities": {
+    "00010": 2,
+    "10002": 1,
+    "20010": 1
+  },
+  "target_theta24_irrep_multiplicities": {
+    "00010": 1,
+    "10002": 1,
+    "20010": 2
+  },
+  "null_kernel_decomposition": {
+    "Lambda4_W9": 126,
+    "p_wedge_Lambda3_W9": 84,
+    "p_wedge_n_wedge_Lambda2_W9": 36
+  },
+  "10002_weight_columns": [
+    [
+      0,
+      0,
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      0,
+      1,
+      [
+        0,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        0,
+        1,
+        3,
+        4
+      ]
+    ],
+    [
+      0,
+      3,
+      [
+        0,
+        1,
+        2,
+        4
+      ]
+    ],
+    [
+      0,
+      4,
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ]
+  ],
+  "10002_raising_rows": [
+    [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  ],
+  "10002_unique_highest_vector": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "10002_relation_input": "A=v2 wedge v3 wedge v4 wedge v5 in ker P_G; p symmetric square tensor A has nonzero overlap with unique 10002 highest line",
+  "20010_relation_input": "A=p wedge v2 wedge v3 wedge v4 in ker P_G; p symmetric square tensor A is itself the unique 20010 highest",
+  "20010_schur_step": "The domain 20010 occurs once and theta24 contains two independent 20010 copies. The two nonzero equivariant embeddings send any nonzero highest vector to independent target-copy highest vectors. Therefore a linear combination vanishes on this relation input only when both coefficients are zero.",
+  "relation_consequences": {
+    "00010_scalar_p2_A": "forced zero for polynomial source-level descent: at p=z, p\u00b2=1 and transverse A is in ker P_G but L3 Z4(A) has 364 nonzero source terms",
+    "00010_p_wedge_i_p_A": "equals P_G A, survives",
+    "10002": "coefficient forced zero by relation input",
+    "20010_two_target_copies": "both coefficients forced zero by highest relation input"
+  },
+  "effective_q2_source_level_descending_dimension_over_polynomial_momentum_family": 1,
+  "p2A_intrinsic_warning": "Its pointwise value at s=0 is zero, but its s-adic source jet is not zero. The polynomial relation witness, not pointwise vanishing, excludes it from a source-level G4 map.",
+  "remaining_line": "The P_G channel already supplied by T composed with P_G; no new q2 repair direction",
+  "next_gate": "q3 theta26 has 00100 and 20100, one copy each. Test each on the complete null ker P_G decomposition before M_sigma/N_old or h3 right-Q.",
+  "scope": "Source-level factorization through P_G over the full polynomial/DVR momentum family. Image-only descent modulo ker Fhat is a broader category not excluded here. No q3 or higher-grade theorem.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-parameter-inventory.json": "419319e540e9481d01eefe882a3099ad67f866d0228d1d016eb790aa46595e17",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-preflight.json": "54c119b9fbea1bc0e889b802c8d2fb270e6f0ff35e75d652bf0191e730f5ed53"
+  }
+}

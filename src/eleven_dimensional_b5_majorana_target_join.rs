@@ -516,6 +516,39 @@ fn compact_metric(g: &[Matrix]) -> Matrix {
     metric
 }
 
+/// Coefficient matrices for the intrinsic bracket `S x S -> V` in the
+/// abstract target-stream Chevalley basis. `C Gamma(v)` consumes a
+/// vector argument; the inverse vector metric raises that index to
+/// produce the bracket's *output* coordinate. Normalize against the
+/// archived zero-weight bracket, which has the same spinor convention.
+/// This table is intentionally not the archived p3 translation table.
+pub(crate) fn primal_covariant_translation_weight_basis() -> Vec<ExactMatrix> {
+    let gamma = abstract_gammas();
+    let metric = compact_metric(&gamma);
+    let metric_inverse = inverse(&metric);
+    let charge = from_rational(
+        &crate::eleven_dimensional_abstract_clifford_join::solved_target_spinor_bilinear(),
+    );
+    let bilinears = gamma.iter().map(|g| mul(&charge, g)).collect::<Vec<_>>();
+    let raw: Vec<_> = (0..V)
+        .map(|w| {
+            (0..V).fold(z(S, S), |sum, i| {
+                add(&sum, &scale(&bilinears[i], metric_inverse[w][i].clone()))
+            })
+        })
+        .collect();
+    let legacy =
+        crate::eleven_dimensional_level16_couplings::translation_weight_basis_coefficients();
+    let (a, b) = (0..S)
+        .flat_map(|a| (0..S).map(move |b| (a, b)))
+        .find(|&(a, b)| raw[10][a][b] != q(0, 0))
+        .expect("nonzero zero-weight intrinsic bracket");
+    let (re, im) = legacy[a][b][10];
+    let factor = q(re, im) / raw[10][a][b].clone();
+    assert_ne!(factor, q(0, 0));
+    raw.iter().map(|b| scale(b, factor.clone())).collect()
+}
+
 fn certified_weight_metric_signature(metric: &Matrix) -> Option<[usize; 3]> {
     if metric.len() != V || metric.iter().any(|row| row.len() != V) {
         return None;
@@ -765,6 +798,107 @@ pub fn write_artifact(path: &Path) -> io::Result<()> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    fn bracket_chevalley_residual(table: &[Matrix]) -> usize {
+        let mut count = 0;
+        for direction in [Direction::Raise, Direction::Lower] {
+            for root in 0..5 {
+                let spin = spinor_generator(root, direction);
+                let vector = vector_generator(root, direction);
+                for w in 0..V {
+                    let lhs = (0..V).fold(z(S, S), |sum, j| {
+                        add(&sum, &scale(&table[j], vector[w][j].clone()))
+                    });
+                    let rhs = add(&mul(&tr(&spin), &table[w]), &mul(&table[w], &spin));
+                    count += residuals(&lhs, &rhs);
+                }
+            }
+        }
+        count
+    }
+
+    #[test]
+    fn frozen_p3_translation_tensor_variance_canary() {
+        let join = exact_target_join();
+        let frozen =
+            crate::eleven_dimensional_level16_couplings::translation_weight_basis_coefficients();
+        let archived = (0..V)
+            .map(|j| {
+                (0..S)
+                    .map(|a| (0..S).map(|b| {
+                        let (re, im) = frozen[a][b][j];
+                        q(re, im)
+                    }).collect())
+                    .collect::<Matrix>()
+            })
+            .collect::<Vec<_>>();
+        let covariant = primal_covariant_translation_weight_basis();
+        assert_eq!(archived[10], covariant[10]);
+        let by_weight = archived.iter().zip(&covariant)
+            .map(|(a,b)| residuals(a,b)).collect::<Vec<_>>();
+        let corrected_bad = bracket_chevalley_residual(&covariant);
+        let archived_bad = bracket_chevalley_residual(&archived);
+        assert_eq!(corrected_bad, 0);
+        assert!(archived_bad > 0);
+        let charge = from_i8(&crate::eleven_dimensional_majorana::real_charge_conjugation());
+        let cart = real_gammas().into_iter().map(|g| mul(&charge, &g)).collect::<Vec<_>>();
+        let dual_change = tr(&join.majorana_to_spinor);
+        let transport = |table:&[Matrix], axis:usize| {
+            let w=(0..V).fold(z(S,S), |sum, j|
+                add(&sum, &scale(&table[j],join.upper_vector_to_lorentz[axis][j].clone())));
+            mul(&dual_change,&mul(&w,&join.majorana_to_spinor))
+        };
+        let mut scalar = None;
+        let mut archived_outside_clifford_span_by_axis = Vec::new();
+        for axis in 0..V {
+            let actual=transport(&covariant,axis);
+            let expected=&cart[axis];
+            let (a,b)=(0..S).flat_map(|a|(0..S).map(move|b|(a,b)))
+                .find(|&(a,b)| expected[a][b]!=q(0,0)).unwrap();
+            let c = actual[a][b].clone()/expected[a][b].clone();
+            assert_ne!(c,q(0,0));
+            assert_eq!(residuals(&actual,&scale(expected,c.clone())),0);
+            assert_eq!(scalar.get_or_insert(c.clone()), &c);
+            let old=transport(&archived,axis);
+            let projection = cart.iter().fold(z(S,S), |sum,gamma| {
+                let scalar = old.iter().flatten().zip(gamma.iter().flatten())
+                    .map(|(x,y)| x.clone()*y.clone()).sum::<ExactGaussian>()/q(S as i64,0);
+                add(&sum,&scale(gamma,scalar))
+            });
+            archived_outside_clifford_span_by_axis.push(residuals(&old,&projection));
+        }
+        assert!(archived_outside_clifford_span_by_axis.iter().sum::<usize>() > 0);
+        let mut rows = Vec::new();
+        for (w,m) in covariant.iter().enumerate() {
+            assert_eq!(residuals(m,&tr(m)), 0);
+            for (a,row) in m.iter().enumerate() {
+                for (b,v) in row.iter().enumerate() {
+                    if *v!=q(0,0) {
+                        rows.push([w as i64,a as i64,b as i64,*v.re.numer(),*v.re.denom(),
+                                   *v.im.numer(),*v.im.denom()]);
+                    }
+                }
+            }
+        }
+        let c = scalar.unwrap();
+        let report = serde_json::json!({
+            "schema": "fk-primal-p3-translation-bridge-v1",
+            "archived_table_chevalley_residual_entries": archived_bad,
+            "corrected_table_chevalley_residual_entries": corrected_bad,
+            "chevalley_entries_checked_per_table": 10*V*S*S,
+            "residual_entries_between_tables_by_weight": by_weight,
+            "archived_cartesian_rows_outside_vector_bilinear_span_by_axis":
+                archived_outside_clifford_span_by_axis,
+            "corrected_global_cartesian_CGamma_scale": [
+                *c.re.numer(),*c.re.denom(),*c.im.numer(),*c.im.denom()
+            ],
+            "corrected_table_rows_w_a_b_real_num_den_imag_num_den": rows,
+        });
+        if let Some(path)=std::env::var_os("ADYNKRA_PRIMAL_TRANSLATION_AUDIT") {
+            fs::write(path, serde_json::to_string_pretty(&report).unwrap()+"\n").unwrap();
+        }
+        eprintln!("archived bracket residuals: {archived_bad}; corrected: {corrected_bad}; scale {c}");
+    }
 
     #[test]
     fn exact_join_closes_generators_and_all_gamma_trace_states() {

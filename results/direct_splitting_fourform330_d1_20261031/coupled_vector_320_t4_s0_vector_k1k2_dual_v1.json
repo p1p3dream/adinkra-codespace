@@ -1,0 +1,66 @@
+{
+  "any_nonzero_response": true,
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_joint_dual_v1.json": "fee5884533ad307cb023a63e58bcf05ac55b5c94285c168c3ea3fbacb5730d68",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_vector_descent_k1_v1.json": "4509db9cfbd8edce946b0514354f0d8a3078fe3baff7ff7d12c2943510eb954e",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_vector_descent_k1_v1.json.gz": "60566fffe51e1a92ed25d653e8395590e1e6e749d2e58803284ee51ee614f499",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_vector_descent_k2_v1.json": "4d2eb53aac0c033196ccf923954bc09bcf901bd1a74bf950dac18a19b40fa7b3",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_theta10_vector_descent_k2_v1.json.gz": "f70cc8cfb2090b7d2c0f5b48b73ce543fc11993328593ed2177694afbcdd0d8b",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s0_vector_k1k2_dual_v1.py": "b63cdbbf1fd276c5ba28b4821b511572feaa82b7f25d02ef3b62378aea351b8d"
+  },
+  "boundary": "Tests only six vector9 theta-ten channels on the fixed old-only dual. Nonzero response removes that selected obstruction, not the complete fourth-order defect. Zero response leaves scalar and k3 vector channels and changed lower representatives open.",
+  "dual_rows": 29,
+  "passed": true,
+  "results": [
+    {
+      "copy": 0,
+      "exact_dual_response": -25344,
+      "filtered_source_support": 46,
+      "radical_degree": 1,
+      "selected_image_support": 13,
+      "target_intermediate_L1_bound": 11040
+    },
+    {
+      "copy": 1,
+      "exact_dual_response": -25344,
+      "filtered_source_support": 68,
+      "radical_degree": 1,
+      "selected_image_support": 14,
+      "target_intermediate_L1_bound": 31200
+    },
+    {
+      "copy": 0,
+      "exact_dual_response": 0,
+      "filtered_source_support": 21,
+      "radical_degree": 2,
+      "selected_image_support": 0,
+      "target_intermediate_L1_bound": 16000
+    },
+    {
+      "copy": 1,
+      "exact_dual_response": 0,
+      "filtered_source_support": 95,
+      "radical_degree": 2,
+      "selected_image_support": 0,
+      "target_intermediate_L1_bound": 89600
+    },
+    {
+      "copy": 2,
+      "exact_dual_response": 0,
+      "filtered_source_support": 85,
+      "radical_degree": 2,
+      "selected_image_support": 0,
+      "target_intermediate_L1_bound": 20480
+    },
+    {
+      "copy": 3,
+      "exact_dual_response": 0,
+      "filtered_source_support": 113,
+      "radical_degree": 2,
+      "selected_image_support": 0,
+      "target_intermediate_L1_bound": 144000
+    }
+  ],
+  "schema": "coupled-vector-320-t4-s0-vector-k1k2-dual-v1"
+}

@@ -1,0 +1,11 @@
+# Grade-ten height-four necessary selector gate
+
+The complete abstract homogeneous strict regular-G4 grade-ten source has 38 channels. The corrected height inventory has one actual first-height-zero line, four first-height-two lines, and eleven first-height-four lines. The independently sealed height-zero and height-two gates force their five coefficients to vanish for a selector-compatible source. This statement is before computing the complete grade-ten `C_sigma` kernel.
+
+The eleven first-height-four lines comprise six primitive `q4 theta18` channels, four `s`-dressed grade-fourteen channels, and one `s²`-dressed grade-eighteen channel. Exact highest-weight, D5 and cyclic provenance for the primitive `20010` four-copy and `30100` two-copy sources is independently audited. On the common regular physical-84 parameter `A'=w1∧(v2∧v3∧v4)`, five literal right-Q→T→left-Fhat rows have rank five on these eleven source coordinates. Their first-five-column determinant is
+
+`8550332042477398655659133134985672785920000000000`.
+
+The complete ambient height-three correction is `N3+sN1`. On every selected row, the independently audited Fhat functional vanishes on all 24,484 raw type-768 N3 weight columns and all 636 N1 weight columns. Thus these five rows impose **five necessary linear relations** on the eleven first-height-four source coefficients, after the five earlier coefficient exclusions. On the unconstrained abstract 38-channel coordinate space this leaves at most 28 dimensions satisfying these selected necessary tests. It is **not** a computed dimension of the constrained `C_sigma` kernel, and it is not a full grade-ten selector or off-shell no-go.
+
+Evidence: [combined producer binder](actual-image-curvature-fourform-grade10-h4-five-row-combined-binder-v2.json), [independent combined binder](actual-image-curvature-fourform-grade10-h4-combined-independent-audit-v1.json), [corrected 38-channel height inventory](actual-image-curvature-fourform-grade10-height-formula-v3.json), and the [earlier h0](actual-image-curvature-fourform-grade10-h0-exact-height-necessary-20261101.md) and [h2](actual-image-curvature-fourform-grade10-h2-four-source-necessary-20261101.md) scoped proofs. Later heights, mixed grades, poles, changed parents, and off-shell existence remain open.

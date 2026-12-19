@@ -1,0 +1,173 @@
+{
+  "basis_receipt_sha256": "7177015d342a70cdf56915817929d32db8eeff1ce0853e73a5d0e5974060e8e8",
+  "boundary": "Conditional Q(i) coordinate span on one gamma-traceless antisymmetric jet; scalar and derivative Lorentz coordinates are independent formal inputs. The p=2 coordinates are gauge image, not physical auxiliary fields. A shared coefficient vector across momenta is an extra constant-section ansatz, not a source-fixed universal local operator.",
+  "bounded_span_hit": true,
+  "charge_and_gamma_convention": "bar epsilon=epsilon^T C_I; lower Gamma_ab; weighted 3*antisym=cyclic sum; d=p wedge",
+  "clifford_payload_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "corrected_frame_witness": [
+    {
+      "imaginary": "0",
+      "index": 16,
+      "real": "1/48"
+    },
+    {
+      "imaginary": "0",
+      "index": 48,
+      "real": "-1/48"
+    },
+    {
+      "imaginary": "0",
+      "index": 79,
+      "real": "1/24"
+    },
+    {
+      "imaginary": "0",
+      "index": 137,
+      "real": "-1/24"
+    },
+    {
+      "imaginary": "0",
+      "index": 197,
+      "real": "-1/24"
+    },
+    {
+      "imaginary": "0",
+      "index": 259,
+      "real": "-1/24"
+    }
+  ],
+  "curl_checks": [
+    {
+      "epsilon_spinor": 0,
+      "exact_residual_cells": 0,
+      "fourform_cells_checked": 330,
+      "momentum_axis": 0,
+      "nonzero_curl_cells": 4
+    },
+    {
+      "epsilon_spinor": 16,
+      "exact_residual_cells": 0,
+      "fourform_cells_checked": 330,
+      "momentum_axis": 0,
+      "nonzero_curl_cells": 0
+    },
+    {
+      "epsilon_spinor": 0,
+      "exact_residual_cells": 0,
+      "fourform_cells_checked": 330,
+      "momentum_axis": 2,
+      "nonzero_curl_cells": 6
+    },
+    {
+      "epsilon_spinor": 16,
+      "exact_residual_cells": 0,
+      "fourform_cells_checked": 330,
+      "momentum_axis": 2,
+      "nonzero_curl_cells": 1
+    }
+  ],
+  "fixed_coefficient_mutation": {
+    "local_coordinate": 100,
+    "plus_one_real_coefficient_residual_cells": 11
+  },
+  "frame_receipt_sha256": "9e849301bd9c7c2ce8653a4e82913a4842f1a9ab70f2b2fe8e74dc2547688171",
+  "hypotheses": [
+    "A3=c*P40",
+    "psi=Eq25 frame plus free D Psi and p=2 derivative Lorentz coordinates"
+  ],
+  "nonzero_common_c": "1",
+  "p2_coordinate_witness": [
+    {
+      "imaginary": "2831/168",
+      "local_coordinate": 100,
+      "real": "1/12"
+    },
+    {
+      "imaginary": "-86407/5880",
+      "local_coordinate": 101,
+      "real": "-5/84"
+    },
+    {
+      "imaginary": "1553/735",
+      "local_coordinate": 146,
+      "real": "-1/336"
+    },
+    {
+      "imaginary": "-1063/735",
+      "local_coordinate": 193,
+      "real": "1/336"
+    },
+    {
+      "imaginary": "1553/735",
+      "local_coordinate": 241,
+      "real": "-1/336"
+    },
+    {
+      "imaginary": "-1063/735",
+      "local_coordinate": 290,
+      "real": "1/336"
+    },
+    {
+      "imaginary": "1553/735",
+      "local_coordinate": 450,
+      "real": "-1/336"
+    },
+    {
+      "imaginary": "-1063/735",
+      "local_coordinate": 501,
+      "real": "1/336"
+    },
+    {
+      "imaginary": "1553/735",
+      "local_coordinate": 773,
+      "real": "-1/336"
+    },
+    {
+      "imaginary": "1063/735",
+      "local_coordinate": 826,
+      "real": "-1/336"
+    },
+    {
+      "imaginary": "-823/105",
+      "local_coordinate": 880,
+      "real": "1/24"
+    }
+  ],
+  "p2_coordinates_used": 11,
+  "p2_frame_exact_rank": 352,
+  "p2_gauge_columns_exported": 1760,
+  "per_momentum_and_shared_exact_rank": [
+    {
+      "exact_augmented_rank": 228,
+      "exact_rank": 228,
+      "momenta": [
+        0
+      ],
+      "potential_coordinates_after_wedge_kernel": 240,
+      "span_hit_at_c_one": true
+    },
+    {
+      "exact_augmented_rank": 212,
+      "exact_rank": 212,
+      "momenta": [
+        2
+      ],
+      "potential_coordinates_after_wedge_kernel": 240,
+      "span_hit_at_c_one": true
+    },
+    {
+      "exact_augmented_rank": 272,
+      "exact_rank": 272,
+      "momenta": [
+        0,
+        2
+      ],
+      "potential_coordinates_after_wedge_kernel": 312,
+      "span_hit_at_c_one": true
+    }
+  ],
+  "physical_bridge_proved": false,
+  "scalar_columns_exported": 32,
+  "scalar_coordinates_used": 0,
+  "schema": "fk-conditional-eq25-free-span-v1"
+}

@@ -1,0 +1,53 @@
+{
+  "all_fock_input_columns_scanned_for_four_geometric_sources": 65536,
+  "complete_five_source_global_raw_target_rank": 3,
+  "five_complete_first_h8_source_names": [
+    "q1-theta16-00100",
+    "q3-theta20-00100",
+    "q5-theta24-00100",
+    "q7-theta28-00100",
+    "q1-theta16-00100-copy1"
+  ],
+  "four_geometric_global_target_rank": 2,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-four-geometric-global-rank.json": "96e74aff3cb58c76285daaeffb1a6332d873dd442d1453ad54bc473e5930aae8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-preflight.json": "70f41c8c8a2648089cee502fa94204da784e875d053a5863c87c9b4c46a3b3ab",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-q1-dual-target-probe.json": "cb22189333ae4182b33741bb2a15e83a847a570e36f6b65e502b7cb3227847a9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q3-theta20-00100-h8-forward-numerator.bin": "f0aa355064fb99c6f82950d00bf0b929104a9b7b7c18c0e35304ea2e2ebcecc9",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "q1_extra_selected_target_rows": [
+    {
+      "columns_q1_geometric_q1_extra_q3_geometric": [
+        -356843520,
+        -17339351040,
+        7434240
+      ],
+      "input": 2452,
+      "output": 1641
+    },
+    {
+      "columns_q1_geometric_q1_extra_q3_geometric": [
+        -4638965760,
+        -97596702720,
+        -676515840
+      ],
+      "input": 5737,
+      "output": 5739
+    },
+    {
+      "columns_q1_geometric_q1_extra_q3_geometric": [
+        -713687040,
+        -35976314880,
+        14868480
+      ],
+      "input": 54817,
+      "output": 26898
+    }
+  ],
+  "rank_argument": "The four geometric maps have global rank2 by exact all-column scan; adding one q1 extra map gives upper bound3. The exact selected 3x3 minor gives lower bound3.",
+  "schema": "p06-grade14-h8-global-raw-rank3-v1",
+  "scope": "Exact raw target-image rank at h8 on the five complete strict regular source channels. It does not account for ambient h7 correction or prove any selector reduction.",
+  "three_by_three_determinant": 358008099580214520053760000
+}

@@ -1,0 +1,40 @@
+{
+  "boundary": "Exact matrix-free radial couplings for every source and adjacent target irrep at degree 15, normalized to unit highest contraction. External-physical factor joins and full scalar wedge/contraction matrices remain to be computed.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k14_v1.json": "29edd9868d6d1708575f534c91d354fd5f9fb71a799a5bef54378f3e7ba05b3c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k15_v1.json": "87b65084e8430b3efd85bbac9bfe8ee612d4868b218046cbd84f039c65dc39ee",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k16_v1.json": "81781357853c260e63ff252135af294f8136e7b21dd64e1eb0295f6d62d6ad0c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k15_irrep0_v1.json.gz": "b30ea315dc2644b8b65ab091978bff12c5826b26bb9661338794b90bb8bfd664",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k15_v1.json": "0dc30aa097ffd4c329754781865407b1eebffe5c583e8829113364c618cb8c58",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_factorized_band_canary_v1.py": "30bc28dcabc85aa2ed3e86fab6a75414d89d3e3757712c77eca2d9620e219a6a",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_factorized_radical_upper_v1.py": "15a9353f267d05d7c17dfec76a50fd85f34d8fcd6219acd2b1cc6347f6a806b1",
+    "scripts/offshell11/p06_grade24_h3_type768_highest_gate.py": "3e6e611bddeac4225762422212355601aee70934bf8932dbed14c89b449f3fad"
+  },
+  "nonzero_radical_couplings": 22,
+  "passed": true,
+  "schema": "coupled-vector-320-factorized-radical-k15-bands-v1",
+  "source_degree": 15,
+  "source_irrep_shards": [
+    {
+      "channels": 3,
+      "nonzero_couplings": 22,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_factorized_radical_k15_irrep0_v1.json.gz",
+      "payload_sha256": "3147bcde11604f545fd3fc525c69e986441aaa0a8b1857f79cc037e57014de6a",
+      "raw_coevaluation_highest_sign": -1,
+      "source_irrep_index": 0,
+      "source_radical_dimension": 16,
+      "source_weight_doubled": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "uncompressed_payload_bytes": 849,
+      "uncompressed_payload_sha256": "a476743ed75b508a3f2d2870e90025a4815bcf2fb6240cbcef71557d6e75019a"
+    }
+  ],
+  "target_degrees": [
+    16,
+    14
+  ]
+}

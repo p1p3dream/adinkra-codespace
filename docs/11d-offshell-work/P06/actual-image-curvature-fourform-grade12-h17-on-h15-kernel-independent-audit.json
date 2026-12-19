@@ -1,0 +1,149 @@
+{
+  "arithmetic_replay_passed": true,
+  "branches": {
+    "minus": {
+      "h15_kernel_dimension": 3,
+      "h15_source_rank": 2,
+      "h17_matrix_on_independent_h15_kernel": [
+        [
+          "-45135636724080",
+          "51545291353920",
+          "-4223849621040"
+        ],
+        [
+          "570423047337",
+          "0",
+          "0"
+        ],
+        [
+          "195855627730320",
+          "-222205166239680",
+          "13022426783520"
+        ],
+        [
+          "0",
+          "2281692189348",
+          "0"
+        ],
+        [
+          "-556383811178880",
+          "569360340881280",
+          "69081910354800"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "141830128320"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-5294991457280"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "h17_rank_on_h15_kernel": 3,
+      "joint_h15_h17_source_rank": 5,
+      "post_h13_source_dimension": 5,
+      "selected_three_source_minor": "184596140210385112320469993136536320"
+    },
+    "plus": {
+      "h15_kernel_dimension": 3,
+      "h15_source_rank": 2,
+      "h17_matrix_on_independent_h15_kernel": [
+        [
+          "-13620844545840",
+          "1276032555840",
+          "-4223849621040"
+        ],
+        [
+          "190141015779",
+          "0",
+          "0"
+        ],
+        [
+          "59429756241360",
+          "-5627397415360",
+          "13022426783520"
+        ],
+        [
+          "0",
+          "84507118124",
+          "0"
+        ],
+        [
+          "-182577597125760",
+          "19805787469440",
+          "69081910354800"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "141830128320"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-5294991457280"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "h17_rank_on_h15_kernel": 3,
+      "joint_h15_h17_source_rank": 5,
+      "post_h13_source_dimension": 5,
+      "selected_three_source_minor": "2278964693955371757042839421438720"
+    }
+  },
+  "h15_independent_sha256": "08192c5bf3d75c93b92b186f06cc73aee50dfa851774cc2aa7b4e8786889eda0",
+  "passed": false,
+  "pivot_formal_source_independence": {
+    "q1_extra_degree": 18,
+    "q3_copy_mask_coefficient": 65,
+    "q3_copy_mask_outside_extra": 98236800,
+    "q3_extra_and_copy_degree": 14
+  },
+  "primary_sha256": "1e06d7459309e3c4eb1e1b251bfd838748fd29f2fd613eb988030ac5f8ea523c",
+  "schema": "p06-grade12-h17-on-h15-kernel-independent-audit-v1",
+  "scope": "Joint injectivity of saved h15/h17 channel-coordinate matrices only. This does not evaluate the actual filtered split-radical jets, and the h15 physical jet may vanish after rotor cancellation. No physical source-jet or selector inference.",
+  "status": "RETRACTED_FOR_PHYSICAL_INFERENCE",
+  "valid_physical_source_jet_inference": false,
+  "valid_selector_inference": false
+}

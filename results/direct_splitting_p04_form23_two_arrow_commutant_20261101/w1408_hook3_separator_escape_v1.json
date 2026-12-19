@@ -1,0 +1,100 @@
+{
+  "constant_return_equivalence_cells": 1760,
+  "dual_on_archived_rhs": "-124740",
+  "dual_on_new_column": "1296/11",
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_a3_return_inventory_v1.json": "aac27223794f00981c804039c35b069db581d314d9112252d6763c1b4c077efd",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_joint_raw87_separator_v1.json": "22dbff7233912b5fb483a78c94ba013e6b44f908ba2704d0a2390e96a13937ca",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_joint_selected_gauge_preflight_31744_v1.json": "d7482411f9e39ac3ee704e18d713193d9d99e8740a7a5e2ee1725d60a69793ac",
+    "scripts/offshell11/direct_p04_w1408_hook3_separator_escape_v1.py": "4180d63a7d88cfdd8dc9d389d3b3e453150edf259e2637c6485d05a21ef52ae8",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "momentum": "e0",
+  "new_column_coefficient_canceling_only_this_dual": "-4235/4",
+  "passed": true,
+  "return": "unique constant W1408-to-old-A3 channel, normalized as minus the audited cyclic C Gamma1 return",
+  "return_Lorentz_generator_checks": 110,
+  "schema": "direct-p04-w1408-hook3-separator-escape-v1",
+  "scope": "One explicit covariant W1408 hook3 source and unique constant return break the saved 12-row W320 plus S32 separator. This only removes that necessary obstruction. It does not solve the selected rows jointly, the remaining gauge/reverse equations, auxiliary closure or irreducibility.",
+  "selected_row_values": [
+    {
+      "column_value": "0",
+      "dual_weight": "1",
+      "hook3_input_terms": 0,
+      "key": "reverse:hook1:0:1:14"
+    },
+    {
+      "column_value": "0",
+      "dual_weight": "1/11",
+      "hook3_input_terms": 0,
+      "key": "reverse:form2:0:0:14"
+    },
+    {
+      "column_value": "0",
+      "dual_weight": "6/11",
+      "hook3_input_terms": 0,
+      "key": "seed:6"
+    },
+    {
+      "column_value": "176/9",
+      "dual_weight": "-9/44",
+      "hook3_input_terms": 13,
+      "key": "seed:12"
+    },
+    {
+      "column_value": "-16",
+      "dual_weight": "1/22",
+      "hook3_input_terms": 13,
+      "key": "seed:9"
+    },
+    {
+      "column_value": "944/5",
+      "dual_weight": "1/22",
+      "hook3_input_terms": 13,
+      "key": "seed:11"
+    },
+    {
+      "column_value": "-16",
+      "dual_weight": "1/11",
+      "hook3_input_terms": 13,
+      "key": "seed:8"
+    },
+    {
+      "column_value": "-10384/45",
+      "dual_weight": "-9/44",
+      "hook3_input_terms": 13,
+      "key": "seed:15"
+    },
+    {
+      "column_value": "0",
+      "dual_weight": "8/11",
+      "hook3_input_terms": 0,
+      "key": "seed:7"
+    },
+    {
+      "column_value": "176/9",
+      "dual_weight": "-9/44",
+      "hook3_input_terms": 13,
+      "key": "seed:13"
+    },
+    {
+      "column_value": "1376/5",
+      "dual_weight": "1/11",
+      "hook3_input_terms": 37,
+      "key": "seed:17"
+    },
+    {
+      "column_value": "-10384/45",
+      "dual_weight": "-9/44",
+      "hook3_input_terms": 13,
+      "key": "seed:14"
+    }
+  ],
+  "source": "P1408 of antisymmetrized eta_i eta_A eta_ab Gamma_i Gamma_p Gamma_A Gamma_a Gamma_b on the hook3 auxiliary",
+  "source_Lorentz_generator_checks": 220,
+  "spatial_old_A3_target": [
+    3,
+    4,
+    5
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "branches": {
+    "minus": {
+      "h12_input0_output_states": [
+        2,
+        296,
+        386,
+        872,
+        920,
+        962,
+        1976,
+        2018,
+        32771
+      ],
+      "nonnull_fhat_rank_before_row": 3,
+      "nonnull_fhat_rank_on_selected_row_kernel": 2,
+      "primitive_integer_output_weights": [
+        2705920425,
+        -56764273500,
+        13639719600,
+        -303797923200,
+        47210873472,
+        -857741046048,
+        -608519777920,
+        446884030080,
+        71556562350
+      ],
+      "rowspace_intersection_dimension": 1,
+      "selected_row_kernel_dimension": 10,
+      "selected_row_rank": 1,
+      "selected_source_row": [
+        "0",
+        "975825028796528701440000000/26241799",
+        "76414777726795223040000000/26241799",
+        "-303573077530315407360000000/26241799",
+        "-254944594079062917120000000/26241799",
+        "-58736998743617787840000000/26241799",
+        "191091352603888189440000000/26241799",
+        "32549020496212746240000000/26241799",
+        "-1133413440307055256960000000/26241799",
+        "-191091352603888189440000000/26241799",
+        "5974655630499119115000000/26241799"
+      ]
+    },
+    "plus": {
+      "h12_input0_output_states": [
+        2,
+        296,
+        386,
+        872,
+        920,
+        962,
+        1976,
+        2018,
+        32771
+      ],
+      "nonnull_fhat_rank_before_row": 3,
+      "nonnull_fhat_rank_on_selected_row_kernel": 2,
+      "primitive_integer_output_weights": [
+        7499596199134024758179979,
+        -157402782740519371705299507,
+        39320609393965234825981062,
+        -885805293290133495078245160,
+        150188920678095119151567840,
+        -2533121248931703125668399824,
+        -1647230032047246843924318976,
+        1238072115159366939325944576,
+        206294165833828950010759626
+      ],
+      "rowspace_intersection_dimension": 1,
+      "selected_row_kernel_dimension": 10,
+      "selected_row_rank": 1,
+      "selected_source_row": [
+        "0",
+        "940286143408687258984716388863836160000000/26241799",
+        "45294965199579630130466975960334336000000/26241799",
+        "-160869132565056972834568964311980441600000/26241799",
+        "-110173563737174233384407378093146112000000/26241799",
+        "-23993000506756479627543502272208896000000/26241799",
+        "129989574419611798318699515364009574400000/26241799",
+        "29797498887627277041949135441340006400000/26241799",
+        "-716876213730493666550658863636378419200000/26241799",
+        "-129989574419611798318699515364009574400000/26241799",
+        "3789542309515083172938501320512435200000/26241799"
+      ]
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-input0-global-rank-independent-v1.json": "b4deabc45fa9bca1fd1cbf0f0f8f8fbb0053d83aff7d99b7f091cecca82e0056",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-input0-module-rank-v1.json": "da197994877ea69cd8a23da94a1f0fe0a93eece672e846b514415a1d75a784ce",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-two-row-necessary-binder-v1.json": "0490608ab2b5d894bca5db635db41eb61bce1c6daca28f0eccc2df773d467d92",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected11-image-quotient-preflight-v1.json": "0b5b0885a39428da027e4e14f32f4a19ecc71cc5bcfc53013173d3a6d37c1fcd"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h12-selected11-image-factor-linear-algebra-v1",
+  "scope": "Exact rational source linear algebra identifies the unique one-dimensional intersection between the nine-output h12 raw target rowspace and the normalized-nonnull Fhat witness rowspace on selected11. A primitive integer nine-output functional cuts source dimension 11 to 10 and Fhat image rank three to two in each sign branch IF its complete ambient h11 correction row vanishes. This receipt does not establish that correction condition, selector compatibility, or full image exclusion."
+}

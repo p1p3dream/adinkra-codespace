@@ -1,0 +1,38 @@
+{
+  "both_rhs_full_signed_rows_verified": true,
+  "compact_replay": {
+    "columns": 64,
+    "mode": "compact",
+    "panels": 4,
+    "pivots": 60,
+    "prime": 16381,
+    "rhs_width": 2,
+    "wall_seconds": 0.00024073
+  },
+  "distinct_lanes": 2,
+  "factor_sha256": "1b71ec21cbe701825787b173da0f4e9f749b125e96b6e30eb5e313774190be3a",
+  "literal_original_sha256": "80e6d5e6b03fdf850b674e0b8bc80aab641fc4034279245a3e01c2a30247de1c",
+  "nontrivial_row_exchanges": 59,
+  "recovered_solution_sha256": "43f28a55409b03fb8b2b432ab9f1fb1f76ee5c95c39ace1ac92ef0312dc561c8",
+  "rhs_hash": "681281660a8c43a3c0bbe5b75cb9c07603d7e780d75eaf12a7b98b9dee8f2bc2",
+  "scope": "Reused modular factorization; free coordinates prescribed; not a prime-power lift.",
+  "sketch_receipt_sha256": "db4c77ee0c5e77d4fb367f372d1a0ad6cd3f14387185680af63b44030e64b6d8",
+  "sketch_replay": {
+    "mode": "sketch",
+    "prime": 16381,
+    "seed": 709825,
+    "sketched_rows": 192,
+    "tail_rows": 117,
+    "wall_seconds": 9.563e-05
+  },
+  "sparse_backward_replay": {
+    "free_variables": 64,
+    "mode": "backward",
+    "prime": 16381,
+    "rhs_width": 2,
+    "sparse_pivots": 48,
+    "variables": 112,
+    "wall_seconds": 8.8591e-05
+  },
+  "sparse_probe_sha256": "083a96ab6534e084395d7f2c35c01d74b355bbf236c999aa57bea3cf8be7a5bd"
+}

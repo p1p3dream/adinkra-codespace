@@ -1,0 +1,324 @@
+{
+  "schema": "ph-leading-channel-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 0.4020822460006457,
+  "authorities": [
+    {
+      "path": "results/adynkra_11d_common_parent_all_q_factor_producer.json",
+      "sha256": "f5de31374dc2c29b7a55b9e1c892f78cf0a07dcad89f27e68d4859455d22723e"
+    },
+    {
+      "path": "results/q2_ph24_degree_correct_v1/source_snapshot/universal_covariant_inventory.json",
+      "sha256": "a77a36366e262a445134f61cf13989ad8f7102918bb5a8843d089da2f0d75108"
+    }
+  ],
+  "sources": [
+    {
+      "path": "cuda/ph_leading_channel_bound.cu",
+      "sha256": "b762a7c08160fdb2d2160d323e21facaf237fe74950dd9a52e629ad577d8c998"
+    },
+    {
+      "path": "cuda/q2_ph24_physical_join.cu",
+      "sha256": "6a8e397715cdbb0d9e48698f6c2184f7f6ace87d5bef6088601afe17950ae101"
+    },
+    {
+      "path": "cuda/q2_ph24_sym2_highest.cu",
+      "sha256": "1cacfa489d95efc0016a119e9247cd3f5112e36d61d99c5850ce06a95cd98209"
+    },
+    {
+      "path": "cuda/common_parent_q2_dense_basis_cuda.cu",
+      "sha256": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13"
+    },
+    {
+      "path": "cuda/common_parent_q2_recoupler_sparse_solver_cuda.cu",
+      "sha256": "fcc6c7e1915f2aa893fb0129cc88c763a5f1a72e8923afd8be48cd84bb4e9e0f"
+    },
+    {
+      "path": "cuda/common_parent_q2_recoupler_sparse_solver.cuh",
+      "sha256": "65d88a6179426d7e36c60c806f91a3b3a6e01d21303504606545fb59b1c6371d"
+    },
+    {
+      "path": "scripts/run_ph_leading_channel_bound.py",
+      "sha256": "877affb4f17b44d63b37929399878dc08dbefe5378ccb520b21c8d35f8ed6cf4"
+    }
+  ],
+  "binary_sha256": "0914362d591c6edfb80a00c68ba82effc74a004480c2d9e748efc6eb139c78d7",
+  "plan_sha256": "32d55a798902490177f8e69daa9a1180faaf7c445a05c24ed8f9955e2bd89ec2",
+  "cases": [
+    {
+      "q": 0,
+      "kind": 0,
+      "columns": 2,
+      "label": "20000",
+      "weight": [
+        4,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 1,
+      "kind": 0,
+      "columns": 4,
+      "label": "30000",
+      "system": 288,
+      "weight": [
+        6,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 1,
+      "kind": 1,
+      "columns": 7,
+      "label": "11000",
+      "system": 287,
+      "weight": [
+        4,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 2,
+      "kind": 0,
+      "columns": 3,
+      "label": "40000",
+      "system": 297,
+      "weight": [
+        8,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 2,
+      "kind": 1,
+      "columns": 9,
+      "label": "21000",
+      "system": 296,
+      "weight": [
+        6,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 2,
+      "kind": 2,
+      "columns": 8,
+      "label": "02000",
+      "system": 292,
+      "weight": [
+        4,
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 3,
+      "kind": 0,
+      "columns": 1,
+      "label": "50000",
+      "system": 317,
+      "weight": [
+        10,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 3,
+      "kind": 1,
+      "columns": 8,
+      "label": "31000",
+      "system": 315,
+      "weight": [
+        8,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 3,
+      "kind": 2,
+      "columns": 10,
+      "label": "12000",
+      "system": 307,
+      "weight": [
+        6,
+        4,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 4,
+      "kind": 1,
+      "columns": 2,
+      "label": "41000",
+      "system": 340,
+      "weight": [
+        10,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "q": 4,
+      "kind": 2,
+      "columns": 6,
+      "label": "22000",
+      "system": 332,
+      "weight": [
+        8,
+        4,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "triangularity": [
+    {
+      "q": 1,
+      "selected": "30000",
+      "absent_from_remaining": [
+        "10000",
+        "11000"
+      ]
+    },
+    {
+      "q": 1,
+      "selected": "11000",
+      "absent_from_remaining": [
+        "10000"
+      ]
+    },
+    {
+      "q": 2,
+      "selected": "40000",
+      "absent_from_remaining": [
+        "00000",
+        "01000",
+        "02000",
+        "21000"
+      ]
+    },
+    {
+      "q": 2,
+      "selected": "21000",
+      "absent_from_remaining": [
+        "00000",
+        "01000",
+        "02000"
+      ]
+    },
+    {
+      "q": 2,
+      "selected": "02000",
+      "absent_from_remaining": [
+        "00000",
+        "01000"
+      ]
+    },
+    {
+      "q": 3,
+      "selected": "50000",
+      "absent_from_remaining": [
+        "10000",
+        "11000",
+        "12000",
+        "30000",
+        "31000"
+      ]
+    },
+    {
+      "q": 3,
+      "selected": "31000",
+      "absent_from_remaining": [
+        "10000",
+        "11000",
+        "12000",
+        "30000"
+      ]
+    },
+    {
+      "q": 3,
+      "selected": "12000",
+      "absent_from_remaining": [
+        "10000",
+        "11000",
+        "30000"
+      ]
+    },
+    {
+      "q": 4,
+      "selected": "41000",
+      "absent_from_remaining": [
+        "00000",
+        "01000",
+        "02000",
+        "21000",
+        "22000",
+        "40000"
+      ]
+    },
+    {
+      "q": 4,
+      "selected": "22000",
+      "absent_from_remaining": [
+        "00000",
+        "01000",
+        "02000",
+        "21000",
+        "40000"
+      ]
+    }
+  ],
+  "leading_coefficients_forced_zero_by_order": {
+    "0": 2,
+    "1": 11,
+    "2": 20,
+    "3": 19,
+    "4": 8
+  },
+  "unresolved_lower_channel_widths_by_order": {
+    "0": 0,
+    "1": 3,
+    "2": 4,
+    "3": 12,
+    "4": 22
+  },
+  "artifacts": [
+    {
+      "path": "results/ph_leading_bound_v1/device_report.json",
+      "sha256": "486f0519fe2317e88581ebd3142f4c204153bc0d12043f4a51b2e3920ca21ecb"
+    },
+    {
+      "path": "results/ph_leading_bound_v1/replay_report.json",
+      "sha256": "486f0519fe2317e88581ebd3142f4c204153bc0d12043f4a51b2e3920ca21ecb"
+    }
+  ],
+  "scope": "Declared fixed-weight direct spinor parent and h/psi equation only. The conclusion uses the highest-vector proof documented with this report, not an assembled differential."
+}

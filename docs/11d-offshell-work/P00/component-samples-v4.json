@@ -1,0 +1,76 @@
+{
+  "status": "passed_sampled_only",
+  "seed": 110327,
+  "inputs_rehashed_and_size_checked": 6,
+  "checks": {
+    "BF": {
+      "random": 5000,
+      "structured": 1408,
+      "nonzero": 80
+    },
+    "six_FB": {
+      "random": 5000,
+      "structured": 3712,
+      "nonzero": 3806
+    },
+    "KB": {
+      "random": 5000,
+      "structured": 3102,
+      "nonzero": 361
+    },
+    "KF": {
+      "random": 5000,
+      "structured": 990,
+      "nonzero": 1115
+    },
+    "translation": {
+      "complete": 5808
+    },
+    "boson_gauge_closure": {
+      "random": 1000,
+      "structured": 1000,
+      "forced_nonzero": 100,
+      "nonzero_lhs": 105,
+      "flip_lift_detected": 105
+    },
+    "reducibility_h3_translation": {
+      "complete": 5808
+    },
+    "fermion_inverse": {
+      "sampled_entries": 500
+    },
+    "fermion_gauge_euler_closure": {
+      "random": 1000,
+      "forced_nonzero": 100,
+      "nonzero_lhs": 88,
+      "omit_euler_detected": 87,
+      "flip_gauge_detected": 100
+    }
+  },
+  "majorana_checks": {
+    "signed_permutation_gamma": 11,
+    "clifford_ordered_pairs": 121,
+    "charge_antisymmetric": true,
+    "charge_orthogonal": true,
+    "C_gamma_symmetric": 11,
+    "timelike_translation_rank_exact": 32,
+    "null_translation_rank_exact": 16,
+    "null_rank_upper_bound": "(gamma0+gamma1)^2=0"
+  },
+  "source_payload": "results/component_susy_gauge_polynomial_v1/device.json.bin",
+  "source_payload_sha256": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+  "euler_payload": "results/component_susy_euler_polynomial_v1/device.json.bin",
+  "euler_payload_sha256": "478137027af1a25e2582b7519317a6786700c3f84e45b12c4f3385320bd14b3e",
+  "boson_homotopy_payload_sha256": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+  "fermion_homotopy_payload_sha256": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+  "reducibility_payload_sha256": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd",
+  "majorana_payload_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "formula_sources": [
+    "cuda/component_susy_gauge_polynomial.cu",
+    "cuda/component_susy_euler_polynomial.cu",
+    "cuda/component_boson_closure_gauge_homotopy.cu",
+    "cuda/component_fermion_closure_euler_homotopy.cu",
+    "cuda/component_reducibility_closure_homotopy.cu"
+  ],
+  "scope": "Selected exact coefficient reconstruction and cross-payload identities; not a full coefficient replay"
+}

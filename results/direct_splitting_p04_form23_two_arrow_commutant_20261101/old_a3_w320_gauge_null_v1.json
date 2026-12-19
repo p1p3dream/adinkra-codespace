@@ -1,0 +1,57 @@
+{
+  "active_three_map_rows": 15840,
+  "boundary": "This proves an exact source-level gauge-factorization and one restricted cross-block match, not a full supersymmetry correction. Its return arrow, other auxiliary X copies, enlarged gauge graph, A-A closure and all-charge laws are open.",
+  "checked_source_cells": 506880,
+  "consequence": "The A3-to-W320 source U0+3U2 is nonzero on the old spatial A3 quotient and annihilates the old A3 gauge image, while reproducing the restricted old A3-to-form1 X0 cross block up to a rational coefficient.",
+  "covariance_extension": "Each U map is Lorentz-equivariant by the complete six-Clebsch receipt. The old p wedge Lambda2 gauge map is equivariant. Vanishing at e0 for all Lambda2 and charge spinors therefore holds on the open timelike momentum orbit, then at all momenta as a polynomial identity.",
+  "cross_old_sixFB_to_11P320_gauge_null_ratio": "-1/24",
+  "cross_ratio_proof": "The form1-X0 cross ratios for U0,U1,U2 are (-1,+1,-1)/6 on all 633600 cells. For U0+3U2 the ratio is -1/24. The cross is nonzero on 14336 cells.",
+  "gauge_kernel_proof": "Every 352-coordinate source row satisfies U0+3U2=0; the displayed two-row minor 1056 proves rank at least two, hence exactly two and a unique one-dimensional kernel.",
+  "gauge_restriction_kernel": [
+    1,
+    0,
+    3
+  ],
+  "gauge_restriction_rank": 2,
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_six_clebsch.json": "381d1c7f64e6b52a989b8da109145dfb6ff5b286ee7ed42be5109092f2fcf061",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/old_a3_w320_form1_cross_v1.json": "1a52cbab188abcdecda1086e69ee400f0b67d94a76a901a4c7cd365f8cfb2143",
+    "scripts/offshell11/direct_splitting_p04_old_a3_w320_gauge_null.py": "2aad35ac57dd85e22b5847c7406f3f8d60cdce00c94d94fc16687d46a24d2326",
+    "scripts/offshell11/p04_new_fermion320_six_clebsch.py": "0fa7edb59731c48e136b4bdc54b22eb9588780ee4a4264650b1bf8b3b0423efb"
+  },
+  "momentum": "p=e0",
+  "mutation": "Changing the U2 value at source ((0,1,2), spin0, coordinate14) by +1 changes U0+3U2 from zero to +3.",
+  "old_A3_gauge_domain": "span of the 45 triples containing e0, namely p wedge Lambda2",
+  "passed": true,
+  "schema": "direct-splitting-p04-old-a3-w320-gauge-null-v1",
+  "two_row_witness": [
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      0,
+      14,
+      [
+        -60,
+        -16,
+        20
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      0,
+      46,
+      [
+        6,
+        -16,
+        -2
+      ]
+    ]
+  ]
+}

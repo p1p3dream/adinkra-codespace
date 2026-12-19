@@ -1,0 +1,18 @@
+B5 [1, 1, 1, 1, 1] masks=320 kernel_cap=1 dim=32
+B5 [3, 1, 1, 1, 1] masks=208 kernel_cap=0 dim=320
+B5 [3, 3, 1, 1, 1] masks=136 kernel_cap=1 dim=1408
+B5 [3, 3, 3, 1, 1] masks=88 kernel_cap=1 dim=3520
+B5 [3, 3, 3, 3, 1] masks=56 kernel_cap=0 dim=5280
+B5 [3, 3, 3, 3, 3] masks=35 kernel_cap=1 dim=4224
+B5 [5, 1, 1, 1, 1] masks=52 kernel_cap=0 dim=1760
+B5 [5, 3, 1, 1, 1] masks=32 kernel_cap=1 dim=10240
+B5 [5, 3, 3, 1, 1] masks=20 kernel_cap=1 dim=28512
+B5 [5, 3, 3, 3, 1] masks=12 kernel_cap=0 dim=45056
+B5 [5, 3, 3, 3, 3] masks=7 kernel_cap=1 dim=36960
+B5 [5, 5, 1, 1, 1] masks=8 kernel_cap=1 dim=24960
+B5 [5, 5, 3, 1, 1] masks=4 kernel_cap=1 dim=91520
+B5 [5, 5, 3, 3, 1] masks=2 kernel_cap=0 dim=160160
+B5 [5, 5, 3, 3, 3] masks=1 kernel_cap=0 dim=137280
+B5 [5, 5, 5, 1, 1] masks=1 kernel_cap=0 dim=128128
+B5 degree 5: kernel <= 201376 = exterior(32,5); missing deletion rejected
+Euler [1, 0, -66, -352, -462, 2112, 10945, 22528, 19734]; rank2 >= 54440; rank1=879; order1 <= 5345; null length=22528; target order >= 4039

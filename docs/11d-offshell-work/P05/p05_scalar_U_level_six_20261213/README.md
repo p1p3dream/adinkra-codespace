@@ -1,0 +1,30 @@
+# The two level-six copies in the 11D scalar
+
+Work at linear order in the unconstrained scalar U over complexified characteristic-zero momentum space. The marker is [Gates and Hu, §5, (5.1)](https://arxiv.org/pdf/2407.09334#page=22). They motivate reducibility with the repeated [0,1,0,0,2] at level six and distinguish necessity from sufficiency. We test a specific mechanism, not the whole conjecture.
+
+**Decision.** Let W be the 17,160 dimensional irreducible and take *any* nonzero line in its two-dimensional multiplicity space in Λ⁶θ. Put the entire corresponding copy of W, as pure degree-six fields, in a proposed gauge image. At any non-null momentum its span under the 32 strict supercharges is **all of U**, of dimension 2³². No proper quotient of positive generic rank results. This does not require a split quotient, a free quotient at zero, an action or equations of motion. It requires the actual pure copy, not just a projection onto it. Momentum-dependent admixtures in other levels, constraints, and subquotients need separate tests.
+
+The test concerns the field module, not a condition imposed on its dual. The physical question is whether a gauge image can contain those variations while keeping a nontrivial off-shell field list. It does not identify null states or prove that any kernel is pure gauge. It does not change the separate selected-carrier results (256 nonzero-null states, 583 ordinary origin classes, 329273 matched-image defect).
+
+## At zero momentum
+
+The operators become contractions. In the signed weight basis in marker.rs a six-form highest vector is αh₀+βh₁. All levels 0 through 5 are multiplicity free. For a neighboring highest weight μ the functional is the dot product with e_s ∧ v_μ where s has weight λ−μ. Indeed the contraction tensor projected to that summand is highest; in any nonzero highest tensor, its part of maximal first-factor height is killed on that factor by every simple raising operator (nothing of greater first height can cancel it). Hence that part uses v_μ, and the other weight space is one-dimensional. We use the compact-form orthonormal basis, with raising transpose to lowering.
+
+The eight nonzero level-five tests have seven distinct kernels in the multiplicity plane. Off them the forced fifth level has dimension 201344. Checking the seven lines and one generic point gives a minimum of **109824** in level five, and **168432** for the full contraction span including W. The minimizing line (1:2) misses [01101]; in degrees 6 down to 0 the counts are 17160, 109824, 35959, 4960, 496, 32, 1. See cascade.log. The level-seven rows of marker.log are diagnostic wedge coefficients only.
+
+The lower bound also holds if a Spin(11)-stable specialized image projects onto a marker line: lift W equivariantly. W occurs nowhere below degree six, so the leading components of its descendants at each contraction depth supply the same lower bound. We mean the image of the gauge map at zero, not a kernel assumed to commute with specialization.
+
+## Why the pure copy is cyclic at non-null momentum
+
+Write Q=ι+Bθ with anticommutator 2B. Reduce to a non-null normal by covariance and rescaling θ. The stabilizer is Spin(10); B is a nondegenerate symmetric form pairing opposite weights. In the five-bit basis its nonzero entries are (-1)^popcount(s & 10) at s,31-s. It is its own inverse. See equivariance.log.
+
+Acting on top θ identifies U with the regular Clifford module. Ordered distinct words have triangular leading contractions. Antisymmetrizing cancels all pairings, so a pure six-form corresponds to its complementary 26-word. Clifford duality identifies this with the six-form raised by B inverse times the common invertible volume element, up to one common sign and scalar. This also follows by antisymmetrizing in an orthogonal frame first. In End(S), S of dimension 65536, the generated left ideal is everything iff the corresponding matrices have no common right kernel. The common volume factor does not change this question.
+
+Use the even five-bit weights as creators and their complements as annihilators. The joint kernel is Spin(10)-stable since the whole W was included. Every nonzero such kernel contains a highest vector. The monomial highest vectors are the upper ideals of the 16 creator weights. There are 27 in 23 types; their irreducible dimensions sum to 65536 with multiplicity, so none are missing. The tests do not presume a separate nonzero vector in one copy of a repeated type.
+
+* massive.rs tests the 320 Weyl translates on the tensor of the marker plane with each highest multiplicity space. Only two cases require additional work. For the singlet pair α=0 is necessary; the two outputs have disjoint degrees (≤6 versus ≥10). For the 660 the necessary line is (1:−4). Integer lowering paths in closure.inc.rs give nonzero outputs on each candidate. Modular elimination here only selects paths. The rejection coefficients are integers. See checked.log.
+* cliff_audit.rs constructs the marker plane independently by reverse column elimination. It uses simple lowering rather than Weyl transport, and recursive Clifford contraction rather than paired-word evaluation. It stacks all 27 highest columns for **both** input coordinates at once, with common descendants indexed by the same lowering words. Joint rank **54/54** at each of 65521 and 65537 excludes even a non-decomposable kernel tensor. The integer highest equations have nullity two by the characteristic-zero weight count. The modular bases lift locally since the complementary minor is a unit. A nonzero minor therefore proves the characteristic-zero lower bound. This is not a scan over finitely many slopes.
+
+## Remaining question
+
+A mixed representative starting at θ⁶ can have p θ⁸ terms at the same rescaled order (put p=t²p₀ and conjugate by θ↦tθ). Test such corrections jointly rather than applying the pure-copy result to their leading θ projection. A gauge complex with a nonfree image remains possible. See [symbol inventory](SYMBOLS.md) for the distinct operator question and [checks](AUDIT.md) for the conventions.

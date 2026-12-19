@@ -1,0 +1,52 @@
+{
+  "attempt": "71a1cc2b7e15a1d1335499f88b9751ba2e2975848c667f296f07acd434c06ff9",
+  "failed_before_query_reduction": true,
+  "highest_character": {
+    "highest_weight": [
+      3,
+      2,
+      1,
+      1,
+      1
+    ],
+    "left_multiplicity": 2,
+    "pairings": 48,
+    "right_multiplicity": 24
+  },
+  "inventory": "025765a701465c7788e5614fdd1995b46adba29f4caf5a030bff96d9bab87622",
+  "matrix_shape": [
+    17755,
+    7758
+  ],
+  "nnz": 53943,
+  "nnz_per_row_histogram": {
+    "1": 422,
+    "2": 5570,
+    "3": 8231,
+    "4": 2375,
+    "5": 466,
+    "6": 12,
+    "8": 388,
+    "9": 282,
+    "16": 9
+  },
+  "no_gain_or_annihilation_certified": true,
+  "no_raw_covector_arrays_saved_in_attempt": true,
+  "predicted_rank": 7734,
+  "prime": 65521,
+  "rank_at_cap": 7731,
+  "remaining_ranks_at_stop": 3,
+  "retained_101": "4d610c5bb9fd689ed560f8563ae74942b4db17cdfff826deed57d9200c58a90b",
+  "retained_selected_crosses": 400,
+  "schema": "p05-d9-constraint-family-blocker-audit-v1",
+  "static_H": "a614350bee63382c2123ad8473c933f63cf4c3b3c84bf32c36ddcffe69654ecc",
+  "two_form_first_blocker": {
+    "detail": "RuntimeError(('projected raising work cap', (3, 2, 1, 1, 1), 15000020, 'projection_pivot', (2, 0, 0, 2, 2)))",
+    "stage": "selected Gram"
+  },
+  "weyl_first_blocker": {
+    "detail": "RuntimeError('constraint arithmetic cap; rank 7731; counted 15000002; pivot live 82551')",
+    "stage": "sparse row-space certificate"
+  },
+  "weyl_selected_physical_charge": 6600724
+}

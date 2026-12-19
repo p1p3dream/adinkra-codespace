@@ -1,0 +1,25 @@
+{
+  "B4Z4": -16,
+  "input": "p=z, p\u00b2=1, A=v1 wedge v2 wedge v3 wedge v4, i_p A=0",
+  "outputs": {
+    "q0-theta24": {
+      "max_abs": 16,
+      "path": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-q0-theta24.bin",
+      "sha256": "960f41f862be5064cc9a74556e99fd695ee2440fa73ca5fc4e79a2f3fbc4b0de",
+      "terms": 364
+    },
+    "q2-theta28-00010": {
+      "max_abs": 16,
+      "path": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-q2-theta28-00010.bin",
+      "sha256": "4868701d57ebcca8941c921b0106f0161166ddc6adadddde1a469333fa597c53",
+      "terms": 14
+    }
+  },
+  "passed": true,
+  "schema": "p06-curvature-fourform-grade24-transverse-sources-v1",
+  "scope": "Two exact transverse210 source columns. The q2 theta28 10002 column is in a separate source receipt. No constraint or image result.",
+  "source_formulas": {
+    "q0-theta24": "(L^3/3!) wedge Z4(A)",
+    "q2-theta28-00010": "L wedge p\u00b2 Z4(A)"
+  }
+}

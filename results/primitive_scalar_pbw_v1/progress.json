@@ -1,0 +1,32 @@
+{
+  "state": "running",
+  "mode": "synccheck",
+  "completed": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 2.4513109100516886,
+      "report_sha256": "ac4cf871de4ba674ce1ed014582d61d438d2116461646cc1cc95f68a5971956d",
+      "log_sha256": "02560bea7635caaad6471cbf503a8db065fb087b55a41a6c7ba85f77d518b10c",
+      "payload_sha256": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "clifford_bad": 0,
+        "matrix_replay_bad": 0,
+        "fock_dimension": 65536,
+        "weight_blocks": 5817,
+        "max_weight_block": 222,
+        "integer_matrix_cells": 3140062,
+        "nonzero_matrix_entries": 747372,
+        "symbol_state_contributions": 1683963102,
+        "max_integer_entry": 1013760,
+        "modulus": 65521,
+        "modular_rank": 23276,
+        "characteristic_zero_rank_lower_bound": 23276,
+        "nonnull_invertibility_certified": false,
+        "exact_kernel_certified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ]
+}

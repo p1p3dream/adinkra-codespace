@@ -1,0 +1,107 @@
+--- prior-fk-cubic-hook-stream.cu	2026-11-20 06:49:58.315974250 -0700
++++ cuda/fk_cubic_hook_stream.cu	2026-11-20 06:49:58.337631469 -0700
+@@ -325,53 +325,61 @@
+   // For the same output component, every accepted source/plan/momentum
+   // triple contributes at most one field residue.
+   const uint64_t per_source = uint64_t(momentum_count) * s->sparse_max_entries;
+-  if (per_source > max_products / count)
+-    return msg(err, len, "resident batch exceeds stripe integer bound");
+-  const uint64_t possible = per_source * count;
+-  if (possible > max_products - s->sparse_pending) STREAM_CHECK(s->flush_sparse());
+-  s->sparse_pending += possible;
++  const uint64_t max_chunk = per_source ? max_products / per_source : count;
++  if (!max_chunk)
++    return msg(err, len, "one resident source exceeds the stripe integer bound");
+   STREAM_CHECK(cudaMemcpyAsync(s->resident_momentum, momenta,
+       momentum_count * sizeof(*momenta), cudaMemcpyHostToDevice, s->cuda));
+   STREAM_CHECK(cudaEventRecord(s->start, s->cuda));
+   const auto *entries = static_cast<const fk_quadratic_hook::ResidentSourceEntry *>(source);
+-  const uint32_t blocks = (count - 1) / kThreads + 1;
+-  if (s->transverse == 2 && s->quartic())
+-    fk_quartic_hook::accumulate_resident<2><<<blocks,kThreads,0,s->cuda>>>(
+-        entries,count,lane,s->width,s->resident_momentum,momentum_count,
+-        s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
+-  else if (s->transverse == 2 && s->leading)
+-    fk_quadratic_hook::accumulate_resident<true,2><<<blocks,kThreads,0,s->cuda>>>(
+-        entries,count,lane,s->width,s->resident_momentum,momentum_count,
+-        s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
+-  else if (s->transverse == 2)
+-    fk_quadratic_hook::accumulate_resident<false,2><<<blocks,kThreads,0,s->cuda>>>(
+-        entries,count,lane,s->width,s->resident_momentum,momentum_count,
+-        s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
+-  else if (s->transverse && s->quartic())
+-    fk_quartic_hook::accumulate_resident<true><<<blocks,kThreads,0,s->cuda>>>(
+-        entries,count,lane,s->width,s->resident_momentum,momentum_count,
+-        s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
+-  else if (s->transverse && s->leading)
+-    fk_quadratic_hook::accumulate_resident<true,true><<<blocks,kThreads,0,s->cuda>>>(
+-        entries,count,lane,s->width,s->resident_momentum,momentum_count,
+-        s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
+-  else if (s->transverse)
+-    fk_quadratic_hook::accumulate_resident<false,true><<<blocks,kThreads,0,s->cuda>>>(
+-        entries,count,lane,s->width,s->resident_momentum,momentum_count,
+-        s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
+-  else if (s->quartic())
+-    fk_quartic_hook::accumulate_resident<false><<<blocks,kThreads,0,s->cuda>>>(
+-        entries,count,lane,s->width,s->resident_momentum,momentum_count,
+-        s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
+-  else if (s->leading)
+-    fk_quadratic_hook::accumulate_resident<true><<<blocks, kThreads, 0, s->cuda>>>(
+-        entries, count, lane, s->width, s->resident_momentum, momentum_count,
+-        s->sparse_offsets, s->sparse_entries, s->striped, s->invalid);
+-  else
+-    fk_quadratic_hook::accumulate_resident<false><<<blocks, kThreads, 0, s->cuda>>>(
+-        entries, count, lane, s->width, s->resident_momentum, momentum_count,
+-        s->sparse_offsets, s->sparse_entries, s->striped, s->invalid);
+-  STREAM_CHECK(cudaGetLastError());
++  // Split only the immutable device view. Each segment keeps the same source
++  // order and its bounded accumulation has exactly the same field sum.
++  for (uint32_t offset = 0; offset < count;) {
++    const uint32_t chunk = uint32_t(std::min<uint64_t>(count - offset, max_chunk));
++    const uint64_t possible = per_source * chunk;
++    if (possible > max_products - s->sparse_pending) STREAM_CHECK(s->flush_sparse());
++    s->sparse_pending += possible;
++    const auto *subspan = entries + offset;
++    const uint32_t blocks = (chunk - 1) / kThreads + 1;
++    if (s->transverse == 2 && s->quartic())
++      fk_quartic_hook::accumulate_resident<2><<<blocks,kThreads,0,s->cuda>>>(
++          subspan,chunk,lane,s->width,s->resident_momentum,momentum_count,
++          s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
++    else if (s->transverse == 2 && s->leading)
++      fk_quadratic_hook::accumulate_resident<true,2><<<blocks,kThreads,0,s->cuda>>>(
++          subspan,chunk,lane,s->width,s->resident_momentum,momentum_count,
++          s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
++    else if (s->transverse == 2)
++      fk_quadratic_hook::accumulate_resident<false,2><<<blocks,kThreads,0,s->cuda>>>(
++          subspan,chunk,lane,s->width,s->resident_momentum,momentum_count,
++          s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
++    else if (s->transverse && s->quartic())
++      fk_quartic_hook::accumulate_resident<true><<<blocks,kThreads,0,s->cuda>>>(
++          subspan,chunk,lane,s->width,s->resident_momentum,momentum_count,
++          s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
++    else if (s->transverse && s->leading)
++      fk_quadratic_hook::accumulate_resident<true,true><<<blocks,kThreads,0,s->cuda>>>(
++          subspan,chunk,lane,s->width,s->resident_momentum,momentum_count,
++          s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
++    else if (s->transverse)
++      fk_quadratic_hook::accumulate_resident<false,true><<<blocks,kThreads,0,s->cuda>>>(
++          subspan,chunk,lane,s->width,s->resident_momentum,momentum_count,
++          s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
++    else if (s->quartic())
++      fk_quartic_hook::accumulate_resident<false><<<blocks,kThreads,0,s->cuda>>>(
++          subspan,chunk,lane,s->width,s->resident_momentum,momentum_count,
++          s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
++    else if (s->leading)
++      fk_quadratic_hook::accumulate_resident<true><<<blocks, kThreads, 0, s->cuda>>>(
++          subspan, chunk, lane, s->width, s->resident_momentum, momentum_count,
++          s->sparse_offsets, s->sparse_entries, s->striped, s->invalid);
++    else
++      fk_quadratic_hook::accumulate_resident<false><<<blocks, kThreads, 0, s->cuda>>>(
++          subspan, chunk, lane, s->width, s->resident_momentum, momentum_count,
++          s->sparse_offsets, s->sparse_entries, s->striped, s->invalid);
++    STREAM_CHECK(cudaGetLastError());
++    offset += chunk;
++  }
+   STREAM_CHECK(cudaEventRecord(s->end, s->cuda));
+   uint32_t invalid = 0;
+   STREAM_CHECK(cudaMemcpyAsync(&invalid, s->invalid, 4, cudaMemcpyDeviceToHost, s->cuda));

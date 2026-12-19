@@ -1,0 +1,36 @@
+{
+  "P32_idempotence_basis_checks": 352,
+  "P_A_trace_matrix": [
+    [
+      "1/11",
+      "-1/11"
+    ],
+    [
+      "-10/11",
+      "10/11"
+    ]
+  ],
+  "X_base_nonzero_cells": 3872,
+  "X_full_intertwining_checked_cells": 7744,
+  "Y_first_jet_nonzero_commutator_cells": 7744,
+  "commutant_consequence": "If a Lorentz-equivariant zero-momentum old-fermion projector is a P32+b P320, the full constant X arrow forces form11 P_A=a PA+b(I-PA). The degree-one Y commutator is (a-b)(P32 Y-Y PA), and the exact nonzero witness forces a=b. Arbitrary higher momentum-degree corrections to either projector cannot cancel this first-jet residual.",
+  "first_commutator_witness": {
+    "P32Y": "-1512/1331",
+    "YPA": "5391/242",
+    "charge": 0,
+    "copy": 0,
+    "difference": "-62325/2662",
+    "form_axes": [
+      0
+    ],
+    "output_spinor": 17,
+    "output_vector": 0
+  },
+  "gamma_source_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "passed": true,
+  "schema": "direct-splitting-p04-form11-two-arrow-first-jet-commutant-v1",
+  "scope": "Frozen P04 old-fermion/form11 constant-X and momentum-linear-Y arrows only. Allows derivative-mixing corrections at positive momentum degree but does not establish full auxiliary closure, gauge-quotient descent, an old-boson commutant, or 11D irreducibility.",
+  "script_sha256": "53ae490cd6419cf33960d13726a7c4e46930d786bc27a1b7bbf566a689796c0b",
+  "source_sha256": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+  "x_gate_sha256": "c617cbbe60a7e649362313ce29d5d7aa956582c799bd33d4a11c1af60d20e898"
+}

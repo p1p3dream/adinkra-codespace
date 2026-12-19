@@ -1,0 +1,362 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.5074130079592578,
+      "report_sha256": "8ecf8cfa10ae20c3480b14a3e48eeb0b95fde4e66afe9a4561d053c13a2bb14d",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "dff83fb614ab38061f17bb176f1b1abf9cd1be42b50bac37720a894cfab89233",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "X_source_rank": 4,
+        "mixed_ranks": [
+          4,
+          4,
+          4
+        ],
+        "nullity": 5,
+        "ambient_rows": 1101762,
+        "exact_kernel_residual_checks": 5508810,
+        "mixed_normalization_joined": false,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            -10,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            1600,
+            -750,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            1560,
+            0,
+            0,
+            -2470,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.5174123320030048,
+      "report_sha256": "8ecf8cfa10ae20c3480b14a3e48eeb0b95fde4e66afe9a4561d053c13a2bb14d",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "dff83fb614ab38061f17bb176f1b1abf9cd1be42b50bac37720a894cfab89233",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "X_source_rank": 4,
+        "mixed_ranks": [
+          4,
+          4,
+          4
+        ],
+        "nullity": 5,
+        "ambient_rows": 1101762,
+        "exact_kernel_residual_checks": 5508810,
+        "mixed_normalization_joined": false,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            -10,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            1600,
+            -750,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            1560,
+            0,
+            0,
+            -2470,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.25619722699048,
+      "report_sha256": "8ecf8cfa10ae20c3480b14a3e48eeb0b95fde4e66afe9a4561d053c13a2bb14d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "dff83fb614ab38061f17bb176f1b1abf9cd1be42b50bac37720a894cfab89233",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "X_source_rank": 4,
+        "mixed_ranks": [
+          4,
+          4,
+          4
+        ],
+        "nullity": 5,
+        "ambient_rows": 1101762,
+        "exact_kernel_residual_checks": 5508810,
+        "mixed_normalization_joined": false,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            -10,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            1600,
+            -750,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            1560,
+            0,
+            0,
+            -2470,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.27014212403446436,
+      "report_sha256": "8ecf8cfa10ae20c3480b14a3e48eeb0b95fde4e66afe9a4561d053c13a2bb14d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "dff83fb614ab38061f17bb176f1b1abf9cd1be42b50bac37720a894cfab89233",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "controls": 1,
+        "X_source_rank": 4,
+        "mixed_ranks": [
+          4,
+          4,
+          4
+        ],
+        "nullity": 5,
+        "ambient_rows": 1101762,
+        "exact_kernel_residual_checks": 5508810,
+        "mixed_normalization_joined": false,
+        "full_Bianchi_verified": false,
+        "kernel": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            -10,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            150,
+            1600,
+            -750,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            1560,
+            0,
+            0,
+            -2470,
+            0,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ]
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "cuda/vector_parent_highest_support.cuh": "33bdb2cd51148b393b4315e77cd09f9ac3db549ebfe8c49fa1cd2c4e99f456fb",
+    "cuda/vector_parent_mixed_kernel.cu": "360eae6abf9145aee587243657ad5f8cb0ecdbf5674afd79e71bf2f53a8a265f",
+    "cuda/vector_parent_source_dag.cu": "f9dbe0770bea32722e2fefe905ebadb9379d6664199b2d457dc417d9fae00802",
+    "results/vector_parent_mixed_kernel_v1/probe": "bcf5fdbcca49c41b08204a04f7df69cb4d31195cddcc1b0f3e46142e1cfc6721",
+    "results/vector_parent_x_copies_v1/02000_copy1_memcheck.json.bin": "716ba606e361d4980ed7d1b8fee9e87bd4d1c8b087972935166e33ca154fe3ef",
+    "results/vector_parent_x_copies_v1/02000_copy2_memcheck.json.bin": "065a62258dffa9daae9843448a5107878c661535436bddfe5b57b8ebef762c32",
+    "results/vector_parent_x_copies_v1/10100_copy1_memcheck.json.bin": "ffa4d8e4e7576960b26e59c453ffd6e0386be8e7f41740836801518dc4fec658",
+    "results/vector_parent_x_copies_v1/20000_copy1_memcheck.json.bin": "4912acce731c90e41f1e291320bca6d1b556cc3e4a0bff639383055ebd4289b5",
+    "results/vector_parent_x_copies_v1/validation_report.json": "5d58cdd6ed03d0ca79d5f0f87bf2f58949b62a201f28eaef0911f4b21f061506",
+    "results/vector_parent_y_mixed_images_v1/memcheck.json.bin": "6ffd1991555075aef005b4c5fa7addf15548e0709974fa46a868a6d35e67a3a7",
+    "results/vector_parent_y_mixed_images_v1/validation_report.json": "c23feaf12e6f2a8905e5d06eb4d8ac066392c5c8d760959d14ec9476590edf1a",
+    "scripts/run_vector_parent_mixed_kernel.py": "941c31a7ba36b5ca0aae150527b6f031960a818e9796aa27a0f4cf2dbd1845f9"
+  },
+  "X_column_order": [
+    [
+      "20000",
+      1
+    ],
+    [
+      "02000",
+      1
+    ],
+    [
+      "02000",
+      2
+    ],
+    [
+      "10100",
+      1
+    ]
+  ],
+  "Y_column_order": "The five primitive kernel vectors in the first Cartan receipt",
+  "prototype_only": true,
+  "full_Bianchi_verified": false,
+  "boundary": "Exact mixed exterior kernel in the constructed Clebsch convention only. A nonzero common relative X/Y rescaling leaves rank and nullity unchanged, but Cartesian coefficients require the missing normalization join. Momentum completion and full Bianchi verification are not claimed."
+}

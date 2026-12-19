@@ -1,0 +1,65 @@
+{
+  "schema": "p05-full32-cartan-scalar-pair-coherence-v1",
+  "spinor_input_receipt_sha256": "95f9a6422d5c494fc4d976dd73f333d686f4815ccf62c298407e74bcb65d0d71",
+  "scalar_contraction": "sum over i of h_i times the (i,15-i) pair",
+  "contracted_K_on_spinor_fields": -14,
+  "closed_defect_coefficients_support": {
+    "vector_field": [
+      8142,
+      13330
+    ],
+    "vector_parameter": [
+      0,
+      900,
+      19612
+    ],
+    "spinor_field": [
+      4294,
+      8384,
+      0
+    ],
+    "spinor_parameter": [
+      0,
+      11020
+    ]
+  },
+  "ghost_zero_basis_profiles": [
+    [
+      "V",
+      0,
+      40,
+      40,
+      0
+    ],
+    [
+      "V",
+      2,
+      2016,
+      2015,
+      1
+    ],
+    [
+      "U",
+      1,
+      640,
+      639,
+      1
+    ]
+  ],
+  "G_s_vector_delta_coefficient": [
+    "-1352310603660656640"
+  ],
+  "G_s_spinor_zero": true,
+  "second_homotopy_evaluation_support": {
+    "eV": 19712,
+    "sV_delta": 1440,
+    "eChi": 11020
+  },
+  "second_homotopy_evaluation_sha256": {
+    "eV": "9f793909823c8ae3378c82a82dbc6c8f79b8ba1ab316feba03eb58fa123b8ed8",
+    "sV_delta": "e919df80264452123cbbf9b1d21aacc28725931cb851267818076627239fe129",
+    "eChi": "4c7e5afcbd672fd4f1bd6dd5c20be8c9ccac47f25f8d87a2c3f5cc9e195853fb"
+  },
+  "all_four_slot_equations_verified": true,
+  "scope": "Compact scalar contraction only. No non-scalar pair coherence or off-shell closure conclusion."
+}

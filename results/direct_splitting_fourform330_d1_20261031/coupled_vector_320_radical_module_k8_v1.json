@@ -1,0 +1,297 @@
+{
+  "boundary": "Exact lowered modules and weightwise Gram inverses for all fourteen radical degree-eight irreps. This supplies factorized band inputs, not the scalar operator, readout or DVR result.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k8_v1.json": "e4ef34bf08f52f6a8310fb9e3fee667db8d8ae040254639fab5d716cb0b801f8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_hodge_band_duality_v1.json": "920eda40a030cedd4fa1c4c34f4aab8954b83613a820eb1fc96b4653443b6075",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_fk_degree2_84_survivor_grade4_scalar_basis_v1.py": "0751b8e3508181ff2cb7d8fa2cd64dbb4b61ab2383238ec154bf26afdce23a53",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_morita_source_scalar_n0_v1.py": "05b1559f3125449f8ee107eb5efc59e3cf0fd451e35084c8f2bebac32c898433",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_radical_module_k8_v1.py": "fdd65d537f239faa5a05b6c8728355982f5601ecc1144514ac9060f76c412799",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_source_scalar_n1_v1.py": "0f9f7d46682efa00ab67a45db4dab6249c908936cbfc78efec535261a8678cda",
+    "scripts/offshell11/p06_grade24_h3_type768_highest_gate.py": "3e6e611bddeac4225762422212355601aee70934bf8932dbed14c89b449f3fad"
+  },
+  "passed": true,
+  "radical_degree": 8,
+  "schema": "coupled-vector-320-radical-module-k8-v1",
+  "shards": [
+    {
+      "dependent_lowering_paths": 0,
+      "dimension": 1,
+      "gram_inverse_nonzero_cells": 1,
+      "gram_nonzero_cells": 1,
+      "highest_weight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "maximum_weight_space_dimension": 1,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep0_v1.json.gz",
+      "payload_sha256": "447d9f53efafef5843583300a504ba4f1dcde148c9a5d3dd02d0ea494870848d",
+      "radical_irrep_index": 0,
+      "uncompressed_payload_bytes": 5251,
+      "uncompressed_payload_sha256": "7cd56e4bd173530785017279860d9bfafdb0d5b0dda078057b966d02a5d47a0d",
+      "weight_spaces": 1,
+      "zero_lowering_paths": 4
+    },
+    {
+      "dependent_lowering_paths": 0,
+      "dimension": 9,
+      "gram_inverse_nonzero_cells": 9,
+      "gram_nonzero_cells": 9,
+      "highest_weight": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "maximum_weight_space_dimension": 1,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep1_v1.json.gz",
+      "payload_sha256": "b7e895d93e55bafbad4ceae5f7d9424c7924eedfbfab6d93eacf4d3eafcb76e9",
+      "radical_irrep_index": 1,
+      "uncompressed_payload_bytes": 33695,
+      "uncompressed_payload_sha256": "02339e3f27d748855297321c1430d9046f345d186191a15337d34566e067122b",
+      "weight_spaces": 9,
+      "zero_lowering_paths": 28
+    },
+    {
+      "dependent_lowering_paths": 86,
+      "dimension": 84,
+      "gram_inverse_nonzero_cells": 140,
+      "gram_nonzero_cells": 124,
+      "highest_weight": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "maximum_weight_space_dimension": 4,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep2_v1.json.gz",
+      "payload_sha256": "532323fc5341ef9d617e16887f4d41be071bd7127fc6d87fa26fcc58fb92e809",
+      "radical_irrep_index": 2,
+      "uncompressed_payload_bytes": 201278,
+      "uncompressed_payload_sha256": "eb354d31863cf53d0393dff67aa34d5c615b71c8c4e7e23effd6e6e2ce556664",
+      "weight_spaces": 65,
+      "zero_lowering_paths": 167
+    },
+    {
+      "dependent_lowering_paths": 164,
+      "dimension": 126,
+      "gram_inverse_nonzero_cells": 234,
+      "gram_nonzero_cells": 252,
+      "highest_weight": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "maximum_weight_space_dimension": 6,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep3_v1.json.gz",
+      "payload_sha256": "8923060a974d9e4d8f813a49abce335532c24e621bba8576026abfc7f717cb70",
+      "radical_irrep_index": 3,
+      "uncompressed_payload_bytes": 245131,
+      "uncompressed_payload_sha256": "074807780c76e691a27eb3fae2e8319928fc7b889b6f9c731e52e9b7377b3d65",
+      "weight_spaces": 81,
+      "zero_lowering_paths": 215
+    },
+    {
+      "dependent_lowering_paths": 27,
+      "dimension": 44,
+      "gram_inverse_nonzero_cells": 56,
+      "gram_nonzero_cells": 50,
+      "highest_weight": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "maximum_weight_space_dimension": 4,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep4_v1.json.gz",
+      "payload_sha256": "ac6ea454184f7acc7369ddc8ee3edfcc1baa29f202c63d57ab15a9ffa046da70",
+      "radical_irrep_index": 4,
+      "uncompressed_payload_bytes": 124552,
+      "uncompressed_payload_sha256": "e9730eabff75cda1a7ae8250244336b8e474dabda883798fcc11e64c133cc31b",
+      "weight_spaces": 41,
+      "zero_lowering_paths": 106
+    },
+    {
+      "dependent_lowering_paths": 1047,
+      "dimension": 594,
+      "gram_inverse_nonzero_cells": 3088,
+      "gram_nonzero_cells": 2498,
+      "highest_weight": [
+        4,
+        2,
+        2,
+        0
+      ],
+      "maximum_weight_space_dimension": 18,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep5_v1.json.gz",
+      "payload_sha256": "32cb4e5c3a6ecf563d343e3ee6d4f8d524e16179e3dac0e2b2bd0d85b5e938ce",
+      "radical_irrep_index": 5,
+      "uncompressed_payload_bytes": 895458,
+      "uncompressed_payload_sha256": "d103b992153ea62cb9a993cc36fffd2664ddffddd527c71d773140edcfc52137",
+      "weight_spaces": 233,
+      "zero_lowering_paths": 736
+    },
+    {
+      "dependent_lowering_paths": 1827,
+      "dimension": 924,
+      "gram_inverse_nonzero_cells": 6008,
+      "gram_nonzero_cells": 5658,
+      "highest_weight": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "maximum_weight_space_dimension": 20,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep6_v1.json.gz",
+      "payload_sha256": "3b45b8fe2458bbca4e70b5e8301a2c1c0d590b9eaf3d357a19059b205ea0e749",
+      "radical_irrep_index": 6,
+      "uncompressed_payload_bytes": 1486693,
+      "uncompressed_payload_sha256": "26b60278890e1086df7a41966a48a57195bbd23f9ffabc208e601e8330527cc5",
+      "weight_spaces": 297,
+      "zero_lowering_paths": 946
+    },
+    {
+      "dependent_lowering_paths": 887,
+      "dimension": 495,
+      "gram_inverse_nonzero_cells": 1809,
+      "gram_nonzero_cells": 1569,
+      "highest_weight": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "maximum_weight_space_dimension": 15,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep7_v1.json.gz",
+      "payload_sha256": "38941e4506ee20df2ce476ed9c307cccd700f9bc5bc92cfe30f24f990e0ae363",
+      "radical_irrep_index": 7,
+      "uncompressed_payload_bytes": 780579,
+      "uncompressed_payload_sha256": "e3384f4bf98423f203bbe2da6928dc607667733ee9ca3a523fef26c8d4dcf209",
+      "weight_spaces": 257,
+      "zero_lowering_paths": 599
+    },
+    {
+      "dependent_lowering_paths": 3605,
+      "dimension": 1650,
+      "gram_inverse_nonzero_cells": 14242,
+      "gram_nonzero_cells": 13792,
+      "highest_weight": [
+        4,
+        4,
+        2,
+        0
+      ],
+      "maximum_weight_space_dimension": 26,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep8_v1.json.gz",
+      "payload_sha256": "b4949a84b5ec9aae9ad7b9f2ca8fc1d6bc1ad4caeb3cb543398309b81c7e0332",
+      "radical_irrep_index": 8,
+      "uncompressed_payload_bytes": 2058505,
+      "uncompressed_payload_sha256": "14e9a1c653559c708ff6c6cd1f4201f712104591b6c704000a88019af31a1d15",
+      "weight_spaces": 417,
+      "zero_lowering_paths": 1346
+    },
+    {
+      "dependent_lowering_paths": 4531,
+      "dimension": 1980,
+      "gram_inverse_nonzero_cells": 14774,
+      "gram_nonzero_cells": 15114,
+      "highest_weight": [
+        4,
+        4,
+        4,
+        0
+      ],
+      "maximum_weight_space_dimension": 28,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep9_v1.json.gz",
+      "payload_sha256": "1ee53bb77e53943889477f2bd51ef6ceeea13c90773640d11781186cdb567ec9",
+      "radical_irrep_index": 9,
+      "uncompressed_payload_bytes": 2419484,
+      "uncompressed_payload_sha256": "1018df6f5ea6ca3214ee034eee3ccd40190680dd11015780c9dcfd24f528833a",
+      "weight_spaces": 545,
+      "zero_lowering_paths": 1410
+    },
+    {
+      "dependent_lowering_paths": 181,
+      "dimension": 156,
+      "gram_inverse_nonzero_cells": 264,
+      "gram_nonzero_cells": 222,
+      "highest_weight": [
+        6,
+        0,
+        0,
+        0
+      ],
+      "maximum_weight_space_dimension": 4,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep10_v1.json.gz",
+      "payload_sha256": "58ef051fa5730ec27434a08cd4525d05fce32f4b00d076bfd9fedd9bf8ebbee4",
+      "radical_irrep_index": 10,
+      "uncompressed_payload_bytes": 189681,
+      "uncompressed_payload_sha256": "12a8afaf26a51655ea2bc8638aa09172ec0f302ed86f537fdbe95f5335acb0b0",
+      "weight_spaces": 129,
+      "zero_lowering_paths": 288
+    },
+    {
+      "dependent_lowering_paths": 5386,
+      "dimension": 2457,
+      "gram_inverse_nonzero_cells": 26881,
+      "gram_nonzero_cells": 24395,
+      "highest_weight": [
+        6,
+        2,
+        2,
+        0
+      ],
+      "maximum_weight_space_dimension": 33,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep11_v1.json.gz",
+      "payload_sha256": "61c60e0b1857ec7b73753638b63816b38d7a7184704f022d8f00f47804c901cb",
+      "radical_irrep_index": 11,
+      "uncompressed_payload_bytes": 3303939,
+      "uncompressed_payload_sha256": "1226c23622ae12c2570cafd09e902f912689ea5733e889a1c754d77658fa2a72",
+      "weight_spaces": 569,
+      "zero_lowering_paths": 1986
+    },
+    {
+      "dependent_lowering_paths": 9156,
+      "dimension": 3900,
+      "gram_inverse_nonzero_cells": 58510,
+      "gram_nonzero_cells": 55704,
+      "highest_weight": [
+        6,
+        2,
+        2,
+        2
+      ],
+      "maximum_weight_space_dimension": 52,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep12_v1.json.gz",
+      "payload_sha256": "95cc44b536b2f5dda651504acccb891e0ab8627b7b332989abdf8f21db428244",
+      "radical_irrep_index": 12,
+      "uncompressed_payload_bytes": 5424954,
+      "uncompressed_payload_sha256": "635d355fc72cb84ae2ab30267f286ff5f6886c7e02d3ec6553cca6e2d65c5883",
+      "weight_spaces": 729,
+      "zero_lowering_paths": 2545
+    },
+    {
+      "dependent_lowering_paths": 722,
+      "dimension": 450,
+      "gram_inverse_nonzero_cells": 1020,
+      "gram_nonzero_cells": 860,
+      "highest_weight": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "maximum_weight_space_dimension": 10,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k8_irrep13_v1.json.gz",
+      "payload_sha256": "8e29896a9023a34d1c41f1cd1fdf611220d4d5032b179d5bc79e12e44b595efb",
+      "radical_irrep_index": 13,
+      "uncompressed_payload_bytes": 495018,
+      "uncompressed_payload_sha256": "f0a9c05f13109c06bf60af10c5adee3a95a9a07d917371afbeb9416e86719d54",
+      "weight_spaces": 321,
+      "zero_lowering_paths": 629
+    }
+  ]
+}

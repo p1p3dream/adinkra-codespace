@@ -1,0 +1,39 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-n1-row5864-10390-preflight-v1.json": "f2d8f5515ca58d35bc256bd95089cb17c77457ba43682fc4c58b8aeb8cc85278",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "fhat_input_support": {
+        "10390": 660,
+        "33385": -660
+      },
+      "input": 5864,
+      "inverse_split_support": 128,
+      "output": 10390,
+      "positive_control": [
+        "-660",
+        "0"
+      ],
+      "positive_control_label": [
+        0,
+        0,
+        52
+      ],
+      "raw_weight_counts": [
+        24,
+        63,
+        63,
+        135,
+        351
+      ]
+    }
+  ],
+  "schema": "p06-grade10-h8-n1-row5864-10390-independent-audit-v1",
+  "scope": "Independent U_phys/Morita/PBW selected-row replay on all 636 raw total-type768 N1 target-weight columns of the literal 5864-to-10390 row, with nonzero unrestricted control. This certifies ambient row vanishing without C_sigma assumptions; it does not test other grades or selector relations.",
+  "total_raw_target_weight_columns_per_row": 636
+}

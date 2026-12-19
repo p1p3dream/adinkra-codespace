@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 96.19491374900099,
+      "report_sha256": "b8c93bb5dd4f0a2482b36fbd8d1050a0eb012555aaf9847d838d96fbfb102b33",
+      "log_sha256": "d1d17e9c2e164a53ca2579a4fabb35a390ea5699eb23665e548be01700bdb513",
+      "payload_sha256": "47c5e1c6b252d857d2649fff80a30a9d8395e02c53d1a2f4c2751a41f0fa9414",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "graphs": 5580,
+        "samples": 1024,
+        "modular_rank": 209,
+        "nonzero_entries": 752964,
+        "full_214_dimensional_basis_found": false,
+        "five_fermion_Noether_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 3.5267743869917467,
+      "report_sha256": "b8c93bb5dd4f0a2482b36fbd8d1050a0eb012555aaf9847d838d96fbfb102b33",
+      "log_sha256": "d1d17e9c2e164a53ca2579a4fabb35a390ea5699eb23665e548be01700bdb513",
+      "payload_sha256": "47c5e1c6b252d857d2649fff80a30a9d8395e02c53d1a2f4c2751a41f0fa9414",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "graphs": 5580,
+        "samples": 1024,
+        "modular_rank": 209,
+        "nonzero_entries": 752964,
+        "full_214_dimensional_basis_found": false,
+        "five_fermion_Noether_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 3.0894839559914544,
+      "report_sha256": "b8c93bb5dd4f0a2482b36fbd8d1050a0eb012555aaf9847d838d96fbfb102b33",
+      "log_sha256": "2dcc4ee918abc8db4f91db9835a9f06f7f32cb1a3fe3b44bfa5efc8b62ada728",
+      "payload_sha256": "47c5e1c6b252d857d2649fff80a30a9d8395e02c53d1a2f4c2751a41f0fa9414",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "graphs": 5580,
+        "samples": 1024,
+        "modular_rank": 209,
+        "nonzero_entries": 752964,
+        "full_214_dimensional_basis_found": false,
+        "five_fermion_Noether_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 3.1239147799788043,
+      "report_sha256": "b8c93bb5dd4f0a2482b36fbd8d1050a0eb012555aaf9847d838d96fbfb102b33",
+      "log_sha256": "2dcc4ee918abc8db4f91db9835a9f06f7f32cb1a3fe3b44bfa5efc8b62ada728",
+      "payload_sha256": "47c5e1c6b252d857d2649fff80a30a9d8395e02c53d1a2f4c2751a41f0fa9414",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "graphs": 5580,
+        "samples": 1024,
+        "modular_rank": 209,
+        "nonzero_entries": 752964,
+        "full_214_dimensional_basis_found": false,
+        "five_fermion_Noether_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/five_fermion_invariant_basis_v3.cu": "ff14e586b27430c5230ce567794f2c2572de8e4e1c0d0c73d8f0b2592ef60738",
+    "results/five_fermion_invariant_basis_v3/probe": "0014fea1b713865d080a7a5c8597110086da6c9b28bb8bb8be9cec9c0a722490",
+    "scripts/run_five_fermion_invariant_basis_v3.py": "a3ebf60c0489583f409249854b7c54bf06ea2df5895603a299dcd8a8c0f83d7c",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/mixed_primitive_scalar_extreme_gate_v1/sealed_report.json": "88cbb1f552d9efa41e05c46a9afaf54cbed09a3b9af9321a0e1759be0def4d45",
+    "cuda/flux_three_fermion_noether_shared_v1.cuh": "653a6f68e05bbfb0770babfa3f893a3bbb21aa1abc8f1dd3393eed99a69a5fc0",
+    "cuda/unrestricted_three_fermion_noether_shared_v1.cuh": "ac4db3f861413bcce19de228c2d16c2eb8abb3732750bfceec2aa9a64449b154",
+    "cuda/quartic_fermion_gauge_slice_shared_v1.cuh": "f60b9c90c374832a19cb68922bb11b2b38a5261ca03f90186b525ac9209ff988",
+    "cuda/supercovariant_bilinears_shared_v1.cuh": "84aed61ffce1fa8eb39d444b3e5302514ffa894390e55784ae04b4868fb89756",
+    "cuda/palatini_torsion_shared_v1.cuh": "6c995645fd56d073e1a95150b03756e998424bef689b4827a8f640ddb7e231c1",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1",
+    "cuda/offshell_f2_shared_v1.cuh": "901ab11a91f72bc888e295c904feb9d705fc30b0997ba8380bb3b4a4c1320ca6"
+  },
+  "full_214_dimensional_basis_found": false,
+  "five_fermion_Noether_verified": false,
+  "irreducibility_proved": false
+}

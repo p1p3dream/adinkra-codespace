@@ -1,0 +1,102 @@
+{
+  "common_integer_source_scale": 1024,
+  "full10_kernel_rows_by_branch": {
+    "minus": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -180287078400,
+        998513049600,
+        0,
+        0,
+        -210862080
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3467059200,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        135215308800,
+        790489497600,
+        0,
+        0,
+        263577600
+      ]
+    ],
+    "plus": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -180287078400,
+        998513049600,
+        0,
+        0,
+        -210862080
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3467059200,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        135215308800,
+        790489497600,
+        0,
+        0,
+        263577600
+      ]
+    ]
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-46241-n2-independent-audit.json": "3ff5ad2a72051376f149b1823b4818fd7afd3fe08410383a1f5e6b2c012dc227",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-hook-necessary-rank.json": "442f0f5ccf2909d246455de54c4f2ab95092ff26a6f82c9b736f730fecfa686f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-third-row-target.json": "67108a9a997ec6ff4137dde61550a301c03036b5c1cd1d94e8feb33ccec0edf3",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q4-h1-independent-audit.json": "974f3826b384f0c1952c104d49d5571b47a772843155e0a2a5d7165a8d2fce04"
+  },
+  "passed": true,
+  "rank3_minors_K5_K6_K9": {
+    "minus": -65901355687173466305331200000,
+    "plus": -65901355687173466305331200000
+  },
+  "remaining_necessary_source_basis": [
+    "K0",
+    "K1",
+    "K2",
+    "K3",
+    "K4"
+  ],
+  "schema": "p06-grade16-h3-complete-ambient-three-row-rank-v1",
+  "scope": "Three exact h3 rows have rank3 on K5,K6,K9 after q4 h1 elimination. Complete ambient h2=N2+s*N0 type768 correction images vanish on all three rows. Hence the five geometric kernel lines K0..K4 are the only remaining source directions after necessary first-height tests. No claim that they pass h5/h7 or the full selector."
+}

@@ -1,0 +1,408 @@
+{
+  "branches": {
+    "minus": {
+      "constraint_nullity": 4,
+      "constraint_plus_image_rank": 5,
+      "constraint_plus_image_rows_checked": 61160,
+      "constraint_rank": 3,
+      "constraint_rows_checked": 60612,
+      "constraint_witnesses": [
+        {
+          "cell": 740788,
+          "operator": 2,
+          "row": [
+            95135040,
+            -63423360,
+            31711680,
+            -11531520,
+            2882880,
+            -443520,
+            31680
+          ]
+        },
+        {
+          "cell": 13884,
+          "operator": 3,
+          "row": [
+            -748800,
+            332800,
+            316160,
+            -266240,
+            -16640,
+            66560,
+            -16640
+          ]
+        },
+        {
+          "cell": 16139,
+          "operator": 3,
+          "row": [
+            -1647360,
+            -1464320,
+            -183040,
+            532480,
+            416000,
+            133120,
+            16640
+          ]
+        }
+      ],
+      "image_rank_on_constraint_kernel": 2,
+      "image_witnesses": [
+        {
+          "cell": 77186,
+          "operator": 0,
+          "row": [
+            871200,
+            116160,
+            -638880,
+            528000,
+            -227040,
+            52800,
+            -5280
+          ]
+        },
+        {
+          "cell": 892950,
+          "operator": 0,
+          "row": [
+            15855840,
+            10570560,
+            5285280,
+            1921920,
+            480480,
+            73920,
+            5280
+          ]
+        }
+      ],
+      "integer_kernel_basis": [
+        [
+          26,
+          144,
+          438,
+          627,
+          0,
+          0,
+          0
+        ],
+        [
+          151,
+          354,
+          84,
+          0,
+          1881,
+          0,
+          0
+        ],
+        [
+          1502,
+          843,
+          -2478,
+          0,
+          0,
+          24453,
+          0
+        ],
+        [
+          -32,
+          102,
+          291,
+          0,
+          0,
+          0,
+          9009
+        ]
+      ]
+    },
+    "plus": {
+      "constraint_nullity": 4,
+      "constraint_plus_image_rank": 5,
+      "constraint_plus_image_rows_checked": 61160,
+      "constraint_rank": 3,
+      "constraint_rows_checked": 60612,
+      "constraint_witnesses": [
+        {
+          "cell": 740788,
+          "operator": 1,
+          "row": [
+            -95135040,
+            63423360,
+            -31711680,
+            11531520,
+            -2882880,
+            443520,
+            -31680
+          ]
+        },
+        {
+          "cell": 13884,
+          "operator": 3,
+          "row": [
+            -748800,
+            332800,
+            316160,
+            -266240,
+            -16640,
+            66560,
+            -16640
+          ]
+        },
+        {
+          "cell": 16139,
+          "operator": 3,
+          "row": [
+            -1647360,
+            -1464320,
+            -183040,
+            532480,
+            416000,
+            133120,
+            16640
+          ]
+        }
+      ],
+      "image_rank_on_constraint_kernel": 2,
+      "image_witnesses": [
+        {
+          "cell": 77186,
+          "operator": 0,
+          "row": [
+            871200,
+            116160,
+            -638880,
+            528000,
+            -227040,
+            52800,
+            -5280
+          ]
+        },
+        {
+          "cell": 892950,
+          "operator": 0,
+          "row": [
+            15855840,
+            10570560,
+            5285280,
+            1921920,
+            480480,
+            73920,
+            5280
+          ]
+        }
+      ],
+      "integer_kernel_basis": [
+        [
+          26,
+          144,
+          438,
+          627,
+          0,
+          0,
+          0
+        ],
+        [
+          151,
+          354,
+          84,
+          0,
+          1881,
+          0,
+          0
+        ],
+        [
+          1502,
+          843,
+          -2478,
+          0,
+          0,
+          24453,
+          0
+        ],
+        [
+          -32,
+          102,
+          291,
+          0,
+          0,
+          0,
+          9009
+        ]
+      ]
+    }
+  },
+  "complete_g16": false,
+  "cyclic_audit_sha256": "1bbdec704c1f5df046ff1bdf9a18b12d5bcb83e24c21e5b5da0757d04c90c85b",
+  "manifest_sha256": "04eb316046ffc72153eeb191358497e0c3fa5f757b1d950d0c1b6b4fb0c01799",
+  "modes": {
+    "q1-theta18-00100": {
+      "four_mode_identity": {
+        "memcheck": "583f60c2f4103f3c288d38e9988f75162c432345ed08bc67eb096475370bd968",
+        "replay": "583f60c2f4103f3c288d38e9988f75162c432345ed08bc67eb096475370bd968",
+        "synccheck": "583f60c2f4103f3c288d38e9988f75162c432345ed08bc67eb096475370bd968"
+      },
+      "mutation_sha256": "f01c82c258ae862c88206a32a48074e5ea1299718563121605e62f8382bfaaf0",
+      "primary_sha256": "583f60c2f4103f3c288d38e9988f75162c432345ed08bc67eb096475370bd968"
+    },
+    "q2-theta20-00010": {
+      "four_mode_identity": {
+        "memcheck": "40e4acda41328ed7f957a82a4dc5281474091dc1fb1cd4b3e278f0eab1f3a981",
+        "replay": "40e4acda41328ed7f957a82a4dc5281474091dc1fb1cd4b3e278f0eab1f3a981",
+        "synccheck": "40e4acda41328ed7f957a82a4dc5281474091dc1fb1cd4b3e278f0eab1f3a981"
+      },
+      "mutation_sha256": "a8b97f9a8fd24a49c85915a00575f2a6e2f856c1f440632986052ee9e6d59cb4",
+      "primary_sha256": "40e4acda41328ed7f957a82a4dc5281474091dc1fb1cd4b3e278f0eab1f3a981"
+    },
+    "q3-theta22-00100": {
+      "four_mode_identity": {
+        "memcheck": "fffe69885b15e8c05710dcffef1664a414ecbf6872046110c8859a1f6821ede8",
+        "replay": "fffe69885b15e8c05710dcffef1664a414ecbf6872046110c8859a1f6821ede8",
+        "synccheck": "fffe69885b15e8c05710dcffef1664a414ecbf6872046110c8859a1f6821ede8"
+      },
+      "mutation_sha256": "be8a66e9acfa9e36cb90482ccc6ff4725499f6233279b88ecab3e2c26096b3da",
+      "primary_sha256": "fffe69885b15e8c05710dcffef1664a414ecbf6872046110c8859a1f6821ede8"
+    },
+    "q4-theta24-00010": {
+      "four_mode_identity": {
+        "memcheck": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb",
+        "replay": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb",
+        "synccheck": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb"
+      },
+      "mutation_sha256": "cfb7e1d608d6469b238fa00a566bd682cb45bff47d17cb8d8e3321e2951bb766",
+      "primary_sha256": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb"
+    },
+    "q5-theta26-00100": {
+      "four_mode_identity": {
+        "memcheck": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8",
+        "replay": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8",
+        "synccheck": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8"
+      },
+      "mutation_sha256": "b4d892dc120139bd47b4501922865999735fadbda10ffeb4057b932606640725",
+      "primary_sha256": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8"
+    },
+    "q6-theta28-00010": {
+      "four_mode_identity": {
+        "memcheck": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30",
+        "replay": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30",
+        "synccheck": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30"
+      },
+      "mutation_sha256": "a317658c30ee144e000c4145dd2b781dc67a17eb790135ca801f9b778d586955",
+      "primary_sha256": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30"
+    },
+    "q7-theta30-00100": {
+      "four_mode_identity": {
+        "memcheck": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e",
+        "replay": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e",
+        "synccheck": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e"
+      },
+      "mutation_sha256": "a0ab7ef1fc5ab18f2665c0f44f48bae7ef1bc3a07d8d43ccd11eae08325bd0d1",
+      "primary_sha256": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e"
+    }
+  },
+  "mutants_sha256": "055c497e710ac837e8acb3971db012d3598c71fd14882c50eec4561a6a9e2fe8",
+  "ordered_columns": [
+    "q1-theta18-00100",
+    "q2-theta20-00010",
+    "q3-theta22-00100",
+    "q4-theta24-00010",
+    "q5-theta26-00100",
+    "q6-theta28-00010",
+    "q7-theta30-00100"
+  ],
+  "passed": true,
+  "reports": {
+    "q1-theta18-00100": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q2-theta20-00010": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q3-theta22-00100": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q4-theta24-00010": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q5-theta26-00100": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q6-theta28-00010": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q7-theta30-00100": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    }
+  },
+  "schema": "p06-grade16-geometric-stream-rank-v1",
+  "scope": "Exact all-row rank only on seven geometric regular descendants at p=z longitudinal120. Six additional channels are missing. No complete grade16 C_sigma kernel, null selector, or universal inference."
+}

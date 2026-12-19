@@ -1,0 +1,48 @@
+{
+  "corrected_joint_kernel_polynomial_q_power": "four zero trace columns plus q^(n-1) times the reduced radical annihilator, composed with the scalar source map",
+  "graded_momentum_Hilbert_series": {
+    "16": "t^8*(1-t^2)/(1-t)^11",
+    "31": "32*t/(1-t)^10",
+    "32": "(1-t^2)/(1-t)^11"
+  },
+  "input_sha256": {
+    "active_carrier": "e88780403358ea1d5a9cc7aa043b50fe8bc9593d4dfb6378b9b9c17bb917665c",
+    "active_clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "frame": "ce38c1cb0abbec274895f55fd530460d88293093bb5373126cdc4d2daf854bbf",
+    "scalar_source": "364ced079b72bfcfb9841d62c6064a15961d3795ea4213484b0d8e66ac9d4e0a",
+    "scale": "0f0eaea473cacc58814e97dbe379c1842f4ffaa3ea5b08576167470a1ac86e6f",
+    "translation": "a53d22f86dad4833e72c30563a72b866610eb5cd0e58760b97a8bccf3c7c5be4"
+  },
+  "pinned_clifford_checks": {
+    "Clifford_diagonals": 11,
+    "Clifford_distinct_pairs": 55,
+    "boost_momentum_weight": 2,
+    "boost_radical_volume_weight": 16,
+    "boost_radical_weight": 1,
+    "complementary_projector_rank": 16,
+    "radical_projector_rank": 16,
+    "raw_bracket_minus_Gamma0_times_slash_coefficients": 11264
+  },
+  "reduced_PBW16_minimum_momentum_degree": 8,
+  "reduced_radical_annihilator_rank_by_PBW_degree": {
+    "16": 1,
+    "17": 16,
+    "18": 120,
+    "19": 560,
+    "20": 1820,
+    "21": 4368,
+    "22": 8008,
+    "23": 11440,
+    "24": 12870,
+    "25": 11440,
+    "26": 8008,
+    "27": 4368,
+    "28": 1820,
+    "29": 560,
+    "30": 120,
+    "31": 16,
+    "32": 1
+  },
+  "schema": "11d-frozen-global-pure-scale-kernel-v1",
+  "scope": "Exact polynomial powers of q; excludes surviving physical operators after Einstein. Does not supply independent frozen source matter gauges or classify other nonflat origin quotients."
+}

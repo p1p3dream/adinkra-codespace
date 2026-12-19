@@ -1,0 +1,5 @@
+X2 source transport: 48 edges, 16 nonzero, all exact; states = {0: (319, 48048, []), 1: (318, 48048, [5]), 2: (317, 48048, [5, 4]), 3: (316, 48048, [5, 4, 5]), 4: (315, 48048, [5, 4, 3]), 5: (314, 48048, [5, 4, 3, 5]), 6: (313, 48048, [5, 4, 3, 5, 4]), 7: (312, 48048, [5, 4, 3, 5, 4, 5])}
+post-hook X2: block=0 compared_rows=25344 nonzero=[1629, 1629, 1629] sha256=["778ae5b1e62adca44a87d7e042fa8f16bdb7bc67280926a829ff3815a90004c3", "70ffe98d3d182a4d3bb14473b6c80313bcbb684adfaa8dc445e6ebc42a5cf463", "8f7e8daeeefa329361d3def73311f770c2c731fb8235d499d6244293832e46a5"] cuda_ms=85.64447969198227
+post-hook X2: block=1 compared_rows=109824 nonzero=[2661, 2661, 2661] sha256=["1a5db55569fdcc1e31cfba17a00c81f30902fe21768d5a7ebdf8a8eb008cd81e", "9ee5c197375ff1b1c321a67d3418c376fc7854415c53be96eccec79fe3ce698d", "c07736c7169bfd6731eddb003c3276e7f258651053ef18765c7984653c50529d"] cuda_ms=109.56361627578735
+test eleven_dimensional_second_momentum_gpu::p3_x2_source_transport::x2_source_transport_matches_all_edges_on_certified_column_zero ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1098 filtered out; finished in 12.47s

@@ -1,0 +1,41 @@
+# The corrected-line curvature on cubic origin bases is controlled by the trace covector
+
+19 November 2026. For the canonically metric-compensated line of the corrected 77-column family, every graded cubic Gorenstein momentum quotient with Hilbert function \((1,11,11,1)\) and **nonnull trace covector** has exactly **120 ordinary curvature directions**, all four-form. This does not require a maximal rank hypothesis on the uncurled metric system. A trace-zero cubic has no curvature. A nonzero null trace can support at most **128 additional Rarita directions**, and the other possible four-form terms are determined by them. The exact diagonal null-trace example below has no such additional directions.
+
+## Reduce the ordinary equations to a constant direction
+
+Let \(p_i p_j=\sum_k c_{kij}v_k\), \(p_i v_j=\delta_{ij}u\), with cubic socle generator \(u\) and \(\mathfrak m^4=0\). Define the constant covector \(t_a=\sum_i\eta^{ii}c_{aii}\), so \(p_a q=t_a u\) for \(q=p^2\). The unchanged literal corrected line has pure-gradient metric. Its [leading literal four-form band](physical-fk-corrected-line-nonuniform-origin-full-image-20261119.md#three-form-potential-image-with-the-uncurled-three-form-equation) is \(q\,p\wedge B_0\), with \(B_0\) momentum independent, and every higher band vanishes on this base. Hence any ordinary four-form output has coefficients in
+\[
+u\,(t\wedge\Lambda^3V^*)\otimes\Lambda^\bullet S.
+\]
+This inclusion holds for the ordinary PBW product with arbitrary source input. On the cubic socle, every charge acts by exterior insertion, since its contraction term would multiply by a momentum.
+
+The unchanged descent equation expresses every derivative of \(G_4\) as a constant multiple of \(W^2R_\psi\), after the invertible charge pairing. Since \(W^2\) has a constant left inverse on spinor two-forms, \(R_\psi\) also has all coefficients in \((u)\). Wedging the descendant with the **constant** covector \(t\) gives
+\[
+0=t\wedge W^2R_\psi = W^2(t\wedge R_\psi).
+\]
+Here the two Clifford insertions have even exterior degree, and \(W^2\) is injective on spinor **three**-forms. The coefficient replay checks all **5,280** input slots: on degree three, \(N=WT\) has annihilator \(N(N-7)(N-16)(N-27)\), and \(T^2W^2=(N+5)(N+8)\), so the latter is invertible. Thus \(t\wedge R_\psi=0\).
+
+For \(t\ne0\), exterior exactness for a constant covector gives \(R_\psi=t\wedge r\) with an ordinary spinor one-form \(r\). The ordinary Rarita Euler equation is the constant triple-gamma contraction of the curl. It therefore becomes exactly the independent Rarita equation at effective direction \(t\) on the coefficient of each PBW word, without specializing the central ring to \(p=t\). The independently certified potential quotient has dimension zero for nonnull \(t\) and 128 for nonzero null \(t\).
+
+## Exact cases and remaining null-trace bound
+
+- **Zero trace:** \(G_4=0\) before imposing the descendant, which then gives \(R_\psi=0\). The compensated metric curvature was already zero.
+- **Nonnull trace:** The Rarita Euler equation gives \(R_\psi=0\), so the descendant forces \(G_4\) into exterior degree 32. Ordinary flux lies in \(u\,t\wedge\Lambda^3V^*\), which has dimension 120. Every direction is realized by the existing exterior-degree-17 inputs: they attain all 165 values of \(B_0\), and the perfect product \(p_i v_j=\delta_{ij}u\) supplies the required actual cubic gradient lifts. They obey the Euler equations, unchanged descendant and both uncurled relations. Thus the rank is exactly 120 even if the quadratic uncurled metric kernel has not been computed for the given cubic.
+- **Nonzero null trace:** If the reverse uncurled relation is imposed, its curl gives \(D_\alpha R_\psi=p\wedge\mathcal Q_\alpha(G_4)=0\), since the ordinary metric is a gradient and \(\mathfrak m G_4=0\). Therefore \(R_\psi\) has only the exterior-degree-32 component, with capacity 128 from the Rarita test at \(t\). The descendant confines \(G_4\) to exterior degrees 31 and 32: exterior insertion is jointly injective at every degree below 32, and its degree-32 values fix the degree-31 component. The exact 120 top four-form directions persist by the same degree-17 input construction. Projection of the joint image to its Rarita component has that pure top four-form space as kernel, so the total rank lies in **[120, 248]**. The upper number is not a claim of attainment.
+
+## Exact diagonal null-trace example
+
+All diagonal cubics \(c_{iii}\ne0\) have the full quadratic metric-gradient property, with no genericity assumption. On the coefficient of \(v_k\), set \(a=b\ne k\) in the uncurled metric relation, \(\Gamma_a\psi_b+\Gamma_b\psi_a=p_aY_b+p_bY_a\). This gives \(\psi_a^k=0\). The remaining entries satisfy \(Y_{ka}=\Gamma_a\psi_k^k/c_{kkk}\) by taking one index \(k\), including the diagonal. This is precisely the actual gradient pair with parameter coefficient \(\psi_k^k/c_{kkk}\) along \(p_k\). The lower grades have the unchanged free polynomial relation; degree three consists of actual gradients by the perfect pairing. The complete \(\psi\) is consequently gauge for this diagonal family.
+
+Take diagonal coefficients \((-5,1,1,1,1,1,1,1,1,1,4)\), whose trace has squared norm \(-25+9+16=0\) and is nonzero. At degree two the exterior gauge has rank \(11\cdot45=495\): its image in the \(v_i\) coefficient consists of forms having an \(e^i\) factor. The class of \(qB_0\) can vanish only if \(B_0\) has each of the eleven factors, which is impossible for a nonzero three-form. Thus the uncurled three-form relation leaves **165** potential classes, **45** of them curvature-flat but not actual gauges. The 4090 reproduced the exact analytic ranks **7,392** for the uncurled metric system, **495** for actual exterior gauge, **660** for the gauge-plus-\(qB_0\) join and **120** for the four-form. This shows that nonzero null traces need not enlarge the physical curvature image.
+
+The [exact seal and GPU replay operands](../results/fk_eq40_20261031/physical-fk-corrected-line-cubic-trace-20261119/) bind the constant injection, independent Euler ranks, actual source image and diagonal control. The theorem is about origin-supported coefficients, not additional propagating null modes, an off-shell \(F\), or a source lift of \(K\).
+
+## The generic fibre at every fixed nonzero null trace is exact
+
+A second witness keeps exactly that same null trace but adds all unrestricted symmetric cubic channels, adjusting the eleven diagonal coefficients to keep \(t\) fixed. The 4090 checks full catalecticant rank **11**, metric-system rank **7,392**, exterior gauge rank **594**, join rank **759**, and flux rank **120**. The 352 independent literal metric-gradient pairs and eleven independent exterior gauge-for-gauge relations are checked over the integers, so the two large ranks reach their characteristic-zero ceilings. The join reaches the sum of the exact gauge rank and all 165 appended columns. The [dense null-trace seal](../results/fk_eq40_20261031/physical-fk-corrected-line-cubic-trace-20261119/dense-null-sealed.json) binds the explicit tensor, all rank inputs and the coefficient replay.
+
+The tensors with prescribed trace \(t\) form a 275-dimensional affine space, since the eleven trace coordinates are independently adjustable on the diagonal. For the pinned null \(t\), the nonzero maximal minors above therefore define a nonempty Zariski-open dense subset of that fibre. Complex Lorentz transport gives this statement for **each** fixed nonzero null \(t\). On the resulting open set the exact ranks are **120 four-form curvatures, zero metric and Rarita curvatures, and 165 potential classes including 45 flat non-gauge classes**. Any additional Rarita curvature at null trace must lie over the proper determinantal locus where the quadratic uncurled metric system falls below rank 7,392. The general 128-direction upper bound still applies on that locus.
+
+The [Hessian continuation](physical-fk-corrected-line-cubic-hessian-20261119.md) excludes additional gravitino curvature whenever the cubic Hessian is invertible at some null direction, and excludes any one- or two-direction central parameter defect. Two deliberately identically singular Hessians also pass the exact metric-gradient test; Hessian singularity alone is not a survivor criterion.

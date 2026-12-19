@@ -1,0 +1,3305 @@
+{
+  "chart_sha256": "1782d31e0be0ddd070aea634272bc17b0107340740739f2196b5ad658d22cb7f",
+  "exact_top_seed_sha256": "bf3b750bd2251a21b9d501756b4156e1d92c0f6c9e3f227abbe40baaca0a659e",
+  "metric_factor": "-1/16 on the whole 104-vector, not on matrix columns",
+  "momentum_prefix_receipts": [
+    "f6933c5a1630f55db6744257d9e0db066aae0595a1ee15937b0ac1207bf647b7",
+    "1a949d66d89680a13f9633a3b783b3df6ac50a46a6d319df3d000555d7f9da93",
+    "96d7dd93c56efea32b08a9a28aa12f952e231cd13903f27299d1fe9056b04921"
+  ],
+  "new_25_receipt": "1dd304118f081b37355fba03024b6d0141bc85e29a2decce0cbaf1aac1c77be9",
+  "new_reads": 25,
+  "new_structural_zeros": 27,
+  "old_prefix_read_again": false,
+  "raw_target": "unrescaled finite comparison on raw metric Euler input",
+  "schema": "p05-104-target-assembly-v1",
+  "sealed_top_square_sha256": "025765a701465c7788e5614fdd1995b46adba29f4caf5a030bff96d9bab87622",
+  "targets": [
+    {
+      "archived_raw_diagonal": 10585,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 10585,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            2,
+            3,
+            4,
+            7,
+            14
+          ],
+          15,
+          null
+        ],
+        "kind": "top",
+        "old_index": 0
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              2,
+              3,
+              4,
+              7,
+              14,
+              31
+            ]
+          },
+          {
+            "gaussian_multiplier": [
+              0,
+              -1
+            ],
+            "word": [
+              1,
+              2,
+              4,
+              7,
+              14,
+              31
+            ]
+          }
+        ]
+      },
+      "i": 0,
+      "metric_source_mod_prime": 48588,
+      "provenance": "exact two-seed import with diagonal restored",
+      "raw_source_gaussian": [
+        "0",
+        "18/5"
+      ],
+      "raw_source_mod_prime": 8844
+    },
+    {
+      "archived_raw_diagonal": 22308,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 22308,
+      "coordinate": {
+        "chart": [
+          [
+            3,
+            6,
+            11,
+            12,
+            14,
+            15
+          ],
+          3,
+          null
+        ],
+        "kind": "top",
+        "old_index": 1
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              0,
+              -1
+            ],
+            "word": [
+              6,
+              11,
+              12,
+              14,
+              15,
+              19
+            ]
+          }
+        ]
+      },
+      "i": 1,
+      "metric_source_mod_prime": 364,
+      "provenance": "exact two-seed import with diagonal restored",
+      "raw_source_gaussian": [
+        "4/45",
+        "0"
+      ],
+      "raw_source_mod_prime": 59697
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            5,
+            6,
+            10,
+            11,
+            12,
+            14
+          ],
+          0,
+          null
+        ],
+        "kind": "top",
+        "old_index": 2
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 2,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            2,
+            4,
+            5,
+            10,
+            12,
+            15
+          ],
+          8,
+          null
+        ],
+        "kind": "top",
+        "old_index": 3
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 3,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            4,
+            6,
+            7,
+            11,
+            15
+          ],
+          3,
+          null
+        ],
+        "kind": "top",
+        "old_index": 4
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 4,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 44392,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 44392,
+      "coordinate": {
+        "chart": [
+          [
+            3,
+            4,
+            6,
+            7,
+            8,
+            14
+          ],
+          0,
+          null
+        ],
+        "kind": "top",
+        "old_index": 5
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              0,
+              -1
+            ],
+            "word": [
+              4,
+              6,
+              7,
+              8,
+              14,
+              16
+            ]
+          }
+        ]
+      },
+      "i": 5,
+      "metric_source_mod_prime": 25772,
+      "raw_source_mod_prime": 46295
+    },
+    {
+      "archived_raw_diagonal": 17673,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 17673,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            4,
+            5,
+            8,
+            12,
+            15
+          ],
+          9,
+          null
+        ],
+        "kind": "top",
+        "old_index": 6
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              4,
+              5,
+              8,
+              12,
+              15,
+              25
+            ]
+          }
+        ]
+      },
+      "i": 6,
+      "metric_source_mod_prime": 23656,
+      "raw_source_mod_prime": 14630
+    },
+    {
+      "archived_raw_diagonal": 59320,
+      "archived_raw_residual": 35984,
+      "archived_raw_target": 29783,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            2,
+            3,
+            4,
+            7,
+            14
+          ],
+          15,
+          0
+        ],
+        "kind": "top",
+        "old_index": 7
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              2,
+              3,
+              4,
+              7,
+              14,
+              31
+            ]
+          }
+        ]
+      },
+      "i": 7,
+      "metric_source_mod_prime": 62036,
+      "provenance": "exact two-seed import with diagonal restored",
+      "raw_source_gaussian": [
+        "0",
+        "484/225"
+      ],
+      "raw_source_mod_prime": 55760
+    },
+    {
+      "archived_raw_diagonal": 11962,
+      "archived_raw_residual": 62321,
+      "archived_raw_target": 8762,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            2,
+            9,
+            10,
+            14,
+            15
+          ],
+          1,
+          3
+        ],
+        "kind": "top",
+        "old_index": 8
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              0,
+              9,
+              10,
+              14,
+              15,
+              17
+            ]
+          }
+        ]
+      },
+      "i": 8,
+      "metric_source_mod_prime": 61693,
+      "raw_source_mod_prime": 61248
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            4,
+            5,
+            7,
+            8,
+            10,
+            12
+          ],
+          0,
+          8
+        ],
+        "kind": "top",
+        "old_index": 9
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 9,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 36240,
+      "archived_raw_residual": 22322,
+      "archived_raw_target": 58562,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            4,
+            6,
+            8,
+            10,
+            13
+          ],
+          5,
+          9
+        ],
+        "kind": "top",
+        "old_index": 10
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              1,
+              4,
+              6,
+              10,
+              13,
+              21
+            ]
+          }
+        ]
+      },
+      "i": 10,
+      "metric_source_mod_prime": 53800,
+      "raw_source_mod_prime": 56494
+    },
+    {
+      "archived_raw_diagonal": 61019,
+      "archived_raw_residual": 8690,
+      "archived_raw_target": 4188,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            2,
+            3,
+            9,
+            14,
+            15
+          ],
+          11,
+          3
+        ],
+        "kind": "top",
+        "old_index": 11
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              1,
+              3,
+              9,
+              14,
+              15,
+              27
+            ]
+          }
+        ]
+      },
+      "i": 11,
+      "metric_source_mod_prime": 13814,
+      "raw_source_mod_prime": 41060
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            3,
+            7,
+            9,
+            10,
+            12,
+            15
+          ],
+          0,
+          4
+        ],
+        "kind": "top",
+        "old_index": 12
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 12,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 20605,
+      "archived_raw_residual": 6888,
+      "archived_raw_target": 27493,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            2,
+            5,
+            6,
+            10,
+            15
+          ],
+          2,
+          7
+        ],
+        "kind": "top",
+        "old_index": 13
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              1,
+              2,
+              5,
+              10,
+              15,
+              18
+            ]
+          }
+        ]
+      },
+      "i": 13,
+      "metric_source_mod_prime": 44282,
+      "raw_source_mod_prime": 12219
+    },
+    {
+      "archived_raw_diagonal": 43516,
+      "archived_raw_residual": 22005,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            5,
+            10,
+            11,
+            12,
+            14,
+            15
+          ],
+          11,
+          0
+        ],
+        "kind": "top",
+        "old_index": 14
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 14,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 54758,
+      "archived_raw_residual": 33148,
+      "archived_raw_target": 22385,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            1,
+            8,
+            10,
+            12,
+            13
+          ],
+          11,
+          9
+        ],
+        "kind": "top",
+        "old_index": 15
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              1,
+              0
+            ],
+            "word": [
+              0,
+              1,
+              10,
+              12,
+              13,
+              27
+            ]
+          }
+        ]
+      },
+      "i": 15,
+      "metric_source_mod_prime": 49086,
+      "raw_source_mod_prime": 876
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            5,
+            10,
+            12,
+            13,
+            15
+          ],
+          8,
+          9
+        ],
+        "kind": "top",
+        "old_index": 16
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 16,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 65179,
+      "archived_raw_residual": 342,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            4,
+            7,
+            12,
+            13,
+            14
+          ],
+          12,
+          1
+        ],
+        "kind": "top",
+        "old_index": 17
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 17,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 42409,
+      "archived_raw_residual": 23112,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            4,
+            8,
+            9,
+            10,
+            13
+          ],
+          5,
+          4
+        ],
+        "kind": "top",
+        "old_index": 18
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 18,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 55528,
+      "archived_raw_target": 55528,
+      "coordinate": {
+        "chart": [
+          [
+            2,
+            4,
+            7,
+            10,
+            13,
+            15
+          ],
+          7,
+          12
+        ],
+        "kind": "top",
+        "old_index": 19
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              2,
+              4,
+              7,
+              10,
+              15,
+              23
+            ]
+          }
+        ]
+      },
+      "i": 19,
+      "metric_source_mod_prime": 63067,
+      "raw_source_mod_prime": 39264
+    },
+    {
+      "archived_raw_diagonal": 1846,
+      "archived_raw_residual": 65151,
+      "archived_raw_target": 1476,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            6,
+            7,
+            9,
+            10,
+            12
+          ],
+          10,
+          7
+        ],
+        "kind": "top",
+        "old_index": 20
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              1,
+              7,
+              9,
+              10,
+              12,
+              26
+            ]
+          }
+        ]
+      },
+      "i": 20,
+      "metric_source_mod_prime": 36221,
+      "raw_source_mod_prime": 10153
+    },
+    {
+      "archived_raw_diagonal": 50064,
+      "archived_raw_residual": 34655,
+      "archived_raw_target": 19198,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            1,
+            8,
+            9,
+            13,
+            15
+          ],
+          14,
+          14
+        ],
+        "kind": "top",
+        "old_index": 21
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              1,
+              0
+            ],
+            "word": [
+              0,
+              1,
+              8,
+              9,
+              13,
+              30
+            ]
+          }
+        ]
+      },
+      "i": 21,
+      "metric_source_mod_prime": 13448,
+      "raw_source_mod_prime": 46916
+    },
+    {
+      "archived_raw_diagonal": 51639,
+      "archived_raw_residual": 13882,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          15,
+          5
+        ],
+        "kind": "top",
+        "old_index": 22
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 22,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          5,
+          3
+        ],
+        "kind": "top",
+        "old_index": 23
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 23,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            5,
+            6,
+            7,
+            9,
+            14
+          ],
+          12,
+          13
+        ],
+        "kind": "top",
+        "old_index": 24
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 24,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 30053,
+      "archived_raw_residual": 28084,
+      "archived_raw_target": 58137,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            2,
+            3,
+            4,
+            6,
+            11
+          ],
+          11,
+          0
+        ],
+        "kind": "top",
+        "old_index": 25
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              2,
+              3,
+              4,
+              6,
+              11,
+              27
+            ]
+          }
+        ]
+      },
+      "i": 25,
+      "metric_source_mod_prime": 1865,
+      "raw_source_mod_prime": 35681
+    },
+    {
+      "archived_raw_diagonal": 24713,
+      "archived_raw_residual": 7477,
+      "archived_raw_target": 32190,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            5,
+            6,
+            10,
+            13,
+            14
+          ],
+          2,
+          11
+        ],
+        "kind": "top",
+        "old_index": 26
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              1,
+              5,
+              6,
+              13,
+              14,
+              18
+            ]
+          }
+        ]
+      },
+      "i": 26,
+      "metric_source_mod_prime": 2358,
+      "raw_source_mod_prime": 27793
+    },
+    {
+      "archived_raw_diagonal": 58580,
+      "archived_raw_residual": 6941,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            2,
+            5,
+            8,
+            9,
+            15
+          ],
+          14,
+          5
+        ],
+        "kind": "top",
+        "old_index": 27
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 27,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 59944,
+      "archived_raw_residual": 5577,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            5,
+            8,
+            9,
+            10,
+            12
+          ],
+          13,
+          15
+        ],
+        "kind": "top",
+        "old_index": 28
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 28,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            2,
+            4,
+            7,
+            10,
+            11,
+            13
+          ],
+          0,
+          15
+        ],
+        "kind": "top",
+        "old_index": 29
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 29,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 42409,
+      "archived_raw_residual": 23112,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            3,
+            5,
+            9,
+            12,
+            13,
+            15
+          ],
+          8,
+          11
+        ],
+        "kind": "top",
+        "old_index": 30
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 30,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 0,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            2,
+            5,
+            7,
+            8,
+            9,
+            13
+          ],
+          14,
+          0
+        ],
+        "kind": "top",
+        "old_index": 31
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 31,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 38077,
+      "archived_raw_residual": 27444,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            3,
+            5,
+            6,
+            10,
+            14
+          ],
+          15,
+          8
+        ],
+        "kind": "top",
+        "old_index": 32
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 32,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 49502,
+      "archived_raw_residual": 22978,
+      "archived_raw_target": 6959,
+      "coordinate": {
+        "chart": [
+          [
+            2,
+            3,
+            9,
+            10,
+            11,
+            12
+          ],
+          8,
+          13
+        ],
+        "kind": "top",
+        "old_index": 33
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              2,
+              3,
+              9,
+              10,
+              11,
+              24
+            ]
+          }
+        ]
+      },
+      "i": 33,
+      "metric_source_mod_prime": 11721,
+      "raw_source_mod_prime": 9027
+    },
+    {
+      "archived_raw_diagonal": 58580,
+      "archived_raw_residual": 6941,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            7,
+            8,
+            10,
+            12,
+            15
+          ],
+          15,
+          10
+        ],
+        "kind": "top",
+        "old_index": 34
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 34,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 2363,
+      "archived_raw_residual": 63158,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            5,
+            7,
+            10,
+            14,
+            15
+          ],
+          9,
+          3
+        ],
+        "kind": "top",
+        "old_index": 35
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 35,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 63930,
+      "archived_raw_residual": 29084,
+      "archived_raw_target": 27493,
+      "coordinate": {
+        "chart": [
+          [
+            1,
+            8,
+            11,
+            13,
+            14,
+            15
+          ],
+          2,
+          12
+        ],
+        "kind": "top",
+        "old_index": 36
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              1,
+              0
+            ],
+            "word": [
+              1,
+              8,
+              11,
+              14,
+              15,
+              18
+            ]
+          }
+        ]
+      },
+      "i": 36,
+      "metric_source_mod_prime": 44282,
+      "raw_source_mod_prime": 12219
+    },
+    {
+      "archived_raw_diagonal": 59944,
+      "archived_raw_residual": 5577,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            5,
+            6,
+            7,
+            11,
+            12,
+            15
+          ],
+          13,
+          1
+        ],
+        "kind": "top",
+        "old_index": 37
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 37,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 61396,
+      "archived_raw_residual": 4125,
+      "archived_raw_target": 0,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            4,
+            10,
+            11,
+            13,
+            15
+          ],
+          5,
+          2
+        ],
+        "kind": "top",
+        "old_index": 38
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": []
+      },
+      "i": 38,
+      "metric_source_mod_prime": 0,
+      "provenance": "empty top exterior contraction",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "archived_raw_diagonal": 0,
+      "archived_raw_residual": 37757,
+      "archived_raw_target": 37757,
+      "coordinate": {
+        "chart": [
+          [
+            0,
+            6,
+            9,
+            11,
+            14,
+            15
+          ],
+          9,
+          14
+        ],
+        "kind": "top",
+        "old_index": 39
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              1,
+              0
+            ],
+            "word": [
+              0,
+              6,
+              9,
+              11,
+              14,
+              25
+            ]
+          }
+        ]
+      },
+      "i": 39,
+      "metric_source_mod_prime": 1227,
+      "raw_source_mod_prime": 45889
+    },
+    {
+      "archived_raw_diagonal": 15654,
+      "archived_raw_residual": 14129,
+      "archived_raw_target": 29783,
+      "coordinate": {
+        "chart": [
+          [
+            3,
+            4,
+            8,
+            9,
+            10,
+            15
+          ],
+          8,
+          9
+        ],
+        "kind": "top",
+        "old_index": 40
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              1,
+              0
+            ],
+            "word": [
+              3,
+              4,
+              9,
+              10,
+              15,
+              24
+            ]
+          }
+        ]
+      },
+      "i": 40,
+      "metric_source_mod_prime": 62036,
+      "raw_source_mod_prime": 55760
+    },
+    {
+      "archived_raw_diagonal": 10117,
+      "archived_raw_residual": 28871,
+      "archived_raw_target": 38988,
+      "coordinate": {
+        "chart": [
+          [
+            3,
+            9,
+            10,
+            12,
+            13,
+            14
+          ],
+          15,
+          2
+        ],
+        "kind": "top",
+        "old_index": 41
+      },
+      "exact_expression": {
+        "basis": "(5 F_B - 16 F_E)/(5*D), D=3448023220224000",
+        "cofactors": [
+          {
+            "gaussian_multiplier": [
+              -1,
+              0
+            ],
+            "word": [
+              9,
+              10,
+              12,
+              13,
+              14,
+              31
+            ]
+          }
+        ]
+      },
+      "i": 41,
+      "metric_source_mod_prime": 7509,
+      "raw_source_mod_prime": 10898
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 42,
+        "word": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7,
+          17,
+          19
+        ]
+      },
+      "i": 42,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 43,
+        "word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          17,
+          20
+        ]
+      },
+      "i": 43,
+      "metric_source_mod_prime": 11665,
+      "provenance": "import:0",
+      "raw_source_gaussian": [
+        "15634459/2079000",
+        "0"
+      ],
+      "raw_source_mod_prime": 9923
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 44,
+        "word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          17,
+          22
+        ]
+      },
+      "i": 44,
+      "metric_source_mod_prime": 46180,
+      "provenance": "import:0",
+      "raw_source_gaussian": [
+        "0",
+        "15634459/2079000"
+      ],
+      "raw_source_mod_prime": 47372
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 45,
+        "word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          19,
+          20
+        ]
+      },
+      "i": 45,
+      "metric_source_mod_prime": 46180,
+      "provenance": "import:0",
+      "raw_source_gaussian": [
+        "0",
+        "15634459/2079000"
+      ],
+      "raw_source_mod_prime": 47372
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 46,
+        "word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          24,
+          29
+        ]
+      },
+      "i": 46,
+      "metric_source_mod_prime": 13305,
+      "provenance": "import:0",
+      "raw_source_gaussian": [
+        "1406753/1039500",
+        "0"
+      ],
+      "raw_source_mod_prime": 49204
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 47,
+        "word": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          24,
+          31
+        ]
+      },
+      "i": 47,
+      "metric_source_mod_prime": 56492,
+      "provenance": "import:0",
+      "raw_source_gaussian": [
+        "0",
+        "1406753/1039500"
+      ],
+      "raw_source_mod_prime": 13422
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 48,
+        "word": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          20,
+          22
+        ]
+      },
+      "i": 48,
+      "metric_source_mod_prime": 0,
+      "provenance": "import:1",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 49,
+        "word": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          24,
+          26
+        ]
+      },
+      "i": 49,
+      "metric_source_mod_prime": 0,
+      "provenance": "import:1",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 50,
+        "word": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          17,
+          20
+        ]
+      },
+      "i": 50,
+      "metric_source_mod_prime": 19341,
+      "provenance": "import:2",
+      "raw_source_gaussian": [
+        "0",
+        "-15634459/2079000"
+      ],
+      "raw_source_mod_prime": 18149
+    },
+    {
+      "coordinate": {
+        "kind": "quotient",
+        "old_index": 51,
+        "word": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          24,
+          29
+        ]
+      },
+      "i": 51,
+      "metric_source_mod_prime": 9029,
+      "provenance": "import:2",
+      "raw_source_gaussian": [
+        "0",
+        "-1406753/1039500"
+      ],
+      "raw_source_mod_prime": 52099
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          71,
+          49
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          2,
+          7,
+          8,
+          10,
+          24,
+          26
+        ]
+      },
+      "i": 52,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          522,
+          53
+        ],
+        "kind": "quotient",
+        "word": [
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          28,
+          31
+        ]
+      },
+      "i": 53,
+      "metric_source_mod_prime": 46583,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "-29533/12375"
+      ],
+      "raw_source_mod_prime": 40924
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          33,
+          25
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          9,
+          21,
+          23
+        ]
+      },
+      "i": 54,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          476,
+          41
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          5,
+          6,
+          7,
+          8,
+          9,
+          24,
+          27
+        ]
+      },
+      "i": 55,
+      "metric_source_mod_prime": 4545,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "-11569/34650"
+      ],
+      "raw_source_mod_prime": 58322
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          301,
+          47
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          4,
+          8,
+          11,
+          13,
+          22,
+          24
+        ]
+      },
+      "i": 56,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          107,
+          20
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          8,
+          19,
+          28
+        ]
+      },
+      "i": 57,
+      "metric_source_mod_prime": 43812,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "-364613/207900"
+      ],
+      "raw_source_mod_prime": 19739
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          357,
+          38
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          6,
+          8,
+          11,
+          12,
+          21,
+          24
+        ]
+      },
+      "i": 58,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          117,
+          12
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          3,
+          5,
+          10,
+          13,
+          19,
+          23
+        ]
+      },
+      "i": 59,
+      "metric_source_mod_prime": 27611,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "-155291/74250",
+        "0"
+      ],
+      "raw_source_mod_prime": 16871
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          474,
+          0
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          4,
+          8,
+          11,
+          13,
+          14,
+          17,
+          19
+        ]
+      },
+      "i": 60,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          315,
+          44
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          5,
+          6,
+          10,
+          11,
+          24,
+          30
+        ]
+      },
+      "i": 61,
+      "metric_source_mod_prime": 35793,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "-50639/207900"
+      ],
+      "raw_source_mod_prime": 17001
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          37,
+          84
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          13,
+          27,
+          31
+        ]
+      },
+      "i": 62,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          94,
+          40
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          10,
+          21,
+          26
+        ]
+      },
+      "i": 63,
+      "metric_source_mod_prime": 6661,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "-4418819/415800"
+      ],
+      "raw_source_mod_prime": 24466
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          370,
+          55
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          7,
+          8,
+          11,
+          13,
+          23,
+          24
+        ]
+      },
+      "i": 64,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          422,
+          20
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          3,
+          5,
+          6,
+          10,
+          12,
+          24,
+          26
+        ]
+      },
+      "i": 65,
+      "metric_source_mod_prime": 57409,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "-449279/259875",
+        "0"
+      ],
+      "raw_source_mod_prime": 64271
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          491,
+          17
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          6,
+          7,
+          10,
+          11,
+          12,
+          19,
+          25
+        ]
+      },
+      "i": 66,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          321,
+          0
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          5,
+          7,
+          8,
+          12,
+          17,
+          19
+        ]
+      },
+      "i": 67,
+      "metric_source_mod_prime": 57293,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "-1508107/86625"
+      ],
+      "raw_source_mod_prime": 606
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          187,
+          55
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          7,
+          8,
+          9,
+          14,
+          23,
+          24
+        ]
+      },
+      "i": 68,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          116,
+          17
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          3,
+          5,
+          10,
+          11,
+          20,
+          22
+        ]
+      },
+      "i": 69,
+      "metric_source_mod_prime": 60799,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "78247/38500",
+        "0"
+      ],
+      "raw_source_mod_prime": 10031
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          372,
+          21
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          7,
+          8,
+          11,
+          15,
+          19,
+          28
+        ]
+      },
+      "i": 70,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          423,
+          44
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          3,
+          5,
+          7,
+          8,
+          9,
+          24,
+          30
+        ]
+      },
+      "i": 71,
+      "metric_source_mod_prime": 50273,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "178363/39600"
+      ],
+      "raw_source_mod_prime": 47405
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          298,
+          41
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          4,
+          8,
+          10,
+          14,
+          22,
+          26
+        ]
+      },
+      "i": 72,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          173,
+          25
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          5,
+          7,
+          8,
+          15,
+          21,
+          23
+        ]
+      },
+      "i": 73,
+      "metric_source_mod_prime": 29857,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "-496579/259875"
+      ],
+      "raw_source_mod_prime": 46456
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          384,
+          73
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          8,
+          11,
+          12,
+          13,
+          25,
+          29
+        ]
+      },
+      "i": 74,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          222,
+          12
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          3,
+          5,
+          10,
+          12,
+          19,
+          23
+        ]
+      },
+      "i": 75,
+      "metric_source_mod_prime": 1804,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "3121079/378000"
+      ],
+      "raw_source_mod_prime": 36657
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          510,
+          20
+        ],
+        "kind": "quotient",
+        "word": [
+          1,
+          2,
+          4,
+          7,
+          8,
+          14,
+          24,
+          26
+        ]
+      },
+      "i": 76,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          52,
+          1
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          2,
+          5,
+          8,
+          13,
+          17,
+          20
+        ]
+      },
+      "i": 77,
+      "metric_source_mod_prime": 3555,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "-15122297/4158000"
+      ],
+      "raw_source_mod_prime": 8641
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          436,
+          20
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          3,
+          6,
+          7,
+          10,
+          12,
+          24,
+          26
+        ]
+      },
+      "i": 78,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          501,
+          41
+        ],
+        "kind": "quotient",
+        "word": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          8,
+          22,
+          26
+        ]
+      },
+      "i": 79,
+      "metric_source_mod_prime": 33274,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "16788151/2079000"
+      ],
+      "raw_source_mod_prime": 57305
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          283,
+          81
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          4,
+          7,
+          8,
+          10,
+          27,
+          28
+        ]
+      },
+      "i": 80,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          332,
+          21
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          5,
+          8,
+          10,
+          13,
+          19,
+          29
+        ]
+      },
+      "i": 81,
+      "metric_source_mod_prime": 12216,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "661061/1039500"
+      ],
+      "raw_source_mod_prime": 1107
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          290,
+          17
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          4,
+          7,
+          10,
+          12,
+          20,
+          21
+        ]
+      },
+      "i": 82,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          26,
+          30
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8,
+          20,
+          26
+        ]
+      },
+      "i": 83,
+      "metric_source_mod_prime": 11469,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "84493/103950",
+        "0"
+      ],
+      "raw_source_mod_prime": 13059
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          344,
+          89
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          6,
+          7,
+          8,
+          13,
+          29,
+          31
+        ]
+      },
+      "i": 84,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          478,
+          4
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          5,
+          6,
+          7,
+          8,
+          14,
+          17,
+          23
+        ]
+      },
+      "i": 85,
+      "metric_source_mod_prime": 52349,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "-701353/47250",
+        "0"
+      ],
+      "raw_source_mod_prime": 14189
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          368,
+          10
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          7,
+          8,
+          10,
+          15,
+          17,
+          29
+        ]
+      },
+      "i": 86,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          427,
+          0
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          3,
+          5,
+          7,
+          8,
+          15,
+          17,
+          19
+        ]
+      },
+      "i": 87,
+      "metric_source_mod_prime": 57235,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "11630909/4158000",
+        "0"
+      ],
+      "raw_source_mod_prime": 1534
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          282,
+          44
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          4,
+          7,
+          8,
+          9,
+          24,
+          30
+        ]
+      },
+      "i": 88,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          55,
+          41
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          2,
+          5,
+          10,
+          11,
+          24,
+          27
+        ]
+      },
+      "i": 89,
+      "metric_source_mod_prime": 54126,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "22939099/4158000",
+        "0"
+      ],
+      "raw_source_mod_prime": 51278
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          121,
+          87
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          3,
+          6,
+          8,
+          11,
+          28,
+          31
+        ]
+      },
+      "i": 90,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          308,
+          44
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          5,
+          6,
+          8,
+          9,
+          24,
+          30
+        ]
+      },
+      "i": 91,
+      "metric_source_mod_prime": 23103,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "71011/74250"
+      ],
+      "raw_source_mod_prime": 23478
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          228,
+          64
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          3,
+          6,
+          8,
+          11,
+          24,
+          26
+        ]
+      },
+      "i": 92,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          136,
+          50
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          9,
+          26,
+          31
+        ]
+      },
+      "i": 93,
+      "metric_source_mod_prime": 25740,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "-13249/8316",
+        "0"
+      ],
+      "raw_source_mod_prime": 46807
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          292,
+          42
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          4,
+          8,
+          9,
+          10,
+          21,
+          28
+        ]
+      },
+      "i": 94,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          50,
+          90
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          2,
+          5,
+          8,
+          11,
+          30,
+          31
+        ]
+      },
+      "i": 95,
+      "metric_source_mod_prime": 51828,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "-34933/207900",
+        "0"
+      ],
+      "raw_source_mod_prime": 22525
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          461,
+          8
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          4,
+          7,
+          8,
+          9,
+          12,
+          17,
+          27
+        ]
+      },
+      "i": 96,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          213,
+          31
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          3,
+          5,
+          7,
+          10,
+          20,
+          27
+        ]
+      },
+      "i": 97,
+      "metric_source_mod_prime": 14249,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "0",
+        "1055941/1386000"
+      ],
+      "raw_source_mod_prime": 34100
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          70,
+          46
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          2,
+          7,
+          8,
+          9,
+          26,
+          27
+        ]
+      },
+      "i": 98,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          497,
+          34
+        ],
+        "kind": "quotient",
+        "word": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          22,
+          27
+        ]
+      },
+      "i": 99,
+      "metric_source_mod_prime": 37704,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "-34207/74250",
+        "0"
+      ],
+      "raw_source_mod_prime": 51946
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          237,
+          25
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          3,
+          7,
+          8,
+          10,
+          20,
+          22
+        ]
+      },
+      "i": 100,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          485,
+          5
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          5,
+          7,
+          8,
+          9,
+          14,
+          17,
+          24
+        ]
+      },
+      "i": 101,
+      "metric_source_mod_prime": 3866,
+      "provenance": "fresh: two independently inserted reads; mu=1 and -i",
+      "raw_source_gaussian": [
+        "3285841/207900",
+        "0"
+      ],
+      "raw_source_mod_prime": 3665
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          231,
+          1
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          2,
+          3,
+          6,
+          8,
+          14,
+          17,
+          20
+        ]
+      },
+      "i": 102,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    },
+    {
+      "coordinate": {
+        "atlas_id": [
+          105,
+          9
+        ],
+        "kind": "quotient",
+        "word": [
+          0,
+          1,
+          3,
+          4,
+          10,
+          13,
+          19,
+          20
+        ]
+      },
+      "i": 103,
+      "metric_source_mod_prime": 0,
+      "provenance": "Theta(e20)=theta5 factor",
+      "raw_source_gaussian": [
+        "0",
+        "0"
+      ],
+      "raw_source_mod_prime": 0
+    }
+  ],
+  "top_path_data": {
+    "definition": "F_B/F_E are integer Gaussian path cofactors of the two signed-divisor paths; read alternating subset recurrence with a=e16+i e18 and unit starting component y=4 times transverse trace; signed divisors are already in the weights",
+    "paths": [
+      [
+        "BFt",
+        "J",
+        "BF",
+        "HB",
+        "H2",
+        "H3"
+      ],
+      [
+        "BFt",
+        "J",
+        "HF",
+        "Qg",
+        "H2",
+        "H3"
+      ]
+    ],
+    "weights": [
+      "1/3448023220224000",
+      "-1/1077507256320000"
+    ]
+  },
+  "top_representation": "25 numeric Gaussian coordinates; 17 exact coefficient circuits with imported residues",
+  "top_source_sha256": "6f931acbb98a6a99d8dfe4a46eea11722f8bbeb7d2c22860c4b373f2522e3d6f"
+}

@@ -1,0 +1,9 @@
+# Grade-eight three-row height-five necessary gate
+
+After `C_sigma`, the height-one row, and all eight first-height-three rows, the selected necessary plane of the complete 47-channel homogeneous strict regular-G4 source has dimension 35 in each nonnull sign branch. Twelve channels first enter at height five. Their independently reproduced filtered jets have raw input-zero target rank twelve, but raw rank is not a selector result.
+
+Three literal full-output Fock rows with input `0` and outputs `296`, `872`, and `10646` are correction-clean. Independent two-rotor full-PBW duals reproduce their twelve-channel source values. For each row, an indexed producer and a separate Chevalley-Wick replay find zero `N4` on all 78,436 raw target-weight columns in four physical sectors, with a positive unrestricted-tensor control. The preceding `sN2` and `s²N0` layers vanish by the previously independent complete `N2` and relevant two-copy type-768 `N0` certificates for these same literal rows.
+
+The three height-five source rows have exact rank three. Joint ranks after `C_sigma`, h1, and all eight h3 rows are **12→13→14→15** in both sign branches. The selected necessary source dimension therefore falls **35→34→33→32**. Nine other first-height-five directions, later heights, full selector compatibility, mixed grades, other parents, and off-shell/irreducibility remain open.
+
+Evidence: [three-row exact binder](actual-image-curvature-fourform-grade8-h5-three-row-necessary-binder-v1.json) SHA `9d333b9a231f94ae3dc11295d774a3bdc0df0ad8023d3fee336e4395ff0c3898`. It pins all three independent source duals and complete `N4`, `N2`, and `N0` correction checks, plus exact joint ranks. The earlier [first-row note](actual-image-curvature-fourform-grade8-h5-first-row-necessary-20261101.md) remains a historical milestone.

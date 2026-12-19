@@ -1,0 +1,204 @@
+{
+  "ambient_h2_correction": "N2,j0 plus s*N0,j1; complete N2 raw target-weight source rows and two N0 highest lines vanish on all four selected rows",
+  "branches": {
+    "minus": {
+      "four_by_four_witness": {
+        "determinant": -1652947840509509055283200000000000,
+        "kernel_basis_indices": [
+          13,
+          17,
+          18,
+          20
+        ]
+      },
+      "h1_remaining_source_dimension": 23,
+      "h3_remaining_necessary_source_dimension": 19,
+      "h3_selected_row_rank": 4
+    },
+    "plus": {
+      "four_by_four_witness": {
+        "determinant": -1652947840509509055283200000000000,
+        "kernel_basis_indices": [
+          13,
+          17,
+          18,
+          20
+        ]
+      },
+      "h1_remaining_source_dimension": 23,
+      "h3_remaining_necessary_source_dimension": 19,
+      "h3_selected_row_rank": 4
+    }
+  },
+  "common_parameter": "A'=w1 wedge B, B=v2 wedge v3 wedge v4, p=v1+s w1, i_p A'=B/2",
+  "first_h3_source_columns": [
+    "q4-theta20-20010-copy1",
+    "q4-theta20-20010-copy2",
+    "q4-theta20-20010-copy3",
+    "q4-theta20-30100",
+    "q6-theta24-20010-copy1",
+    "q6-theta24-20010-copy2"
+  ],
+  "independent_h3_replay_pending": true,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-full29-stream-rank.json": "db6f7dc3a615befc57b4e5a6853c6d089f94ba10d779f53e107a3135daff63ff",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h3-hook-filtered-jets.json": "dc3e64fda657af638f5edf622d53eed66aac666517726adfae9ed2b80e01d0b9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h3-n2-new-rows-screen.json": "3bb438756d0870cf6265b769e16fa29a70651dc40acdea9c85851fd46b69f61d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h3-six-source-dual-target-preflight.json": "f5e38396c0985fc2f35537d495212e0bdae9886cf5e7236cc5faace1ee9f9079",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q5-h1-independent-audit.json": "ecd7fd0a1f108019a584b61cbfdd7c297704ee9e6bf02055afa5e9992dee1c01",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-q5-h1-selector-gate.json": "8ccc8939ac6776df3f64e5c88723426311ed12ad296b4715a1636f1c21a83464",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-6169-n2-row-screen.json": "5293ec400f13d1e6a278b82204e76ae1cabfe4356220e327f9e81c0ac920481b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-h2-type768-highest-independent-audit.json": "acc7f9bd8951f5c6b44ea4b87ccf3c6e21819456c4e10ef503886818e1795648",
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-total768-highest-physical-sources.json": "b937e8e5bd55b24595d54f83f78d418d161ef20302a8126a62579a767e0b0aae",
+    "docs/11d-offshell-work/P06/actual-image-selector-n2-weight-row-shortcut.json": "add38a0cf8112daeab47c07aa8a65678f69bd1f68be02199d50e1da4781f9437",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "operator_order": "graded right radical Q, then source T, then left Fhat on target; correction Fhat C has no right Q",
+  "passed": true,
+  "schema": "p06-grade12-h3-four-row-necessary-reduction-v1",
+  "scope": "Necessary grade12 h3 selected-row reduction on complete strict regular source family, after h1. The 23D source kernel is reduced at most to 19D in both branches, conditional on independent replay. Higher heights and full selector remain open.",
+  "selected_rows": [
+    {
+      "N2_raw_type768_weight_columns_zero": 5138,
+      "s_N0_two_highest_corrections": [
+        {
+          "Fhat_row": [
+            0,
+            0
+          ],
+          "sector": "84x128",
+          "split_ket_support": 0,
+          "unit_ket_support": 0
+        },
+        {
+          "Fhat_row": [
+            0,
+            0
+          ],
+          "sector": "128x84",
+          "split_ket_support": 0,
+          "unit_ket_support": 0
+        }
+      ],
+      "six_source_target": [
+        296524800,
+        0,
+        -364953600,
+        60825600,
+        6177600,
+        0
+      ],
+      "unit_input_output": [
+        54817,
+        26898
+      ]
+    },
+    {
+      "N2_raw_type768_weight_columns_zero": 5138,
+      "s_N0_two_highest_corrections": [
+        {
+          "Fhat_row": [
+            0,
+            0
+          ],
+          "sector": "84x128",
+          "split_ket_support": 10,
+          "unit_ket_support": 40
+        },
+        {
+          "Fhat_row": [
+            0,
+            0
+          ],
+          "sector": "128x84",
+          "split_ket_support": 10,
+          "unit_ket_support": 40
+        }
+      ],
+      "six_source_target": [
+        0,
+        633600,
+        17107200,
+        13305600,
+        0,
+        -79200
+      ],
+      "unit_input_output": [
+        6169,
+        5739
+      ]
+    },
+    {
+      "N2_raw_type768_weight_columns_zero": 5138,
+      "s_N0_two_highest_corrections": [
+        {
+          "Fhat_row": [
+            0,
+            0
+          ],
+          "sector": "84x128",
+          "split_ket_support": 0,
+          "unit_ket_support": 0
+        },
+        {
+          "Fhat_row": [
+            0,
+            0
+          ],
+          "sector": "128x84",
+          "split_ket_support": 0,
+          "unit_ket_support": 0
+        }
+      ],
+      "six_source_target": [
+        -118609920,
+        -18247680,
+        -672883200,
+        98841600,
+        -4942080,
+        -332640
+      ],
+      "unit_input_output": [
+        46241,
+        45673
+      ]
+    },
+    {
+      "N2_raw_type768_weight_columns_zero": 5138,
+      "s_N0_two_highest_corrections": [
+        {
+          "Fhat_row": [
+            0,
+            0
+          ],
+          "sector": "84x128",
+          "split_ket_support": 0,
+          "unit_ket_support": 0
+        },
+        {
+          "Fhat_row": [
+            0,
+            0
+          ],
+          "sector": "128x84",
+          "split_ket_support": 0,
+          "unit_ket_support": 0
+        }
+      ],
+      "six_source_target": [
+        0,
+        29568000,
+        607495680,
+        -72230400,
+        0,
+        290400
+      ],
+      "unit_input_output": [
+        32389,
+        28566
+      ]
+    }
+  ],
+  "six_source_target_four_by_four_minor_first_four_columns": 60633702428193716082573312000000
+}

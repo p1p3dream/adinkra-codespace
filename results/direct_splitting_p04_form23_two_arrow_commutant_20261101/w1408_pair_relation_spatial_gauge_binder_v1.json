@@ -1,0 +1,48 @@
+{
+  "exact_spatial_old_gauge_rank": 5,
+  "full_gauge_input_basis_size": 32768,
+  "holdout_cells": 768,
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/old_a3_spatial_output_cyclicity_v1.json": "9c0093de9698e2b5b6acfbb989b027c47ed45f524c2eff3caeda8947e317a07b",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_a3_return_covariance_v1.json": "fbc43da660bb76a0c2259b974b977c4b9bc03d9599cf4541471a03f645cbfb1d",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_pair_form2_copy1_gauge_holdout_v1.json": "706c00285155466ad97e7a3f190045b8a272ba311a1bccabfbb17168019f85c3",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_pair_relation_gauge_rank_v1.json": "89aa82ab2268e77a9348b00fe2e2e9a42b085a144d1884bd0c4e1bd14060d6d3",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_covariance_v1.json": "38233c5b8711b783084cccdb05ddae65ad7ee51c47411eed7d36178844e8eed3",
+    "scripts/offshell11/direct_p04_w1408_pair_relation_spatial_gauge_binder_v1.py": "94190d68e788eb51b5facaa9dba734dc9c44b592e14ee541ff9d8d9e9dbf1ca5"
+  },
+  "passed": true,
+  "proof": "At p=e0, the old auxiliary gauge image is the span of X_beta K_psi(e0) epsilon over all 32 x 32 charge and gauge-spinor basis pairs, hence is invariant under the stabilizer Spin(10). Each tested W1408 source is a Clifford/metric tensor contraction followed by the equivariant gamma-trace projector; each return is a Clifford/metric contraction. Their difference is therefore Spin(10)-equivariant. The complete 32768-input seed-row scan has exact rank five, with kernel solely form2 copy1. The seed spatial A3 output row (3,4,5; charge0) is cyclic under Spin(10), so zero on the entire invariant input subspace at that row implies zero at all 3840 spatial output rows. The five-row exact minor gives the matching lower bound for the full output map. The independent 768-cell holdout checks the direct return formulas away from the seed row.",
+  "schema": "direct-p04-w1408-pair-relation-spatial-gauge-binder-v1",
+  "scope": "Complete spatial old-A3 gauge-image rank of the six W1408 pair-gamma-minus-matched-degree-one quotient relations at p=e0, using typed covariance and cyclicity to propagate the exact all-input seed-row result. This does not prove new-fermion gauge descent, old-A3 reverse repair, other transformation arrows, full momentum-polynomial covariance, or irreducibility. Other field paths may cancel a nonzero pair-relation gauge image.",
+  "six_pair_relation_columns": [
+    [
+      "form2",
+      0
+    ],
+    [
+      "form2",
+      1
+    ],
+    [
+      "form3",
+      0
+    ],
+    [
+      "form3",
+      1
+    ],
+    [
+      "hook2",
+      0
+    ],
+    [
+      "hook3",
+      0
+    ]
+  ],
+  "spatial_output_dimension": 3840,
+  "unique_spatial_gauge_null_relation": [
+    "form2",
+    1
+  ]
+}

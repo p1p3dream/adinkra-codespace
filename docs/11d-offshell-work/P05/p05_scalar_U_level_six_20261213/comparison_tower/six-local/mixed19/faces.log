@@ -1,0 +1,20 @@
+t=y face generators [[0, 0, 1, 1, 0, 0], [1, 1, 2, 2, 1, 1], [1, 1, 4, 6, 1, 1]]; hence x18=t as well
+three-coordinate 45 h 22 top {[10, 6, 6, 0, 0]: -1, [10, 6, 6, 2, 0]: 1} diff {}
+three-coordinate 44 h 22 top {[10, 6, 6, 0, 0]: 1} diff {}
+three-coordinate 28 h 21 top {[9, 7, 5, 1, 1]: 1} diff {}
+three-coordinate 27 h 19 top {[9, 5, 5, 1, 1]: 1} diff {}
+three-coordinate 19 h 22 top {[8, 8, 6, 0, 0]: -1, [8, 8, 6, 2, 0]: 1} diff {}
+three-coordinate 18 h 22 top {[8, 8, 6, 0, 0]: 1} diff {}
+four-coordinate B2(2,2) [([10, 6, 6, 2, 0], [1, 0, 0]), ([11, 5, 5, 3, 1], [1, 0, 0]), ([12, 4, 4, 4, 0], [1, 0, 0])]
+four-coordinate B2(2,0) [([8, 8, 4, 4, 0], [1, -1, 0]), ([8, 8, 4, 4, 2], [0, 1, 0]), ([9, 7, 5, 3, 1], [1, 1, 0]), ([10, 6, 6, 2, 0], [1, 0, 0])]
+four-coordinate B2(0,0) [([6, 6, 6, 6, 0], [1, -1, 0]), ([6, 6, 6, 6, 2], [0, 1, 0]), ([7, 7, 5, 5, 1], [1, 0, 0]), ([7, 7, 5, 5, 3], [0, 1, 0]), ([8, 8, 4, 4, 0], [1, -1, 0]), ([8, 8, 4, 4, 2], [0, 1, 0])]
+fixed-vector Spin3 row {0: [2, -2, 0], 1: [1, 0, 0], 2: [0, 2, 0], 3: [0, 1, 0]}; free exterior doublet head (t-y)[0]+y[2]
+five-coordinate top [7, 7, 5, 5, 3] [0, 1, 0]
+five-coordinate top [9, 5, 5, 5, 3] [1, 0, 0]
+five-coordinate next [6, 6, 6, 4, 4]: source [0, 1, 0], capacity [0, 1, 0], surplus [0, 0, 0]
+five-coordinate next [6, 6, 6, 6, 2]: source [0, 1, 0], capacity [0, 1, 0], surplus [0, 0, 0]
+five-coordinate next [8, 6, 4, 4, 4]: source [1, 1, 0], capacity [1, 1, 1], surplus [0, 0, 1]
+five-coordinate next [8, 6, 6, 4, 2]: source [1, 1, 0], capacity [1, 1, 0], surplus [0, 0, 0]
+five-coordinate next [8, 8, 4, 4, 2]: source [0, 1, 0], capacity [0, 1, 0], surplus [0, 0, 0]
+five-coordinate next [10, 4, 4, 4, 4]: source [1, 0, 0], capacity [1, 0, 0], surplus [0, 0, 0]
+five-coordinate next [10, 6, 4, 4, 2]: source [1, 0, 0], capacity [1, 0, 0], surplus [0, 0, 0]

@@ -1,0 +1,344 @@
+{
+  "archived_weyl_literal_control": {
+    "id": [
+      "weyl",
+      "40000",
+      0,
+      0,
+      "full"
+    ],
+    "physical_replay": false,
+    "value": 0
+  },
+  "axis": 82,
+  "binding_inputs": [
+    "41000/R-highest.in",
+    "41000/R-highest.out"
+  ],
+  "cap": 15000000,
+  "capped_solver": true,
+  "carry": "4baa836f4f8e524dd61b3c52ae74debb6d6529da66de3700b635c84ee085d669",
+  "charged": 7545194,
+  "crosses": "444cb92e9dac1df7315edc8d55f63947340a6d8b06c68233535792fa76d29447",
+  "expected_right_highest": 2,
+  "fused_progress": {
+    "cancelled_after_sum": 76231,
+    "completed": true,
+    "dots": 1303,
+    "dropped_edges": 806057,
+    "last_node": 178,
+    "nonzero_dots": 1278,
+    "peak": 748205,
+    "retained_edges": 1678792
+  },
+  "graph_nodes": 416,
+  "ids": [
+    [
+      "weyl",
+      "41000",
+      0,
+      0,
+      "full"
+    ],
+    [
+      "weyl",
+      "41000",
+      0,
+      1,
+      "full"
+    ]
+  ],
+  "invariant_polarization": {
+    "ambient_pair_quadratics": 1540,
+    "boost_and_polarization_units": {
+      "1": 4,
+      "110": 1,
+      "215": 1,
+      "316": 1,
+      "413": 1,
+      "505": 65512,
+      "559": 2,
+      "601": 2,
+      "646": 2,
+      "686": 2,
+      "729": 2,
+      "767": 2,
+      "808": 2,
+      "844": 2,
+      "1134": 16380,
+      "1169": 32761,
+      "1194": 32761,
+      "1222": 32761,
+      "1245": 32761,
+      "1271": 32761,
+      "1292": 32761,
+      "1420": 16380,
+      "1440": 32761,
+      "1452": 32761,
+      "1467": 32761,
+      "1477": 32761,
+      "1519": 16380,
+      "1528": 32761,
+      "1531": 32761,
+      "1539": 16380
+    },
+    "compact_and_boost_skinny_checks": 37,
+    "exact_raw_diagonal_checks": [
+      -36,
+      4,
+      -4,
+      1
+    ],
+    "k_dot_2ell": 2,
+    "longitudinal_nulls_twice_normalized": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "normalized_sector_coefficients": [
+      36,
+      -4,
+      1
+    ],
+    "ricci_zero": true,
+    "symmetries_and_Bianchi_full_arrays": true,
+    "weyl_dimension": 1144
+  },
+  "left_support": 152,
+  "literal_control": {
+    "compared_nonzero": true,
+    "literal_packet_dots": [
+      [
+        92,
+        48909
+      ],
+      [
+        93,
+        43073
+      ],
+      [
+        94,
+        0
+      ],
+      [
+        95,
+        0
+      ],
+      [
+        96,
+        35117
+      ],
+      [
+        97,
+        51729
+      ],
+      [
+        98,
+        37264
+      ],
+      [
+        99,
+        0
+      ],
+      [
+        100,
+        0
+      ],
+      [
+        101,
+        9915
+      ]
+    ],
+    "node": 8,
+    "root_path": [
+      1,
+      0,
+      0
+    ],
+    "unpruned_exterior_support": 912
+  },
+  "literal_dot_table": "fc10b0183065460d49d99c0fe28aaa5762c713b2b2fb68f5e4d19557fbbcd0ba",
+  "literal_left_raises_zero": true,
+  "literal_right_input_slice": 3912,
+  "mask_progress": {
+    "live_cache_and_masks": 647110,
+    "mask_nodes": 384,
+    "whole_preimage_keys": 150
+  },
+  "masks": {
+    "deduplicated_parent_contributions": 15,
+    "distinct_immutable_sets": 217,
+    "literal_cached_edge": {
+      "add_index": 21,
+      "child": 53264400,
+      "drop_index": 20,
+      "literal_signed_coeff": 1,
+      "parent": 52215824,
+      "root_index": 4,
+      "transpose_signed_coeff": 1
+    },
+    "live_cache_and_masks": 681442,
+    "logical_mask_entries": 1318344,
+    "mask_nodes": 416,
+    "peak_cache_and_masks": 681906,
+    "whole_preimage_hits": 230,
+    "whole_preimage_keys": 185
+  },
+  "meter": {
+    "fixed_left_highest_intersection": 152,
+    "fused_left_packet_dot_terms": 706995,
+    "fused_left_signed_transition_tests": 2484849,
+    "intern_probes": 455,
+    "literal_cached_preimage_validation": 3,
+    "literal_validation_dot_terms": 2002,
+    "literal_validation_transitions": 2680,
+    "packet_local_mask_entries": 71901,
+    "parent_edge_requests": 415,
+    "parent_expression_probes": 416,
+    "preimage_child_keys": 572740,
+    "preimage_root_probes": 1284806,
+    "right_native_pairing": 4176,
+    "right_predecessor_root_tests": 366915,
+    "right_seed_assembly": 69510,
+    "right_transpose_transitions": 366915,
+    "unique_parent_mask_union_entries": 668181,
+    "whole_preimage_cache_probes": 415
+  },
+  "moves_after_left": 6732996,
+  "moves_after_masks": 3541000,
+  "native_right_norms": [
+    39441,
+    43241
+  ],
+  "natural_singleton_gain": {
+    "id": [
+      "weyl",
+      "41000",
+      0,
+      0,
+      "full"
+    ],
+    "modular_coefficient": 56874,
+    "row": 82,
+    "unit": 8391,
+    "value": 22165
+  },
+  "new_slots": [
+    {
+      "id": [
+        "weyl",
+        "41000",
+        0,
+        0,
+        "full"
+      ],
+      "native_norm": 39441,
+      "structural": false,
+      "value": 22165
+    },
+    {
+      "id": [
+        "weyl",
+        "41000",
+        0,
+        1,
+        "full"
+      ],
+      "native_norm": 43241,
+      "structural": false,
+      "value": 9501
+    }
+  ],
+  "normalization": {
+    "change_matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        8190,
+        1
+      ]
+    ],
+    "original_highest_copy_gram": [
+      [
+        39441,
+        62261
+      ],
+      [
+        62261,
+        10073
+      ]
+    ],
+    "unit_pivots": [
+      39441,
+      43241
+    ]
+  },
+  "old_unit": 16507,
+  "packet_sha256": "0278bbc47c2f189e756def0effccf4d09c00aa3cc9b2c4b7044f21431464df39",
+  "parent": "dc16e9870a43cdcc6f3c7ed9d828533867914b63b4e83d0a460faac0a63434cf",
+  "preparation": 941668,
+  "prime": 65521,
+  "reused_left_highest": "483c581d81f23cfb9bea0967cfc53856216042edba00402593b5629c546c778d",
+  "right_highest": {
+    "highest_multiplicity": 2,
+    "highest_supports": [
+      1568,
+      2488
+    ],
+    "input_sha256": "64be33f3230ab12ba1a9332a405324c59d05dbab51c5d39a0fa34ba80837a56a",
+    "minor": 31367,
+    "output_sha256": "d2b7ba5b399af9540b44b67a5aa7470c8e82a68c7b9f129d9c14b309834b3bbc",
+    "rank": 3910,
+    "row_count": 9164,
+    "sparse_entries": 26816,
+    "weight_size": 3912,
+    "work": 1665017
+  },
+  "right_seeds": {
+    "largest_seed_entries": 780,
+    "literal_gram_back_substitution": true,
+    "moves": 69510,
+    "nonzero_nodes": 144,
+    "right_seed_entries": 40320
+  },
+  "right_trace_and_raises_zero": true,
+  "right_transpose": {
+    "highest_entries": 1630,
+    "paths": 416,
+    "peak": 44708,
+    "sampled_literal_right_coefficients": 130
+  },
+  "root_intersection_counts": [
+    152
+  ],
+  "rss_bytes": 685572096,
+  "schema": "p05-d9-panel81-weyl41000-v1",
+  "seconds": 16.50723287499568,
+  "target_residue": 53691,
+  "weighted_exterior": 712557
+}

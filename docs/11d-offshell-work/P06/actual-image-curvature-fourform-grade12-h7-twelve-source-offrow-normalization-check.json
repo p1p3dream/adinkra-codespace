@@ -1,0 +1,83 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-forward-dual-options.bin": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-inverse-dual-options.bin": "2c35b7f2ba4ef8b03bb9dc21ef81e46b44b8393a88645edf98863059c131b0ef",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-twelve-source-manifest.json": "6df64237758b6584aa563e54cca9b36ea68d092a460375dfdbd082135cd08cc8",
+    "results/p06_grade14_filtered_rotor_generic": "4b66855566b17384549c7e700e83372a30be4ce2dafc1e0bf90aca14a5855305",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "method": "Right-Q then exact PBW reverse left-Fhat row. First transpose forward Spin rotor projected to radical degree N. Split sources pair directly with /2^(d/2); two formal-only q2 sources use a second inverse-transpose rotor and /[2*2^(d/2)], bypassing giant forward split jets.",
+  "passed": true,
+  "rows": [
+    {
+      "fhat_reverse_row": [
+        [
+          27070,
+          660
+        ],
+        [
+          38635,
+          -660
+        ]
+      ],
+      "functional_counts": {
+        "d12n5": {
+          "first_dual_support": 2794,
+          "first_rotor_run": "input=2003 candidates=1586376 nonzero=567896 output=2794",
+          "unit_functional_support": 2003
+        },
+        "d16n7": {
+          "first_dual_support": 8184,
+          "first_rotor_run": "input=3438 candidates=39330720 nonzero=4889408 output=8184",
+          "formal_dual_support": 32760,
+          "second_rotor_run": "input=8184 candidates=536346624 nonzero=101879808 output=32760",
+          "unit_functional_support": 3438
+        },
+        "d4n1": {
+          "first_dual_support": 14,
+          "first_rotor_run": "input=14 candidates=56 nonzero=52 output=14",
+          "unit_functional_support": 14
+        },
+        "d8n3": {
+          "first_dual_support": 364,
+          "first_rotor_run": "input=364 candidates=20384 nonzero=13808 output=364",
+          "unit_functional_support": 364
+        }
+      },
+      "input": 5864,
+      "output": 27070,
+      "right_charge_support": 1,
+      "source_values": {
+        "q2-theta16-00010": 0,
+        "q2-theta16-00010-extra": 0,
+        "q2-theta16-10100": 0,
+        "q4-theta20-00010": 48322560,
+        "q4-theta20-20010-copy1": 0,
+        "q4-theta20-20010-copy2": 0,
+        "q4-theta20-20010-copy3": 0,
+        "q4-theta20-30100": 0,
+        "q6-theta24-00010": 4392960,
+        "q6-theta24-20010-copy1": 0,
+        "q6-theta24-20010-copy2": 0,
+        "q8-theta28-00010": 63360
+      }
+    }
+  ],
+  "schema": "p06-grade12-h7-twelve-source-dual-target-preflight-v1",
+  "scope": "Two selected raw h7 target rows on twelve source coordinates. Complete post-h5 source-kernel projection and ambient h6 correction are separate.",
+  "source_names": [
+    "q2-theta16-00010",
+    "q4-theta20-00010",
+    "q6-theta24-00010",
+    "q8-theta28-00010",
+    "q2-theta16-00010-extra",
+    "q2-theta16-10100",
+    "q4-theta20-20010-copy1",
+    "q4-theta20-20010-copy2",
+    "q4-theta20-20010-copy3",
+    "q4-theta20-30100",
+    "q6-theta24-20010-copy1",
+    "q6-theta24-20010-copy2"
+  ]
+}

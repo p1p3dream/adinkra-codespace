@@ -1,0 +1,52 @@
+{
+  "constraint_result": "In the selected degree-plus-two Fock block, M_plus and M_minus vanish and N_old is nonzero on both raw source maps",
+  "coverage": "One exact target Fock block with active-state degree shift +2 and weight shift (2,2,2,2,0), not the complete ambient operator",
+  "four_mode_byte_identical": true,
+  "gamma28_N_old": {
+    "first_cell": 10607,
+    "first_value": -199680,
+    "nonzero_cells": 24128
+  },
+  "gamma30_N_old": {
+    "first_cell": 10607,
+    "first_value": -33280,
+    "nonzero_cells": 24128
+  },
+  "input_sha256": {
+    "cuda/p06_curvature_fourform_raw_membership_v1.cu": "98020c7afc5c2a585678bd309c46ad392e8dddbf7be6f43f8bad01d8199d5ae6",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "ca13d749c9617b4d0bab9c8af4bb5964879fec56d5d7082d719677562fb5f966",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-typed-gamma28-mutant.bin": "c6a3e0b8d3245da5b9781e533074cfa24eac767eb0a20a5a398e71721739d0d3",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-typed-gamma28-payload.bin": "4868701d57ebcca8941c921b0106f0161166ddc6adadddde1a469333fa597c53",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-typed-gamma30-payload.bin": "943e8d846da136c49afa99fc93c02529184d64b34d4dd1c1cffe966774c55b48",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma28-memcheck.json": "0f66cf9973ebd56436b4e9008c8bb441423335b407f45084145951bd615f1bed",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma28-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma28-replay.json": "0f66cf9973ebd56436b4e9008c8bb441423335b407f45084145951bd615f1bed",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma28-synccheck.json": "0f66cf9973ebd56436b4e9008c8bb441423335b407f45084145951bd615f1bed",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma28-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma30-memcheck.json": "d58e219aa5cb1f3d3ce8653bf1ad75fb1bee8fedcc6964fdaba4e5452f20f9c6",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma30-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma30-replay.json": "d58e219aa5cb1f3d3ce8653bf1ad75fb1bee8fedcc6964fdaba4e5452f20f9c6",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma30-synccheck.json": "d58e219aa5cb1f3d3ce8653bf1ad75fb1bee8fedcc6964fdaba4e5452f20f9c6",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/gamma30-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/mutation.json": "a5ae79a5880f9b6d5b4487cb84bb784360a0fdaf80d185c7fbc82ff229899879",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/normal.json": "d58e219aa5cb1f3d3ce8653bf1ad75fb1bee8fedcc6964fdaba4e5452f20f9c6",
+    "docs/11d-offshell-work/P06/curvature-fourform-raw-membership-v1/theta28.json": "0f66cf9973ebd56436b4e9008c8bb441423335b407f45084145951bd615f1bed",
+    "results/momentum_quartic_scalar_spectrum_v1/device.json.bin": "3458b4f558c1b1b3574b7c168b83446849e71e92f3c131cf2339564ab81c4d99",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "mutation": {
+    "N_old_first_value_after": -197600,
+    "N_old_first_value_before": -199680,
+    "coefficient_after": -15,
+    "coefficient_before": -16,
+    "theta_mask": 98307
+  },
+  "null_DVR_transfer": "At p(s)=v1+s w1, p(s)^2=s and the transverse projection of v1 is (v1-s w1)/2. Thus A has nonzero transverse Lambda4 component over Frac(O). Since each Lorentz-equivariant N_old composed with the raw source map is nonzero on the irreducible Spin10 Lambda4 at p=z, it is injective on that summand for every nonnull p. Longitudinal Lambda3 cannot cancel the inequivalent Lambda4 image. Both raw sources therefore fail N_old over O on this fixed null deformation.",
+  "passed": true,
+  "reference_A": "v1 wedge v2 wedge v3 wedge v4, pure transverse Spin10 Lambda4 dimension210",
+  "reference_nonnull_momentum": "p=z",
+  "sanitizer_errors": 0,
+  "schema": "p06-curvature-fourform-raw-membership-seal-v1",
+  "scope": "A nonzero N_old entry in one exact target Fock block excludes raw theta30 Z and raw theta28 L wedge Z source maps from either C_sigma branch, globally and over the fixed split null DVR. The listed nonzero counts are block counts, not full operator support. Scalar-isotypic projection, a constrained correction, a different source channel, and the full curvature-to-selector map remain open.",
+  "source": "Typed A330 upper highest, theta30 Z and theta28 L wedge Z; exact theta-to-D reversal verified"
+}

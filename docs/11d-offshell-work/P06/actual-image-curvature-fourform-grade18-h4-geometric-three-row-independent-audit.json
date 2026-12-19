@@ -1,0 +1,63 @@
+{
+  "common_parameter": "A'=w1 wedge (v2 wedge v3 wedge v4)",
+  "determinant": 450475082463609744865099776000,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-full-eight-stream-rank.json": "7fe043d29ef143804fb565c49ec34fa79702018190b8beadaabcec7a5d3efe1c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-h4-full-w1-w3-row-independent-audit.json": "7128fb8b8de7156d3b43b91de15da37958afc26c73b8a2d2001526559d8290fa",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "operator_order": "graded right Q, then source T, then left Fhat",
+  "passed": true,
+  "rows": [
+    {
+      "geometric": [
+        -12148899840,
+        -94206689280,
+        58279034880
+      ],
+      "input": 54817,
+      "output": 26898,
+      "primitive": [
+        163553280,
+        58122240,
+        1351680
+      ]
+    },
+    {
+      "geometric": [
+        13073448960,
+        83501383680,
+        -48603709440
+      ],
+      "input": 5864,
+      "output": 27070,
+      "primitive": [
+        -144967680,
+        -21964800,
+        -337920
+      ]
+    },
+    {
+      "geometric": [
+        -76121210880,
+        -445340712960,
+        252823633920
+      ],
+      "input": 27031,
+      "output": 5739,
+      "primitive": [
+        773160960,
+        35143680,
+        0
+      ]
+    }
+  ],
+  "schema": "p06-grade18-h4-geometric-three-row-independent-audit-v1",
+  "scope": "Only the exact geometric K0/K1/K2 h4 target rows and rank3 minor are certified. No correction-space or selector inference is made here.",
+  "source_supports": [
+    4004,
+    364,
+    4
+  ]
+}

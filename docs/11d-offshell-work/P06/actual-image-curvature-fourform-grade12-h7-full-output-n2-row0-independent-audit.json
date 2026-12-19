@@ -1,0 +1,53 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 836,
+      "sector": "44x128",
+      "unit_input_output": [
+        0,
+        32771
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 1733,
+      "sector": "84x128",
+      "unit_input_output": [
+        0,
+        32771
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 836,
+      "sector": "128x44",
+      "unit_input_output": [
+        0,
+        32771
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 1733,
+      "sector": "128x84",
+      "unit_input_output": [
+        0,
+        32771
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h7-full-output-n2-row0-preflight.json": "3e85602161905d0818608687a9475eb75a4e596d1875948919d8d78e006ccd55",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade12-h7-full-output-n2-row0-independent-audit-v1",
+  "scope": "Separate exact target-weight replay of grade12 residual h7 input0 to full-Fhat output32771 using archived physical free representatives, U_phys, right Morita and physical44 normalization. Zero on the raw tensor weight basis covers every highest type768 N2 correction. It does not bind the raw h7 target or N4/N6/N0 correction."
+}

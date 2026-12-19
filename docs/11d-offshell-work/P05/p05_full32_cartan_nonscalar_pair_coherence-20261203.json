@@ -1,0 +1,101 @@
+{
+  "schema": "p05-full32-cartan-nonscalar-pair-coherence-v1",
+  "scalar_receipt_sha256": "259ef959129afb78e72db6ed2228c08dc0bc42d785182e669d89d8308b4e2d5e",
+  "compact_A_B_intertwining_identity_checks": 256,
+  "symmetric_charge_pair_orbit_dimensions": [
+    1,
+    9,
+    126
+  ],
+  "symmetric_charge_pair_joint_rank": 136,
+  "nonscalar_components": {
+    "vector": {
+      "highest_pair": [
+        [
+          0,
+          7,
+          "-1/2"
+        ],
+        [
+          1,
+          6,
+          "1/2"
+        ],
+        [
+          2,
+          5,
+          "-1/2"
+        ],
+        [
+          3,
+          4,
+          "1/2"
+        ],
+        [
+          4,
+          3,
+          "1/2"
+        ],
+        [
+          5,
+          2,
+          "-1/2"
+        ],
+        [
+          6,
+          1,
+          "1/2"
+        ],
+        [
+          7,
+          0,
+          "-1/2"
+        ]
+      ],
+      "lambda_coefficients_checked": 32,
+      "parameter_low_order_equations_per_lambda": 3,
+      "support": {
+        "G_sV0": 25,
+        "G_sV1": 1432,
+        "G_sU": 376,
+        "G_eV": 17376,
+        "G_eU": 10281
+      },
+      "second_homotopy_evaluation_sha256": {
+        "sV0": "ee0926b196ee0e0710d83288cb75c79cb01c2307b75f27e572973b69884198c6",
+        "sV1": "97d85108380dedadd0d5b7a9fbc18a6645b86d29bc8e81617321045e68bbd033",
+        "sChi0": "5177b9267f52026c61fcf8dca3fc46141cd6c0e63ff9f8c476ded1000f26ea8f",
+        "eV": "5e8ebb40999ffda2255b6efc491e4b3fe7a64be67d2884f0e9094abe407c992e",
+        "eChi": "5e809874cd8e30d9d82f100edd127f29a0eb4333fa01f81ce0babd1b20754445"
+      },
+      "all_four_slot_equations_verified": true
+    },
+    "four_form": {
+      "highest_pair": [
+        [
+          0,
+          0,
+          "1"
+        ]
+      ],
+      "lambda_coefficients_checked": 32,
+      "parameter_low_order_equations_per_lambda": 3,
+      "support": {
+        "G_sV0": 4,
+        "G_sV1": 460,
+        "G_sU": 80,
+        "G_eV": 1880,
+        "G_eU": 1348
+      },
+      "second_homotopy_evaluation_sha256": {
+        "sV0": "2704f42a29d0422ddeb3b54790c6f8f133c48d12182c5038c0674a47c795170e",
+        "sV1": "f1b885c7965c242fdf54b63b2e3cad2e79d2cf6370daea65019837c1f00a7bf7",
+        "sChi0": "d512cd90f205451dcf0d30a192bf449bfdeee6142f33cd31752171c54b2a7264",
+        "eV": "9fb1007a8f2e28554ef2ce81a2dfa81e6aba6c4b8d9f14068fc8d2ca78379126",
+        "eChi": "5cfb7706d300b4b6186ae938a479f90de35390d70aa22390591dc05a40e0c674"
+      },
+      "all_four_slot_equations_verified": true
+    }
+  },
+  "scope": "All symmetric charge pairs on the fixed trait presentation up to second homotopy; not strict, higher, or off-shell closure."
+}

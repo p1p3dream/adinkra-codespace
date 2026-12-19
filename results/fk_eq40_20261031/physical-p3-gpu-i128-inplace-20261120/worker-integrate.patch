@@ -1,0 +1,315 @@
+--- a/build.rs
++++ b/build.rs
+@@ -4,6 +4,7 @@
+ 
+ fn main() {
+     println!("cargo:rerun-if-changed=cuda/second_momentum_fx_cuda.cu");
++    println!("cargo:rerun-if-changed=cuda/fk_p3_i128_inplace.cuh");
+     println!("cargo:rerun-if-changed=cuda/complete_f_sparse_cuda.cu");
+     println!("cargo:rerun-if-changed=cuda/fk_cubic_hook_stream.cu");
+     println!("cargo:rerun-if-changed=cuda/fk_cubic_hook_kernel.cuh");
+--- a/cuda/second_momentum_fx_cuda.cu
++++ b/cuda/second_momentum_fx_cuda.cu
+@@ -1,5 +1,6 @@
+ #include <cuda_runtime.h>
+ #include <cub/cub.cuh>
++#include "fk_p3_i128_inplace.cuh"
+ 
+ #include <cstddef>
+ #include <cstdint>
+@@ -261,6 +262,7 @@
+   uint64_t p3_three_prime_unique_since_fold = 0;
+   unsigned long long *p3_three_prime_expanded = nullptr;
+   uint32_t *p3_three_prime_invalid = nullptr;
++  uint32_t *p3_three_prime_source_counts = nullptr;
+   bool legacy_contraction = false;
+   SourceEntry *sources = nullptr;
+   uint32_t *output_real = nullptr;
+@@ -348,6 +350,7 @@
+   cudaFree(context->p3_three_prime_wide_imaginary);
+   cudaFree(context->p3_three_prime_expanded);
+   cudaFree(context->p3_three_prime_invalid);
++  cudaFree(context->p3_three_prime_source_counts);
+   cudaFree(context->expanded);
+   cudaFree(context->recoupling_keys[0]);
+   cudaFree(context->recoupling_keys[1]);
+@@ -993,7 +996,7 @@
+ __global__ void accumulate_p3_three_prime_multicol_kernel(
+     const uint64_t *__restrict__ keys,
+     const uint32_t *__restrict__ key_prime_column_coefficients,
+-    uint32_t unique_count, uint32_t active_columns,
++    uint32_t unique_count, uint32_t active_columns, uint32_t coefficient_stride,
+     const uint32_t *__restrict__ plan_pair_offsets,
+     const P3ThreePrimeDeviceEntry *__restrict__ plan_entries,
+     const uint64_t *__restrict__ pair_salts, uint32_t prime0,
+@@ -1051,9 +1054,7 @@
+     const uint32_t prime_slot = index / active_columns;
+     const uint32_t column = index % active_columns;
+     const uint32_t coefficient = key_prime_column_coefficients[
+-        (static_cast<uint64_t>(source_index) * kPrimeCount + prime_slot) *
+-            active_columns +
+-        column];
++        static_cast<uint64_t>(source_index) * coefficient_stride + index];
+     shared_coefficients[prime_slot][column] = coefficient;
+     if (coefficient >= primes[prime_slot]) atomicExch(invalid, 2U);
+   }
+@@ -3431,13 +3432,14 @@
+ }
+ 
+ int adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
+-    void *opaque, const uint64_t *keys,
+-    const uint32_t *key_prime_column_coefficients, uint32_t unique_count,
+-    uint32_t active_columns, uint64_t *expanded_contributions,
++    void *opaque, const uint64_t *keys, const void *coefficients,
++    uint32_t unique_count, uint32_t active_columns, uint32_t *source_counts,
++    uint64_t *expanded_contributions,
+     float *kernel_milliseconds, char *error, size_t error_capacity) {
+   Context *context = static_cast<Context *>(opaque);
++  const bool pack_i128 = source_counts != nullptr;
+   if (context == nullptr || keys == nullptr ||
+-      key_prime_column_coefficients == nullptr || unique_count == 0 ||
++      coefficients == nullptr || unique_count == 0 ||
+       active_columns == 0 || active_columns > 32 ||
+       active_columns != context->p3_three_prime_active_columns ||
+       expanded_contributions == nullptr || kernel_milliseconds == nullptr ||
+@@ -3451,13 +3453,47 @@
+               "invalid CUDA p3 three-prime multi-column input");
+     return 1;
+   }
++  if (pack_i128) {
++    if (active_columns > 3 || context->p3_three_prime_values[0] != 1073741783U ||
++        context->p3_three_prime_values[1] != 1073741723U ||
++        context->p3_three_prime_values[2] != 1073741719U) {
++      set_error(error, error_capacity, "unsupported CUDA p3 signed packing layout");
++      return 1;
++    }
++    if (context->p3_three_prime_source_counts == nullptr) {
++      constexpr size_t bytes = 9 * sizeof(uint32_t);
++      size_t free_bytes = 0;
++      size_t total_bytes = 0;
++      if (context->allocated_bytes > UINT64_MAX - bytes ||
++          context->allocated_bytes + bytes > context->recoupling_hard_cap_bytes) {
++        set_error(error, error_capacity, "CUDA p3 source counts exceed device cap");
++        return 1;
++      }
++      if (!check_cuda(cudaMemGetInfo(&free_bytes, &total_bytes), error,
++                      error_capacity, "query CUDA p3 source-count memory")) {
++        return 1;
++      }
++      if (free_bytes < bytes + kDeviceHeadroomBytes) {
++        set_error(error, error_capacity, "insufficient CUDA p3 source-count memory");
++        return 1;
++      }
++      if (!check_cuda(cudaMalloc(&context->p3_three_prime_source_counts, bytes),
++                      error, error_capacity, "allocate CUDA p3 source counts")) {
++        return 1;
++      }
++      context->allocated_bytes += bytes;
++      context->buffer_high_water_bytes =
++          max(context->buffer_high_water_bytes, context->allocated_bytes);
++    }
++  }
+   if (!ensure_multicol_workspace(context, unique_count, active_columns, error,
+                                  error_capacity)) {
+     return 1;
+   }
++  const uint32_t coefficient_stride = (pack_i128 ? 4U : 3U) * active_columns;
+   size_t coefficient_count = 0;
+   size_t coefficient_bytes = 0;
+-  if (!checked_multiply_size(unique_count, 3ULL * active_columns,
++  if (!checked_multiply_size(unique_count, coefficient_stride,
+                              &coefficient_count) ||
+       !checked_multiply_size(coefficient_count, sizeof(uint32_t),
+                              &coefficient_bytes)) {
+@@ -3493,7 +3529,7 @@
+                   "upload CUDA p3 three-prime keys") ||
+       !check_cuda(cudaMemcpyAsync(
+                       reinterpret_cast<uint32_t *>(context->multicol_values),
+-                      key_prime_column_coefficients, coefficient_bytes,
++                      coefficients, coefficient_bytes,
+                       cudaMemcpyHostToDevice, context->stream),
+                   error, error_capacity,
+                   "upload CUDA p3 three-prime coefficients") ||
+@@ -3506,19 +3542,46 @@
+       !check_cuda(cudaMemsetAsync(context->p3_three_prime_invalid, 0,
+                                   sizeof(uint32_t), context->stream),
+                   error, error_capacity,
+-                  "clear CUDA p3 three-prime validity") ||
+-      !check_cuda(cudaEventRecord(context->started, context->stream), error,
+-                  error_capacity,
+-                  "record CUDA p3 three-prime start")) {
++                  "clear CUDA p3 three-prime validity")) {
+     return 1;
+   }
++  const size_t source_count_bytes = 3ULL * active_columns * sizeof(uint32_t);
++  if (pack_i128) {
++    auto *counts = context->p3_three_prime_source_counts;
++    auto *data = reinterpret_cast<uint32_t *>(context->multicol_values);
++    if (!check_cuda(cudaMemsetAsync(counts, 0, source_count_bytes, context->stream),
++                    error, error_capacity, "clear CUDA p3 source counts")) {
++      return 1;
++    }
++    const uint32_t blocks = (unique_count - 1U) / 256U + 1U;
++    switch (active_columns) {
++      case 1:
++        fk_p3_i128::pack<1><<<blocks, 256, 0, context->stream>>>(data, unique_count, counts);
++        break;
++      case 2:
++        fk_p3_i128::pack<2><<<blocks, 256, 0, context->stream>>>(data, unique_count, counts);
++        break;
++      default:
++        fk_p3_i128::pack<3><<<blocks, 256, 0, context->stream>>>(data, unique_count, counts);
++        break;
++    }
++    if (!check_cuda(cudaGetLastError(), error, error_capacity,
++                    "launch CUDA p3 signed packing")) {
++      return 1;
++    }
++  }
++  if (!check_cuda(cudaEventRecord(context->started, context->stream), error,
++                  error_capacity, "record CUDA p3 three-prime start")) {
++    return 1;
++  }
+   constexpr uint32_t threads = 128;
+   const auto launch = [&](auto *real, auto *imaginary) {
+     accumulate_p3_three_prime_multicol_kernel<<<unique_count, threads, 0,
+                                                  context->stream>>>(
+         context->multicol_keys,
+         reinterpret_cast<const uint32_t *>(context->multicol_values),
+-        unique_count, active_columns, context->p3_plan_pair_offsets,
++        unique_count, active_columns, coefficient_stride,
++        context->p3_plan_pair_offsets,
+         context->p3_three_prime_plan_entries, context->pair_salts,
+         context->p3_three_prime_values[0], context->p3_three_prime_values[1],
+         context->p3_three_prime_values[2],
+@@ -3551,6 +3614,12 @@
+                                   context->stream),
+                   error, error_capacity,
+                   "download CUDA p3 three-prime validity") ||
++      (pack_i128 &&
++       !check_cuda(cudaMemcpyAsync(source_counts,
++                                  context->p3_three_prime_source_counts,
++                                  source_count_bytes, cudaMemcpyDeviceToHost,
++                                  context->stream),
++                   error, error_capacity, "download CUDA p3 source counts")) ||
+       !check_cuda(cudaStreamSynchronize(context->stream), error,
+                   error_capacity,
+                   "finish CUDA p3 three-prime accumulation") ||
+--- a/src/eleven_dimensional_second_momentum_gpu.rs
++++ b/src/eleven_dimensional_second_momentum_gpu.rs
+@@ -2485,9 +2485,10 @@
+         fn adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
+             context: *mut c_void,
+             keys: *const u64,
+-            key_prime_column_coefficients: *const u32,
++            coefficients: *const c_void,
+             unique_count: u32,
+             active_columns: u32,
++            source_counts: *mut u32,
+             expanded_contributions: *mut u64,
+             kernel_milliseconds: *mut f32,
+             error: *mut c_char,
+@@ -4236,33 +4237,49 @@
+                 return Err("CUDA persistent p3 three-prime identity is invalid".to_string());
+             }
+             self.cuda.reserve_multicol(keys.len(), active_columns)?;
+-            let coefficient_count = keys
+-                .len()
+-                .checked_mul(3)
+-                .and_then(|value| value.checked_mul(active_columns))
+-                .ok_or_else(|| "CUDA p3 three-prime coefficient count overflow".to_string())?;
+-            self.coefficients.clear();
+-            self.coefficients
+-                .try_reserve_exact(coefficient_count.saturating_sub(self.coefficients.capacity()))
+-                .map_err(|error| format!("reserve CUDA p3 three-prime coefficients: {error}"))?;
++            let pack_on_gpu = cfg!(target_endian = "little")
++                && active_columns <= 3
++                && std::env::var("ADYNKRA_P3_GPU_I128_PACK").as_deref() == Ok("1");
++            let unique_count = u32::try_from(keys.len())
++                .map_err(|_| "CUDA p3 three-prime key count exceeds u32".to_string())?;
+             let mut source_counts = vec![vec![0_usize; active_columns]; 3];
+-            for (key_index, &key) in keys.iter().enumerate() {
+-                unpack_recoupling_key(key)?;
+-                for prime_slot in 0..3 {
+-                    let prime = GPU_FX_PRIMES[prime_slot];
+-                    for lane in 0..active_columns {
+-                        let coefficient = key_major_values[key_index * active_columns + lane];
+-                        let residue = i128_mod(coefficient, prime);
+-                        self.coefficients.push(residue);
+-                        if residue != 0 {
+-                            source_counts[prime_slot][lane] += 1;
++            let mut device_source_counts = [0_u32; 9];
++            let (coefficients, source_counts_out) = if pack_on_gpu {
++                for &key in keys {
++                    unpack_recoupling_key(key)?;
++                }
++                (
++                    key_major_values.as_ptr().cast(),
++                    device_source_counts.as_mut_ptr(),
++                )
++            } else {
++                let coefficient_count = key_major_values
++                    .len()
++                    .checked_mul(3)
++                    .ok_or_else(|| "CUDA p3 three-prime coefficient count overflow".to_string())?;
++                self.coefficients.clear();
++                self.coefficients
++                    .try_reserve_exact(coefficient_count)
++                    .map_err(|error| format!("reserve CUDA p3 three-prime coefficients: {error}"))?;
++                for (key_index, &key) in keys.iter().enumerate() {
++                    unpack_recoupling_key(key)?;
++                    for prime_slot in 0..3 {
++                        let prime = GPU_FX_PRIMES[prime_slot];
++                        for lane in 0..active_columns {
++                            let coefficient = key_major_values[key_index * active_columns + lane];
++                            let residue = i128_mod(coefficient, prime);
++                            self.coefficients.push(residue);
++                            if residue != 0 {
++                                source_counts[prime_slot][lane] += 1;
++                            }
+                         }
+                     }
+                 }
+-            }
+-            if source_counts.iter().flatten().all(|&count| count == 0) {
+-                return Err("CUDA persistent p3 three-prime input is zero".to_string());
+-            }
++                if source_counts.iter().flatten().all(|&count| count == 0) {
++                    return Err("CUDA persistent p3 three-prime input is zero".to_string());
++                }
++                (self.coefficients.as_ptr().cast(), std::ptr::null_mut())
++            };
+             let mut expanded_flat = vec![0_u64; 3 * active_columns];
+             let mut kernel_milliseconds = 0.0;
+             let mut error = [0_i8; ERROR_CAPACITY];
+@@ -4270,10 +4287,10 @@
+                 adynkra_fx_cuda_accumulate_p3_three_prime_multicol(
+                     self.cuda.context.as_ptr(),
+                     keys.as_ptr(),
+-                    self.coefficients.as_ptr(),
+-                    u32::try_from(keys.len())
+-                        .map_err(|_| "CUDA p3 three-prime key count exceeds u32".to_string())?,
++                    coefficients,
++                    unique_count,
+                     active_columns as u32,
++                    source_counts_out,
+                     expanded_flat.as_mut_ptr(),
+                     &mut kernel_milliseconds,
+                     error.as_mut_ptr(),
+@@ -4282,6 +4299,16 @@
+             };
+             if status != 0 {
+                 return Err(error_string(&error));
++            }
++            if pack_on_gpu {
++                for (count, value) in source_counts.iter_mut().flatten().zip(device_source_counts) {
++                    *count = value as usize;
++                }
++                // All-zero residues generate no cubic contributions, so this
++                // rejection leaves the numerical accumulator unchanged.
++                if source_counts.iter().flatten().all(|&count| count == 0) {
++                    return Err("CUDA persistent p3 three-prime input is zero".to_string());
++                }
+             }
+             Ok(CudaP3ThreePrimeTiming {
+                 source_counts,

@@ -1,0 +1,68 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 4096,
+      "raw_target_weight_columns": 91345,
+      "sector": "44x128",
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 4096,
+      "raw_target_weight_columns": 174762,
+      "sector": "84x128",
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 4096,
+      "raw_target_weight_columns": 91345,
+      "sector": "128x44",
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 4096,
+      "raw_target_weight_columns": 174762,
+      "sector": "128x84",
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h9-n8-indexed-row2.json": "241d341b7d1939726e10cd4ed7f0329e0d4aac82758f42f12f1736c79096e1bd",
+    "docs/11d-offshell-work/P06/actual-image-selector-n8-radial-wedge-control.json": "7b1e378dd1af0a439c5249cb5a759c1676bef0d3c6ca50d0e5a450e9d41cb8e3",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade12-h9-n8-row2-independent-audit-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay of the row2 selected grade12 h9 row, using Chevalley Wick recurrence independently checked against direct 40320-permutation action. Zero on the full raw tensor weight basis covers every highest type768 N8 correction for this row. Other h8 correction sectors and the full selector remain separate.",
+  "unrestricted_positive_control": {
+    "exact_row_imaginary": 2640,
+    "left_physical": 128,
+    "octuple": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      14,
+      15
+    ],
+    "right_physical": 13
+  }
+}

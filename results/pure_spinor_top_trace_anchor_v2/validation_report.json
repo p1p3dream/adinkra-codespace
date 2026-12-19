@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.3024784220033325,
+      "report_sha256": "fad52353b865d7b97d453cc6b5af6bc3b7de9e7f54625406139af1f40f07bff4",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "8427343112205511f9dd555fc0f0d6d3b6a1411052c064fde6337f8a4bbddf1e",
+      "result": {
+        "source_anchor_value": 7,
+        "selector_rejected": true,
+        "passed": true,
+        "bad": 0,
+        "source_found": 1,
+        "top_found": 1,
+        "source_anchor_zero": 0,
+        "ideal_exclusions": 11,
+        "lowering_checks": 64,
+        "lowering_controls": 4,
+        "lowest_anchor": 1,
+        "general_trace_functional_constructed": false,
+        "source_normalization_joined": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.2928519200067967,
+      "report_sha256": "fad52353b865d7b97d453cc6b5af6bc3b7de9e7f54625406139af1f40f07bff4",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "8427343112205511f9dd555fc0f0d6d3b6a1411052c064fde6337f8a4bbddf1e",
+      "result": {
+        "source_anchor_value": 7,
+        "selector_rejected": true,
+        "passed": true,
+        "bad": 0,
+        "source_found": 1,
+        "top_found": 1,
+        "source_anchor_zero": 0,
+        "ideal_exclusions": 11,
+        "lowering_checks": 64,
+        "lowering_controls": 4,
+        "lowest_anchor": 1,
+        "general_trace_functional_constructed": false,
+        "source_normalization_joined": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.18247537402203307,
+      "report_sha256": "fad52353b865d7b97d453cc6b5af6bc3b7de9e7f54625406139af1f40f07bff4",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "8427343112205511f9dd555fc0f0d6d3b6a1411052c064fde6337f8a4bbddf1e",
+      "result": {
+        "source_anchor_value": 7,
+        "selector_rejected": true,
+        "passed": true,
+        "bad": 0,
+        "source_found": 1,
+        "top_found": 1,
+        "source_anchor_zero": 0,
+        "ideal_exclusions": 11,
+        "lowering_checks": 64,
+        "lowering_controls": 4,
+        "lowest_anchor": 1,
+        "general_trace_functional_constructed": false,
+        "source_normalization_joined": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.19247920898487791,
+      "report_sha256": "fad52353b865d7b97d453cc6b5af6bc3b7de9e7f54625406139af1f40f07bff4",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "8427343112205511f9dd555fc0f0d6d3b6a1411052c064fde6337f8a4bbddf1e",
+      "result": {
+        "source_anchor_value": 7,
+        "selector_rejected": true,
+        "passed": true,
+        "bad": 0,
+        "source_found": 1,
+        "top_found": 1,
+        "source_anchor_zero": 0,
+        "ideal_exclusions": 11,
+        "lowering_checks": 64,
+        "lowering_controls": 4,
+        "lowest_anchor": 1,
+        "general_trace_functional_constructed": false,
+        "source_normalization_joined": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/pure_spinor_top_trace_anchor_v2.cu": "6fa7549b37df1d124362d4e28c1788d4c8a39ce717c0a26776e7d51848967f13",
+    "results/pure_spinor_top_trace_anchor_v2/probe": "b16ffdb3d54ec679a724b785204be2fd749e9bd27199e021b5e1276aa2e51f4b",
+    "scripts/run_pure_spinor_top_trace_anchor_v2.py": "9eb9f1c29aba27214167fa371bd6630f900e97b15147b6b9e66627a897b2ead8",
+    "results/pure_spinor_top_trace_inventory_v2/normal.json.bin": "a3f3b4cd8541ceefca38963c8309aca4a4e5214b7746cf981659bd98332e0dfd",
+    "results/pure_spinor_top_trace_inventory_v2/sealed_report.json": "e27266be76014fbdc16aa2fc723775dac011022be0109c0a6bd8780ea3080aa4",
+    "docs/adynkra-11d-pure-spinor-top-trace-contract-20260913.md": "200631f8c0b42a87073085c1644980b80e606993ccd2328aa636d7730e1029f5",
+    "cuda/pure_spinor_top_trace_inventory_v2.cu": "571710787a189b39193d8cb2c27c21d73233b26b76b3b9421966a995b448f1d4",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "single_coefficient_selector_rejected": true,
+  "trace_functional_constructed": false,
+  "irreducibility_proved": false
+}

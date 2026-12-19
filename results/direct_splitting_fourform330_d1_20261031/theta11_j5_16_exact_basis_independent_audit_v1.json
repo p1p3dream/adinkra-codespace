@@ -1,0 +1,49 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/theta11_pair_j5_16.json": "b14e2a176c2e89e94ebc0c8afcfbcb69ee28e26992025e1407566f8cc10380b6",
+    "results/direct_splitting_fourform330_d1_20261031/theta11_target_highest_fast_j5_16.json": "bc5078667c5bb2762e581cff96a149190c3141f29b2c70685374209ed5ac7868",
+    "results/direct_splitting_fourform330_d1_20261031/theta11_target_sparse_j5_16.bin": "77569d68280fffab416a1e64e06880938282e001a96b86a265cb11c6c95fa4d4",
+    "scripts/offshell11/direct_splitting_j5_16_exact_basis_independent_v1.cpp": "88a79ec0700f62a30ad80efd58532f7238cf9a49ca053bcd74df7fff93a86cff"
+  },
+  "exact_raising": {
+    "basis_vectors": 24,
+    "exact_zero_residual_checks": 10068000,
+    "first_row_single_entry_mutation_delta": -3,
+    "nonzero_entries": 1554005,
+    "rows": 419500,
+    "width": 166158
+  },
+  "exterior_diagonal_product": 20742258801575618703432115065666404352,
+  "free_column_diagonal": [
+    6,
+    12,
+    18,
+    6,
+    6,
+    72,
+    24,
+    48,
+    24,
+    288,
+    12,
+    12,
+    96,
+    24,
+    192,
+    96,
+    192,
+    192,
+    48,
+    192,
+    48,
+    288,
+    384,
+    144
+  ],
+  "paired_target_dimension": 96,
+  "passed": true,
+  "physical_pivots": 24,
+  "schema": "theta11-j5-16-exact-basis-independent-audit-v1",
+  "scope": "All 24 exact j5/type16 highest vectors replayed on all 419500 raising rows with integer arithmetic, independent free-column identity and mutation. Unique exterior pivots and corrected R\u00b7J physical masks/phases checked, yielding 4 times 24 coordinate injection. Abstract target and physical pairing only; no lift or selector claim."
+}

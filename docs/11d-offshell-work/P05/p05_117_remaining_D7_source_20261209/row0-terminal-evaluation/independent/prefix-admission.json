@@ -1,0 +1,19 @@
+{
+ "schema":"p05.d7.column15.accepted-prefix/v1",
+ "accepted_prefix_length":1,
+ "column":15,"prime":65521,"ell_order":-2,"reference_norm":1,
+ "row0":{"index":0,"tuple":[3,192,24,65535],"raw_signed_b0":35656,"diagonal":44728,"inverse":5401,"beta0":11837,"additive_old210":53684,"normalized_residual":0},
+ "accepted_out_of_order":{"row7":54409,"beta7":null,"row7_receipt_sha":"10f5e5bb42520349329b113f4d8864983e93010c0fc95e057c5954265c4f58e3","row7_audit_sha":"bf827b47c785df95752dd558bd81d1748ad4852579c5e5cf3a5dc8234cf4eb42","row7_root_acceptance_sha":"6ef2f2a82399eed764f711fc847f2ab49674c57390366aafb300861de1314690"},
+ "row1":{"index":1,"tuple":[2,192,22,65534],"b1":null,"known_lower":10549,"diagonal":52030,"inverse":37639,"formula":"beta1=37639*(b1-10549) mod 65521","missing":"authenticated signed b1 only; no new lower read"},
+ "beta7_affine_after_b0":{"constant_from_b0_b7":6081,"weights_on_b1_to_b6":[3699,26623,38475,11461,13595,9818]},
+ "normalization":{"packet_factor":17897,"unscaled_stream_weights":[59568,30327],"additional_scale":1,"per_stream_physical_subtotals_claimed":false,"cross_stream_zero_weights_omitted":216},
+ "bindings":{
+  "pending_record":"60abb6672827f4e765348b9d25c6d663113181e4cb09f7f76535ebdbd058f21d",
+  "b0_producer_receipt":"7670dd8d5197ed544ff7281b92f44e10611c2d82861c64f47e7bd61f86032c45",
+  "b0_independent_audit":"caf33f7782aad77a7a4c95b82e976cc3180b16e37f401068f52e1a5c482b65c8",
+  "canonical_bank":"f83185a6233a10aec66c9f58260835aad9ef8bc3652fa112d2bfa5eedd64dd81",
+  "ward_merge":"9b3e305c93a912953a329625e9c4837a706cdab888ddcf1061760e138467e1d7",
+  "stencil_receipt":"545c90f039cc8caca157178e63b8b47e1ca5856768171b28c3f01fedd2f0d0bc",
+  "terminal_terms":"9cc283353465de696ac9a4ea0473e665ace84580bee8d94aa98c3752332473d7"
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "channels": {
+    "q0-theta24": "(L\u00b3/3!) wedge Z4(A)",
+    "q1-theta26": "(L\u00b2/2!) wedge Z3(i_p A)",
+    "q2-theta28-00010": "L wedge Z4(A), common value of p\u00b2A and p wedge i_p A",
+    "q3-theta30": "Z3(i_p A), p\u00b2=1"
+  },
+  "input": "p=z, p\u00b2=1, A=z wedge v1 wedge v2 wedge v3, i_p A=v1 wedge v2 wedge v3",
+  "outputs": {
+    "q0-theta24": {
+      "max_abs": 8,
+      "path": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-q0-theta24.bin",
+      "sha256": "30e55c1fec90a3457550b942c478830448d19a16dfec8c01fd9f3ada119016fb",
+      "terms": 728
+    },
+    "q1-theta26": {
+      "max_abs": 8,
+      "path": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-q1-theta26.bin",
+      "sha256": "3fb978574de4df3b83a5bb957c521cf490482d4c9134abad595160e2710a66c2",
+      "terms": 182
+    },
+    "q2-theta28-00010": {
+      "max_abs": 8,
+      "path": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-q2-theta28-00010.bin",
+      "sha256": "800a611b89dd62077782ab5e9616ebc400b49ed7d259dd3dfa256febeca1b285",
+      "terms": 28
+    },
+    "q3-theta30": {
+      "max_abs": 8,
+      "path": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-q3-theta30.bin",
+      "sha256": "9bcb2ff45926db8ebe0f3b9c77f86ad3620fc595e7121b52ea0516838dea96fa",
+      "terms": 2
+    }
+  },
+  "passed": true,
+  "schema": "p06-curvature-fourform-grade24-longitudinal-sources-v1",
+  "scope": "Exact source export only. Four effective longitudinal columns; the two q2 00010 maps coincide on this input. No source membership or full-family claim.",
+  "transverse_kernel": "c_q2_base=(2/3)c_q0 and c_q2_10002=0; q2-second remains independent longitudinally"
+}

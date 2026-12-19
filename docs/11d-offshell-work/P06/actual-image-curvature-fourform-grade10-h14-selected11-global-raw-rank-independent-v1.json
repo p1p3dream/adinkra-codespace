@@ -1,0 +1,96 @@
+{
+  "actual_live_h14_source_indices": [
+    4,
+    5,
+    6,
+    7,
+    19,
+    20,
+    21,
+    22,
+    23,
+    31,
+    32
+  ],
+  "actual_zero_h14_source_indices": [
+    0,
+    8,
+    9,
+    24,
+    33,
+    36
+  ],
+  "branches": {
+    "minus": {
+      "all_live_coordinate_rows_in_pivot_span": true,
+      "coordinate_pivot_channels": [
+        4,
+        7
+      ],
+      "coordinate_pivot_minor_columns01": [
+        505716542501093430000,
+        1014356174463431107
+      ],
+      "global_raw_kernel_dimension": 9,
+      "global_raw_rank": 2,
+      "h14_actual_live_channels": 11,
+      "literal_pivot_minor_columns01": [
+        56715515141301342383274980655759360000000,
+        4518495686246193113
+      ],
+      "selected_source_dimension": 11,
+      "two_literal_full_pbw_rows": [
+        [
+          0,
+          296
+        ],
+        [
+          2452,
+          5259
+        ]
+      ]
+    },
+    "plus": {
+      "all_live_coordinate_rows_in_pivot_span": true,
+      "coordinate_pivot_channels": [
+        4,
+        7
+      ],
+      "coordinate_pivot_minor_columns01": [
+        57014666038817751875,
+        29618360248276096
+      ],
+      "global_raw_kernel_dimension": 9,
+      "global_raw_rank": 2,
+      "h14_actual_live_channels": 11,
+      "literal_pivot_minor_columns01": [
+        49954122690952290366050886942720000000,
+        1030752593867563
+      ],
+      "selected_source_dimension": 11,
+      "two_literal_full_pbw_rows": [
+        [
+          0,
+          296
+        ],
+        [
+          2452,
+          5259
+        ]
+      ]
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-actual-source-jets-on-h12-kernel-v1.json": "9e4fdce64e5c5a94cc82a8d762434c8185711502c92de5d584a02a9ca0e6d4be",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-all17-actual-jets-independent-v2.json": "ad177577572f1fee444d86fe401023895930bfa1d241b560ca5708e5326d2c75",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-full17-row0-296-dual-v1.json": "73c0465d9f947783d5f69408295ca4e2e7165ee28488aa6138edada7ba2e4d10",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-full17-row2452-5259-dual-v1.json": "bb3edefb19a5b3e472a83c0fad220826cfb426b27e8e333d369b93914c78634d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-selected11-global-raw-rank-v1.json": "7722293bae1a8d5de678a4f7507a1a493f26477758d04454540707869f4fe01f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-selected11-raw-rowspan-independent-v1.json": "7b6a0e0727b60af1e39cd2f6482352276ee6b88028de40cbe144910b3fbd1ec6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-two-row-necessary-binder-v1.json": "0490608ab2b5d894bca5db635db41eb61bce1c6daca28f0eccc2df773d467d92",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-height-formula-v3-independent-audit.json": "fb0bbfcca1c6c1819400e393e13d03d1273bbd870a0605a6990819ea3da66f85"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h14-selected11-global-raw-rank-independent-v1",
+  "scope": "On the certified selected11 source family, all17 actual h14 filtered source jets have only eleven nonzero channels. Their coordinate map has rank2 by an independent two-pivot span replay, bounding every full-PBW output row across all inputs/charges. Two previously audited literal rows have independent rank2, hence complete raw h14 target rank2 and kernel9. Ambient correction quotient, selector and other heights remain open."
+}

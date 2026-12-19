@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.4803487529861741,
+      "report_sha256": "83eaff5e83e1287bd39f3e2ea75b282b0709fecce737851dae7b1695ccb4bafd",
+      "log_sha256": "8beccc449bd63821d3c3958a6deef046deccdd247dbf2c8cd4b9f84d03c0b17a",
+      "payload_sha256": "473780537bc6afe69b0ce9f268dd24d32e30f4c167f006290373a0dc5721d8f6",
+      "result": {
+        "passed": true,
+        "scope": "Complete constant scalar/one-form/two-form/three-form descent equals contraction by f",
+        "bad": 0,
+        "checks": [
+          5808,
+          319440,
+          5749920
+        ],
+        "nonzero": [
+          0,
+          0,
+          0
+        ],
+        "wrong_sign_controls": [
+          208,
+          2080,
+          9360
+        ],
+        "first_mismatch": [
+          [
+            4294967295,
+            0,
+            0
+          ],
+          [
+            4294967295,
+            0,
+            0
+          ],
+          [
+            4294967295,
+            0,
+            0
+          ]
+        ],
+        "nonlinear_interaction_verified": false,
+        "full_momentum_source_representative_expanded": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.32846968102967367,
+      "report_sha256": "83eaff5e83e1287bd39f3e2ea75b282b0709fecce737851dae7b1695ccb4bafd",
+      "log_sha256": "8beccc449bd63821d3c3958a6deef046deccdd247dbf2c8cd4b9f84d03c0b17a",
+      "payload_sha256": "473780537bc6afe69b0ce9f268dd24d32e30f4c167f006290373a0dc5721d8f6",
+      "result": {
+        "passed": true,
+        "scope": "Complete constant scalar/one-form/two-form/three-form descent equals contraction by f",
+        "bad": 0,
+        "checks": [
+          5808,
+          319440,
+          5749920
+        ],
+        "nonzero": [
+          0,
+          0,
+          0
+        ],
+        "wrong_sign_controls": [
+          208,
+          2080,
+          9360
+        ],
+        "first_mismatch": [
+          [
+            4294967295,
+            0,
+            0
+          ],
+          [
+            4294967295,
+            0,
+            0
+          ],
+          [
+            4294967295,
+            0,
+            0
+          ]
+        ],
+        "nonlinear_interaction_verified": false,
+        "full_momentum_source_representative_expanded": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.2195916299824603,
+      "report_sha256": "83eaff5e83e1287bd39f3e2ea75b282b0709fecce737851dae7b1695ccb4bafd",
+      "log_sha256": "c41e2a80271a3561372d3c51e3cb0ac53cc2e6abfcf8ad399f67ad2a3ed089c5",
+      "payload_sha256": "473780537bc6afe69b0ce9f268dd24d32e30f4c167f006290373a0dc5721d8f6",
+      "result": {
+        "passed": true,
+        "scope": "Complete constant scalar/one-form/two-form/three-form descent equals contraction by f",
+        "bad": 0,
+        "checks": [
+          5808,
+          319440,
+          5749920
+        ],
+        "nonzero": [
+          0,
+          0,
+          0
+        ],
+        "wrong_sign_controls": [
+          208,
+          2080,
+          9360
+        ],
+        "first_mismatch": [
+          [
+            4294967295,
+            0,
+            0
+          ],
+          [
+            4294967295,
+            0,
+            0
+          ],
+          [
+            4294967295,
+            0,
+            0
+          ]
+        ],
+        "nonlinear_interaction_verified": false,
+        "full_momentum_source_representative_expanded": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.2525730699999258,
+      "report_sha256": "83eaff5e83e1287bd39f3e2ea75b282b0709fecce737851dae7b1695ccb4bafd",
+      "log_sha256": "c41e2a80271a3561372d3c51e3cb0ac53cc2e6abfcf8ad399f67ad2a3ed089c5",
+      "payload_sha256": "473780537bc6afe69b0ce9f268dd24d32e30f4c167f006290373a0dc5721d8f6",
+      "result": {
+        "passed": true,
+        "scope": "Complete constant scalar/one-form/two-form/three-form descent equals contraction by f",
+        "bad": 0,
+        "checks": [
+          5808,
+          319440,
+          5749920
+        ],
+        "nonzero": [
+          0,
+          0,
+          0
+        ],
+        "wrong_sign_controls": [
+          208,
+          2080,
+          9360
+        ],
+        "first_mismatch": [
+          [
+            4294967295,
+            0,
+            0
+          ],
+          [
+            4294967295,
+            0,
+            0
+          ],
+          [
+            4294967295,
+            0,
+            0
+          ]
+        ],
+        "nonlinear_interaction_verified": false,
+        "full_momentum_source_representative_expanded": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/component_threeform_source_representative.cu": "f00336419162844fd4884884434d5572e7c66dca0a7ba623535df8fbcc76347d",
+    "results/component_threeform_source_representative_v1/probe": "eb0ca9a0548521b929e06469afe3fe3ca0160751d976f46d43a8acec0abadc9b",
+    "scripts/run_component_threeform_source_representative.py": "bc2ccdc8933657ac95b41415a3f3c6d4380334e1b22318e842861b83f976de68",
+    "results/component_reducibility_closure_homotopy_v1/validation_report.json": "b04afa1fe7f38637071a6b6739ae7cb7389805d93d4a8cc994341fad995c8ece",
+    "results/component_reducibility_closure_homotopy_v1/device.json.bin": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd",
+    "results/component_boson_closure_gauge_homotopy_v1/validation_report.json": "f04d2d23c5a5ab40a47526f5ad018be90ded8ab60481b17b6f2a5d1d0e13fafd",
+    "results/component_boson_closure_gauge_homotopy_v1/device.json.bin": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "results/finite_minimal_cyclic_source_comparison_v1/report.json": "3b5edcbd5aba1417f06588e6ab732dcae5b6b39401593f4e964ec9330110cc1d"
+  },
+  "constant_form_descent_verified": true,
+  "nonlinear_interaction_verified": false
+}

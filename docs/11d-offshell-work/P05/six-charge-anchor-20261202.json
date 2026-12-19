@@ -1,0 +1,18 @@
+{
+  "schema": "p05-omega-slice-charge-anchor-v1",
+  "ordinary_payload": "69891cf1e52815a03b0140617985204440de16c8b6acbf8e1d6a9b8b774482a6",
+  "normalization": "BF, six_FB / 6",
+  "momentum": "(1,1,0,...,0)",
+  "charge_operators": [
+    "D1=(Q0-iQ3)/16",
+    "D2=(Q1+iQ2)/16"
+  ],
+  "exact_identities": [
+    "8 D2 D1 b7 = H",
+    "8 D2 D1 b8 = i H",
+    "4 D2 D1 A = -H"
+  ],
+  "order_mutation": "8 D1 D2 b7 = -H",
+  "tested_boson_rows": 128,
+  "scope": "ordinary physical wave quotient; no use of Q4, transverse derivative or candidate mixing coefficient"
+}

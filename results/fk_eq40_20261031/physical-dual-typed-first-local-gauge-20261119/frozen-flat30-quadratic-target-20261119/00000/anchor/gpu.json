@@ -1,0 +1,92 @@
+{
+  "executables": {
+    "gpu_sketch257": "ec98b39c977b7958f8de84b4cd9e0894746961595048c3b06ade680228de6b4f",
+    "peel": "b4623fdd4879fd99767626417d32b7f4360c7e2b47013aee2369df60fd333385"
+  },
+  "layout_sha256": "0c8a5ac9699e4bcbff69ef6601aa9e239e1f2452d2a5739838be047fd8c56037",
+  "results": {
+    "H27": {
+      "columns": 57648,
+      "gpu": {
+        "columns": 2048,
+        "input_nonzero": 49597,
+        "lanes": 4,
+        "prime": 257,
+        "rank_event_seconds": 0.073611,
+        "rank_lower_bound": 2045,
+        "seed": 709825,
+        "setup_seconds": 0.111155,
+        "sketch_event_seconds": 9.5e-05,
+        "sketch_rows": 2176,
+        "source_rows": 13433,
+        "stop_rank": 2045,
+        "wall_seconds": 0.200112
+      },
+      "input_sha256": "c654c9fbb6fce907e054756ceb778fe1be6ee5be64359903a6a36b319a9a3719",
+      "peel": {
+        "columns": 57648,
+        "load_seconds": 0.0812494,
+        "peak_nonzero": 970560,
+        "peel_seconds": 0.313778,
+        "prime": 257,
+        "proportional_rows_removed": 38620,
+        "row_updates": 1606585,
+        "rows": 298536,
+        "sparse_rank": 55600,
+        "tail_columns": 2048,
+        "tail_nonzero": 49597,
+        "tail_rows": 13433,
+        "wall_seconds": 0.405084
+      },
+      "prime": 257,
+      "rank": 57645,
+      "rows": 298536,
+      "tail_sha256": "c541a7228a056d3fb96a0b318463887c233cd3e96b8d77d7420c7701137a270b"
+    },
+    "H29": {
+      "columns": 5968,
+      "gpu": {
+        "columns": 2048,
+        "input_nonzero": 31348,
+        "lanes": 4,
+        "prime": 257,
+        "rank_event_seconds": 0.121826,
+        "rank_lower_bound": 2046,
+        "seed": 709825,
+        "setup_seconds": 0.139865,
+        "sketch_event_seconds": 0.004388,
+        "sketch_rows": 2176,
+        "source_rows": 9876,
+        "stop_rank": 2046,
+        "wall_seconds": 0.283861
+      },
+      "input_sha256": "c4fab7e203701ffc86b34261d8da27dc56cbffa73d66ce107dd01cf0de4d9561",
+      "peel": {
+        "columns": 5968,
+        "load_seconds": 0.00642792,
+        "peak_nonzero": 80656,
+        "peel_seconds": 0.00483246,
+        "prime": 257,
+        "proportional_rows_removed": 9516,
+        "row_updates": 53534,
+        "rows": 28432,
+        "sparse_rank": 3920,
+        "tail_columns": 2048,
+        "tail_nonzero": 31348,
+        "tail_rows": 9876,
+        "wall_seconds": 0.014386
+      },
+      "prime": 257,
+      "rank": 5966,
+      "rows": 28432,
+      "tail_sha256": "fc297a661c03d83d4ded61defc66647a3ccc5adb112148fa868456826d5f06d9"
+    },
+    "scale32": {
+      "columns": 1,
+      "input_sha256": "c21ac436d099fb24ca32b539103ce52f404aac8f48f869d19e6b2d17c1af268b",
+      "prime": 257,
+      "rank": 0,
+      "rows": 0
+    }
+  }
+}

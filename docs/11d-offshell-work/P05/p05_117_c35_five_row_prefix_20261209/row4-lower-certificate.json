@@ -1,0 +1,320 @@
+{
+  "check": "All saved scalar block sums re-add. All four independently recovered signed unit stencils recombine key-for-key to each scalar-bound archive. No native or GPU reads.",
+  "coordinate_order": [
+    "r",
+    "left_active_mask",
+    "right_active_mask",
+    "theta_mask"
+  ],
+  "det": 5873,
+  "ell_order": -2,
+  "folded_units": [
+    {
+      "keys": 235,
+      "logical_u64_u32_le": "cbc5692ca7b1409afcad1ea7cf65f7c20148b5452ac9da836e8b37bb27b7763b"
+    },
+    {
+      "keys": 235,
+      "logical_u64_u32_le": "93674ced62bf4d739228370e99187e42d02755949e7cff097534d28a1450d193"
+    },
+    {
+      "keys": 14122,
+      "logical_u64_u32_le": "ac64c290de7058b0a9e965f3d2ab08e4f4755c64591e07c4121e28125b5af8c8"
+    },
+    {
+      "keys": 94742,
+      "logical_u64_u32_le": "f65a2ec93c5bd0dd429faeffa2ac095c977c375742949da69a242ee9db48c040"
+    }
+  ],
+  "inverse": [
+    [
+      58761,
+      8910,
+      45876,
+      42575
+    ],
+    [
+      16831,
+      58382,
+      54758,
+      11933
+    ],
+    [
+      10140,
+      30313,
+      49710,
+      8591
+    ],
+    [
+      13893,
+      51079,
+      22473,
+      55112
+    ]
+  ],
+  "normalized_response": [
+    17387,
+    16640,
+    28532,
+    44193
+  ],
+  "order": [
+    "old210",
+    "old120",
+    "Hodge210",
+    "contraction120"
+  ],
+  "prime": 65521,
+  "refs": [
+    {
+      "binding": [
+        [
+          "A",
+          "b82ce969ffde2caa283f6f9149c610c10a705ae5973bc33b2b4b03e8190a8049"
+        ],
+        [
+          "B",
+          "e647b1d3969b2b1d02ee75a3999706ad1787d885e16cc0c17ff0c9ce55cf431d"
+        ]
+      ],
+      "coverage": 96440,
+      "dir": "/private/tmp/p05-117-D5-five-unread.SSg1wJD9/correction-4",
+      "folded": "c45f160d9cf26bb88a17d71e79f804bf03b3a3f8d108801f76afb2277064b094",
+      "price": "49942c5960edc8486bcc579f9af131d7b54045fffc0c568eb7103c464e9cc073",
+      "receipt": "b8ef158126f17cba6e4566a760c83e447f90a1c1e1d60e968c1429c127505d91",
+      "response": 1345,
+      "scalar": [
+        {
+          "blocks": 95,
+          "first": 0,
+          "next": 96440,
+          "sha": "1c74634f25b28a9e1c25d24483d74dfd80d0635e71e9fc900d2a1118671ec736",
+          "value": 1345
+        }
+      ],
+      "source": "7e54536bb94891d9ec34b908965d497e66cd31c4debcd7e33bf22c28f1506e6d",
+      "visits": 1651293,
+      "weight": [
+        22235,
+        43545,
+        4304,
+        4797
+      ]
+    },
+    {
+      "binding": [
+        [
+          "plus",
+          "7280aa46fba75cf51fd30ba37c2856d52050987d4d024c219c455f8ab796c039"
+        ],
+        [
+          "minus",
+          "28d770e46f1ca07d5ce508503b15ff66439978f98b29e37d170c9c4346b88913"
+        ]
+      ],
+      "coverage": 96440,
+      "dir": "/private/tmp/p05-117-D5-basis.f1vlJW6t/nine-correction-4",
+      "folded": "528b7fe3964263f9dcb0817ca75760026bac4055ad99cb1f89006868c2f6a7ae",
+      "price": "b30358b6049806c42f28699b0d6c50e2585f539556365f198869eda75802098a",
+      "receipt": "8b07deda7ca6a93ab1d058c95d084a371d1658368182eb8e2b1690b301abfc6e",
+      "response": 37933,
+      "scalar": [
+        {
+          "blocks": 95,
+          "first": 0,
+          "next": 96440,
+          "sha": "07c941067e96e358f799ecc113a23927e4cdee2b5892ae9c4a5a701f4202eec8",
+          "value": 37933
+        }
+      ],
+      "source": "b68ccef8cd544fbcf461a058b8da68bfaeef2dfa4feda04d3441aca399cd9c70",
+      "visits": 1651293,
+      "weight": [
+        36479,
+        35471,
+        33904,
+        37172
+      ]
+    },
+    {
+      "binding": [
+        [
+          "plus",
+          "2ade951ec5e7f13f8487a15dc50117f8edd92f9aff5cc8e72a6a49a7b7431bf6"
+        ],
+        [
+          "minus",
+          "58117d857f453d63eec8464dd84b1eea67fe972857a172c6cf84c7d3b44118ca"
+        ]
+      ],
+      "coverage": 96440,
+      "dir": "/private/tmp/p05-117-ten.BzBn2jAa/ten-correction-4",
+      "folded": "bb007351b230cdc83b7f383286a6c2381b33deadd11cb6976b76f714042983c4",
+      "price": "fa0e041709c6d06989a41ddeba3acdf307cc5d2a6585499476359cdf32a8fc93",
+      "receipt": "8f03c2ced0b412631c89f4b8683a1d69d57052c9a2c6e0afba3aff1a36b27ca9",
+      "response": 57080,
+      "scalar": [
+        {
+          "blocks": 95,
+          "first": 0,
+          "next": 96440,
+          "sha": "954dec7eaa6734d720f0044fbc1c74b038ca78cba709733435fc7d6152270bf6",
+          "value": 57080
+        }
+      ],
+      "source": "15cf0ce1d4e9f8080a485ea7b6355f1a932d1bedfde9568a9081afb99213d423",
+      "visits": 1651293,
+      "weight": [
+        59833,
+        57574,
+        24495,
+        31526
+      ]
+    },
+    {
+      "binding": [
+        [
+          "plus",
+          "0440d9de7e1757ec7d157db5cd0534ded639cec6c310e86e12d862d33fd5755f"
+        ],
+        [
+          "minus",
+          "a1f9707217e16795a4709a6bb4df41fc21491cbf96802c2cffba94b51d636715"
+        ]
+      ],
+      "coverage": 96440,
+      "dir": "/private/tmp/p05-117-eleven.TSvi0tl9/eleven-correction-4",
+      "folded": "1cd6a3b52c88ffd8a413d46652731cbe02f61c99e555624ca5ae002816133c1d",
+      "price": "4d669a2c9c745c0cf2aa16c0e296ce6616517fe5772e82be83ad31100db5adc3",
+      "receipt": "bb97016311ac106d06e7b5b01749aee25b23d6b2cdff3fa8098ec208f32a5293",
+      "response": 57138,
+      "scalar": [
+        {
+          "blocks": 95,
+          "first": 0,
+          "next": 96440,
+          "sha": "6aa0dc62c6b8fcfd2eacc8760384bb19427c09ff04181600fa32a6c28f03b8bf",
+          "value": 57138
+        }
+      ],
+      "source": "9fd5338f2be09680b69ef8ea9fc33417521d73c5a13790fa8a34d0016a0b63dc",
+      "visits": 1651293,
+      "weight": [
+        7844,
+        2172,
+        35131,
+        18348
+      ]
+    }
+  ],
+  "scalar_rhs": [
+    1345,
+    37933,
+    57080,
+    57138
+  ],
+  "scope": "L5 zero-based retained index 4, original first four columns only. No new C35 entry, join, or rank claim.",
+  "seed": "8bc08b2b8c8f35552da80034b46aba42b36656c26b884a326570bd55d2ff1796",
+  "signed_representatives": [
+    17387,
+    16640,
+    28532,
+    -21328
+  ],
+  "site": [
+    1,
+    0,
+    255,
+    49150
+  ],
+  "split_archives": [
+    {
+      "commit": "commit-A-8.json",
+      "commit_hash": "dd7a1a2e5214f36030022529ad5dd8c8defe29c242cf699c24a6b97002723c3d",
+      "dir": "/private/tmp/p05-117-fifth-stencil.8xmE7a",
+      "file": "signed-acc-60.json.gz",
+      "hash": "9fcee34d5272f74c16b774ed909d5038df1acc66069d2ffcffb98c45da4e09a1"
+    },
+    {
+      "commit": "commit-A-8.json",
+      "commit_hash": "fdceba9c8b36aa23b857b980cb85a6bc7879a6f2d656871cf3b2c6d8c6495561",
+      "dir": "/private/tmp/p05-117-C35-L5L6.t67N2d8d/L5",
+      "file": "signed-19.json.gz",
+      "hash": "eaf93fda1ced1e1c80ca38c18f132aa64e7dddae95e9496c2b9fe4c4a9602de5"
+    },
+    {
+      "commit": "commit-B-8.json",
+      "commit_hash": "a91188d9f3e687651566f6161bea6a5863a8c219880664c9e69ec0e97291f3c1",
+      "dir": "/private/tmp/p05-117-C35-L5L6.t67N2d8d/L5",
+      "file": "signed-29.json.gz",
+      "hash": "57b6f5695b3b55430822609939b6c55212e62a1709e6eb8f1612639c4b21c2c5"
+    },
+    {
+      "commit": "commit-A-8.json",
+      "commit_hash": "f96b51675e809a211eb2738ad3b469181ba192f602595ba43239651072a7f116",
+      "dir": "/private/tmp/p05-117-120-hodge.viZjRz/fifth",
+      "file": "signed-acc-75.json.gz",
+      "hash": "9fde8a7e447f68ea0892db8a9d71fe2b3e1f66ce90edda5324a6a24f1a63743c"
+    },
+    {
+      "commit": "commit-B-8.json",
+      "commit_hash": "0c6804723091193f53472a210f844dc7e9b62fd7d4e0d93a1124fdd8c4c50dff",
+      "dir": "/private/tmp/p05-117-120-hodge.viZjRz/fifth",
+      "file": "signed-acc-86.json.gz",
+      "hash": "6b51f927384eedf99d1bb843d3f257efa6d9e26b657f8e2b9bca4ca530b303ec"
+    }
+  ],
+  "split_minus": {
+    "det": 1331,
+    "inverse": [
+      [
+        1490,
+        48904
+      ],
+      [
+        38132,
+        29512
+      ]
+    ]
+  },
+  "split_plus": {
+    "det": 35325,
+    "inverse": [
+      [
+        30016,
+        58467
+      ],
+      [
+        41328,
+        1326
+      ]
+    ]
+  },
+  "ward_equivalence": "375b5d97b662d6765e210723324ffc60233b165184860cc8109afb2ec6c56511",
+  "weights": [
+    [
+      22235,
+      43545,
+      4304,
+      4797
+    ],
+    [
+      36479,
+      35471,
+      33904,
+      37172
+    ],
+    [
+      59833,
+      57574,
+      24495,
+      31526
+    ],
+    [
+      7844,
+      2172,
+      35131,
+      18348
+    ]
+  ]
+}

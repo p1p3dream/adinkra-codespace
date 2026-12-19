@@ -1,0 +1,44 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/hook_gauge_extension_span.json": "368bfeb8eb563d8f142d70bb6c4db10e991a8b01a675f6d03298d176adcc5936"
+  },
+  "passed": true,
+  "primary_sha256": "368bfeb8eb563d8f142d70bb6c4db10e991a8b01a675f6d03298d176adcc5936",
+  "results": {
+    "spatial_hook320_extension": {
+      "exact_kernel_dimension": 2,
+      "fixed_endpoint_pair_1_1_compatible": true,
+      "fixed_endpoint_solution": [
+        "1",
+        "519/1120",
+        "2403/112",
+        "-243/80",
+        "1"
+      ],
+      "kernel_endpoints": [
+        [
+          "-80/243",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "witness_rank": 3
+    },
+    "stf54_extension": {
+      "exact_kernel_dimension": 1,
+      "fixed_endpoint_pair_1_1_compatible": false,
+      "kernel_endpoints": [
+        [
+          "-8/1377",
+          "1"
+        ]
+      ],
+      "witness_rank": 4
+    }
+  },
+  "schema": "p04-hook-stf54-span-endpoint-independent-audit-v1",
+  "scope": "Independent Fraction rank and kernel replay on compact full-row witness minors. STF54 rank4 has unique endpoint ratio -8/1377:1 and cannot satisfy frozen-old=negative-identity=1; spatial-hook320 rank3 has two endpoint directions and can. Full605 relation checks and gauge basis are producer-bound, not reassembled here. This does not settle full A-A or Q closure."
+}

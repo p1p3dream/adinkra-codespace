@@ -1,0 +1,36 @@
+{
+  "input_sha256": {
+    "cuda/p06_psi_q2_theta21_source_membership_v1.cu": "473b0d15438d0a328658b693bc6863c29f3b64e9422f099de90b119f09fa4f32",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "ca13d749c9617b4d0bab9c8af4bb5964879fec56d5d7082d719677562fb5f966",
+    "docs/11d-offshell-work/P06/actual-image-psi-q2-theta21-spinor-highest.bin": "201db8a8edd41ce080018c94cba2f2dc5a2ff3c12fa0d465e32f3b7c2ae457f3",
+    "docs/11d-offshell-work/P06/psi-q1-spinor-alternating-membership-v1/normal.json": "f64d825ca055622548c1906efc1e2c25b086412003f9823f96d089eac89819e7",
+    "docs/11d-offshell-work/P06/psi-q2-theta21-spinor-membership-v1/memcheck.json": "70a0dd58a4065caf88a7d369125f209432e4f1a57b43c7f44f1862b3f26f305e",
+    "docs/11d-offshell-work/P06/psi-q2-theta21-spinor-membership-v1/memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/psi-q2-theta21-spinor-membership-v1/normal.json": "70a0dd58a4065caf88a7d369125f209432e4f1a57b43c7f44f1862b3f26f305e",
+    "docs/11d-offshell-work/P06/psi-q2-theta21-spinor-membership-v1/replay.json": "70a0dd58a4065caf88a7d369125f209432e4f1a57b43c7f44f1862b3f26f305e",
+    "docs/11d-offshell-work/P06/psi-q2-theta21-spinor-membership-v1/synccheck.json": "70a0dd58a4065caf88a7d369125f209432e4f1a57b43c7f44f1862b3f26f305e",
+    "docs/11d-offshell-work/P06/psi-q2-theta21-spinor-membership-v1/synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "results/momentum_quartic_scalar_spectrum_v1/device.json.bin": "3458b4f558c1b1b3574b7c168b83446849e71e92f3c131cf2339564ab81c4d99",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "q1_first_residual_values": [
+    19819800,
+    19819800,
+    135200
+  ],
+  "q1_q2_M_plus_N_old_minor": 1566556992000,
+  "q2_Fhat_nonzero": 360,
+  "q2_first_residual_values": [
+    -11891880,
+    -11891880,
+    -2080
+  ],
+  "q2_membership_nonzero": [
+    2,
+    2,
+    58368
+  ],
+  "schema": "p06-psi-q2-theta21-spinor-membership-seal-v1",
+  "scope": "At p=z the two specified q1 L9 and q2 L10 spinor highest source directions have independent M_plus/N_old residuals. No full q2 Hom exclusion or null physical retention claim."
+}

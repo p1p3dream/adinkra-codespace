@@ -1,0 +1,126 @@
+{
+  "candidate_nonzero_rows": 14,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-geometric-jets.json": "c34bf622c74f8717eb84585a2728daab0a69225099b633e99b50176cf1f7c5bf",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-h6-filtered-jets.json": "bff715ee8f2809379ceafb167b00c5f2282ad052881d460a1977b252c1fefaf9",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "input_states": [
+    54817,
+    5864,
+    27031,
+    6169,
+    46241,
+    32389,
+    5992,
+    5737
+  ],
+  "names": [
+    "q2-theta18-00010",
+    "q2-theta18-00010-copy1",
+    "q2-theta18-10100",
+    "q4-theta22-00010",
+    "q6-theta26-00010",
+    "q8-theta30-00010"
+  ],
+  "operator_order": "right radical on input, then T, then left Fhat",
+  "passed": true,
+  "sampled_raw_target_rank": 5,
+  "schema": "p06-grade14-h6-six-source-target-rank-v1",
+  "scope": "Raw h6 target rank on eight fixed literal Fock inputs, across six normalized source columns. Full source projection, complete h5=N5+sN3+s\u00b2N1 correction, and selector remain open.",
+  "selected_independent_rows": [
+    {
+      "input": 5737,
+      "output": 5739,
+      "values": [
+        -869806080,
+        8028979200,
+        -31223808000,
+        -48322560,
+        -549120,
+        0
+      ]
+    },
+    {
+      "input": 5864,
+      "output": 10390,
+      "values": [
+        0,
+        -3568435200,
+        8326348800,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": 5864,
+      "output": 27070,
+      "values": [
+        72483840,
+        -892108800,
+        -2081587200,
+        18120960,
+        686400,
+        2640
+      ]
+    },
+    {
+      "input": 5992,
+      "output": 5673,
+      "values": [
+        0,
+        -1784217600,
+        12489523200,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": 54817,
+      "output": 26898,
+      "values": [
+        111513600,
+        -2595225600,
+        9083289600,
+        -20444160,
+        -1816320,
+        -10560
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "q2-theta18-00010",
+      "numerator_sha256": "7fe4c287fa92f100f68337e8ae8f77c437532d42d998b188ae92ed97df2190a9",
+      "unit_terms": 12012
+    },
+    {
+      "name": "q2-theta18-00010-copy1",
+      "numerator_sha256": "07bad4ccaaa5b83b6994901c0118ffe6aff2d344b7043823841a5cd2f37c8116",
+      "unit_terms": 589590
+    },
+    {
+      "name": "q2-theta18-10100",
+      "numerator_sha256": "3b45aa71a45c9e4a9a7e18d5ab48b88423fe8edd8a81b4c09b6042c74814df13",
+      "unit_terms": 747278
+    },
+    {
+      "name": "q4-theta22-00010",
+      "numerator_sha256": "6d8627fcf3802ec04e9f524d3a9943aa8b70166050e1c08c6bd997d034d1cc41",
+      "unit_terms": 4004
+    },
+    {
+      "name": "q6-theta26-00010",
+      "numerator_sha256": "f1e9660478836070f3825c55d762e2c5dde0854250dba6361f6274254946f8bb",
+      "unit_terms": 364
+    },
+    {
+      "name": "q8-theta30-00010",
+      "numerator_sha256": "c4afd0323bb3c372f2f159dd8c66efd3499abf8ced468aad1954c4c1b0fb0162",
+      "unit_terms": 4
+    }
+  ]
+}

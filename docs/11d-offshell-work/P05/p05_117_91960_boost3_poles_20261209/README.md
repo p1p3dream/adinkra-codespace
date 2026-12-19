@@ -1,0 +1,5 @@
+# 91960 boost −3 necessary pole panel
+
+This mark is the compact highest 450 in boost −3, distinct from the preceding boost −4 input. Eight source-only gated addresses at d=1 are disjoint from all previous 162; the positive-deck exponent is −2. Every original column ID is preserved. Exactly zero marked-column outputs are reconstructed as declared zero slots, never dropped. The complete j1 and j3 sets are zero without opening the seed, while j5 and j7 have newly evaluated nonzero-support columns.
+
+All eight new contractions against the verified old kernel vanish modulo 65521. The combined 170×50 system has rank 49, still no full-width minor. This is not a characteristic-zero regular-lift result, exclusion, or positive occurrence. No additional physical panel is part of this package. The exact source, inverse gates, original IDs, matrices and combined modulus-one-line check are all retained. Arithmetic replay is the join of the pre-existing two-boost receipt, exact old modular kernel receipt and four new grade receipts.

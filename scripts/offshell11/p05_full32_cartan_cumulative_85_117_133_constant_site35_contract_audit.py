@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Check the saved physical read of order-zero site 35 native stencil ledger and exact affine result."""
+from argparse import ArgumentParser
+from fractions import Fraction as F
+from hashlib import sha256
+from itertools import product
+import json
+from pathlib import Path
+
+from p05_full32_cartan_cumulative_85_117_133_constant_site35_finish import (
+    AUDIT,CARRY,CUBIC,MODES,PAIRS,SITE,VALS,BASE_RANK,CARRY_STEM,INHERITED,
+    LOW_SOURCE,E,H,J,K,V,decode,dot,load,rank,
+)
+
+from p05_full32_cartan_cumulative_85_117_133_constant_site35_contract import (
+    NATIVE_STEM,NATIVE,NATIVE_AUDIT,STENCIL,PARTIAL,LABEL,CURSOR,FIRST,WIDTH,DONE,
+)
+
+def main():
+    parser=ArgumentParser(description=__doc__)
+    parser.add_argument('receipt',type=Path)
+    parser.add_argument('out',type=Path)
+    a=parser.parse_args()
+    assert not a.out.exists()
+    raw=a.receipt.read_bytes()
+    z=json.loads(raw)
+    assert (z['carry_receipt'],z['carry_audit'],z['pair_chart_receipt'],z['site_index'])==(CARRY,AUDIT,PAIRS,SITE)
+    old_panel=E.hash_check(CARRY_STEM+'-20261204.json',CARRY)
+    old_audit=E.hash_check(CARRY_STEM+'_audit-20261204.json',AUDIT)
+    assert old_audit['receipt']==CARRY and old_audit['homogeneous_directions']==INHERITED
+    base=E.hash_check('p05_full32_cartan_85_joint_constant_r0-20261204.json',H.BASE)
+    anchors=E.hash_check('p05_full32_cartan_cumulative_85_117_constant-20261204.json',PAIRS)
+    prev=E.hash_check(NATIVE_STEM+'-20261204.json',NATIVE)
+    prev_audit=E.hash_check(NATIVE_STEM+'_audit-20261204.json',NATIVE_AUDIT)
+    assert (z['native_receipt'],z['native_audit'],prev_audit['receipt'])==(NATIVE,NATIVE_AUDIT,NATIVE)
+    assert z['previous_partial']==prev['reusable_partial_work'] and z['previous_partial']['sha256']==PARTIAL
+    assert z['stencils']==prev['stencils'] and z['stencils']['sha256']==STENCIL
+    native=load(z['previous_partial'])
+    sealed=load(z['stencils'])
+    assert all(native[k]==sealed[k] for k in ('parts','complete','pullbacks','outer','site','index'))
+    rr=native['physical_progress'][LABEL]
+    assert rr['cursor']==CURSOR==prev_audit['cursor'] and rr['entries'][CURSOR]==FIRST
+    assert len(rr['partial'])==WIDTH and sum(bool(F(x)) for x in rr['partial'])==15
+    assert len(rr['entries'])-CURSOR==13787 and rr['entries']==sealed['pullbacks'][LABEL]
+    assert z['no_completed_physical_replay'] and z['no_signed_transpose_rebuild']
+    assert set(native['physical'])==DONE==set(z['resume']['reused_complete_reads'])
+    ids=list(map(tuple,z['column_ids']))
+    assert list(map(list,ids))==old_panel['column_ids']==base['column_ids'] and len(set(ids))==125
+    assert ids[-2:]==[('pole',0),('pole',1)]
+    assert old_panel['rows']==z['rows'][:BASE_RANK] and z['inherited_directions']==INHERITED
+    assert z['target_coordinate']==base['rows'][SITE]['target_coordinate']
+    assert z['secondary_pair_receipt']==LOW_SOURCE
+    secondary=E.hash_check('p05_full32_cartan_cumulative_85_117_n9r2_final-20261204.json',LOW_SOURCE)
+    assert z['archived_pairs']==[secondary['new_stencils'][str(SITE)],anchors['priced_sites'][str(SITE)]['artifact']]
+    low,high=[load(m) for m in z['archived_pairs']]
+    assert low['target']==high['target']==z['target_coordinate']
+    assert low['source_valuation2_receipt']==z['archived_pairs'][1]['sha256']
+    assert [len(low['input_valuation0']),len(low['input_valuation1']),len(high['input_valuation2'])]==z['archived_pair_support']==[1380,2416,1270]
+    assert z['complete_sites_excluded']==sorted(r['chart_row_index'] for r in old_panel['rows'] if not r['order'])==[6,7,26,27,28,29,30,32,33,34,36,42,44,45,46,47,48,49,55,56,59,61,62,63,64,65]
+    screen={i:v['valuation2_stencil_nnz'] for i,v in anchors['priced_sites'].items() if int(i) not in z['complete_sites_excluded']}
+    assert screen==z['valuation2_support_screen'] and len(screen)==33
+    assert min(screen,key=lambda i:(screen[i],int(i)))==str(SITE)
+    assert z['no_repricing'] and 'literal_selected_site_outer' not in z['cost_by_stage']
+    assert z['measured_outer_support']==prev['measured_outer_support']
+    assert z['cubic']=={str(v):list(map(list,cc)) for v,cc in CUBIC.items()}
+    modes={v:{w for w in product((-1,0,1),repeat=3) if sum(w)==v} for v in VALS}
+    for v,comb in CUBIC.items():
+        assert modes[v]=={(a,b,c) for a,b,c in product(MODES,repeat=3) if (a+b,c) in comb}
+    assert 0<z['metered_total']==sum(z['cost_by_stage'].values())<=15_000_000
+    assert all(16+2*r-(n+2*sec+2*d)>=3 for n,r in {(3,0),(5,0),(7,0),(9,1)}
+               for sec,d in product((0,1),repeat=2))
+    doc=dict(schema='p05-three-root-constant-site35-contract-audit-v1',receipt=sha256(raw).hexdigest(),
+        coordinate=z['target_coordinate'],site_index=SITE,all_125_ids=True,both_pole_tails=True,
+        preserved_negative_rows=26,preserved_order_zero_rows=26,inherited_directions=INHERITED,ordered_Laurent_word_counts={v:len(w) for v,w in modes.items()},
+        no_equations_inherited_from_smaller_pencils=True,metered_total=z['metered_total'],
+        site_complete=z['site_complete'],
+        resume_index=CURSOR,resume_label=LABEL,resume_entry=rr['entries'][CURSOR],
+        reused_completed_reads=sorted(DONE),mode_minus_two_retained=True,
+        starting_read_width=WIDTH,starting_nonzero_partial=15)
+    assert len(sealed['complete']['pairs']['-2'])==8
+    if z['site_complete']:
+        assert len(z['rows'])==BASE_RANK+1 and not z['full_membership']
+        result=z['rows'][-1]
+        assert result['order']==0 and result['target_coordinate']==z['target_coordinate']
+        st=load(z['stencils'])
+        assert all(result['component_vectors'][k]==native['physical'][k] for k in DONE)
+        assert all(st['parts'][k]['cursor']==len(st['parts'][k]['entries']) for k in st['parts'])
+        assert st['site']==z['target_coordinate']
+        P0=load(z['archived_pairs'][0])
+        P2=load(z['archived_pairs'][1])
+        pairs={int(s):decode(v) for s,v in st['complete']['pairs'].items()}
+        assert pairs[0]==decode(P0['input_valuation0'])
+        assert pairs[1]==decode(P0['input_valuation1'])
+        assert pairs[2]==decode(P2['input_valuation2'])
+        assert {k:len(z) for k,z in st['pullbacks'].items()}==prev_audit['pullback_support']
+        assert {str(5+2*int(k)):len(z) for k,z in st['complete']['combined'].items()}==prev_audit['combined_support']
+        assert len(st['complete']['combined']['3'])==4803
+        assert set(result['component_vectors'])==set(st['pullbacks'])
+        assert not any(map(F,result['component_vectors']['(9, 2):section']))
+        def physical(key):
+            return [F(x)-F(y) for x,y in zip(result['component_vectors'][str(key)+':direct'],
+                                              result['component_vectors'][str(key)+':section'])]
+        xs=physical(3)
+        assert xs[2]==F(result['target'])
+        literal={k:v for n in (5,7) for k,v in zip(sorted(i for i in ids if i[0]==n),physical(n))}
+        literal.update({('pole',j):-xs[j] for j in (0,1)})
+        for rr in (1,2):
+            key=(9,rr)
+            fm,om=z['actual_source_binding']['count9'][str(rr)]
+            ob=load(om)
+            assert ob['fixed_bank_receipt']==fm['sha256'] and ob['column_ids']==[[9,rr,j] for j in range(17)]
+            literal.update({(9,rr,j):dot(list(map(F,v)),physical(key)) for j,v in enumerate(ob['columns'])})
+        assert set(literal)==set(ids)
+        assert {k:v for k,v in literal.items() if v}==decode(result['nonzero_left'])
+        def dense(v):
+            y=decode(v)
+            return [y.get(k,F(0)) for k in ids]
+        matrix=[dense(r['nonzero_left'])+[F(r['target'])] for r in z['rows']]
+        rr=matrix[-1]
+        old=old_panel['linear_comparison']
+        y=rr[-1]-dot(list(map(F,old['particular'])),rr[:-1])
+        projected=[dot(dense(w),rr[:-1]) for w in old['homogeneous_kernel_sparse']]
+        assert list(map(str,projected))==z['inherited_restriction']['read']
+        assert str(y)==z['inherited_restriction']['target_minus_particular']
+        r,s=rank([t[:-1] for t in matrix]),rank(matrix)
+        a0=z['linear_comparison']
+        assert (r,s)==(a0['rank'],a0['augmented_rank'])
+        if r==s:
+            x=list(map(F,a0['particular']))
+            assert all(dot(x,t[:-1])==t[-1] for t in matrix)
+            ker=[dense(w) for w in a0['homogeneous_kernel_sparse']]
+            assert len(ker)==rank(ker)==125-r and all(not dot(k,t[:-1]) for k in ker for t in matrix)
+        else:
+            w=list(map(F,z['separator']['weights']))
+            assert not any(dot(w,[t[j] for t in matrix]) for j in range(125))
+            assert dot(w,[t[-1] for t in matrix]) and str(dot(w,[t[-1] for t in matrix]))==z['separator']['target']
+        doc.update(rank=r,augmented_rank=s,homogeneous_directions=125-r,exact_target=result['target'],
+            nonzero_inherited_reads=sum(map(bool,projected)),residual_on_inherited_particular=str(y),
+            sealed_stencils_bound_without_replay=True,
+            checked_common_substitution_rows=len(matrix) if r==s else 0,
+            checked_kernel_vectors=125-r if r==s else 0,
+            combined_support=prev_audit['combined_support'],
+            pullback_support={k:len(v) for k,v in st['pullbacks'].items()},
+            ordered_source_vectors_bound=True)
+    else:
+        assert len(z['rows'])==BASE_RANK and z['linear_comparison']==old_panel['linear_comparison']
+        def dense(v):
+            y=decode(v)
+            return [y.get(k,F(0)) for k in ids]
+        matrix=[dense(r['nonzero_left'])+[F(r['target'])] for r in z['rows']]
+        fit=z['linear_comparison']
+        x=list(map(F,fit['particular']))
+        ker=[dense(w) for w in fit['homogeneous_kernel_sparse']]
+        assert rank([t[:-1] for t in matrix])==rank(matrix)==BASE_RANK
+        assert all(dot(x,t[:-1])==t[-1] for t in matrix)
+        assert len(ker)==rank(ker)==INHERITED
+        assert all(not dot(k,t[:-1]) for k in ker for t in matrix)
+        doc.update(checked_common_substitution_rows=len(matrix),checked_kernel_vectors=len(ker))
+        st=load(z['reusable_partial_work'])
+        assert all(st[k]==native[k] for k in ('parts','complete','pullbacks','outer','site','index'))
+        assert all(st['physical'][k]==native['physical'][k] for k in DONE)
+        assert st['site']==z['target_coordinate'] and st['index']==SITE
+        why,used,cost,cap=z['measured_blocker'][0]
+        assert cap==15_000_000 and used==z['metered_total'] and used+cost>cap
+        stage,i,*where=why
+        if stage in ('index count9 bank','index unfinished count7 section bank'):
+            (cursor,)=where
+            doc.update(cursor=cursor,label=stage,unfinished_bank=i)
+        else:
+            label,cursor,key=where
+            assert i==SITE and label in st['physical_progress']
+            rec=st['physical_progress'][label]
+            assert rec['cursor']==cursor and rec['entries'][cursor][0]==key
+            assert rec['entries']==sealed['pullbacks'][label]
+            doc.update(cursor=cursor,label=label,first_unread=rec['entries'][cursor],
+                unread_in_read=len(rec['entries'])-cursor,partial_read_width=len(rec['partial']),
+                nonzero_partial_entries=sum(bool(F(c)) for c in rec['partial']),
+                completed_physical_reads=sorted(st['physical']))
+        doc.update(cap=cap,first_unpaid_cost=cost,rank=BASE_RANK,augmented_rank=BASE_RANK,
+                   homogeneous_directions=INHERITED,unchanged_inherited_family=True)
+    K.commit(a.out,doc)
+
+
+if __name__=='__main__':
+    main()

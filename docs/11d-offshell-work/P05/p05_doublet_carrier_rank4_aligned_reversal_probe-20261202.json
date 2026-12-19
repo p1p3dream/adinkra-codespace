@@ -1,0 +1,112 @@
+{
+  "schema": "p05-full-visible-four-aligned-reversal-signed-probe-gate-v1",
+  "prior_singular_atlas_sha256": "df8b0424494894abba92ecda142275ebc80554afdb4e9e7d34a9a277dd7440d3",
+  "aligned_sha256": "b39e8981937e351ea1f86ed6ec27b0639bd476a242dc7fb7b34aef997de07acc",
+  "coframe_sha256": "5fc1aac3b3b4955a564d1d19f5376d439b73bed8ab7281f04026440a8c8ac59e",
+  "literal_cross_sha256": "1fb67f5a2a54c82559d23c748ca9128818185865b7e38fe03ab13c9e687b563c",
+  "source": {
+    "reduction_receipt_sha256": "27b7c483fa22607f880dd2b34eefa0ec9a1345c698011fd2b2f66a2e2de5b102",
+    "reduction_matrix_sha256": "d3c91a4071fe494eb35f8a030fab0217eb2dc39534dc2723ed4ac3901fbba379",
+    "joint_transfer_receipt_sha256": "2b95cc39f83be665f4a7abf886c886ad931dad9430c32491e5b4500cc96ff1b5",
+    "joint_transfer_matrix_sha256": "2b8148437bd4d7aa71ff6453a8042c4b5640fb9d00bb0f027c9729d769d1aca6"
+  },
+  "charts": [
+    {
+      "graph_infinity": false,
+      "slot_chart": "interior",
+      "reciprocal_TN_quotient_surjective": true,
+      "paired_difference_rank_cap": 1,
+      "old_projected_sources_paired_difference_zero": true,
+      "coefficient_zero_locus": [
+        "-1184004471649383721862405496*r**2/488845499495521095058121323 + 1509799748672988022967802919*r/488845499495521095058121323 + u + 5267/19433",
+        "r**3 - 39949*r**2/18216 + r"
+      ]
+    },
+    {
+      "graph_infinity": false,
+      "slot_chart": "first_axis",
+      "reciprocal_TN_quotient_surjective": true,
+      "paired_difference_rank_cap": 1,
+      "old_projected_sources_paired_difference_zero": true,
+      "coefficient_zero_locus": [
+        "u + 5267/19433"
+      ]
+    },
+    {
+      "graph_infinity": false,
+      "slot_chart": "second_axis",
+      "reciprocal_TN_quotient_surjective": true,
+      "paired_difference_rank_cap": 1,
+      "old_projected_sources_paired_difference_zero": true,
+      "coefficient_zero_locus": [
+        "u - 17007/5275"
+      ]
+    },
+    {
+      "graph_infinity": true,
+      "slot_chart": "interior",
+      "reciprocal_TN_quotient_surjective": true,
+      "paired_difference_rank_cap": 1,
+      "old_projected_sources_paired_difference_zero": true,
+      "coefficient_zero_locus": [
+        "1"
+      ]
+    },
+    {
+      "graph_infinity": true,
+      "slot_chart": "first_axis",
+      "reciprocal_TN_quotient_surjective": true,
+      "paired_difference_rank_cap": 1,
+      "old_projected_sources_paired_difference_zero": true,
+      "coefficient_zero_locus": [
+        "1"
+      ]
+    },
+    {
+      "graph_infinity": true,
+      "slot_chart": "second_axis",
+      "reciprocal_TN_quotient_surjective": true,
+      "paired_difference_rank_cap": 1,
+      "old_projected_sources_paired_difference_zero": true,
+      "coefficient_zero_locus": [
+        "1"
+      ]
+    }
+  ],
+  "split_prime": 1049,
+  "i_image": 426,
+  "graph_image": 16,
+  "singular_profile_nonvanishing_resultant": 361,
+  "signed_TN_quadratics": [
+    {
+      "sign": 1,
+      "coefficient_residues": [
+        429,
+        916,
+        948
+      ],
+      "discriminant": 87
+    },
+    {
+      "sign": -1,
+      "coefficient_residues": [
+        856,
+        209,
+        726
+      ],
+      "discriminant": 978
+    }
+  ],
+  "doubly_divided_lift_coefficients": [
+    41,
+    450,
+    726,
+    562,
+    319
+  ],
+  "divided_resultant_mod_prime": 231,
+  "singular_nonreversal_resultant_degree": 16,
+  "max_nonreversal_projected_pairs_per_graph_root": 8,
+  "max_reversal_projected_pairs_per_singular_graph_root": 4,
+  "scope": "reciprocal outer containment and signed TN screen, not the full six-probe or core match"
+}

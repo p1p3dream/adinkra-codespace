@@ -1,0 +1,20 @@
+edge [0, 0, 1, 0, 0, 0, -1, 0, 0, 1, 0, 0, -1, 1, 0]
+new 59191 Some([0, 0, 6, 6, 13, 13, 14, 14, 15, 16, 17, 18, 18, 19, 21, 22, 28, 29]) upper [0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 52327, 1, 2, 1, 0, 1, 1, 0, 0, 0, 0]
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 16, 15] d4 -1 pair -1 price 58079
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 16, 15] d4 -1 pair -1 price 58849
+new 59102 Some([0, 6, 15, 16, 17, 18, 19, 20, 21, 27, 28, 28, 29]) upper [1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 55021, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0]
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 17, 16, 15] d4 -1 pair -1 price 59619
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 17, 17, 16, 15] d4 -1 pair -1 price 60389
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 17, 17, 17, 16, 15] d4 -1 pair -1 price 61159
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 17, 17, 17, 17, 16, 15] d4 -1 pair -1 price 61929
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 17, 17, 17, 17, 17, 16, 15] d4 -1 pair -1 price 62699
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 17, 17, 17, 17, 17, 17, 16, 15] d4 -1 pair -1 price 63469
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 17, 17, 17, 17, 17, 17, 17, 16, 15] d4 -1 pair -1 price 64239
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 17, 17, 17, 17, 17, 17, 17, 17, 16, 15] d4 -1 pair -1 price 65009
+verify deletion of premature pass [28, 29, 27, 28, 21, 20, 19, 18, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 16, 15] d4 -1 pair -1 price 65779
+m13 {"H2": 93, "O4220": 51, "Z-miss": 6, "deficit": 18, "hook35": 44, "integer": 133, "noH1": 4, "only105": 186, "price": 1177, "prior": 563, "split56": 887, "tight": 15, "twoW": 5, "wideW": 28} nodes 71 best 59102 Some([0, 6, 15, 16, 17, 18, 19, 20, 21, 27, 28, 28, 29])
+m14 [45, 46, 30, 31, 27, 28] 59553 best 62027 None nodes 2
+m14 [45, 46, 43, 44, 27, 28, 28, 29] 57507 best 62027 None nodes 7
+m14 [45, 46, 29, 30] 57761 best 62027 None nodes 3
+m14 [44, 45, 45, 46, 28, 29] 55374 best 60382 Some([0, 0, 0, 0, 6, 6, 9, 16, 28, 29, 44, 45, 45, 46]) nodes 18
+m14 [43, 44, 45, 46, 30, 31] 56419 best 62027 None nodes 4

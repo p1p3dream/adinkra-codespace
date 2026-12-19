@@ -1,0 +1,4940 @@
+{
+  "input_sha256": {
+    "A3": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "device_receipt": "3c00461b4cc69a6416c15736f70da6c402a1daac27384c4a14342eb0056c20f1",
+    "generic": "a7b37bd4d425dd74551ac94b98e2c64b52620e3995e8cd739da4e355b8bb02c1",
+    "grade11": "1f9484824e85c1b3c6d3ce99c2fc024c145035fcc633eb8a5bb54d66ce1b251b",
+    "grade13": "60678790295ecd315156cb4303cf004621c78d0fdca50625e948a54944f249b5",
+    "metric": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c"
+  },
+  "modular_deficiency_never_used_as_characteristic_zero_upper_bound": true,
+  "schema": "11d-frozen-lower-weighted-normal-profiles-v1",
+  "scope": "Exactly the selected Spin(9) types of the frozen literal precursor. Strict projection simple-factor contribution is zero in these types.",
+  "types": [
+    {
+      "allowed_factor_histograms": [
+        [
+          4,
+          1,
+          0,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          3,
+          2
+        ]
+      ],
+      "doubled_highest_weight": [
+        8,
+        8,
+        4,
+        4
+      ],
+      "exact_generic_rank": 5,
+      "exact_prior_tiles": {
+        "11,11": 1,
+        "13,13": 1,
+        "15,15": 1,
+        "17,17": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 1,
+        "11,15": 2,
+        "11,19": 2,
+        "11,23": 2,
+        "11,7": 0,
+        "13,13": 1,
+        "13,17": 2,
+        "13,21": 2,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 1,
+        "15,19": 1,
+        "15,23": 1,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 1,
+        "17,21": 1,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 0,
+        "19,23": 0,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 0,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 1,
+        "7,15": 2,
+        "7,19": 2,
+        "7,23": 2,
+        "7,7": 0,
+        "9,13": 2,
+        "9,17": 3,
+        "9,21": 3,
+        "9,9": 0
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "32a7ca4440d2e66abf08db1b0d53a299e2f81bd28ff49901fcc8fd28d83e1efe",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "2386ccd389258fcdc84dd00945fd0d9129f05c8f8e20d05558efcca62f430591",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 83,
+              "rows": [
+                2
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                4
+              ],
+              "minor_determinant_mod_257": 46,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 108,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 97,
+              "rows": [
+                0
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 169,
+              "rows": [
+                0
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0,
+                4
+              ],
+              "minor_determinant_mod_257": 216,
+              "rows": [
+                2,
+                8
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                4,
+                14
+              ],
+              "minor_determinant_mod_257": 129,
+              "rows": [
+                0,
+                2,
+                8
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                2,
+                6
+              ],
+              "minor_determinant_mod_257": 32,
+              "rows": [
+                0,
+                2,
+                8
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "9463e490822bae34a46e4eed7e02c90e937d9b591fb06a80722ae8f933de2a9f",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "0ff187b6728f05ef5d9087e15f40c7e3592dc6143b4703f7bb7423bdc04347e0",
+          "verified_minors": {
+            "11,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 185,
+              "rows": [
+                4
+              ]
+            },
+            "11,15": {
+              "columns": [
+                0,
+                6
+              ],
+              "minor_determinant_mod_257": 203,
+              "rows": [
+                0,
+                4
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 241,
+              "rows": [
+                0,
+                4
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 241,
+              "rows": [
+                0,
+                4
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 130,
+              "rows": [
+                0
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 36,
+              "rows": [
+                0
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 36,
+              "rows": [
+                0
+              ]
+            },
+            "7,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 185,
+              "rows": [
+                4
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                6
+              ],
+              "minor_determinant_mod_257": 203,
+              "rows": [
+                0,
+                4
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 241,
+              "rows": [
+                0,
+                4
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 241,
+              "rows": [
+                0,
+                4
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "11": 1,
+        "13": 2,
+        "15": 2,
+        "17": 2,
+        "19": 2,
+        "21": 1
+      },
+      "independent_target_capacities": {
+        "9": 1,
+        "11": 1,
+        "13": 1,
+        "15": 1,
+        "17": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 96096000,
+      "tile_intervals": {
+        "11,11": [
+          1,
+          1
+        ],
+        "11,15": [
+          0,
+          0
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "13,13": [
+          1,
+          1
+        ],
+        "13,17": [
+          0,
+          0
+        ],
+        "13,21": [
+          0,
+          0
+        ],
+        "15,15": [
+          1,
+          1
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "17,17": [
+          1,
+          1
+        ],
+        "17,21": [
+          0,
+          0
+        ],
+        "9,13": [
+          1,
+          1
+        ],
+        "9,17": [
+          0,
+          0
+        ],
+        "9,21": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          3,
+          2
+        ]
+      ],
+      "doubled_highest_weight": [
+        8,
+        8,
+        6,
+        2
+      ],
+      "exact_generic_rank": 5,
+      "exact_prior_tiles": {
+        "13,13": 1,
+        "13,17": 1,
+        "15,15": 1,
+        "17,17": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 0,
+        "11,15": 2,
+        "11,19": 2,
+        "11,23": 2,
+        "11,7": 0,
+        "13,13": 1,
+        "13,17": 3,
+        "13,21": 3,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 1,
+        "15,19": 1,
+        "15,23": 1,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 1,
+        "17,21": 1,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 0,
+        "19,23": 0,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 0,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 0,
+        "7,15": 2,
+        "7,19": 2,
+        "7,23": 2,
+        "7,7": 0,
+        "9,13": 1,
+        "9,17": 3,
+        "9,21": 3,
+        "9,9": 0
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "ef42b1772cb1f8cf637ac7f6d214d31d4d0fdaab3bfef0098605e625ecfe613d",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "93b4bc19a1ed6463bee00967d183b96d8b09449bb56ee11a1fcef2b31a821e17",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 166,
+              "rows": [
+                1
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 239,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 239,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 75,
+              "rows": [
+                0
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 75,
+              "rows": [
+                0
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 166,
+              "rows": [
+                1
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 239,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 239,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "bd834a45e424805bc089e5e626a5a9fb4f067524a9199aceeca5d466fde693ac",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "1581fabd5cec5355b0c749b479f3d11a12d6b7a848505415daba2fe5b2fb27eb",
+          "verified_minors": {
+            "11,15": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 127,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 192,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 192,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 72,
+              "rows": [
+                0
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 138,
+              "rows": [
+                0
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 138,
+              "rows": [
+                0
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 127,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 192,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 192,
+              "rows": [
+                0,
+                2
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "13": 1,
+        "15": 2,
+        "17": 2,
+        "19": 1
+      },
+      "independent_target_capacities": {
+        "9": 1,
+        "11": 1,
+        "13": 2,
+        "15": 1,
+        "17": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 160123392,
+      "tile_intervals": {
+        "11,15": [
+          1,
+          1
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "13,13": [
+          1,
+          1
+        ],
+        "13,17": [
+          1,
+          1
+        ],
+        "15,15": [
+          1,
+          1
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "17,17": [
+          1,
+          1
+        ],
+        "9,13": [
+          0,
+          0
+        ],
+        "9,17": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          6,
+          0,
+          0,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          4,
+          2
+        ]
+      ],
+      "doubled_highest_weight": [
+        9,
+        5,
+        5,
+        5
+      ],
+      "exact_generic_rank": 6,
+      "exact_prior_tiles": {
+        "11,11": 1,
+        "13,13": 2,
+        "15,15": 1,
+        "17,17": 1,
+        "9,9": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 1,
+        "11,15": 2,
+        "11,19": 2,
+        "11,23": 2,
+        "11,7": 0,
+        "13,13": 2,
+        "13,17": 3,
+        "13,21": 3,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 1,
+        "15,19": 1,
+        "15,23": 1,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 1,
+        "17,21": 1,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 0,
+        "19,23": 0,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 0,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 1,
+        "7,15": 2,
+        "7,19": 2,
+        "7,23": 2,
+        "7,7": 0,
+        "9,13": 3,
+        "9,17": 4,
+        "9,21": 4,
+        "9,9": 1
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "2f7c72b16194c5d75d24fdcdabccbceb8e954ec72c16f973d366d42fe27a11f3",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "30e4d66bfdfbc2a6dcaddbbc8061cff24116792492d07431fa365155613896cc",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 213,
+              "rows": [
+                3,
+                4
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                1,
+                9
+              ],
+              "minor_determinant_mod_257": 143,
+              "rows": [
+                0,
+                3,
+                4
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                1,
+                4
+              ],
+              "minor_determinant_mod_257": 47,
+              "rows": [
+                0,
+                3,
+                4
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 2,
+              "rows": [
+                0
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 3,
+              "rows": [
+                0
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0,
+                1,
+                9
+              ],
+              "minor_determinant_mod_257": 111,
+              "rows": [
+                3,
+                4,
+                13
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                1,
+                9,
+                12
+              ],
+              "minor_determinant_mod_257": 53,
+              "rows": [
+                0,
+                3,
+                4,
+                13
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                1,
+                4,
+                13
+              ],
+              "minor_determinant_mod_257": 51,
+              "rows": [
+                0,
+                3,
+                4,
+                13
+              ]
+            },
+            "9,9": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 6,
+              "rows": [
+                13
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "3bc4b9b2864b6517041491e2ccd58362047f9bc79ad3584528876825fa10d03a",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "cf5de0bd5a4dfe5e71d6bc464aadbc3d525e1c994320b5572caef5e2fde14335",
+          "verified_minors": {
+            "11,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 21,
+              "rows": [
+                6
+              ]
+            },
+            "11,15": {
+              "columns": [
+                0,
+                10
+              ],
+              "minor_determinant_mod_257": 72,
+              "rows": [
+                0,
+                6
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                3
+              ],
+              "minor_determinant_mod_257": 221,
+              "rows": [
+                0,
+                6
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                4
+              ],
+              "minor_determinant_mod_257": 206,
+              "rows": [
+                0,
+                6
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 139,
+              "rows": [
+                0
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 118,
+              "rows": [
+                0
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 210,
+              "rows": [
+                0
+              ]
+            },
+            "7,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 21,
+              "rows": [
+                6
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                10
+              ],
+              "minor_determinant_mod_257": 72,
+              "rows": [
+                0,
+                6
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                3
+              ],
+              "minor_determinant_mod_257": 221,
+              "rows": [
+                0,
+                6
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                4
+              ],
+              "minor_determinant_mod_257": 206,
+              "rows": [
+                0,
+                6
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "9": 1,
+        "11": 2,
+        "13": 3,
+        "15": 4,
+        "17": 4,
+        "19": 3,
+        "21": 2,
+        "23": 1
+      },
+      "independent_target_capacities": {
+        "9": 1,
+        "11": 1,
+        "13": 2,
+        "15": 1,
+        "17": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 56229888,
+      "tile_intervals": {
+        "11,11": [
+          1,
+          1
+        ],
+        "11,15": [
+          0,
+          0
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "11,23": [
+          0,
+          0
+        ],
+        "13,13": [
+          2,
+          2
+        ],
+        "13,17": [
+          0,
+          0
+        ],
+        "13,21": [
+          0,
+          0
+        ],
+        "15,15": [
+          1,
+          1
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "15,23": [
+          0,
+          0
+        ],
+        "17,17": [
+          1,
+          1
+        ],
+        "17,21": [
+          0,
+          0
+        ],
+        "9,13": [
+          0,
+          0
+        ],
+        "9,17": [
+          0,
+          0
+        ],
+        "9,21": [
+          0,
+          0
+        ],
+        "9,9": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          6,
+          2,
+          0,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          4,
+          4
+        ]
+      ],
+      "doubled_highest_weight": [
+        9,
+        7,
+        5,
+        3
+      ],
+      "exact_generic_rank": 8,
+      "exact_prior_tiles": {
+        "11,11": 1,
+        "13,13": 2,
+        "15,15": 2,
+        "17,17": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 1,
+        "11,15": 4,
+        "11,19": 4,
+        "11,23": 4,
+        "11,7": 0,
+        "13,13": 2,
+        "13,17": 3,
+        "13,21": 3,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 2,
+        "15,19": 2,
+        "15,23": 2,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 1,
+        "17,21": 1,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 0,
+        "19,23": 0,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 0,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 1,
+        "7,15": 4,
+        "7,19": 4,
+        "7,23": 4,
+        "7,7": 0,
+        "9,13": 3,
+        "9,17": 4,
+        "9,21": 4,
+        "9,9": 0
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "3eea85bd3ad959a8dc6036c182dbcb75aa481ead78e09bfe36b2dc6121ac537f",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "697845fc2bddad6c67f5fbabb03aea4cb86a799406e2a5ea469a05b8ef78f519",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 226,
+              "rows": [
+                1,
+                2
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                1,
+                3
+              ],
+              "minor_determinant_mod_257": 174,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                1,
+                2
+              ],
+              "minor_determinant_mod_257": 254,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 69,
+              "rows": [
+                0
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 88,
+              "rows": [
+                0
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0,
+                1,
+                3
+              ],
+              "minor_determinant_mod_257": 12,
+              "rows": [
+                1,
+                2,
+                5
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "minor_determinant_mod_257": 94,
+              "rows": [
+                0,
+                1,
+                2,
+                5
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 116,
+              "rows": [
+                0,
+                1,
+                2,
+                5
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "eea544a9dba287b1fdad819a136e594c6691054661dc156fba2cb4ea36f3d8ab",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "b983012f1b09a5fe52443841af40c3a48ad7ecd3faa7454cce9901ca06c98e61",
+          "verified_minors": {
+            "11,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 75,
+              "rows": [
+                3
+              ]
+            },
+            "11,15": {
+              "columns": [
+                0,
+                1,
+                4,
+                5
+              ],
+              "minor_determinant_mod_257": 157,
+              "rows": [
+                0,
+                1,
+                3,
+                4
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 232,
+              "rows": [
+                0,
+                1,
+                3,
+                4
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 232,
+              "rows": [
+                0,
+                1,
+                3,
+                4
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 224,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 57,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 57,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "7,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 75,
+              "rows": [
+                3
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                1,
+                4,
+                5
+              ],
+              "minor_determinant_mod_257": 157,
+              "rows": [
+                0,
+                1,
+                3,
+                4
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 232,
+              "rows": [
+                0,
+                1,
+                3,
+                4
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 232,
+              "rows": [
+                0,
+                1,
+                3,
+                4
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "11": 1,
+        "13": 3,
+        "15": 4,
+        "17": 4,
+        "19": 3,
+        "21": 1
+      },
+      "independent_target_capacities": {
+        "9": 1,
+        "11": 2,
+        "13": 2,
+        "15": 2,
+        "17": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 268435456,
+      "tile_intervals": {
+        "11,11": [
+          1,
+          1
+        ],
+        "11,15": [
+          1,
+          1
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "13,13": [
+          2,
+          2
+        ],
+        "13,17": [
+          0,
+          0
+        ],
+        "13,21": [
+          0,
+          0
+        ],
+        "15,15": [
+          2,
+          2
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "17,17": [
+          1,
+          1
+        ],
+        "17,21": [
+          0,
+          0
+        ],
+        "9,13": [
+          1,
+          1
+        ],
+        "9,17": [
+          0,
+          0
+        ],
+        "9,21": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          3,
+          2
+        ]
+      ],
+      "doubled_highest_weight": [
+        10,
+        6,
+        6,
+        0
+      ],
+      "exact_generic_rank": 5,
+      "exact_prior_tiles": {
+        "13,13": 1,
+        "13,17": 1,
+        "15,15": 2,
+        "17,17": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 0,
+        "11,15": 2,
+        "11,19": 2,
+        "11,23": 2,
+        "11,7": 0,
+        "13,13": 1,
+        "13,17": 3,
+        "13,21": 3,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 2,
+        "15,19": 2,
+        "15,23": 2,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 1,
+        "17,21": 1,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 0,
+        "19,23": 0,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 0,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 0,
+        "7,15": 2,
+        "7,19": 2,
+        "7,23": 2,
+        "7,7": 0,
+        "9,13": 1,
+        "9,17": 3,
+        "9,21": 3,
+        "9,9": 0
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "4b6efd171c99790a1604f5b0fdde7ab377c710dba570d1a905ac01eaba929978",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "b1954210d74b2fe6dfe32d5c636ad44cbdbdb9c0cd48f2d15082a9e9787d0d40",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 91,
+              "rows": [
+                1
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 18,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 18,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 182,
+              "rows": [
+                0
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 182,
+              "rows": [
+                0
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 91,
+              "rows": [
+                1
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 18,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                2,
+                4
+              ],
+              "minor_determinant_mod_257": 18,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "d39313918a6f1c837a669d8ca783967db5909ca40124f5e87db74304faf9808d",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "aeeb68c6c670655bfdd1bec0e054fac4753f07dccaa19d250956dade6d747eb2",
+          "verified_minors": {
+            "11,15": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 174,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 170,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 170,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 174,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 170,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 170,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 174,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 170,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 170,
+              "rows": [
+                0,
+                2
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "13": 1,
+        "15": 2,
+        "17": 2,
+        "19": 1
+      },
+      "independent_target_capacities": {
+        "9": 1,
+        "11": 1,
+        "13": 2,
+        "15": 2,
+        "17": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 112020480,
+      "tile_intervals": {
+        "11,15": [
+          0,
+          0
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "13,13": [
+          1,
+          1
+        ],
+        "13,17": [
+          1,
+          1
+        ],
+        "15,15": [
+          2,
+          2
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "17,17": [
+          1,
+          1
+        ],
+        "9,13": [
+          0,
+          0
+        ],
+        "9,17": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          1,
+          2
+        ]
+      ],
+      "doubled_highest_weight": [
+        10,
+        6,
+        6,
+        2
+      ],
+      "exact_generic_rank": 3,
+      "exact_prior_tiles": {
+        "13,13": 1,
+        "15,15": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 0,
+        "11,15": 2,
+        "11,19": 2,
+        "11,23": 2,
+        "11,7": 0,
+        "13,13": 1,
+        "13,17": 1,
+        "13,21": 1,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 1,
+        "15,19": 1,
+        "15,23": 1,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 0,
+        "17,21": 0,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 0,
+        "19,23": 0,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 0,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 0,
+        "7,15": 2,
+        "7,19": 2,
+        "7,23": 2,
+        "7,7": 0,
+        "9,13": 1,
+        "9,17": 1,
+        "9,21": 1,
+        "9,9": 0
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "a0e4110f6c46e3080849d193cdfa2ef0fb38ad3452344b471e444c4d02966672",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "45bf0f375d6544011b8dae53b758ea002bc5ddc10331277534b4f814c3550f78",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 182,
+              "rows": [
+                0
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 91,
+              "rows": [
+                0
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 91,
+              "rows": [
+                0
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 182,
+              "rows": [
+                0
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 91,
+              "rows": [
+                0
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 91,
+              "rows": [
+                0
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "ec111e01764d18a9872e228283084485a6587fcf6f2dfb1294da7fa508ee68d2",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "62545e05e1d88bdb8f033f0a1e6009aa0ca8cb7f72ecf8af69e33931d8895395",
+          "verified_minors": {
+            "11,15": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 64,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 225,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 225,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 6,
+              "rows": [
+                0
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 88,
+              "rows": [
+                0
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 88,
+              "rows": [
+                0
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 64,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 225,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 225,
+              "rows": [
+                0,
+                1
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "13": 1,
+        "15": 2,
+        "17": 2,
+        "19": 1
+      },
+      "independent_target_capacities": {
+        "11": 1,
+        "13": 1,
+        "15": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 274450176,
+      "tile_intervals": {
+        "11,15": [
+          1,
+          1
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "13,13": [
+          1,
+          1
+        ],
+        "13,17": [
+          0,
+          0
+        ],
+        "15,15": [
+          1,
+          1
+        ],
+        "15,19": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          16,
+          1,
+          0,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          7,
+          10
+        ]
+      ],
+      "doubled_highest_weight": [
+        11,
+        5,
+        3,
+        3
+      ],
+      "exact_generic_rank": 17,
+      "exact_prior_tiles": {
+        "11,11": 3,
+        "13,13": 4,
+        "15,15": 5,
+        "17,17": 2,
+        "19,19": 1,
+        "9,9": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 3,
+        "11,15": 9,
+        "11,19": 10,
+        "11,23": 10,
+        "11,7": 0,
+        "13,13": 4,
+        "13,17": 6,
+        "13,21": 6,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 5,
+        "15,19": 6,
+        "15,23": 6,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 2,
+        "17,21": 2,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 1,
+        "19,23": 1,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 0,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 3,
+        "7,15": 9,
+        "7,19": 10,
+        "7,23": 10,
+        "7,7": 0,
+        "9,13": 5,
+        "9,17": 7,
+        "9,21": 7,
+        "9,9": 1
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "429a4cbb5ae939fed64644bb2db563a25b0f753a64229f853c1a6114e0f18ae4",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "4bfe4e8348b95519910501604a2c756572d6687cf49d17c2c53df36533bbdb4c",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "minor_determinant_mod_257": 143,
+              "rows": [
+                4,
+                5,
+                6,
+                11
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                10
+              ],
+              "minor_determinant_mod_257": 147,
+              "rows": [
+                0,
+                2,
+                4,
+                5,
+                6,
+                11
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5,
+                14
+              ],
+              "minor_determinant_mod_257": 10,
+              "rows": [
+                0,
+                2,
+                4,
+                5,
+                6,
+                11
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0,
+                3
+              ],
+              "minor_determinant_mod_257": 65,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 161,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0,
+                1,
+                2,
+                3,
+                7
+              ],
+              "minor_determinant_mod_257": 78,
+              "rows": [
+                4,
+                5,
+                6,
+                11,
+                13
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                10,
+                11
+              ],
+              "minor_determinant_mod_257": 242,
+              "rows": [
+                0,
+                2,
+                4,
+                5,
+                6,
+                11,
+                13
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5,
+                14,
+                15
+              ],
+              "minor_determinant_mod_257": 235,
+              "rows": [
+                0,
+                2,
+                4,
+                5,
+                6,
+                11,
+                13
+              ]
+            },
+            "9,9": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 251,
+              "rows": [
+                13
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "c215832a2b8bafdabcfac78c68b859dff6a04bd61fb182db33e9ebd9671e769d",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "799369b5bfcd33efee4d824cf0719f70f22b60046d9cfac881d0962f1b04c160",
+          "verified_minors": {
+            "11,11": {
+              "columns": [
+                0,
+                1,
+                3
+              ],
+              "minor_determinant_mod_257": 59,
+              "rows": [
+                10,
+                11,
+                14
+              ]
+            },
+            "11,15": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5,
+                11,
+                12,
+                13,
+                14
+              ],
+              "minor_determinant_mod_257": 166,
+              "rows": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                10,
+                11,
+                14,
+                15
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                13,
+                16,
+                25
+              ],
+              "minor_determinant_mod_257": 102,
+              "rows": [
+                0,
+                1,
+                2,
+                5,
+                6,
+                7,
+                10,
+                11,
+                14,
+                15
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                17,
+                26
+              ],
+              "minor_determinant_mod_257": 51,
+              "rows": [
+                0,
+                1,
+                2,
+                5,
+                6,
+                7,
+                10,
+                11,
+                14,
+                15
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5
+              ],
+              "minor_determinant_mod_257": 49,
+              "rows": [
+                1,
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "minor_determinant_mod_257": 128,
+              "rows": [
+                0,
+                1,
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5,
+                6
+              ],
+              "minor_determinant_mod_257": 115,
+              "rows": [
+                0,
+                1,
+                2,
+                5,
+                6,
+                7
+              ]
+            },
+            "19,19": {
+              "columns": [
+                2
+              ],
+              "minor_determinant_mod_257": 129,
+              "rows": [
+                0
+              ]
+            },
+            "19,23": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 64,
+              "rows": [
+                0
+              ]
+            },
+            "7,11": {
+              "columns": [
+                0,
+                1,
+                3
+              ],
+              "minor_determinant_mod_257": 59,
+              "rows": [
+                10,
+                11,
+                14
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5,
+                11,
+                12,
+                13,
+                14
+              ],
+              "minor_determinant_mod_257": 166,
+              "rows": [
+                1,
+                2,
+                5,
+                6,
+                7,
+                10,
+                11,
+                14,
+                15
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                13,
+                16,
+                25
+              ],
+              "minor_determinant_mod_257": 102,
+              "rows": [
+                0,
+                1,
+                2,
+                5,
+                6,
+                7,
+                10,
+                11,
+                14,
+                15
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                17,
+                26
+              ],
+              "minor_determinant_mod_257": 51,
+              "rows": [
+                0,
+                1,
+                2,
+                5,
+                6,
+                7,
+                10,
+                11,
+                14,
+                15
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "9": 1,
+        "11": 3,
+        "13": 7,
+        "15": 10,
+        "17": 10,
+        "19": 7,
+        "21": 3,
+        "23": 1
+      },
+      "independent_target_capacities": {
+        "9": 1,
+        "11": 4,
+        "13": 4,
+        "15": 5,
+        "17": 2,
+        "19": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 158957568,
+      "tile_intervals": {
+        "11,11": [
+          3,
+          3
+        ],
+        "11,15": [
+          1,
+          1
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "11,23": [
+          0,
+          0
+        ],
+        "13,13": [
+          4,
+          4
+        ],
+        "13,17": [
+          0,
+          0
+        ],
+        "13,21": [
+          0,
+          0
+        ],
+        "15,15": [
+          5,
+          5
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "15,23": [
+          0,
+          0
+        ],
+        "17,17": [
+          2,
+          2
+        ],
+        "17,21": [
+          0,
+          0
+        ],
+        "19,19": [
+          1,
+          1
+        ],
+        "19,23": [
+          0,
+          0
+        ],
+        "9,13": [
+          0,
+          0
+        ],
+        "9,17": [
+          0,
+          0
+        ],
+        "9,21": [
+          0,
+          0
+        ],
+        "9,9": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          9,
+          1,
+          0,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          5,
+          5
+        ]
+      ],
+      "doubled_highest_weight": [
+        11,
+        5,
+        5,
+        1
+      ],
+      "exact_generic_rank": 10,
+      "exact_prior_tiles": {
+        "11,11": 1,
+        "13,13": 3,
+        "15,15": 3,
+        "17,17": 2
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 1,
+        "11,15": 5,
+        "11,19": 5,
+        "11,23": 5,
+        "11,7": 0,
+        "13,13": 3,
+        "13,17": 5,
+        "13,21": 5,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 3,
+        "15,19": 3,
+        "15,23": 3,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 2,
+        "17,21": 2,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 0,
+        "19,23": 0,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 0,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 1,
+        "7,15": 5,
+        "7,19": 5,
+        "7,23": 5,
+        "7,7": 0,
+        "9,13": 3,
+        "9,17": 5,
+        "9,21": 5,
+        "9,9": 0
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "0650d5ea7dbad136af1ac34351af92d45a6fca64abfd202d6634c273607b1436",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "7e8f257c30b2441a8509934db0e79fb17c0e4db95ba1f8c05730cf69288d0593",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0,
+                1,
+                3
+              ],
+              "minor_determinant_mod_257": 182,
+              "rows": [
+                2,
+                3,
+                5
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5
+              ],
+              "minor_determinant_mod_257": 211,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                1,
+                2,
+                4,
+                5
+              ],
+              "minor_determinant_mod_257": 234,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 254,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 130,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0,
+                1,
+                3
+              ],
+              "minor_determinant_mod_257": 182,
+              "rows": [
+                2,
+                3,
+                5
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                1,
+                3,
+                4,
+                5
+              ],
+              "minor_determinant_mod_257": 211,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                1,
+                2,
+                4,
+                5
+              ],
+              "minor_determinant_mod_257": 234,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                5
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "d77d673e4cd32fcdd31c4158825482a6383a2193f4d9b27891e1ecd31ffc2874",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "6ebe5d39e08c14d11b4158516014559925d04a5b5ef580be1f8a4a51b68d414b",
+          "verified_minors": {
+            "11,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 69,
+              "rows": [
+                3
+              ]
+            },
+            "11,15": {
+              "columns": [
+                0,
+                1,
+                2,
+                4,
+                5
+              ],
+              "minor_determinant_mod_257": 53,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                1,
+                2,
+                4,
+                6
+              ],
+              "minor_determinant_mod_257": 174,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                1,
+                2,
+                4,
+                6
+              ],
+              "minor_determinant_mod_257": 174,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0,
+                1,
+                2
+              ],
+              "minor_determinant_mod_257": 146,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0,
+                1,
+                2
+              ],
+              "minor_determinant_mod_257": 50,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0,
+                1,
+                2
+              ],
+              "minor_determinant_mod_257": 50,
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            "7,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 69,
+              "rows": [
+                3
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                1,
+                2,
+                4,
+                5
+              ],
+              "minor_determinant_mod_257": 53,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                1,
+                2,
+                4,
+                6
+              ],
+              "minor_determinant_mod_257": 174,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                1,
+                2,
+                4,
+                6
+              ],
+              "minor_determinant_mod_257": 174,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "11": 1,
+        "13": 3,
+        "15": 5,
+        "17": 5,
+        "19": 3,
+        "21": 1
+      },
+      "independent_target_capacities": {
+        "9": 1,
+        "11": 2,
+        "13": 3,
+        "15": 3,
+        "17": 2
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 191692800,
+      "tile_intervals": {
+        "11,11": [
+          1,
+          1
+        ],
+        "11,15": [
+          1,
+          1
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "13,13": [
+          3,
+          3
+        ],
+        "13,17": [
+          0,
+          0
+        ],
+        "13,21": [
+          0,
+          0
+        ],
+        "15,15": [
+          3,
+          3
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "17,17": [
+          2,
+          2
+        ],
+        "17,21": [
+          0,
+          0
+        ],
+        "9,13": [
+          0,
+          0
+        ],
+        "9,17": [
+          0,
+          0
+        ],
+        "9,21": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          10,
+          0,
+          0,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          5,
+          5
+        ]
+      ],
+      "doubled_highest_weight": [
+        12,
+        4,
+        4,
+        0
+      ],
+      "exact_generic_rank": 10,
+      "exact_prior_tiles": {
+        "11,11": 1,
+        "13,13": 3,
+        "15,15": 3,
+        "17,17": 2,
+        "19,19": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 1,
+        "11,15": 4,
+        "11,19": 5,
+        "11,23": 5,
+        "11,7": 0,
+        "13,13": 3,
+        "13,17": 5,
+        "13,21": 5,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 3,
+        "15,19": 4,
+        "15,23": 4,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 2,
+        "17,21": 2,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 1,
+        "19,23": 1,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 0,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 1,
+        "7,15": 4,
+        "7,19": 5,
+        "7,23": 5,
+        "7,7": 0,
+        "9,13": 3,
+        "9,17": 5,
+        "9,21": 5,
+        "9,9": 0
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "93ab792cc5f7ba5bd4c9f7f805f3b2b713f033886ab37b2fbfd05ee13ceee37a",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "1a79c4206c96169d849f9a92ee5fee278a38faee4900cdb3798e79bb64814ff4",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0,
+                1,
+                4
+              ],
+              "minor_determinant_mod_257": 149,
+              "rows": [
+                3,
+                4,
+                6
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                1,
+                4,
+                5,
+                10
+              ],
+              "minor_determinant_mod_257": 104,
+              "rows": [
+                0,
+                1,
+                3,
+                4,
+                6
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                2,
+                3,
+                6,
+                7
+              ],
+              "minor_determinant_mod_257": 253,
+              "rows": [
+                0,
+                1,
+                3,
+                4,
+                6
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 47,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 87,
+              "rows": [
+                0,
+                1
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0,
+                1,
+                4
+              ],
+              "minor_determinant_mod_257": 149,
+              "rows": [
+                3,
+                4,
+                6
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                1,
+                4,
+                5,
+                10
+              ],
+              "minor_determinant_mod_257": 104,
+              "rows": [
+                0,
+                1,
+                3,
+                4,
+                6
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                2,
+                3,
+                6,
+                7
+              ],
+              "minor_determinant_mod_257": 253,
+              "rows": [
+                0,
+                1,
+                3,
+                4,
+                6
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "55562280261e0341231a4048892edf86ed1f82ebeaffbd15053f77dd8e3877e5",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "6ecc498ca00c974c3fe17adf88295a4210f15bc64813d079feca7b64db42506f",
+          "verified_minors": {
+            "11,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 45,
+              "rows": [
+                6
+              ]
+            },
+            "11,15": {
+              "columns": [
+                0,
+                1,
+                6,
+                7
+              ],
+              "minor_determinant_mod_257": 104,
+              "rows": [
+                1,
+                3,
+                4,
+                6
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                2,
+                3,
+                6,
+                13
+              ],
+              "minor_determinant_mod_257": 236,
+              "rows": [
+                0,
+                1,
+                3,
+                4,
+                6
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                2,
+                3,
+                6,
+                13
+              ],
+              "minor_determinant_mod_257": 236,
+              "rows": [
+                0,
+                1,
+                3,
+                4,
+                6
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0,
+                1,
+                6
+              ],
+              "minor_determinant_mod_257": 96,
+              "rows": [
+                1,
+                3,
+                4
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0,
+                2,
+                3,
+                6
+              ],
+              "minor_determinant_mod_257": 119,
+              "rows": [
+                0,
+                1,
+                3,
+                4
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0,
+                2,
+                3,
+                6
+              ],
+              "minor_determinant_mod_257": 119,
+              "rows": [
+                0,
+                1,
+                3,
+                4
+              ]
+            },
+            "19,19": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 128,
+              "rows": [
+                0
+              ]
+            },
+            "19,23": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 128,
+              "rows": [
+                0
+              ]
+            },
+            "7,11": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 45,
+              "rows": [
+                6
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                1,
+                6,
+                7
+              ],
+              "minor_determinant_mod_257": 104,
+              "rows": [
+                1,
+                3,
+                4,
+                6
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                2,
+                3,
+                6,
+                13
+              ],
+              "minor_determinant_mod_257": 236,
+              "rows": [
+                0,
+                1,
+                3,
+                4,
+                6
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                2,
+                3,
+                6,
+                13
+              ],
+              "minor_determinant_mod_257": 236,
+              "rows": [
+                0,
+                1,
+                3,
+                4,
+                6
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "11": 1,
+        "13": 3,
+        "15": 4,
+        "17": 4,
+        "19": 3,
+        "21": 1
+      },
+      "independent_target_capacities": {
+        "9": 1,
+        "11": 2,
+        "13": 3,
+        "15": 3,
+        "17": 2,
+        "19": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 79672320,
+      "tile_intervals": {
+        "11,11": [
+          1,
+          1
+        ],
+        "11,15": [
+          0,
+          0
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "13,13": [
+          3,
+          3
+        ],
+        "13,17": [
+          0,
+          0
+        ],
+        "13,21": [
+          0,
+          0
+        ],
+        "15,15": [
+          3,
+          3
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "17,17": [
+          2,
+          2
+        ],
+        "17,21": [
+          0,
+          0
+        ],
+        "19,19": [
+          1,
+          1
+        ],
+        "9,13": [
+          0,
+          0
+        ],
+        "9,17": [
+          0,
+          0
+        ],
+        "9,21": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          26,
+          2,
+          0,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          14,
+          14
+        ]
+      ],
+      "doubled_highest_weight": [
+        13,
+        1,
+        1,
+        1
+      ],
+      "exact_generic_rank": 28,
+      "exact_prior_tiles": {
+        "11,11": 2,
+        "13,13": 7,
+        "13,17": 1,
+        "13,21": 0,
+        "15,15": 9,
+        "17,17": 5,
+        "19,19": 2,
+        "21,21": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 2,
+        "11,15": 12,
+        "11,19": 14,
+        "11,23": 14,
+        "11,7": 0,
+        "13,13": 7,
+        "13,17": 13,
+        "13,21": 14,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 9,
+        "15,19": 11,
+        "15,23": 11,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 5,
+        "17,21": 6,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 2,
+        "19,23": 2,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 1,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 2,
+        "7,15": 12,
+        "7,19": 14,
+        "7,23": 14,
+        "7,7": 0,
+        "9,13": 7,
+        "9,17": 13,
+        "9,21": 14,
+        "9,9": 0
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "8907e06336500b0a66b0170b5c8b0fd551ed8f0c0ad64eb33b6a350e506ee884",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "2ed0ea1915a9f20228ea567cad573a9ab388860b304a74fa80f095241f6239a0",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0,
+                1,
+                2,
+                6,
+                20,
+                28,
+                29
+              ],
+              "minor_determinant_mod_257": 37,
+              "rows": [
+                38,
+                47,
+                48,
+                52,
+                53,
+                54,
+                82
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                1,
+                3,
+                7,
+                27,
+                28,
+                32,
+                37,
+                38,
+                48,
+                59,
+                61,
+                88
+              ],
+              "minor_determinant_mod_257": 157,
+              "rows": [
+                4,
+                8,
+                10,
+                12,
+                13,
+                38,
+                47,
+                48,
+                52,
+                53,
+                54,
+                82,
+                86
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                2,
+                13,
+                14,
+                16,
+                20,
+                40,
+                41,
+                45,
+                50,
+                51,
+                61,
+                72,
+                101
+              ],
+              "minor_determinant_mod_257": 165,
+              "rows": [
+                0,
+                4,
+                8,
+                10,
+                12,
+                13,
+                38,
+                47,
+                48,
+                52,
+                53,
+                54,
+                82,
+                86
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0,
+                1,
+                27,
+                28,
+                32
+              ],
+              "minor_determinant_mod_257": 9,
+              "rows": [
+                4,
+                8,
+                10,
+                12,
+                13
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0,
+                2,
+                13,
+                14,
+                40,
+                41
+              ],
+              "minor_determinant_mod_257": 238,
+              "rows": [
+                0,
+                4,
+                8,
+                10,
+                12,
+                13
+              ]
+            },
+            "21,21": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 110,
+              "rows": [
+                0
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0,
+                1,
+                2,
+                6,
+                20,
+                28,
+                29
+              ],
+              "minor_determinant_mod_257": 37,
+              "rows": [
+                38,
+                47,
+                48,
+                52,
+                53,
+                54,
+                82
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                1,
+                3,
+                7,
+                27,
+                28,
+                32,
+                37,
+                38,
+                48,
+                59,
+                61,
+                88
+              ],
+              "minor_determinant_mod_257": 157,
+              "rows": [
+                4,
+                8,
+                10,
+                12,
+                13,
+                38,
+                47,
+                48,
+                52,
+                53,
+                54,
+                82,
+                86
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                2,
+                13,
+                14,
+                16,
+                20,
+                40,
+                41,
+                45,
+                50,
+                51,
+                61,
+                72,
+                101
+              ],
+              "minor_determinant_mod_257": 165,
+              "rows": [
+                0,
+                4,
+                8,
+                10,
+                12,
+                13,
+                38,
+                47,
+                48,
+                52,
+                53,
+                54,
+                82,
+                86
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "ffd827a8d758ac7ad01fe02b2fcb21879acf956468b4a19ce29e216360be5feb",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "f27c01fc34922249b48f952e271bacb94a69dff3001aff82fcb2cda6d4c25bd3",
+          "verified_minors": {
+            "11,11": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 159,
+              "rows": [
+                63,
+                72
+              ]
+            },
+            "11,15": {
+              "columns": [
+                0,
+                1,
+                5,
+                9,
+                10,
+                11,
+                21,
+                32,
+                33,
+                37,
+                51,
+                60
+              ],
+              "minor_determinant_mod_257": 232,
+              "rows": [
+                13,
+                22,
+                23,
+                27,
+                28,
+                32,
+                40,
+                41,
+                62,
+                63,
+                72,
+                86
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                2,
+                13,
+                14,
+                16,
+                20,
+                40,
+                41,
+                42,
+                46,
+                50,
+                51,
+                73,
+                74
+              ],
+              "minor_determinant_mod_257": 64,
+              "rows": [
+                0,
+                2,
+                13,
+                22,
+                23,
+                27,
+                28,
+                32,
+                40,
+                41,
+                62,
+                63,
+                72,
+                86
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                2,
+                13,
+                14,
+                16,
+                20,
+                40,
+                41,
+                42,
+                46,
+                50,
+                51,
+                73,
+                74
+              ],
+              "minor_determinant_mod_257": 64,
+              "rows": [
+                0,
+                2,
+                13,
+                22,
+                23,
+                27,
+                28,
+                32,
+                40,
+                41,
+                62,
+                63,
+                72,
+                86
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0,
+                1,
+                5,
+                9,
+                10,
+                11,
+                21,
+                32,
+                33
+              ],
+              "minor_determinant_mod_257": 144,
+              "rows": [
+                13,
+                22,
+                23,
+                27,
+                28,
+                32,
+                40,
+                41,
+                62
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0,
+                2,
+                13,
+                14,
+                16,
+                20,
+                40,
+                41,
+                42,
+                46,
+                50
+              ],
+              "minor_determinant_mod_257": 235,
+              "rows": [
+                0,
+                2,
+                13,
+                22,
+                23,
+                27,
+                28,
+                32,
+                40,
+                41,
+                62
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0,
+                2,
+                13,
+                14,
+                16,
+                20,
+                40,
+                41,
+                42,
+                46,
+                50
+              ],
+              "minor_determinant_mod_257": 235,
+              "rows": [
+                0,
+                2,
+                13,
+                22,
+                23,
+                27,
+                28,
+                32,
+                40,
+                41,
+                62
+              ]
+            },
+            "19,19": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 7,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "19,23": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 7,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "7,11": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 159,
+              "rows": [
+                63,
+                72
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                1,
+                5,
+                9,
+                10,
+                11,
+                21,
+                32,
+                33,
+                37,
+                51,
+                60
+              ],
+              "minor_determinant_mod_257": 232,
+              "rows": [
+                13,
+                22,
+                23,
+                27,
+                28,
+                32,
+                40,
+                41,
+                62,
+                63,
+                72,
+                86
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                2,
+                13,
+                14,
+                16,
+                20,
+                40,
+                41,
+                42,
+                46,
+                50,
+                51,
+                73,
+                74
+              ],
+              "minor_determinant_mod_257": 64,
+              "rows": [
+                0,
+                2,
+                13,
+                22,
+                23,
+                27,
+                28,
+                32,
+                40,
+                41,
+                62,
+                63,
+                72,
+                86
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                2,
+                13,
+                14,
+                16,
+                20,
+                40,
+                41,
+                42,
+                46,
+                50,
+                51,
+                73,
+                74
+              ],
+              "minor_determinant_mod_257": 64,
+              "rows": [
+                0,
+                2,
+                13,
+                22,
+                23,
+                27,
+                28,
+                32,
+                40,
+                41,
+                62,
+                63,
+                72,
+                86
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "11": 2,
+        "13": 7,
+        "15": 10,
+        "17": 10,
+        "19": 6,
+        "21": 2
+      },
+      "independent_target_capacities": {
+        "9": 2,
+        "11": 6,
+        "13": 9,
+        "15": 9,
+        "17": 5,
+        "19": 2,
+        "21": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 7028736,
+      "tile_intervals": {
+        "11,11": [
+          2,
+          2
+        ],
+        "11,15": [
+          1,
+          1
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "13,13": [
+          7,
+          7
+        ],
+        "13,17": [
+          1,
+          1
+        ],
+        "13,21": [
+          0,
+          0
+        ],
+        "15,15": [
+          9,
+          9
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "17,17": [
+          5,
+          5
+        ],
+        "17,21": [
+          0,
+          0
+        ],
+        "19,19": [
+          2,
+          2
+        ],
+        "21,21": [
+          1,
+          1
+        ],
+        "9,13": [
+          0,
+          0
+        ],
+        "9,17": [
+          0,
+          0
+        ],
+        "9,21": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "allowed_factor_histograms": [
+        [
+          21,
+          2,
+          0,
+          0
+        ]
+      ],
+      "allowed_residue_rank_pairs": [
+        [
+          12,
+          11
+        ]
+      ],
+      "doubled_highest_weight": [
+        13,
+        3,
+        1,
+        1
+      ],
+      "exact_generic_rank": 23,
+      "exact_prior_tiles": {
+        "11,11": 2,
+        "13,13": 5,
+        "13,17": 1,
+        "13,21": 0,
+        "15,15": 6,
+        "17,17": 5,
+        "19,19": 2,
+        "21,21": 1
+      },
+      "factor_histogram_exact": true,
+      "finite_field_prefix_rank_lower_bounds": {
+        "11,11": 2,
+        "11,15": 9,
+        "11,19": 11,
+        "11,23": 11,
+        "11,7": 0,
+        "13,13": 5,
+        "13,17": 11,
+        "13,21": 12,
+        "13,9": 0,
+        "15,11": 0,
+        "15,15": 6,
+        "15,19": 8,
+        "15,23": 8,
+        "15,7": 0,
+        "17,13": 0,
+        "17,17": 5,
+        "17,21": 6,
+        "17,9": 0,
+        "19,11": 0,
+        "19,15": 0,
+        "19,19": 2,
+        "19,23": 2,
+        "19,7": 0,
+        "21,13": 0,
+        "21,17": 0,
+        "21,21": 1,
+        "21,9": 0,
+        "23,11": 0,
+        "23,15": 0,
+        "23,19": 0,
+        "23,23": 0,
+        "23,7": 0,
+        "7,11": 2,
+        "7,15": 9,
+        "7,19": 11,
+        "7,23": 11,
+        "7,7": 0,
+        "9,13": 5,
+        "9,17": 11,
+        "9,21": 12,
+        "9,9": 0
+      },
+      "finite_field_receipts": {
+        "1": {
+          "compressed_matrices_sha256": "9211828cfd65d3405a1cdedb0eda806816bdeefa43a10418986398ed8189ccd6",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "66a27bbdf08d37ebc237e7c8defefc89b6ccb77c338113003aa3e6dd927b19b8",
+          "verified_minors": {
+            "13,13": {
+              "columns": [
+                0,
+                1,
+                5,
+                9,
+                10
+              ],
+              "minor_determinant_mod_257": 189,
+              "rows": [
+                11,
+                14,
+                15,
+                16,
+                17
+              ]
+            },
+            "13,17": {
+              "columns": [
+                0,
+                1,
+                3,
+                9,
+                10,
+                13,
+                14,
+                15,
+                24,
+                28,
+                33
+              ],
+              "minor_determinant_mod_257": 69,
+              "rows": [
+                1,
+                2,
+                3,
+                4,
+                8,
+                11,
+                14,
+                15,
+                16,
+                17,
+                24
+              ]
+            },
+            "13,21": {
+              "columns": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                13,
+                14,
+                17,
+                18,
+                19,
+                28,
+                37
+              ],
+              "minor_determinant_mod_257": 152,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                8,
+                11,
+                14,
+                15,
+                16,
+                17,
+                24
+              ]
+            },
+            "17,17": {
+              "columns": [
+                0,
+                1,
+                9,
+                10,
+                13
+              ],
+              "minor_determinant_mod_257": 255,
+              "rows": [
+                1,
+                2,
+                3,
+                4,
+                8
+              ]
+            },
+            "17,21": {
+              "columns": [
+                0,
+                2,
+                4,
+                5,
+                13,
+                14
+              ],
+              "minor_determinant_mod_257": 128,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                8
+              ]
+            },
+            "21,21": {
+              "columns": [
+                0
+              ],
+              "minor_determinant_mod_257": 129,
+              "rows": [
+                0
+              ]
+            },
+            "9,13": {
+              "columns": [
+                0,
+                1,
+                5,
+                9,
+                10
+              ],
+              "minor_determinant_mod_257": 189,
+              "rows": [
+                11,
+                14,
+                15,
+                16,
+                17
+              ]
+            },
+            "9,17": {
+              "columns": [
+                0,
+                1,
+                3,
+                9,
+                10,
+                13,
+                14,
+                15,
+                24,
+                28,
+                33
+              ],
+              "minor_determinant_mod_257": 69,
+              "rows": [
+                1,
+                2,
+                3,
+                4,
+                8,
+                11,
+                14,
+                15,
+                16,
+                17,
+                24
+              ]
+            },
+            "9,21": {
+              "columns": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                13,
+                14,
+                17,
+                18,
+                19,
+                28,
+                37
+              ],
+              "minor_determinant_mod_257": 152,
+              "rows": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                8,
+                11,
+                14,
+                15,
+                16,
+                17,
+                24
+              ]
+            }
+          }
+        },
+        "3": {
+          "compressed_matrices_sha256": "7ecd38ed0e38341cb821dc2dd079ab6e498aab0b80dde5b665d717b798438089",
+          "projector_sha256": "3b272ae12e03ce6f7474582336e8a844a7f423665d15a91009ae632d41d5ac01",
+          "receipt_sha256": "f783b542d91e10300a30a49278bc9f282e86fb694d989379682ffff66e90e4b7",
+          "verified_minors": {
+            "11,11": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 125,
+              "rows": [
+                19,
+                22
+              ]
+            },
+            "11,15": {
+              "columns": [
+                0,
+                1,
+                4,
+                5,
+                6,
+                14,
+                15,
+                19,
+                23
+              ],
+              "minor_determinant_mod_257": 50,
+              "rows": [
+                4,
+                7,
+                8,
+                9,
+                12,
+                13,
+                19,
+                22,
+                26
+              ]
+            },
+            "11,19": {
+              "columns": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                13,
+                14,
+                17,
+                19,
+                27,
+                28
+              ],
+              "minor_determinant_mod_257": 152,
+              "rows": [
+                0,
+                2,
+                4,
+                7,
+                8,
+                9,
+                12,
+                13,
+                19,
+                22,
+                26
+              ]
+            },
+            "11,23": {
+              "columns": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                13,
+                14,
+                17,
+                19,
+                27,
+                28
+              ],
+              "minor_determinant_mod_257": 152,
+              "rows": [
+                0,
+                2,
+                4,
+                7,
+                8,
+                9,
+                12,
+                13,
+                19,
+                22,
+                26
+              ]
+            },
+            "15,15": {
+              "columns": [
+                0,
+                1,
+                4,
+                5,
+                6,
+                14
+              ],
+              "minor_determinant_mod_257": 22,
+              "rows": [
+                4,
+                7,
+                8,
+                9,
+                12,
+                13
+              ]
+            },
+            "15,19": {
+              "columns": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                13,
+                14,
+                17
+              ],
+              "minor_determinant_mod_257": 58,
+              "rows": [
+                0,
+                2,
+                4,
+                7,
+                8,
+                9,
+                12,
+                13
+              ]
+            },
+            "15,23": {
+              "columns": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                13,
+                14,
+                17
+              ],
+              "minor_determinant_mod_257": 58,
+              "rows": [
+                0,
+                2,
+                4,
+                7,
+                8,
+                9,
+                12,
+                13
+              ]
+            },
+            "19,19": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 90,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "19,23": {
+              "columns": [
+                0,
+                2
+              ],
+              "minor_determinant_mod_257": 90,
+              "rows": [
+                0,
+                2
+              ]
+            },
+            "7,11": {
+              "columns": [
+                0,
+                1
+              ],
+              "minor_determinant_mod_257": 125,
+              "rows": [
+                19,
+                22
+              ]
+            },
+            "7,15": {
+              "columns": [
+                0,
+                1,
+                4,
+                5,
+                6,
+                14,
+                15,
+                19,
+                23
+              ],
+              "minor_determinant_mod_257": 50,
+              "rows": [
+                4,
+                7,
+                8,
+                9,
+                12,
+                13,
+                19,
+                22,
+                26
+              ]
+            },
+            "7,19": {
+              "columns": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                13,
+                14,
+                17,
+                19,
+                27,
+                28
+              ],
+              "minor_determinant_mod_257": 152,
+              "rows": [
+                0,
+                2,
+                4,
+                7,
+                8,
+                9,
+                12,
+                13,
+                19,
+                22,
+                26
+              ]
+            },
+            "7,23": {
+              "columns": [
+                0,
+                2,
+                4,
+                5,
+                7,
+                13,
+                14,
+                17,
+                19,
+                27,
+                28
+              ],
+              "minor_determinant_mod_257": 152,
+              "rows": [
+                0,
+                2,
+                4,
+                7,
+                8,
+                9,
+                12,
+                13,
+                19,
+                22,
+                26
+              ]
+            }
+          }
+        }
+      },
+      "independent_source_capacities": {
+        "11": 2,
+        "13": 5,
+        "15": 8,
+        "17": 8,
+        "19": 5,
+        "21": 2
+      },
+      "independent_target_capacities": {
+        "9": 2,
+        "11": 4,
+        "13": 7,
+        "15": 6,
+        "17": 5,
+        "19": 2,
+        "21": 1
+      },
+      "number_of_profiles_compatible_with_proved_bounds": 1,
+      "regular_PBW_multiplicity_scale": 38928384,
+      "tile_intervals": {
+        "11,11": [
+          2,
+          2
+        ],
+        "11,15": [
+          1,
+          1
+        ],
+        "11,19": [
+          0,
+          0
+        ],
+        "13,13": [
+          5,
+          5
+        ],
+        "13,17": [
+          1,
+          1
+        ],
+        "13,21": [
+          0,
+          0
+        ],
+        "15,15": [
+          6,
+          6
+        ],
+        "15,19": [
+          0,
+          0
+        ],
+        "17,17": [
+          5,
+          5
+        ],
+        "17,21": [
+          0,
+          0
+        ],
+        "19,19": [
+          2,
+          2
+        ],
+        "21,21": [
+          1,
+          1
+        ],
+        "9,13": [
+          0,
+          0
+        ],
+        "9,17": [
+          0,
+          0
+        ],
+        "9,21": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

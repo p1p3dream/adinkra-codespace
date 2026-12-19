@@ -1,0 +1,45 @@
+{
+  "branches": {
+    "minus": {
+      "h12_alternate_input_one_witness": [
+        282,
+        31260119172479188992000
+      ],
+      "h12_complete_source_coordinate_upper_rank": 9,
+      "h12_global_all_input_all_charge_raw_rank": 9,
+      "h12_global_raw_kernel_dimension": 2,
+      "h12_input_zero_all_charge_raw_rank": 8,
+      "h14_global_all_input_all_charge_raw_rank": 2,
+      "joint_h12_h14_all_input_all_charge_raw_rank": 11,
+      "joint_raw_kernel_dimension": 0,
+      "nonnull_fhat_rank_on_h12_global_raw_kernel": 2,
+      "selected_source_dimension": 11
+    },
+    "plus": {
+      "h12_alternate_input_one_witness": [
+        282,
+        868119396583735296000
+      ],
+      "h12_complete_source_coordinate_upper_rank": 9,
+      "h12_global_all_input_all_charge_raw_rank": 9,
+      "h12_global_raw_kernel_dimension": 2,
+      "h12_input_zero_all_charge_raw_rank": 8,
+      "h14_global_all_input_all_charge_raw_rank": 2,
+      "joint_h12_h14_all_input_all_charge_raw_rank": 11,
+      "joint_raw_kernel_dimension": 0,
+      "nonnull_fhat_rank_on_h12_global_raw_kernel": 2,
+      "selected_source_dimension": 11
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-full21-input0-raw-rank-v2.json": "94f8ae6acea1082b92b76fd801c2e4e9e1d27a8c1dc2f4372e219779cdbda28a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-selected11-hidden-line-input1-probe-v1.json": "011dc5673f48795eb6c38bcb2efa435da987f8107a517855c7af2bc17032ad66",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-full17-row0-296-dual-v1.json": "73c0465d9f947783d5f69408295ca4e2e7165ee28488aa6138edada7ba2e4d10",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-full17-row2452-5259-dual-v1.json": "bb3edefb19a5b3e472a83c0fad220826cfb426b27e8e333d369b93914c78634d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-selected11-global-raw-rank-v1.json": "7722293bae1a8d5de678a4f7507a1a493f26477758d04454540707869f4fe01f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-two-row-necessary-binder-v1.json": "0490608ab2b5d894bca5db635db41eb61bce1c6daca28f0eccc2df773d467d92"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h12-h14-selected11-corrected-global-raw-binder-v1",
+  "scope": "Corrected complete all21 h12 source projection. On selected11, source-coordinate rank9 upper-bounds the full all-input/all-output h12 raw map; eight independent literal input-zero all-charge rows and one nonzero alternate-input row on their kernel attain rank9. Two exact h14 literal rows add the complementary two raw directions, so joint h12+h14 raw target is injective on selected11. This is raw target only, not a selector quotient: complete ambient h11/h13 correction images remain open."
+}

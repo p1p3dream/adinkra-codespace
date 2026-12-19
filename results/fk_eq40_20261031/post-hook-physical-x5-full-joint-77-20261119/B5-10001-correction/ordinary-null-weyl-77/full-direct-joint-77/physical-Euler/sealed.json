@@ -1,0 +1,152 @@
+{
+  "entire_exact_kernel_physically_trivial": true,
+  "independent_coupling_replay": {
+    "gravitino_step": "With Riemann zero the physical metric derivative identities force all transverse diagonal metric responses to vanish. Their rank on the Euler gravitino modulo ordinary longitudinal gauge is 128.",
+    "independently_checked_input_sha256": {
+      "chart-checks.json": "3b418ffaa50d8158facc9c89b1dd292b003db8a023c0f430dcb9002e7870b6ea",
+      "null-clifford-section-complete-fixture.json": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+      "null-rational-maps-and-minors.json": "9e2e779c76293c87deddc7c8a23351b3033d0badb4870fdb4334e65a7f4f9372",
+      "prolongation-null-fixture.json": "7c662f07ad9ba81912057b40f974af1280e89e7f3ae12201c4a4ac9d0802fb3b",
+      "reduced-null-physical-module-verification-v2.json": "e89f2cef5ea778064852bdab19de7722de299eaacff0e924bda4f35aa8910fa3"
+    },
+    "metric_selector_diagonal_rank_on_Rarita": 128,
+    "metric_selector_rows": 288,
+    "metric_step": "Vacuum linearized Einstein implies Ricci zero in 11 dimensions. Riemann is Weyl plus Schouten, so Riemann is zero.",
+    "null_momentum": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ordinary_euler_target_dimensions": [
+      44,
+      84,
+      128
+    ],
+    "reverse_gravitino_flux_rank_on_Maxwell": 84,
+    "reverse_gravitino_nonzero_flux_rows": 2160,
+    "selector_rank_prime": 65537,
+    "three_form_step": "With metric and gravitino zero modulo ordinary gauges, the standard reverse gravitino equation on physical transverse representatives reduces to the flux block. It detects every three-form polarization. Independently the unchanged curvature descendant, when imposed, gives D(G4)=0 and an active derivative is invertible."
+  },
+  "joint_input_sha256": "024a322ff08dca577f2ba607d333af598b52d173ba512f52b0c12ed023a3f416",
+  "joint_rank_exact": 72,
+  "require_further_Euler_checks": [],
+  "schema": "11d-ordinary-null-joint-kernel-physical-Euler-replay-v1",
+  "scope": "Coupled ordinary smooth-null Einstein, gravitino and four-form equations only.",
+  "verified_directions": {
+    "15": {
+      "physical_curvature_in_coupled_Euler": [
+        0,
+        0,
+        0
+      ],
+      "proof": "all input columns have exact zero highest null source",
+      "vector": [
+        [
+          15,
+          1,
+          0
+        ]
+      ],
+      "zero_Weyl": true
+    },
+    "17": {
+      "physical_curvature_in_coupled_Euler": [
+        0,
+        0,
+        0
+      ],
+      "proof": "all input columns have exact zero highest null source",
+      "vector": [
+        [
+          17,
+          1,
+          0
+        ]
+      ],
+      "zero_Weyl": true
+    },
+    "18": {
+      "counts_by_prime": {
+        "1073741527": 0,
+        "1073741567": 0,
+        "1073741651": 0,
+        "1073741663": 0,
+        "1073741671": 0,
+        "1073741719": 0,
+        "1073741723": 0,
+        "1073741783": 0
+      },
+      "literal_receipt_sha256": "d56db340c45686f72f73998d0a7bc282eb7fad466963770d0374b10efb91c93b",
+      "literal_report_sha256": "aeaab2acc50bb390e8fdc8010e1b5c9f1bd3fb5628ae0014591dac858dab3ac7",
+      "physical_curvature_in_coupled_Euler": [
+        0,
+        0,
+        0
+      ],
+      "vector": [
+        [
+          1,
+          -8,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          16,
+          -1,
+          0
+        ],
+        [
+          18,
+          1,
+          0
+        ]
+      ],
+      "zero_Weyl": true
+    },
+    "19": {
+      "physical_curvature_in_coupled_Euler": [
+        0,
+        0,
+        0
+      ],
+      "proof": "all input columns have exact zero highest null source",
+      "vector": [
+        [
+          19,
+          1,
+          0
+        ]
+      ],
+      "zero_Weyl": true
+    },
+    "21": {
+      "physical_curvature_in_coupled_Euler": [
+        0,
+        0,
+        0
+      ],
+      "proof": "all input columns have exact zero highest null source",
+      "vector": [
+        [
+          21,
+          1,
+          0
+        ]
+      ],
+      "zero_Weyl": true
+    }
+  },
+  "weyl_quotient_span_sha256": "fba85b90e62aebdf68543fbe54dcb4737d15b95fd702896d41c701bed39b339e"
+}

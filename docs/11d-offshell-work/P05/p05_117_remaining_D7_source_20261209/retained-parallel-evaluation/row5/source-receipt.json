@@ -1,0 +1,54 @@
+{
+  "schema": "p05.d7.column15.signed-open-j-bank/v1",
+  "column": 15,
+  "retained_index": 5,
+  "tuple": [
+    1,
+    0,
+    255,
+    65215
+  ],
+  "prime": 65521,
+  "reference_norm": 1,
+  "ell_order": -2,
+  "rt": 24297,
+  "c": 41224,
+  "route": "seven",
+  "scope": "canonical seven-leg archive/source merge only, no Ward, seed or scalar",
+  "raw7": {
+    "words": 11440,
+    "stored_nonzero_records": 231,
+    "raw_sha": "f8c6b1be42a6b107307a48660da135ad22f995f6643e0b46be543cbeb2436509",
+    "completion_receipt_sha": "cbf959bc012baa4dbe5865f63c586c3301b800dee02ab492f25701b1a3f8597f",
+    "sparse_support_sha": "ea05b0292d2ed9013c156d3e8aaf92afc9e4eef7f88bb52bc2203a9b1cd6a49d"
+  },
+  "packet_sha": "e7a0713ebb7f981607ac68131c43c6be8115744b95669a0af440d1c35c934802",
+  "descent_archive_sha": "310e4a13ad653c9804ca5451815cffa8a658bea53f263ce7b32627731cd06930",
+  "bank_sha": "79111bf5f1e989fd006828224d082b182c8ed995b05a8020de9aaf595dd98b86",
+  "source_sha": "0a9854f308b41b6722d51c02936ed45579ba6334706aa3ff4f1cf0a02db3d20a",
+  "prefactor_mod_not_in_bank": 17897,
+  "schema_order": [
+    "lead",
+    "r",
+    "j",
+    "t",
+    "u",
+    "w",
+    "residue_before_packet_prefactor"
+  ],
+  "lead9": "compact, no leading generator",
+  "signed": {
+    "compact": 216,
+    "nleg": 1684,
+    "requests": 1900,
+    "identity": 216,
+    "square": 1944,
+    "linear": 1684,
+    "cubic": 15156,
+    "dispatch_total": 19000
+  },
+  "checks": {
+    "two_accumulation_orders_equal": true,
+    "deterministic_repeat_byte_equal": true
+  }
+}

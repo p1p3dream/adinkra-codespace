@@ -1,0 +1,11 @@
+[package]
+name="p05-second-excited128-poles"
+version="0.1.0"
+edition="2024"
+[dependencies]
+serde_json={version="1",features=["arbitrary_precision"]}
+sha2="0.10"
+rustc-hash="2"
+anyhow="1"
+serde={version="1",features=["derive"]}
+[workspace]

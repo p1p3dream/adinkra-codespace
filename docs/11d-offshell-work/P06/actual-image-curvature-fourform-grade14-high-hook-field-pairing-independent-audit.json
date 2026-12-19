@@ -1,0 +1,56 @@
+{
+  "channels": {
+    "q4-theta22-30100": {
+      "D5_paths": 35,
+      "field_support": 45,
+      "opposite_pairing": "-9",
+      "pairing_hits": [
+        [
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          72,
+          "-1/8"
+        ]
+      ],
+      "physical_coordinate": 72,
+      "seed_terms": 1,
+      "source_sha256": "2c408450d907acfa7359359abbcf56cd3208a85a58c711edee3d3eaf12fbdec6"
+    },
+    "q5-theta24-30010": {
+      "D5_paths": 103,
+      "field_support": 165,
+      "opposite_pairing": "84",
+      "pairing_hits": [
+        [
+          [
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          -672,
+          "-1/8"
+        ]
+      ],
+      "physical_coordinate": 672,
+      "seed_terms": 4,
+      "source_sha256": "c29a2f2ad96cbbc19f36fd62a72a6b4c1eab7b56240f91368b10fe99645dbceb"
+    }
+  },
+  "passed": true,
+  "schema": "p06-grade14-high-hook-field-pairing-independent-audit-v1",
+  "scope": "Independent E3 H3/H4 times Lambda3 Chevalley path replay and exact opposite-weight invariant pairing for grade14 30100/30010 longitudinal source. This certifies nonzero field projection up to Hom scale, not C_sigma, Fhat, selector or global polynomial descent."
+}

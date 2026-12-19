@@ -1,0 +1,111 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_return_six_row_v1.json": "8897e330d776726feb5185071799c5bb2d853425d30cf5ea6db34d9af64418ef",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_hom_span_v1.json": "78132c5689a317fb297929fd9aecd0b504ced80d879b8ecad53675d77ae7ab91",
+    "scripts/offshell11/direct_p04_w1408_pair_return_secondjet_screen_v1.py": "f6f15f0924f6daa28263ff16f566213d29bce91768bfc5b9e35be44b52d0d95a"
+  },
+  "passed": true,
+  "physical_secondjet_screen": {
+    "form1": {
+      "columns": [
+        "old_overlap_kernel"
+      ],
+      "complete_input_sweep": true,
+      "exact_rank_against_six_row_nonold_dual": 0,
+      "selected_witnesses": [],
+      "tested_physical_generator_charge_rows": 352
+    },
+    "form2": {
+      "columns": [
+        "old_overlap_kernel",
+        "matched_constant_source_linear_order"
+      ],
+      "complete_input_sweep": true,
+      "exact_rank_against_six_row_nonold_dual": 1,
+      "selected_witnesses": [
+        {
+          "input_index": 10,
+          "pivot": 1,
+          "row_times_180": [
+            0,
+            1440
+          ],
+          "source_charge": 17
+        }
+      ],
+      "tested_physical_generator_charge_rows": 1760
+    },
+    "form3": {
+      "columns": [
+        "old_overlap_kernel",
+        "matched_constant_source_linear_order"
+      ],
+      "complete_input_sweep": true,
+      "exact_rank_against_six_row_nonold_dual": 1,
+      "selected_witnesses": [
+        {
+          "input_index": 0,
+          "pivot": 1,
+          "row_times_180": [
+            0,
+            -1440
+          ],
+          "source_charge": 0
+        }
+      ],
+      "tested_physical_generator_charge_rows": 5280
+    },
+    "hook1": {
+      "columns": [
+        "old_overlap_kernel"
+      ],
+      "complete_input_sweep": true,
+      "exact_rank_against_six_row_nonold_dual": 0,
+      "selected_witnesses": [],
+      "tested_physical_generator_charge_rows": 2112
+    },
+    "hook2": {
+      "columns": [
+        "old_overlap_kernel",
+        "matched_constant_source_linear_order"
+      ],
+      "complete_input_sweep": true,
+      "exact_rank_against_six_row_nonold_dual": 1,
+      "selected_witnesses": [
+        {
+          "input_index": 10,
+          "pivot": 1,
+          "row_times_180": [
+            0,
+            -14400
+          ],
+          "source_charge": 0
+        }
+      ],
+      "tested_physical_generator_charge_rows": 19360
+    },
+    "hook3": {
+      "columns": [
+        "old_overlap_kernel",
+        "matched_constant_source_linear_order"
+      ],
+      "complete_input_sweep": true,
+      "exact_rank_against_six_row_nonold_dual": 1,
+      "selected_witnesses": [
+        {
+          "input_index": 0,
+          "pivot": 1,
+          "row_times_180": [
+            0,
+            -5760
+          ],
+          "source_charge": 17
+        }
+      ],
+      "tested_physical_generator_charge_rows": 58080
+    }
+  },
+  "projected_ambient_pair_adjoint_support": 6,
+  "schema": "direct-p04-w1408-pair-return-secondjet-screen-v1",
+  "scope": "Exact six-output non-old functional on pair-gamma derivative returns of the first-jet old-overlap kernel and matched first-jet source maps. Full-rank findings use compact physical-input minors; lower ranks are swept on all recorded projected physical generators. This is a necessary second-jet screen for factorized one-copy W1408 maps with source and return degree at most one. It does not allow degree-two source counterterms, multiple W1408 copies or other target arrows."
+}

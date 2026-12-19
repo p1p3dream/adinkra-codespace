@@ -1,0 +1,237 @@
+{
+  "boundary": "Exact sparse regular-superfield T320/L330 and vector-map probes only. No complete coupled kernel, Fhat image, intrinsic Smith lattice or physical-head claim.",
+  "fourform_probes": [
+    {
+      "L330_coefficient_entries": [
+        [
+          [
+            196608,
+            1
+          ],
+          [
+            786432,
+            1
+          ],
+          [
+            3145728,
+            1
+          ],
+          [
+            12582912,
+            1
+          ],
+          [
+            50331648,
+            1
+          ],
+          [
+            201326592,
+            1
+          ],
+          [
+            805306368,
+            1
+          ],
+          [
+            3221225472,
+            1
+          ]
+        ],
+        [],
+        [
+          [
+            3,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            48,
+            1
+          ],
+          [
+            192,
+            1
+          ],
+          [
+            768,
+            1
+          ],
+          [
+            3072,
+            1
+          ],
+          [
+            12288,
+            1
+          ],
+          [
+            49152,
+            1
+          ]
+        ]
+      ],
+      "L330_nonzero_keys_by_s_power": [
+        8,
+        0,
+        8
+      ],
+      "T320_nonzero_keys_by_s_power": [
+        176,
+        176
+      ],
+      "divergence_equals_two_L330": true,
+      "form_axes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "regular_theta_mask": 0,
+      "s_minus_one_holdout": true
+    },
+    {
+      "L330_coefficient_entries": [
+        [
+          [
+            32766,
+            -1
+          ],
+          [
+            49149,
+            -1
+          ],
+          [
+            57339,
+            1
+          ],
+          [
+            61431,
+            1
+          ],
+          [
+            63471,
+            -1
+          ],
+          [
+            64479,
+            -1
+          ],
+          [
+            64959,
+            1
+          ],
+          [
+            65151,
+            1
+          ],
+          [
+            25231359,
+            -1
+          ],
+          [
+            37814271,
+            -1
+          ],
+          [
+            69271551,
+            1
+          ],
+          [
+            135331839,
+            1
+          ],
+          [
+            269025279,
+            -1
+          ],
+          [
+            537198591,
+            -1
+          ],
+          [
+            1073938431,
+            1
+          ],
+          [
+            2147614719,
+            1
+          ]
+        ],
+        [],
+        []
+      ],
+      "L330_nonzero_keys_by_s_power": [
+        16,
+        0,
+        0
+      ],
+      "T320_nonzero_keys_by_s_power": [
+        352,
+        0
+      ],
+      "divergence_equals_two_L330": true,
+      "form_axes": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "regular_theta_mask": 65535,
+      "s_minus_one_holdout": true
+    },
+    {
+      "L330_coefficient_entries": [
+        [],
+        [],
+        []
+      ],
+      "L330_nonzero_keys_by_s_power": [
+        0,
+        0,
+        0
+      ],
+      "T320_nonzero_keys_by_s_power": [
+        264,
+        88
+      ],
+      "divergence_equals_two_L330": true,
+      "form_axes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "regular_theta_mask": 2863311530,
+      "s_minus_one_holdout": true
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_regular_dvr_derivatives_v1.json": "d7715361c5e5816368a8ad13558dab288febe32afa6b9967e4bdc5a577f74729",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_regular_dvr_derivatives_v1.py": "875857fc1616cd15dbb692985f7cd615fe29e3787afd49c4e1ed671977e8021f",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_regular_source_join_v1.py": "5f758217275e97a7f2ce9fc9723713aa813ae795fbd96c7aaf9f8ec064bd1d4e",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_jet_witness.py": "29fa56131dfa08be6bab80c772ed9aca7e42190012b4e29a48c670cc16d6099d",
+    "scripts/offshell11/direct_splitting_fourform330_scalar_gate.py": "d4dca89b55b33abc0483a3c89fe4f7b3fa9448fd4b5fc9882b6a6c2e8ef5feea"
+  },
+  "momentum": "p(s)=v1+s*w1",
+  "passed": true,
+  "schema": "coupled-vector-320-regular-source-join-v1",
+  "vector_probes": [
+    {
+      "P320_DV_nonzero_keys_by_s_power": [
+        176,
+        176
+      ],
+      "regular_theta_mask": 0
+    },
+    {
+      "P320_DV_nonzero_keys_by_s_power": [
+        352,
+        0
+      ],
+      "regular_theta_mask": 65535
+    }
+  ]
+}

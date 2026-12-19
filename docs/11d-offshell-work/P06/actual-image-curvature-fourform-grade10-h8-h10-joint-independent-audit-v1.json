@@ -1,0 +1,43 @@
+{
+  "ambient_h9_correction": "N9+sN7+s^2N5+s^3N3+s^4N1",
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-inherited-two-row-preflight-v1.json": "9290f99f727635a64125a88784a0f48638f191dcee298f4fb70228f00c507154",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-source-guided-independent-audit-v1.json": "20df218befd3718b34d9b34d6b5f97628b6c9b91f93890b299480cd69aa4d49e",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-five-row-independent-binder-v1.json": "fe2dc96a121bab921982eac8d722294de828013194aa52d1b71dda63de35e7a7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-five-row-necessary-binder-v1.json": "a31232d4f7e778f906190de5ef87db06061859ad45acd428593be24f6bcf8da5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-two-row-necessary-independent-audit.json": "0b877cbfbda09af76e811beb3c034fb6ad3fdf7cc418f149ed65bc05f5dea019"
+  },
+  "branches": {
+    "minus": {
+      "correction_clean_post_h8_dimension": 17,
+      "first_two_isolated_witness_minor": "67192693560134118156533760000000/571372679",
+      "inherited_coordinate_rank_on_isolated": 5,
+      "isolated_subspace_dimension": 12,
+      "isolating_constraint_rank": 5,
+      "necessary_remaining_dimension_at_most": 15,
+      "two_row_target_rank_on_isolated": 2
+    },
+    "plus": {
+      "correction_clean_post_h8_dimension": 17,
+      "first_two_isolated_witness_minor": "-9450662321992992282378240000000/199510387",
+      "inherited_coordinate_rank_on_isolated": 5,
+      "isolated_subspace_dimension": 12,
+      "isolating_constraint_rank": 5,
+      "necessary_remaining_dimension_at_most": 15,
+      "two_row_target_rank_on_isolated": 2
+    }
+  },
+  "passed": true,
+  "schema": "p06-grade10-h8-h10-joint-independent-audit-v1",
+  "scope": "Independent exact rank-two h10 source-guided gate on the certified correction-clean five-row h8 17D plane. A 12D subspace kills all first-h6 and primitive first-h10 source coordinates, leaving five inherited channels whose two literal target rows are independently normalized; complete same-row h9 ambient correction zeros are inherited from grade14. Thus the combined selected necessary dimension is at most 15. Unknown h10 jets elsewhere and later selector conditions remain open.",
+  "selected_h10_rows": [
+    [
+      2452,
+      1641
+    ],
+    [
+      27031,
+      5739
+    ]
+  ]
+}

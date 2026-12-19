@@ -1,0 +1,35 @@
+{
+  "schema": "11d-frozen-timelike-necessary-free-extension-capacity-v1",
+  "inputs": {
+    "frozen-timelike-literal-Cartan-v2-full-exact-rank.json": "117c0c719500ead7e2a82ae6091ffa68192817e9a7902ef928fa8118ef1c98bc",
+    "frozen-strict-missing-gauge-module.json": "6c374db0ed1a992cfd70371696dda6cafd0381601bd4399671fba1fa97e9242e",
+    "chart-checks.json": "3b418ffaa50d8158facc9c89b1dd292b003db8a023c0f430dcb9002e7870b6ea"
+  },
+  "simple_full_Clifford_module_dimension": 65536,
+  "ordinary_target_curvatures_per_Fock_state": 495,
+  "ordinary_target_gauges_per_Fock_state": 88,
+  "old_target_gauge_image_per_Fock_state": 11,
+  "joint_rank_input_is_exact": true,
+  "total_ungraded_lower_bound_for_all_curvatures_and_gauges": 357,
+  "graded_minimum_additional_free_field_components_for_all_curvatures": 285,
+  "graded_minimum_additional_free_field_components_for_all_curvatures_and_gauges": 362,
+  "parity_blocks": [
+    {
+      "Cartan_output_parity": 0,
+      "old_curvature_rank_upper_bound": 6893599,
+      "missing_curvature_rank_lower_bound": 9326561,
+      "missing_full_potential_rank_lower_bound": 11849697,
+      "minimum_additional_free_field_components_for_all_curvatures": 285,
+      "minimum_additional_free_field_components_for_all_curvatures_and_gauges": 362
+    },
+    {
+      "Cartan_output_parity": 1,
+      "old_curvature_rank_upper_bound": 7208960,
+      "missing_curvature_rank_lower_bound": 9011200,
+      "missing_full_potential_rank_lower_bound": 11534336,
+      "minimum_additional_free_field_components_for_all_curvatures": 275,
+      "minimum_additional_free_field_components_for_all_curvatures_and_gauges": 352
+    }
+  ],
+  "scope": "Necessary generic count for an enlarged parity-graded free source retaining the old strict extraction. Assumes reachability of all independent ordinary off-shell curvature targets, and for the stronger count also all ordinary target gauge directions. No sufficiency, mass-shell claim, or bound for a replacement or constrained target."
+}

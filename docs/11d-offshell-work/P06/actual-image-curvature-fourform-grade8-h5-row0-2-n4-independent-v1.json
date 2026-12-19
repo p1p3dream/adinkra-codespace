@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 13286,
+      "sector": "44x128",
+      "unit_input_output": [
+        0,
+        2
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 25932,
+      "sector": "84x128",
+      "unit_input_output": [
+        0,
+        2
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 13286,
+      "sector": "128x44",
+      "unit_input_output": [
+        0,
+        2
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 25932,
+      "sector": "128x84",
+      "unit_input_output": [
+        0,
+        2
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h5-row0-2-n4-indexed-v1.json": "e8c27fbbf7a0895343aed25c11aaff4133fb578541282438ceb5b3af4b955c34",
+    "docs/11d-offshell-work/P06/actual-image-selector-n4-radial-wedge-independent-audit.json": "8da19f09dcab6e0712c0f1772204d4ca0870c13b2c992da75c70570a07a20b19",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "scripts/offshell11/p06_grade8_h5_selected_n4_independent_v1.py": "87caf4b72a8c3eabeec15b3eee407bb6d20c118b4b1dce7dda166a98d8c805f2"
+  },
+  "literal_row": [
+    0,
+    2
+  ],
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade8-h5-selected-n4-independent-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay for one selected h5 row, using Chevalley Wick recurrence checked against direct 24-permutation action. Full raw N4 target-weight zero covers every highest type768 N4 correction. Other grades and the full selector remain separate.",
+  "unrestricted_positive_control": {
+    "exact_row": [
+      "0",
+      "-165"
+    ],
+    "left_physical": 0,
+    "quadruple": [
+      0,
+      1,
+      2,
+      14
+    ],
+    "right_physical": 174
+  }
+}

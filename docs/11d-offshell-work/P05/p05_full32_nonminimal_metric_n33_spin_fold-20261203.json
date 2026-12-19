@@ -1,0 +1,104 @@
+{
+  "schema": "p05-n33-signed-spin-fold-v1",
+  "bound_direct_receipt_sha256": "69dad3f06c073900ee62dfbd1d6b4b961e577c9236b248fc5e3fbada7fbe0316",
+  "bound_B_sha256": "bdb29140a952855fc5d693e4d9721749bbae6302eb1e09425d6274e59a556a9b",
+  "signed_generator_count": 50,
+  "underlying_group_order": 21504,
+  "extra_only_underlying_order": 10752,
+  "extra_only_kernel_dimension": 5,
+  "diagonal_kernel_dimension": 5,
+  "diagonal_kernel_masks": [
+    16711935,
+    252645135,
+    858993459,
+    1771476585,
+    4294967295
+  ],
+  "diagonal_signed_group_order": 688128,
+  "verified_pair_table_sha256": "c0d6160d6e0494c001dfcbf68f0ec3348ab1e54de24745755799f659b284e1c1",
+  "pair_tests": 921600,
+  "signed_table_sha256": "d42357f03d1959baa902612763fddd70c83773677627dd331c158aa52ab09662",
+  "terminal_control": {
+    "key": 4435498626269243,
+    "nonzero_literal_value": 24099,
+    "extra_generators_checked": 42,
+    "bound_control_bra_sha256": "0669056179e4f4e3bcdc2eba189a0b29d9c50882a57d7b7208ee3d154545de4b"
+  },
+  "stats": {
+    "input_terms": 5773759,
+    "output_terms": 601832,
+    "diag_killed_inputs": 0,
+    "negative_stabilizer_killed_inputs": 118648,
+    "top_orbits": 220,
+    "maximum_theta_stabilizer_size": 1344,
+    "theta_cache_entries": 900000,
+    "theta_trial_visits": 472957456,
+    "direct_orbit_controls": 45,
+    "top_buckets": 15,
+    "largest_single_top_input": 173004,
+    "peak_folded_bucket_keys": 71827,
+    "written_terms": 601832,
+    "histogram": [
+      [
+        32,
+        0,
+        1530,
+        0,
+        26285,
+        0,
+        12275,
+        0,
+        300
+      ],
+      [
+        0,
+        2380,
+        0,
+        35322,
+        0,
+        77504,
+        0,
+        9067,
+        0
+      ],
+      [
+        0,
+        0,
+        30378,
+        0,
+        136543,
+        0,
+        56312,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        66883,
+        0,
+        99690,
+        0,
+        9906,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        24564,
+        0,
+        12578,
+        0,
+        283
+      ]
+    ]
+  },
+  "folded_B_sha256": "2a3ac1e0b66d7167f09fe8cd23b3753b5450327d297ccf0f3e271fa7d7ca7f4a",
+  "A1_pair_words": 276232293,
+  "one_power_work_cap": 2500000000,
+  "preserved_checkpoint_disk_headroom": 16776062,
+  "physical_angular_runs": 0
+}

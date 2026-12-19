@@ -1,0 +1,51 @@
+{
+  "schema": "graviton-optimization-audit-v1",
+  "passed": true,
+  "binary_sha256": "3c45bc4e7e16847fef432202bf191fe9083ac258abaf20d3637ee367d6dc7cb8",
+  "source_sha256": "3c187782764534f60fe20fb3f6ea2aeeff8b1c11142f521f6ab9839cd837ff8c",
+  "tensor_core_kernel_observed": true,
+  "profile_output_matches_sealed_replay": true,
+  "artifacts": [
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/profile_sealed_report.json",
+      "sha256": "1b8efb89da71eae40ba1015eddedb2ee9352960153557dd674842b6d764e40b9"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/profile_sealed_report.json.bin",
+      "sha256": "4a039024e35766752fd2338de4d99d2c162ee681a171896f17003c43969cf6a2"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/profile_sealed_provenance.sha256",
+      "sha256": "0b3cf34fe25652d7d52b091aa6310117ac135f202e803111c9e926d90da18a9b"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/kernel_profile_sealed.csv",
+      "sha256": "efbe841f1c147cd7ef2505039fbf6f068b89456f973ade9b3d2f87b6fb33b468"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/optimization_profile_sealed.nsys-rep",
+      "sha256": "37add4db69d7f17f23f6c0596c0a7d156ec71bd24cb9d964e21485e403c335cf"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/profile_sealed.log",
+      "sha256": "a527c592b3a941e41f143284331e634a32d7ca0a73bc238031e2b636911df561"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/kernel_profile.csv",
+      "sha256": "d768d0a01fe6dbd813716bd688734629091ede0ea2b0ce4365fe46f0ebd9a53d"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/kernel_profile_final.csv",
+      "sha256": "7bec0c9092ecae7e181cfbf6ff2b730fb777b3d5efa0b71cc4bd2994ead166e4"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/nn_reference_source.cu",
+      "sha256": "4b124763a3e99dea4243b70869f29e7f26c1aa73757e883cfd9164419e545011"
+    },
+    {
+      "path": "results/scalar_graviton_polynomial_lift_v1/nn_reference_binary",
+      "sha256": "8ef7c317344ddb5916784263a01fe6c04fdbfdf550bc50deb19a120234de99fd"
+    }
+  ],
+  "scope": "Kernel profiling and exact-output comparison. Not a claim of continuous saturation or proportional end-to-end speedup."
+}

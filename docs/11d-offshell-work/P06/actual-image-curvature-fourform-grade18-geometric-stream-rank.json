@@ -1,0 +1,352 @@
+{
+  "branches": {
+    "minus": {
+      "constraint_nullity": 3,
+      "constraint_plus_image_rank": 5,
+      "constraint_plus_image_rows_checked": 61160,
+      "constraint_rank": 3,
+      "constraint_rows_checked": 60612,
+      "constraint_witnesses": [
+        {
+          "cell": 740788,
+          "operator": 2,
+          "row": [
+            -63423360,
+            31711680,
+            -11531520,
+            2882880,
+            -443520,
+            31680
+          ]
+        },
+        {
+          "cell": 13884,
+          "operator": 3,
+          "row": [
+            332800,
+            316160,
+            -266240,
+            -16640,
+            66560,
+            -16640
+          ]
+        },
+        {
+          "cell": 16139,
+          "operator": 3,
+          "row": [
+            -1464320,
+            -183040,
+            532480,
+            416000,
+            133120,
+            16640
+          ]
+        }
+      ],
+      "image_rank_on_constraint_kernel": 2,
+      "image_witnesses": [
+        {
+          "cell": 77186,
+          "operator": 0,
+          "row": [
+            116160,
+            -638880,
+            528000,
+            -227040,
+            52800,
+            -5280
+          ]
+        },
+        {
+          "cell": 892950,
+          "operator": 0,
+          "row": [
+            -10570560,
+            -5285280,
+            -1921920,
+            -480480,
+            -73920,
+            -5280
+          ]
+        }
+      ],
+      "integer_kernel_basis": [
+        [
+          -20,
+          -102,
+          -151,
+          78,
+          0,
+          0
+        ],
+        [
+          -155,
+          -576,
+          -751,
+          0,
+          507,
+          0
+        ],
+        [
+          110,
+          327,
+          304,
+          0,
+          0,
+          3549
+        ]
+      ]
+    },
+    "plus": {
+      "constraint_nullity": 3,
+      "constraint_plus_image_rank": 5,
+      "constraint_plus_image_rows_checked": 61160,
+      "constraint_rank": 3,
+      "constraint_rows_checked": 60612,
+      "constraint_witnesses": [
+        {
+          "cell": 740788,
+          "operator": 1,
+          "row": [
+            63423360,
+            -31711680,
+            11531520,
+            -2882880,
+            443520,
+            -31680
+          ]
+        },
+        {
+          "cell": 13884,
+          "operator": 3,
+          "row": [
+            332800,
+            316160,
+            -266240,
+            -16640,
+            66560,
+            -16640
+          ]
+        },
+        {
+          "cell": 16139,
+          "operator": 3,
+          "row": [
+            -1464320,
+            -183040,
+            532480,
+            416000,
+            133120,
+            16640
+          ]
+        }
+      ],
+      "image_rank_on_constraint_kernel": 2,
+      "image_witnesses": [
+        {
+          "cell": 77186,
+          "operator": 0,
+          "row": [
+            116160,
+            -638880,
+            528000,
+            -227040,
+            52800,
+            -5280
+          ]
+        },
+        {
+          "cell": 892950,
+          "operator": 0,
+          "row": [
+            -10570560,
+            -5285280,
+            -1921920,
+            -480480,
+            -73920,
+            -5280
+          ]
+        }
+      ],
+      "integer_kernel_basis": [
+        [
+          -20,
+          -102,
+          -151,
+          78,
+          0,
+          0
+        ],
+        [
+          -155,
+          -576,
+          -751,
+          0,
+          507,
+          0
+        ],
+        [
+          110,
+          327,
+          304,
+          0,
+          0,
+          3549
+        ]
+      ]
+    }
+  },
+  "complete_g18": false,
+  "cyclic_audit_sha256": "a4c4fe6ef42f2b12c8daa19bdd5ec388c46526c9584425bf7295af48b596a253",
+  "independent_source_audit_sha256": "b8e4b486ca9ed296e3f666686ee2710ee8240ffd99665683aed67f8894491953",
+  "manifest_sha256": "e993d4e0c1085d93e4113e7b9396e3eb9a657a15b0b0a3c832e3f782e1ac881a",
+  "modes": {
+    "q1-theta20-00100": {
+      "four_mode_identity": {
+        "memcheck": "611f7857ebd751d27f848fb4822460db24d9621699d011fafae71e8d75e66b80",
+        "replay": "611f7857ebd751d27f848fb4822460db24d9621699d011fafae71e8d75e66b80",
+        "synccheck": "611f7857ebd751d27f848fb4822460db24d9621699d011fafae71e8d75e66b80"
+      },
+      "mutation_sha256": "30f9e108d2dfdc6ccb9bbe23fdcfb64da1b6707446fcb8df845eed21d52e4cf9",
+      "primary_sha256": "611f7857ebd751d27f848fb4822460db24d9621699d011fafae71e8d75e66b80"
+    },
+    "q2-theta22-00010": {
+      "four_mode_identity": {
+        "memcheck": "091c6ec1bf70b7a3cc6fd9a92f4e161657183dc5ca78e7e9828953a474b0c9cd",
+        "replay": "091c6ec1bf70b7a3cc6fd9a92f4e161657183dc5ca78e7e9828953a474b0c9cd",
+        "synccheck": "091c6ec1bf70b7a3cc6fd9a92f4e161657183dc5ca78e7e9828953a474b0c9cd"
+      },
+      "mutation_sha256": "0261cf7f30bde14d62d8bb748f4971d08ce0431155e48cdb5ce86a7748e28e7e",
+      "primary_sha256": "091c6ec1bf70b7a3cc6fd9a92f4e161657183dc5ca78e7e9828953a474b0c9cd"
+    },
+    "q3-theta24-00100": {
+      "four_mode_identity": {
+        "memcheck": "b12722232ab6132a4ab7343dfae0f3807ef2331d1cb6c0a2cab6b9cd603ab5cf",
+        "replay": "b12722232ab6132a4ab7343dfae0f3807ef2331d1cb6c0a2cab6b9cd603ab5cf",
+        "synccheck": "b12722232ab6132a4ab7343dfae0f3807ef2331d1cb6c0a2cab6b9cd603ab5cf"
+      },
+      "mutation_sha256": "acec6f97d27d5e40d92dc768e25ec4b4554af1a4328f1a0b55153aa3f4bbe81e",
+      "primary_sha256": "b12722232ab6132a4ab7343dfae0f3807ef2331d1cb6c0a2cab6b9cd603ab5cf"
+    },
+    "q4-theta26-00010": {
+      "four_mode_identity": {
+        "memcheck": "73f53654720b467366ee3c8d5cfab6e4ff64521c87a6293889ec5d1620a8df09",
+        "replay": "73f53654720b467366ee3c8d5cfab6e4ff64521c87a6293889ec5d1620a8df09",
+        "synccheck": "73f53654720b467366ee3c8d5cfab6e4ff64521c87a6293889ec5d1620a8df09"
+      },
+      "mutation_sha256": "24524487c00d413b91d5fb9d689ed43b7276299b2f92b3ab043aecd543a09d7f",
+      "primary_sha256": "73f53654720b467366ee3c8d5cfab6e4ff64521c87a6293889ec5d1620a8df09"
+    },
+    "q5-theta28-00100": {
+      "four_mode_identity": {
+        "memcheck": "8835cb7b33e47e5028f70cff8e20976b3ae69518e0a26974c5903f716ca48998",
+        "replay": "8835cb7b33e47e5028f70cff8e20976b3ae69518e0a26974c5903f716ca48998",
+        "synccheck": "8835cb7b33e47e5028f70cff8e20976b3ae69518e0a26974c5903f716ca48998"
+      },
+      "mutation_sha256": "ba283a4796d9467fa31cdfc793398bf72e451f26ef82b03c4c9fba7ff3a4c2d2",
+      "primary_sha256": "8835cb7b33e47e5028f70cff8e20976b3ae69518e0a26974c5903f716ca48998"
+    },
+    "q6-theta30-00010": {
+      "four_mode_identity": {
+        "memcheck": "b9ce435462afd886bc1aea612cfc8e1aa882dadb561673865373288e01776a8e",
+        "replay": "b9ce435462afd886bc1aea612cfc8e1aa882dadb561673865373288e01776a8e",
+        "synccheck": "b9ce435462afd886bc1aea612cfc8e1aa882dadb561673865373288e01776a8e"
+      },
+      "mutation_sha256": "18c73c85d0064f7084d202e983e10857da1a1b8d7db4d6e52b6c628f34fc629f",
+      "primary_sha256": "b9ce435462afd886bc1aea612cfc8e1aa882dadb561673865373288e01776a8e"
+    }
+  },
+  "mutants_sha256": "2664542a74669655313fbc91cb3a8b72c95ddede9e89dcbfd3fe02360a261cd9",
+  "ordered_columns": [
+    "q1-theta20-00100",
+    "q2-theta22-00010",
+    "q3-theta24-00100",
+    "q4-theta26-00010",
+    "q5-theta28-00100",
+    "q6-theta30-00010"
+  ],
+  "passed": true,
+  "reports": {
+    "q1-theta20-00100": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q2-theta22-00010": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q3-theta24-00100": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q4-theta26-00010": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q5-theta28-00100": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    },
+    "q6-theta30-00010": {
+      "image_nonzero": 548,
+      "membership_nonzero": [
+        4,
+        4,
+        60608
+      ],
+      "mutation_membership_nonzero": [
+        4,
+        4,
+        60608
+      ]
+    }
+  },
+  "schema": "p06-grade18-geometric-stream-rank-v1",
+  "scope": "Exact all-row rank only on six geometric regular descendants at p=z longitudinal120. Two hook descendants are missing. No complete g18 C_sigma kernel, null selector, or universal inference."
+}

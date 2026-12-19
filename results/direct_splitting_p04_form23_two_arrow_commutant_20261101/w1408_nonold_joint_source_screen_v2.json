@@ -1,0 +1,187 @@
+{
+  "W1408_projected_ambient_basis": 1760,
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_return_six_row_v1.json": "8897e330d776726feb5185071799c5bb2d853425d30cf5ea6db34d9af64418ef",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_source_screen_v1.json": "63e5ba6cc8c5d106356126799c3a0b164a4f44df975d7e9811a3ad4fe2a19a4e",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_hom_span_v1.json": "78132c5689a317fb297929fd9aecd0b504ced80d879b8ecad53675d77ae7ab91",
+    "scripts/offshell11/direct_p04_w1408_nonold_joint_source_screen_v2.py": "f69f1bfd63dd5d8e749181720541546310c6580889af0c9353b4d269faab9270"
+  },
+  "momentum_contraction_quotient_nonzero_basis_responses": 0,
+  "pair_gamma_quotient_nonzero_basis_responses": 6,
+  "passed": true,
+  "physical_joint_source_screen": {
+    "form2": {
+      "constant_source_order": [
+        "A",
+        "x",
+        "y"
+      ],
+      "degree_one_source_order": [
+        "A",
+        "x",
+        "y",
+        "p"
+      ],
+      "exact_joint_rank": 1,
+      "first_quotient_response_difference": null,
+      "joint_columns": 3,
+      "physical_generator_charge_cells": 1760,
+      "selected_witnesses": [
+        {
+          "charge": 0,
+          "index": 10,
+          "pivot": 0,
+          "row_times_180": [
+            -1440,
+            1440,
+            -1440
+          ]
+        }
+      ]
+    },
+    "form3": {
+      "constant_source_order": [
+        "A",
+        "x",
+        "y"
+      ],
+      "degree_one_source_order": [
+        "p",
+        "A",
+        "x",
+        "y"
+      ],
+      "exact_joint_rank": 2,
+      "first_quotient_response_difference": null,
+      "joint_columns": 4,
+      "physical_generator_charge_cells": 5280,
+      "selected_witnesses": [
+        {
+          "charge": 17,
+          "index": 0,
+          "pivot": 0,
+          "row_times_180": [
+            -1440,
+            1440,
+            -1440,
+            -1440
+          ]
+        },
+        {
+          "charge": 15,
+          "index": 45,
+          "pivot": 2,
+          "row_times_180": [
+            -1440,
+            1440,
+            1440,
+            1440
+          ]
+        }
+      ]
+    },
+    "hook2": {
+      "constant_source_order": [
+        "i",
+        "x",
+        "A",
+        "y"
+      ],
+      "degree_one_source_order": [
+        "i",
+        "x",
+        "p",
+        "A",
+        "y"
+      ],
+      "exact_joint_rank": 2,
+      "first_quotient_response_difference": null,
+      "joint_columns": 4,
+      "physical_generator_charge_cells": 19360,
+      "selected_witnesses": [
+        {
+          "charge": 17,
+          "index": 10,
+          "pivot": 0,
+          "row_times_180": [
+            -14400,
+            14400,
+            -14400,
+            -14400
+          ]
+        },
+        {
+          "charge": 17,
+          "index": 65,
+          "pivot": 2,
+          "row_times_180": [
+            -21600,
+            21600,
+            21600,
+            21600
+          ]
+        }
+      ]
+    },
+    "hook3": {
+      "constant_source_order": [
+        "i",
+        "x",
+        "A",
+        "y"
+      ],
+      "degree_one_source_order": [
+        "i",
+        "x",
+        "p",
+        "A",
+        "y"
+      ],
+      "exact_joint_rank": 3,
+      "first_quotient_response_difference": null,
+      "joint_columns": 5,
+      "physical_generator_charge_cells": 58080,
+      "selected_witnesses": [
+        {
+          "charge": 0,
+          "index": 0,
+          "pivot": 0,
+          "row_times_180": [
+            5760,
+            -5760,
+            5760,
+            -92160,
+            5760
+          ]
+        },
+        {
+          "charge": 30,
+          "index": 45,
+          "pivot": 2,
+          "row_times_180": [
+            12960,
+            -12960,
+            -12960,
+            -77760,
+            -12960
+          ]
+        },
+        {
+          "charge": 0,
+          "index": 165,
+          "pivot": 3,
+          "row_times_180": [
+            -25920,
+            25920,
+            25920,
+            0,
+            25920
+          ]
+        }
+      ]
+    }
+  },
+  "return_formula_independent_comparisons": 6,
+  "schema": "direct-p04-w1408-nonold-joint-source-screen-v2",
+  "scope": "Complete projected physical input sweep of degree-one-source/constant-return and constant-source/pair-gamma-derivative-return W1408 columns under one old-BF-annihilating six-output functional at p=e0. The momentum-contraction derivative return has zero response on all 1760 projected ambient basis vectors. Other quotient components and factorized constructions remain open."
+}

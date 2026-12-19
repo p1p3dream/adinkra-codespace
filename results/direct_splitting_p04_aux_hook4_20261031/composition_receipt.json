@@ -1,0 +1,312 @@
+{
+  "candidate_compositions": 4,
+  "coordinate_variance": {
+    "auxiliary_hook_traceless": true,
+    "input_vector_metric": true,
+    "output_vector_and_aux_index_metric": true
+  },
+  "frozen_class_in_linear_composition_span": false,
+  "gauge_preserving_candidate_combination_dimension": 0,
+  "gauge_preserving_combination_basis": [],
+  "gauge_preserving_projection_done": true,
+  "groups": [
+    {
+      "candidate_coordinates": [
+        [
+          "0",
+          "315/8",
+          "-189/8",
+          "3045/8",
+          "1323/4",
+          "273/8",
+          "2457/8",
+          "-273/8",
+          "2961/8",
+          "-315/8"
+        ],
+        [
+          "567/2",
+          "1365/4",
+          "0",
+          "-1365/4",
+          "0",
+          "336",
+          "-567/2",
+          "-21/4",
+          "-336",
+          "21/4"
+        ],
+        [
+          "-63/2",
+          "0",
+          "-819/4",
+          "0",
+          "0",
+          "-847/4",
+          "945/4",
+          "77/2",
+          "847/4",
+          "-77/2"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "693/4",
+          "847/4",
+          "-63/2",
+          "-77/2",
+          "0",
+          "0"
+        ]
+      ],
+      "charge_form_degree": 1,
+      "first_mismatch": null,
+      "holdout_mismatches": 0,
+      "holdout_rows": 500,
+      "unrestricted_dimension": 10
+    },
+    {
+      "candidate_coordinates": [
+        [
+          "65/8",
+          "65/8",
+          "875/8",
+          "1055/8",
+          "-63/8",
+          "63/8",
+          "61/8",
+          "-63/8",
+          "-45/2",
+          "-511/8",
+          "-287/4",
+          "0",
+          "-65/8"
+        ],
+        [
+          "871/8",
+          "495/4",
+          "-749/8",
+          "-495/4",
+          "-56",
+          "-637/8",
+          "-61/4",
+          "63/8",
+          "115/8",
+          "56",
+          "637/8",
+          "-63/8",
+          "-115/8"
+        ],
+        [
+          "231/8",
+          "0",
+          "231/8",
+          "0",
+          "-63/4",
+          "-399/8",
+          "-231/4",
+          "273/8",
+          "315/8",
+          "63/4",
+          "399/8",
+          "-273/8",
+          "-315/8"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "63/4",
+          "399/8",
+          "231/8",
+          "-273/8",
+          "-315/8",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "charge_form_degree": 2,
+      "first_mismatch": null,
+      "holdout_mismatches": 0,
+      "holdout_rows": 500,
+      "unrestricted_dimension": 13
+    },
+    {
+      "candidate_coordinates": [
+        [
+          "-3/8",
+          "-3/8",
+          "-131/8",
+          "-157/8",
+          "-9/8",
+          "-13/8",
+          "-3/8",
+          "-9/8",
+          "13/4",
+          "35/8",
+          "6",
+          "-11/4",
+          "3/8",
+          "11/4"
+        ],
+        [
+          "-131/8",
+          "-77/4",
+          "125/8",
+          "77/4",
+          "11/2",
+          "61/8",
+          "3/4",
+          "9/8",
+          "-23/8",
+          "-11/2",
+          "-61/8",
+          "35/8",
+          "23/8",
+          "-11/2"
+        ],
+        [
+          "-7/8",
+          "0",
+          "-7/8",
+          "0",
+          "-83/4",
+          "-205/8",
+          "7/4",
+          "39/8",
+          "-19/8",
+          "83/4",
+          "205/8",
+          "-39/8",
+          "19/8",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "83/4",
+          "205/8",
+          "-7/8",
+          "-39/8",
+          "19/8",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "charge_form_degree": 5,
+      "first_mismatch": null,
+      "holdout_mismatches": 0,
+      "holdout_rows": 500,
+      "unrestricted_dimension": 14
+    }
+  ],
+  "hook_dimension": 3003,
+  "hook_rank": 4,
+  "input_sha256": {
+    "docs/11d-offshell-work/P04/charge-channels-20261030/clifford-intertwiner-basis.json": "45d6e6355155b970abbe1e49a51dbd9091dad902f5990780daa8b0a569efc28f",
+    "docs/11d-offshell-work/P04/charge-channels-20261030/final-degree1-quotient.json": "6f36ad489dbfee304a87d9c3da494b289e02089d2794cbdcab80f2e24e1413a4",
+    "docs/11d-offshell-work/P04/charge-channels-20261030/frozen-defect-multiplicity.json": "ca0c5870ad11782bdb5cde81d4fe58d8dc76af5d4008f206dd14b3de1de06e05",
+    "docs/11d-offshell-work/P04/charge-channels-20261030/sampled-gauge-descent.json": "f57febead23f4dd9b2de04f5fd0ac57fa38942a7292b1fb7ab4a55ca38ea945b",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+  },
+  "left_null_witness_on_frozen_class": "-81/4",
+  "passed": true,
+  "physical_closure_claim": false,
+  "primitive_20_coordinate_left_null_witness": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "projected_20_coordinate_basis": [],
+  "projected_20_coordinate_span_rank": 0,
+  "projected_rank_with_frozen_class": 1,
+  "return_clifford_order_exact_minor_rank": 4,
+  "return_clifford_order_minor_rows": [
+    {
+      "charge_spin": 16,
+      "momentum": 0,
+      "output_spin": 0,
+      "output_vector": 1,
+      "source_spin": 0,
+      "v": 0,
+      "values": [
+        792,
+        -792,
+        232,
+        0
+      ]
+    },
+    {
+      "charge_spin": 16,
+      "momentum": 2,
+      "output_spin": 1,
+      "output_vector": 3,
+      "source_spin": 0,
+      "v": 0,
+      "values": [
+        34,
+        -68,
+        68,
+        -34
+      ]
+    },
+    {
+      "charge_spin": 23,
+      "momentum": 2,
+      "output_spin": 1,
+      "output_vector": 3,
+      "source_spin": 0,
+      "v": 0,
+      "values": [
+        -10,
+        20,
+        68,
+        -34
+      ]
+    },
+    {
+      "charge_spin": 12,
+      "momentum": 0,
+      "output_spin": 5,
+      "output_vector": 1,
+      "source_spin": 5,
+      "v": 1,
+      "values": [
+        182,
+        756,
+        -84,
+        42
+      ]
+    }
+  ],
+  "return_hom_dimension": 4,
+  "scope": "One free bosonic traceless hook H4, X degree0 and Y degree1, frozen old-old laws; abstract Lorentz and selected-coordinate composition only",
+  "source_hom_dimension": 1
+}

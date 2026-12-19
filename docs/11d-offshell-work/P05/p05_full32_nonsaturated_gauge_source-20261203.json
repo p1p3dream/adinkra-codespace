@@ -1,0 +1,47 @@
+{
+  "explicit_local_smith_control": {
+    "actual_special_crossing_matrix": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "conserved_response_diag": [
+      "1/delta",
+      "1"
+    ],
+    "field_torsion_length_on_plus": 2,
+    "gauge_smith_lengths_plus_minus": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "opposite_dual_gauge_cokernel_length": 3,
+    "source_cokernel_length": 1,
+    "special_kernel_dim_torsion_plus_free": [
+      1,
+      1
+    ],
+    "special_torsion_only_conserved_functionals_per_side": 1
+  },
+  "input_sha256": {
+    "ordinary_unramified_smith": "6990913c619d00d0b0c74f7f1c7442bb6a38910addbab9055c39d681253770c0",
+    "stable_lattice_parity": "d963abe0886c03dd7ffff352af8785f77cc4228c06461fb3ee4506703d13d313"
+  },
+  "integral_conserved_sources": "Ann_R(im G) = Ann_R(Sat im G) = (free field quotient)^vee",
+  "nonsaturated_field_torsion_conserved_source_simple_pole": false,
+  "nonsaturated_field_torsion_possible_special_kernel": true,
+  "schema": "p05-full32-nonsaturated-gauge-conserved-source-v1",
+  "scope": "Unramified DVR, free raw fields, regular formally paired K, actual gauge covariance and strict Q on field quotient; source length assumes generically invertible kinetic on free quotient.",
+  "source_determinant_uses_field_torsion_length": false,
+  "source_length_formula": "length(J_minus / K H_plus) = ord_delta det(K_free) = sum of free kinetic elementary orders"
+}

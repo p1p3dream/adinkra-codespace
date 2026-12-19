@@ -1,0 +1,39 @@
+{
+  "D_definition": "D_a=left partial_a-(C Gamma(p))_ab left wedge theta_b",
+  "Q_definition": "Q_a=left partial_a+(C Gamma(p))_ab left wedge theta_b",
+  "anticommutators": "{D,D}=-2 C Gamma(p); {Q,Q}=+2 C Gamma(p); {D,Q}=0",
+  "base_ring": "Q[s], s=p^2, p(s)=v1+s*w1",
+  "boundary": "Sparse integral regular-module derivative convention only. A T320/L330/Fhat join, complete coupled kernel, null image Smith data and physical-head test are not supplied.",
+  "gram_coefficient_nonzero_entries": [
+    16,
+    16
+  ],
+  "input_sha256": {
+    "scripts/offshell11/direct_splitting_coupled_vector_320_regular_dvr_derivatives_v1.py": "875857fc1616cd15dbb692985f7cd615fe29e3787afd49c4e1ed671977e8021f",
+    "scripts/offshell11/direct_splitting_fourform330_scalar_gate.py": "d4dca89b55b33abc0483a3c89fe4f7b3fa9448fd4b5fc9882b6a6c2e8ef5feea"
+  },
+  "literal_checks": {
+    "DD": 28672,
+    "DQ": 28672,
+    "QQ": 28672
+  },
+  "passed": true,
+  "probe_masks": [
+    0,
+    1,
+    3,
+    65535,
+    1431655765,
+    2863311530,
+    4294967295
+  ],
+  "regular_module": "Lambda^*(32 theta), rank 2^32 over Q[s]",
+  "s_values": [
+    0,
+    1,
+    2,
+    -1
+  ],
+  "schema": "coupled-vector-320-regular-dvr-derivatives-v1",
+  "wedge_coefficient_mutation_detected": true
+}

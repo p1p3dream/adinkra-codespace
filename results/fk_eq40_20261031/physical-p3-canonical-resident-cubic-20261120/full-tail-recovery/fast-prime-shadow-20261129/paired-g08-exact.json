@@ -1,0 +1,76 @@
+{
+  "arithmetic_canary": {
+    "cases": 811032,
+    "mismatches": 0,
+    "pinned_primes": [
+      1073741783,
+      1073741723,
+      1073741719
+    ]
+  },
+  "binary_sha256": "53da9c5a8104a9c1b1f02bb4fdbdfad82e02561fbd1b057d7efa845b7246319b",
+  "both_widths_tested": false,
+  "full_word_continuation_claim": false,
+  "pairs": [
+    {
+      "gaussian_cells": 988416,
+      "group": 8,
+      "independent_archived_row_parity": true,
+      "means": {
+        "kernel_seconds": {
+          "baseline": 6.853791748046875,
+          "fold": 4.880701629638672
+        },
+        "process_wall_seconds": {
+          "baseline": 31.564999999999998,
+          "fold": 29.56
+        }
+      },
+      "raw_terms_by_lane": [
+        2855040,
+        2854409,
+        2960761
+      ],
+      "rows_sha256": "a57609f00657f23bd68d68f46f1e5afe1530a2ad9831f42bb528e9d5f557e2ff",
+      "source_sha256_by_lane": [
+        "87fd2181ad81b625bc23f58c49282d4e83857b3d9f180bae97a8baf78e2c3788",
+        "8b890eb5471082182bde6c71d899a46f2dd67b0e87117794ac1847c4b933f9ad",
+        "11d3337838a6f9c9f886fc5b2cce33c6478a3aef9ad5e786ebdc58d5c06345d4"
+      ],
+      "trials": [
+        {
+          "fast_prime": false,
+          "kernel_seconds": 6.868173828125,
+          "process_wall_seconds": 31.57,
+          "report_sha256": "4537f80c3828ea2569a0edda53dafba9755d16e86eab9b9af383540bd2d7f591"
+        },
+        {
+          "fast_prime": true,
+          "kernel_seconds": 6.25128076171875,
+          "process_wall_seconds": 30.88,
+          "report_sha256": "361f45306cf06645c51e236e4be9dd29f5c65d59ab30d74a820b732f29aaabae"
+        },
+        {
+          "fast_prime": true,
+          "kernel_seconds": 3.510122497558594,
+          "process_wall_seconds": 28.24,
+          "report_sha256": "49728bc09e56876dc55ca92a274142da4c8390e6fee2f23fae9193059559ff3c"
+        },
+        {
+          "fast_prime": false,
+          "kernel_seconds": 6.83940966796875,
+          "process_wall_seconds": 31.56,
+          "report_sha256": "c4c2fd84db806b76414b5953851d77d2c224d583ee1629236e2ca8cdbc24520e"
+        }
+      ],
+      "words": [
+        0,
+        1
+      ]
+    }
+  ],
+  "production_switch_claim": false,
+  "same_binary_ABBA": true,
+  "schema": "11d-canonical-cubic-fast-prime-matched-shadow-v1",
+  "shared_device_active_production": true
+}

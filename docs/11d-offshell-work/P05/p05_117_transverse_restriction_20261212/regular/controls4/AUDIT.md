@@ -1,0 +1,5 @@
+# Scope of the 4D controls
+
+Run `sh check.sh`. The first executable uses ordered odd coordinates, exact integer elimination with primitive normalization, the superfield maps and both parities. It requires a left unit on four independent chiral images, verifies the suspended parameter sign by mutation and enumerates the possible proper ranks for the real scalar. The rank obstruction also needs the socle and reality argument in README.md; the finite loop alone is not proof of ideal classification.
+
+The second executable uses no superspace matrices. It constructs component gauge symbols with explicit inverses after choosing a nonzero momentum coordinate, and counts the exterior 11D gauge sequence independently. These are rank checks, not proofs of component-level nonlinear equivalence. The real scalar excludes a free strict quotient, the complex chiral map is a free positive control, and the two physical gauge quotients distinguish freeness of the potentials from freeness after passing to equivalence classes.

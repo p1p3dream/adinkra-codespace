@@ -1,0 +1,15 @@
+# N[3,3]: bounded ordered independent-axis contraction
+
+The adjoint applies \(P_3(C_B)\) before \(P_3(C_A)\). The literal \(T^3\) coefficient on monomials of degrees 0 through 6 is \((20,0,-4,0,4,0,-20)\); the exact radial-Casimir check is in the receipt. Odd spherical degrees vanish, but the Casimir polynomial still has degree three. With at most two slot changes per application, the backwards distance limits are \((10,8,6)\) after the B powers and \((4,2,0)\) after the A powers. The two short B powers match the archived reduced controls byte for byte; no N[3,2] A power or previous scalar is replayed.
+
+The single direct run completed all B powers and the 5,773,759-term B polynomial. **A1 stopped at the disk guard during compaction.** The last durable manifest covers input range `[0, 4144229)`, 1,885,693,923 pair words, and 28 runs occupying 4,223,210,688 bytes. The failed transaction reached 6,285,491,772 bytes against the 6,285,491,781-byte stage allowance. Its two uncommitted files are not included in the checkpoint. A2 and the cofactor stage were not started; there is no N[3,3] residue or cofactor range.
+
+## Split comparison
+
+On the completed B polynomial, classify each input by the number \(b\) of wrong-half lambda or spectator slots and by the number \(r\) of active theta slots. Each two-slot Casimir action flips both halves, and the literal pair table has exactly nine terms at every ordered input pair. Counting the pairs that pass \(b'+|r'-6|\le4\) gives 2,757,035,673 pair words for A1, beyond the 2,500,000,000 per-power guard even if disk were unlimited.
+
+The restrictions to \(b\le1\) and \(b\ge2\) have 2,106,982 and 3,666,777 input terms. Their A1 word counts are 1,152,994,230 and 1,604,041,443, respectively. The scalar is linear in the B polynomial, so independent full contractions of disjoint tiles add modulo 65521 even if their later keys overlap. The split reduces the largest A1 word count, not the aggregate count. Its disk usage and later A2/A3 costs are not certified by this count. No split was launched and no caps were raised.
+
+A checkpoint-preserving split avoids replay of the committed A1 prefix. Write the projected A polynomial as its degree-zero term on the whole B polynomial plus the linear map \(\Pi(c_1+c_2 C_A+c_3 C_A^2)\) on each A1 output. The uncovered B tail `[4144229,5773759)` needs exactly 871,341,750 A1 words. For the saved prefix alone, processing all 28 durable runs independently would require 70,431,746,445 A2 pair words before cross-run cancellation, at least 29 cap-sized tiles by the work guard alone. Seven individual runs already exceed one A2 cap. This is a cost for that split, not a lower bound on a representation that merges equal keys first. It makes a two-piece A1 split insufficient as an end-to-end plan.
+
+[Receipt](p05_full32_nonminimal_metric_n33_ind-20261203.json). [Physical driver](../../../scripts/offshell11/p05_full32_nonminimal_metric_n33_ind.py), [read-only split cost checker](../../../scripts/offshell11/p05_full32_nonminimal_metric_n33_split_cost.py).

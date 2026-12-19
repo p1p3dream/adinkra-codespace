@@ -1,0 +1,59 @@
+{
+  "all_dual_responses_zero": true,
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_grade3_old84_dual_v1.json": "f6fc2d3f6990916192a0d02d6325c3d52594313afd0d0b34de0e87e3ead14236",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_old_transport_k4_126_10_14_v1.json": "2e956b0fb0ececf168df67d175a1439ba03698159a6b5059a13f5033cbf69439",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_old_transport_k4_126_10_14_v1.json.gz": "fba156d47def2b86bbaa1054b4552b04b2cb75ead99cbe10729db70361d186bd",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s1_grade3_old_k4_dual_response_v1.py": "09a119d285e92975a5b7d4dd84a75b850a42a8c6371efd366f7b6b12e5d4b8a8"
+  },
+  "boundary": "One exact selected-row functional. A nonzero response permits possible correction; all-zero responses exclude only these channels when combined with the nonzero residual response.",
+  "copies": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "dual_terms": 42,
+  "external_type": "126",
+  "passed": true,
+  "responses": [
+    {
+      "branch": "126",
+      "copy": 10,
+      "dual_image_support": 0,
+      "filtered_source_support": 1497,
+      "response": 0,
+      "source_assembly_L1_bound": 64482803712,
+      "target_intermediate_L1_bound": 192528
+    },
+    {
+      "branch": "126",
+      "copy": 11,
+      "dual_image_support": 0,
+      "filtered_source_support": 2301,
+      "response": 0,
+      "source_assembly_L1_bound": 197422940160,
+      "target_intermediate_L1_bound": 1439256
+    },
+    {
+      "branch": "126",
+      "copy": 12,
+      "dual_image_support": 0,
+      "filtered_source_support": 2423,
+      "response": 0,
+      "source_assembly_L1_bound": 320471728128,
+      "target_intermediate_L1_bound": 1213240
+    },
+    {
+      "branch": "126",
+      "copy": 13,
+      "dual_image_support": 0,
+      "filtered_source_support": 2972,
+      "response": 0,
+      "source_assembly_L1_bound": 365664153600,
+      "target_intermediate_L1_bound": 1624336
+    }
+  ],
+  "schema": "coupled-vector-320-t4-s1-grade3-old-k4-dual-response-v1"
+}

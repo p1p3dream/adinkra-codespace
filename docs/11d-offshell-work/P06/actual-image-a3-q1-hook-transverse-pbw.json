@@ -1,0 +1,68 @@
+{
+  "highest_weight_doubled": [
+    4,
+    2,
+    2,
+    0,
+    0
+  ],
+  "hook_highest": "v1 tensor (v1 wedge v2 wedge v3)",
+  "hook_label": "10100",
+  "lowering_multiplicities": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "nonzero_paths": 3,
+  "pbw_expression": [
+    [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      3,
+      4
+    ],
+    [
+      [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      -1,
+      2
+    ],
+    [
+      [
+        2,
+        1,
+        0,
+        3,
+        4
+      ],
+      1,
+      4
+    ]
+  ],
+  "projector": "P_hook = I - (1/4) w_star w - (1/9) c_star c",
+  "schema": "p06-a3-q1-hook-transverse-pbw-v1",
+  "scope": "Exact abstract hook transverse CG recipe. Apply listed lowering paths to the saved theta14 10100 seed; no M/N or Fhat test here.",
+  "source_fixture": "data/eleven_dimensional_spinor_bridge/level14_10100_highest_weight_kernel.i16le",
+  "target_hook_support": 4,
+  "target_weight_basis_rank": 3,
+  "target_weight_doubled": [
+    2,
+    2,
+    2,
+    0,
+    0
+  ],
+  "transverse_input": "z tensor (v1 wedge v2 wedge v3)"
+}

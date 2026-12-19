@@ -1,0 +1,67 @@
+{
+  "control_invariants": {
+    "Lambda_k_squared_for_k_0_to_5": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "V": 0,
+    "V_cubed": 0,
+    "V_fourth": 3,
+    "V_tensor_V": 1,
+    "spinor_square_equals_exterior_sum_weightwise": true
+  },
+  "domain_character": "Lambda^r(V) tensor V(momentum) tensor (V tensor S)(output) tensor (V tensor S)(input)",
+  "group": "complexified Spin(11), type B5",
+  "identity": "S tensor S = direct sum Lambda^k(V), k=0..5",
+  "method": "weight convolution and Weyl-denominator alternating coefficient at rho",
+  "rows": [
+    {
+      "charge_degree": 1,
+      "degree_zero_gauge_lift_multiplicity": 2,
+      "spinor_bilinear_form_degrees_0_to_5": [
+        3,
+        0,
+        6,
+        0,
+        1,
+        0
+      ],
+      "total_invariant_multiplicity": 10,
+      "unrestricted_output_gauge_quotient_multiplicity": 8
+    },
+    {
+      "charge_degree": 2,
+      "degree_zero_gauge_lift_multiplicity": 2,
+      "spinor_bilinear_form_degrees_0_to_5": [
+        0,
+        6,
+        0,
+        6,
+        0,
+        1
+      ],
+      "total_invariant_multiplicity": 13,
+      "unrestricted_output_gauge_quotient_multiplicity": 11
+    },
+    {
+      "charge_degree": 5,
+      "degree_zero_gauge_lift_multiplicity": 2,
+      "spinor_bilinear_form_degrees_0_to_5": [
+        0,
+        0,
+        1,
+        1,
+        6,
+        6
+      ],
+      "total_invariant_multiplicity": 14,
+      "unrestricted_output_gauge_quotient_multiplicity": 12
+    }
+  ],
+  "schema": "offshell11-p04-degree1-character-targets-v1",
+  "scope": "character multiplicity targets only; not constructed Clebsch-Gordan maps, gauge-compatible maps, or defect-class multiplicities"
+}

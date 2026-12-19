@@ -1,0 +1,198 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.6777102740015835,
+      "report_sha256": "a3e1c79d60c26c8e501713f9d35306da0bb219178233938ac2cb7693d508883c",
+      "log_sha256": "861f655ce3b6102e6c3d4378a8c6674f32343e8f5239a4f151b41ba5061de226",
+      "payload_sha256": "f411e6cf6cf8b360539c6f23ab216a1a0246f97137615db73c286f5e1e43dd22",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "weyl_residuals": 0,
+        "independent_dp_residuals": 0,
+        "catalog_residuals": 0,
+        "independent_dp_checks": 11144,
+        "ambient_multiplicities": [
+          22,
+          3,
+          45,
+          19,
+          7,
+          1,
+          14,
+          6,
+          2,
+          0,
+          1,
+          1
+        ],
+        "quotient_gauge_target_channels_W_S": [
+          [
+            19,
+            26
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "quotient_gauge_target_channels_320": [
+          13,
+          18
+        ],
+        "homotopy_matrix_constructed": false,
+        "source_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.4715159179759212,
+      "report_sha256": "a3e1c79d60c26c8e501713f9d35306da0bb219178233938ac2cb7693d508883c",
+      "log_sha256": "861f655ce3b6102e6c3d4378a8c6674f32343e8f5239a4f151b41ba5061de226",
+      "payload_sha256": "f411e6cf6cf8b360539c6f23ab216a1a0246f97137615db73c286f5e1e43dd22",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "weyl_residuals": 0,
+        "independent_dp_residuals": 0,
+        "catalog_residuals": 0,
+        "independent_dp_checks": 11144,
+        "ambient_multiplicities": [
+          22,
+          3,
+          45,
+          19,
+          7,
+          1,
+          14,
+          6,
+          2,
+          0,
+          1,
+          1
+        ],
+        "quotient_gauge_target_channels_W_S": [
+          [
+            19,
+            26
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "quotient_gauge_target_channels_320": [
+          13,
+          18
+        ],
+        "homotopy_matrix_constructed": false,
+        "source_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.1829725899733603,
+      "report_sha256": "a3e1c79d60c26c8e501713f9d35306da0bb219178233938ac2cb7693d508883c",
+      "log_sha256": "f687a14c591b13766c5f5e9658ec4df2865a9b2c6502fc84625c2c882b8e7ec2",
+      "payload_sha256": "f411e6cf6cf8b360539c6f23ab216a1a0246f97137615db73c286f5e1e43dd22",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "weyl_residuals": 0,
+        "independent_dp_residuals": 0,
+        "catalog_residuals": 0,
+        "independent_dp_checks": 11144,
+        "ambient_multiplicities": [
+          22,
+          3,
+          45,
+          19,
+          7,
+          1,
+          14,
+          6,
+          2,
+          0,
+          1,
+          1
+        ],
+        "quotient_gauge_target_channels_W_S": [
+          [
+            19,
+            26
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "quotient_gauge_target_channels_320": [
+          13,
+          18
+        ],
+        "homotopy_matrix_constructed": false,
+        "source_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.17985383799532428,
+      "report_sha256": "a3e1c79d60c26c8e501713f9d35306da0bb219178233938ac2cb7693d508883c",
+      "log_sha256": "f687a14c591b13766c5f5e9658ec4df2865a9b2c6502fc84625c2c882b8e7ec2",
+      "payload_sha256": "f411e6cf6cf8b360539c6f23ab216a1a0246f97137615db73c286f5e1e43dd22",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "weyl_residuals": 0,
+        "independent_dp_residuals": 0,
+        "catalog_residuals": 0,
+        "independent_dp_checks": 11144,
+        "ambient_multiplicities": [
+          22,
+          3,
+          45,
+          19,
+          7,
+          1,
+          14,
+          6,
+          2,
+          0,
+          1,
+          1
+        ],
+        "quotient_gauge_target_channels_W_S": [
+          [
+            19,
+            26
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "quotient_gauge_target_channels_320": [
+          13,
+          18
+        ],
+        "homotopy_matrix_constructed": false,
+        "source_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/leading_source_homotopy_inventory.cu": "07bf0635acc7b54af30ff4d1159841e9cccdb33906b63f28a67f28df140cc6de",
+    "results/leading_source_homotopy_inventory_v1/probe": "cde976421f14d6756ec642547e9a416823c3b411de5b08e7b9831af4d25265fa",
+    "scripts/run_leading_source_homotopy_inventory.py": "824696dc427cae13f0737c9dfba7a78a369b6fc28e24cef4dd335f191ef63b1c",
+    "results/gravitino_source_trace_split_v1/sealed_report.json": "98926423bc3d568bdb04b5707093baf2a625d0c8f78481d4ec3262d8e060b7b3"
+  },
+  "leading_source_homotopy_channel_inventory_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

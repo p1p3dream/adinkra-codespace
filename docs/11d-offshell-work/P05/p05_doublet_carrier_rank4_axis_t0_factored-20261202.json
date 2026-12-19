@@ -1,0 +1,57 @@
+{
+  "input_t0_fibre_sha256": "cc8737da159d9b585f29039ef5e90c8415e873a214936235f05920980d6cdef6",
+  "split_prime": 13,
+  "left_residue": [
+    1,
+    12,
+    9,
+    2
+  ],
+  "right_residue": [
+    1,
+    6,
+    1,
+    4
+  ],
+  "coefficient_circuit_size": {
+    "direct_split": {
+      "variables": 29,
+      "generators": 29,
+      "max_degree": 12,
+      "terms": 4673
+    },
+    "gated_Qi": {
+      "variables": 38,
+      "generators": 38,
+      "max_degree": 5,
+      "terms": 1437
+    }
+  },
+  "marked_chart_checks": {
+    "direct": {
+      "residuals": 0,
+      "jacobian_rank": 29,
+      "selected_H_scale_pivot": 5
+    },
+    "gated": {
+      "residuals": 0,
+      "jacobian_rank": 38,
+      "selected_H_scale_pivot": 5
+    }
+  },
+  "profile_projection": {
+    "resultant_at_marker": "-6*ell**4 - ell**3 + 4*ell**2 + 3*ell",
+    "lambda1_at_marker": "6*ell + 6",
+    "lambda0_at_marker": "-3*ell**2 + ell - 6",
+    "resultant_square_free": true,
+    "resultant_coprime_to_lambda1": true,
+    "generic_profile_sheets": 4,
+    "scope": "Right profile separation over the left-normal R divisor, not H fibre separation across left points."
+  },
+  "solver_result": "No returned basis or finite length in the direct F13 or gated Q(i) probes.",
+  "unresolved_open_boundaries": [
+    "lambda1=0",
+    "selected H-scale pivot zero",
+    "normal Jacobian zero"
+  ]
+}

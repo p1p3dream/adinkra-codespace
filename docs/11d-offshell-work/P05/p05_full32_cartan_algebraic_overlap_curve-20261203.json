@@ -1,0 +1,81 @@
+{
+  "schema": "p05-full32-cartan-algebraic-overlap-curve-v1",
+  "sealed_inputs": {
+    "offline_spin_overlap": "5da66e4a2c2e466463afe938d13b6bb998bae87a70c34e3f6c2fa318a2d0b8ba",
+    "offline_finite_chain": "4ba5fbae57e33d7b1ffb49ce95bac4abe4c9ccf83b367c1e3ddac811988a4a47",
+    "ambient_rotation_pairs": "e1607f917506eaeea0aadb1e485757a1cebb5042c7c7409178a94ecceed0fe21",
+    "ambient_rotation_pullback_audit": "0eea163e7424a98d4213d765990cba2b0b0550e9c98afd1c5fc3316c3ced820a",
+    "ambient_mixed_pullback_audit": "b6cc93c6540e8527aec31319a5c780cd886e64b755a651bc46d833360d818776",
+    "regular_lorentz_operator_gate": "d34a5b4e599519ac77aa8c4c205fb76cd431f76d2679fffec36270fe18b790f6",
+    "regular_vector_36_chains": "de38dbe90e9976d80794d63e7db4c66154ab0addf9fd75ca637d0c231896ebff",
+    "regular_length_two_channels": "1d84cc5dd1e7aba66055271780cab8dee28416d8300f1faac12b79d64a2dca9a"
+  },
+  "exact_spin": {
+    "symbolic_coefficient_ring": "Q[s,s^-1], t=s^2-1",
+    "literal_section_supports": [
+      48,
+      48
+    ],
+    "literal_transition_support": 80,
+    "literal_transition_laurent_sha256": "1d6c6eeccc784599c203015e6999292857237cd227d79e4d9398c48fe00b10af",
+    "upper_block": "-A",
+    "lower_block": "-t*A/2",
+    "X_squared": "-t I",
+    "transition": "(I+X)/s",
+    "inverse": "(I-X)/s",
+    "physical_minus_two_transport_matches_all_opposite_block_entries": 16,
+    "spin_inverse_slash_dual_checked_as_laurent_polynomials": true,
+    "unremoved_raw_theta_check": {
+      "ordered_terms": 128,
+      "nonzero_theta_derivation_entries": 32,
+      "delta_upper_and_lower_theta_blocks_exactly_match_X": true,
+      "theta_theta_and_derivative_derivative_cancel": true
+    }
+  },
+  "finite_spin_jet": {
+    "phi_in_t": [
+      "1",
+      "-1/3",
+      "1/5"
+    ],
+    "coefficient_mod_t3_on_I_and_X": [
+      "1",
+      "-1/2",
+      "3/8"
+    ],
+    "phi_in_delta": [
+      "1",
+      "2/3",
+      "4/5"
+    ],
+    "jet_order": 3,
+    "spin_branch": "s=+1 at null"
+  },
+  "exact_relative_lift": {
+    "rotation_entries_exactly_respecting_row_powers": 52,
+    "radical_entries_exactly_respecting_odd_row_sign": 416,
+    "relative_differential_powers": {
+      "1": 68,
+      "2": 10
+    },
+    "relative_active_factor_dimension": 256,
+    "raw_generator": "n_prime + (1/2)T h S q, common on both degrees via graded signs",
+    "M_exact": "sum(k=0..8) (-phi)^k n^k/k!, on each degree with no truncation of matrix entries",
+    "M_parameter_and_field_commute_with_d_exactly": true,
+    "det_M_at_s_1": 1,
+    "det_equal_on_two_degrees": "d conjugates them after inverting delta; the ring is torsion-free"
+  },
+  "parameter_congruence_and_exact_division": {
+    "ambient_nilpotence_bound_mod_delta3": 108,
+    "relative_nilpotence_bound_mod_delta3": 9,
+    "exact_divided_difference_word_terms": 5778,
+    "P_107n_minus_M_zero_mod_delta3": true,
+    "parameter_congruence_mod_delta3_from_sealed_homotopy_for_all_slots": true,
+    "regular_quotient_per_source": "q=(P_U f_s - f_s M_s - d b)/delta^m",
+    "terminal_identity": "delta^m (d q - (P_U f_e-f_e M_e))=0, cancel in free Cartan cochains"
+  },
+  "open_neighborhood": "Spec Q[s, 1/(s(s+1) det(M_s))], contains s=1",
+  "actual_pullback_forward": "(x,l) -> (P_U x - partial Btilde(l), M l)",
+  "actual_pullback_inverse": "(x_new,l_new) -> (P_U^-1(x_new+partial Btilde(M^-1 l_new)), M^-1 l_new)",
+  "scope": "One exact regular overlap curve. No generic multidimensional overlap, triple gluing, kinetic or spectrum assertion."
+}

@@ -1,0 +1,128 @@
+{
+  "archived_beta_to_right_factor_replay": true,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-full-hom-positive.json": "14e09030d0fc2867e1ce2139033cbe3c6ca6b4ecfcdad86cb7e7b72f69c2ca40",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/constrained_construction_scalar14_image_generator_v1/normal.json": "023d7fe36314d8dbb2c588bd3f9916acf4c39f3e6460a7ea5022e4bbf8b31ef8",
+    "results/constrained_construction_weyl_theta22_overlap_v2/preflight.json.bin": "aada604fdd7453de3a56d757d6688e47c56b1f27cc6d3b5b860762845e8cfd9c",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "leading_scalar_component": "At source order s^0 only q0 has radical degree3; its complete beta coefficient is a unit. The saved scalar source inventory has no N1 type, and the scalar image covector supports input degrees 3,5,7,9,11,13. For the N13 output, Fhat(s)_(13,l) has exponent 8+(l-13)/2: input N3 contributes s^3, N5 contributes s^4. Therefore s^1 times the N1,3,5 source jet cannot cancel the q0 s^3 scalar term: N1 has no scalar projection, s*N3 starts at s^4, and s*N5 at s^5. This type-1 scalar component has nonzero intrinsic class modulo s of that scalar image lattice.",
+  "passed": true,
+  "physical_null_family": "p(s)=v1+s w1, A(s)=p(s) wedge v2 wedge v3 wedge v4, p(s)^2=s",
+  "physical_right_factor_bands_nonzero": {
+    "44": 0,
+    "84": 3,
+    "odd128": 0
+  },
+  "physical_right_factor_support": [
+    [
+      48,
+      0,
+      18432
+    ],
+    [
+      95,
+      0,
+      18432
+    ],
+    [
+      118,
+      0,
+      18432
+    ]
+  ],
+  "right_factor_formula": "P_i=sum_j cf(j) J[i,j] beta[j xor 255] with complex multiplication and cf(j)=(-1)^popcount(j&170)",
+  "scalar_N13_input_exponents": {
+    "N1": "absent scalar source type",
+    "N3": 3,
+    "N5": 4
+  },
+  "scalar_beta_first_nonzero": [
+    86,
+    -1152,
+    0
+  ],
+  "scalar_beta_hits": 30,
+  "scalar_beta_nonzero_entries": [
+    [
+      86,
+      -1152,
+      0
+    ],
+    [
+      89,
+      384,
+      0
+    ],
+    [
+      101,
+      384,
+      0
+    ],
+    [
+      106,
+      384,
+      0
+    ],
+    [
+      149,
+      384,
+      0
+    ],
+    [
+      154,
+      384,
+      0
+    ],
+    [
+      166,
+      384,
+      0
+    ],
+    [
+      169,
+      -1152,
+      0
+    ]
+  ],
+  "scalar_beta_word_checks": 93184,
+  "scalar_image_generator_valuation": 3,
+  "scalar_source_degree_support": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    13
+  ],
+  "schema": "p06-curvature-fourform-grade24-null84-scalar-gate-v1",
+  "scope": "This is a unit overlap with the intrinsic physical84 scalar Morita line, not a proof that the full image class lies in the superspin selector kernel. Other Morita types, radical/null-rotation actions on the whole class, old curvature relations, and off-shell closure remain untested.",
+  "source_jet_formula": "-3 L\u00b3/3! Z4(A(s)) -10 s L\u00b2/2! Z3(B) +24 s L Z4(A(s)) +154 s\u00b2 Z3(B), B=v2 wedge v3 wedge v4",
+  "source_jet_orders_0_to_2": [
+    {
+      "order": 0,
+      "radical_degrees": [
+        3
+      ],
+      "terms": 364
+    },
+    {
+      "order": 1,
+      "radical_degrees": [
+        1,
+        3,
+        5
+      ],
+      "terms": 560
+    },
+    {
+      "order": 2,
+      "radical_degrees": [
+        1,
+        3
+      ],
+      "terms": 16
+    }
+  ]
+}

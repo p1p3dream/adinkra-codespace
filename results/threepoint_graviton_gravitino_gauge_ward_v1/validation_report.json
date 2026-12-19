@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.4164877019939013,
+      "report_sha256": "aca9da209b9776feccbb7205bfb249af952b35652d617995c4099716b6616a00",
+      "log_sha256": "56ca1d7f7d3554953475e0bac01c68b3001544ee20607eb3965fa08515120305",
+      "payload_sha256": "f0c4674e5203a8e4c4814c1edd559fe9ad46d61b79ccffececb7566167f213a4",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "complex_gauge_rows": 180224,
+        "ward_residuals": 0,
+        "omitted_spin_connection_controls": 1568,
+        "max_columns": [
+          64,
+          64
+        ],
+        "inverse_vielbein_norm": 917504,
+        "cross_dot": -917504,
+        "relative_spin_connection_verified": true,
+        "overall_cubic_normalization_fixed": false,
+        "all_cubic_susy_sectors_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.35473448102129623,
+      "report_sha256": "aca9da209b9776feccbb7205bfb249af952b35652d617995c4099716b6616a00",
+      "log_sha256": "56ca1d7f7d3554953475e0bac01c68b3001544ee20607eb3965fa08515120305",
+      "payload_sha256": "f0c4674e5203a8e4c4814c1edd559fe9ad46d61b79ccffececb7566167f213a4",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "complex_gauge_rows": 180224,
+        "ward_residuals": 0,
+        "omitted_spin_connection_controls": 1568,
+        "max_columns": [
+          64,
+          64
+        ],
+        "inverse_vielbein_norm": 917504,
+        "cross_dot": -917504,
+        "relative_spin_connection_verified": true,
+        "overall_cubic_normalization_fixed": false,
+        "all_cubic_susy_sectors_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.18822277197614312,
+      "report_sha256": "aca9da209b9776feccbb7205bfb249af952b35652d617995c4099716b6616a00",
+      "log_sha256": "19acdb11580ef32fb58ca53ba6850f95a93476091b5ac54a39a45aa1370f3ed6",
+      "payload_sha256": "f0c4674e5203a8e4c4814c1edd559fe9ad46d61b79ccffececb7566167f213a4",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "complex_gauge_rows": 180224,
+        "ward_residuals": 0,
+        "omitted_spin_connection_controls": 1568,
+        "max_columns": [
+          64,
+          64
+        ],
+        "inverse_vielbein_norm": 917504,
+        "cross_dot": -917504,
+        "relative_spin_connection_verified": true,
+        "overall_cubic_normalization_fixed": false,
+        "all_cubic_susy_sectors_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.1883601609733887,
+      "report_sha256": "aca9da209b9776feccbb7205bfb249af952b35652d617995c4099716b6616a00",
+      "log_sha256": "19acdb11580ef32fb58ca53ba6850f95a93476091b5ac54a39a45aa1370f3ed6",
+      "payload_sha256": "f0c4674e5203a8e4c4814c1edd559fe9ad46d61b79ccffececb7566167f213a4",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "complex_gauge_rows": 180224,
+        "ward_residuals": 0,
+        "omitted_spin_connection_controls": 1568,
+        "max_columns": [
+          64,
+          64
+        ],
+        "inverse_vielbein_norm": 917504,
+        "cross_dot": -917504,
+        "relative_spin_connection_verified": true,
+        "overall_cubic_normalization_fixed": false,
+        "all_cubic_susy_sectors_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/threepoint_graviton_gravitino_gauge_ward.cu": "bacc2f59d4b1b2b2abe71e28f987e979f5f182653f6c271eb1e1453ea0959470",
+    "results/threepoint_graviton_gravitino_gauge_ward_v1/probe": "717252588cbc33cd1347b25e7f7ad2f20d243487ea562e5ab07a7ead06a6f87c",
+    "scripts/run_threepoint_graviton_gravitino_gauge_ward.py": "7decc5dd3cff822ab359232ca62d5abfedfddd09069f254ad86a0516f3e44b0d",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/threepoint_physical_frame_preflight_v1/device.json.bin": "c8824ee114f664a4ef6c3408281321c87d18a50670b8db0be3be81fae6502da3",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1"
+  },
+  "graviton_gravitino_gauge_ward_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

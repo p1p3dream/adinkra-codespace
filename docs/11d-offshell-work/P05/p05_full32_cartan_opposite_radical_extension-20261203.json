@@ -1,0 +1,45 @@
+{
+  "schema": "p05-full32-cartan-opposite-radical-extension-v1",
+  "sealed_inputs": {
+    "first_normal_naturality": "b76eebe16a834615f2af731dbf91ff4cdf930d6f899cd6300f845e3dde95f0e8",
+    "literal_radical_class": "6f5392cba695a7e5b5879f138f2d5436be0f24e82cec500e78944f58e7919bca",
+    "triangular_36_pullback_audit": "f1a618cfd9b5d17dd0d776555fa6daf4d2191d0c22e12bf26e2371793a44eae8",
+    "saturated_equation_target": "1af3b6dad2894f5cada46273f17402165be1e55571d591a52c4d1401b58c63e5",
+    "finite_atlas": "b8b06e7c460bb8ba885a87bd3bbdb70c4b6f0ebc86246fff74fe5820e19342ff"
+  },
+  "selected_radical_label": "e_0+e_15, h(c,c)=2",
+  "regular_squares": {
+    "plus": "2 delta",
+    "minus": "-2 delta",
+    "shifted_plus_equation": "2 delta",
+    "graded_dual_minus": "2 delta"
+  },
+  "literal_ideal_primitive": "x=X-d_A btilde; g=w+R btilde-d_A ctilde, pi g=0, d_A g=R x (sealed literal connecting primitive)",
+  "opposite_crossing_lifts": "q_\u00b1=(Q_R j-d_J gtilde)/delta modulo gauge, Q q_\u00b1=eta_\u00b1 x_\u00b1; v=Pi D j/delta, Q_shift v=Pi D q",
+  "required_extension_equation": "F_U(D q_plus)(q_minus)=-(-1)^|x_plus| eta_minus*b(v_plus,x_minus)",
+  "splitting_independent": "adding a unit dual functional to the lift cannot change its evaluation on Q_minus q_minus=eta_minus*x_minus in P_minus",
+  "crossing_ward_checks": [
+    {
+      "field_parity": 0,
+      "orientation": 1,
+      "unit_entry_for_normalized_quotient": 2
+    },
+    {
+      "field_parity": 0,
+      "orientation": -1,
+      "unit_entry_for_normalized_quotient": -2
+    },
+    {
+      "field_parity": 1,
+      "orientation": 1,
+      "unit_entry_for_normalized_quotient": -2
+    },
+    {
+      "field_parity": 1,
+      "orientation": -1,
+      "unit_entry_for_normalized_quotient": 2
+    }
+  ],
+  "one_generator_completeable": "Q complexes on W and shifted S are acyclic; same full dimensions and active odd isomorphisms of Q-images give equal numbers of remaining contractible pair types",
+  "remaining_condition": "a single unit isomorphism and splitting correction for all radicals and null rotations; no paired action or full Ward lift asserted"
+}

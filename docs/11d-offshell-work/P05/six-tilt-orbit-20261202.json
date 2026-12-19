@@ -1,0 +1,65 @@
+{
+  "schema": "p05-fixed-tilt-physical-orbit-v1",
+  "physical_payload_sha256": "69891cf1e52815a03b0140617985204440de16c8b6acbf8e1d6a9b8b774482a6",
+  "normalization": "BF and 6*FB used only for spans; not physical bracket coefficients",
+  "tilt_domain": "real nonzero t",
+  "seed": "rotation-transported six and conjugate six, both scalar channels",
+  "active_charge_order": "first four E then last four Gamma1 Gamma7 E; nonzero scalar factors suppressed",
+  "parity_dimensions_after_successive_generators": [
+    [
+      24,
+      24
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      48,
+      48
+    ],
+    [
+      72,
+      72
+    ],
+    [
+      104,
+      104
+    ],
+    [
+      104,
+      104
+    ]
+  ],
+  "closed_orbit": [
+    104,
+    104
+  ],
+  "successive_common_plane_spans": {
+    "7": [
+      104,
+      104
+    ],
+    "7,5": [
+      128,
+      128
+    ],
+    "7,5,9": [
+      128,
+      128
+    ]
+  },
+  "metric_form_projection_ranks": [
+    38,
+    72
+  ],
+  "scope": "physical null quotient on the single tilt plane; not an off-shell module"
+}

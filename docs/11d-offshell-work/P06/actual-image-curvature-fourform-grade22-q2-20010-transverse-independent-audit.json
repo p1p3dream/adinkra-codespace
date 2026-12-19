@@ -1,0 +1,34 @@
+{
+  "conclusion": "The transverse physical q2 source has a nonzero 20010 projection, because E_e1^2 is nonzero and only the unique 20010 domain summand reaches first weight 3.",
+  "domain_decomposition": {
+    "00010": 2,
+    "10002": 1,
+    "10100": 1,
+    "20010": 1
+  },
+  "first_orthogonal_highest_weights": {
+    "00010": 1.0,
+    "10002": 2.0,
+    "10100": 2.0,
+    "20010": 3.0
+  },
+  "first_raise_coefficient": 4,
+  "passed": true,
+  "root_operator": "E_e1=[E1,[E2,[E3,[E4,E5]]]]",
+  "root_vector_nonzero_entries": [
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      -1,
+      -1
+    ]
+  ],
+  "schema": "p06-grade22-q2-20010-transverse-independent-audit-v1",
+  "scope": "Exact source-side projection at nonnull p=z. It is not a target theta26 embedding, C_sigma membership, selector test, or full grade22 relation classification.",
+  "second_raise_highest_coefficient": 8,
+  "source": "p=z, A=v1 wedge v2 wedge v3 wedge v4; tensor z^2 tensor A"
+}

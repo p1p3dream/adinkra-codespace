@@ -1,0 +1,27 @@
+{
+  "auxiliary_spin_range": [
+    6,
+    7,
+    8
+  ],
+  "constrained_boundary": "The b2_h are exact full-source preimages, but have not been proved to lie in C_sigma. Therefore this does not yet prove radical annihilation in I_Csigma/s I_Csigma. The known C_sigma image-lattice equality covers types1,16,9 only and cannot be silently extended to every odd target type.",
+  "double_projection_alpha": {
+    "6": "1/2048",
+    "7": "9/512",
+    "8": "1/8"
+  },
+  "formula": "For z in im F(1) with even radical parity, b2=D2[2048 Pi6+(512/9) Pi7+8 Pi8]z satisfies F(1)b2=z. Pi_j is the K=j(j+1) spectral projector within the q\u00b2=36 envelope.",
+  "grade24_application": "Let B_h be the exact h=3,5,7 source blocks. For a radical charge R(s)=t T^-1 R(1)T, set z_h=R(1)F(1)B_h and b2_h=D2[2048 Pi6+(512/9)Pi7+8Pi8]z_h. Then R(s)F(s)b(s)=s F(s)(b2_3+s b2_5+s\u00b2 b2_7). This proves radical annihilation of the grade24 image class in the FULL image fiber I/sI.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-selector-weight-preflight.json": "459e171bd00a7493b4bff3e4acbc194a7c16f2ee2ceae6b29ec4de4b8beaaaea",
+    "docs/constrained-construction-outgoing-socle-projector-proof-20260913.md": "e3d1407e17f701d1e276caf95b7bf4b8d3b1937eafb52625162bbf63d3408cb8"
+  },
+  "n2_to_q6_amplitudes": {
+    "6": "1/64",
+    "7": "-3/32",
+    "8": "1/4"
+  },
+  "passed": true,
+  "reason": "The full auxiliary sl2 has |q|<=8, while F(1) has both left and right support on q\u00b2=36. Hence only spins j=6,7,8 can occur in any F(1) image, independent of Spin9 multiplicity.",
+  "schema": "p06-grade24-full-image-radical-preimage-v1"
+}

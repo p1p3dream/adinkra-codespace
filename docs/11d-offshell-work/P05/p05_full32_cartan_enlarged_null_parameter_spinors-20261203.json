@@ -1,0 +1,289 @@
+{
+  "schema": "p05-full32-cartan-enlarged-null-parameter-spinors-v1",
+  "vector_spinor_input_receipt": "350d0b8027e7cc8a6b0dd10266ed17ad447fdcb9e3539dd51ab241fc64112001",
+  "scalar_spinor_input_receipt": "4f938531cee6a2cb7bca000548d2021146c2c61c5fbe0260c0c2cdb8c0f6eb48",
+  "z_rotation_trace_reproduces_literal_sigma": true,
+  "standard_spinor_identification": [
+    [
+      0,
+      0,
+      "1"
+    ],
+    [
+      1,
+      1,
+      "1"
+    ],
+    [
+      2,
+      2,
+      "1"
+    ],
+    [
+      3,
+      4,
+      "1"
+    ],
+    [
+      4,
+      3,
+      "1"
+    ],
+    [
+      5,
+      8,
+      "1"
+    ],
+    [
+      6,
+      5,
+      "1"
+    ],
+    [
+      7,
+      9,
+      "1"
+    ],
+    [
+      8,
+      6,
+      "1"
+    ],
+    [
+      9,
+      10,
+      "1"
+    ],
+    [
+      10,
+      7,
+      "1"
+    ],
+    [
+      11,
+      12,
+      "1"
+    ],
+    [
+      12,
+      11,
+      "1"
+    ],
+    [
+      13,
+      13,
+      "1"
+    ],
+    [
+      14,
+      14,
+      "1"
+    ],
+    [
+      15,
+      15,
+      "1"
+    ]
+  ],
+  "universal_active_term": {
+    "support": [
+      400,
+      80
+    ],
+    "formula": "plus (1/2) T_mu_i h^ik S_k f(q_mu s), modulo boundaries; q_mu s = -B_mu s_V or -h_mu_j s_s",
+    "in_allowed_readout": true,
+    "coefficient_sha256": [
+      "db0fe4274409963f4f50510d0f4c66fe76d18274d40a0aab12e718bac7d15615",
+      "3125b1bc17d708904a1adfe2d4ce7f599f390ae5459751e5d987bdb4619dfb5a"
+    ]
+  },
+  "screens": [
+    {
+      "input": "vector_spinor",
+      "type": 16,
+      "count": 2,
+      "literal_support": 921,
+      "literal_sha256": "fee4fe90a58093452e044067ed27d16e41b0a0201ddc9d559d24289ab109686f",
+      "genuine_source_profiles": [
+        [
+          1,
+          0,
+          2428,
+          22820,
+          9
+        ],
+        [
+          1,
+          1,
+          432,
+          3492,
+          4
+        ]
+      ],
+      "exact_ranks": [
+        11,
+        12,
+        12
+      ],
+      "coefficient_in_allowed_ps": "1/9",
+      "primitive_support": 2716,
+      "primitive_sha256": "e07d821e6472b72108f249a24a564be7f7726c328a057213fefd123d7f276b27",
+      "primitive_coefficients": [
+        "156101729189506580480/27",
+        "121636819670431170560/81",
+        "691619537824215203840/27",
+        "-2259160703059886080/27",
+        "9114595150266257899520/81",
+        "-18675150199449785466880/81",
+        "536230634848190464000/27",
+        "-1324541010352922951680/27",
+        "268582831747766681600/3",
+        "0",
+        "-9667582187871928320",
+        "0",
+        "0"
+      ],
+      "compatible": true
+    },
+    {
+      "input": "vector_spinor",
+      "type": 128,
+      "count": 2,
+      "literal_support": 6087,
+      "literal_sha256": "a968ad1d4b282866c8c483b24c6333700d35077338809d4c5aebddfcb644d119",
+      "genuine_source_profiles": [
+        [
+          1,
+          0,
+          14544,
+          155040,
+          17
+        ],
+        [
+          1,
+          1,
+          2484,
+          23844,
+          8
+        ]
+      ],
+      "exact_ranks": [
+        21,
+        21,
+        21
+      ],
+      "primitive_support": 16496,
+      "primitive_sha256": "c3c5382343115a6360f19d08b2db8a75f7cad03119a0ac2a52390f5fe8a21976",
+      "primitive_coefficients": [
+        "109644937492914503680/3",
+        "-37950908625736171520/3",
+        "9489682983214120960/3",
+        "-42450479885283491840/9",
+        "38143633646326906880/3",
+        "1603402720547962880",
+        "-500580891353326551040/9",
+        "-247412180454523535360/9",
+        "-31965525508296540160/3",
+        "-141492895505583964160/3",
+        "342526449141683322880/9",
+        "-305293557289823764480/9",
+        "355020634326583214080/9",
+        "-332424042486696509440/9",
+        "24050638679987978240/9",
+        "-51875451666525061120/3",
+        "36588817069342720000/9",
+        "-1381083169695989760",
+        "-1381083169695989760",
+        "16572998036351877120",
+        "-690541584847994880",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true
+    },
+    {
+      "input": "scalar_spinor",
+      "type": 16,
+      "count": 1,
+      "literal_support": 126,
+      "literal_sha256": "589dea870433c9e9193bfe908dd5893c4bcfe369972b0fbb6f37d85033047b37",
+      "genuine_source_profiles": [
+        [
+          1,
+          0,
+          432,
+          3492,
+          4
+        ],
+        [
+          1,
+          1,
+          40,
+          248,
+          1
+        ]
+      ],
+      "exact_ranks": [
+        4,
+        4,
+        4
+      ],
+      "primitive_support": 432,
+      "primitive_sha256": "0e9bd2aa600865e6f73003ac62ef3f5f8732a778a84aa82bbf12d1b1b8c792df",
+      "primitive_coefficients": [
+        "45987442371765207040",
+        "24024842171884503040",
+        "-183160151960610406400/3",
+        "272627318943194808320",
+        "0"
+      ],
+      "compatible": true
+    },
+    {
+      "input": "scalar_spinor",
+      "type": 128,
+      "count": 1,
+      "literal_support": 846,
+      "literal_sha256": "50306899cac97b4b7c1740bda54c9d3ca699b225ed7e9c1aa6bc554a61f5d422",
+      "genuine_source_profiles": [
+        [
+          1,
+          0,
+          2484,
+          23844,
+          8
+        ],
+        [
+          1,
+          1,
+          216,
+          1748,
+          2
+        ]
+      ],
+      "exact_ranks": [
+        8,
+        8,
+        8
+      ],
+      "primitive_support": 2480,
+      "primitive_sha256": "dd5794895044ebbd60875c8eba60eb679463255c371cf280b3a1d579d3e36c11",
+      "primitive_coefficients": [
+        "-80798995096739512320",
+        "-46002454823829504000",
+        "-60891130642830458880",
+        "-681165982368729661440",
+        "-494708495120722821120",
+        "2028507937235754024960",
+        "141712644417666416640",
+        "2481445969833492480",
+        "0",
+        "0"
+      ],
+      "compatible": true
+    }
+  ],
+  "scope": "Test of the selected enlarged null parameter readout, not a global descent theorem."
+}

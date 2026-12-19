@@ -1,0 +1,63 @@
+{
+  "branch_residual_two_row_matrices": {
+    "minus": {
+      "determinant": 6699623002957665229848182784000,
+      "matrix": [
+        [
+          -55071571230720,
+          -32782317531955200
+        ],
+        [
+          -100316474818560,
+          -181368159849676800
+        ]
+      ]
+    },
+    "plus": {
+      "determinant": 7029809299570744809599533056000,
+      "matrix": [
+        [
+          -55071571230720,
+          -34991521490534400
+        ],
+        [
+          -100316474818560,
+          -191387954774016000
+        ]
+      ]
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-complete-ambient-three-row-rank.json": "9b5101d5e9f7b586e72a07e1058b2d33aeae5ece634a8c7f0e9d3eeb831413c4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-geometric-target-preflight.json": "5ca4da00bd0d10f9ce86289150ea6c8ade2747e90c12d98ecea8217c13a0724d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-two-line-target-preflight.json": "d723df384a0f3dae93b3d2167d3a2fa4e6f13465ec3eb5c8cf25c549f6930816",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q1-00100-copy1-common-h7-split.bin": "04858626ebc980d11306a28ce113406025d5b6c5d4748619e573ab2721569295",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "primary_sha256": "d723df384a0f3dae93b3d2167d3a2fa4e6f13465ec3eb5c8cf25c549f6930816",
+  "schema": "p06-grade16-h7-q1extra-independent-audit-v1",
+  "scope": "Separate 2\u00d72 exterior rotor and direct per-monomial Fhat*T*graded-right-charge replay on two q1-extra h7 rows. Geometric target rows are taken from the separately sealed preflight; exact common-scale factor2 and residual 2\u00d72 determinants are replayed. Ambient h6 correction and selector conclusion remain open.",
+  "selected_direct_rows": {
+    "27031": {
+      "after_T_support": 4,
+      "common_scale_target": -12789271756800,
+      "direct_exterior_word_checks": 551616,
+      "exact_target": -6394635878400,
+      "factor_to_common_scale_32768": 2,
+      "output": 5739
+    },
+    "54817": {
+      "after_T_support": 35,
+      "common_scale_target": -2325322137600,
+      "direct_exterior_word_checks": 275808,
+      "exact_target": -1162661068800,
+      "factor_to_common_scale_32768": 2,
+      "output": 26898
+    }
+  },
+  "split_and_unit_terms": 275808,
+  "split_payload_sha256": "04858626ebc980d11306a28ce113406025d5b6c5d4748619e573ab2721569295"
+}

@@ -1,0 +1,71 @@
+{
+  "boundary": "Counterexample to this frame identification only. It does not refute the coupled parent or the abstract Clebsch bases, and it does not supply the corrected physical frame map.",
+  "input_sha256": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_active_derivative_84_to_128_v1.json": "0179e9440995d20416cbc4a060979d7643d14d417c32e5cbc852359c88e53574",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_physical_derivative_n0_join_v1.json": "f4b62bf85372a344ab23ed318951632b465aa70e9623b89dbf17c04d8f32e4af",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/physical_null_graviton_arrow_v1/device_report.json.bin": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_fk_unit_frame_covariance_counterexample_v1.py": "48aaa7d3b720f7530e07f97b18565de099e1d41b5c0e6e3bf9c8633481f70309",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_gamma_trace_identity_v1.py": "14cf9be6429c4fd19d58a7b32a8cdef44a617a4e9d00bf065ac3554628b63009",
+    "scripts/offshell11/vector_grade14_transverse_scalar_coordinate_charge_dual.py": "2e5a2df8241b00f6baee5d822bb05af5dd7d77f581a1c2c97f1b5a3e8ea7bde3"
+  },
+  "interpretation": "The proposed identity FK-active-state to unit-Fock derivative frame agrees on the first transverse plane but fails on the 0,2 plane. Consequently its coupled raw rank receipts are frame-mismatched diagnostics, not physical Spin9-equivariant matrix certificates.",
+  "passed": true,
+  "schema": "coupled-vector-320-fk-unit-frame-covariance-counterexample-v1",
+  "superseded_physical_claim_receipts": [
+    "coupled_vector_320_n0_scalar_raw_rank_v1.json",
+    "coupled_vector_320_n0_scalar_raw_rank_independent_v1.json"
+  ],
+  "tests": [
+    {
+      "derivative_frame": "unit",
+      "first_nonzero": null,
+      "plane": [
+        0,
+        1
+      ],
+      "residual_nonzero_cells": 0
+    },
+    {
+      "derivative_frame": "charged",
+      "first_nonzero": null,
+      "plane": [
+        0,
+        1
+      ],
+      "residual_nonzero_cells": 0
+    },
+    {
+      "derivative_frame": "unit",
+      "first_nonzero": [
+        0,
+        0,
+        0,
+        -192,
+        0
+      ],
+      "plane": [
+        0,
+        2
+      ],
+      "residual_nonzero_cells": 43008
+    },
+    {
+      "derivative_frame": "charged",
+      "first_nonzero": [
+        0,
+        0,
+        0,
+        64,
+        0
+      ],
+      "plane": [
+        0,
+        2
+      ],
+      "residual_nonzero_cells": 43008
+    }
+  ]
+}

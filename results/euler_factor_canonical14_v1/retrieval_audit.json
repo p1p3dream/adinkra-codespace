@@ -1,0 +1,83 @@
+{
+  "schema": "supersymmetry-certificate-retrieval-audit-v1",
+  "passed": true,
+  "report_sha256": "5e4f5d26def2fb73806851ab82943595bc390f9ba1195e8c2c022fcb2b71f03b",
+  "binary_sha256": "120eb71aa00516070a8ecfe4ea65ca8dc45c783b0fa21ed8ed7996b3139fd123",
+  "verified_artifacts": [
+    {
+      "path": "cuda/euler_factor_canonical14.cu",
+      "sha256": "566f160b5147c477ea39fe8afe3f65359f1838fdf95312ff47d11214abc586ba"
+    },
+    {
+      "path": "cuda/euler_factor_26.cu",
+      "sha256": "5723bafdc904863dc155158d0ee7a4ba8fa0ff7f574fbe303374c334ff9d431d"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/device_report.json",
+      "sha256": "1b9d6c9c2390efadd487ed72ed3b47f50ea5a82769c59d404c8012ff6f5c9bc4"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/device_report.json.bin",
+      "sha256": "feadcd8905a44e329fd7a405d8e01afa25bd593387a95381eb07e02de2542866"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/replay_report.json",
+      "sha256": "1b9d6c9c2390efadd487ed72ed3b47f50ea5a82769c59d404c8012ff6f5c9bc4"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/replay_report.json.bin",
+      "sha256": "feadcd8905a44e329fd7a405d8e01afa25bd593387a95381eb07e02de2542866"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/memcheck_report.json",
+      "sha256": "1b9d6c9c2390efadd487ed72ed3b47f50ea5a82769c59d404c8012ff6f5c9bc4"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/memcheck.log",
+      "sha256": "0d286a1907db7d3187cdaf1dbb12c524a82d180f7e1b578b84d3fcad3492c70e"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/solver_racecheck_report.json",
+      "sha256": "1b9d6c9c2390efadd487ed72ed3b47f50ea5a82769c59d404c8012ff6f5c9bc4"
+    },
+    {
+      "path": "results/euler_factor_canonical14_v1/solver_racecheck.log",
+      "sha256": "87a649acb8dcefc365d54c2e44e3b88907b09ce07b1233607ae414f1f645b9f5"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    }
+  ],
+  "sanitizer": [
+    {
+      "tool": "memcheck",
+      "log_sha256": "0d286a1907db7d3187cdaf1dbb12c524a82d180f7e1b578b84d3fcad3492c70e",
+      "report_sha256": "1b9d6c9c2390efadd487ed72ed3b47f50ea5a82769c59d404c8012ff6f5c9bc4",
+      "scope": "full replay"
+    },
+    {
+      "tool": "solver_racecheck",
+      "log_sha256": "87a649acb8dcefc365d54c2e44e3b88907b09ce07b1233607ae414f1f645b9f5",
+      "report_sha256": "1b9d6c9c2390efadd487ed72ed3b47f50ea5a82769c59d404c8012ff6f5c9bc4",
+      "scope": "Only factor26::solve, all three prime blocks and all 32768 sample rows. Not all kernels."
+    }
+  ],
+  "boundary": "Integrity and exact-replay audit. Mathematical scope remains the scope of each receipt and its accompanying proof."
+}

@@ -1,0 +1,453 @@
+{
+  "boundary_formula": "a in N_n iff q^(n-1)[(0,a_lift)] vanishes in coker(Phi)/q^n",
+  "input_sha256": {
+    "inverse_chart": "b864b7616a0d4fe72d67548486a8cffc228d357ec18c7b1560765aa7e5d96cf1",
+    "reach": "d52d97cfcfb54f9f6c05e4987b4938e4fb3ee5a979a7a18fe890a5acc7f2d37d",
+    "source_weights": "b908678c6f0c805e7e72326526d05bbb8a203f4cb90318e17176a2b57a40be4c",
+    "strict": "6cb42b85d266f02fc1812cb218c5f0a0d91f7d29c31b7b1c96471b3f7c1b8c65",
+    "supported_chart": "8df98241713a9f809201d90159c0d03ae41c87b5e484dbb5060a3c49e0c2ef01"
+  },
+  "max_forward_source_pole_in_t": 17,
+  "max_inverse_three_form_pole_in_t": 18,
+  "null_chart_linear_form_power": 17,
+  "null_homogeneous_degree_dimension": 5167525,
+  "schema": "11d-frozen-flat-gauge-vertex-bound-v1",
+  "scope": "Strict flat A3 image on exact mass shell and all powers of q. No computation of the remaining vertex defect or polynomial off-shell K.",
+  "smooth_flat_rank": 757202944,
+  "source_radical_support": [
+    {
+      "exact_flat_rank_on_smooth_shell": 262406144,
+      "grade": 23,
+      "maximum_forward_PBW_pole_in_t": 14,
+      "minimum_radical_degree": 10
+    },
+    {
+      "exact_flat_rank_on_smooth_shell": 322961408,
+      "grade": 25,
+      "maximum_forward_PBW_pole_in_t": 13,
+      "minimum_radical_degree": 11
+    },
+    {
+      "exact_flat_rank_on_smooth_shell": 140574720,
+      "grade": 27,
+      "maximum_forward_PBW_pole_in_t": 12,
+      "minimum_radical_degree": 12
+    },
+    {
+      "exact_flat_rank_on_smooth_shell": 28901376,
+      "grade": 29,
+      "maximum_forward_PBW_pole_in_t": 11,
+      "minimum_radical_degree": 13
+    },
+    {
+      "exact_flat_rank_on_smooth_shell": 2359296,
+      "grade": 31,
+      "maximum_forward_PBW_pole_in_t": 10,
+      "minimum_radical_degree": 14
+    }
+  ],
+  "toy_model": "Phi=(x,q^e), U=q; exact in k[x,q], not a frozen counterexample",
+  "toy_model_boundary_cases": [
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 1,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 2,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 3,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 4,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 5,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 6,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 7,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 8,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 9,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 10,
+      "precursor_origin_exponent": 1
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 1,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 2,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 3,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 4,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 5,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 6,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 7,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 8,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 9,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 10,
+      "precursor_origin_exponent": 2
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 1,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 2,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 3,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 4,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 5,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 6,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 7,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 8,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 9,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 10,
+      "precursor_origin_exponent": 3
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 1,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 2,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 3,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 4,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 5,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 6,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 7,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 8,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 9,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 10,
+      "precursor_origin_exponent": 4
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 1,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 2,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 3,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 4,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 5,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 6,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 7,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 8,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 9,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 10,
+      "precursor_origin_exponent": 5
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 1,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 2,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 3,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 4,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 5,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 6,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 7,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 8,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 9,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 10,
+      "precursor_origin_exponent": 6
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 1,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 2,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 3,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 4,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 5,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 6,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 7,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 8,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 9,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 10,
+      "precursor_origin_exponent": 7
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 1,
+      "precursor_origin_exponent": 8
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 2,
+      "precursor_origin_exponent": 8
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 3,
+      "precursor_origin_exponent": 8
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 4,
+      "precursor_origin_exponent": 8
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 5,
+      "precursor_origin_exponent": 8
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 6,
+      "precursor_origin_exponent": 8
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 7,
+      "precursor_origin_exponent": 8
+    },
+    {
+      "full_reduced_flat_module_lifts": false,
+      "normal_thickness": 8,
+      "precursor_origin_exponent": 8
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 9,
+      "precursor_origin_exponent": 8
+    },
+    {
+      "full_reduced_flat_module_lifts": true,
+      "normal_thickness": 10,
+      "precursor_origin_exponent": 8
+    }
+  ],
+  "vertex_ideal_power_annihilating_all_flat_lift_defects": 17
+}

@@ -1,0 +1,84 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-stream-rank.json": "1381305c0fab8be504e7cc3c5f14144f2795f7f8c936660480a325163633e31a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-inherited-two-row-preflight-v1.json": "9290f99f727635a64125a88784a0f48638f191dcee298f4fb70228f00c507154",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-source-guided-preflight-v1.json": "ae29fe9abe1e79ea5c55a8008ecf4ab3be1bd53a12cc1ff7e078cd3cf7225827",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-five-row-independent-binder-v1.json": "fe2dc96a121bab921982eac8d722294de828013194aa52d1b71dda63de35e7a7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-five-row-necessary-binder-v1.json": "a31232d4f7e778f906190de5ef87db06061859ad45acd428593be24f6bcf8da5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-remaining-height-independent-inventory-v2.json": "db78ea6a163e8fa0fc7064919ad6976540a065e7009b9edcd90aff8d5c788d8d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-dual-target-preflight.json": "397a4e1cd7ef6c056e496cdc9d9f16ef469f328cb7fdee619361b28723234dd8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-00010-copies.json": "42cf1f9bb62e9b2dcbcc4f2cff321e4f5f0df5670495e2f8a6392a9f34a27d85"
+  },
+  "branches": {
+    "minus": {
+      "A_only_line_dimension": 1,
+      "A_only_line_nonnull_image": [
+        "-475255839722709375/972647312",
+        "-238934856757843125/486323656",
+        "-165391875"
+      ],
+      "archived_inherited_row_values": [
+        {
+          "input": 2452,
+          "output": 1641,
+          "value": "0"
+        },
+        {
+          "input": 27031,
+          "output": 5739,
+          "value": "0"
+        },
+        {
+          "input": 54817,
+          "output": 26898,
+          "value": "0"
+        },
+        {
+          "input": 5737,
+          "output": 5739,
+          "value": "0"
+        }
+      ],
+      "h10_satisfying_isolated_dimension": 10,
+      "h12_candidate_coordinate_rank": 10,
+      "nonA_coordinate_rank": 9
+    },
+    "plus": {
+      "A_only_line_dimension": 1,
+      "A_only_line_nonnull_image": [
+        "-2431199177611875/5577208",
+        "-4929420760171875/11154416",
+        "-1000796422539375/1593488"
+      ],
+      "archived_inherited_row_values": [
+        {
+          "input": 2452,
+          "output": 1641,
+          "value": "0"
+        },
+        {
+          "input": 27031,
+          "output": 5739,
+          "value": "0"
+        },
+        {
+          "input": 54817,
+          "output": 26898,
+          "value": "0"
+        },
+        {
+          "input": 5737,
+          "output": 5739,
+          "value": "0"
+        }
+      ],
+      "h10_satisfying_isolated_dimension": 10,
+      "h12_candidate_coordinate_rank": 10,
+      "nonA_coordinate_rank": 9
+    }
+  },
+  "h12_candidate_blocks": 21,
+  "passed": true,
+  "schema": "p06-grade10-h12-source-guided-independent-audit-v1",
+  "scope": "Independent exact 10D h10-satisfying source-side projection and A-only nonnull line. All four archived inherited h12 target rows vanish on that line after geometric copy2 factor -8, so those rows cannot by themselves eliminate the residual Fhat image. This is a source/target preflight only: actual filtered h12 jets, full target map and ambient h11 correction remain untested."
+}

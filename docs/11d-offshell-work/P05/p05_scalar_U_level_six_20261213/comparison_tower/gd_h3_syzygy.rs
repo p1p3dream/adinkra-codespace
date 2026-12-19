@@ -1,0 +1,114 @@
+include!("gd_linear.rs");
+fn swap(x: usize, i: usize) -> (usize, i64) {
+    let mut p = x;
+    let mut m = 0;
+    let mut a = 1;
+    while p != 0 {
+        let t = p.trailing_zeros() as usize;
+        p &= p - 1;
+        let u = match t >> i & 3 {
+            1 => {
+                a *= -1;
+                t ^ (3 << i)
+            }
+            2 => t ^ (3 << i),
+            _ => t,
+        };
+        a *= s(m >> u);
+        m |= 1 << u;
+    }
+    (m, a)
+}
+fn main() {
+    let mut ar = std::env::args().skip(1);
+    let k: i8 = ar.next().unwrap().parse().unwrap();
+    let h: usize = ar.next().unwrap().parse().unwrap();
+    let name = ar.next().unwrap();
+    assert!(!std::path::Path::new(&name).exists());
+    assert!([1, 3].contains(&k) && h < 2);
+    let mut w = [-4i8; 5];
+    assert_eq!(h, 0);
+    w[0] += 2 * k;
+    let r = [0, 6, 7, 8, 9];
+    let mut left = Map::<(usize, W), Vec<usize>>::new();
+    for x in 0..65536usize {
+        left.entry((x.count_ones() as usize, ext(x)))
+            .or_default()
+            .push(x)
+    }
+    let mut blocks = Map::new();
+    for y in 0..65536usize {
+        let l = y.count_ones() as usize;
+        if l > 10 {
+            continue;
+        }
+        let a = add(w, ext(y << 16).map(|v| -v));
+        if let Some(xs) = left.get(&(10 - l, a)) {
+            for &x in xs {
+                blocks.insert(x | (y << 16), false);
+            }
+        }
+    }
+    let mut cols = vec![];
+    let mut bank = Map::<usize, V>::new();
+    for x in blocks.keys().copied().collect::<Vec<_>>() {
+        if blocks[&x] {
+            continue;
+        }
+        let mut f = V::from([(x, 1)]);
+        let mut ok = true;
+        let mut q = vec![x];
+        while let Some(y) = q.pop() {
+            *blocks.get_mut(&y).unwrap() = true;
+            for j in 1 + h..4 {
+                let (z, n) = swap(y, j);
+                let v = f[&y] * n;
+                if let Some(&c) = f.get(&z) {
+                    if c != v {
+                        ok = false
+                    }
+                } else {
+                    f.insert(z, v);
+                    q.push(z)
+                }
+            }
+        }
+        if ok {
+            cols.push(x);
+            bank.insert(x, f);
+        }
+    }
+    println!(
+        "d10 k{k} h{h} weight {w:?} raw {} orbits {}",
+        blocks.len(),
+        cols.len()
+    );
+    let (b, cost) = sparse(&cols, |i, j| apply(&bank[&i], |m| tr(m, r[j], None)));
+    println!("work {cost} nullity {}", b.len());
+    assert_eq!(b.len(), if k == 1 { 1 } else { 6 });
+    let mut joint = Frame::default();
+    let mut gg = Frame::default();
+    let mut file = std::io::BufWriter::new(std::fs::File::create_new(&name).unwrap());
+    use std::io::Write;
+    for (i, c) in b.iter().enumerate() {
+        let v = apply(c, |x| bank[&x].clone());
+        for &j in &r {
+            assert!(apply(&v, |m| tr(m, j, None)).is_empty())
+        }
+        for (&x, &n) in &v {
+            write!(&mut file, "{x}:{n} ").unwrap()
+        }
+        writeln!(&mut file).unwrap();
+        let z = apply(&v, |x| diff(x, 31, None));
+        gg.push(
+            z.iter()
+                .filter(|(m, _)| **m >> 40 != 0)
+                .map(|(&x, &n)| (x, n))
+                .collect(),
+            i,
+        );
+        joint.push(z, i);
+    }
+    file.flush().unwrap();
+    println!("unused {} next rank {}", gg.0.len(), joint.0.len());
+}

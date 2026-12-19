@@ -1,0 +1,42 @@
+{
+  "boundary": "The dual-coordinate metric/index bridge to an allowed auxiliary gauge map, gauge-parameter types, chain composition, other auxiliary irreps, gauge-for-gauge and full closure remain untested.",
+  "candidate_solution_sha256": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+  "checked_cells": 247808,
+  "consequence": "A gauge-inert auxiliary vector fails descent. The two output families have exact coordinate factorization through a scalar bilinear and an antisymmetric two-form bilinear. This is not yet a compatible gauge-lift construction.",
+  "first_copy0": [
+    0,
+    0,
+    0,
+    17,
+    1
+  ],
+  "first_copy1": [
+    0,
+    0,
+    1,
+    17,
+    1
+  ],
+  "gamma_source_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "identity_copy0": "X0 K_psi(p) at dual-vector coordinate j = eta_j p_j lambda_0, where lambda_0[beta,s]=C[beta,s] and stored K_psi uses components p_j without an eta factor",
+  "identity_copy1": "X1 K_psi(p) at dual-vector coordinate j = sum_v p_v lambda_2[v,j], where lambda_2[v,j;beta,s]=(C Gamma_v Gamma_j)[beta,s] for v != j and is antisymmetric",
+  "mismatches": 0,
+  "nonzero_cells": 3872,
+  "one_cell_mutation": {
+    "cell": [
+      0,
+      0,
+      1,
+      17
+    ],
+    "copy": 1,
+    "delta": 1,
+    "mismatches_after_mutation": 1
+  },
+  "passed": true,
+  "schema": "direct-splitting-p04-aux-form1-gauge-factorization-v2",
+  "script_sha256": "3e2d1a3a8c9dc29d1d00eaadd099a37ea45e9c1a4de17837651e3d1182f4f577",
+  "supersedes": "The v1 numerical identities remain correct, but its phrase lower-gradient for copy0 was incorrect under the stored K_psi(p)_a=p_a convention.",
+  "twoform_antisymmetry_checks": 3520,
+  "twoform_antisymmetry_mismatches": 0
+}

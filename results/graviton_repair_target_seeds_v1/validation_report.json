@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 4.298906067968346,
+      "report_sha256": "56b0c4d818ab55da2ecd91ae3fbeeac0d561c5f2e7a8a5c979a2a7f4f873b91a",
+      "log_sha256": "e8908d1ab3c9e946a9e3266ca7ea2fc7ea5543d48d77c0a5503d5b7668de2625",
+      "payload_sha256": "82d35901dc77cfda838a914874f757d88ba40cca61fe282415cb4aee8707c025",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "raising_bad": 0,
+        "gather_bad": 0,
+        "constructed": 16,
+        "exported_seeds": 12,
+        "raising_checks": 1714788,
+        "contraction_checks": 24474,
+        "mutation_terms": 53,
+        "max_abs": 12600,
+        "new_kernel_rank": 51,
+        "new_kernel_columns": 52,
+        "source_intertwiners_joined": false,
+        "constraint_kernel_conditions_solved": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.9719347380450927,
+      "report_sha256": "56b0c4d818ab55da2ecd91ae3fbeeac0d561c5f2e7a8a5c979a2a7f4f873b91a",
+      "log_sha256": "e8908d1ab3c9e946a9e3266ca7ea2fc7ea5543d48d77c0a5503d5b7668de2625",
+      "payload_sha256": "82d35901dc77cfda838a914874f757d88ba40cca61fe282415cb4aee8707c025",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "raising_bad": 0,
+        "gather_bad": 0,
+        "constructed": 16,
+        "exported_seeds": 12,
+        "raising_checks": 1714788,
+        "contraction_checks": 24474,
+        "mutation_terms": 53,
+        "max_abs": 12600,
+        "new_kernel_rank": 51,
+        "new_kernel_columns": 52,
+        "source_intertwiners_joined": false,
+        "constraint_kernel_conditions_solved": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.37583052297122777,
+      "report_sha256": "56b0c4d818ab55da2ecd91ae3fbeeac0d561c5f2e7a8a5c979a2a7f4f873b91a",
+      "log_sha256": "774c402158e0d0370e635b9f59372c9e5333d48def5a43fdfafa14aeeaff9b30",
+      "payload_sha256": "82d35901dc77cfda838a914874f757d88ba40cca61fe282415cb4aee8707c025",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "raising_bad": 0,
+        "gather_bad": 0,
+        "constructed": 16,
+        "exported_seeds": 12,
+        "raising_checks": 1714788,
+        "contraction_checks": 24474,
+        "mutation_terms": 53,
+        "max_abs": 12600,
+        "new_kernel_rank": 51,
+        "new_kernel_columns": 52,
+        "source_intertwiners_joined": false,
+        "constraint_kernel_conditions_solved": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.37177397299092263,
+      "report_sha256": "56b0c4d818ab55da2ecd91ae3fbeeac0d561c5f2e7a8a5c979a2a7f4f873b91a",
+      "log_sha256": "774c402158e0d0370e635b9f59372c9e5333d48def5a43fdfafa14aeeaff9b30",
+      "payload_sha256": "82d35901dc77cfda838a914874f757d88ba40cca61fe282415cb4aee8707c025",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "raising_bad": 0,
+        "gather_bad": 0,
+        "constructed": 16,
+        "exported_seeds": 12,
+        "raising_checks": 1714788,
+        "contraction_checks": 24474,
+        "mutation_terms": 53,
+        "max_abs": 12600,
+        "new_kernel_rank": 51,
+        "new_kernel_columns": 52,
+        "source_intertwiners_joined": false,
+        "constraint_kernel_conditions_solved": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/graviton_repair_target_seeds_v1.cu": "251bae1f902f8acd88da0eb5803bb2868ff5c46e0dc6fa6c55ea356f33b047ae",
+    "results/graviton_repair_target_seeds_v1/probe": "7a93b9a4b8bc0d9d2d3537acc890097132b598ad356c8510d4a7df36be3061f4",
+    "scripts/run_graviton_repair_target_seeds_v1.py": "de67b8064d22b78abc7c3b016441cc571e3da38d359bf843da017f1970e80ceb",
+    "data/eleven_dimensional_spinor_bridge/level12_02000_highest_weight_kernel_1.i16le": "9a710c509cfb011993ad9fc61f4df8819412a0afb6be32bd14574f7dbcbe619f",
+    "data/eleven_dimensional_spinor_bridge/level12_02000_highest_weight_kernel_2.i16le": "0b230e7a6ce099653d93cd9fb80b67eb4d6340626fec8caccdeaa84089c804ad",
+    "data/eleven_dimensional_spinor_bridge/level12_40000_highest_weight_kernel.i16le": "8d53deee4109315fec26ff5e928822fa18a4ca5cf687ec5a918daf44560d5518",
+    "data/eleven_dimensional_spinor_bridge/level12_31000_highest_weight_kernel.i16le": "fefad0548df0d13ad9160befd382158873d5d8b24b78c794b4763222390b94da",
+    "results/graviton_homogeneous_repair_inventory_v1/sealed_report.json": "b7ee428915c785511ab01d89c345843869d719239e50d2780f99f1d3ca71d25c",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "graviton_repair_target_seeds_verified": true,
+  "constraint_kernel_conditions_solved": false,
+  "irreducibility_proved": false
+}

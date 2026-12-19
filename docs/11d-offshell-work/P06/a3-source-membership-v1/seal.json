@@ -1,0 +1,49 @@
+{
+  "binary_sha256": "445c06537e2949c4f7a74635779b17da4bc32d671facd669a34cb5c4f0fc3ca9",
+  "combined_minor": [
+    "-1052117434368000",
+    "-1052117434368000"
+  ],
+  "combined_rank": [
+    2,
+    2
+  ],
+  "gpu": "RTX 4090",
+  "gpu_lock": "results/scalar_source_certificate_queue/queue.lock",
+  "host": "stonkbot",
+  "operator_rank": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "report_hashes": {
+    "memcheck": "e13b3bc3d82caf1937cbe2c434e7736b0c5712acfa1120e05fef1785811c4081",
+    "normal": "e13b3bc3d82caf1937cbe2c434e7736b0c5712acfa1120e05fef1785811c4081",
+    "replay": "e13b3bc3d82caf1937cbe2c434e7736b0c5712acfa1120e05fef1785811c4081",
+    "synccheck": "e13b3bc3d82caf1937cbe2c434e7736b0c5712acfa1120e05fef1785811c4081"
+  },
+  "sanitizer_errors": {
+    "memcheck": 0,
+    "synccheck": 0
+  },
+  "schema": "p06-a3-source-membership-seal-v1",
+  "scope": "Exact nonnull p=z source-membership exclusion for constant linear combinations of two undressed theta16 A3 source embeddings only; no momentum-dressed corrections or null physical claim.",
+  "source_hashes": {
+    "cuda/p06_a3_rank120_gauge_highest_v1.cu": "8f3487312e1835a1b3b6e45f88c341382ff7ce83c05816e7a2c735520dc0c950",
+    "cuda/p06_a3_source_membership_v1.cu": "b1fcc5511cc891902d0da533f4f4da2b93167523158f965041b1d308989589e7",
+    "cuda/primitive_degree16_scalar.cu": "7c3bd5ff639f09f9fb70893cf4883a39a25bd16c8bfc1aab3a5bd722bd606050",
+    "cuda/primitive_scalar_pbw_rectangular_v1.cuh": "f48fc86df00d9e459d6848421e53014a74fc942b37c839823718d9dd0f9a1680",
+    "docs/11d-offshell-work/P06/actual-image-a3-gauge-highest-two-copy.bin": "8c1a25df77c2a8349dea0a1eb1e4e404447f81546a5bd52977f1d49353e4ad1b",
+    "docs/11d-offshell-work/P06/actual-image-a3-source-membership-negative-20261031.md": "42b306ed3a0d3fb320146a9d9a4fa803e072624156786e4014028f63a68d4718",
+    "docs/11d-offshell-work/P06/actual-image-a3-transverse-highest-two-copy.bin": "76ba1377526add35443c97be88a08ca803b402d76609dbe58f0583e2e430c747",
+    "results/momentum_quartic_scalar_spectrum_v1/device.json.bin": "3458b4f558c1b1b3574b7c168b83446849e71e92f3c131cf2339564ab81c4d99",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  }
+}

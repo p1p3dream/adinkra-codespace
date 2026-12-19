@@ -1,0 +1,117 @@
+{
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/theta6_intertwiners.json.gz": "66009129744df14b0f1079c7df5021cd066b042234ebe5c5378f5f0a2f6de7ca",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_l_two_coordinate.json": "53b31f0f02706ea04121c376e4580476ad43c8229ef596b3d70ea053424d3302",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_lowering.json": "3115bbf9b3e52ac6ae87b28222156e6780daaa2a4a8d3fe7faca92d99093fd9e",
+    "results/direct_splitting_fourform330_d1_20261031/theta6_selected_kernel.json": "f29a2293a3eaf2ddf68ead106d72387192c83ffc7c1d167ca16f878e01778e79",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_exact_separator.json": "be54bc07a701d23563164eeb8a21aea6f87ffdc55021869452688971cd4a320c",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_exact_separator_independent_audit.json": "9511e5c3c42772b8124adbe4d70f8ff57d83b80817b106c42cd3bf4c96988fbd",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_second_separator_independent_audit.json": "6c68528370fcd9b42a45c7ebafeddab274d3d0bc20683652d965b0c7c3a31c41",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_second_separator_theta6_kernel.json": "6005027237510be799ce9df66dae273c8ebf5dfeb3b041a54d21630245f7c056",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_separator_theta6_kernel.json": "2d3b27d69f0ccbdd1de01cbe4822ce90891814d5d986dbf52363496bad1ee96a",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_two_scalar_separators.json": "411948bc68bd1be876db8a7d2165426b1616d741c171c92001ff0e3b9fc4613c"
+  },
+  "passed": true,
+  "results": [
+    {
+      "dual_contraction_terms": 2466,
+      "dual_source_support": 2466,
+      "kernel_responses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        358883751758779610947584,
+        332020654156087182366474240,
+        26240208499248779505254400,
+        -475923030704272869105991680,
+        190427461417904357154816,
+        -441342166230300048470507520,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maximum_absolute_scaled_accumulator_bound": 3179202035004822469637888,
+      "maximum_scaled_term": 230490280997843946877440,
+      "scalar_coefficients": [
+        [
+          470869199954385984,
+          1
+        ],
+        [
+          462790244140008192,
+          1
+        ]
+      ],
+      "scalar_pivot_indices": [
+        13,
+        14
+      ],
+      "separator": "first",
+      "theta6_source_columns": 105
+    },
+    {
+      "dual_contraction_terms": 2514,
+      "dual_source_support": 2514,
+      "kernel_responses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -219932244138510044312371200,
+        2114733116716442733772800,
+        499077015545080485170380800,
+        -422946623343288546754560,
+        219932244138510044312371200,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maximum_absolute_scaled_accumulator_bound": 38114662558373170423921920,
+      "maximum_scaled_term": 2831403694945478935265280,
+      "scalar_coefficients": [
+        [
+          -1517112256597539840,
+          1
+        ],
+        [
+          1517112256597539840,
+          1
+        ]
+      ],
+      "scalar_pivot_indices": [
+        13,
+        14
+      ],
+      "separator": "second",
+      "theta6_source_columns": 105
+    }
+  ],
+  "scalar_relation_determinant": [
+    1416466186123650940143274296823971840,
+    1
+  ],
+  "schema": "direct-splitting-fourform330-320-theta8-two-separator-pullback-independent-audit-v1",
+  "scope": "Exact two-separator pullback through null momentum onto all105 original theta-six transport columns and 23 selected symbol-kernel vectors, then independent 2D scalar-coordinate comparison. This proves scoped first-lift obstruction for scalar-retaining theta-six-leading sources at p=0 only; no C_sigma, Fhat or higher-leading conclusion."
+}

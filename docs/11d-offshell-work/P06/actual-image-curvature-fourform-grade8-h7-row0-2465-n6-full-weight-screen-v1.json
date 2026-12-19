@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "44x128",
+      "target_weight_columns_scanned_until_first_hit": 57415,
+      "unit_input": 0,
+      "unit_output": 2465
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "84x128",
+      "target_weight_columns_scanned_until_first_hit": 110271,
+      "unit_input": 0,
+      "unit_output": 2465
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x44",
+      "target_weight_columns_scanned_until_first_hit": 57415,
+      "unit_input": 0,
+      "unit_output": 2465
+    },
+    {
+      "first_nonzero_raw_weight_basis": null,
+      "sector": "128x84",
+      "target_weight_columns_scanned_until_first_hit": 110271,
+      "unit_input": 0,
+      "unit_output": 2465
+    }
+  ],
+  "full_raw_target_weight_basis_zero": true,
+  "input_sha256": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/physical_null_graviton_arrow_v1/device_report.json.bin": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378",
+    "scripts/offshell11/p06_grade8_h7_row0_2465_n6_full_weight_screen_v1.py": "47811a0bac4ee9f8a905e665cae3d821a355fd9873a6d1d97daaa1f570bb711c"
+  },
+  "max_columns_per_sector": 110271,
+  "passed": true,
+  "row": [
+    0,
+    2465
+  ],
+  "schema": "p06-grade8-h7-row0-2465-n6-full-weight-screen-v1",
+  "scope": "Complete exact target-weight raw ambient N6 screen at grade8 h7 row 0 to 2465 if full_raw_target_weight_basis_zero is true. This alone does not certify N4, N2, N0 correction cleanliness or selector rank."
+}

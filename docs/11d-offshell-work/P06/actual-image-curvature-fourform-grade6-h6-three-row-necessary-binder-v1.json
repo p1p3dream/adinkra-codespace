@@ -1,0 +1,84 @@
+{
+  "branches": {
+    "minus": {
+      "C_rank_three_on_untouched_26_columns": {
+        "1000003": 3,
+        "1000033": 3,
+        "1000037": 3
+      },
+      "selected_necessary_dimension": 40,
+      "selected_necessary_rank": 16,
+      "three_prime_joint_ranks": {
+        "1000003": 16,
+        "1000033": 16,
+        "1000037": 16
+      }
+    },
+    "plus": {
+      "C_rank_three_on_untouched_26_columns": {
+        "1000003": 3,
+        "1000033": 3,
+        "1000037": 3
+      },
+      "selected_necessary_dimension": 40,
+      "selected_necessary_rank": 16,
+      "three_prime_joint_ranks": {
+        "1000003": 16,
+        "1000033": 16,
+        "1000037": 16
+      }
+    }
+  },
+  "complete_ambient_h5_correction": "N5+sN3+s^2N1",
+  "h6_active_source_indices": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    44,
+    45,
+    46,
+    47,
+    52
+  ],
+  "h6_three_by_three_minor_first_indices_5_6_7": "781452554989683067694551746478080000",
+  "h6_three_row_ranks": {
+    "1000003": 3,
+    "1000033": 3,
+    "1000037": 3
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-full56-allcharge-remote-rank-v1.json": "c0e9293127a2866b2a4fb7d1d99d22fda9d3f2eaa281c7f334b89632208d943d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h2-four-row-necessary-binder-v1.json": "ac5ea5fa419a0a7054695b27ebea117c75c25fb0ae49d9a7ac0129faa247d81a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h4-six-row-necessary-binder-v1.json": "49fcc9ddca4a45fc118c03f52cf77f9561d606c25855785df4f078b1d6cabf6a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h6-first-jets-v1.json": "7b50292ae88efa5d25f4479cddb57456a47f3c97f5fd44d50af5c5dfbfc63fd4",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h6-three-reuse-dual-independent-v1.json": "944caa5d3da000c6343ee5bfd2cecbe6663508937c2465881472ab2fda69ffa6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h6-three-reuse-forward-v1.json": "50b713dd3e841da3a910742a6f5411ec34ef424099bb84968021cd91849e43bd"
+  },
+  "literal_rows": [
+    [
+      54817,
+      26898
+    ],
+    [
+      6169,
+      5739
+    ],
+    [
+      46241,
+      27058
+    ]
+  ],
+  "passed": true,
+  "schema": "p06-grade6-h6-three-row-necessary-binder-v1",
+  "scope": "Three independently correction-clean h6 literal rows give three exact necessary source relations, checked by both forward and dual calculations. Together with C_sigma, h2 and six selected h4 rows, the selected rank is 16/56 in both branches. This is not the complete h6 selector or grade-six parent exclusion.",
+  "source_channels": 56
+}

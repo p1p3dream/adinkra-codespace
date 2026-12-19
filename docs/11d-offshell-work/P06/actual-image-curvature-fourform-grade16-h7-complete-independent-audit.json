@@ -1,0 +1,50 @@
+{
+  "branch_results": {
+    "minus": {
+      "exact_determinant": 6699623002957665229848182784000,
+      "necessary_source_kernel_dimension": 0,
+      "two_by_two_target_matrix": [
+        [
+          -55071571230720,
+          -32782317531955200
+        ],
+        [
+          -100316474818560,
+          -181368159849676800
+        ]
+      ]
+    },
+    "plus": {
+      "exact_determinant": 7029809299570744809599533056000,
+      "necessary_source_kernel_dimension": 0,
+      "two_by_two_target_matrix": [
+        [
+          -55071571230720,
+          -34991521490534400
+        ],
+        [
+          -100316474818560,
+          -191387954774016000
+        ]
+      ]
+    }
+  },
+  "complete_ambient_N6_raw_weight_row_zero_both": true,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-independent-audit.json": "3c62337484388019bc1c9def39eee1f938055d9a5d38ea09d8f792f70ba85000",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h3-three-row-independent-audit.json": "ec7aeb5b702b43b7c661cd7d49e7010e83e48dddc24767f97b771c7a297f8ad0",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h5-complete-independent-audit.json": "a239a71fb11852ff21639e74c0e7bafa38708da859ba5244f34f554e4d6bf61a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-complete-ambient-two-row-candidate.json": "8c9502e1a0ba2f236ffadcdac2fa5c6a3842a3139a9e9fbcddca768ddb9f3b5b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-n6-full-independent-audit.json": "8a25211d325272c114adc366ed0d6e5dba2ec4651ec9be253a354dda06d5e87b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-n6-weight-independent-audit.json": "434bbd48748ed3477f88d03456c4045faf32de09da9628b486e4f7880daa411a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-h7-q1extra-independent-audit.json": "101ef9267a30725bf389500f907de5c7422cd05c9e1599195062e7cacd2b1eed",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q4-h1-independent-audit.json": "974f3826b384f0c1952c104d49d5571b47a772843155e0a2a5d7165a8d2fce04",
+    "docs/11d-offshell-work/P06/actual-image-selector-n6-radial-wedge-independent-audit.json": "3afacfdbc2551e5568d787fb0b8ea89bf0d33865b7ad197f2c34e398fee4cac0"
+  },
+  "passed": true,
+  "primary_sha256": "8c9502e1a0ba2f236ffadcdac2fa5c6a3842a3139a9e9fbcddca768ddb9f3b5b",
+  "schema": "p06-grade16-h7-complete-independent-audit-v1",
+  "scope": "Independent full N6 raw target-weight zero replay on both h7 rows, exact PBW row support and positive unrestricted controls, W6 720-permutation normalization, and independent h1/h3/h5 plus q1-extra target binders. The 2\u00d72 h7 target determinants eliminate the two remaining constrained source directions in the complete strict homogeneous grade16 regular-G4 family by a necessary first-selector row. No mixed-grade, pole, image-only, changed-parent or off-shell conclusion.",
+  "strict_homogeneous_grade16_regular_G4_selected_selector_kernel_zero": true,
+  "valid_offshell_or_changed_parent_inference": false
+}

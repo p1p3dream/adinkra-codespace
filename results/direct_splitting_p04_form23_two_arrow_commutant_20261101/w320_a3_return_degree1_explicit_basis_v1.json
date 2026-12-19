@@ -1,0 +1,52 @@
+{
+  "completeness": "Both displayed tensors are Lorentz equivariant and degree one in momentum. Their nonzero 2x2 minor proves independence on the spatial W320 output. The independently proved spatial quotient dimension two makes them a complete basis of that quotient, modulo the pure p-wedge channel.",
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_a3_return_degree1_spatial_kernel_v1.json": "2c16bf1b65d7dcefe663df8a00527c117ae805550cac827fb8bf4ecf030846b4",
+    "scripts/offshell11/direct_p04_w320_a3_return_degree1_explicit_basis_v1.py": "3cb6fdfcf70f9180e4758363a346002df41570c20580fa7b8be7a03e1bae7a50",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "momentum": "e0",
+  "passed": true,
+  "projector_scale": 11,
+  "return_basis": [
+    "R_interior: sum_{u in J} (-1)^position eta[u] (C Gamma_{J\\u} Gamma_p)_{spin,charge} W_u, with J an ordered three-form triple",
+    "R_contraction: (C Gamma_J)_{spin,charge} (p dot W), at p=e0 represented by W_0 up to an overall metric sign"
+  ],
+  "schema": "direct-p04-w320-a3-return-degree1-explicit-basis-v1",
+  "scope": "Explicit basis of the spatially active degree-one W320-to-A3 return space at nonnull momentum. No auxiliary-to-W320 source, gauge descent or closure equation is solved.",
+  "two_by_two_determinant": -77,
+  "witnesses": [
+    {
+      "W320_input": [
+        0,
+        1
+      ],
+      "charge": 0,
+      "eleven_times_projected_return_pair": [
+        3,
+        -10
+      ],
+      "spatial_A3_triple": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "W320_input": [
+        1,
+        1
+      ],
+      "charge": 0,
+      "eleven_times_projected_return_pair": [
+        -8,
+        1
+      ],
+      "spatial_A3_triple": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Screen grade8 h3 input0 to output386 on complete raw N2 target-weight basis."""
+from __future__ import annotations
+
+import hashlib
+import itertools
+import json
+import struct
+from collections import defaultdict
+from fractions import Fraction
+from pathlib import Path
+
+import numpy as np
+
+import p06_grade24_h3_type768_highest_gate as spin
+import p06_grade24_h3_type768_physical_source as physical
+import p06_selector_split_to_unit_physical_adapter_audit as adapter
+import p06_selector_n1_128_live_total768_unit_rows as inverse_api
+import p06_selector_n1_44_left576_128_source_screen as metric_api
+import p06_selector_split_to_unit_fock_adapter as rotor_api
+import vector_grade14_transverse_scalar_coordinate_charge_dual as split
+
+ROOT=Path(__file__).resolve().parents[2]
+BASE=ROOT/'docs/11d-offshell-work/P06'
+OUT=BASE/'actual-image-curvature-fourform-grade8-h5-input0-output386-n2-raw-screen-v1.json'
+CHAR=BASE/'actual-image-selector-n2-ambient-total768-independent-character.json'
+TARGET=(3,3,3,1)
+ZERO=(Fraction(0),Fraction(0))
+
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def add(x,y):return x[0]+y[0],x[1]+y[1]
+def mul(x,y):return x[0]*y[0]-x[1]*y[1],x[0]*y[1]+x[1]*y[0]
+def scale(x,k):return x[0]*k,x[1]*k
+
+def invert_sign(items):
+    return -1 if sum(items[i]>items[j] for i in range(len(items)) for j in range(i+1,len(items)))%2 else 1
+
+def weight(kind,shape,radial):
+    left_shape,right_shape=shape
+    if kind[0]=='128':left=(left_shape[0],);leftspin=left_shape[1]
+    else:left=left_shape;leftspin=None
+    if kind[1]=='128':right=(right_shape[0],);rightspin=right_shape[1]
+    else:right=right_shape;rightspin=None
+    return tuple(sum(spin.vw(v)[i] for v in (*left,*right))
+                 +sum(spin.sw(s)[i] for s in radial)
+                 +(spin.sw(leftspin)[i] if leftspin is not None else 0)
+                 +(spin.sw(rightspin)[i] if rightspin is not None else 0)
+                 for i in range(4))
+
+def main():
+    assert json.loads(CHAR.read_text())['total_multiplicity']==64
+    phase=json.loads((BASE/'actual-image-curvature-fourform-grade24-h3-type768-highest.json').read_text())['abstract_spinor_phase_from_physical']
+    invflat=np.array(struct.unpack_from('<2048q',physical.JOIN.read_bytes(),176),dtype=np.int64).reshape(32,32,2)
+    spin_inverse=invflat[:,:,0]+1j*invflat[:,:,1]
+    _,join=split.read_join()
+    rotor=rotor_api.load_h()
+    triples={t:i for i,t in enumerate(itertools.combinations(range(9),3))}
+    pairs=metric_api.pair_index()
+    def physical_values(kind,shape):
+        if kind=='84':
+            result=defaultdict(complex)
+            for choices in itertools.product(*(physical.vector_numerators(v) for v in shape)):
+                axes=[v for v,_ in choices]
+                if len(set(axes))<3:continue
+                coeff=invert_sign(axes)
+                for _,x in choices:coeff*=x
+                result[44+triples[tuple(sorted(axes))]]+=coeff
+            return {i:physical.gaussian(x) for i,x in result.items() if x}
+        if kind=='44':
+            result=defaultdict(complex)
+            for (a,x),(b,y) in itertools.product(*(physical.vector_numerators(v) for v in shape)):
+                key=tuple(sorted((a,b)))
+                if 0<=key[0]<=key[1]<9 and key in pairs:
+                    result[pairs[key]]+=(2 if a==b else 1)*x*y
+            return {i:physical.gaussian(x) for i,x in result.items() if x}
+        v,a=shape;result=defaultdict(complex)
+        for j,x in physical.vector_numerators(v):
+            if j>=8:continue
+            for alpha in range(16):
+                z=spin_inverse[16+alpha,a]
+                if z:result[128+j*16+alpha]+=phase[a]*x*z
+        return {i:physical.gaussian(x) for i,x in result.items() if x}
+    shapes={'44':list(itertools.combinations_with_replacement(range(9),2)),
+            '84':list(itertools.combinations(range(9),3)),
+            '128':list(itertools.product(range(9),range(16)))}
+    rows=[(0,386,-1)]
+    summaries=[]
+    for unit_input,unit_output,partner in rows:
+        inv=inverse_api.inverse_phys(unit_input,rotor)
+        basis_cache={};left_cache={};right_cache={};functional_cache={}
+        def basis_row(a,R):
+            key=(a,R)
+            if key not in basis_cache:
+                basis=adapter.physical_basis(a,R,rotor)
+                basis_cache[key]=660*basis.get(unit_output,0)
+            return basis_cache[key]
+        def left_row(l,R):
+            key=(l,R)
+            if key not in left_cache:
+                acc=ZERO
+                for a,z in join[l].items():
+                    b=basis_row(a,R)
+                    if b:acc=add(acc,scale(z,b))
+                left_cache[key]=acc
+            return left_cache[key]
+        def right_row(r,a):
+            key=(r,a)
+            if key not in right_cache:
+                z=join[r].get(a^255,(0,0))
+                right_cache[key]=scale(z,-1 if (a&0xaa).bit_count()%2 else 1)
+            return right_cache[key]
+        def functional(pair,l,r):
+            key=(pair,l,r)
+            if key not in functional_cache:
+                acc=ZERO
+                for (a,R),coefficient in inv.items():
+                    s1,R1=split.prime_act(pair[1],R)
+                    s2,R2=split.prime_act(pair[0],R1) if s1 else (0,R)
+                    t1,T1=split.prime_act(pair[0],R)
+                    t2,T2=split.prime_act(pair[1],T1) if t1 else (0,R)
+                    assert not (s1*s2 and t1*t2) or R2==T2
+                    step=Fraction(s1*s2-t1*t2,2)
+                    if not step:continue
+                    Rout=R2 if s1*s2 else T2
+                    y=right_row(r,a);z=left_row(l,Rout)
+                    if y!=ZERO and z!=ZERO:
+                        acc=add(acc,scale(mul(y,z),coefficient*step))
+                functional_cache[key]=acc
+            return functional_cache[key]
+        for left_type,right_type in [('44','128'),('84','128'),('128','44'),('128','84')]:
+            sector=(left_type,right_type);scanned=0;witness=None
+            for left in shapes[left_type]:
+                if witness:break
+                for pair in itertools.combinations(range(16),2):
+                    if witness:break
+                    for right in shapes[right_type]:
+                        if weight(sector,(left,right),pair)!=TARGET:continue
+                        scanned+=1
+                        lp=physical_values(left_type,left);rp=physical_values(right_type,right)
+                        acc=ZERO
+                        for l,x in lp.items():
+                            for r,y in rp.items():
+                                acc=add(acc,mul(mul(x,y),functional(pair,l,r)))
+                        acc=scale(acc,phase[pair[0]]*phase[pair[1]])
+                        if acc!=ZERO:
+                            witness={'left_abstract':list(left),'radical_pair':list(pair),
+                                     'right_abstract':list(right),
+                                     'exact_row':[str(acc[0]),str(acc[1])],
+                                     'left_physical_support':len(lp),'right_physical_support':len(rp)}
+                            break
+            summaries.append({'unit_input':unit_input,'unit_output':unit_output,
+                              'sector':f'{left_type}x{right_type}',
+                              'target_weight_columns_scanned_until_first_hit':scanned,
+                              'first_nonzero_raw_weight_basis':witness})
+            print(unit_input,left_type,right_type,scanned,bool(witness),flush=True)
+        # Distinct unrestricted physical-tensor control: the selected Fhat row
+        # must be nonzero somewhere, even though the target-weight source row vanishes.
+        candidate_labels=set(rotor_api.candidate_split_labels(unit_output))
+        
+        active_output={a for a,R in candidate_labels if basis_row(a,R)}
+        active_input={a for a,R in inv}
+        left_candidates=[l for l in range(256) if active_output.intersection(join[l])]
+        right_candidates=[r for r in range(256)
+                          if any((a^255) in join[r] for a in active_input)]
+        unrestricted=None
+        for pair in itertools.combinations(range(16),2):
+            if unrestricted:break
+            for l in left_candidates:
+                if unrestricted:break
+                for r in right_candidates:
+                    value=functional(pair,l,r)
+                    if value!=ZERO:
+                        unrestricted={'radical_pair':list(pair),'left_physical':l,
+                                      'right_physical':r,'exact_row':[str(value[0]),str(value[1])]}
+                        break
+        assert unrestricted is not None
+        summaries.append({'unit_input':unit_input,'unit_output':unit_output,
+                          'unrestricted_physical_tensor_positive_control':unrestricted})
+    receipt={'schema':'p06-grade8-h5-input0-output386-n2-raw-screen-v1','passed':True,
+             'entries':summaries,
+             'scope':'Exact raw target-weight-basis selected-row functional screen for ambient N2. Nonzero on a raw basis vector only means the full-space vanishing shortcut fails; it does NOT imply nonzero on gamma-traceless Spin9 highest kernel or constrained/null-lattice correction. Zero after complete scan would be a stronger bound.',
+             'input_sha256':{str(p.relative_to(ROOT)):sha(p) for p in (CHAR,physical.JOIN,physical.PHYS,physical.REPS,split.JOIN)}}
+    OUT.write_text(json.dumps(receipt,indent=2,sort_keys=True)+'\n')
+    print(sha(OUT))
+
+if __name__=='__main__':main()

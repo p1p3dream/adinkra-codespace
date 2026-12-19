@@ -1,0 +1,3075 @@
+{
+  "schema": "11d-frozen-grade27-common-Clifford-direction-span-lower-v1",
+  "input_sha256": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "metric": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "A3_plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80"
+  },
+  "selected_missing_labels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "additional_actual_matter_rank_lower_bound": 114688,
+  "dimension_per_active_coefficient": 448,
+  "proofs": [
+    {
+      "prime": 65537,
+      "module_span_dimension_per_active_coefficient": 448,
+      "formal_blocks": [
+        {
+          "sector": 0,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 619,
+          "left_kernel_dimension": 50
+        },
+        {
+          "sector": 1,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 619,
+          "left_kernel_dimension": 50
+        },
+        {
+          "sector": 2,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 619,
+          "left_kernel_dimension": 50
+        },
+        {
+          "sector": 3,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 619,
+          "left_kernel_dimension": 50
+        },
+        {
+          "sector": 4,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 5,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 6,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 7,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 8,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 9,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 10,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 11,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 12,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 13,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 14,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 15,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        }
+      ],
+      "pure_derivative_spans": [
+        {
+          "sector": 0,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "63aad4190d484b8bb27935420d67c71f0f87be5f531e09c91e4c513f8d3a9817"
+        },
+        {
+          "sector": 1,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "342000df0f3f1dcb74405ba885291eb4cd26dbb090ae9a774f5282b3c581a342"
+        },
+        {
+          "sector": 2,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "d570eac2699b55817bb483b99d593a0cb19cbaefdbd00a73c1e7d075572c81b6"
+        },
+        {
+          "sector": 3,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "d570eac2699b55817bb483b99d593a0cb19cbaefdbd00a73c1e7d075572c81b6"
+        },
+        {
+          "sector": 4,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "1feb8226e9c4dd5657b9553990d64f1fc5bc5e4b2d3ea314570e51a0b1b6e0a4"
+        },
+        {
+          "sector": 5,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "f820cfb37a959ba5477120fd395ba132d5ff1307af3323cf4a54e6e9846afa4c"
+        },
+        {
+          "sector": 6,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "4aa873cb49121a167569e959cab98aa9ce6d439fbbf256a665e484495284d33d"
+        },
+        {
+          "sector": 7,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "31693d807e59e6f5f206db8f4aa737e07df9b1b3e2cf3ebb5c5dc4994814e774"
+        },
+        {
+          "sector": 8,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "76793e173eebbd8a432a008a781b0a0f05c00a5e9bc08282b17a3c12cfde140f"
+        },
+        {
+          "sector": 9,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "43d7baf51abdfee7ad4e7fd1536f59401b0ac07d657bd636a8d999fee9d5148e"
+        },
+        {
+          "sector": 10,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "cdc7c9f57ea895ff95fcc9c4b7d5e5abfed8daa9671052665b733be72a98841d"
+        },
+        {
+          "sector": 11,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "ea18ead9210b7e169f6a496e42561d65952ed2456b84477ed7217063961681e5"
+        },
+        {
+          "sector": 12,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            }
+          ],
+          "span_source_rows_sha256": "d89a47d9cf3f1ab35e651cbfb49811119ff7cb8a3d0cd0633eea2267e1d0aad5"
+        },
+        {
+          "sector": 13,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            }
+          ],
+          "span_source_rows_sha256": "dd16597f33594bd4b39a7ebf21f390930e3f033822ad5e1fd44596821a4a43b3"
+        },
+        {
+          "sector": 14,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            }
+          ],
+          "span_source_rows_sha256": "dbcefedc85cab1eda98ed5f6c331c3efbddae1bebfa3ed757bfdf46c5e610f0e"
+        },
+        {
+          "sector": 15,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            }
+          ],
+          "span_source_rows_sha256": "af36e6a15e2c48615504e270006f3060f9876628f83d1f10083ad9bd3b4856fc"
+        }
+      ]
+    },
+    {
+      "prime": 131071,
+      "module_span_dimension_per_active_coefficient": 448,
+      "formal_blocks": [
+        {
+          "sector": 0,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 619,
+          "left_kernel_dimension": 50
+        },
+        {
+          "sector": 1,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 619,
+          "left_kernel_dimension": 50
+        },
+        {
+          "sector": 2,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 619,
+          "left_kernel_dimension": 50
+        },
+        {
+          "sector": 3,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 619,
+          "left_kernel_dimension": 50
+        },
+        {
+          "sector": 4,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 5,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 6,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 7,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 8,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 9,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 10,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 11,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 12,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 13,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 14,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        },
+        {
+          "sector": 15,
+          "rows": 669,
+          "cols": 1820,
+          "modular_formal_rank": 614,
+          "left_kernel_dimension": 55
+        }
+      ],
+      "pure_derivative_spans": [
+        {
+          "sector": 0,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "0f65a960cd1d682c0da782781fd1d7142d912ad43585fe4abb3d07a775e95d3a"
+        },
+        {
+          "sector": 1,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "e53e932e48f37798571b583595ce3b4895b4fde00ed6d4a07f285034cd70e87e"
+        },
+        {
+          "sector": 2,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "7b81e803e99d88280500b3842608c9f274a29584587918134c5ad0593d6d8355"
+        },
+        {
+          "sector": 3,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "7b81e803e99d88280500b3842608c9f274a29584587918134c5ad0593d6d8355"
+        },
+        {
+          "sector": 4,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "134c569cec50edba1336a9d97c0ad303602058729d05e525d444ab7e75ec4d85"
+        },
+        {
+          "sector": 5,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "e48909b42a8f100bfb4ffd71c305d73baa83f0ded29d2dcd3f59f7f1109bd316"
+        },
+        {
+          "sector": 6,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "6038972c3fe17a57b6ec41bab0455288c516f0a71aaaa5ddb262de8e9a5f6a0c"
+        },
+        {
+          "sector": 7,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "badb562b40fae64778e8d9fe73d98b64711a8edd15f6cfbabf73bc8969204fe9"
+        },
+        {
+          "sector": 8,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "2767d5e9ea9923ddf7b0020dadb1c4543147b66114dc584e4e2f4415eb0d97aa"
+        },
+        {
+          "sector": 9,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "9cd13e544a356a89b883a58ad2c333ff3859d988dbd58ab7ba1251c2ebab5c4a"
+        },
+        {
+          "sector": 10,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "f5d4ca1d46a1d2568e3bbcbc354cc85b59878facc1764a2aa289510d34d22fc6"
+        },
+        {
+          "sector": 11,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            }
+          ],
+          "span_source_rows_sha256": "bfca769f5b26837b0866f5cdecc5f845c135a97ea125231bf56e4e11438e0919"
+        },
+        {
+          "sector": 12,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            }
+          ],
+          "span_source_rows_sha256": "3ba26562fb20b5c204b76b25bb0c27ac6441aa2b9b857f80fcac77e386867fad"
+        },
+        {
+          "sector": 13,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 26,
+              "isolated_family_dimension": 10
+            }
+          ],
+          "span_source_rows_sha256": "334c7c02d648ddd5cdf7640418302e015d9e558afd8ddd6520f8b49c7e81da65"
+        },
+        {
+          "sector": 14,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            }
+          ],
+          "span_source_rows_sha256": "3d443573a423af716806474af3db28763e8d407b129dd3cfe74e4c27d1bb790a"
+        },
+        {
+          "sector": 15,
+          "selected_U_geometry_rows": 36,
+          "image_span_rank": 28,
+          "isolated_families": [
+            {
+              "active_d": 0,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 1,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 2,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 3,
+              "cokernel_restriction_rank": 29,
+              "isolated_family_dimension": 7
+            },
+            {
+              "active_d": 4,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 5,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 6,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 7,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 8,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 9,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 10,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 11,
+              "cokernel_restriction_rank": 28,
+              "isolated_family_dimension": 8
+            },
+            {
+              "active_d": 12,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 13,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 14,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            },
+            {
+              "active_d": 15,
+              "cokernel_restriction_rank": 25,
+              "isolated_family_dimension": 11
+            }
+          ],
+          "span_source_rows_sha256": "19487c7cd2ef08df36ed38cc2cb09cb23a04537604c5173c77e19ef34fa8c1a7"
+        }
+      ]
+    }
+  ],
+  "scope": "Selected U projection at zero T,b and zero metric curvature on high frame. Lower only."
+}

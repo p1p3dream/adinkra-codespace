@@ -1,0 +1,43 @@
+{
+  "all_source_return_charge_pairs": 1024,
+  "all_spatial_gauge_target_cells": 10240,
+  "constant_W320_to_form11_Hom_dimension": 1,
+  "diagonal_augments_gauge_rank": true,
+  "exact_gauge_response_rank": 1,
+  "frozen_form11_X0_diagonal": "-27",
+  "gauge_compatible_diagonal_repair_possible": true,
+  "gauge_kernel_dimension_in_six_orders": 5,
+  "independent_gauge_rows": [
+    {
+      "return_charge": 0,
+      "six_order_gauge_response": [
+        "0",
+        "-2/11",
+        "0",
+        "-2/11",
+        "0",
+        "0"
+      ],
+      "source_charge": 0,
+      "spatial_target_axis": 1
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_inventory.json": "44a69dd3b0c7dd20b09580e91b33933e471f5aeebf75ba355ae79760efe212c4"
+  },
+  "new_fermion": "W320",
+  "pair00_spatial_form11_diagonal_functional": [
+    "-18/11",
+    "20/11",
+    "18/11",
+    "2/11",
+    "0",
+    "0"
+  ],
+  "passed": true,
+  "projected_W320_source_Hom_dimension": 2,
+  "required_new_diagonal": "28",
+  "scope": "Complete all-charge form11-X0 source-gauge response and one pair00 diagonal on the six raw projected-old-Y words. It does not address other A-A blocks, W gauge closure, old-boson cross blocks or W320 duplication.",
+  "six_raw_old_Y_orders": 6,
+  "source_representation": "form11-X0 on original frozen ten-copy A"
+}

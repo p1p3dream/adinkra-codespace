@@ -1,0 +1,41 @@
+{
+  "boundary": "Complete exact physical-frame exterior8 coefficient series for L14 only. No Weyl reduction, source constraints, Fhat composition or intrinsic low-type result.",
+  "columns": 44,
+  "distinct_harmonic_quartics": 41,
+  "input_frame_receipt_sha256": "c7ed51f46e0abed88ce536a21259881e36e5bd31fa2a9b8526e85c351ea62d26",
+  "input_source_receipt_sha256": "2e35c81cdfb630e9ecea688327b83d0537995f60df2a0c9d092b3a9c9a436d77",
+  "output_payload_sha256_by_order": {
+    "0": "9bac81f73553ec11ce10232cf559298379ad31b6e2e8e0b40c212732bc966de9",
+    "1": "dff2f4c37f03b2cf4b1dd426811dbb80e855f276cf973fd7148db4e7310dad06",
+    "2": "14b5100b5116786c613eec562943ce18a77ed3649dff7788d793c784f63337f1",
+    "3": "00583cd5a08bc7fb27f024b70ee5a4f797b9c9a43bcbdc3bc44782db1fc4c40b"
+  },
+  "passed": true,
+  "physical_longitudinal_overlap_checks": [
+    {
+      "identity": "3*L_w1[s^0]=1*L_v1[s^1]",
+      "orders": [
+        0,
+        1
+      ],
+      "terms": 8104
+    },
+    {
+      "identity": "3*L_w1[s^1]=3*L_v1[s^2]",
+      "orders": [
+        1,
+        2
+      ],
+      "terms": 23128
+    },
+    {
+      "identity": "1*L_w1[s^2]=3*L_v1[s^3]",
+      "orders": [
+        2,
+        3
+      ],
+      "terms": 8104
+    }
+  ],
+  "schema": "direct-splitting-grade14-physical-s-series-receipt-v1"
+}

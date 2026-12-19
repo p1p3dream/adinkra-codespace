@@ -1,0 +1,137 @@
+{
+  "schema": "p06-grade20-four-line-partial-rank-v2",
+  "passed": true,
+  "complete_classification_valid": false,
+  "supersession": "The former 13-to-4 completeness claim is rejected. It tested the full pointwise null ker P_G, including a nonliftable 36-dimensional component, instead of the regular polynomial/DVR ker P_G=ker i_p. q1 theta22 i_p A and q3 theta26 20100 are additional regular G4 candidates.",
+  "tested_subfamily": "Four explicit polynomial P_G-composition maps only: P_G, i_p P_G, p\u00b2 P_G, p\u00b2 i_p P_G.",
+  "ordered_relation_descending_basis": [
+    "q2 theta24 P_G A",
+    "q3 theta26 i_p P_G A",
+    "q4 theta28 p\u00b2 P_G A",
+    "q5 theta30 p\u00b2 i_p P_G A"
+  ],
+  "unit_nonnull_normalization": "At p=z with p\u00b2=1, longitudinal A=z wedge B has P_G A=A, so the four basis columns are exactly the archived grade24 longitudinal q0,q1,q2-00010,q3 streams in this order. No hidden q2 factor is inserted.",
+  "branches": {
+    "C_plus": {
+      "separating_rows": [
+        [
+          1,
+          740788
+        ],
+        [
+          3,
+          13884
+        ],
+        [
+          3,
+          16139
+        ]
+      ],
+      "four_column_matrix": [
+        [
+          11531520,
+          -2882880,
+          443520,
+          -31680
+        ],
+        [
+          -266240,
+          -16640,
+          66560,
+          -16640
+        ],
+        [
+          532480,
+          416000,
+          133120,
+          16640
+        ]
+      ],
+      "first_three_column_minor": -594381404897280000,
+      "all_row_support_checked": {
+        "M_sigma": 4,
+        "N_old": 60608
+      },
+      "exact_kernel": [
+        -3,
+        -10,
+        24,
+        154
+      ],
+      "rank": 3
+    },
+    "C_minus": {
+      "separating_rows": [
+        [
+          2,
+          740788
+        ],
+        [
+          3,
+          13884
+        ],
+        [
+          3,
+          16139
+        ]
+      ],
+      "four_column_matrix": [
+        [
+          -11531520,
+          2882880,
+          -443520,
+          31680
+        ],
+        [
+          -266240,
+          -16640,
+          66560,
+          -16640
+        ],
+        [
+          532480,
+          416000,
+          133120,
+          16640
+        ]
+      ],
+      "first_three_column_minor": 594381404897280000,
+      "all_row_support_checked": {
+        "M_sigma": 4,
+        "N_old": 60608
+      },
+      "exact_kernel": [
+        -3,
+        -10,
+        24,
+        154
+      ],
+      "rank": 3
+    }
+  },
+  "Fhat_on_unique_line": {
+    "support": 548,
+    "first_canary": [
+      77186,
+      1140480
+    ]
+  },
+  "globality": "Within this four-column subfamily, all source maps have common homogeneous scale q+(32-theta)/2=6. Spin10 covariance and polynomial density globalize the exact one-line constrained kernel.",
+  "inference": "Only the four explicit P_G-composition maps have C_sigma rank3 and unique survivor T composed with P_G. No complete grade20 G4 classification follows.",
+  "boundary": "q1 theta22 i_p A and q3 theta26 20100 remain untested in C_sigma. The earlier complete-class theorem is withdrawn. Image-only relation descent and other grades also remain open.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-parameter-inventory.json": "419319e540e9481d01eefe882a3099ad67f866d0228d1d016eb790aa46595e17",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q2-relation-rank.json": "398fc0591e4e14d7244f673d078de4f0aa81dec1a9d8ecc7038a110589c9edbc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-relation-rank.json": "3808698ae67dcd26723061579e7603d8ee15766e451c908ac6167b1caca96a44",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q4-q5-relation-rank.json": "d7201b3235967fae917483d072ec3d23fdc453b0296dde2479c3644a4d5715ae",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-full-hom-positive.json": "14e09030d0fc2867e1ce2139033cbe3c6ca6b4ecfcdad86cb7e7b72f69c2ca40",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24.bin": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24.json": "b8893a3ea140f52a6f5b9761d3e610a34b94eb07f4420f5fb04fa17ce04b8b83",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26.bin": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26.json": "657f10914daeefaeb96b4e43aea758dbe7d360b7a86ebddd89509a4b40a997ff",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010.bin": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010.json": "3635497b72f2a2acb3c2ec1ada4f4998e2eb2ca3ca8ca5524739a04e68bcac0b",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30.bin": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30.json": "bd07372675e4e63577f5151d7f0a51aa5dc8a5292cf4ea92494cb94210ec844a"
+  }
+}

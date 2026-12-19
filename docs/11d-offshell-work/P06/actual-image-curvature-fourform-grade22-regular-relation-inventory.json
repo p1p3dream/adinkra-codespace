@@ -1,0 +1,146 @@
+{
+  "complete_Hom_dimension": 9,
+  "fixed_common_parameter_parity": "For A'=w1 wedge B, dual boost gives source exponent j=(q\u22121+N\u2212(10\u22122q)/2)/2=(N+2q\u22126)/2 and h=2N+2q\u22126, always even. Grade20 source h is odd, so this homogeneous grade22 family cannot cancel the grade20 h1/h3 targets directly.",
+  "graded_degree": 22,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-parameter-inventory.json": "419319e540e9481d01eefe882a3099ad67f866d0228d1d016eb790aa46595e17",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-relation-independent-audit.json": "e60f7acb24caf7ff759b05cc1828fe2771351403abbc5057e9959d34635fe874"
+  },
+  "passed": true,
+  "q2_10002_highest_coefficients": [
+    1,
+    -1,
+    1,
+    -1,
+    1
+  ],
+  "q2_10002_highest_weight_columns": [
+    [
+      0,
+      0,
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      0,
+      1,
+      [
+        0,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        0,
+        1,
+        3,
+        4
+      ]
+    ],
+    [
+      0,
+      3,
+      [
+        0,
+        1,
+        2,
+        4
+      ]
+    ],
+    [
+      0,
+      4,
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ]
+  ],
+  "q2_10002_raise_canary": "E_e1 E_e5 P=8(v1 v5 tensor A), whose coefficient in the unique B5 10002 highest is +1; compact invariant pairing proves nonzero 10002 projection",
+  "q2_20010_raise_canary": "E_e1\u00b2 P=8(v1\u00b2 tensor A), where v1\u00b2 tensor A is the unique B5 20010 highest; compact invariant pairing proves nonzero 20010 projection",
+  "regular_kernel": "ker P_G=ker i_p over the polynomial/DVR domain; at generic nonnull p=z it is transverse Spin10 Lambda4 dimension210",
+  "relation_descending_channels": [
+    {
+      "label": "00100",
+      "map": "i_p A",
+      "new_intrinsic": true,
+      "q": 1,
+      "theta": 24
+    },
+    {
+      "label": "00010",
+      "map": "P_G A",
+      "new_intrinsic": false,
+      "q": 2,
+      "theta": 26
+    },
+    {
+      "label": "00100",
+      "map": "p\u00b2 i_p A=i_p P_G A",
+      "new_intrinsic": false,
+      "q": 3,
+      "theta": 28
+    },
+    {
+      "label": "00010",
+      "map": "p\u00b2 P_G A",
+      "new_intrinsic": false,
+      "q": 4,
+      "theta": 30
+    }
+  ],
+  "relation_descending_dimension": 4,
+  "schema": "p06-grade22-fourform-regular-relation-inventory-v1",
+  "scope": "Complete grade22 polynomial source-level regular-G4 relation inventory. It does not classify image-only descent modulo ker Fhat, physical selector, other grades or nonhomogeneous architectures.",
+  "source_target_multiplicity_pairs_by_q": [
+    {
+      "00010": [
+        1,
+        1
+      ]
+    },
+    {
+      "00100": [
+        1,
+        1
+      ]
+    },
+    {
+      "00010": [
+        2,
+        1
+      ],
+      "10002": [
+        1,
+        1
+      ],
+      "20010": [
+        1,
+        1
+      ]
+    },
+    {
+      "00100": [
+        1,
+        1
+      ]
+    },
+    {
+      "00010": [
+        2,
+        1
+      ]
+    }
+  ],
+  "transverse_test": "p=z, A=v1 wedge v2 wedge v3 wedge v4, P=z\u00b2 tensor A"
+}

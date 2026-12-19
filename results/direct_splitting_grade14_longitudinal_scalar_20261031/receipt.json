@@ -1,0 +1,35 @@
+{
+  "N1_rank_mod_both_primes": 14,
+  "N3_rank_mod_both_primes": 13,
+  "b_first_factor": "physical128, Fock-odd",
+  "b_support": [
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+  ],
+  "boundary": "Only the 14-scalar invariant block and two longitudinal physical vector inputs. Does not exclude scalar retention in full V-valued L14 source or a different primitive scalar line.",
+  "fock_join_payload_sha256": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+  "fock_physical_parity_entry_checks": 65536,
+  "normalized_seed_matrix_entry_checks": 65536,
+  "passed": true,
+  "primitive_935_physical_eigenvalues": {
+    "128": 0,
+    "44": 42,
+    "84": -22
+  },
+  "primitive_935_physical_spectrum_entry_checks": 65536,
+  "saved_scalar_image_sha256": "023d7fe36314d8dbb2c588bd3f9916acf4c39f3e6460a7ea5022e4bbf8b31ef8",
+  "scalar_basis_code_sha256": "afa85f5363f253227a9104954acc6d09b1ba92c99b95fd76a6e1c01feec0620d",
+  "scalar_qn_sha256": "edf1c8037ddedd85a6e98a59544d5200b63d5a8dea9f572f4dce98416a06c6da",
+  "scalar_unit_consequence": "The longitudinal-only constrained subimage has no unit multiple of the original primitive scalar m in its intrinsic image map to I_sigma/sI_sigma; transverse columns remain untested.",
+  "schema": "direct-splitting-grade14-longitudinal-leading-scalar-v1",
+  "v1_N3_action": "zero: active null operator kills the physical128 first factor",
+  "v1_null_pbw_terms": 411,
+  "v1_times_physical128_entry_checks": 16384,
+  "w1_N3_action": "zero: null operator raises radical degree by two, while scalar14 has no N1 source",
+  "w1_null_pbw_terms": 11168,
+  "weyl_receipt_sha256": "bd202702127f1e69d297eb83c9ce932003e60925fd185b7a3c1f8bbd6aa78b07"
+}

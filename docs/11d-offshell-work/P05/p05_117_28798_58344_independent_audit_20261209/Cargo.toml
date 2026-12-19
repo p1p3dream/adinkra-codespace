@@ -1,0 +1,11 @@
+[package]
+name="p05-final-matrix-audit"
+version="0.1.0"
+edition="2024"
+[dependencies]
+serde_json="=1.0.150"
+sha2="=0.10.9"
+serde={version="1",features=["derive"]}
+num-bigint="=0.4.8"
+[profile.release]
+overflow-checks=true

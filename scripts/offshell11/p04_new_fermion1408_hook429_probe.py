@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""Exact 1408 gamma-trace projector and first hook429 composition probe."""
+from __future__ import annotations
+
+import hashlib
+import itertools
+import json
+from fractions import Fraction
+from pathlib import Path
+
+from certify_charge_channel_basis import product
+from p04_aux330_composition_screen import ETA, gamma_data
+
+ROOT = Path(__file__).resolve().parents[2]
+BASE = ROOT / "results/direct_splitting_p04_aux_mixed_h3_20261031"
+OUT = BASE / "new_fermion1408_hook429_probe.json"
+G, C = gamma_data()
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def tau(w):
+    out = [[0] * 32 for _ in range(11)]
+    for (a, b, spin), value in w.items():
+        target, sign = G[a][spin]
+        out[b][target] += sign * value
+        target, sign = G[b][spin]
+        out[a][target] -= sign * value
+    return out
+
+
+def spin_trace(phi):
+    out = [0] * 32
+    for a in range(11):
+        for spin, value in enumerate(phi[a]):
+            if value:
+                target, sign = G[a][spin]
+                out[target] += sign * value
+    return out
+
+
+def j(spinor):
+    out = [[0] * 32 for _ in range(11)]
+    for a in range(11):
+        for spin, value in enumerate(spinor):
+            if value:
+                target, sign = G[a][spin]
+                out[a][target] += ETA[a] * sign * value
+    return out
+
+
+def inclusion(phi):
+    out = {}
+    for a, b in itertools.combinations(range(11), 2):
+        row = [0] * 32
+        for spin, value in enumerate(phi[b]):
+            if value:
+                target, sign = G[a][spin]
+                row[target] += ETA[a] * sign * value
+        for spin, value in enumerate(phi[a]):
+            if value:
+                target, sign = G[b][spin]
+                row[target] -= ETA[b] * sign * value
+        for spin, value in enumerate(row):
+            if value:
+                out[a, b, spin] = value
+    return out
+
+
+def projector(w):
+    t = tau(w)
+    i = inclusion(t)
+    ij = inclusion(j(spin_trace(t)))
+    out = {key: Fraction(value) for key, value in w.items()}
+    for key, value in i.items():
+        out[key] = out.get(key, 0) - Fraction(value, 9)
+    for key, value in ij.items():
+        out[key] = out.get(key, 0) + Fraction(value, 180)
+    return {key: value for key, value in out.items() if value}
+
+
+def val(w, a, b, spin):
+    if a == b:
+        return 0
+    return w.get((a, b, spin), 0) if a < b else -w.get((b, a, spin), 0)
+
+
+def hook_return(w, charge, i, a, b):
+    # Integral tracefree Young projector used by the archived 429 source.
+    # For i,a,b all distinct, its trace correction is exactly zero.
+    assert len({i, a, b}) == 3
+    def raw(vector, x, y):
+        pair = product(C, G[vector])
+        return sum(sign * val(w, x, y, spin)
+                   for spin, (beta, sign) in enumerate(pair) if beta == charge)
+    return 20 * raw(i, a, b) - 10 * raw(a, b, i) - 10 * raw(b, i, a)
+
+
+def main():
+    inventory = json.loads((BASE / "new_fermion_rep_independent_audit.json").read_text())
+    assert inventory["passed"]
+    hook = inventory["Hom_rows"]["hook2"]
+    assert hook["constant_Hom"]["gamma_traceless_twoform_spinor1408"] == 1
+    assert hook["momentum_linear_Hom"]["gamma_traceless_twoform_spinor1408"] == 3
+    # Exact algebra: tau i = 9 I + j t, with t j = 11 I.
+    # Its eigenvalues on 320 and 32 are 9 and 20, so tau is surjective.
+    tau_i_checks = 0
+    for vector in range(11):
+        for spin in range(32):
+            phi = [[int(a == vector and s == spin) for s in range(32)]
+                   for a in range(11)]
+            left = tau(inclusion(phi))
+            right_jt = j(spin_trace(phi))
+            assert all(left[a][s] == 9 * phi[a][s] + right_jt[a][s]
+                       for a in range(11) for s in range(32))
+            tau_i_checks += 1
+    projected_basis = 0
+    projector_trace = Fraction(0)
+    for a, b in itertools.combinations(range(11), 2):
+        for spin in range(32):
+            basis = {(a, b, spin): 1}
+            projected = projector(basis)
+            assert all(value == 0 for row in tau(projected) for value in row)
+            projector_trace += projected.get((a, b, spin), 0)
+            projected_basis += 1
+    assert projected_basis == 1760 and projector_trace == 1408
+    for a, spin in ((0, 0), (1, 17), (7, 31)):
+        phi = [[int(v == a and s == spin) for s in range(32)] for v in range(11)]
+        assert not projector(inclusion(phi))
+    # Concrete hook429 source: A_{0,12}=2, A_{1,02}=1, A_{2,01}=-1.
+    # Antisymmetry in the last two indices, cyclic sum and metric trace
+    # make this an integral hook tensor. At p=e0, contraction of its first
+    # index gives W_{12}=2 epsilon_0.
+    source_hook = {(0, 1, 2): 2, (1, 0, 2): 1, (2, 0, 1): -1}
+    assert source_hook[(0, 1, 2)] - source_hook[(1, 0, 2)] + source_hook[(2, 0, 1)] == 0
+    input_w = {(1, 2, 0): source_hook[(0, 1, 2)]}
+    projected = projector(input_w)
+    assert projected and all(value == 0 for row in tau(projected) for value in row)
+    output = hook_return(projected, 0, 0, 1, 2)
+    assert output == Fraction(256, 9)
+    unprojected_output = hook_return(input_w, 0, 0, 1, 2)
+    assert output != unprojected_output
+    result = {
+        "passed": True,
+        "representation": "W1408=ker tau in Lambda2 V tensor S",
+        "gamma_trace": "tau(W)_b=sum_a Gamma_a W_ab",
+        "right_inclusion": "i(phi)_ab=eta_a Gamma_a phi_b - eta_b Gamma_b phi_a",
+        "operator_identity": "tau i = 9 I + j t, t j=11 I; eigenvalues 9 on W320 and 20 on S32",
+        "projector": "P1408 = I - (1/9)i tau + (1/180)i j t tau",
+        "tau_i_basis_checks": tau_i_checks,
+        "projected_Lambda2S_basis_checks": projected_basis,
+        "projector_exact_trace": str(projector_trace),
+        "projector_rank": 1408,
+        "source_hook429": {"A_0_12": 2, "A_1_02": 1, "A_2_01": -1,
+                            "momentum": "e0", "charge_spinor": 0},
+        "projected_source_nonzero_terms": len(projected),
+        "return": "C Gamma_i contraction followed by integral hook429 Young/trace projector",
+        "return_charge": 0,
+        "return_hook_coordinate": "(i,a,b)=(0,1,2)",
+        "return_exact_value": str(output),
+        "unprojected_mutation_value": str(unprojected_output),
+        "scope": "Explicit nonzero hook429-to-W1408-to-hook429 matrix element at p=e0 with exact gamma-trace projection. It is not an A/K_A quotient rank, gauge descent, simultaneous P04 correction, or full closure witness.",
+        "input_sha256": {str(path.relative_to(ROOT)): sha(path)
+                          for path in (BASE / "new_fermion_rep_independent_audit.json",
+                                       ROOT / "scripts/offshell11/p04_aux429_projector.py")},
+    }
+    OUT.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
+    print(projected_basis, projector_trace, len(projected), output)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,47 @@
+{
+  "algebra_basis_size": 24,
+  "associativity_triples_checked": 13824,
+  "connection_gradient_cells_checked": 1331,
+  "cubic_tensor": "c_000=c_0ii=1; symmetric; all other entries zero",
+  "full_actual_gauge_image_tests": {
+    "declared_scalar_preserving_source_gauge": "scale factors through L",
+    "metric_uncurled": "metric gradient and gravitino gradient",
+    "reverse_uncurled": "metric connection, D psi and flux all spinor gradients",
+    "threeform_potential": "degree-three socle, hence exterior-gradient"
+  },
+  "hilbert_function": [
+    1,
+    11,
+    11,
+    1
+  ],
+  "input_sha256": {
+    "normal": "04f6caa348096c355ddb46f0f58f7a6add4cceeddf8e5ebbe195c6a013eb7c50",
+    "ordinary": "3b418ffaa50d8158facc9c89b1dd292b003db8a023c0f430dcb9002e7870b6ea",
+    "source": "364ced079b72bfcfb9841d62c6064a15961d3795ea4213484b0d8e66ac9d4e0a",
+    "strict_plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+    "top_branch": "5941c1ae193ce5e12b2fc4139bd53a97cdb201148e7bbb27caa75636c27909c4"
+  },
+  "matter_curvature_image": {
+    "Rarita": 0,
+    "Riemann": 0,
+    "fourform_operator_rank": 3840
+  },
+  "metric_gradient_cells_checked": 121,
+  "metric_gradient_parameter": "(-p_0,p_1,...,p_10)/2 times the same scale row",
+  "multiplier_pbw_degree": 29,
+  "scale_factor": "v_0",
+  "schema": "11d-pure-scale-uncurled-cubic-origin-operator-v1",
+  "scope": "Actual operator on all inputs, unchanged strict matter readouts and literal uncurled gauge images. Unrestricted scale parity, nonuniform origin quotient, no off-shell continuation or source K constructed.",
+  "witness": {
+    "coefficient": "-15840 i u times top PBW volume",
+    "fourform_axes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mask": "0xfffffff8",
+    "source_spinor": 2
+  }
+}

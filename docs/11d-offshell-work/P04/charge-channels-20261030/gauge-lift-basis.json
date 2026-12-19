@@ -1,0 +1,43 @@
+{
+  "character_upper_bound_per_grade": 2,
+  "coefficient_field": "Q in the frozen internal Clifford basis; complex Spin(11) covariance",
+  "construction": "Clifford multiplication on Lambda^r(V) tensor V tensor S to S, with the metric used to identify vector and covector arguments",
+  "input_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "records": [
+    {
+      "charge_form_degree": 1,
+      "checked_spinor_entries": 3872,
+      "independence": "inside and outside cases have opposite right-versus-left signs, while every Clifford word is invertible",
+      "inside_form_vector_cases": 11,
+      "maps": [
+        "c(A)c(v)",
+        "c(v)c(A)"
+      ],
+      "outside_form_vector_cases": 110
+    },
+    {
+      "charge_form_degree": 2,
+      "checked_spinor_entries": 19360,
+      "independence": "inside and outside cases have opposite right-versus-left signs, while every Clifford word is invertible",
+      "inside_form_vector_cases": 110,
+      "maps": [
+        "c(A)c(v)",
+        "c(v)c(A)"
+      ],
+      "outside_form_vector_cases": 495
+    },
+    {
+      "charge_form_degree": 5,
+      "checked_spinor_entries": 162624,
+      "independence": "inside and outside cases have opposite right-versus-left signs, while every Clifford word is invertible",
+      "inside_form_vector_cases": 2310,
+      "maps": [
+        "c(A)c(v)",
+        "c(v)c(A)"
+      ],
+      "outside_form_vector_cases": 2772
+    }
+  ],
+  "schema": "offshell11-p04-gauge-lift-basis-v1",
+  "scope": "complete degree-zero Lorentz-equivariant gauge-lift Hom spaces for charge grades 1,2,5; not the full degree-one 37-map operator basis or physical real-source bridge"
+}

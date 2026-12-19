@@ -1,0 +1,272 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 3.670430460013449,
+      "report_sha256": "386d2386a92a12c15a136430443f45c859bb0a83a822e597c86d15bcef26bf8e",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "6ffd1991555075aef005b4c5fa7addf15548e0709974fa46a868a6d35e67a3a7",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 5,
+        "ambient_rows": 1101762,
+        "PBW_nodes": 16,
+        "wedge_terms": 30929510,
+        "max_abs": 7922200,
+        "full_Bianchi_verified": false,
+        "mixed_normalization_joined": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 1.2451169759733602,
+      "report_sha256": "386d2386a92a12c15a136430443f45c859bb0a83a822e597c86d15bcef26bf8e",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "6ffd1991555075aef005b4c5fa7addf15548e0709974fa46a868a6d35e67a3a7",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 5,
+        "ambient_rows": 1101762,
+        "PBW_nodes": 16,
+        "wedge_terms": 30929510,
+        "max_abs": 7922200,
+        "full_Bianchi_verified": false,
+        "mixed_normalization_joined": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.5655920699937269,
+      "report_sha256": "386d2386a92a12c15a136430443f45c859bb0a83a822e597c86d15bcef26bf8e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "6ffd1991555075aef005b4c5fa7addf15548e0709974fa46a868a6d35e67a3a7",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 5,
+        "ambient_rows": 1101762,
+        "PBW_nodes": 16,
+        "wedge_terms": 30929510,
+        "max_abs": 7922200,
+        "full_Bianchi_verified": false,
+        "mixed_normalization_joined": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.47034655598690733,
+      "report_sha256": "386d2386a92a12c15a136430443f45c859bb0a83a822e597c86d15bcef26bf8e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "6ffd1991555075aef005b4c5fa7addf15548e0709974fa46a868a6d35e67a3a7",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "arithmetic_bad": 0,
+        "controls": 1,
+        "raising_bad": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "columns": 5,
+        "ambient_rows": 1101762,
+        "PBW_nodes": 16,
+        "wedge_terms": 30929510,
+        "max_abs": 7922200,
+        "full_Bianchi_verified": false,
+        "mixed_normalization_joined": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "cuda/vector_parent_highest_support.cuh": "33bdb2cd51148b393b4315e77cd09f9ac3db549ebfe8c49fa1cd2c4e99f456fb",
+    "cuda/vector_parent_source_dag.cu": "f9dbe0770bea32722e2fefe905ebadb9379d6664199b2d457dc417d9fae00802",
+    "cuda/vector_parent_y_mixed_images.cu": "e52540845f244905e817db6aa405fe9ba56212ca6b324a83da8a8ec581bf3bbd",
+    "results/spinor_y_noncartan_highest_v1/10002_copy1_memcheck.json.plan.bin": "c88904d200e1df5948e83987925be311b2dbabab92af0123089b3c239ddf4e6c",
+    "results/spinor_y_noncartan_highest_v1/validation_report.json": "d64b807e02a021f60e384f7394d99c758364cfb7b1a72c34418249cd6386fc8a",
+    "results/vector_parent_highest_embedding_v1/00002_copy1_memcheck.json.bin": "5e5496e69e5bcfaa4b61674f9f096d944d36268926699748c14d9407295825ad",
+    "results/vector_parent_highest_embedding_v1/01002_copy1_memcheck.json.bin": "29f50a63742549d86486c0c3c0839af36529d29a80b02da77909524aa7e1a219",
+    "results/vector_parent_highest_embedding_v1/10002_copy1_memcheck.json.bin": "a207b1289ac0717c87f3d26847aedd3c105cc71590c578a01136b02b56902cfa",
+    "results/vector_parent_highest_embedding_v1/10010_copy1_memcheck.json.bin": "9fcb6a8e413f1bbf0ba8213a121fc490dbde9d8cc47348fd9c8d94859568d1ae",
+    "results/vector_parent_highest_embedding_v1/20002_copy1_memcheck.json.bin": "31af27835959382363a76cc2fef726152742f26ffd57568e631c6c923a48da6e",
+    "results/vector_parent_y_cartan_wedge_v1/validation_report.json": "ab3956c18c9ea5f6da16c67c6347c5edd1c379a06a977f8429401714659d370a",
+    "results/vector_parent_y_mixed_images_v1/input_kernel.i64le": "d158e900f399cc93c64993250112b0e3d9e431277407135936ab5e5c854b7df0",
+    "results/vector_parent_y_mixed_images_v1/probe": "6f006b1ee7927b577eb49ad7fc10599ec800b763b0ef2b42b6556f070c889938",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy2_memcheck.json.bin": "e96d89e5ab7dfb3cbb1a7d1dc3cc726cd6f6b7f60b9a99c92ce6f8f431f2fa87",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy3_memcheck.json.bin": "3e026d781827edba2dafdab5ae1779df2481ad3c0fda2400747a7289dfdd0155",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy4_memcheck.json.bin": "eab22b7bbcc3415a5ee9f2d2fb96e060ab7b022ec3eff7d86851b3ad5a49c447",
+    "results/vector_parent_y_remaining_copies_v1/01002_copy5_memcheck.json.bin": "20afdb8e7a6ad7630c0a64ad38ee7e733e0a23eac3ceeed17e422e141df9c4e7",
+    "results/vector_parent_y_remaining_copies_v1/10002_copy2_memcheck.json.bin": "8aa45a82b10b07931934435bedc5f5b06fa9a0e1d4a22745d847795c21d2e878",
+    "results/vector_parent_y_remaining_copies_v1/10002_copy3_memcheck.json.bin": "98e58d415333c65f8aba947a2a26b1b8403391cd6926697e5163ef40fa4cf3c6",
+    "results/vector_parent_y_remaining_copies_v1/20002_copy2_memcheck.json.bin": "32a24ab05434709c06fcc536e3b3dc8a6b31cc8ca96056ec35eadc6201970f51",
+    "results/vector_parent_y_remaining_copies_v1/20002_copy3_memcheck.json.bin": "5505f5392bd75bc24c1fafa69f8acf7f77e00ebc95eb60b8e6804333468f8aa8",
+    "scripts/run_vector_parent_y_mixed_images.py": "1a8e508cb293fdfb74358c9328f504ccbd5a4a1d4b8a3cf01829ec3d2b99847b"
+  },
+  "source_column_order": [
+    [
+      "00002",
+      1
+    ],
+    [
+      "10010",
+      1
+    ],
+    [
+      "10002",
+      1
+    ],
+    [
+      "20002",
+      1
+    ],
+    [
+      "01002",
+      1
+    ],
+    [
+      "10002",
+      2
+    ],
+    [
+      "10002",
+      3
+    ],
+    [
+      "01002",
+      2
+    ],
+    [
+      "01002",
+      3
+    ],
+    [
+      "01002",
+      4
+    ],
+    [
+      "01002",
+      5
+    ],
+    [
+      "20002",
+      2
+    ],
+    [
+      "20002",
+      3
+    ]
+  ],
+  "Y_kernel_basis": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      15,
+      -12,
+      0,
+      0,
+      0,
+      988,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0
+    ],
+    [
+      0,
+      247,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ]
+  ],
+  "prototype_only": true,
+  "full_Bianchi_verified": false,
+  "boundary": "Non-Cartan exterior images of five Y combinations only. The four X images, joint mixed kernel, Cartesian normalization and full Bianchi identity remain separate gates."
+}

@@ -1,0 +1,162 @@
+{
+  "F_T_r_K0": [
+    [
+      26898,
+      -20275200
+    ],
+    [
+      38433,
+      20275200
+    ]
+  ],
+  "F_T_r_K1": [
+    [
+      26898,
+      1628774400
+    ],
+    [
+      38433,
+      -1628774400
+    ]
+  ],
+  "after_T_K0": [
+    [
+      5664,
+      98304
+    ],
+    [
+      22050,
+      79872
+    ],
+    [
+      38433,
+      30720
+    ],
+    [
+      54819,
+      -24576
+    ]
+  ],
+  "after_T_K1": [
+    [
+      5664,
+      1835008
+    ],
+    [
+      22050,
+      71680
+    ],
+    [
+      38433,
+      -2467840
+    ],
+    [
+      54819,
+      -458752
+    ]
+  ],
+  "direct_pbw_term_checks": [
+    1512,
+    1512,
+    1512,
+    1512
+  ],
+  "first_input_nonzero_minors": [],
+  "first_input_target_matrix": [
+    [
+      -20275200,
+      1628774400
+    ],
+    [
+      20275200,
+      -1628774400
+    ]
+  ],
+  "first_input_target_states": [
+    26898,
+    38433
+  ],
+  "formal_h3_K0": "-3 L^3 Z4(v1 wedge B)+24 s L Z4(v1 wedge B)",
+  "formal_h3_K1": "43 L^3 Z4(v1 wedge B)+52 s L Z4(v1 wedge B)",
+  "formal_terms": [
+    378,
+    378
+  ],
+  "inference": "None. The missing P_G factor invalidates the prior selector rank conclusion.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q1-five-column-join.json": "a56ac1a0103a8e5e901f5b5c0892bf90f2955aaede671f048e7c8e8f6bde7531",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-unit-spin-rotor-bridge.bin": "08b25b7ab1ce630fff2f85aa2e05795890b214f813a078769270cb69ddbae857",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": false,
+  "q1_theta22_h3_delay": "q1 theta22 contribution on this regular curvature input is s L^4 Z3(B), formal N5 and h7, so it cannot enter h3",
+  "regular_curvature_input": "A(s)=p(s) wedge v2 wedge v3 wedge v4, p(s)=v1+s w1, i_p A=s B",
+  "schema": "p06-grade20-fourform-q1-h3-selector-span-v1",
+  "scope": "Rejected raw diagnostic only. Recompute on one common parameter input, preferably A'=w1 wedge B where P_G A'=(1/2)p wedge B.",
+  "second_F_T_r_K0": [
+    [
+      27070,
+      28385280
+    ],
+    [
+      38635,
+      -28385280
+    ]
+  ],
+  "second_F_T_r_K1": [
+    [
+      27070,
+      -808304640
+    ],
+    [
+      38635,
+      808304640
+    ]
+  ],
+  "second_after_T_K0": [
+    [
+      5866,
+      15360
+    ],
+    [
+      38635,
+      -43008
+    ]
+  ],
+  "second_after_T_K1": [
+    [
+      5866,
+      -1233920
+    ],
+    [
+      38635,
+      1224704
+    ]
+  ],
+  "second_test_input_state": 5864,
+  "source_mutation": {
+    "K1_L3_coefficient": [
+      43,
+      44
+    ],
+    "first_target_delta": 33792000
+  },
+  "supersession": "Rejected as a common-input grade20 selector test: on the chosen parameter A=p wedge B, P_G A=s A, but the old four-column source terms were evaluated as T(A) without the required factor s. The raw selected-column arithmetic is retained only as a diagnostic.",
+  "two_input_target_determinant": -29844679163904000,
+  "two_input_target_matrix": [
+    [
+      -20275200,
+      1628774400
+    ],
+    [
+      28385280,
+      -808304640
+    ]
+  ],
+  "unit_terms": [
+    1512,
+    1512
+  ],
+  "valid_selector_inference": false
+}

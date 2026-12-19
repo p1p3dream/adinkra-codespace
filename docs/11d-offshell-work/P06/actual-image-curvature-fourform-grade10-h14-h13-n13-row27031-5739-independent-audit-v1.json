@@ -1,0 +1,62 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 4096,
+      "raw_target_weight_columns": 1197,
+      "sector": "44x44",
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 4096,
+      "raw_target_weight_columns": 2447,
+      "sector": "44x84",
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 4096,
+      "raw_target_weight_columns": 2447,
+      "sector": "84x44",
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 4096,
+      "raw_target_weight_columns": 4791,
+      "sector": "84x84",
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 4096,
+      "raw_target_weight_columns": 13602,
+      "sector": "128x128",
+      "unit_input_output": [
+        27031,
+        5739
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-h13-n13-row27031-5739-screen-v1.json": "5811127b10aa3ce888d7809d7ec1f599a25be6ac5ab86e7de946e8e503b227b1",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade10-h14-h13-n13-row27031-5739-independent-audit-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay of the selected grade10 h14 full-PBW charge-one row0 to2, using exact Chevalley Wick recurrence. Zero on the full raw tensor weight basis covers every highest type768 N13 correction for this row. Unrestricted W13 control, other h13 sectors, and selector compatibility remain separate."
+}

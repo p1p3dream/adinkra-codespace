@@ -1,0 +1,37 @@
+{
+  "schema": "11d-auxiliary-extended-combined-lowest-gauge-kernel-v1",
+  "metric_fixture_sha256": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+  "gamma_fixture_sha256": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+  "metric_checks": {
+    "metric_rows": 2112,
+    "metric_rank_Qi": 352,
+    "coordinate_axis_riemann_columns_detected": 66
+  },
+  "clifford_checks": {
+    "universal_T2_p_wedge_left_inverse_columns": 1760,
+    "universal_L_Cp_quadratic_coefficients_per_spinor_vector": 116160,
+    "T2_p_wedge_rank_at_reference_time_axis": 320,
+    "universal_T2_p_wedge_axes": 11,
+    "TW_2form_polynomial_columns": 1760,
+    "T2W2_1form_columns": 352
+  },
+  "scope": "All polynomial source operator columns in the first three aligned PBW weights; auxiliary-extended source only.",
+  "kernel_dimension_by_U_weight": {
+    "0": 32,
+    "1": 1079,
+    "2": 17984
+  },
+  "fraction_field_dimensions_from_analytic_bounds": {
+    "extra_kernel_lower_bound_per_clifford_basis": 1265,
+    "exterior_degree_three": {
+      "residual_kernel_lower_bound": 1127160,
+      "ordinary_gauge_upper_bound": 364570,
+      "nongauge_lower_bound": 762590
+    },
+    "exterior_degree_four": {
+      "residual_kernel_lower_bound": 17736960,
+      "potential_invisible_upper_bound": 11507200,
+      "independent_nonzero_primitive_potential_lower_bound": 6229760
+    }
+  }
+}

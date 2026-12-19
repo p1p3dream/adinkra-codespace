@@ -1,0 +1,54 @@
+{
+  "boundary": "Arithmetic necessary condition on declared generic quotient counts only; no rank, map, closure, action, or physical-spectrum certificate.",
+  "contract_arithmetic": null,
+  "count_provenance": "Becker-Butter-Linch-Sengupta 2021 table 3 reports 376 bosonic and 376 fermionic off-shell components modulo gauge for four manifest charges; this fixture HYPOTHESIZES the unchanged same finite generic quotient under all 32 charges.",
+  "declared_generic_quotient": {
+    "bosons": 376,
+    "fermions": 376
+  },
+  "disposition": "excluded_under_declared_full32_hypotheses",
+  "family_id": "published-376-each-unchanged-promoted-to-32-hypothesis",
+  "full32_gate_applicable": true,
+  "hypotheses": {
+    "complexified_generic_fiber": true,
+    "finite_generic_quotient": true,
+    "nondegenerate_generic_translation_bilinear": true,
+    "strict_full_charge_closure": true
+  },
+  "hypothetical_promotion": true,
+  "manifest_supercharges": 32,
+  "minimum_additional_effective_classes_if_retained": {
+    "bosons": 32392,
+    "fermions": 32392
+  },
+  "missing_complete_family_contract_fields": [
+    "base_ring_and_real_structure",
+    "field_representations",
+    "gauge_representations",
+    "constraint_representations",
+    "gauge_map_and_reducibility",
+    "constraint_map_and_TG_witness",
+    "generic_rank_certificates",
+    "old_class_retention_map",
+    "operator_degree_bounds",
+    "frozen_and_variable_laws",
+    "intertwiner_completeness_certificate",
+    "field_redefinition_equivalences",
+    "normalization_branches"
+  ],
+  "parity_remainders": {
+    "bosons": 376,
+    "fermions": 376
+  },
+  "required_parity_multiple": 32768,
+  "schema": "off11-p06-preflight-v1",
+  "self_test": {
+    "four_charge_control_skips_full32_gate": true,
+    "minimal_full32_block_passes_size_but_not_contract": true,
+    "published_unchanged_promotion_excluded": true,
+    "synthetic_complete_arithmetic_passes_without_certification": true,
+    "synthetic_rank_mutation_detected": true
+  },
+  "size_gate_pass": false,
+  "source_rank_arithmetic": null
+}

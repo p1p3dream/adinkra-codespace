@@ -1,0 +1,89 @@
+{
+  "common_parameter": "A'=w1 wedge (v2 wedge v3 wedge v4), i_p A'=B/2",
+  "compiled_sha256": "4b66855566b17384549c7e700e83372a30be4ce2dafc1e0bf90aca14a5855305",
+  "cpp_sha256": "7fb6828427f7ac2b3c8c3bd39194b483ebf68088401ec073c87560c29e6f7880",
+  "entries": [
+    {
+      "common_parameter_factor": "1/2 from i_p(w1 wedge B)=B/2",
+      "first_cell": [
+        3225418752,
+        -512
+      ],
+      "formal_degree": 14,
+      "formal_sha256": "af16b2c3aa2bdb1d9a1a838fe9fc19ecc18573207b00a61031753469870e0252",
+      "formal_terms": 6006,
+      "full_run": "input=6006 candidates=18036018 nonzero=4024576 output=3003",
+      "gpu_sha256": "c4b5cd59ae7e6580cc22c5261b2010a294fd9893d5c9bad77c2010a9fff920d1",
+      "height": 6,
+      "momentum_degree": 2,
+      "name": "q2-theta18-00010",
+      "numerator_sha256": "5b937a70f63fb27149cdefc7d9cf125e75d8d7986fe7814cd4f0e6aa03a7b4d5",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-00010-common-h6-split.bin",
+      "payload_sha256": "084aa0bd23da58fdb02e287c2d8ceccde0b4e316dbfe107b3374aa2ad29effad",
+      "positive_D5_terms": 6006,
+      "radical_degree": 6,
+      "s_order": 0,
+      "sample_output_sha256": "0d2cb23267f23bf4330f54ec49bf6a4c7dc52ff03dea5ffeea3cb8e0036ed48f",
+      "split_h6_terms": 3003,
+      "stored_split_coefficient_denominator": 1,
+      "theta_degree": 18
+    },
+    {
+      "common_parameter_factor": "1/2 from i_p(w1 wedge B)=B/2",
+      "first_cell": [
+        66911232,
+        -5376
+      ],
+      "formal_degree": 14,
+      "formal_sha256": "3dc9f478a0c0846d49f034aed9d69b7ef5707bb3ca2fec60e1db7020a03dc810",
+      "formal_terms": 273564,
+      "full_run": "input=273564 candidates=821512692 nonzero=192001176 output=158013",
+      "gpu_sha256": "821b994956b0c482a5cf98a10864c90a344d0a3f11d2924f57b7abcc466f13e4",
+      "height": 6,
+      "momentum_degree": 2,
+      "name": "q2-theta18-00010-copy1",
+      "numerator_sha256": "8504d6cc93a65e745b821865182cbed575829ec887553981d2ecc0c4d1eea52a",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-00010-copy1-common-h6-split.bin",
+      "payload_sha256": "81f14982bbd4f757a6e6355d2d7a16e891a95e5afa55980393f389be39a6ea80",
+      "positive_D5_terms": 273564,
+      "radical_degree": 6,
+      "s_order": 0,
+      "sample_output_sha256": "d3b5210c0be308f721dec81d4c2199b10e7967be2f3cd99fd3998847596b07a2",
+      "split_h6_terms": 158013,
+      "stored_split_coefficient_denominator": 1,
+      "theta_degree": 18
+    },
+    {
+      "common_parameter_factor": "1/2 from i_p(w1 wedge B)=B/2",
+      "first_cell": [
+        66911232,
+        5376
+      ],
+      "formal_degree": 14,
+      "formal_sha256": "3e9e565ef341bd80eb769fb4d6314b9579cadc7cea03f70cfb5e7036153c8121",
+      "formal_terms": 274318,
+      "full_run": "input=274318 candidates=823776954 nonzero=192784818 output=236480",
+      "gpu_sha256": "81621b13180ee49222a1cc8811832a481d0d75750933db5d1cbe83d84d4da69d",
+      "height": 6,
+      "momentum_degree": 2,
+      "name": "q2-theta18-10100",
+      "numerator_sha256": "3dd67830e2e78d84fa2aa8001218b6898068671ee1eacea2ca870e9db5d61ce3",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-10100-common-h6-split.bin",
+      "payload_sha256": "ed93939c1bf656e0aa7b1b2168a2f406703031baf4c842e64a1ee4ee11710529",
+      "positive_D5_terms": 274318,
+      "radical_degree": 6,
+      "s_order": 0,
+      "sample_output_sha256": "fe9bb140831f665357307013c9ace117e31fe685baa8219eca38b8ce05c76fc5",
+      "split_h6_terms": 236480,
+      "stored_split_coefficient_denominator": 1,
+      "theta_degree": 18
+    }
+  ],
+  "filtered_rotor": "Each 14-form mask has exactly C(14,6)=3003 radial-choice terms in the N6 block; C++ exterior signs checked against Python on eight full masks per source.",
+  "gamma_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+  "options_sha256": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70",
+  "passed": true,
+  "schema": "p06-grade14-q2-h6-filtered-jets-v1",
+  "scope": "Exact three q2 theta18 common-input h6 split-source preflight; target Fhat, correction and selector remain untested. The three other h6 geometric channels are separate.",
+  "source_rank_sha256": "fddaece0eeef9bdd4693e51dbd12a7ddbae741819ec1a3031dd47751ea11e006"
+}

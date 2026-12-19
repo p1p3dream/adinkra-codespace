@@ -1,0 +1,122 @@
+{
+  "cached_generator_charge_responses": 42880,
+  "exact_selected_gauge_rank": 5,
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_full_firstjet_nonold_quotient_v1.json": "3fd1699768d8939b33a36747fd279cc90c9ac4d66a612bb771efa7d99be151a7",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_hom_span_v1.json": "78132c5689a317fb297929fd9aecd0b504ced80d879b8ecad53675d77ae7ab91",
+    "scripts/offshell11/direct_p04_w1408_pair_relation_gauge_rank_v1.py": "323078496fe95834cc5dc7ab6e89357b247e7c2ec9a88b074082736d87d512e9"
+  },
+  "nonzero_selected_rows": 1024,
+  "pair_relation_columns": [
+    [
+      "form2",
+      0
+    ],
+    [
+      "form2",
+      1
+    ],
+    [
+      "form3",
+      0
+    ],
+    [
+      "form3",
+      1
+    ],
+    [
+      "hook2",
+      0
+    ],
+    [
+      "hook3",
+      0
+    ]
+  ],
+  "passed": true,
+  "schema": "direct-p04-w1408-pair-relation-gauge-rank-v1",
+  "scope": "Exact old-gauge source input and old-A3 output (3,4,5), charge 0, for each of the six pair-gamma-minus-matched-degree-one first-jet quotient relations. Full rank needs only selected rows; lower rank is not complete unless all 32^3 triples were checked. Nonzero gauge output could still be canceled by old-fermion or other new-field contributions, so this is not a no-go for a gauge graph.",
+  "selected_old_gauge_charge_triples_checked": 32768,
+  "selected_witnesses": [
+    {
+      "old_gauge_triple": [
+        14,
+        0,
+        0
+      ],
+      "pivot": 0,
+      "row_scaled_180": [
+        -192,
+        0,
+        192,
+        0,
+        432,
+        0
+      ]
+    },
+    {
+      "old_gauge_triple": [
+        15,
+        1,
+        0
+      ],
+      "pivot": 3,
+      "row_scaled_180": [
+        0,
+        0,
+        0,
+        256,
+        0,
+        3840
+      ]
+    },
+    {
+      "old_gauge_triple": [
+        12,
+        2,
+        0
+      ],
+      "pivot": 2,
+      "row_scaled_180": [
+        0,
+        0,
+        -192,
+        -672,
+        -432,
+        720
+      ]
+    },
+    {
+      "old_gauge_triple": [
+        6,
+        8,
+        0
+      ],
+      "pivot": 4,
+      "row_scaled_180": [
+        0,
+        0,
+        128,
+        -352,
+        -3792,
+        3120
+      ]
+    },
+    {
+      "old_gauge_triple": [
+        4,
+        10,
+        0
+      ],
+      "pivot": 5,
+      "row_scaled_180": [
+        0,
+        0,
+        0,
+        384,
+        0,
+        -8640
+      ]
+    }
+  ]
+}

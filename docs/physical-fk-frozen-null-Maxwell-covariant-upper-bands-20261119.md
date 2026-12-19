@@ -1,0 +1,21 @@
+# Normalized Maxwell top curvature with both upper metric bands zero
+
+19 November 2026. The frozen Maxwell matter packet realizes the normalized degree-two Maxwell generator in the top exterior coefficient while annihilating the two highest unwanted metric bands on the whole polynomial mass shell. The lower metric bands and the coupled selected equations are not verified.
+
+## Exhaustive covariant input frame
+
+The [previous character inventory](physical-fk-frozen-null-Maxwell-top-seed-20261119.md#the-first-complete-covariant-test-has-18-input-parameters) gives 18 equivariant inputs: one in \(H_{31}\), sixteen in \(pH_{29}\), none in \(\Psi_{32}\) and one in \(p\Psi_{30}\), where subscripts count Weyl exterior degree. This calculation constructs all 18.
+
+Five \(B_5\) simple raising actions were built from the authenticated Cartesian Clifford matrices. The Cartan coordinates intertwine the actual derivative bracket and keep the typed frame gamma-traceless. Ordinary Weyl exterior powers are used for the PBW grading, so a change of spin basis does not discard contraction terms. The \(pH_{29}\) highest-weight block has 18,812 columns and 46,669 rows. Exact single-variable and two-variable elimination reduces it to 4,014 columns and 26,845 rows. The RTX 4090 gives rank 3,998 over \(\mathbb F_{257}\); the sixteen rational vectors independently satisfy all 746,704 original row checks. The remaining \(H_{31}\) and \(p\Psi_{30}\) blocks have exact nullity one each. There is no fourth block at this highest weight.
+
+## Literal metric cancellation over the full cone
+
+In Weyl coordinates the frame metric is \(DH\), with one wedge and one Clifford contraction in left derivative multiplication. The scale term has degree zero. The exact replay calculates both \(\mathsf R_{32}\) and \(\mathsf R_{30}\) using the literal Eq. (25) and double curl, reducing polynomial coefficients by \(p_0^2=\sum_{a>0}p_a^2\). It uses the 55 chart entries \(\mathsf R_{0i,0j}\) per PBW word; these determine a Bianchi-closed Riemann tensor when \(p_0\ne0\), so their polynomial vanishing on this open set gives vanishing on the full shell. The 17,040 nonzero coefficient rows have **exact rank two** over \(\mathbf Q(i)\). The GPU replay gives the same rank, and the direct fixed-momentum implementation independently matches 492,030 cells at a dense null point.
+
+The remaining 16-dimensional kernel contains an explicit input in \(pH_{29}\) alone, combining two archived equivariant vectors. Its literal \(A_3\) top coefficient has momentum degree one. The multiplicity of \(\Lambda^4 V\) in \(V\otimes\Lambda^3 V\) is one, so this covariant coefficient is a scalar times \(\iota_{p^\sharp}C\). For the highest generator \(C=(e^1-i e^2)\wedge(e^3-i e^4)\wedge(e^5-i e^6)\wedge(e^7-i e^8)\), the scalar before normalization is exactly **\(-56,371,445,760\)**. The two independent polarizations also reproduce the contraction, with the expected signs and factors of \(i\). Dividing by this constant gives \(G_{32}=p\wedge\iota_{p^\sharp}C\), with no momentum division. The top Rarita coefficient is zero by parity. The normalized upper-band solutions form an affine space of dimension **15** in these 18 inputs. This is distinct from the earlier 15-dimensional common-parent candidate space.
+
+## Next rows
+
+The first additional test needs the wrong metric band \(\mathsf R_{28}\) and the degree-31 PBW row of the unchanged matter descendant. The latter couples \(D G_{30}\), the contraction in \(D G_{32}\), and the degree-31 Rarita curvature. Only two new source slots enter: \(p^2H_{27}\) and \(p^2\Psi_{28}\), where \(p^2\) here denotes coefficient degree two modulo the momentum quadric, not its defining polynomial. Their \(\Lambda^4 V\) multiplicities are 51 and 2. Together with the 18 upper inputs this gives a **71-parameter** covariant test. Those 53 new intertwiners and equation rows have not yet been evaluated.
+
+[Seal and replay operands](../results/fk_eq40_20261031/physical-dual-typed-first-local-gauge-20261119/frozen-null-Maxwell-covariant-upper-bands-20261119/). This is an exact-shell result within the unchanged source. It neither builds the missing off-shell gauge map nor runs the decisive 77-column quotient.

@@ -1,0 +1,574 @@
+{
+  "cached_selected_control_matched": true,
+  "cap": 15000000,
+  "carry": "2bbaf878708bc98a0e40025a1c9d650b0a6de686882187c5e0cc07defd5e27d6",
+  "control_cached_selected_copy": {
+    "expected_shared_adjoint_read": 27035,
+    "full_top_subtract": 12174,
+    "id": [
+      "weyl",
+      "41000",
+      0,
+      1
+    ],
+    "new_top_remainder": 50660,
+    "raw_lower": 12174,
+    "reuse_coefficients": [
+      53951,
+      18889
+    ]
+  },
+  "cross": "4f66d3fa75d8d86c7835dc4bbd205172a1a596bf23b46c8070bbe62c4fc20dc5",
+  "first_gain": {
+    "id": [
+      "weyl",
+      "42000",
+      0,
+      0
+    ],
+    "provisional_natural85_unit": 49189,
+    "row84_coefficient": 1741,
+    "schur_value": 47479,
+    "verified_extended_prefix": false
+  },
+  "first_lower_weights": [
+    0,
+    62519,
+    63251,
+    40926,
+    58925,
+    13230,
+    4038,
+    45868,
+    55647,
+    59078,
+    40856,
+    63167,
+    1493,
+    28893,
+    50514,
+    21168,
+    38124,
+    36396,
+    16053,
+    30280,
+    36726,
+    3769,
+    14911,
+    12371,
+    37334,
+    0,
+    36207,
+    39280,
+    11066,
+    645,
+    49974,
+    33775,
+    0,
+    63586,
+    10140,
+    0,
+    36927,
+    7329,
+    14371,
+    25668,
+    21329,
+    61357,
+    1,
+    0,
+    0,
+    0
+  ],
+  "first_upper_subtraction": [
+    10170,
+    62437,
+    30206,
+    49127,
+    63323,
+    57463,
+    15952,
+    0,
+    9424,
+    60852,
+    11008,
+    61299,
+    60301,
+    31041,
+    0,
+    33783,
+    48214,
+    13741,
+    10081,
+    47183,
+    52972,
+    29807,
+    22123,
+    21110,
+    17180,
+    0,
+    21771,
+    24147,
+    60379,
+    46956,
+    47227,
+    0,
+    48103,
+    59321,
+    15052,
+    50646,
+    34480,
+    27838,
+    0,
+    25086,
+    30709,
+    0
+  ],
+  "natural_unit84": 52470,
+  "no_old_cross_source_or_capped_route_replay": true,
+  "parent": "f18d071c2408043fa8f5703b1eb1097daed12e759fd801ac57fadcc3fa2e852d",
+  "prime": 65521,
+  "prior_top_fold_refs": "3c6b3cfbe378c526eea865ca69ecfead462f4e29a4e7fc750a426e1211ee197f",
+  "rho84": 38958,
+  "rss_bytes": 236732416,
+  "schema": "p05-d9-row84-folded-genuine-weyl-v1",
+  "seconds": 1.814078082999913,
+  "stages": [
+    {
+      "axes": {
+        "charged": 220698,
+        "fused_progress": {
+          "cancelled_after_sum": 2074,
+          "completed": true,
+          "dots": 40,
+          "dropped_edges": 25677,
+          "last_node": 109,
+          "nonzero_dots": 34,
+          "peak": 46115,
+          "retained_edges": 35481
+        },
+        "graph_nodes": 78,
+        "literal_branch": {
+          "compared_nonzero": true,
+          "literal_packet_dots": [
+            [
+              7,
+              7221
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              10,
+              7221
+            ]
+          ],
+          "node": 7,
+          "root_path": [
+            1,
+            0,
+            0
+          ],
+          "unpruned_exterior_support": 912
+        },
+        "literal_dot_table": "bbd2f1756b288299898462dacd55d4b20080938c057ea99b2c4b198ddf284ca2",
+        "mask_progress": {
+          "live_cache_and_masks": 26683,
+          "mask_nodes": 64,
+          "whole_preimage_keys": 39
+        },
+        "masks": {
+          "deduplicated_parent_contributions": 4,
+          "distinct_immutable_sets": 66,
+          "literal_cached_edge": {
+            "add_index": 17,
+            "child": 30289920,
+            "drop_index": 16,
+            "literal_signed_coeff": 1,
+            "parent": 30224384,
+            "root_index": 4,
+            "transpose_signed_coeff": 1
+          },
+          "live_cache_and_masks": 37095,
+          "logical_mask_entries": 36704,
+          "mask_nodes": 78,
+          "peak_cache_and_masks": 37559,
+          "whole_preimage_hits": 22,
+          "whole_preimage_keys": 55
+        },
+        "meter": {
+          "fixed_left_highest_intersection": 152,
+          "fused_left_packet_dot_terms": 14537,
+          "fused_left_signed_transition_tests": 61158,
+          "intern_probes": 135,
+          "literal_cached_preimage_validation": 3,
+          "literal_validation_dot_terms": 1010,
+          "literal_validation_transitions": 2680,
+          "packet_local_mask_entries": 5788,
+          "parent_edge_requests": 77,
+          "parent_expression_probes": 78,
+          "preimage_child_keys": 28441,
+          "preimage_root_probes": 54753,
+          "right_native_pairing": 4176,
+          "right_predecessor_root_tests": 4635,
+          "right_seed_assembly": 1320,
+          "right_transpose_transitions": 4635,
+          "unique_parent_mask_union_entries": 28426,
+          "whole_preimage_cache_probes": 77
+        },
+        "moves_after_masks": 126395,
+        "packet_sha256": "75f0deee22809c21c5883b0af73e3b0d70880ec33b2093450d8c3e649830131e",
+        "preparation": 8617,
+        "right_seeds": {
+          "largest_seed_entries": 120,
+          "literal_gram_back_substitution": true,
+          "moves": 1320,
+          "nonzero_nodes": 16,
+          "right_seed_entries": 1260
+        },
+        "right_transpose": {
+          "highest_entries": 55,
+          "paths": 56,
+          "peak": 1278,
+          "sampled_literal_right_coefficients": 128
+        },
+        "root_intersections": [
+          152
+        ],
+        "values": [
+          0,
+          27035
+        ],
+        "weighted_exterior": 17034
+      },
+      "compressed_packets": 13,
+      "corrected_row84": [
+        0,
+        0
+      ],
+      "graph_nodes": 78,
+      "ids": [
+        [
+          "weyl",
+          "41000",
+          0,
+          0
+        ],
+        [
+          "weyl",
+          "41000",
+          0,
+          1
+        ]
+      ],
+      "inverse_upper_packet_controls": 369,
+      "known_upper_offsets": [
+        0,
+        27035
+      ],
+      "new_upper_coordinate_support": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40
+      ],
+      "prep": 8617,
+      "type": "41000",
+      "upper_subtraction": [
+        0,
+        0,
+        7814,
+        53604,
+        38419,
+        3183,
+        56515,
+        0,
+        63065,
+        16196,
+        7854,
+        43190,
+        33868,
+        52305,
+        0,
+        19541,
+        36810,
+        57757,
+        43341,
+        24298,
+        27714,
+        12902,
+        41088,
+        43079,
+        61880,
+        0,
+        55156,
+        56029,
+        24617,
+        36841,
+        823,
+        0,
+        46213,
+        41465,
+        49824,
+        50496,
+        13216,
+        26277,
+        0,
+        50838,
+        15234,
+        0
+      ]
+    },
+    {
+      "axes": {
+        "charged": 750130,
+        "fused_progress": {
+          "cancelled_after_sum": 6529,
+          "completed": true,
+          "dots": 180,
+          "dropped_edges": 104550,
+          "last_node": 153,
+          "nonzero_dots": 172,
+          "peak": 88926,
+          "retained_edges": 173889
+        },
+        "graph_nodes": 247,
+        "literal_branch": {
+          "compared_nonzero": true,
+          "literal_packet_dots": [
+            [
+              13,
+              43708
+            ],
+            [
+              14,
+              43708
+            ]
+          ],
+          "node": 36,
+          "root_path": [
+            1,
+            2,
+            1,
+            0,
+            0
+          ],
+          "unpruned_exterior_support": 576
+        },
+        "literal_dot_table": "de2314047f9dd7575d43f0dcc9d5fdb3d6455683123ab8f4dab97c82c22ed012",
+        "mask_progress": {
+          "live_cache_and_masks": 63525,
+          "mask_nodes": 192,
+          "whole_preimage_keys": 70
+        },
+        "masks": {
+          "deduplicated_parent_contributions": 16,
+          "distinct_immutable_sets": 139,
+          "literal_cached_edge": {
+            "add_index": 17,
+            "child": 30289920,
+            "drop_index": 16,
+            "literal_signed_coeff": 1,
+            "parent": 30224384,
+            "root_index": 4,
+            "transpose_signed_coeff": 1
+          },
+          "live_cache_and_masks": 77870,
+          "logical_mask_entries": 174911,
+          "mask_nodes": 247,
+          "peak_cache_and_masks": 78034,
+          "whole_preimage_hits": 116,
+          "whole_preimage_keys": 130
+        },
+        "meter": {
+          "fixed_left_highest_intersection": 52,
+          "fused_left_packet_dot_terms": 79060,
+          "fused_left_signed_transition_tests": 278439,
+          "intern_probes": 311,
+          "literal_cached_preimage_validation": 3,
+          "literal_validation_dot_terms": 700,
+          "literal_validation_transitions": 1960,
+          "packet_local_mask_entries": 6547,
+          "parent_edge_requests": 246,
+          "parent_expression_probes": 247,
+          "preimage_child_keys": 76127,
+          "preimage_root_probes": 153366,
+          "right_native_pairing": 1592,
+          "right_predecessor_root_tests": 31003,
+          "right_seed_assembly": 6720,
+          "right_transpose_transitions": 31003,
+          "unique_parent_mask_union_entries": 72842,
+          "whole_preimage_cache_probes": 246
+        },
+        "moves_after_masks": 319601,
+        "packet_sha256": "c54d97eed750445f9dadf944afd97b4c21bd78f44f27fb760303d0eb0e55b59f",
+        "preparation": 9666,
+        "right_seeds": {
+          "largest_seed_entries": 120,
+          "literal_gram_back_substitution": true,
+          "moves": 6720,
+          "nonzero_nodes": 82,
+          "right_seed_entries": 6540
+        },
+        "right_transpose": {
+          "highest_entries": 178,
+          "paths": 247,
+          "peak": 6840,
+          "sampled_literal_right_coefficients": 130
+        },
+        "root_intersections": [
+          52
+        ],
+        "values": [
+          47479,
+          4899
+        ],
+        "weighted_exterior": 84314
+      },
+      "compressed_packets": 16,
+      "corrected_row84": [
+        47479,
+        4899
+      ],
+      "graph_nodes": 247,
+      "ids": [
+        [
+          "weyl",
+          "42000",
+          0,
+          0
+        ],
+        [
+          "weyl",
+          "42000",
+          0,
+          1
+        ]
+      ],
+      "inverse_upper_packet_controls": 377,
+      "known_upper_offsets": [
+        0,
+        0
+      ],
+      "new_upper_coordinate_support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40
+      ],
+      "prep": 9666,
+      "type": "42000",
+      "upper_subtraction": [
+        10170,
+        62437,
+        30206,
+        49127,
+        63323,
+        57463,
+        15952,
+        0,
+        9424,
+        60852,
+        11008,
+        61299,
+        60301,
+        31041,
+        0,
+        33783,
+        48214,
+        13741,
+        10081,
+        47183,
+        52972,
+        29807,
+        22123,
+        21110,
+        17180,
+        0,
+        21771,
+        24147,
+        60379,
+        46956,
+        47227,
+        0,
+        48103,
+        59321,
+        15052,
+        50646,
+        34480,
+        27838,
+        0,
+        25086,
+        30709,
+        0
+      ]
+    }
+  ],
+  "top_chart": "6c8ff3d1e5bef3e3225a8086de07fb87ad3dabc65b4b250bfa1470c8a2c828cc"
+}

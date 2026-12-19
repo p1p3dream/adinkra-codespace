@@ -1,0 +1,38 @@
+{
+  "schema": "p05-six-graph-outer-rank4-witness-v1",
+  "source_graph_receipt_sha256": "627af12e90ff11e460d9f617e58a6ac871b4861a22507a5b9fe24dcba4cac3da",
+  "source_graph_matrix_sha256": "78cbdc2834269e364da6fbc191c648bbf69611a87a7f93680a4e1a1c0fb3dff7",
+  "exact_outer_rank": 4,
+  "outer_shape": [
+    6,
+    56
+  ],
+  "one_explicit_common_plane": true,
+  "graph_and_outer_with_zero_actual_invisible_lift": false,
+  "chosen_plane_fails_coupled_core": true,
+  "chosen_plane_G00_compressed_rank": 0,
+  "actual_invisible_lift_on_chosen_plane": [
+    false,
+    false
+  ],
+  "actual_invisible_lift_rank_pairs": [
+    [
+      56,
+      57
+    ],
+    [
+      56,
+      57
+    ]
+  ],
+  "plane_only_core": [
+    "P^dagger G00 P>0",
+    "P^dagger (G00-G22) P=0",
+    "P^dagger G02 P=0",
+    "B=P^dagger (2G00-G11)P is positive rank one"
+  ],
+  "remaining_coupling": "same plane with middle row w^dagger P^dagger R1 Z=0 for ker B vector w, and K ker(P^dagger)=0; normalization produces the 20 core quadratics",
+  "excluded_plane_stratum": "any plane meeting either outer Kraus kernel, as Gaa_P would be singular",
+  "witness_matrix_sha256": "6d0502fb9ba101acd0fa6875c1fd5253598e8272424685746cb926023630f5b6",
+  "scope": "exact rank4 counterexample to an unconditional outer rank floor; not a full coupled witness; no new root or bottom test"
+}

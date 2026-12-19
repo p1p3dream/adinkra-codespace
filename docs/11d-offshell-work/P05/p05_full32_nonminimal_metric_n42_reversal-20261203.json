@@ -1,0 +1,107 @@
+{
+  "schema": "p05-full32-nonminimal-metric-n42-reversal-checkpoint-v1",
+  "bound_receipt_sha256": {
+    "p05_full32_nonminimal_metric_n32_prefix_check-20261203.json": "74e734381aca2173f8ceb3e7db908a18fc22c3c80dc4924ef94a5540994b133d",
+    "p05_full32_nonminimal_metric_n32_native-20261203.json": "26d3d88203c2698f9d079094016e483a85a2515474f908b7ca896c98799fd075",
+    "p05_full32_metric_independent_axis_transfer-20261203.json": "16e47bf28df5eecc624ee24034321a0c6183667c2cfd3856c51ccf8ef3439e72",
+    "p05_full32_nonminimal_metric_frame_contraction-20261203.json": "9e3c49b94747d8c6c1362dc553e5705b0b022c0216ee62f637d724eff2ffce04"
+  },
+  "prime": 65521,
+  "disk_cap_bytes": 6442450944,
+  "live_request_cap": 450000,
+  "Bpoly_source_sha256": "7dacf4509b6e333ed3e9cbe9786aefa2864429e7bf35c2d68e53f2f02ec6a62e",
+  "Bpoly_flipped_eligible_sha256": "c95b71c5f9b54d859f342efc6c70cce899ed180155b09cf0db50ad4308f99ffc",
+  "Bpoly_flipped_eligible_terms": 48180,
+  "rank_one_reversal_modes": [
+    [
+      0,
+      "15",
+      "15"
+    ],
+    [
+      1,
+      "5",
+      "-5"
+    ],
+    [
+      2,
+      "-25/9",
+      "-25/9"
+    ],
+    [
+      3,
+      "-17/3",
+      "17/3"
+    ],
+    [
+      4,
+      "-17/33",
+      "-17/33"
+    ],
+    [
+      5,
+      "1615/99",
+      "-1615/99"
+    ],
+    [
+      6,
+      "1615/33",
+      "1615/33"
+    ]
+  ],
+  "angular_output_sha256": "0669056179e4f4e3bcdc2eba189a0b29d9c50882a57d7b7208ee3d154545de4b",
+  "angular_output_terms": 2122599,
+  "stages": {
+    "flipped-A1": {
+      "manifest_sha256": "08fd6a738e8fd0e8ca69a949de3413bf44e6f205b09ea4c5d2f3ae8731b41fd2",
+      "binding": "83aa4f65bd20eabbf01de2513f65a08c5d68c1a0062d45b947189c915c6964e5",
+      "committed_inputs": 48180,
+      "committed_work_or_groups": 5838480,
+      "flush_commits": 10,
+      "stage_peak_bytes": 25273596,
+      "output_terms": 810557,
+      "output_sha256": "cf1c8c96e88f9f025522bee2484af606f33f0c27a5fa1c103c0606adc9f4c2ba"
+    },
+    "flipped-A2": {
+      "manifest_sha256": "6d49fdeaffdbde4657eac68a887f02ff4438250cb9ab8b3d3d94a351cedf6ba5",
+      "binding": "41c79e5ee60941e282d1b5e9e7522e64b8069f1d78515f005ab3fc8595b4fd45",
+      "committed_inputs": 810557,
+      "committed_work_or_groups": 20126466,
+      "flush_commits": 50,
+      "stage_peak_bytes": 105901020,
+      "output_terms": 2122599,
+      "output_sha256": "d8d621d30f086f70ee69fccc4cd8389de9b10ec5689475a717a55311b89dc18e"
+    },
+    "top": {
+      "manifest_sha256": "1c67ff53e1926639918a2ed3dcd1e183a8721d3bb4e8daa573773fffe98b4272",
+      "binding": "c50bf2856506baac1c16f55f9bbbc02b0fd6985e85226e57c46b6f0f568a6904",
+      "committed_inputs": 2122599,
+      "committed_work_or_groups": 0,
+      "flush_commits": 12,
+      "stage_peak_bytes": 89946840,
+      "output_terms": 3644429,
+      "output_sha256": "15024519401ef0e2797f52b40a0286c589fdf015dfa8de5724166390eaf76e79"
+    },
+    "requests": {
+      "manifest_sha256": "1c1f9065e598656e1530e46601222b9fd10295be94d1d3e614b989f5bfe48374",
+      "binding": "c8fbb1cc4afdd841dca17d196a1eddabc0a79b7446603e61efe88016cb0f613f",
+      "committed_inputs": 3644429,
+      "committed_work_or_groups": 60631,
+      "flush_commits": 43,
+      "stage_peak_bytes": 198003576,
+      "output_terms": 5200523,
+      "output_sha256": "01395211f5e18d2b9685fc985d2744e1f341ea50f809f8f27aa7a2064316d5f2"
+    }
+  },
+  "cofactor_ranges": 53,
+  "distinct_cofactor_requests": 5200523,
+  "cofactor_checkpoint_sha256": "57fbc38ddc7729837feb77161b562397593125057a89b311e2bc3e6ef892461a",
+  "cofactor_matrices_sha256": "2ad5cdec759e564687d3426c350766bdc16389214e61e0a5db64ec5e82971ff8",
+  "small_integer_reference_checks": 12,
+  "finite_comparison_common_denominator": 3448023220224000,
+  "raw_independent_N42": 42840,
+  "independent_N42": 58889,
+  "orthogonal_N42": 49170,
+  "switch_rule_partial_sum": 41179,
+  "scope": "Full N[4,2] scalar reconstructed from covered durable checkpoints. No projected scalar or later coefficient."
+}

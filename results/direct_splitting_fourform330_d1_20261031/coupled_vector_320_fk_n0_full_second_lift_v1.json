@@ -1,0 +1,58 @@
+{
+  "boundary": "Exact full special-fibre scalar cancellation through radical degree two for the pinned null-leg-10 source, using two explicit invariant degree-two correction vectors. Degree three, regular-DVR lift, F readout, physical off-shell closure, and irreducibility remain open.",
+  "degree_one_radical2_residual_nonzero_cells": 174592,
+  "degree_one_source_combination_complex_factor": "-i/2304",
+  "degree_one_source_combination_numerator": [
+    1,
+    0,
+    0,
+    1,
+    -21
+  ],
+  "degree_two_active_image_nonzero_cells": [
+    147968,
+    173824
+  ],
+  "degree_two_scalar_source_blocks": [
+    {
+      "coefficient": "1/98304",
+      "primitive_basis_index": 0,
+      "weight_doubled": [
+        2,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "coefficient": "1/1769472",
+      "primitive_basis_index": 1,
+      "weight_doubled": [
+        2,
+        2,
+        2,
+        0
+      ]
+    }
+  ],
+  "degree_zero_source_line": "abstract null leg 10",
+  "exact_raw_numerator_identity": "1536 * degree1_radical2_residual + i * (18 * degree2_36_active_image + degree2_84_active_image) = 0",
+  "full_target_cells_checked": 5406720,
+  "full_target_residual_nonzero_cells": 0,
+  "input_sha256": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_active_derivative_44_to_128_v1.json": "4924459ccb082f9e883743d7f6f77a78fefa81c08f79a357f09be7b64d8aa3f5",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_active_derivative_84_to_128_v1.json": "0179e9440995d20416cbc4a060979d7643d14d417c32e5cbc852359c88e53574",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_n0_degree2_scalar_correction_basis_v1.json": "c83bc157cf91a6590e07cb06cc21805ad91e17296ac6e0a4880b5f393e75810a",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_n0_full_first_lift_v1.json": "fa89737724079ae423d3ea9f6535216bc92b5ba385000720987ed8aa6d6d6162",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_n0_second_lift_factor_v1.json": "fd8424c9759703270fcc60e84d364ea4a0e311807c7965a667378d9ec8bbafbb",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_radical_charge_split_v1.json": "ccdd3481e193665d0219965621fbff641b81b7bc5520c25d2d8a2f4d9c88a633",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_source_scalar_n1_v1.json": "1b735834ef0d6773574cef69bbd490b6a57d1ce73894996bc90eddfd098b8123",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_form_frame_join_v1.json": "835902faa7ca517cf0a0196c5e763cf2d708243d5d1eac93478ef5225ff2d07d",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_fk_n0_full_second_lift_v1.py": "51dc9f8ddf25db614c126f2c8eaa7091d86d619219a7f35ec50013290d454382"
+  },
+  "one_coefficient_mutation_changed_cells": 147968,
+  "passed": true,
+  "schema": "coupled-vector-320-fk-n0-full-second-lift-v1"
+}

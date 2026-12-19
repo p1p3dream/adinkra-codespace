@@ -1,0 +1,941 @@
+{
+  "actual_source_binding": {
+    "ordered_count7_heads": {
+      "count7_r0": {
+        "file": "p05_full32_cartan_85_joint_constant_r1-20261204-source-r0.json.gz",
+        "metadata": {
+          "Cartan": 7,
+          "active_point_stabilizer_dim": 23,
+          "active_point_tangent_rank": 15,
+          "ambient": 22,
+          "coefficient_kernel": 15,
+          "contraction_rank": 0,
+          "count": 7,
+          "dense_modular_used_only_for_exact_reconstruction": true,
+          "exact_stabilizer_vectors": 15,
+          "fixed_evaluation_nnz": 121522,
+          "ghost": 3,
+          "ideal": 15,
+          "r": 0,
+          "raw_weight_coordinates": 13042,
+          "root_rank": 0,
+          "stabilizer_dimension_modular": 15,
+          "stabilizer_modulus": 4294049777,
+          "stabilizer_nnz": 536241,
+          "stabilizer_rows": 126141,
+          "trace_zero_coordinates": 12166
+        },
+        "sha256": "2b009df51af8a5a5a7de011e270cc2a702ccf2db7ba9a68ca17167f4272ba951"
+      },
+      "count7_r1": {
+        "file": "p05_full32_cartan_85_fixed_n7r1-20261204-source-r1.json.gz",
+        "metadata": {
+          "basis_work": 9005650,
+          "coefficient_kernel": 28,
+          "contraction_rank": 5,
+          "cost_by_stage": {
+            "contraction_rows_on_fixed_root_kernel": 318275,
+            "fixed_site_index": 230528,
+            "fixed_transpose_root_rows": 3760973,
+            "one_final_expansion": 4026158,
+            "trace_first_reconstruction": 669716
+          },
+          "count": 7,
+          "fixed_bank_receipt": "e3de8e94e5202e32559245df283c2ae5c456cb3872ad71aa4db4721e74d5ef6b",
+          "ghost": 3,
+          "ideal": 33,
+          "r": 1,
+          "root_rank": 61
+        },
+        "sha256": "91542b14a9aa9c7a78296857da3be467d43d4b223b132073420a92587319aedc"
+      },
+      "count7_r2": {
+        "file": "p05_full32_cartan_85_direct_n7r2-20261204-source-r2.json.gz",
+        "sha256": "dbdbde48783710ef431b1d7644a8caf65979f54cb11643e2f1f7990b03a80a6a"
+      }
+    },
+    "pole_receipt": "d76f12c095b8871dd9118f72779bf43f1519d94def15adfb8f69015926112582",
+    "signed_volume": "44932b866050bc50f7215d59e7e4d6bab1643065db5d06f256d8b1e914d821e2",
+    "wave": {
+      "cartan_primitive": "6f5392cba695a7e5b5879f138f2d5436be0f24e82cec500e78944f58e7919bca",
+      "combined_known_gauge_labels_in_archive": [
+        "22145541206949888",
+        "16131452861841408",
+        "9225541107793920",
+        "-4620411056701440",
+        "-1300472570249216",
+        "-8883800773492736",
+        "-14978919749713920",
+        "0",
+        "-244652728320000",
+        "-13578709263974400",
+        "0",
+        "-46043626741432320",
+        "9446740250787840",
+        "0",
+        "0",
+        "0"
+      ],
+      "old_point_sha256": "babb18e654d9867acec599b45b0d21956326f3c3030501d6d12c663c1977ce3f",
+      "old_point_support": 1102,
+      "physical_archive": "894b236952c917e96632110e7b5ced82364f402a769a3cb96fc25dbdcf401dd2",
+      "sealed_kernel_coordinate_receipt": "c239d3dafbcd54571073d8b4c449fe1457f32d1493b84e954644f0aba3a0ddc2"
+    }
+  },
+  "base_receipt": "b299d30d8c5c07bea7537cb3a5cf3d8f8c60194e8ed359301b5ed04c46d6ac85",
+  "chart_receipt": "ad6f8406639d37ff88885fc34bd551822d24311c26c8bef67f4a38d46060e71a",
+  "chart_reuse": "coordinate masks and evaluation matrix only",
+  "column_ids": [
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      1
+    ],
+    [
+      5,
+      0,
+      2
+    ],
+    [
+      5,
+      0,
+      3
+    ],
+    [
+      5,
+      0,
+      4
+    ],
+    [
+      5,
+      0,
+      5
+    ],
+    [
+      5,
+      0,
+      6
+    ],
+    [
+      5,
+      0,
+      7
+    ],
+    [
+      5,
+      0,
+      8
+    ],
+    [
+      5,
+      0,
+      9
+    ],
+    [
+      5,
+      0,
+      10
+    ],
+    [
+      7,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      1
+    ],
+    [
+      7,
+      0,
+      2
+    ],
+    [
+      7,
+      0,
+      3
+    ],
+    [
+      7,
+      0,
+      4
+    ],
+    [
+      7,
+      0,
+      5
+    ],
+    [
+      7,
+      0,
+      6
+    ],
+    [
+      7,
+      0,
+      7
+    ],
+    [
+      7,
+      0,
+      8
+    ],
+    [
+      7,
+      0,
+      9
+    ],
+    [
+      7,
+      0,
+      10
+    ],
+    [
+      7,
+      0,
+      11
+    ],
+    [
+      7,
+      0,
+      12
+    ],
+    [
+      7,
+      0,
+      13
+    ],
+    [
+      7,
+      0,
+      14
+    ],
+    [
+      5,
+      1,
+      0
+    ],
+    [
+      5,
+      1,
+      1
+    ],
+    [
+      5,
+      1,
+      2
+    ],
+    [
+      5,
+      1,
+      3
+    ],
+    [
+      5,
+      1,
+      4
+    ],
+    [
+      5,
+      1,
+      5
+    ],
+    [
+      5,
+      1,
+      6
+    ],
+    [
+      5,
+      1,
+      7
+    ],
+    [
+      5,
+      1,
+      8
+    ],
+    [
+      5,
+      1,
+      9
+    ],
+    [
+      5,
+      1,
+      10
+    ],
+    [
+      5,
+      1,
+      11
+    ],
+    [
+      5,
+      1,
+      12
+    ],
+    [
+      5,
+      1,
+      13
+    ],
+    [
+      5,
+      1,
+      14
+    ],
+    [
+      5,
+      1,
+      15
+    ],
+    [
+      5,
+      1,
+      16
+    ],
+    [
+      7,
+      1,
+      0
+    ],
+    [
+      7,
+      1,
+      1
+    ],
+    [
+      7,
+      1,
+      2
+    ],
+    [
+      7,
+      1,
+      3
+    ],
+    [
+      7,
+      1,
+      4
+    ],
+    [
+      7,
+      1,
+      5
+    ],
+    [
+      7,
+      1,
+      6
+    ],
+    [
+      7,
+      1,
+      7
+    ],
+    [
+      7,
+      1,
+      8
+    ],
+    [
+      7,
+      1,
+      9
+    ],
+    [
+      7,
+      1,
+      10
+    ],
+    [
+      7,
+      1,
+      11
+    ],
+    [
+      7,
+      1,
+      12
+    ],
+    [
+      7,
+      1,
+      13
+    ],
+    [
+      7,
+      1,
+      14
+    ],
+    [
+      7,
+      1,
+      15
+    ],
+    [
+      7,
+      1,
+      16
+    ],
+    [
+      7,
+      1,
+      17
+    ],
+    [
+      7,
+      1,
+      18
+    ],
+    [
+      7,
+      1,
+      19
+    ],
+    [
+      7,
+      1,
+      20
+    ],
+    [
+      7,
+      1,
+      21
+    ],
+    [
+      7,
+      1,
+      22
+    ],
+    [
+      7,
+      1,
+      23
+    ],
+    [
+      7,
+      1,
+      24
+    ],
+    [
+      7,
+      1,
+      25
+    ],
+    [
+      7,
+      1,
+      26
+    ],
+    [
+      7,
+      1,
+      27
+    ],
+    [
+      9,
+      1,
+      0
+    ],
+    [
+      9,
+      1,
+      1
+    ],
+    [
+      9,
+      1,
+      2
+    ],
+    [
+      9,
+      1,
+      3
+    ],
+    [
+      9,
+      1,
+      4
+    ],
+    [
+      9,
+      1,
+      5
+    ],
+    [
+      9,
+      1,
+      6
+    ],
+    [
+      9,
+      1,
+      7
+    ],
+    [
+      9,
+      1,
+      8
+    ],
+    [
+      9,
+      1,
+      9
+    ],
+    [
+      9,
+      1,
+      10
+    ],
+    [
+      9,
+      1,
+      11
+    ],
+    [
+      9,
+      1,
+      12
+    ],
+    [
+      9,
+      1,
+      13
+    ],
+    [
+      9,
+      1,
+      14
+    ],
+    [
+      9,
+      1,
+      15
+    ],
+    [
+      9,
+      1,
+      16
+    ],
+    [
+      5,
+      2,
+      0
+    ],
+    [
+      5,
+      2,
+      1
+    ],
+    [
+      5,
+      2,
+      2
+    ],
+    [
+      5,
+      2,
+      3
+    ],
+    [
+      5,
+      2,
+      4
+    ],
+    [
+      5,
+      2,
+      5
+    ],
+    [
+      7,
+      2,
+      0
+    ],
+    [
+      7,
+      2,
+      1
+    ],
+    [
+      7,
+      2,
+      2
+    ],
+    [
+      7,
+      2,
+      3
+    ],
+    [
+      7,
+      2,
+      4
+    ],
+    [
+      7,
+      2,
+      5
+    ],
+    [
+      7,
+      2,
+      6
+    ],
+    [
+      7,
+      2,
+      7
+    ],
+    [
+      7,
+      2,
+      8
+    ],
+    [
+      7,
+      2,
+      9
+    ],
+    [
+      7,
+      2,
+      10
+    ],
+    [
+      7,
+      2,
+      11
+    ],
+    [
+      9,
+      2,
+      0
+    ],
+    [
+      9,
+      2,
+      1
+    ],
+    [
+      9,
+      2,
+      2
+    ],
+    [
+      9,
+      2,
+      3
+    ],
+    [
+      9,
+      2,
+      4
+    ],
+    [
+      9,
+      2,
+      5
+    ],
+    [
+      9,
+      2,
+      6
+    ],
+    [
+      9,
+      2,
+      7
+    ],
+    [
+      9,
+      2,
+      8
+    ],
+    [
+      9,
+      2,
+      9
+    ],
+    [
+      9,
+      2,
+      10
+    ],
+    [
+      9,
+      2,
+      11
+    ],
+    [
+      9,
+      2,
+      12
+    ],
+    [
+      9,
+      2,
+      13
+    ],
+    [
+      9,
+      2,
+      14
+    ],
+    [
+      9,
+      2,
+      15
+    ],
+    [
+      9,
+      2,
+      16
+    ],
+    [
+      "pole",
+      0
+    ],
+    [
+      "pole",
+      1
+    ]
+  ],
+  "cost_by_stage": {
+    "literal_prefix_pricing_and_composition": 14313183,
+    "load_exact_archived_heads_no_rebuild": 686810
+  },
+  "domain_coordinates": 125,
+  "elapsed": 32.19086466697627,
+  "full_original_domain": "2a61f21733508b47f904b8ddb6daf6f9485aaeb9d3a816b95befa7fa838fee04",
+  "gate_decided": false,
+  "leading_layer_complete": false,
+  "lower_layer": {
+    "absent_by_grade": true,
+    "all_input_equations_regular": true,
+    "count": -1,
+    "order": -3
+  },
+  "measured_blocker": [
+    [
+      [
+        "literal ordered inner term",
+        0,
+        "1,1,1",
+        626,
+        [
+          2,
+          88,
+          57337
+        ]
+      ],
+      14999993,
+      10,
+      15000000
+    ]
+  ],
+  "metered_total": 14999993,
+  "no_smaller_pencil_rows_or_affine_constraints": true,
+  "operator_modes_order_negative_of_index": true,
+  "operator_terms": {
+    "cubic": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "linear": [],
+    "quadratic": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "peak_rss": 692994048,
+  "polynomial": "A^3-80 A^2+1536 A",
+  "pricing_by_site": {
+    "0": {
+      "cubic_ordered_words": 4,
+      "exact_outer_only_work": 10531,
+      "first_stencil_nnz": {
+        "0": 12,
+        "1": 124
+      },
+      "not_a_future_cost_bound": true,
+      "quadratic_prefix_reused": [
+        1,
+        1
+      ],
+      "target": [
+        1,
+        0,
+        127,
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ]
+    }
+  },
+  "remaining_leading_sites": [
+    [
+      1,
+      0,
+      127,
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ],
+    [
+      1,
+      0,
+      127,
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    ]
+  ],
+  "reusable_partial_work": {
+    "compressed_bytes": 192659,
+    "file": "p05_full32_cartan_cumulative_85_117_133_leading-20261204-partial.json.gz",
+    "sha256": "0ddfc391b78a9cad982b64658619e6dbfd911a4e2e6009c9f6ed61cc242c50b8"
+  },
+  "roots": [
+    85,
+    117,
+    133
+  ],
+  "row_artifacts": {},
+  "rows": [],
+  "schema": "p05-cumulative-85-117-133-leading-v1",
+  "starting_constraints": 0,
+  "target": {
+    "count": 1,
+    "dimension": 2,
+    "evaluation_matrix": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    "order": -2,
+    "r": 0,
+    "sites": [
+      [
+        1,
+        0,
+        127,
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      [
+        1,
+        0,
+        127,
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ]
+    ]
+  }
+}

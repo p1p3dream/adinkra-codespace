@@ -1,0 +1,98 @@
+{
+  "boundary": "Exact source-side T320/L330 s-polynomial canary. No Fhat(s), C_mix kernel membership, Smith lattice, or off-shell result.",
+  "independent_literal_wedge_coefficient_checks": 4464,
+  "input_sha256": {
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_nearnull_source_column_v1.py": "998b4d98e43704aa6eb40eebf255f432ad3a6a578edb8e9eabfe168b31d522ff",
+    "scripts/offshell11/direct_splitting_fourform330_d1_320_jet_witness.py": "29fa56131dfa08be6bab80c772ed9aca7e42190012b4e29a48c670cc16d6099d",
+    "scripts/offshell11/direct_splitting_fourform330_scalar_gate.py": "d4dca89b55b33abc0483a3c89fe4f7b3fa9448fd4b5fc9882b6a6c2e8ef5feea"
+  },
+  "momentum": "p(s)=v1+s*w1, p(s)^2=s",
+  "passed": true,
+  "schema": "coupled-vector-320-nearnull-source-column-v1",
+  "source": "constant scalar component in three literal external four-form columns",
+  "source_column_results": [
+    {
+      "B_nonzero": 32,
+      "L330_theta2_max_abs_by_s_power": [
+        0,
+        1,
+        0
+      ],
+      "L330_theta2_support_by_s_power": [
+        0,
+        16,
+        0
+      ],
+      "T320_gamma_trace_zero_by_s_power": [
+        true,
+        true
+      ],
+      "T320_theta1_support_by_s_power": [
+        176,
+        176
+      ],
+      "external_fourform_axes": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "B_nonzero": 32,
+      "L330_theta2_max_abs_by_s_power": [
+        1,
+        0,
+        1
+      ],
+      "L330_theta2_support_by_s_power": [
+        8,
+        0,
+        8
+      ],
+      "T320_gamma_trace_zero_by_s_power": [
+        true,
+        true
+      ],
+      "T320_theta1_support_by_s_power": [
+        176,
+        176
+      ],
+      "external_fourform_axes": [
+        0,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "B_nonzero": 32,
+      "L330_theta2_max_abs_by_s_power": [
+        1,
+        0,
+        1
+      ],
+      "L330_theta2_support_by_s_power": [
+        8,
+        0,
+        8
+      ],
+      "T320_gamma_trace_zero_by_s_power": [
+        true,
+        true
+      ],
+      "T320_theta1_support_by_s_power": [
+        176,
+        176
+      ],
+      "external_fourform_axes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "wrong_s_sign_mutation_detected_on_mixed_column": true
+}

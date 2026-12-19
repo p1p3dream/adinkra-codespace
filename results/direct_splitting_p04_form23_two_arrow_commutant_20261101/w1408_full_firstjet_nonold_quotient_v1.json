@@ -1,0 +1,94 @@
+{
+  "constant_source_momentum_contraction_return_columns": 6,
+  "constant_source_pair_gamma_return_columns": 6,
+  "degree_one_source_constant_return_columns": 20,
+  "explicit_kernel_families": {
+    "degree_one_sources_landing_old_overlap": 9,
+    "momentum_contraction_return_factors_old_BF": 6,
+    "pair_gamma_minus_matched_degree_one": 6
+  },
+  "full_nonold_quotient_exact_kernel_dimension": 21,
+  "full_nonold_quotient_exact_rank": 11,
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_momentum_return_old_factor_v1.json": "dc793a168e73f1cf1fc9d818ba84067dd93a6cc66a274410d9d808c496268a58",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_functional_orbit_v1.json": "bb3b676cad7928ff3242667f4473e20940dab494c94c5dc6a540fb425ef348d9",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_joint_source_screen_v2.json": "41340c3fef1b085d3ef6d109cb95894dce09b9151fe0d4cbf2f7f5d3be791989",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_source_screen_v1.json": "63e5ba6cc8c5d106356126799c3a0b164a4f44df975d7e9811a3ad4fe2a19a4e",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_old_intersection_exact_v1.json": "640f8b4e9cde98c7fe9a0df8f9a657c5f6e7ac42bebd84788ee1f9244eaae023",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_raw_source_hom_span_v1.json": "78132c5689a317fb297929fd9aecd0b504ced80d879b8ecad53675d77ae7ab91",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_source_old_overlap_kernel_v1.json": "5299180b22f9bada282f278d0a0c7fd32aa8dd5b62a71027b25f6c3271d5b14a",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_spatial_common_image_v1.json": "e681f25701ee61f2b9f4e5889975b25248fd82514c0e0f4ef514f23d2149eb19",
+    "scripts/offshell11/direct_p04_w1408_full_firstjet_quotient_binder_v1.py": "b54fb7a05de2af8d3483ffd53c970068f671a02e90eb6a04df48e5d4a48164c4"
+  },
+  "passed": true,
+  "per_source_copy": {
+    "form1:copy0": {
+      "constant_source_momentum_columns": 0,
+      "constant_source_pair_gamma_columns": 0,
+      "degree_one_columns": 1,
+      "full_nonold_quotient_rank": 0,
+      "old_overlap_degree_one_kernel_dimension": 1
+    },
+    "form1:copy1": {
+      "constant_source_momentum_columns": 0,
+      "constant_source_pair_gamma_columns": 0,
+      "degree_one_columns": 1,
+      "full_nonold_quotient_rank": 0,
+      "old_overlap_degree_one_kernel_dimension": 1
+    },
+    "form2:copy0": {
+      "constant_source_momentum_columns": 1,
+      "constant_source_pair_gamma_columns": 1,
+      "degree_one_columns": 2,
+      "full_nonold_quotient_rank": 1,
+      "old_overlap_degree_one_kernel_dimension": 1
+    },
+    "form2:copy1": {
+      "constant_source_momentum_columns": 1,
+      "constant_source_pair_gamma_columns": 1,
+      "degree_one_columns": 2,
+      "full_nonold_quotient_rank": 1,
+      "old_overlap_degree_one_kernel_dimension": 1
+    },
+    "form3:copy0": {
+      "constant_source_momentum_columns": 1,
+      "constant_source_pair_gamma_columns": 1,
+      "degree_one_columns": 3,
+      "full_nonold_quotient_rank": 2,
+      "old_overlap_degree_one_kernel_dimension": 1
+    },
+    "form3:copy1": {
+      "constant_source_momentum_columns": 1,
+      "constant_source_pair_gamma_columns": 1,
+      "degree_one_columns": 3,
+      "full_nonold_quotient_rank": 2,
+      "old_overlap_degree_one_kernel_dimension": 1
+    },
+    "hook1:copy0": {
+      "constant_source_momentum_columns": 0,
+      "constant_source_pair_gamma_columns": 0,
+      "degree_one_columns": 1,
+      "full_nonold_quotient_rank": 0,
+      "old_overlap_degree_one_kernel_dimension": 1
+    },
+    "hook2:copy0": {
+      "constant_source_momentum_columns": 1,
+      "constant_source_pair_gamma_columns": 1,
+      "degree_one_columns": 3,
+      "full_nonold_quotient_rank": 2,
+      "old_overlap_degree_one_kernel_dimension": 1
+    },
+    "hook3:copy0": {
+      "constant_source_momentum_columns": 1,
+      "constant_source_pair_gamma_columns": 1,
+      "degree_one_columns": 4,
+      "full_nonold_quotient_rank": 3,
+      "old_overlap_degree_one_kernel_dimension": 1
+    }
+  },
+  "proof": "The six-row functional has full 1120-dimensional Spin10 orbit in the dual of the W1408/old-BF return quotient. Its exact physical input screen gives degree-one source rank 11 across copies. Nine explicit source-kernel combinations land in the exact old overlap on all physical inputs. The exact 1440-dimensional common-image theorem puts the pair-gamma return in old BF plus constant W1408 image; its six source compositions equal matched degree-one responses under the six-row functional on all physical inputs. Spin10 covariance and orbit completeness promote these to full quotient relations. The momentum-contraction return factors through old BF. The 9+6+6 explicit independent kernel relations give nullity 21, matching rank 11 of 32.",
+  "raw_equivariant_firstjet_columns": 32,
+  "schema": "direct-p04-w1408-full-firstjet-nonold-quotient-v1",
+  "scope": "The full 32-channel W1408 equivariant first-jet linear outer envelope on projected physical auxiliary inputs, spatial old-A3 outputs, and p=e0, modulo the exact old-BF return image. It is a necessary quotient constraint on any P04 repair in this class. It does not prove factorization into new fields, gauge descent, other arrows, supersymmetry closure or irreducibility.",
+  "target_nonold_quotient_dimension": 1120
+}

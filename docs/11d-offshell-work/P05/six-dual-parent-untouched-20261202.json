@@ -1,0 +1,51 @@
+{
+  "schema": "p05-untouched-types-v1",
+  "field": "Q(i)",
+  "time_fibre": true,
+  "cases": {
+    "scalar": {
+      "inputs": 8,
+      "generated_odd": 40,
+      "exact_Hom": [
+        32,
+        32
+      ],
+      "odd_separated": 32,
+      "even_separated": 4,
+      "partial_forward_pass": false
+    },
+    "one_form": {
+      "inputs": 24,
+      "generated_odd": 64,
+      "exact_Hom": [
+        4,
+        0
+      ],
+      "odd_separated": 32,
+      "even_separated": 16,
+      "partial_forward_pass": false
+    },
+    "two_form": {
+      "inputs": 12,
+      "generated_odd": 40,
+      "exact_Hom": [
+        0,
+        8
+      ],
+      "odd_separated": 40,
+      "even_separated": 12,
+      "partial_forward_pass": true
+    },
+    "all_nonscalars": {
+      "inputs": 36,
+      "generated_odd": 72,
+      "exact_Hom": [
+        2,
+        0
+      ],
+      "odd_separated": 16,
+      "even_separated": 8,
+      "partial_forward_pass": false
+    }
+  }
+}

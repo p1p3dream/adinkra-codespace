@@ -1,0 +1,249 @@
+{
+  "branch_ranks": {
+    "C_minus": {
+      "channels": [
+        0,
+        2,
+        3
+      ],
+      "first_five_pivot_minor": -22494230430350353028811325440000000,
+      "integer_kernel_basis": [
+        [
+          -35880,
+          -562744,
+          -73722880,
+          -71976960,
+          13685760,
+          11187,
+          0
+        ],
+        [
+          -4263792,
+          -41095600,
+          -3684567040,
+          -6105876480,
+          -821145600,
+          0,
+          55935
+        ]
+      ],
+      "kernel_row_checks": [
+        58730,
+        58730
+      ],
+      "nullity": 2,
+      "pivot_rows": [
+        {
+          "cell": 225731,
+          "channel": 0,
+          "values": [
+            -446054400,
+            55756800,
+            -283140,
+            94380,
+            94380,
+            0,
+            0
+          ]
+        },
+        {
+          "cell": 335101,
+          "channel": 0,
+          "values": [
+            390297600,
+            27878400,
+            -141570,
+            -330330,
+            -330330,
+            0,
+            0
+          ]
+        },
+        {
+          "cell": 1373468,
+          "channel": 2,
+          "values": [
+            -23417856000,
+            2007244800,
+            -25482600,
+            19819800,
+            -11891880,
+            0,
+            0
+          ]
+        },
+        {
+          "cell": 53806,
+          "channel": 3,
+          "values": [
+            0,
+            0,
+            -93600,
+            135200,
+            -2080,
+            255590400,
+            8562278400
+          ]
+        },
+        {
+          "cell": 54464,
+          "channel": 3,
+          "values": [
+            0,
+            0,
+            205920,
+            -22880,
+            -160160,
+            1405747200,
+            8715632640
+          ]
+        }
+      ],
+      "rank_by_prefix": [
+        2,
+        3,
+        5
+      ]
+    },
+    "C_plus": {
+      "channels": [
+        0,
+        1,
+        3
+      ],
+      "first_five_pivot_minor": 15327926930415727285119221760000000,
+      "integer_kernel_basis": [
+        [
+          -312,
+          -24232,
+          -4449280,
+          -5068800,
+          4561920,
+          1089,
+          0
+        ],
+        [
+          -605904,
+          -5833360,
+          -522311680,
+          -710645760,
+          -273715200,
+          0,
+          5445
+        ]
+      ],
+      "kernel_row_checks": [
+        58730,
+        58730
+      ],
+      "nullity": 2,
+      "pivot_rows": [
+        {
+          "cell": 225731,
+          "channel": 0,
+          "values": [
+            -446054400,
+            55756800,
+            -283140,
+            94380,
+            94380,
+            0,
+            0
+          ]
+        },
+        {
+          "cell": 335101,
+          "channel": 0,
+          "values": [
+            390297600,
+            27878400,
+            -141570,
+            -330330,
+            -330330,
+            0,
+            0
+          ]
+        },
+        {
+          "cell": 1373468,
+          "channel": 1,
+          "values": [
+            -23417856000,
+            2007244800,
+            25482600,
+            -19819800,
+            11891880,
+            0,
+            0
+          ]
+        },
+        {
+          "cell": 53806,
+          "channel": 3,
+          "values": [
+            0,
+            0,
+            -93600,
+            135200,
+            -2080,
+            255590400,
+            8562278400
+          ]
+        },
+        {
+          "cell": 54464,
+          "channel": 3,
+          "values": [
+            0,
+            0,
+            205920,
+            -22880,
+            -160160,
+            1405747200,
+            8715632640
+          ]
+        }
+      ],
+      "rank_by_prefix": [
+        2,
+        3,
+        5
+      ]
+    }
+  },
+  "channel_order": [
+    "Fhat120",
+    "M_plus",
+    "M_minus",
+    "N_old"
+  ],
+  "columns": [
+    "q0-1",
+    "q0-2",
+    "q0-3",
+    "q1-symmetric",
+    "spinor",
+    "q2-30001-1",
+    "q2-30001-2"
+  ],
+  "q1_q2_equal_Fhat_nonzero_cells": 360,
+  "q1_symmetric_relative_to_q2_spinor_Fhat": 1,
+  "schema": "p06-psi-gauge-active-stream-rank-v1",
+  "scope": "Exact p=z gauge-highest row rank of the listed source columns. The opposite gauge chirality, full transverse source checks, and a complete q<=2 Hom conclusion remain.",
+  "stream_sha256": {
+    "opposite-q0-1.bin": "36b37f61b742ce41bbe92177f94d8bb79fd57c920bea3f35b61490a3f3568760",
+    "opposite-q0-1.json": "8faba654b14bd81c16e739768d2cf832a1de931794297b20c30f916cdeb9dbe9",
+    "opposite-q0-2.bin": "28ccf3fed029e9674826ee2b42bf6e2a27f7458093e92b676891d8656c5c3753",
+    "opposite-q0-2.json": "2be3171a497afba3575f79b0f65af9e462c076db1a7c781d3a03b619b1c27f67",
+    "opposite-q0-3.bin": "d010e131f9fcbe3027e429b691f89b54f63f7bee5a42d51d3c231584bc035233",
+    "opposite-q0-3.json": "c3876e3d8781bb391d219f7707aa18052b72196a34312030b62fb1b3b82a7f62",
+    "opposite-q1-symmetric.bin": "e3ae49c89c7ef67e052e3547bf99614913204fc91cb6e2021ad80ba3b52adf7c",
+    "opposite-q1-symmetric.json": "3863c163cac3c94418cb3207d72537e79f7d124db0c36464c7d1351725bec018",
+    "opposite-q2-30001-1.bin": "9f544920375aa3ce8ce14aa045b2f1652d203b89898bfafe177165c820a00922",
+    "opposite-q2-30001-1.json": "a94e808cda1048f375cd1c635d61df0870a17d8968f983a64dbcd9eb2968571e",
+    "opposite-q2-30001-2.bin": "a5a726c52eddc17a62c83c8f2baaa534cd60fbe8595bad3873698e85e9e98ba5",
+    "opposite-q2-30001-2.json": "93de7635b4d089c0c74e1ecf95d1331be394363e8b5aa136e242c044e83a8fdf",
+    "opposite-spinor.bin": "25043a26d170b1cac965cbaf0cd46c95d3a60c907019318a80231421b7681843",
+    "opposite-spinor.json": "63c7147364b9ed0950aa91d9eb688896996fe5047b7cc4d73e329aef098fdeb4"
+  }
+}

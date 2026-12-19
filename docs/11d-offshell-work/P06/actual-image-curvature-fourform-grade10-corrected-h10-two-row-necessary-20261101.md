@@ -1,0 +1,11 @@
+# Grade-ten corrected height-ten selected necessary gate
+
+The corrected homogeneous strict regular-G4 grade-ten selected source plane has dimension **16** in both sign branches after the independently audited h0/h2/h4/h6/h8 rows. The historical h10 two-row matrix omitted higher-jet contributions from source indices 22 and 32 because those coordinates vanished only on a stale earlier basis. They do not vanish on the corrected 16-plane.
+
+Independent two-rotor and original-forward replays give the missing values on literal rows `2452→1641` and `27031→5739`: index 22 is `[-86169600,0]`, and index 32 is `[-28723200,0]`. A complete fixed-height inventory has 17 generic h10 source channels, of which 12 have nonzero coordinates on the corrected 16-plane. The four primitive q3 channels, primitive q1 channel, dressed channels and the corrected index 22/32 higher jets are all bound with their source and normalization paths.
+
+The corrected two full-PBW target rows have exact rank **two** on the corrected 16-plane. The same literal rows inherit independently audited complete h9 ambient correction zeros. They therefore impose a **necessary 16→14** reduction in both branches, with new exact 14-vector full38 bases. The zero-filled v1/v2 producer rows and archived selected15 basis are superseded.
+
+Later h10/h12/h14 rows, other null heights and their correction quotients remain to be re-projected. This is not a complete selector or a grade-ten family verdict.
+
+Evidence: [corrected v3 producer](actual-image-curvature-fourform-grade10-h10-corrected-post-h8-two-row-binder-v3.json) SHA `a264c291457aa0bb3a4e9319e4e8a9b2d74a111c54a5ab3619b00574d6cc9029`; [independent complete-live-source audit](actual-image-curvature-fourform-grade10-h10-corrected-post-h8-independent-v3.json) SHA `de00c22a9bf03f75a74ba35fe60b1ccde57d5c7dc256a8e5e17bc17f26dcf902`; [index 22 independent replay](actual-image-curvature-fourform-grade10-h10-index22-two-rotor-independent-v1.json) SHA `2afbad3edf3f762b8d45519aa2f6c3c477845d54d59d734998db45be8e3c1b8f`; [index 32 N4 original-forward replay](actual-image-curvature-fourform-grade10-h10-index32-original-forward-independent-v2.json) SHA `078de57aef7ff422e67cb297fcafa3d96a1a6da829fe4e7ce1387c25b7aff142`.

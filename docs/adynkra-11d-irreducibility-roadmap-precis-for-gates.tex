@@ -1,0 +1,608 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[letterpaper,margin=0.82in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{array}
+
+\definecolor{ink}{HTML}{172033}
+\definecolor{accent}{HTML}{315A8A}
+\definecolor{soft}{HTML}{EDF3F8}
+\definecolor{rulegray}{HTML}{C9D3DE}
+\definecolor{statusgreen}{HTML}{16A34A}
+\definecolor{statusred}{HTML}{DC2626}
+\definecolor{statusamber}{HTML}{D97706}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  citecolor=accent,
+  urlcolor=accent,
+  pdftitle={11D Spinor-Prepotential Irreducibility Roadmap},
+  pdfauthor={Brandon Kirkland},
+  pdfsubject={Technical roadmap for the linearized 11D N=1 irreducibility program}
+}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlist[itemize]{leftmargin=1.35em,itemsep=0.2em,topsep=0.25em}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=0.2em,topsep=0.25em}
+\titleformat{\section}{\large\bfseries\color{ink}}{}{0pt}{}[\vspace{-0.25em}\color{rulegray}\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries\color{accent}}{}{0pt}{}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small 11D spinor-prepotential irreducibility roadmap}
+\rhead{\small Pr\'ecis, August 2026}
+\cfoot{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\newcommand{\summarybox}[1]{%
+  \begin{center}
+  \fcolorbox{rulegray}{soft}{\begin{minipage}{0.94\linewidth}\small #1\end{minipage}}
+  \end{center}}
+\newcommand{\statuspass}[1]{\textcolor{statusgreen}{\textsc{#1}}}
+\newcommand{\statusblocked}[1]{\textcolor{statusred}{\textsc{#1}}}
+\newcommand{\statuspartial}[1]{\textcolor{statusamber}{\textsc{#1}}}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries\color{ink} Linearized 11D $\mathcal{N}=1$ Spinor-Prepotential\\[3pt]
+Irreducibility Roadmap}\\[8pt]
+{\normalsize Brandon Kirkland \quad\textperiodcentered\quad August 2026}
+\end{center}
+
+\summarybox{%
+This roadmap addresses the linearized eleven-dimensional $\mathcal{N}=1$
+spinor-prepotential program, whose stated goal is the
+adinkra extension of Einstein's equation.
+The prepotential $\widehat{H}_\alpha{}^a$ inhabits a 320-dimensional
+gamma-traceless vector-spinor representation of
+$\operatorname{Spin}(1,10)$, with $2^{32}$ ambient theta-monomial
+component slots.  A 77-column equivariant operator ansatz has been
+constructed and certified at full column rank (rank~77, nullity~0) at
+three large primes ($p\sim 10^9$, $p\equiv 3\pmod{4}$) over 278,784
+physical rows.  The critical logical point: full rank of the diagnostic
+response matrix is a \emph{no-go} for the 77-dimensional ansatz, not a
+proof of irreducibility.  A surviving irreducible construction requires
+a nonzero coefficient kernel after physical completion of the operator
+and target-gauge quotient.  The roadmap defines a 10-phase pipeline
+from provenance freeze through publication, designed so that a no-go,
+a survivor, and a construction failure are each unambiguously
+distinguishable.}
+
+%% ================================================================
+\section{Claim ladder}
+
+The irreducibility program decomposes into four theorems with a strict
+dependency chain.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\small
+\begin{tabular}{@{}p{1.6cm} p{6.2cm} p{2.8cm} p{2.8cm}@{}}
+\toprule
+\textbf{Theorem} & \textbf{Statement} & \textbf{Status} & \textbf{Gate} \\
+\midrule
+\textbf{A} &
+  Every column of the 77-column second-momentum operator family
+  contributes an independent diagnostic response. &
+  \statuspass{T1a/T1b pass} &
+  Rank~77, nullity~0 at three primes; 278,784 rows \\
+\textbf{B} &
+  After completing $F$ with all physical branches (Riemann, $G_4$,
+  gravitino), deriving the target gauge map $K$ with $FK=0$, and
+  forming $\mathcal{H}/\!\operatorname{im}K$, determine the exact
+  coefficient kernel of the 77-column composition. &
+  \statusblocked{T2 blocked} &
+  Waiting on four-form $G_4$ and $K$ derivation \\
+\textbf{C} &
+  If a nonzero kernel survives Theorem~B at all required bidegrees,
+  compute on-shell cohomology and verify exactly one
+  $44{+}84\,|\,128$ supermultiplet with supersymmetry closure. &
+  \statuspartial{T3 partial} &
+  Conditional on Theorem~B producing a survivor \\
+\textbf{D} &
+  Prove that any surviving construction closes covariantly off shell,
+  not merely on the light cone. &
+  \statusblocked{T5 not established} &
+  Logically independent of B and C; no off-shell formulation certified \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Dependencies.}
+Theorem~A is necessary input to~B (independence of the ansatz columns
+must hold before the quotient kernel can be meaningful).  Theorem~B
+decides whether~C runs: on the zero-kernel branch, the program closes
+as a no-go and Phase~9 does not execute.  Theorem~D is logically
+independent of B and~C but is required for the full off-shell claim.
+
+\paragraph{Critical logical correction.}
+Zero coefficient kernel at rank~77 proves that no nonzero member of
+the declared 77-dimensional ansatz satisfies the physical source-gauge
+condition modulo target gauge.  It does \emph{not} prove irreducibility
+of the prepotential.  Irreducibility requires a nonzero kernel that
+survives all required bidegrees, followed by explicit on-shell
+cohomological verification.
+
+%% ================================================================
+\section{Mathematical framework}
+
+\subsection{Source gauge complex}
+
+The linearized eleven-dimensional spinor-prepotential gauge complex has
+six inequivalent source gauge parameter domains, each carrying an
+irreducible $B_5 = \mathfrak{so}(11)$ representation:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{r l r}
+\toprule
+$q$ & $B_5$ Dynkin label & $\dim\Lambda_{[q]}$ \\
+\midrule
+0 & $(00000)$ & 1 \\
+1 & $(10000)$ & 11 \\
+2 & $(01000)$ & 55 \\
+3 & $(00100)$ & 165 \\
+4 & $(00010)$ & 330 \\
+5 & $(00002)$ & 462 \\
+\midrule
+  & \textbf{total} & \textbf{1,024} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The direct sum $\Lambda = \bigoplus_{q=0}^{5}\Lambda_{[q]}$ has total
+fiber dimension $1{,}024$ out of $2^{32} = 4{,}294{,}967{,}296$ ambient
+theta-monomial slots.  The physical prepotential
+$\widehat{H}_\alpha{}^a = P_{320}\,H_\alpha{}^a$ lives in the
+gamma-traceless vector-spinor of $\operatorname{Spin}(1,10)$, with $B_5$
+label $(10001)$ and dimension~320.  For each~$q$, write
+$G_q:\Lambda_{[q]} \to \Psi_{\mathrm{source},\alpha}$ for the
+equivariant source gauge embedding.
+
+\subsection{Operator ansatz}
+
+The 77 columns are equivariant maps
+$A_j : \Psi_{\mathrm{source},\alpha} \to \mathcal{H}$,
+$j = 0,\ldots,76$, each specified by:
+\begin{enumerate}[nosep]
+\item a global ordinal $j \in \{0,\ldots,76\}$;
+\item a source gauge channel $q \in \{0,\ldots,5\}$;
+\item an intermediate $B_5$ irrep label $\lambda$;
+\item a multiplicity copy index when the same $\lambda$ appears more
+      than once for a given~$q$.
+\end{enumerate}
+For a coefficient vector $c = (c_0,\ldots,c_{76}) \in
+\mathbb{Q}(i)^{77}$, define $A_c = \sum_{j=0}^{76} c_j\,A_j$.
+These 77 columns count candidate equivariant \emph{operators}; a proof
+of linear independence says nothing about whether they span the full
+equivariant operator module.
+
+\subsection{Physical operator and target gauge}
+
+The completed physical operator has a typed codomain:
+\[
+F : \mathcal{H} \longrightarrow
+\mathcal{E}_R \oplus \mathcal{E}_{G_4} \oplus \mathcal{E}_\rho
+\oplus \mathcal{B} \oplus \mathcal{Q} \oplus \mathcal{N},
+\]
+where $\mathcal{E}_R$ is the Riemann supercurvature (1,210 components,
+certified), $\mathcal{E}_\rho$ is the gravitino curl (1,760 components,
+certified), $\mathcal{E}_{G_4}$ is the closed four-form field strength
+(330 components, conditional), and
+$\mathcal{B},\mathcal{Q},\mathcal{N}$ contain Bianchi,
+equation-of-motion, and Noether images.
+
+\paragraph{Negative result for raw~$W$.}
+The raw $W$-tensor has 45,260 nonzero entries versus 648 in the
+conditional closed candidate.  Raw~$W$ is neither equal nor proportional
+to the physical four-form field strength and is not reusable as a
+physical operator branch.
+
+\paragraph{Target gauge map.}
+$K : \mathcal{X}_{\mathrm{target}} \to \mathcal{H}$ satisfies $FK = 0$
+and defines $\mathcal{H}_{\mathrm{phys}} = \mathcal{H}/\operatorname{im}K$.
+
+\subsection{Decisive composition}
+
+For source gauge channel~$q$ at bidegree $b = (d_D, d_p)$:
+\[
+\Phi_Q^{(b)}(c) = \pi_K \circ A_c \circ G_q,
+\]
+where $\pi_K : \mathcal{H} \to \mathcal{H}/\operatorname{im}K$ is the
+quotient projection.  The stacked decisive matrix is
+\[
+\mathcal{M}_Q =
+\operatorname*{\mathrm{stack}}_{\substack{b \in \mathcal{B}_{\mathrm{req}} \\
+q \in \{0,\ldots,5\}}} \mathcal{M}_Q^{(b,q)},
+\quad
+\ker \mathcal{M}_Q =
+\bigcap_{\substack{b \in \mathcal{B}_{\mathrm{req}} \\
+q \in \{0,\ldots,5\}}} \ker \mathcal{M}_Q^{(b,q)}.
+\]
+
+\paragraph{Key logical asymmetry.}
+Let $\mathcal{M}_F$ denote the curvature response matrix (before
+quotient).  Since $\ker\mathcal{M}_Q \subseteq \ker\mathcal{M}_F$,
+rank~77 of $\mathcal{M}_F$ proves a one-way no-go.  But rank deficiency
+of $\mathcal{M}_F$ does \emph{not} prove a quotient survivor.  A genuine
+survivor requires vanishing in $\mathcal{M}_Q$ with explicit polynomial
+witnesses $A_{c_*}G_q = K\xi_q$ for $q = 0,\ldots,5$.
+
+\subsection{Coefficient rings and modular strategy}
+
+\begin{itemize}[nosep]
+\item \textbf{Exact construction:}
+  $\mathbb{Q}(i)$ (Gaussian rationals); all Clebsch--Gordan and
+  gamma-matrix entries are elements of $\mathbb{Q}(i)$.
+\item \textbf{Polynomial ring:}
+  $R = \mathbb{Q}(i)[p_0,\ldots,p_{10}]$; the jet module $\mathcal{H}$
+  is an $R$-module.
+\item \textbf{Modular arithmetic:}
+  $\mathbb{F}_{p^2} = \mathbb{F}_p[i]/(i^2+1)$ for
+  $p \equiv 3 \pmod{4}$.
+\end{itemize}
+
+\paragraph{Proof rules.}
+One admissible prime suffices for full rank (a nonzero minor lifts to
+characteristic zero).  Nullity requires multi-prime agreement \emph{plus}
+exact lifting over $\mathbb{Q}(i)$ or~$R$.
+
+\paragraph{Bidegrees.}
+$\mathcal{B}_{\mathrm{scan}} = \{(13,2),\,(11,3)\}$ covers two
+branches; there is presently no proof that
+$\mathcal{B}_{\mathrm{scan}} = \mathcal{B}_{\mathrm{req}}$.
+
+%% ================================================================
+\section{Certified starting state}
+
+\subsection{Three-prime production}
+
+\begin{itemize}[nosep]
+\item 278,784 physical rows (denominator-cleared, admissibility-certified)
+\item Rank~77, nullity~0 at all three pinned primes
+      ($p_0,p_1,p_2 \sim 10^9$, each $\equiv 3\pmod{4}$)
+\item Certifies characteristic-zero full column rank for the diagnostic
+      response matrix
+\item Denominator admissibility:
+      $\gcd(\text{cleared denom},\,p_i) = 1$ for each prime
+\item Production corpus ingested, inventoried, and replayed from a local
+      immutable archive
+\end{itemize}
+
+\subsection{Exact physical branches}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\small
+\begin{tabular}{@{}l r l l@{}}
+\toprule
+\textbf{Branch} & \textbf{Components} & \textbf{Type} & \textbf{Status} \\
+\midrule
+Riemann supercurvature & 1,210 & Direct & \statuspass{Certified} \\
+Gravitino curl & 1,760 & Direct & \statuspass{Certified} \\
+Four-form $G_4$ & 330 & Conditional & \statusblocked{Pending} \\
+Raw $W$ & 45,260 vs.\ 648 & Negative & \statusblocked{Not reusable} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The four-form $G_4$ identification and normalization within the
+equivariant ansatz is the \emph{principal blocker} for complete~$F$.
+
+\subsection{Level-18 data}
+
+The $(11000)\times(00001)$ sector has 13,728 total dimensions with
+42~source kernel fixtures certified and 77~embedded operator maps
+constructed and validated.  These supply the column inventory for the
+77-column ansatz.
+
+\subsection{On-shell comparison oracle}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\small
+\begin{tabular}{@{}l c r@{}}
+\toprule
+\textbf{Sector} & \textbf{Irrep} & \textbf{Dim} \\
+\midrule
+Graviton (symmetric traceless rank-2) & $\mathbf{44}$ & 44 \\
+Three-form (antisymmetric rank-3) & $\mathbf{84}$ & 84 \\
+Gravitino (gamma-traceless vector-spinor) & $\mathbf{128}$ & 128 \\
+\midrule
+Bosonic total & & 128 \\
+Fermionic total & & 128 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Character or highest-weight verification is required, not merely
+dimension counting.
+
+\subsection{What is not yet established}
+
+\begin{enumerate}[nosep]
+\item Complete physical~$F$ (blocked by four-form identification)
+\item Target gauge map~$K$ (blocked by incomplete~$F$; $FK=0$ cannot be
+      verified)
+\item Physical quotient $\mathcal{H}/\!\operatorname{im}K$
+      (blocked by~$K$)
+\item Required bidegree set $\mathcal{B}_{\mathrm{req}}$ and its
+      exhaustion proof
+\item Completeness of the 77-column inventory (independence proven,
+      completeness not)
+\item Off-shell covariant closure (pure-spinor cross-check passes, but
+      off-shell is a separate theorem)
+\end{enumerate}
+
+%% ================================================================
+\section{Pipeline and critical path}
+
+\subsection{Ten-phase pipeline}
+
+The proof pipeline decomposes into eleven stages (numbered 0--10),
+each with a single entry condition and a verifiable exit gate.
+
+\begin{enumerate}[label=\textbf{Phase \arabic*.},leftmargin=3.5em,itemsep=4pt]
+
+\item[Phase 0.] \textbf{Provenance freeze.}
+Ingest and verify all existing artifacts with content-bound hashes.
+No dependencies.\ \emph{Complete.}
+
+\item[Phase 1.] \textbf{Convention and basis ledger.}
+Extract and reconcile all Majorana, Clifford, and basis conventions;
+publish a canonical convention table with explicit transition matrices.
+Depends on Phase~0.
+
+\item[Phase 2.] \textbf{Complete physical~$F$.}
+Identify and normalize $G_4$, join all three branches into a single
+typed operator~$F$, run Bianchi and Noether closure gates.
+Depends on Phase~1.\ \emph{Principal blocker.}
+
+\item[Phase 3.] \textbf{Polynomial kernel of~$F$ and target gauge~$K$.}
+Compute syzygies of~$F$ over $\mathbb{Q}(i)[p_0,\ldots,p_{10}]$,
+identify gauge generators, construct~$K$ with $FK=0$, build
+$\mathcal{H}/\!\operatorname{im}K$.
+Depends on Phase~2.
+
+\item[Phase 4.] \textbf{Cartesian projectors and module promotion.}
+Construct all $\operatorname{Spin}(1,10)$ projectors, multiplicity
+intertwiners, and exact basis joins for routing the 77 columns.
+Depends on Phases~1--2; partially parallel with Phase~3.
+
+\item[Phase 5.] \textbf{Completeness and degree bounds.}
+Prove $\mathcal{B}_{\mathrm{req}}$ is finite and exhaustive via Hilbert
+series, Castelnuovo--Mumford regularity, or representation-theoretic
+vanishing.  Verify the 77~columns span the complete equivariant
+$\operatorname{Hom}$ space.
+Depends on Phases~2--4.
+
+\item[Phase 6.] \textbf{Bind p3 production to physical quotient.}
+Construct the exact adapter from completed p3 source streams through
+$\mathcal{H}/\!\operatorname{im}K$, reproduce prior diagnostic hashes.
+Depends on Phases~3--5.
+
+\item[Phase 7.] \textbf{Joint kernel computation.}
+Compute rank of the stacked physical matrix at multiple primes,
+determine nullity, lift any kernel vectors exactly.
+Depends on Phase~6.
+
+\item[Phase 8.] \textbf{Survivor verification or no-go closeout.}
+Rank~77: publish no-go.
+Rank${}<77$: classify every survivor by representation, locality,
+and cohomological role.
+Depends on Phase~7.
+
+\item[Phase 9.] \textbf{Cohomological irreducibility test.}
+For survivors only: compute on-shell cohomology, verify
+$\mathbf{44}\oplus\mathbf{84}\,|\,\mathbf{128}$, check supersymmetry
+closure.
+Depends on Phase~8 (positive-kernel branch only).
+
+\item[Phase 10.] \textbf{Publication and reproducibility.}
+Clean commit, reproduction bundle, mutation tests, independent
+verification.  Terminal phase.
+
+\end{enumerate}
+
+\subsection{Effort bands}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\small
+\begin{tabular}{@{}p{4.6cm}ccp{4.5cm}@{}}
+\toprule
+\textbf{Segment} & \textbf{Optimistic} & \textbf{Expected} & \textbf{Principal uncertainty} \\
+\midrule
+Provenance and basis ledger (Phases 0--1)
+  & 1\,d & 2--3\,d
+  & Remote artifact transfer; conflicting basis IDs \\
+Four-form $\operatorname{Hom}$ inventory
+  & 2\,d & 4--7\,d
+  & Multiplicities and Cartesian joins \\
+Four-form constraint solve
+  & 3\,d & 1--3\,wk
+  & Whether ansatz uniquely reaches physical~$G_4$ \\
+Complete-$F$ integration (Phase~2 exit)
+  & 2\,d & 4--7\,d
+  & Section independence; regression volume \\
+Polynomial $K$ and quotient (Phase~3)
+  & 1\,wk & 2--6\,wk
+  & Syzygy size; saturation; reducibility \\
+Projectors and module promotion (Phase~4)
+  & 3\,d & 1--3\,wk
+  & Repeated irreps; matrix dimension \\
+Bidegree exhaustion (Phase~5)
+  & 3\,d & 1--3\,wk
+  & Regularity bound; $\operatorname{Hom}$ enumeration \\
+Physical 77-column composition (Phase~6)
+  & 4\,hr & 1--3\,d
+  & Source stream reusability \\
+Joint kernel (Phase~7)
+  & 2\,hr & 1\,d
+  & Row count at stacking; survivor lifting \\
+No-go or survivor (Phases~8--9)
+  & 1\,d (zero~$\ker$) & 1--4\,wk (nonzero~$\ker$)
+  & Positive kernel dimension; exceptional classes \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Critical path summary}
+
+Shortest credible route to Theorem~B (Phase~7 exit): \textbf{several
+weeks}, contingent on clean behavior of the four-form adapter and~$K$.
+
+\textbf{Aggressive best case:} with a fully specified $G_4$ convention
+supplied externally and clean module reduction, the T2 gate is reachable
+in approximately 1.5--2~weeks.
+
+\textbf{Defensible planning band:} 3--6~weeks.
+
+\textbf{Structural bottleneck.}
+The critical path runs through Phases 2--3--5--6--7.
+If the four-form adapter or classification of $\ker F$ cannot be fixed
+by convention reconciliation alone, physical completion becomes a
+mathematical obstruction, not a computational one; no additional GPU
+time or p3 production resolves it.
+
+%% ================================================================
+\section{Fail-closed decision gates}
+
+Every phase terminates at a gate whose branching logic is fixed before
+computation begins.  No gate admits a best-guess resolution.
+
+\subsection{Four-form gate (Phase~2)}
+
+\begin{enumerate}[nosep]
+\item \textbf{Unique closed map with authoritative normalization:}
+  promote into complete~$F$; proceed to Phase~3.
+\item \textbf{Unique closed ray, normalization authority fails:}
+  pipeline remains blocked; publish the ray as conditional.
+\item \textbf{Several maps survive:}
+  compute additional Bianchi/integrability constraints; do not resolve
+  by simplicity.
+\item \textbf{No map survives:}
+  report that the present semi-prepotential ansatz does not reproduce
+  the physical three-form branch (triggers Outcome~3).
+\end{enumerate}
+
+\subsection{K gate (Phase~3)}
+
+\begin{enumerate}[nosep]
+\item \textbf{Clean local polynomial module:}
+  construct~$K$, verify $FK=0$, proceed.
+\item \textbf{Kernel only after base change to $p^2=0$:}
+  classify as on-shell degeneracy, not target gauge.
+\item \textbf{Kernel is zero:}
+  set $K=0$, $\mathcal{H}_{\mathrm{phys}}=\mathcal{H}$; valid outcome.
+\item \textbf{Mixed kernel:}
+  decompose into gauge, torsion, and residual; only certified gauge
+  enters $\operatorname{im}K$.
+\item \textbf{Unclassifiable generators:}
+  pipeline blocked until resolved.
+\end{enumerate}
+
+\subsection{Final 77 gate (Phase~7)}
+
+\begin{enumerate}[nosep]
+\item \textbf{Rank~77:}
+  close the 77-dimensional ansatz as a no-go theorem.
+\item \textbf{Rank below~77 on scanned bidegrees:}
+  label vectors as ``scanned-bidegree candidates,'' not survivors, until
+  Phase~5 exhaustion confirms
+  $\mathcal{B}_{\mathrm{scan}} = \mathcal{B}_{\mathrm{req}}$.
+\item \textbf{Modular kernel persists but exact lifting fails:}
+  blocked, not a survivor.
+\item \textbf{Prime disagreement:}
+  add primes, audit denominators and serialization.
+\end{enumerate}
+
+%% ================================================================
+\section{Three possible scientific outcomes}
+
+\begin{enumerate}[label=\textbf{Outcome \arabic*.}, leftmargin=*,
+  align=left, itemsep=0.8em]
+
+\item \textbf{No-go theorem.}\quad
+  The completed physical~$F$ and gauge-kernel~$K$ together preserve
+  rank~77 in the quotient.  No nonzero member of the declared
+  77-dimensional ansatz satisfies the physical source-gauge condition.
+  This is a sharply defined negative theorem with precise hypotheses
+  (linearization, the stated field content, the equivariant
+  semi-prepotential construction), not a failure of method.
+
+\item \textbf{Irreducibility survivors.}\quad
+  The quotient reveals exact survivors hidden by the old diagnostic.
+  Each must be classified as
+  \emph{(a)}~residual gauge,
+  \emph{(b)}~auxiliary,
+  \emph{(c)}~exceptional-momentum, or
+  \emph{(d)}~physical cohomology.
+  If classification~(d) is achieved: verify the
+  $44{+}84\,|\,128$ counting and linearized supersymmetry closure.
+  Successful completion constitutes the irreducibility theorem.
+
+\item \textbf{Construction failure.}\quad
+  The four-form identification or $K$ derivation fails under the
+  current local polynomial ansatz.  This demonstrates that the present
+  semi-prepotential construction is incomplete: missing a compensator,
+  nonlocal structure, or modified constraint algebra.  This redirects
+  the program by specifying the precise obstruction; it does not close
+  the physical question.
+
+\end{enumerate}
+
+All three outcomes are scientifically meaningful.  The roadmap is
+designed so that none can be mistaken for another.
+
+%% ================================================================
+\section{Questions for review}
+
+\begin{enumerate}[label=\textbf{Q\arabic*.}, leftmargin=*,
+  align=left, itemsep=0.6em]
+
+\item \emph{Logical decomposition.}\quad
+  The roadmap factors the program into four theorems: diagnostic
+  independence, physical target-quotient decision, cohomological
+  irreducibility, and off-shell closure.  Is this the correct logical
+  structure, or should additional intermediate theorems be introduced?
+  In particular, is there a representation-theoretic step between
+  Theorems~B and~C that the current decomposition elides?
+
+\item \emph{Four-form strategy.}\quad
+  The principal blocker is $G_4$ identification and normalization.  Two
+  strategies are available: a full equivariant $\operatorname{Hom}$-space
+  enumeration (bottom-up, systematic but expensive), and a
+  component-level or superspace-level identification (top-down,
+  leveraging Brink--Howe or Cremmer--Julia--Scherk).  Which should be
+  prioritized, and are there hybrid strategies that reduce cost while
+  maintaining rigor?
+
+\item \emph{Bidegree completeness.}\quad
+  The current scanned set is
+  $\mathcal{B}_{\mathrm{scan}} = \{(13,2),\,(11,3)\}$, covering only
+  two bidegrees.  Before investing in the full Phases~3--7 pipeline,
+  should we first establish the Phase~5 completeness proof to determine
+  $|\mathcal{B}_{\mathrm{req}}|$?  Alternatively, is there a
+  representation-theoretic argument that bounds
+  $|\mathcal{B}_{\mathrm{req}}|$ without explicit enumeration?
+
+\item \emph{Scope of the 77-column ansatz.}\quad
+  If Outcome~1 (no-go) is reached for the 77-column ansatz, does this
+  exclude all local spinor-prepotential constructions, or only those
+  within the specific $\operatorname{SO}(1,10)$-equivariant class
+  defined by the current field content?
+
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,83 @@
+{
+  "attempts": [
+    {
+      "coefficient_matrix": [
+        [
+          [
+            0,
+            185856
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "full_target_residual_nonzero_cells": 0,
+      "metric_raised_hook_form_slots": false,
+      "output_nonzero_cells": 2304,
+      "raw_gamma_trace_nonzero_cells": 0
+    },
+    {
+      "coefficient_matrix": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            185856
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "full_target_residual_nonzero_cells": 0,
+      "metric_raised_hook_form_slots": true,
+      "output_nonzero_cells": 2304,
+      "raw_gamma_trace_nonzero_cells": 0
+    }
+  ],
+  "full_tensor_equality_cells_per_attempt": 90112,
+  "input_sha256": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_active_derivative_44_to_128_v1.json": "4924459ccb082f9e883743d7f6f77a78fefa81c08f79a357f09be7b64d8aa3f5",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_even_factor_physical_v1.json": "940ce54c2ffced8fd77f326c877af3d8c3baea4c38dc99f3765ed282c59e2a27",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_form_frame_join_v1.json": "835902faa7ca517cf0a0196c5e763cf2d708243d5d1eac93478ef5225ff2d07d",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k0_scalar_basis_v1.json": "953c80dd41b6a53328e8773930a25f391d5812a880ce33cb381393e691a9bbd5",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "scripts/offshell11/certify_hook429_k0_physical_operator_v1.py": "8e60af3a6bdc39911ae2c43765315ac0f31b1f44fc5e79e5082ecb268ecf60eb",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_gamma_trace_identity_v1.py": "14cf9be6429c4fd19d58a7b32a8cdef44a617a4e9d00bf065ac3554628b63009",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_source_spinor_factor_physical_v1.py": "5ca2a55cab2397a7a53f1214f113c23bc1633ac63ef8bca7d43fe4f5803a8941",
+    "scripts/offshell11/p06_grade24_h3_type768_highest_gate.py": "3e6e611bddeac4225762422212355601aee70934bf8932dbed14c89b449f3fad",
+    "scripts/offshell11/p06_grade24_h3_type768_physical_source.py": "47e1e0b49006d291d7fb6ae0d49063deca29c7c5a897366eb13039c7d4251e1e"
+  },
+  "passed": true,
+  "schema": "hook429_k0_physical_operator_v1",
+  "scope": "Fixed physical-frame degree-zero Spin(9)-scalar hook429 to vector-spinor320 map only; no full filtered rank or irreducibility claim.",
+  "source_groups": [
+    162,
+    162
+  ],
+  "source_scale": 18,
+  "target_tensor_rows": 45056
+}

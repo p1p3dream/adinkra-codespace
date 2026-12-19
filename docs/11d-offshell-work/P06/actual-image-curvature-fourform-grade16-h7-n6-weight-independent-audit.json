@@ -1,0 +1,53 @@
+{
+  "distinct_radial_weights_by_degree": {
+    "0": 1,
+    "2": 65,
+    "4": 321,
+    "6": 665
+  },
+  "input_sha256": {
+    "scripts/offshell11/p06_grade24_h3_type768_highest_gate.py": "3e6e611bddeac4225762422212355601aee70934bf8932dbed14c89b449f3fad"
+  },
+  "n6_total_raw_columns_per_selected_row": 335372,
+  "ordered_sectors": [
+    "44x128",
+    "84x128",
+    "128x44",
+    "128x84"
+  ],
+  "passed": true,
+  "raw_target_weight_columns_by_radial_degree": {
+    "0": [
+      3,
+      11,
+      3,
+      11
+    ],
+    "2": [
+      836,
+      1733,
+      836,
+      1733
+    ],
+    "4": [
+      13286,
+      25932,
+      13286,
+      25932
+    ],
+    "6": [
+      57415,
+      110271,
+      57415,
+      110271
+    ]
+  },
+  "schema": "p06-grade16-h7-n6-weight-independent-audit-v1",
+  "scope": "Exact raw tensor weight-space count before physical trace constraints. It sizes the ambient N6 h6 correction search at grade16 h7; no Fhat row, C_sigma lattice, or selector inference is made.",
+  "target_doubled_spin9_weight": [
+    3,
+    3,
+    3,
+    1
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.8004483460099436,
+      "report_sha256": "091351a951e4374cef59db9c40b8538ef0e9274e9cd8a56f739870ec3f1be540",
+      "log_sha256": "0d6ee7b1a59582a7e621366b1f23385091577ea23d1409d76716622d0fdda4f7",
+      "payload_sha256": "ebed380f265ded4f29797dd84e718f1e47c332dd2cc5c43a0984c0f12b969aff",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "seed_pair": [
+          0,
+          1
+        ],
+        "imaginary_unit": 24297,
+        "closure_checks": 512,
+        "closure_residuals": 0,
+        "nonzero_right_sides": 1,
+        "mutation_controls": 502,
+        "coefficient_queries": 3592,
+        "nonzero_path_coefficients": [
+          341,
+          455,
+          65
+        ],
+        "field_FB_entry_checks": 28621824,
+        "max_FB_support": 11,
+        "global_coefficient_coverage": false,
+        "published_theta_five_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.4080211649998091,
+      "report_sha256": "091351a951e4374cef59db9c40b8538ef0e9274e9cd8a56f739870ec3f1be540",
+      "log_sha256": "0d6ee7b1a59582a7e621366b1f23385091577ea23d1409d76716622d0fdda4f7",
+      "payload_sha256": "ebed380f265ded4f29797dd84e718f1e47c332dd2cc5c43a0984c0f12b969aff",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "seed_pair": [
+          0,
+          1
+        ],
+        "imaginary_unit": 24297,
+        "closure_checks": 512,
+        "closure_residuals": 0,
+        "nonzero_right_sides": 1,
+        "mutation_controls": 502,
+        "coefficient_queries": 3592,
+        "nonzero_path_coefficients": [
+          341,
+          455,
+          65
+        ],
+        "field_FB_entry_checks": 28621824,
+        "max_FB_support": 11,
+        "global_coefficient_coverage": false,
+        "published_theta_five_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.3329999090055935,
+      "report_sha256": "091351a951e4374cef59db9c40b8538ef0e9274e9cd8a56f739870ec3f1be540",
+      "log_sha256": "d2db2de28925537f9eba055b3447f518e96ea6195d32e058855ee3110ca86e5e",
+      "payload_sha256": "ebed380f265ded4f29797dd84e718f1e47c332dd2cc5c43a0984c0f12b969aff",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "seed_pair": [
+          0,
+          1
+        ],
+        "imaginary_unit": 24297,
+        "closure_checks": 512,
+        "closure_residuals": 0,
+        "nonzero_right_sides": 1,
+        "mutation_controls": 502,
+        "coefficient_queries": 3592,
+        "nonzero_path_coefficients": [
+          341,
+          455,
+          65
+        ],
+        "field_FB_entry_checks": 28621824,
+        "max_FB_support": 11,
+        "global_coefficient_coverage": false,
+        "published_theta_five_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.33095120202051476,
+      "report_sha256": "091351a951e4374cef59db9c40b8538ef0e9274e9cd8a56f739870ec3f1be540",
+      "log_sha256": "d2db2de28925537f9eba055b3447f518e96ea6195d32e058855ee3110ca86e5e",
+      "payload_sha256": "ebed380f265ded4f29797dd84e718f1e47c332dd2cc5c43a0984c0f12b969aff",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "seed_pair": [
+          0,
+          1
+        ],
+        "imaginary_unit": 24297,
+        "closure_checks": 512,
+        "closure_residuals": 0,
+        "nonzero_right_sides": 1,
+        "mutation_controls": 502,
+        "coefficient_queries": 3592,
+        "nonzero_path_coefficients": [
+          341,
+          455,
+          65
+        ],
+        "field_FB_entry_checks": 28621824,
+        "max_FB_support": 11,
+        "global_coefficient_coverage": false,
+        "published_theta_five_comparison_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/first_momentum_bosonic_source_probe.cu": "c1d3de4fba43e41d6db0d1304332c7180605c3df0a0bae9c209ef27452ab66ad",
+    "results/first_momentum_bosonic_source_probe_v1/probe": "22a7c7a3c1c26c21f360517990bf2ebf523c731bd80b2a5fe68eaa822a09169f",
+    "scripts/run_first_momentum_bosonic_source_probe.py": "549c2b68d8e9368cb6c44e9c34c3ee55bbd9ad2f6c1b4a6da0e32cca33ad1ac4",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/component_boson_closure_gauge_homotopy_v1/device.json.bin": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "results/component_fermion_closure_euler_homotopy_v1/device.json.bin": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "results/component_reducibility_closure_homotopy_v1/device.json.bin": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd",
+    "results/published_source_typed_gamma_dictionary_v1/sealed_report.json": "a0ca6944073fbced12c82e7b5328d11d2399aaf8b78ea3785ca0e504c5da1eae",
+    "cuda/leading_source_global_comparison_shared_v1.cuh": "d3a0a344ced6325239234e4e13775e5d7e0109b3c1d9b067f2bacccbca22d8c6",
+    "cuda/leading_gauge_differential_shared_v2.cuh": "9e0b2d2327fe0ca09e8fed57dd7084c04c330bad7ecc4eff46f0786f569ca707",
+    "cuda/leading_gauge_tensor_basis_shared_v2.cuh": "0f273a5f536f544d5f24c601145d1bb77be82c80cb9826bf2d3390ef9f484e84",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1",
+    "cuda/leading_source_target_tensor_basis_shared_v2.cuh": "9d61077c2973b89ee2d713474c9585c635d6669678fb3b0227e08afc2c93aacd"
+  },
+  "bounded_pure_spinor_point_replay_verified": true,
+  "full_supersymmetric_cubic_verified": false,
+  "irreducibility_proved": false
+}

@@ -1,0 +1,110 @@
+{
+  "schema": "ph-null-remainder-run-v1",
+  "passed": true,
+  "wall_seconds_including_replay_and_negative_tests": 0.9507618120114785,
+  "dependencies": [
+    {
+      "path": "results/ph_leading_bound_v1/report.json",
+      "sha256": "61dacf9168ed2d603ec05a91a02ddd787f57b21b991ae1e73c0ff38fdee30c59"
+    },
+    {
+      "path": "results/ph_null_bound_v1/report.json",
+      "sha256": "dfbb4ac49b30ed713f366cbd73a25c3d60fbcf0545e180dd3d6f3730de5fd4cd"
+    }
+  ],
+  "inventory_sha256": "f5de31374dc2c29b7a55b9e1c892f78cf0a07dcad89f27e68d4859455d22723e",
+  "source_sha256": "5ed247546f95b57c86876f2386eea7910bc8aea4f8950517bec75ecd1c9895ca",
+  "runner_sha256": "cb3ed8068928f9492bf56e71772ac68055771ef3a9a68979cd2e687fd96dd0e4",
+  "binary_sha256": "e93ef3b323e6eabda1d4d1f94efcfd95e26279053802b1b2a629d7ea60a3c087",
+  "plan_sha256": "ec26ef4cb2584352653ff82e9e59622cd552cf3eb453d9c26772a0c33ad196cd",
+  "totals": {
+    "width": 132,
+    "leading_forced_zero": 60,
+    "null_curvature_zero_dimensions": 64,
+    "scalar_null_curvature_dimensions": 8
+  },
+  "by_order": {
+    "0": {
+      "width": 2,
+      "leading_forced_zero": 2,
+      "null_curvature_zero_dimensions": 0,
+      "scalar_null_curvature_dimensions": 0
+    },
+    "1": {
+      "width": 14,
+      "leading_forced_zero": 11,
+      "null_curvature_zero_dimensions": 0,
+      "scalar_null_curvature_dimensions": 3
+    },
+    "2": {
+      "width": 24,
+      "leading_forced_zero": 20,
+      "null_curvature_zero_dimensions": 4,
+      "scalar_null_curvature_dimensions": 0
+    },
+    "3": {
+      "width": 31,
+      "leading_forced_zero": 19,
+      "null_curvature_zero_dimensions": 10,
+      "scalar_null_curvature_dimensions": 2
+    },
+    "4": {
+      "width": 30,
+      "leading_forced_zero": 8,
+      "null_curvature_zero_dimensions": 19,
+      "scalar_null_curvature_dimensions": 3
+    },
+    "5": {
+      "width": 17,
+      "leading_forced_zero": 0,
+      "null_curvature_zero_dimensions": 17,
+      "scalar_null_curvature_dimensions": 0
+    },
+    "6": {
+      "width": 8,
+      "leading_forced_zero": 0,
+      "null_curvature_zero_dimensions": 8,
+      "scalar_null_curvature_dimensions": 0
+    },
+    "7": {
+      "width": 4,
+      "leading_forced_zero": 0,
+      "null_curvature_zero_dimensions": 4,
+      "scalar_null_curvature_dimensions": 0
+    },
+    "8": {
+      "width": 2,
+      "leading_forced_zero": 0,
+      "null_curvature_zero_dimensions": 2,
+      "scalar_null_curvature_dimensions": 0
+    }
+  },
+  "negative_tests": [
+    {
+      "case": "wrong_degree",
+      "rejected": true
+    },
+    {
+      "case": "unknown_channel",
+      "rejected": true
+    },
+    {
+      "case": "zero_hom",
+      "rejected": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/ph_null_remainder_v1/device_report.json",
+      "sha256": "e8184331e96678ea32afcef37c88fc9601eea38e5187362dba301ef1d9076342"
+    },
+    {
+      "path": "results/ph_null_remainder_v1/replay_report.json",
+      "sha256": "e8184331e96678ea32afcef37c88fc9601eea38e5187362dba301ef1d9076342"
+    }
+  ],
+  "conclusion": "Under the documented inventory-bound leading-channel proof, every remaining null-curvature image is transverse-scalar. The declared h/psi-compatible parent cannot surject onto the 44 transverse-traceless graviton polarizations at nonzero null momentum.",
+  "boundary": "Scoped obstruction to a physically faithful section in the frozen direct spinor, fixed-weight, specified-target class. Not irreducibility, not arbitrary-parent nonexistence, and not a global zero-curvature theorem.",
+  "remaining_scalar_combinations_are_solutions": false,
+  "frozen_basis_coordinates_of_scalar_quotients_computed": false
+}

@@ -1,0 +1,7 @@
+# Two surviving residue lines: merged evidence and shared terminal read
+
+The first receipt verifies the audited kernel on all 170 distinct marked constraints for 91960 and all 288 for 181545, using the identifying mark as part of the row identity. The original 192 common rows agree before union; none of their values are counted twice. These two ranks are 49/50 and 89/90 at 65521. They are not characteristic-zero upper bounds.
+
+The 181545 source contraction uses the four authenticated lowest native-to-formal inverse transports. Combining coefficients on the frozen modular line leaves 16, 224, 1008 and 2032 terms in increasing creator grade, all on the no-derivative rail. Both signed geometric copies agree. The mask enumeration records the ratios to the dual Clifford symbol in every pair stratum; the ratios across grades are 1, -1/16, 1/256, -1/4096, relative to the first grade.
+
+The generic signed trace compiler in the sibling 91960 ordinary package verified all 83 nonidentity compact descendants before emitting the 181545 bank. Its 776 literal core addresses coincide with the independent TT terminal proof. The shared-core checker compares every address and recomputes both weighted sums against those retained values. The 181545 sum is 17468 and the TT sum is 64956 modulo 65521; normalized by the respective symbol amplitudes both read -2. No second physical read was needed. The independent 84 trace audit is in the sibling raw count-five detector package. See the exact-threshold package for the separate characteristic-zero regularity argument.

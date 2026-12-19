@@ -1,0 +1,36 @@
+head [3, 3, 3, 3] columns 3634 free 17 visits 355097
+Z=6 W=11
+mixed=false F,D projected [7, 1, 0, 7, 1, 0, 6, 2, 2, 5, 1, 0]
+D0 plus neighbours [1, 3, 6] null 0
+D1 plus neighbours [0, 2, 4, 7] null 0
+D2 plus neighbours [1, 2, 5, 8] null 0
+D3 plus neighbours [0, 4, 9] null 0
+D4 plus neighbours [1, 3, 5, 10] null 0
+D5 plus neighbours [2, 4, 5, 11] null 0
+F maximal [([0, 1], 1), ([0, 3], 3), ([4], 1)]
+mixed=true F,D projected [7, 1, 0, 11, 7, 2, 6, 2, 2, 11, 6, 2]
+D0 plus neighbours [1, 3, 6] null 0
+D1 plus neighbours [0, 2, 4, 7] null 0
+D2 plus neighbours [1, 2, 5, 8] null 0
+D3 plus neighbours [0, 4, 9] null 3
+D4 plus neighbours [1, 3, 5, 10] null 0
+D5 plus neighbours [2, 4, 5, 11] null 0
+F maximal [([0, 1, 3], 1), ([0, 3, 4], 3), ([0, 3, 5], 1)]
+head [3, 1, 1, 1] columns 21419 free 28 visits 50934991
+Z=13 W=15
+mixed=false F,D projected [9, 5, 5, 6, 3, 2, 8, 4, 5, 3, 1, 0]
+D0 plus neighbours [1, 3, 6] null 1
+D1 plus neighbours [0, 2, 4, 7] null 0
+D2 plus neighbours [1, 2, 5, 8] null 1
+D3 plus neighbours [0, 4, 9] null 0
+D4 plus neighbours [1, 3, 5, 10] null 0
+D5 plus neighbours [2, 4, 5, 11] null 0
+F maximal [([1, 3], 1), ([4], 3), ([0, 1, 2, 5], 1)]
+mixed=true F,D projected [9, 5, 5, 15, 15, 12, 8, 4, 5, 15, 11, 7]
+D0 plus neighbours [1, 3, 6] null 1
+D1 plus neighbours [0, 2, 4, 7] null 1
+D2 plus neighbours [1, 2, 5, 8] null 1
+D3 plus neighbours [0, 4, 9] null 9
+D4 plus neighbours [1, 3, 5, 10] null 1
+D5 plus neighbours [2, 4, 5, 11] null 2
+F maximal [([0, 1, 2, 3, 4, 5], 1)]

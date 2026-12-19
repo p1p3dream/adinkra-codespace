@@ -1,0 +1,117 @@
+{
+  "ambient_h3_full_raw_columns_per_row": 25120,
+  "bound_input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-allcharge-selected8-rank-independent-v1.json": "8c3e64fcfba8e88ccec477d550fb34edede092f8822734663fabc6959ea407f6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-allcharge-selected8-rank-v2.json": "0a131caaaf781fca7054d2cab86f652722dbe856066cac711037cc6085f43f6d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected11-all-image-factors-final-binder-v1.json": "e77a732b0880192c9c746987d9bf821042760dff5674c8a9c9916cb0751c8128",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-conditional-residual2-height-preflight-v1.json": "d8725e4947ac805db2a99e7241f4d9c28f4b63a1b92ce4b778cab2ec4f1f4237",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-fulloutput-independent-v1.json": "0f335409d534c76465a44863f153a5925c6eebe930bc14244f11d9a07b444702",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-input0-fulloutput-v1.json": "a598eed90e55931d620a80aa24d1d66fae7080f4192798f2c476460aa0630426",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-six-row-controls-independent-v1.json": "3ba84b4261baa8adbcc039aa5f995dcc7427f275478a2e3222a500e6769e0f2d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-six-row-n1-ambient-independent-v1.json": "5c817e8cf33a1a2b12956c1cd9cc9a778c21c6368320469f6f9691fe63db1ebc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-six-row-n1-ambient-rank-v1.json": "e814d34c47842233e15b91daf1e5c331a7d73a337259e92b22aa38de6aeb9075",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-six-row-n3-ambient-independent-v1.json": "c4b3afc258afb04038da6430a6e03e26125292125e9922c51f309120b6955718",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-six-row-n3-ambient-rank-v1.json": "e3bd814af26e5002c2f9c73a309843dcb58f565446dcbc2c54f6b39e3c6de080",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-selected8-h4-six-row-unrestricted-controls-v1.json": "95d813180b6a2e2cde675401bebf043135738fb5b43537c94cc2535608bf22d3"
+  },
+  "branches": {
+    "minus": {
+      "exact_nullspace_basis": [
+        [
+          "0",
+          "0",
+          "-127125977088/3705638729",
+          "33613308291/7411277458",
+          "0",
+          "8796868608/3705638729",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1874518407141/1660126150592",
+          "-145176296373/948643514624",
+          "0",
+          "-131225979817/1660126150592",
+          "0",
+          "1"
+        ]
+      ],
+      "intrinsic_full_charge_fhat_rank_on_kernel": 2,
+      "necessary_source_dimension_after_h4": 2,
+      "raw_h4_row_pivots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "plus": {
+      "exact_nullspace_basis": [
+        [
+          "0",
+          "0",
+          "-28229320450461648/2008331727391249",
+          "-776007296066732/2008331727391249",
+          "0",
+          "439924005196048/2008331727391249",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "4733711678176021119/9897058752584075072",
+          "18551658475813387/3598930455485118208",
+          "0",
+          "-96863219141642507/9897058752584075072",
+          "0",
+          "1"
+        ]
+      ],
+      "intrinsic_full_charge_fhat_rank_on_kernel": 2,
+      "necessary_source_dimension_after_h4": 2,
+      "raw_h4_row_pivots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "passed": true,
+  "producer_sha256": "d7ab4034d92fdd3cd42b9f6f2187d1ccb71c9f26a0f8ac178345f15812031fc5",
+  "schema": "p06-grade10-selected8-h4-six-row-binder-independent-v1",
+  "scope": "Independent exact 6x8 RREF nullspace and full-charge Fhat restriction after six correction-clean h4 rows, with complete N1/N3 raw basis replay and unrestricted positive controls bound. The selected necessary source dimension is two and full intrinsic Fhat rank remains two. This does not prove selector compatibility or a no-go theorem.",
+  "six_literal_rows": [
+    [
+      0,
+      872
+    ],
+    [
+      0,
+      920
+    ],
+    [
+      0,
+      962
+    ],
+    [
+      0,
+      1976
+    ],
+    [
+      0,
+      2018
+    ],
+    [
+      0,
+      2996
+    ]
+  ]
+}

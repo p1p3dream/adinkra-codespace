@@ -1,0 +1,164 @@
+{
+  "input_branch_sha256": "724244e5a0090e15464a3bd10ebcff3fc8de8458c89af836ff7b7445f8d009a2",
+  "fibre": "x0=y0=1, y3=4, invert five-square Jacobian",
+  "residue_at_marked_point": [
+    12,
+    9,
+    2,
+    6,
+    1
+  ],
+  "marked_local_length": 1,
+  "marked_raw_jacobian_mod_13": 8,
+  "geometric_fibre_dimension": 0,
+  "geometric_fibre_reduced": true,
+  "projective_bezout_bound_for_isolated_fibre_points": 270144,
+  "exact_fibre_length": "not computed",
+  "separator_ell_residue": 0,
+  "scope": "Entire affine Jacobian-inverted five-equation fibre is finite reduced. The marked residue alone does not certify global or fibre separation.",
+  "marked_left_subfibre": {
+    "left": [
+      1,
+      12,
+      9,
+      2
+    ],
+    "left_profile_pivots": [
+      9,
+      11
+    ],
+    "profile_equations": [
+      "-y1**2 - 6*y1*y2 - 2*y1 - y2**2 - 4*y2 - 2",
+      "4*y1**2 + 2*y1*y2 + 4*y1 - 4*y2 + 6"
+    ],
+    "right_profile_rank": 4,
+    "multiplication_basis": [
+      "1",
+      "y1",
+      "y2",
+      "y2^2"
+    ],
+    "ell_multiplication_mod_13": [
+      [
+        10,
+        2,
+        2,
+        3
+      ],
+      [
+        4,
+        9,
+        4,
+        4
+      ],
+      [
+        5,
+        6,
+        4,
+        7
+      ],
+      [
+        0,
+        3,
+        9,
+        5
+      ]
+    ],
+    "ell_squarefree_eliminant_mod_13": "ell**4 - 2*ell**3 - 5*ell**2 + 6*ell",
+    "y1_shape_mod_13": "-5*ell**3 + 2*ell**2 - 5*ell + 6",
+    "y2_shape_mod_13": "4*ell**3 + ell**2 - ell + 1",
+    "all_geometric_right_profile_residues": [
+      {
+        "right_normal": [
+          1,
+          4,
+          11,
+          4
+        ],
+        "ell": 3,
+        "H_residuals": [
+          2,
+          3
+        ],
+        "five_square_jacobian": 10,
+        "right_y1_y2_mod_p_power": [
+          9143847468500,
+          12500990541505
+        ],
+        "ell_mod_p_power": 15538572256054
+      },
+      {
+        "right_normal": [
+          1,
+          6,
+          1,
+          4
+        ],
+        "ell": 0,
+        "H_residuals": [
+          0,
+          0
+        ],
+        "five_square_jacobian": 8,
+        "right_y1_y2_mod_p_power": [
+          11840520460021,
+          2908260891927
+        ],
+        "ell_mod_p_power": 1659701096729
+      },
+      {
+        "right_normal": [
+          1,
+          11,
+          5,
+          4
+        ],
+        "ell": 1,
+        "H_residuals": [
+          9,
+          9
+        ],
+        "five_square_jacobian": 1,
+        "right_y1_y2_mod_p_power": [
+          12632188985011,
+          5942151430259
+        ],
+        "ell_mod_p_power": 19995827888349
+      },
+      {
+        "right_normal": [
+          1,
+          12,
+          1,
+          4
+        ],
+        "ell": 11,
+        "H_residuals": [
+          4,
+          3
+        ],
+        "five_square_jacobian": 5,
+        "right_y1_y2_mod_p_power": [
+          2194746524034,
+          7730318891738
+        ],
+        "ell_mod_p_power": 10484980474317
+      }
+    ],
+    "exact_lift_right_profile_length": 4,
+    "exact_lift_H_length": 1,
+    "projected_right_recovery_lambda1_lambda0_mod_13": [
+      6,
+      7
+    ],
+    "p_precision": 12,
+    "ell_characteristic_polynomial_mod_p_power_low_to_high": [
+      14577350109699,
+      22596792793958,
+      22719809386789,
+      22215173651994,
+      1
+    ],
+    "scope": "Fixed y3=4 y0 over the exact marked left point only, not the five-variable chart fibre."
+  }
+}

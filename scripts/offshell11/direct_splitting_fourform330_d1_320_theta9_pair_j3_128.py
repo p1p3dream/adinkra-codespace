@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Complete 56-coordinate target pairing and momentum residual on j3/type128."""
+import hashlib
+import json
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import direct_splitting_fourform330_d1_320_theta9_residual_probe as probe
+import direct_splitting_fourform330_d1_320_theta4_image as image
+import direct_splitting_fourform330_scalar_gate as scalar
+import vector_grade14_transverse_scalar_coordinate_charge_dual as cd
+
+BASE=ROOT/'results/direct_splitting_fourform330_d1_20261031'
+M=BASE/'theta9_target_highest_j3_128.json'
+W=BASE/'theta9_w320_dual_pairing.json'
+PRE=BASE/'theta10_lift_preflight.json'
+PHASE=ROOT/'docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json'
+OUT=BASE/'theta9_pair_j3_128.json'
+
+
+def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def mapped_mask(radical,active,spinor):
+    parts=[spinor[0][i] for i in radical]+[spinor[1][i] for i in active]
+    labels=[index for index,_ in parts]
+    orientation=image.sign(labels)
+    if not orientation:raise AssertionError('spinor map collision')
+    factor=complex(orientation)
+    for _,pair in parts:factor*=complex(*pair)
+    return sum(1<<index for index in labels),image.gaussian(factor)
+
+
+def main():
+    m=json.loads(M.read_text());w=json.loads(W.read_text());pre=json.loads(PRE.read_text())
+    if not (m['passed'] and w['passed'] and pre['passed']):
+        raise AssertionError('input receipt')
+    if (m['radical_degree'],m['target_type'],m['multiplicity'])!=(3,'128',28):
+        raise AssertionError('exterior type')
+    highest=m['basis']
+    owner=defaultdict(list)
+    for copy,seed in enumerate(highest):
+        for radial,active,coefficient in seed:
+            owner[tuple(radial),tuple(active)].append((copy,coefficient))
+    phase=json.loads(PHASE.read_text())['abstract_spinor_phase_from_physical']
+    g,c,h=scalar.frame()
+    spinor=image.spinor_maps(g,c,phase,cd.charge_dual())
+    pivots=[]
+    product=1
+    for copy in range(28):
+        candidates=[(abs(items[0][1]),key,items[0][1])
+                    for key,items in owner.items()
+                    if len(items)==1 and items[0][0]==copy]
+        if not candidates:raise AssertionError(('no singleton exterior pivot',copy))
+        _,(radical,active),coefficient=min(candidates)
+        mask,phase_pair=mapped_mask(radical,active,spinor)
+        if (mask&65535).bit_count()!=3 or mask.bit_count()!=9:
+            raise AssertionError('physical pivot grade')
+        product*=coefficient
+        pivots.append({'copy':copy,'radical':radical,'active':active,
+                       'abstract_coefficient':coefficient,
+                       'physical_mask':mask,'physical_phase':list(phase_pair)})
+    if len({x['physical_mask'] for x in pivots})!=28:
+        raise AssertionError('physical pivot collision')
+    covectors=w['highest_covectors']['128']['covector_rows']
+    if len(covectors)!=2:raise AssertionError('W highest multiplicity')
+    _,inverse=probe.actions()
+    paction={rho:(beta,sign) for beta,rho,sign in pre['momentum_term_active_spinor_entries']}
+    query=defaultdict(list)
+    for spin_copy,covector in enumerate(covectors):
+        for exterior_copy,pivot in enumerate(pivots):
+            target=pivot['physical_mask']
+            rowid=spin_copy*28+exterior_copy
+            for flat,wr,wi in covector:
+                a,alpha=divmod(flat,32)
+                for rho,(beta,psign) in paction.items():
+                    if not (target>>rho&1):continue
+                    source_mask=target^(1<<rho)
+                    orientation=-1 if (source_mask&((1<<rho)-1)).bit_count()&1 else 1
+                    for form,ar,ai in inverse[a,alpha,beta]:
+                        factor=orientation*psign
+                        cr=factor*(wr*ar-wi*ai)
+                        ci=factor*(wr*ai+wi*ar)
+                        if cr or ci:
+                            query[form,source_mask].append((rowid,cr,ci))
+    values=[[0,0] for _ in range(56)]
+    read=0;hits=0
+    for path in probe.SOURCES:
+        for form,mask,re,im in probe.records(path):
+            for rowid,cr,ci in query.get((form,mask),()):
+                probe.add_complex(values[rowid],re,im,cr,ci)
+                hits+=1
+            read+=1
+    if read!=24411536:raise AssertionError('physical source records')
+    nonzero=[[j//28,j%28,*v] for j,v in enumerate(values) if any(v)]
+    report={'schema':'direct-splitting-fourform330-theta9-pair-j3-128-v1',
+            'passed':True,'W320_type128_highest_copies':2,
+            'exterior_type128_highest_copies':28,
+            'paired_invariant_target_dimension':56,
+            'exterior_pivot_rows':pivots,
+            'exterior_pivot_minor_diagonal_product':product,
+            'projected_momentum_values':values,
+            'nonzero_projected_rows':len(nonzero),
+            'first_nonzero':nonzero[0] if nonzero else None,
+            'physical_records_scanned':read,'relevant_action_hits':hits,
+            'bindings':{str(path.relative_to(ROOT)):sha(path)
+                        for path in [M,W,PRE,PHASE,probe.ACTIONS,*probe.SOURCES]},
+            'boundary':'Complete exact j3/type128 Spin9-invariant target coordinate pairing for the fixed theta8 momentum residual. It does not test theta10 correction image, other j/type blocks or full lift.'}
+    OUT.write_text(json.dumps(report,indent=2,sort_keys=True)+'\n')
+    print(json.dumps({'receipt':str(OUT.relative_to(ROOT)),'sha256':sha(OUT),
+                      'nonzero':len(nonzero),'first_nonzero':report['first_nonzero']}))
+
+
+if __name__=='__main__':main()

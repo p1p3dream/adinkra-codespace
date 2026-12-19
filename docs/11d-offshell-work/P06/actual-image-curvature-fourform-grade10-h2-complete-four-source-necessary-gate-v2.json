@@ -1,0 +1,71 @@
+{
+  "actual_h2_source_names": [
+    "q5-theta20-30010-copy1",
+    "q5-theta20-30010-copy2",
+    "q5-theta20-40100",
+    "q7-theta24-30010-s1"
+  ],
+  "ambient_h1_correction": "N1,j0 only. Each selected row vanishes on all 636 raw type768 ambient weight columns, prior independent full scans.",
+  "common_parameter": "A'=w1 wedge B, B=v2 wedge v3 wedge v4, p=v1+s w1, i_p A'=B/2",
+  "corrected_h0_necessary_gate_bound": "b43bfc8fc22e34c8ce9db832681ab2199c245f79b6113e03d5f6cf9c2a45e303",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h0-exact-height-rebound-gate-v2.json": "b43bfc8fc22e34c8ce9db832681ab2199c245f79b6113e03d5f6cf9c2a45e303",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h0-h2-exact-height-correction-independent-audit.json": "1d090f62bf38316717998ff6a41d19c5d3e86beda7e69c387143ab8482082ffb",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h0-h2-exact-height-correction-v2.json": "3f34790cf0a10ec39d95ab4e8f77e5b1dceebacf58e708025398f1824d1fcce1",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h2-complete-four-source-dual-target.json": "84c282ddddf932a96dba675b70b01be9d39b34802f78f5f7f796bd0583a0776c",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade14-h2-n1-weight-row-independent-audit.json": "b8e6b8fd25f9de69f58605e1d266483f1472781e6c6aa128f461226644fcff51",
+    "docs/11d-offshell-work/P06/actual-image-selector-grade18-h4-n1-weight-row-shortcut.json": "febc9561d75c643f147655f0757710b9dc27e24f0da66f1a2540ac2ba6305eec"
+  },
+  "necessary_conclusion": "After the corrected h0 gate, all four actual h2 source coefficients vanish for every selector-compatible grade10 source on the common parameter.",
+  "no_C_kernel_dimension_claim": true,
+  "passed": true,
+  "raw_target_determinant": 2247444237975552000000000000,
+  "schema": "p06-grade10-h2-complete-four-source-necessary-gate-v2",
+  "scope": "Four height-two coefficient eliminations only. Complete grade10 C_sigma kernel and later heights remain open.",
+  "selected_rows": [
+    {
+      "ambient_N1_raw_type768_weight_columns_zero": 636,
+      "four_source_target_values": [
+        101376000,
+        0,
+        32313600,
+        0
+      ],
+      "input": 54817,
+      "output": 26898
+    },
+    {
+      "ambient_N1_raw_type768_weight_columns_zero": 636,
+      "four_source_target_values": [
+        14256000,
+        -4752000,
+        5385600,
+        0
+      ],
+      "input": 6169,
+      "output": 5739
+    },
+    {
+      "ambient_N1_raw_type768_weight_columns_zero": 636,
+      "four_source_target_values": [
+        237600000,
+        -9504000,
+        53856000,
+        0
+      ],
+      "input": 46241,
+      "output": 27058
+    },
+    {
+      "ambient_N1_raw_type768_weight_columns_zero": 636,
+      "four_source_target_values": [
+        -121968000,
+        -22176000,
+        -50265600,
+        198000
+      ],
+      "input": 32389,
+      "output": 28566
+    }
+  ]
+}

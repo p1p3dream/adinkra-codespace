@@ -1,0 +1,106 @@
+{
+  "schema": "constrained-construction-curl20-run-v1",
+  "passed": true,
+  "inputs": [
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/euler_factor_26_v1/device_report.json.bin",
+      "sha256": "96dc51f41fc2d3643830046c5288c4a4d3b31443e0cfcb414ffc2dc69311836b"
+    },
+    {
+      "path": "results/euler_factor_26_v1/report.json",
+      "sha256": "42eb2a69a1221a712719e3341abd0316655a0e2d040b04a45daee4427abb4964"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "cuda/constrained_construction_curl20_v1.cu",
+      "sha256": "98558901336236724d0884e827fc39b8e1a8eacb8f5639397051cc8696a2a77a"
+    },
+    {
+      "path": "cuda/euler_factor_26.cu",
+      "sha256": "5723bafdc904863dc155158d0ee7a4ba8fa0ff7f574fbe303374c334ff9d431d"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "docs/constrained-construction-curl20-frozen-gate-20260913.md",
+      "sha256": "b8691f304f286b641546e30d69e64f644b2ed1d18c8f5256a396ab97653aa6a9"
+    },
+    {
+      "path": "scripts/run_constrained_construction_curl20_v1.py",
+      "sha256": "18d863c6b4e8b582ebcb50c90b809815ad111ad0f7cb9cb4646847ec05a44e50"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/constrained_construction_curl20_v1/input_bindings.json",
+      "sha256": "c7837270611a33be570d32ec92949de4c7096d8f1f496d5bccc49ac51d397549"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/memcheck.json",
+      "sha256": "61d4f28dba03661ae7513cb9f5c8170d3364f511cae7403aa3074c30e3554972"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/memcheck.json.bin",
+      "sha256": "4bce4f2b2484a10fe3c3820bf56208bb1ae2cbb1abae15bba48a9671e12ebe98"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/memcheck.log",
+      "sha256": "346c1fbcb84e7ff9bfa3dd400effb157bf49bd31c370e231dfba7b554960180d"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/normal.json",
+      "sha256": "61d4f28dba03661ae7513cb9f5c8170d3364f511cae7403aa3074c30e3554972"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/normal.json.bin",
+      "sha256": "4bce4f2b2484a10fe3c3820bf56208bb1ae2cbb1abae15bba48a9671e12ebe98"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/normal.log",
+      "sha256": "fc3b1af7e5d8a3d3b37a6115e373d3469f170d1490e00a3b32927d88c18b1a11"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/replay.json",
+      "sha256": "61d4f28dba03661ae7513cb9f5c8170d3364f511cae7403aa3074c30e3554972"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/replay.json.bin",
+      "sha256": "4bce4f2b2484a10fe3c3820bf56208bb1ae2cbb1abae15bba48a9671e12ebe98"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/replay.log",
+      "sha256": "fc3b1af7e5d8a3d3b37a6115e373d3469f170d1490e00a3b32927d88c18b1a11"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/synccheck.json",
+      "sha256": "61d4f28dba03661ae7513cb9f5c8170d3364f511cae7403aa3074c30e3554972"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/synccheck.json.bin",
+      "sha256": "4bce4f2b2484a10fe3c3820bf56208bb1ae2cbb1abae15bba48a9671e12ebe98"
+    },
+    {
+      "path": "results/constrained_construction_curl20_v1/synccheck.log",
+      "sha256": "346c1fbcb84e7ff9bfa3dd400effb157bf49bd31c370e231dfba7b554960180d"
+    }
+  ],
+  "binary_sha256": "f467a380c66c7dd29419fdfc7b9724ab39e0879e9f04b2c46c1d77c38e333c29",
+  "boundary": "Specified20-channel necessary mixed equation, no full auxiliary completion or scalar-U embedding."
+}

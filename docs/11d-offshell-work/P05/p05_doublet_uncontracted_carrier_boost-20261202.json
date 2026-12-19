@@ -1,0 +1,43 @@
+{
+  "schema": "p05-six-active-constant-covariant-compression-boost-v1",
+  "saved_correction_sha256": "8071cd4ba4cfba75c8f0ae0cc0710e98ebe80a79d2f51b4c298908305bdcdf48",
+  "raw_return_receipt_sha256": "5fbbf602eb8a8a4c66f07d7b8c05498e115c34399bdb6d624809ad8cab991c36",
+  "required_active": 260,
+  "required_stable_kernel": 92,
+  "active_raw": 352,
+  "aux_even_retained": 556,
+  "certified_action": {
+    "charge_spin_Lie_generator": "Gamma^0 Gamma^1/2",
+    "old_form_generator": "exterior cube of T",
+    "Euler_dual_generator": "minus transpose of opposite signed form generator",
+    "carrier": "charge generator tensor I + I tensor Euler-dual generator",
+    "charge_axis_checks": 5,
+    "gauge_axis_checks": 5,
+    "paired_Euler_coefficient_checks": 15
+  },
+  "modular_witnesses": [
+    {
+      "prime": 1009,
+      "i_image": 469,
+      "joint_return_rank": 232,
+      "return_plus_boost_rank": 312
+    },
+    {
+      "prime": 1013,
+      "i_image": 45,
+      "joint_return_rank": 232,
+      "return_plus_boost_rank": 312
+    }
+  ],
+  "joint_return_rank_at_e0": 232,
+  "e0_return_kernel_dimension": 120,
+  "joint_rank_upper_certificate": "exact kernel basis verified on all returns",
+  "return_support_upper_bounds": [
+    256,
+    336
+  ],
+  "one_boost_row_span_lower_bound": 312,
+  "stable_return_kernel_upper_bound": 40,
+  "conclusion": "constant covariant compression preserving saved returns is impossible",
+  "scope": "one actual external boost suffices; no bound on changed returns or gauge resolutions"
+}

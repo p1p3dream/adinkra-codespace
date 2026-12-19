@@ -1,0 +1,40 @@
+{
+  "Spin10_decomposition": "2*1 + 2*10 + 2*45 + 2*120",
+  "displayed_copy_ranks": {
+    "form1": 2,
+    "form2": 2,
+    "form3": 2,
+    "hook1": 1,
+    "hook2": 1,
+    "hook3": 1
+  },
+  "exact_image_rank": 352,
+  "full_Frobenius_Gram": "32 I_352",
+  "gamma_entry_mutation_detected": true,
+  "hook2_hook3_diagonal_pivot_factors": {
+    "2": [
+      -20,
+      -27
+    ],
+    "3": [
+      -27,
+      -32
+    ]
+  },
+  "independent_charge_bilinear_counts": [
+    1,
+    11,
+    55,
+    165,
+    120
+  ],
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/gauge_image_receipt.json": "267141dacf76a296c707c87012a3a8e32c20c7de4528200e94ba3eca581a5895",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/solution_receipt.json": "c12738e2a9949015e5cee73e094fffb02de15a786cf78f49897db670feb49fe4",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+  },
+  "joint_charge_gauge_domain_dimension": 1024,
+  "passed": true,
+  "schema": "p04-aux-mixed-gauge-image-independent-audit-v1",
+  "scope": "Exact joint X_beta Kpsi(e0) rank for the displayed nine-copy factorization after invertible copy-basis choices. A free auxiliary gauge map would need an image containing this 352-dimensional span. A constrained quotient could kill directions; no full gauge complex or off-shell closure is proved."
+}

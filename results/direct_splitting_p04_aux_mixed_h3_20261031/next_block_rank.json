@@ -1,0 +1,27 @@
+{
+  "A_to_A_old_fermion_factor_rank_upper_bound": 320,
+  "A_to_A_rank_deficiency_without_new_fermions": 1715,
+  "A_to_A_translation_required_rank": 2035,
+  "equations": {
+    "auxiliary_to_auxiliary": "X Y + V_new U_new = translation modulo K_A",
+    "auxiliary_to_old_boson": "V_old Y = 0 modulo old boson gauge, unless new fields contribute",
+    "old_boson_to_auxiliary": "X U_old = 0 modulo K_A, unless new fields contribute",
+    "old_fermion": "U_old V_old + Y X = translation modulo K_psi (P04 solved)"
+  },
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_full_e0.json": "cef9b1e8d38c51d90175a1721aab35a5c4aa9dabed4d50c4b5e683cd7a49d8aa",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/gauge_image_receipt.json": "267141dacf76a296c707c87012a3a8e32c20c7de4528200e94ba3eca581a5895"
+  },
+  "minimal_auxiliary_gauge_rank": 352,
+  "minimum_additional_auxiliary_gauge_rank_if_no_new_fermions": 1715,
+  "minimum_new_fermion_classes_from_A_injection": 1715,
+  "minimum_new_fermion_classes_from_total_parity": 1890,
+  "new_boson_dimension": 2387,
+  "new_boson_minimal_gauge_quotient": 2035,
+  "old_fermion_fixed_gauge_quotient": 320,
+  "passed": true,
+  "scope": "At generic nonnull momentum, assuming displayed 352D minimal K_A is the only auxiliary gauge and old psi quotient320 is retained. Rank bounds are necessary only; full32 Clifford divisibility is stronger. Additional gauge/constraints or new fermions change the sector dimensions.",
+  "strict_full32_minimum_additional_boson_classes": 30558,
+  "strict_full32_minimum_new_fermion_classes": 32448
+}

@@ -1,0 +1,67 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_third_old_theta8_transport_k0_84_v1.json": "7e07ae2d72f904da87c010eb2ce7bc5b4a342ae3baa1e6ece26584903209dd1c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_third_old_theta8_transport_k0_84_v1.json.gz": "9f3b36b0b63b0607edada4b97b3e16a64fd45b1b0d4dca0481e4b69c4806ef31",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_third_old_theta8_transport_k1_126_v1.json": "8d5a85e1e7a83e26cbab66093f4321cffe82178dd6bdb5a8ec7553b8ee53c71b",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_third_old_theta8_transport_k1_126_v1.json.gz": "61ba799c99234d4647f10d727ad5db31687489bbb4c6b3df1254fd486565d23e",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_third_old_theta8_transport_k1_36_v1.json": "d36c9aad3231bb389d0508ee5759927757571ecf2cac3f318f857aa6c962d6f7",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_third_old_theta8_transport_k1_36_v1.json.gz": "aa15e1a444fe8e605f0c8492caa64562b3229b35998516398d7699d33b624f45",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_preflight_v1.json": "82391fc8dd978ebc08e9aecc62c815e8568e3ab18dc17974ef421c5fe2b5bbf5",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k2_84_0_4.json": "de13c4f4f62fbd74da57cdfd4727f1a9e639ace0a74612660278bd6e77143954",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k2_84_0_4.json.gz": "d9e9aa7ce0b6f7cbe1b9bfe17b27dcfd2ab7453341754327babf17deffe82d97",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k2_84_4_8.json": "c2764eb2441ce6e9c1bdcbed5144f859cdd558651077ec764e9e11268cb043fe",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_transport_k2_84_4_8.json.gz": "b6bb9d4a60556aba703a0439940e91304b162d42a60aaee0e1a22ca9a9685c4c",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s0_defect_full_v1.py": "323ee908696e6250e2bef5b1b686f0caf3d6055d7d7996782ddcc09d9ac0e10c",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s4_selected_defect_v1.py": "5182a94ff05a88d4eb6d0ab5003d7f6f1d81ac2d5acd03b58c7f70748cb09097",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_theta2_third_full_forward_v1.py": "3f8d1824f514fe4c41083a05fd88576cb2d5c41ce9ed6d4c877cde1437a1cfc9"
+  },
+  "boundary": "Four-group full-coordinate fixed-null t4 s0 defect only. A correction, other fourth coefficients, physical source constraints and irreducibility remain open.",
+  "common_integer_scale": 33264000,
+  "exact_integer_target_accumulation": true,
+  "forward_records": 466723840,
+  "full_nonzero_by_radical_grade": {
+    "0": 28560,
+    "1": 427552,
+    "2": 294400
+  },
+  "full_nonzero_target_keys": 750512,
+  "full_target_coordinate_keys_visited": 11326656,
+  "merged_groups": 4,
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_defect_full_v1.json.gz",
+  "payload_sha256": "bf83e2828a8d6a0667c8e19d7115fea048856a55a8e8bac9ce124b7568f5f14d",
+  "schema": "coupled-vector-320-t4-s0-defect-full-v1",
+  "source_records": 4336592,
+  "source_stats": [
+    {
+      "branch": "84p",
+      "grade": 0,
+      "merged_terms": 1,
+      "source_assembly_L1_bound": 37269916876800,
+      "source_keys": 64848
+    },
+    {
+      "branch": "126",
+      "grade": 1,
+      "merged_terms": 4,
+      "source_assembly_L1_bound": 785052905472000,
+      "source_keys": 667264
+    },
+    {
+      "branch": "36",
+      "grade": 1,
+      "merged_terms": 3,
+      "source_assembly_L1_bound": 39141703802880,
+      "source_keys": 139520
+    },
+    {
+      "branch": "84n",
+      "grade": 2,
+      "merged_terms": 5,
+      "source_assembly_L1_bound": 1612672875233280,
+      "source_keys": 3464960
+    }
+  ],
+  "source_terms": 13
+}

@@ -1,0 +1,7 @@
+# 181545 boost −3 compact 2457 necessary matrix
+
+Apply the literal split operator R(X1,n)² to the exact marked source. With c²=−1 this is minus the square of the rational R(X1,X5)−2R(X1,Y5) operator. Four original explicit ell slots give six unordered replacements by two a2 slots, with coefficient −2 each. The exterior term vanishes by repeated a2; all terms have pure boost −3 and compact weight (3,1,1,0). The exact signed PBW atlas reconstructs every branch and the six literal ambient terms. The positive J-even half-trace reads odd d=1 directly at this boost, at power −2 in the constant coefficient. These are necessary rows only.
+
+A separate parity/weight selector produced 24 full-mask r1 rows among 132 eligible coordinates remaining after deleting all prior panels, without repeating an address. Fresh marked geometry and formal transport were independently inverted. All original 90 column IDs are retained. Grade 1 is entirely structurally zero and the physical adapter does not open the seed for it. Present nonzero grade columns are evaluated only on the new rows.
+
+The joined 248×90 matrix remains rank 89 and the full frozen rank-89 kernel evaluates to zero on all 24 new rows. Its literal minor is still 33093 modulo 65521. These necessary blocks do not decide membership or a nonzero ordinary coefficient. The joined file is independently auditable alongside the prior two typed boost panels; its assembler pins both prior matrix and explicit residual parent. No additional read beyond this particle-source lane is made by this package.

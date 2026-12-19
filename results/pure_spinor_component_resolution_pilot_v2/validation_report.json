@@ -1,0 +1,194 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 1.1718626449583098,
+      "report_sha256": "1f55b6c2a3355c0d7dfb86ff6b79b34ca6e244f17d4cb24c6448380f1814a066",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "d49a449017b7ae85d1fc731a887f3b83a3676baaa97291feae9230fc384cb910",
+      "result": {
+        "passed": true,
+        "candidate_passed_samples": true,
+        "global_polynomial_identity_verified": false,
+        "samples": 40,
+        "nonzero": [
+          0,
+          0,
+          0,
+          0,
+          160416,
+          0,
+          0
+        ],
+        "checks": [
+          2640,
+          14080,
+          101640,
+          929280,
+          929280,
+          3252480,
+          450560
+        ],
+        "max_abs_residual": [
+          0,
+          0,
+          0,
+          0,
+          39744,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.4625141649739817,
+      "report_sha256": "1f55b6c2a3355c0d7dfb86ff6b79b34ca6e244f17d4cb24c6448380f1814a066",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "d49a449017b7ae85d1fc731a887f3b83a3676baaa97291feae9230fc384cb910",
+      "result": {
+        "passed": true,
+        "candidate_passed_samples": true,
+        "global_polynomial_identity_verified": false,
+        "samples": 40,
+        "nonzero": [
+          0,
+          0,
+          0,
+          0,
+          160416,
+          0,
+          0
+        ],
+        "checks": [
+          2640,
+          14080,
+          101640,
+          929280,
+          929280,
+          3252480,
+          450560
+        ],
+        "max_abs_residual": [
+          0,
+          0,
+          0,
+          0,
+          39744,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.3138214850332588,
+      "report_sha256": "1f55b6c2a3355c0d7dfb86ff6b79b34ca6e244f17d4cb24c6448380f1814a066",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "d49a449017b7ae85d1fc731a887f3b83a3676baaa97291feae9230fc384cb910",
+      "result": {
+        "passed": true,
+        "candidate_passed_samples": true,
+        "global_polynomial_identity_verified": false,
+        "samples": 40,
+        "nonzero": [
+          0,
+          0,
+          0,
+          0,
+          160416,
+          0,
+          0
+        ],
+        "checks": [
+          2640,
+          14080,
+          101640,
+          929280,
+          929280,
+          3252480,
+          450560
+        ],
+        "max_abs_residual": [
+          0,
+          0,
+          0,
+          0,
+          39744,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.3106793070328422,
+      "report_sha256": "1f55b6c2a3355c0d7dfb86ff6b79b34ca6e244f17d4cb24c6448380f1814a066",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "d49a449017b7ae85d1fc731a887f3b83a3676baaa97291feae9230fc384cb910",
+      "result": {
+        "passed": true,
+        "candidate_passed_samples": true,
+        "global_polynomial_identity_verified": false,
+        "samples": 40,
+        "nonzero": [
+          0,
+          0,
+          0,
+          0,
+          160416,
+          0,
+          0
+        ],
+        "checks": [
+          2640,
+          14080,
+          101640,
+          929280,
+          929280,
+          3252480,
+          450560
+        ],
+        "max_abs_residual": [
+          0,
+          0,
+          0,
+          0,
+          39744,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/null_offshell_closure_defect.cu": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6",
+    "cuda/physical_null_graviton_arrow.cu": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43",
+    "cuda/physical_null_susy_closure.cu": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6",
+    "cuda/pure_spinor_component_resolution_pilot_v2.cu": "ebc5449326bd7f178ebe01cb7b326bb1b44b6a4b20fc7c44e730faef4af68752",
+    "results/component_boson_closure_gauge_homotopy_v1/device.json.bin": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "results/component_boson_closure_gauge_homotopy_v1/validation_report.json": "f04d2d23c5a5ab40a47526f5ad018be90ded8ab60481b17b6f2a5d1d0e13fafd",
+    "results/component_fermion_closure_euler_homotopy_v1/device.json.bin": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "results/component_fermion_closure_euler_homotopy_v1/validation_report.json": "0cb071bb3801cf6606d96403ef131de923ebdb0162c93a933f18c08b23748025",
+    "results/component_reducibility_closure_homotopy_v1/device.json.bin": "65f1d2cfce19cd749a5094e214a641a8bfb8cb735e5ebe0eb11ef0e0d09d66cd",
+    "results/component_reducibility_closure_homotopy_v1/validation_report.json": "b04afa1fe7f38637071a6b6739ae7cb7389805d93d4a8cc994341fad995c8ece",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/component_susy_gauge_polynomial_v1/validation_report.json": "cbe8b70b53497961913b566b43b035e17b313e415b7438e71f09d89173c19006",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/pure_spinor_component_resolution_pilot_v2/probe": "fb1ca5c634bf21f17897b399bd44e12f92b792b43cb9e0eab96d5e821b835c45",
+    "scripts/run_pure_spinor_component_resolution_pilot_v2.py": "42b2be12111272b21eed2f217b7f4f3ec7220ee75580fcd7d73298d9397af533"
+  },
+  "column_order": [
+    "H3 H2",
+    "H2 Qg",
+    "H2 HB",
+    "HB Qbf - Qg HF",
+    "HB Qbf + Qg HF",
+    "Qbf J",
+    "HF J"
+  ],
+  "prototype_only": true,
+  "global_polynomial_identity_verified": false,
+  "boundary": "Forty exact spinor evaluations only. Nonzero products reject the unadjusted transcription. Zero products do not certify a global polynomial complex, exactness, source equivalence or an off-shell formulation."
+}

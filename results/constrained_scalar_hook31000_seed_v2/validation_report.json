@@ -1,0 +1,131 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.3717155539779924,
+      "report_sha256": "adc62b5c1963189ef7b0d7a04cb829d61ea03a6502c33102370d16af030c593e",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "36c5ff3dd1574b5229a6214865192f0bcfd33f09c2987170c619071d144a1aee",
+      "result": {
+        "channels": [
+          {
+            "source_level": 8,
+            "theta": 8,
+            "p": 0,
+            "columns": 152,
+            "rows": 276,
+            "rank": 151,
+            "nullity": 1,
+            "bad": 0,
+            "assembly_bad": 0,
+            "kernel_bad": 0,
+            "assembly_cells": 41952,
+            "residuals": 276,
+            "controls": 152
+          }
+        ],
+        "passed": true,
+        "trace_functional_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3292785629746504,
+      "report_sha256": "adc62b5c1963189ef7b0d7a04cb829d61ea03a6502c33102370d16af030c593e",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "36c5ff3dd1574b5229a6214865192f0bcfd33f09c2987170c619071d144a1aee",
+      "result": {
+        "channels": [
+          {
+            "source_level": 8,
+            "theta": 8,
+            "p": 0,
+            "columns": 152,
+            "rows": 276,
+            "rank": 151,
+            "nullity": 1,
+            "bad": 0,
+            "assembly_bad": 0,
+            "kernel_bad": 0,
+            "assembly_cells": 41952,
+            "residuals": 276,
+            "controls": 152
+          }
+        ],
+        "passed": true,
+        "trace_functional_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.187557419994846,
+      "report_sha256": "adc62b5c1963189ef7b0d7a04cb829d61ea03a6502c33102370d16af030c593e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "36c5ff3dd1574b5229a6214865192f0bcfd33f09c2987170c619071d144a1aee",
+      "result": {
+        "channels": [
+          {
+            "source_level": 8,
+            "theta": 8,
+            "p": 0,
+            "columns": 152,
+            "rows": 276,
+            "rank": 151,
+            "nullity": 1,
+            "bad": 0,
+            "assembly_bad": 0,
+            "kernel_bad": 0,
+            "assembly_cells": 41952,
+            "residuals": 276,
+            "controls": 152
+          }
+        ],
+        "passed": true,
+        "trace_functional_constructed": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.20482228102628142,
+      "report_sha256": "adc62b5c1963189ef7b0d7a04cb829d61ea03a6502c33102370d16af030c593e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "36c5ff3dd1574b5229a6214865192f0bcfd33f09c2987170c619071d144a1aee",
+      "result": {
+        "channels": [
+          {
+            "source_level": 8,
+            "theta": 8,
+            "p": 0,
+            "columns": 152,
+            "rows": 276,
+            "rank": 151,
+            "nullity": 1,
+            "bad": 0,
+            "assembly_bad": 0,
+            "kernel_bad": 0,
+            "assembly_cells": 41952,
+            "residuals": 276,
+            "controls": 152
+          }
+        ],
+        "passed": true,
+        "trace_functional_constructed": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/constrained_scalar_hook31000_seed_v2.cu": "f9ec3b1071a13e474d44899a3ceb3e62bb87cfef63f0b606e538b438161f0866",
+    "results/constrained_scalar_hook31000_seed_v2/probe": "55ff63e3dbc54b5c8b37c0b896fd979b6f237887094e4311fa27940a5abb4c43",
+    "scripts/run_constrained_scalar_hook31000_seed_v2.py": "b7fd7ead269a9f8772ec6080c204fe6a52c402b62337618b461f91ccd115f0b8",
+    "docs/constrained-construction-hook31000-frozen-gate-20260913.md": "91144eb8ac6ead914b6d6817f6b733e78bd87595d87b7675eaf670bd348374eb",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "hook31000_highest_seed_verified": true,
+  "trace_functional_constructed": false,
+  "irreducibility_proved": false
+}

@@ -1,0 +1,978 @@
+{
+  "all_full_tensor_target_basis_residuals_zero": true,
+  "boundary": "Complete first-s contraction scalar block from radical degree four to three in pinned highest bases. Higher bands, common integral lattice, Fhat readout and odd16 block remain open.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_radical_dvr_clifford_rule_v1.json": "1666f5b121eb6fbc081726ec16947d264d95d39c2ddf6d01db6d90ffd6a00f24",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_band_index_v1.json": "0d85d3fbe76a18b0006f3e92635fe7c5212ea4f5cd25ca2a241347ec622d5538",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep0_v1.json.gz": "df737ea9c8b2c479348fb5d5b8ecd3260a337dea7b0e19e02e57c5a3264842e8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep1_v1.json.gz": "7d00b8b8f1084417e21ee6aa3e795edd511964d578c2ecb1057a3ac3629cc977",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep2_v1.json.gz": "6272719dfa0737e163ba1e009d2afb8aa332fa9fb883923c9b0a40b32698d35b",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep3_v1.json.gz": "f06a56a57d7903247b49ebbd5cec5e635c2d7ddb5e013528498349a4e81c2ad6",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep4_v1.json.gz": "ba3fda0214b5b1a7d1a2aa018b6c993c70ff84fd1ebee083761713bd097f29e5",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_v1.json": "9e12a6bbc3590123f4dc003e9e171ed47bb8fdf146b806806d44f95f69e1dd37",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_odd_factor_degree3_physical_v1.json": "9bb947e7cc60bf284b3e58cf212da6109e5e67df9c466874eeb7df09c95ffebe",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k3_v1.json": "c8a46b4a09f1067d429dd8acba1cc9307179f712bfc49f6ee4893114ef37d0a4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_form_frame_join_v1.json": "835902faa7ca517cf0a0196c5e763cf2d708243d5d1eac93478ef5225ff2d07d",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_full_scalar_contraction_k4_k3_v1.py": "e9ccf86b289b77668900bf44e17b80a67224b64f9dc4e996ac094923260f3834",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_gamma_trace_identity_v1.py": "14cf9be6429c4fd19d58a7b32a8cdef44a617a4e9d00bf065ac3554628b63009",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_source_spinor_factor_physical_v1.py": "5ca2a55cab2397a7a53f1214f113c23bc1633ac63ef8bca7d43fe4f5803a8941"
+  },
+  "passed": true,
+  "schema": "coupled-vector-320-full-scalar-contraction-k4-k3-v1",
+  "shape": [
+    24,
+    25
+  ],
+  "source_column_coordinates_by_radical_type": [
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 199,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          -9720,
+          0,
+          0,
+          0,
+          0,
+          2880,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 68,
+        "numerator": [
+          -15840,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 546,
+        "numerator": [
+          864,
+          0,
+          -4248,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1440,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 308,
+        "numerator": [
+          0,
+          0,
+          2,
+          0,
+          150,
+          0,
+          0,
+          128,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 84,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -5940,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 40,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -88,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 546,
+        "numerator": [
+          0,
+          306,
+          0,
+          -2412,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -810,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 308,
+        "numerator": [
+          0,
+          0,
+          0,
+          38,
+          0,
+          -186,
+          0,
+          0,
+          -12,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 532,
+        "numerator": [
+          -36,
+          0,
+          -648,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1260,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 300,
+        "numerator": [
+          0,
+          0,
+          9,
+          0,
+          15,
+          0,
+          0,
+          -84,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 532,
+        "numerator": [
+          216,
+          0,
+          -72,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -360,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 300,
+        "numerator": [
+          0,
+          0,
+          28,
+          0,
+          -12,
+          0,
+          0,
+          32,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 84,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3388,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 0,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 462,
+        "numerator": [
+          0,
+          462,
+          0,
+          924,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          462,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 0,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 199,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          392,
+          0,
+          0,
+          0,
+          0,
+          112,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 0,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 187,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -96,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -48,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 0,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 34,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3696,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 0,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 546,
+        "numerator": [
+          1144,
+          0,
+          9812,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7920,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 308,
+        "numerator": [
+          0,
+          0,
+          264,
+          0,
+          264,
+          0,
+          0,
+          -704,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 34,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11088,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 0,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 199,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -960,
+          0,
+          0,
+          0,
+          0,
+          0,
+          48,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 68,
+        "numerator": [
+          0,
+          704,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 546,
+        "numerator": [
+          616,
+          0,
+          -748,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2772,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 308,
+        "numerator": [
+          0,
+          0,
+          -132,
+          0,
+          -132,
+          0,
+          0,
+          -616,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 199,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          112,
+          0,
+          0,
+          0,
+          0,
+          32,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 68,
+        "numerator": [
+          704,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 546,
+        "numerator": [
+          1144,
+          0,
+          -8008,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -15840,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 308,
+        "numerator": [
+          0,
+          0,
+          1122,
+          0,
+          -5610,
+          0,
+          0,
+          1408,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 84,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -14520,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 40,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -7744,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 546,
+        "numerator": [
+          0,
+          308,
+          0,
+          3784,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1980,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 308,
+        "numerator": [
+          0,
+          0,
+          0,
+          -506,
+          0,
+          -638,
+          0,
+          0,
+          -1056,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 546,
+        "numerator": [
+          -1364,
+          0,
+          9548,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13860,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 308,
+        "numerator": [
+          0,
+          0,
+          -594,
+          0,
+          2970,
+          0,
+          0,
+          -9856,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 199,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          -560,
+          0,
+          0,
+          0,
+          0,
+          -160,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 68,
+        "numerator": [
+          -3520,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 34,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -27720,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 0,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 199,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1560,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -120,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 68,
+        "numerator": [
+          0,
+          7040,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 0,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 40,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -33880,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    [
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 0,
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "denominator": 1,
+        "full_tensor_nonzero_cells": 228,
+        "numerator": [
+          0,
+          0,
+          0,
+          3080,
+          0,
+          4620,
+          0,
+          0,
+          -4620,
+          0
+        ]
+      }
+    ]
+  ]
+}

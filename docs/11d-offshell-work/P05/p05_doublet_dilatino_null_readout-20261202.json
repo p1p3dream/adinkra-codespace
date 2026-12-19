@@ -1,0 +1,405 @@
+{
+  "schema": "p05-six-dilatino-native-null-readout-v1",
+  "source_receipt_sha256": "f6b92aca1caef45a2107ac95e94f35b7ae8f117c00213af14bdb3d1e6747dccd",
+  "momentum": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "old_physical_BF": [
+    32,
+    32
+  ],
+  "pure_form_input_count": 22,
+  "old_fermion_gauge_rank": 8,
+  "old_boson_gauge_rank": 14,
+  "gauged_wave_test": {
+    "old_generated_rank": 32,
+    "new_generated_rank": 16,
+    "augmented_rank": 48,
+    "rank_on_old_relations": 16,
+    "kernel_inclusion": false
+  },
+  "raw_fermion_comparison": {
+    "old_generated_rank": 40,
+    "new_generated_rank": 16,
+    "augmented_rank": 56,
+    "rank_on_old_relations": 16,
+    "kernel_inclusion": false
+  },
+  "pure_form_wave_test": {
+    "old_generated_rank": 32,
+    "new_generated_rank": 16,
+    "augmented_rank": 44,
+    "rank_on_old_relations": 12,
+    "kernel_inclusion": false
+  },
+  "pure_form_raw_fermion_comparison": {
+    "old_generated_rank": 40,
+    "new_generated_rank": 16,
+    "augmented_rank": 48,
+    "rank_on_old_relations": 8,
+    "kernel_inclusion": false
+  },
+  "native_Dirac": {
+    "Dirac_rank": 16,
+    "kernel_dimension": 16,
+    "Dirac_residual_rank_on_charge_images": 0,
+    "Dirac_residual_rank_on_old_relations": 0
+  },
+  "old_relations_fill_native_Dirac_kernel": true,
+  "literal_relation": {
+    "terms": [
+      {
+        "charge_zero_based": 0,
+        "basis_wave_zero_based": 2,
+        "coefficient": "1",
+        "literal_bosonic_components": [
+          [
+            "h",
+            [
+              3,
+              5
+            ],
+            "1"
+          ],
+          [
+            "h",
+            [
+              3,
+              6
+            ],
+            "I"
+          ]
+        ]
+      },
+      {
+        "charge_zero_based": 0,
+        "basis_wave_zero_based": 12,
+        "coefficient": "-I",
+        "literal_bosonic_components": [
+          [
+            "C",
+            [
+              2,
+              4,
+              5
+            ],
+            "1"
+          ],
+          [
+            "C",
+            [
+              2,
+              4,
+              6
+            ],
+            "I"
+          ]
+        ]
+      },
+      {
+        "charge_zero_based": 0,
+        "basis_wave_zero_based": 15,
+        "coefficient": "-1",
+        "literal_bosonic_components": [
+          [
+            "C",
+            [
+              2,
+              7,
+              9
+            ],
+            "1"
+          ],
+          [
+            "C",
+            [
+              2,
+              7,
+              10
+            ],
+            "-I"
+          ]
+        ]
+      },
+      {
+        "charge_zero_based": 0,
+        "basis_wave_zero_based": 17,
+        "coefficient": "I",
+        "literal_bosonic_components": [
+          [
+            "C",
+            [
+              2,
+              8,
+              9
+            ],
+            "1"
+          ],
+          [
+            "C",
+            [
+              2,
+              8,
+              10
+            ],
+            "-I"
+          ]
+        ]
+      },
+      {
+        "charge_zero_based": 1,
+        "basis_wave_zero_based": 0,
+        "coefficient": "-2",
+        "literal_bosonic_components": [
+          [
+            "h",
+            [
+              2,
+              5
+            ],
+            "1"
+          ],
+          [
+            "h",
+            [
+              2,
+              6
+            ],
+            "I"
+          ]
+        ]
+      }
+    ],
+    "old_signed_raw_response_is_zero": false,
+    "old_signed_raw_response": [
+      [
+        0,
+        "1/2"
+      ],
+      [
+        2,
+        "1/2"
+      ],
+      [
+        8,
+        "1/2"
+      ],
+      [
+        10,
+        "1/2"
+      ]
+    ],
+    "old_actual_gauge_pivot_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "old_actual_gauge_coefficients": [
+      [
+        0,
+        "1/2"
+      ],
+      [
+        2,
+        "1/2"
+      ]
+    ],
+    "new_spinor_response": [
+      [
+        3,
+        "-1"
+      ],
+      [
+        6,
+        "1"
+      ],
+      [
+        18,
+        "-I"
+      ],
+      [
+        23,
+        "-I"
+      ],
+      [
+        26,
+        "-1"
+      ],
+      [
+        31,
+        "-1"
+      ]
+    ],
+    "native_Dirac_on_witness_zero": true
+  },
+  "literal_pure_form_zero_raw_relation": {
+    "terms": [
+      {
+        "charge_zero_based": 0,
+        "basis_wave_zero_based": 10,
+        "coefficient": "1",
+        "literal_bosonic_components": [
+          [
+            "C",
+            [
+              3,
+              5,
+              7
+            ],
+            "-1"
+          ],
+          [
+            "C",
+            [
+              3,
+              6,
+              7
+            ],
+            "-I"
+          ]
+        ]
+      },
+      {
+        "charge_zero_based": 0,
+        "basis_wave_zero_based": 12,
+        "coefficient": "I",
+        "literal_bosonic_components": [
+          [
+            "C",
+            [
+              3,
+              5,
+              8
+            ],
+            "-1"
+          ],
+          [
+            "C",
+            [
+              3,
+              6,
+              8
+            ],
+            "-I"
+          ]
+        ]
+      },
+      {
+        "charge_zero_based": 0,
+        "basis_wave_zero_based": 14,
+        "coefficient": "-I",
+        "literal_bosonic_components": [
+          [
+            "C",
+            [
+              4,
+              5,
+              7
+            ],
+            "-1"
+          ],
+          [
+            "C",
+            [
+              4,
+              6,
+              7
+            ],
+            "-I"
+          ]
+        ]
+      },
+      {
+        "charge_zero_based": 0,
+        "basis_wave_zero_based": 16,
+        "coefficient": "-1",
+        "literal_bosonic_components": [
+          [
+            "C",
+            [
+              4,
+              5,
+              8
+            ],
+            "-1"
+          ],
+          [
+            "C",
+            [
+              4,
+              6,
+              8
+            ],
+            "-I"
+          ]
+        ]
+      },
+      {
+        "charge_zero_based": 3,
+        "basis_wave_zero_based": 10,
+        "coefficient": "-2*I",
+        "literal_bosonic_components": [
+          [
+            "C",
+            [
+              3,
+              5,
+              7
+            ],
+            "-1"
+          ],
+          [
+            "C",
+            [
+              3,
+              6,
+              7
+            ],
+            "-I"
+          ]
+        ]
+      }
+    ],
+    "old_signed_raw_response_is_zero": true,
+    "old_signed_raw_response": [],
+    "old_actual_gauge_pivot_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "old_actual_gauge_coefficients": [],
+    "new_spinor_response": [
+      [
+        3,
+        "-2*I"
+      ],
+      [
+        11,
+        "2"
+      ]
+    ],
+    "native_Dirac_on_witness_zero": true
+  },
+  "rotated_holdout": "not reached: reference inclusion failed",
+  "scope": "frozen source variation, actual old waves modulo gauge at zero tilt; no appended action or completion"
+}

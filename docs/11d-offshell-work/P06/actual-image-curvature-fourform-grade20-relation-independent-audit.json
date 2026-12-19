@@ -1,0 +1,74 @@
+{
+  "Hom_dimensions_q0_to_q6": [
+    1,
+    1,
+    5,
+    2,
+    3,
+    1,
+    0
+  ],
+  "Schur_source_target_multiplicities": {
+    "q2_20010": [
+      1,
+      2
+    ],
+    "q3_20100": [
+      1,
+      1
+    ],
+    "q4_10002": [
+      1,
+      1
+    ]
+  },
+  "independent_raising_replay": {
+    "q2_10002": {
+      "nullity": 1,
+      "rank": 4,
+      "relation_highest_coefficient": "1",
+      "weight_columns": 5
+    },
+    "q3_20100": {
+      "nullity": 1,
+      "rank": 13,
+      "relation_highest_coefficient": "1",
+      "weight_columns": 14
+    }
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-parameter-inventory.json": "419319e540e9481d01eefe882a3099ad67f866d0228d1d016eb790aa46595e17",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q2-relation-rank.json": "398fc0591e4e14d7244f673d078de4f0aa81dec1a9d8ecc7038a110589c9edbc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q3-relation-rank.json": "3808698ae67dcd26723061579e7603d8ee15766e451c908ac6167b1caca96a44",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade20-q4-q5-relation-rank.json": "d7201b3235967fae917483d072ec3d23fdc453b0296dde2479c3644a4d5715ae"
+  },
+  "null_relation_canaries": {
+    "p_n_wedge_nonregular": 1031,
+    "p_wedge_regular_specialization": 15,
+    "transverse": 30
+  },
+  "old_four_column_closure": "Superseded as complete. Its all-row constrained-source rank remains valid only on the tested four-dimensional subfamily; q1 00100 and q3 20100 have not been included in that C_sigma solve.",
+  "q2_20010_regular_lift": "For p(s)=v1+s*w1 and q(s)=v1-s*w1, p(s).q(s)=0. Thus q(s) wedge B is a regular ker(i_p) section specializing to the 20010 highest witness v1 wedge B; the two target copies remain excluded by Schur.",
+  "q3_20100_correction": "The prior p wedge w1 wedge B witness lies only in pointwise null ker(P_G), not in the regular kernel. B5 20100 has orthogonal highest weight (3,1,1,0,0), whose Spin10 restriction omits transverse Lambda4 highest (1,1,1,1,0) by the B5-to-D5 interlacing rule. Therefore this nonzero equivariant map vanishes on the regular generic transverse kernel and descends through the image module.",
+  "q4_10002_polynomial_test": "For A=v2 wedge v3 wedge v4 wedge v5, i_p(s)A=0 identically at p(s)=v1+s w1, hence P_G(p(s))A=0. In the domain Sym^4(V) tensor Lambda4(V), the unique q4 10002 projection is a nonzero scalar multiple of p\u00b2 times the q2 domain projection, because q4 source multiplicity is one. Its q2 highest coefficient at s=0 is nonzero, so the q4 domain class has nonzero order-s coefficient. The theta28 target embedding is new, not the theta24 map, but is nonzero and injective by Schur and target multiplicity one. No equality of target source cells across q2 and q4 is asserted.",
+  "regular_kernel_identity": "Over the torsion-free polynomial/DVR module, ker(P_G)=ker(i_p), since i_p P_G=p\u00b2 i_p. At the null fiber ker(i_p) has dimension210; the extra36 in pointwise ker(P_G) do not give regular relations.",
+  "schema": "p06-grade20-relation-independent-audit-v2",
+  "scope": "Corrected source-level regular factorization through the image module of P_G. The old 13-to-4 theorem is withdrawn. The present six-dimensional relation-compatible family has not been screened for C_sigma. Image-only descent modulo ker Fhat and other grades remain open.",
+  "strict_descending_basis": [
+    "i_p A (q1)",
+    "P_G A (q2)",
+    "p\u00b2 i_p A (q3)",
+    "20100 projected channel (q3)",
+    "p\u00b2 P_G A (q4)",
+    "(p\u00b2)^2 i_p A (q5)"
+  ],
+  "strict_descending_dimensions_q0_to_q5": [
+    0,
+    1,
+    1,
+    2,
+    1,
+    1
+  ],
+  "total_Hom_dimension": 13
+}

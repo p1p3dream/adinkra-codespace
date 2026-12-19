@@ -1,0 +1,53 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 836,
+      "sector": "44x128",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 1733,
+      "sector": "84x128",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 836,
+      "sector": "128x44",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 16384,
+      "raw_target_weight_columns": 1733,
+      "sector": "128x84",
+      "unit_input_output": [
+        2452,
+        1641
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h11-additional-target-independent-audit.json": "d74723dc8990326a836246c24abfdbe60792138e2d4ce27efb542e3d918d8370",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade12-h11-lower-n2-row2452.json": "e54fe0cc6dee98305d1b1575ecedf1e75a1cfba2faa5cde8ed1265ea8b25f215",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade12-h11-lower-n2-row2452-independent-audit-v1",
+  "scope": "Separate exact target-weight replay of selected grade12 h11 row2452 using physical free representatives, U_phys and right Morita pairing. Zero on the full raw tensor weight basis covers every highest type768 N2 correction for this row. Other h10 correction sectors remain separate."
+}

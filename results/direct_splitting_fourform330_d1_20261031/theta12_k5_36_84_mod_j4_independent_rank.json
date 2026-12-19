@@ -1,0 +1,54 @@
+{
+  "boundary": "Independent row-oriented one-prime rank replay only; not characteristic-zero membership or a first lift.",
+  "mutation": {
+    "column": 0,
+    "difference": 1,
+    "row": 0
+  },
+  "passed": true,
+  "prefix": [
+    {
+      "ranks": [
+        34,
+        35,
+        36
+      ],
+      "through": "36"
+    },
+    {
+      "ranks": [
+        52,
+        53,
+        54
+      ],
+      "through": "84p"
+    },
+    {
+      "ranks": [
+        98,
+        99,
+        100
+      ],
+      "through": "84n"
+    }
+  ],
+  "prime": 65521,
+  "schema": "theta12_k5_mod_j4_independent_row_rank_v1",
+  "source_receipts": [
+    {
+      "branch": "36",
+      "columns": 34,
+      "sha256": "f280ee11da56b1056050f331002db849ac3067ea76bdbe23e6621e83168d6297"
+    },
+    {
+      "branch": "84p",
+      "columns": 47,
+      "sha256": "27d2f3a9f8b70eb1fb6fe48a359226124420a0867125967304d523e4ff118753"
+    },
+    {
+      "branch": "84n",
+      "columns": 47,
+      "sha256": "cb5fbe3609024eb9e82e8a6df13eed1f2800b4f76b9f35218506a2388bea3241"
+    }
+  ]
+}

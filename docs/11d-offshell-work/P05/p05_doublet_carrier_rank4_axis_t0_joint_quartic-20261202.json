@@ -1,0 +1,178 @@
+{
+  "input_sha256": [
+    "499c25c99ec04c2a1c037ed1dc1c0057849a8d13a9bd7411aafffd0ff6ce8485",
+    "724244e5a0090e15464a3bd10ebcff3fc8de8458c89af836ff7b7445f8d009a2"
+  ],
+  "circuit_sha256": "0e19ba31717c9acbadf41f9672227899f67721885b90e396df9428a889f7967d",
+  "split_prime": 13,
+  "marked_left": [
+    12,
+    9,
+    2
+  ],
+  "circuit_gates": 39495,
+  "scalar_inverses": 3,
+  "marked_specialization": {
+    "R": 0,
+    "quartic_leading_coefficient": 7,
+    "monic_quartic_coefficients_0_to_3": [
+      0,
+      6,
+      8,
+      11
+    ],
+    "lambda_norm": 6,
+    "DH_in_quartic": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "QH_in_quartic": [
+      0,
+      2,
+      2,
+      5
+    ],
+    "joint_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        12,
+        1,
+        6,
+        2,
+        9,
+        6,
+        6
+      ],
+      [
+        6,
+        8,
+        9,
+        9,
+        2,
+        1,
+        4,
+        1
+      ],
+      [
+        11,
+        2,
+        12,
+        7,
+        5,
+        12,
+        12,
+        2
+      ]
+    ],
+    "pivot": 1,
+    "rank3_left_residuals": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "recovered_ell": 0,
+    "recovered_y1": 6,
+    "recovered_y2": 1,
+    "sheet_regularity_tests": [
+      2,
+      4,
+      10,
+      10,
+      12,
+      10,
+      6,
+      10
+    ]
+  },
+  "left_differential_order": [
+    "R",
+    "D_ell3",
+    "Q_1",
+    "Q_ell",
+    "Q_ell2",
+    "Q_ell3"
+  ],
+  "left_differential_mod_13": [
+    [
+      4,
+      7,
+      7
+    ],
+    [
+      7,
+      9,
+      5
+    ],
+    [
+      0,
+      8,
+      6
+    ],
+    [
+      5,
+      12,
+      11
+    ],
+    [
+      8,
+      1,
+      2
+    ],
+    [
+      6,
+      4,
+      8
+    ]
+  ],
+  "left_differential_unit_minor": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    2
+  ],
+  "p_adic_precision": 12,
+  "sheet_regularity_order": [
+    "x3",
+    "hL4",
+    "hR4",
+    "detT",
+    "w1",
+    "w2",
+    "w3",
+    "w4"
+  ],
+  "lifts_at_same_marked_left": {
+    "R": 0,
+    "rank3_left_residuals": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "recovered_y1": 11840520460021,
+    "recovered_y2": 2908260891927
+  },
+  "scope": "Exact left rank-three ideal circuit and unique-sheet recovery; no global finite length or enumerated roots."
+}

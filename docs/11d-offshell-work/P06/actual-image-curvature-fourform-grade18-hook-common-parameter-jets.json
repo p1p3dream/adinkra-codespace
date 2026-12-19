@@ -1,0 +1,132 @@
+{
+  "common_parameter": "A\u2032=w1 wedge (v2 wedge v3 wedge v4), p(s)=v1+s w1, i_p A\u2032=B/2",
+  "entries": [
+    {
+      "U_momentum_degree": 2,
+      "blocks": [
+        {
+          "N": 2,
+          "first_cell": [
+            381861888,
+            312
+          ],
+          "height": 2,
+          "s_order": 0,
+          "source_gcd": 52,
+          "source_terms": 2660,
+          "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q3-20100-common-h2-split.bin",
+          "split_payload_sha256": "1110c3e59f1b08a9a9f4ad9b1c299a8a1f66730948678fbdaf1154362d9a5e8f"
+        },
+        {
+          "N": 4,
+          "first_cell": [
+            22603776,
+            -52
+          ],
+          "height": 6,
+          "s_order": 1,
+          "source_gcd": 4,
+          "source_terms": 8656,
+          "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q3-20100-common-h6-split.bin",
+          "split_payload_sha256": "b64a0d7090a68cb99d49c24867ab595e4b8267f087fecef298323a4deecab3e2"
+        },
+        {
+          "N": 6,
+          "first_cell": [
+            391296,
+            -104
+          ],
+          "height": 10,
+          "s_order": 2,
+          "source_gcd": 52,
+          "source_terms": 2660,
+          "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q3-20100-common-h10-split.bin",
+          "split_payload_sha256": "574ebcfa865fe7e7a1538a6fa0ca64a161b735f19dd6489fdb03d287ac13e8c8"
+        }
+      ],
+      "common_parameter_scale": "1/2 from i_p(w1 wedge B)=B/2",
+      "formal_degree": 8,
+      "label": "q3-20100",
+      "lowered_physical_field_coordinate": 72,
+      "lowered_physical_invariant_pairing": "9",
+      "rotor_roundtrip": true,
+      "source_sha256": "872e4162d1e677562aede54f42a977b5e500df252918df3c91c06b3f5eb3e816",
+      "split_source_terms": 13976,
+      "theta_degree": 24,
+      "unit_reassembly_scale": "2^8 after forward rotor on a split block",
+      "unit_source_terms": 8252
+    },
+    {
+      "U_momentum_degree": 3,
+      "blocks": [
+        {
+          "N": 0,
+          "first_cell": [
+            1019215872,
+            -468
+          ],
+          "height": 0,
+          "s_order": 0,
+          "source_gcd": 234,
+          "source_terms": 34,
+          "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q4-20010-common-h0-split.bin",
+          "split_payload_sha256": "e66be6084627b6ed4ada99b26729cef7a4a3ef17b47afc7c2704821dbb9fba4c"
+        },
+        {
+          "N": 2,
+          "first_cell": [
+            62963712,
+            -78
+          ],
+          "height": 4,
+          "s_order": 1,
+          "source_gcd": 2,
+          "source_terms": 879,
+          "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q4-20010-common-h4-split.bin",
+          "split_payload_sha256": "7cc4fa8e2a3f3d5499e5c00c4d328a8a9c2d05cf912785b783ab9e5eaa6fcc36"
+        },
+        {
+          "N": 4,
+          "first_cell": [
+            847872,
+            -74
+          ],
+          "height": 8,
+          "s_order": 2,
+          "source_gcd": 2,
+          "source_terms": 879,
+          "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q4-20010-common-h8-split.bin",
+          "split_payload_sha256": "0307dcc495ab7633c4650f14e23438e1b67f462656b698f4c0caf9dfbe622477"
+        },
+        {
+          "N": 6,
+          "first_cell": [
+            15552,
+            -468
+          ],
+          "height": 12,
+          "s_order": 3,
+          "source_gcd": 234,
+          "source_terms": 34,
+          "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q4-20010-common-h12-split.bin",
+          "split_payload_sha256": "21f11e1613591c48aa22941433ace8f8258f04011f2cd224c04659b4501da7de"
+        }
+      ],
+      "common_parameter_scale": "1/2 from i_p(w1 wedge B)=B/2",
+      "formal_degree": 6,
+      "label": "q4-20010",
+      "lowered_physical_field_coordinate": -168,
+      "lowered_physical_invariant_pairing": "21",
+      "rotor_roundtrip": true,
+      "source_sha256": "e215a302e8579441452243c5d93ecd23f223d0b3f7d202eb506584ba78acf4e0",
+      "split_source_terms": 1826,
+      "theta_degree": 26,
+      "unit_reassembly_scale": "2^6 after forward rotor on a split block",
+      "unit_source_terms": 1118
+    }
+  ],
+  "gamma_sha256": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+  "passed": true,
+  "schema": "p06-grade18-hook-common-parameter-jets-v1",
+  "scope": "Exact source split jets and formal h support for two regular hook maps. No Fhat/selector or constrained preimage test."
+}

@@ -1,0 +1,43 @@
+{
+  "coordinate": [
+    0,
+    16,
+    20715520
+  ],
+  "external_pairing_rule": "Payload coefficient at paired external index (8-i), then inverse Gram coefficient 32/Gram(ext).",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_28term_full_j2_cpu.bin": "b85b98cd255b4331920454955b1b3a91c06dd9ea86a8bd224a186a8300790223",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_28term_selected_difference.json": "89b7d602f9ad8c602d74423089df7c7310e27351fa11ce4ad50d1b96606c276b",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_transport_k3_84_0_2.json": "92a6fc03fe322bcb6a3775ad8b4f9e8acc623bb4976c4763aec0ba2ee514b6d1",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_transport_k3_84_0_2.json.gz": "652b0f64db26ea6615315877d01d6d507cf3df6f448cb50283e5b934e9b107d2",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_transport_k3_84_4_6.json": "a7b830701f098852c2543b36d45807f36ceda34df362cf1a708b4d815a9a63fd",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_transport_k3_84_4_6.json.gz": "786287419ca5d553e86850e9feccdaa8bbdfbb1bd82c1d636f05016fc4d7950f"
+  },
+  "original_k3_source_records": 2420448,
+  "paired_original_transport_result": [
+    "0",
+    "0"
+  ],
+  "passed": true,
+  "per_copy": {
+    "1": [
+      "1351680",
+      "0"
+    ],
+    "4": [
+      "-760320",
+      "0"
+    ],
+    "5": [
+      "-591360",
+      "0"
+    ]
+  },
+  "schema": "direct-splitting-fourform330-theta8-28term-j2-witness-independent-audit-v1",
+  "scope": "One exact j2 coordinate of the fixed 28-term candidate. Paired original transport gives zero, whereas the unpaired physical binary gives -304128. This diagnoses an external dual/primal ABI discrepancy; it does not prove full symbol membership.",
+  "selected_action_hits": 372,
+  "unpaired_binary_result": [
+    -304128,
+    0
+  ]
+}

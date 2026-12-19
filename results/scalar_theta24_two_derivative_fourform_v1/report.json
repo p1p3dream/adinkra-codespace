@@ -1,0 +1,407 @@
+{
+  "schema": "scalar-theta24-two-derivative-fourform-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 141.82921748101944,
+  "sources": [
+    {
+      "path": "cuda/scalar_theta24_two_derivative_fourform.cu",
+      "sha256": "ae0a6f2a61d321a9d56d3f3b7a8a61e80d95dd9f6a38668e2c9e86b9244b7394"
+    },
+    {
+      "path": "cuda/scalar_theta29_operator_library.cuh",
+      "sha256": "d6aa6d26ef491643f07d10db57fd4fcd562bfa9e474b4ecbc367f52e0b79c356"
+    },
+    {
+      "path": "cuda/scalar_theta28_ambient_operator_library.cuh",
+      "sha256": "7061315b694600e9771b6c7ec9575654e82437da3df6bc72fe66f9c3d67d5ea5"
+    },
+    {
+      "path": "cuda/scalar_theta24_source_operator_library.cuh",
+      "sha256": "d457a729846edd94083dab6ff797103f7d4d9878f56f1f7dad1c5d2d1b6cf6c4"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "scripts/run_scalar_theta24_two_derivative_fourform.sh",
+      "sha256": "da85cccca2eed92236dc730bad477b36facf538cfb902469458428b82f4bfcf2"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/device_report.json",
+      "sha256": "2299aaeaf656d7bd39dd4273d642e3097a88b45666f4d99f05a0e709c33ffc13"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/device_report.json.bin",
+      "sha256": "db9541f19bea2f6371e11762325620ad8a24506dde689777036612a1a6d28caa"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/replay_report.json",
+      "sha256": "2299aaeaf656d7bd39dd4273d642e3097a88b45666f4d99f05a0e709c33ffc13"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/replay_report.json.bin",
+      "sha256": "db9541f19bea2f6371e11762325620ad8a24506dde689777036612a1a6d28caa"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/memcheck_report.json",
+      "sha256": "2299aaeaf656d7bd39dd4273d642e3097a88b45666f4d99f05a0e709c33ffc13"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/memcheck.log",
+      "sha256": "781d34ea0b7c62fe47ac8b2af886324d3adb8e1d50482a3589e01c5492669934"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/memcheck_report.json.bin",
+      "sha256": "db9541f19bea2f6371e11762325620ad8a24506dde689777036612a1a6d28caa"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/synccheck_report.json",
+      "sha256": "2299aaeaf656d7bd39dd4273d642e3097a88b45666f4d99f05a0e709c33ffc13"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/synccheck.log",
+      "sha256": "781d34ea0b7c62fe47ac8b2af886324d3adb8e1d50482a3589e01c5492669934"
+    },
+    {
+      "path": "results/scalar_theta24_two_derivative_fourform_v1/synccheck_report.json.bin",
+      "sha256": "db9541f19bea2f6371e11762325620ad8a24506dde689777036612a1a6d28caa"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/device_report.bin",
+      "sha256": "c40fa46d7c6f9116711734ac8d0f78f5d0e3b818b2321d2fe7c14ff325a4b0f1"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/device_report.bin",
+      "sha256": "fa33f0fe4dd9d79091fba0c4d94945679dc7c689d9cdc6de4c3ecc06363c72f2"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/report.json",
+      "sha256": "c3e47c4cc0b3563d718b63d7ab85a60ff8cd985adbcd87743bfd17775780d2f8"
+    },
+    {
+      "path": "results/scalar_theta25_two_derivative_fermion_v1/report.json",
+      "sha256": "5928b54ad1fb5c9c212d0ece8c21f9e77361a249c8483ab778704b68a16f3c7c"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/report.json",
+      "sha256": "3f581f89d29fca02d04e8c8b67572ed1c746c70eee89f4a0be9249b9d0335754"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/report.json",
+      "sha256": "7c53fa2d884a4215a218185d3666844369d24b4e756f5d20db9330771f6c7756"
+    },
+    {
+      "path": "cuda/scalar_theta25_operator_export.cu",
+      "sha256": "6eacf3501933eaa685231804e2abdec15bcb81178fe4e08d490917168affd6fa"
+    },
+    {
+      "path": "scripts/run_scalar_theta25_operator_export.sh",
+      "sha256": "63136518d0884e58e1e46a1161e274d4ba1a2f438befa10ee8e773ec8619461e"
+    },
+    {
+      "path": "cuda/scalar_theta29_operator_library.cuh",
+      "sha256": "d6aa6d26ef491643f07d10db57fd4fcd562bfa9e474b4ecbc367f52e0b79c356"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/physical_curvature_chain_map_v1/device_report.json.bin",
+      "sha256": "cadd22cd038fc7d235fed18b92d4d97ff66416526226f45f030b63a3173bdc9c"
+    },
+    {
+      "path": "results/scalar_gravitino_polynomial_lift_v1/device_report.json.bin",
+      "sha256": "eeb3246acc2874267b8f1ac1f1b626eb8ce4afe5ae168ce6f1ff63f816879f6e"
+    },
+    {
+      "path": "results/scalar_theta26_weyl_operator_export_v1/device_report.json.operators.bin",
+      "sha256": "6f5e7222db154c1098c9134252d23451b9c0db53f9366d8852a1dc46d19bb6f5"
+    },
+    {
+      "path": "results/scalar_theta26_fourform_operator_export_v1/device_report.bin",
+      "sha256": "b35e8dee0b2b6327011c3892efa6a92d6e1aa4af9bbbf4aa932aa11c964f80fc"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/device_report.json.bin",
+      "sha256": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/device_report.json",
+      "sha256": "09ecc632adb03484433b94cca153180e14e1452a87b5aca4c284b872627856dc"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/memcheck.json.operators.bin",
+      "sha256": "50b7877fa13ee11e3b3e53747cd98f7f1f32e971ca50a790afb09efb569dac46"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/synccheck.json",
+      "sha256": "09ecc632adb03484433b94cca153180e14e1452a87b5aca4c284b872627856dc"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/device_report.log",
+      "sha256": "37595e17869c9fa2e3cefbe42fb21c93f78c7a0cb33fdb3bf34ef4332ea5aeb4"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/synccheck.log",
+      "sha256": "86a7b9e1ed23b9d37f6fd891273f89a90980b741883fb37d74cf53e5fe28729c"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/device_report.json.operators.bin",
+      "sha256": "50b7877fa13ee11e3b3e53747cd98f7f1f32e971ca50a790afb09efb569dac46"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/replay_report.json.operators.bin",
+      "sha256": "50b7877fa13ee11e3b3e53747cd98f7f1f32e971ca50a790afb09efb569dac46"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/replay_report.json",
+      "sha256": "09ecc632adb03484433b94cca153180e14e1452a87b5aca4c284b872627856dc"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/memcheck.json",
+      "sha256": "09ecc632adb03484433b94cca153180e14e1452a87b5aca4c284b872627856dc"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/synccheck.json.operators.bin",
+      "sha256": "50b7877fa13ee11e3b3e53747cd98f7f1f32e971ca50a790afb09efb569dac46"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/replay_report.log",
+      "sha256": "37595e17869c9fa2e3cefbe42fb21c93f78c7a0cb33fdb3bf34ef4332ea5aeb4"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/memcheck.log",
+      "sha256": "86a7b9e1ed23b9d37f6fd891273f89a90980b741883fb37d74cf53e5fe28729c"
+    },
+    {
+      "path": "results/scalar_theta25_operator_export_v1/operator_export",
+      "sha256": "250d50b23712eed043ec1c41c173cb8ed5491bf2a303b87f204677d53dd08729"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "cuda/h_spinor_1760_physical_join.cu",
+      "sha256": "1477a26376b9a19052392cc15c93128f6f7e76cfd366d2c44af233a89f8ebaa7"
+    },
+    {
+      "path": "cuda/h_spinor_1760_projector.cu",
+      "sha256": "f0fccb190c4eb180a50b5d8bd419bbb98102a45b60210daa8ba6d115946ddc58"
+    },
+    {
+      "path": "scripts/run_h_spinor_1760_physical_join.py",
+      "sha256": "e6b588f779d5981fe86e0af54cba103a42d09a4f354c8bba9657ace3ca930cf2"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json",
+      "sha256": "a50c290884bab5a70c1d53ee16f3408120ad9c8bf9a8035e4f4ec402508cefac"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/replay_report.json",
+      "sha256": "a50c290884bab5a70c1d53ee16f3408120ad9c8bf9a8035e4f4ec402508cefac"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/replay_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/source_snapshot/eleven_dimensional_majorana.rs",
+      "sha256": "14ce0d232b5dcc71dee945dda69dd93ce22787267d3e8f3bad6ae17c3a15c782"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/source_snapshot/eleven_dimensional_clifford.rs",
+      "sha256": "1491f3ee221f05d962d77544150522c386e386d41f02fca86aa2b80a7d311d19"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/report.json",
+      "sha256": "b02930eb3ffdf9f2431f218b5320ba49933d718d377c8bf7df6f4b8a2bf5c9e6"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/device_report.json",
+      "sha256": "b09014b57556762afdbee784ae1986305b506cdbb51dddc773b1a25b7948ff66"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/replay_report.json",
+      "sha256": "b09014b57556762afdbee784ae1986305b506cdbb51dddc773b1a25b7948ff66"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/replay_report.json.bin",
+      "sha256": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/source_snapshot/adynkra_11d_physical_component_k.json",
+      "sha256": "4b58938dd9861fc27844caf0c68d04617c80abd43d8c7ee4997f59932792c881"
+    },
+    {
+      "path": "results/physical_null_graviton_arrow_v1/source_snapshot/adynkra_11d_graviton_gravitino_relative.json",
+      "sha256": "17f9f227491a1f12bc8449a51f19039522bde86e1a3e1de8250cd9fd01bb11a3"
+    },
+    {
+      "path": "cuda/scalar_theta24_fourform_operator_export.cu",
+      "sha256": "2a54ff71cdb8433a948ed516b533515a031720b2c046cb6638f9dedff80d739b"
+    },
+    {
+      "path": "scripts/run_scalar_theta24_fourform_operator_export.sh",
+      "sha256": "705d6985e3c82ab07de323a14dddafdb744bf208e6a080b721b81b03408032f2"
+    },
+    {
+      "path": "cuda/scalar_theta28_ambient_operator_library.cuh",
+      "sha256": "7061315b694600e9771b6c7ec9575654e82437da3df6bc72fe66f9c3d67d5ea5"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/operator_export",
+      "sha256": "c8c44cf91770afec92d66f7fa4903444108c2417de00f8898527bd8dafc1d71f"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/memcheck.bin",
+      "sha256": "c40fa46d7c6f9116711734ac8d0f78f5d0e3b818b2321d2fe7c14ff325a4b0f1"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/memcheck.json",
+      "sha256": "ffc7cee6476844a00a2657e22e2341f436fad08d6d1fa5d494c353bbcd859bce"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/memcheck.log",
+      "sha256": "56532deb090c5775642748f0ae5a6a1f7e191137e145021603b94c04ac8cec7a"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/synccheck.bin",
+      "sha256": "c40fa46d7c6f9116711734ac8d0f78f5d0e3b818b2321d2fe7c14ff325a4b0f1"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/synccheck.json",
+      "sha256": "ffc7cee6476844a00a2657e22e2341f436fad08d6d1fa5d494c353bbcd859bce"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/synccheck.log",
+      "sha256": "56532deb090c5775642748f0ae5a6a1f7e191137e145021603b94c04ac8cec7a"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/device_report.bin",
+      "sha256": "c40fa46d7c6f9116711734ac8d0f78f5d0e3b818b2321d2fe7c14ff325a4b0f1"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/device_report.json",
+      "sha256": "ffc7cee6476844a00a2657e22e2341f436fad08d6d1fa5d494c353bbcd859bce"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/device_report.log",
+      "sha256": "9d05859150e3181555a1e9b449a0f1cb7ebfcd3490b1a566d69be1b5983b6561"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/replay_report.bin",
+      "sha256": "c40fa46d7c6f9116711734ac8d0f78f5d0e3b818b2321d2fe7c14ff325a4b0f1"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/replay_report.json",
+      "sha256": "ffc7cee6476844a00a2657e22e2341f436fad08d6d1fa5d494c353bbcd859bce"
+    },
+    {
+      "path": "results/scalar_theta24_fourform_operator_export_v1/replay_report.log",
+      "sha256": "9d05859150e3181555a1e9b449a0f1cb7ebfcd3490b1a566d69be1b5983b6561"
+    },
+    {
+      "path": "cuda/scalar_theta24_e_cache.cu",
+      "sha256": "6b1e50187c4f6cd355f32dd48237460c9e77e7738387f94849a130881d02353c"
+    },
+    {
+      "path": "cuda/scalar_theta24_source_operator_library.cuh",
+      "sha256": "d457a729846edd94083dab6ff797103f7d4d9878f56f1f7dad1c5d2d1b6cf6c4"
+    },
+    {
+      "path": "scripts/run_scalar_theta24_e_cache.sh",
+      "sha256": "be56bdd8ae7205283365e6c4354d096cbb53d66778a37373068f6709497aa494"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/e_cache",
+      "sha256": "bcc83c0231ec26f196da6c189b5292d31ed7d83f72f7ed0d6ca11c61a47be6f7"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/memcheck.bin",
+      "sha256": "fa33f0fe4dd9d79091fba0c4d94945679dc7c689d9cdc6de4c3ecc06363c72f2"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/memcheck.bin.json",
+      "sha256": "2e7c58b06853a707416b4ad6799212050cf32ac1d6806e07fe0d4d5798e920a2"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/memcheck.log",
+      "sha256": "c4e4818fbee8196f50c8033fa271a58a3233b2d038f21b973729a0d9af8d769a"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/synccheck.bin",
+      "sha256": "fa33f0fe4dd9d79091fba0c4d94945679dc7c689d9cdc6de4c3ecc06363c72f2"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/synccheck.bin.json",
+      "sha256": "2e7c58b06853a707416b4ad6799212050cf32ac1d6806e07fe0d4d5798e920a2"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/synccheck.log",
+      "sha256": "c4e4818fbee8196f50c8033fa271a58a3233b2d038f21b973729a0d9af8d769a"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/device_report.bin",
+      "sha256": "fa33f0fe4dd9d79091fba0c4d94945679dc7c689d9cdc6de4c3ecc06363c72f2"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/device_report.bin.json",
+      "sha256": "2e7c58b06853a707416b4ad6799212050cf32ac1d6806e07fe0d4d5798e920a2"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/device_report.log",
+      "sha256": "61e961905924028e4c880eceb63b0c54864ef2ed2b84cc24b175d4ef3132a6e3"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/replay_report.bin",
+      "sha256": "fa33f0fe4dd9d79091fba0c4d94945679dc7c689d9cdc6de4c3ecc06363c72f2"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/replay_report.bin.json",
+      "sha256": "2e7c58b06853a707416b4ad6799212050cf32ac1d6806e07fe0d4d5798e920a2"
+    },
+    {
+      "path": "results/scalar_theta24_e_cache_v1/replay_report.log",
+      "sha256": "61e961905924028e4c880eceb63b0c54864ef2ed2b84cc24b175d4ef3132a6e3"
+    }
+  ],
+  "binary_sha256": "3bcbc30ac7bb8db8f29be622309737819d9d1dc6741b31eedc761492dff60707",
+  "runner_path": "scripts/run_scalar_theta24_two_derivative_fourform.py",
+  "runner_sha256": "9800d2419de04344c9c5b0131b1c724840fc4f435b320a93fe208420e3bd390b",
+  "concurrency_validation": "Every launched kernel is checked to use zero static shared memory; no dynamic shared allocation. Full-source memcheck, full-source synccheck, unique output-slot ownership and atomic shared counters, plus two exact replays. Racecheck detects only shared-memory hazards and is not an applicable global-memory proof.",
+  "arithmetic": "Exact GPU identity on every constrained source octet in Clifford-support coordinates. Int128 precombination and conservative bound checks authorize exact int64 final sums. Cached source E, independent uncompressed L controls, target-coefficient mutation; host orchestration and serialization only.",
+  "boundary": "Constructive degree-five polynomial ambient extension of two derivatives of the theta-24 four-form comparison. The theta-24 Weyl block, theta 23 through 14, and off-shell closure remain unresolved."
+}

@@ -1,0 +1,24 @@
+{
+  "charge_spinors": 32,
+  "consequence": "Modulo old Kpsi, the metric-source mixed U is exactly the negative archived old FB map. The positive form11 cross-cell repair is therefore a duplicate old-gravitino channel on this sector, not a new metric Clebsch class.",
+  "exact_cells": 8177664,
+  "gauge_term_nonzero_cells": 3872,
+  "identity": "U_mixed(p,h,epsilon) = -FB_old(p,h,epsilon) + (1/2) p tensor (tr_eta h) epsilon",
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion32_320_mixed_gauge.json": "3e4692c557f29be5d12911da0b728cf181ebb297ee158621f94829a73a3a698c",
+    "scripts/offshell11/p04_new_fermion320_six_clebsch.py": "0fa7edb59731c48e136b4bdc54b22eb9588780ee4a4264650b1bf8b3b0423efb",
+    "scripts/offshell11/p04_new_fermion32_320_mixed_gauge.py": "b606411c27482b007fda6041d76e6df77c9145caa64c9f2bc2116799465faf54"
+  },
+  "lhs_nonzero_cells": 3872,
+  "metric_basis_columns": 66,
+  "momentum_axes": 11,
+  "normalization": "U22=22 U_mixed; archived six_FB=6 FB_old; integer check 3 U22+11 six_FB=33 p tensor tr_eta(h)epsilon",
+  "passed": true,
+  "proof": "Exact equality on all eleven momentum coordinate basis vectors; both sides are homogeneous linear in p, so equality holds for arbitrary p without a Lorentz-orbit extrapolation.",
+  "scope": "Global polynomial identity for old metric B-to-W map after diagonal embedding. It does not prove that the full corrected block complex splits, that the duplicate is contractible, or that all other Q blocks close.",
+  "threeform_source": "U_mixed is set to zero on the old threeform source; the identity here is only the metric source sector.",
+  "trace_term_deletion_mutation_detected": true,
+  "vector_spinor_rows": 352
+}

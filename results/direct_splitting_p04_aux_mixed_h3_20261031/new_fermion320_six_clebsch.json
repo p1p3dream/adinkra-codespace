@@ -1,0 +1,231 @@
+{
+  "Hom_dimensions_from_independent_B5_inventory": {
+    "metric_scalar_trace": 1,
+    "metric_traceless65": 2,
+    "threeform165": 3,
+    "total": 6
+  },
+  "completeness_logic": "All six maps are Spin(11)-equivariant, and the three metric plus three threeform maps are independent at two primes. Their count equals independently audited total Hom dimension six, so they span the complete degree-one local source class with one p and no extra tensors.",
+  "covariance_checks": {
+    "metric_all55_samples": 1320,
+    "metric_full_J01": 69696,
+    "threeform_all55_samples": 1320,
+    "threeform_full_J01_at_p0": 15840
+  },
+  "independent_modular_rank_witnesses": {
+    "metric": [
+      {
+        "determinant_mod_prime": 990,
+        "pivot_rows": [
+          [
+            [
+              0,
+              0
+            ],
+            0,
+            0,
+            [
+              65511,
+              65511,
+              65511
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            0,
+            0,
+            [
+              1,
+              0,
+              11
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            0,
+            32,
+            [
+              65511,
+              0,
+              65510
+            ]
+          ]
+        ],
+        "prime": 65521,
+        "rank": 3
+      },
+      {
+        "determinant_mod_prime": 990,
+        "pivot_rows": [
+          [
+            [
+              0,
+              0
+            ],
+            0,
+            0,
+            [
+              65509,
+              65509,
+              65509
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            0,
+            0,
+            [
+              1,
+              0,
+              11
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            0,
+            32,
+            [
+              65509,
+              0,
+              65508
+            ]
+          ]
+        ],
+        "prime": 65519,
+        "rank": 3
+      }
+    ],
+    "threeform": [
+      {
+        "determinant_mod_prime": 50737,
+        "pivot_rows": [
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            0,
+            14,
+            [
+              65461,
+              65505,
+              20
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            0,
+            46,
+            [
+              6,
+              65505,
+              65519
+            ]
+          ],
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            0,
+            16,
+            [
+              65461,
+              65515,
+              6
+            ]
+          ]
+        ],
+        "prime": 65521,
+        "rank": 3
+      },
+      {
+        "determinant_mod_prime": 50735,
+        "pivot_rows": [
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            0,
+            14,
+            [
+              65459,
+              65503,
+              20
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            0,
+            46,
+            [
+              6,
+              65503,
+              65517
+            ]
+          ],
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            0,
+            16,
+            [
+              65459,
+              65513,
+              6
+            ]
+          ]
+        ],
+        "prime": 65519,
+        "rank": 3
+      }
+    ]
+  },
+  "metric_maps": [
+    "P320((h dot p)^u epsilon)",
+    "P320((tr h) p^u epsilon)",
+    "P320(h^{ua} Gamma_a Gamma(p) epsilon)"
+  ],
+  "mutation_control": "Inserting an erroneous eta_a on Gamma_a in metric map 2 fails exact J01 covariance at h19,p1,spin29; omitting P320 fails the gamma-traceless codomain.",
+  "normalization": "Each listed map is P320 of the displayed raw covariant tensor; rank numerators multiply P320 by 11. Symmetric offdiagonal input is e_a tensor e_b + e_b tensor e_a; threeform input is ordered wedge.",
+  "passed": true,
+  "scope": "Complete six-dimensional degree-one Clebsch space, not a gauge-compatible cross-block solution. Gauge equations and full closure remain separate.",
+  "source": "Sym2 V plus Lambda3 V, one momentum, one charge spinor",
+  "source_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "scripts/offshell11/p04_new_fermion320_cross_slice.py": "42e3afbe24979bb007a26975d392ab9be997db35d51599b974d9b21ae1778f18"
+  },
+  "target": "W320=ker gamma trace in V tensor S",
+  "threeform_maps": [
+    "P320(p^u A^{abc} Gamma_a Gamma_b Gamma_c epsilon)",
+    "P320(A^{uab} Gamma_a Gamma_b Gamma(p) epsilon)",
+    "P320(A^{uab} Gamma_a Gamma(p) Gamma_b epsilon)"
+  ]
+}

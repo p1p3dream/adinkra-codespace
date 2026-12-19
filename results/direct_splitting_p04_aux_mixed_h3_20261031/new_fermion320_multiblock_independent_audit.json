@@ -1,0 +1,31 @@
+{
+  "all_charge_gauge_rows_replayed": 179200,
+  "form_blocks": {
+    "1": {
+      "all_charge_spatial_gauge_rows_replayed": 10240,
+      "new_diagonal": "28",
+      "old_diagonal": "-27",
+      "response_rank_lower_bound": 1
+    },
+    "2": {
+      "all_charge_spatial_gauge_rows_replayed": 46080,
+      "new_diagonal": "-7/2",
+      "old_diagonal": "9/2",
+      "response_rank_lower_bound": 2
+    },
+    "3": {
+      "all_charge_spatial_gauge_rows_replayed": 122880,
+      "new_diagonal": "-53",
+      "old_diagonal": "54",
+      "response_rank_lower_bound": 2
+    }
+  },
+  "hook_block_primary_bound": true,
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_form_multiblock_gauge.json": "66a119520345f91d4f3879fdfe3098233ec208b6c49555324130ff7d9273ca68",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_multiblock_diagonal.json": "f4477216439c7c7fb4d8b26f8e062daa9ec8112d3b1e55d36596f1ecd10f27cf"
+  },
+  "passed": true,
+  "schema": "p04-w320-multiblock-independent-audit-v1",
+  "scope": "Three isolated form-X0 W320 diagonal directions are gauge-compatible on all 179,200 e0 all-charge spatial target cells; their pair00 diagonals sum with frozen values to one. Hook block is bound to separate fixed-pair receipt. No offdiagonal A-A, other A copies, W gauge stability, cross blocks or off-shell claim."
+}

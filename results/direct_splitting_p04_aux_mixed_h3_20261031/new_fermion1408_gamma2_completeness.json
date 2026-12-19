@@ -1,0 +1,208 @@
+{
+  "actual_copy_Clifford_grade_and_Hom": [
+    {
+      "A_to_W1408_Hom": 0,
+      "X_bilinear_grade": 1,
+      "copy": "scalar"
+    },
+    {
+      "A_to_W1408_Hom": 1,
+      "X_bilinear_grade": 0,
+      "copy": "form11-X0"
+    },
+    {
+      "A_to_W1408_Hom": 1,
+      "X_bilinear_grade": 2,
+      "copy": "form11-X1"
+    },
+    {
+      "A_to_W1408_Hom": 2,
+      "X_bilinear_grade": 1,
+      "copy": "form55-X0"
+    },
+    {
+      "A_to_W1408_Hom": 2,
+      "X_bilinear_grade": 3,
+      "copy": "form55-X1"
+    },
+    {
+      "A_to_W1408_Hom": 3,
+      "X_bilinear_grade": 2,
+      "copy": "form165-X0"
+    },
+    {
+      "A_to_W1408_Hom": 3,
+      "X_bilinear_grade": 4,
+      "copy": "form165-X1"
+    },
+    {
+      "A_to_W1408_Hom": 1,
+      "X_bilinear_grade": 1,
+      "copy": "hook65"
+    },
+    {
+      "A_to_W1408_Hom": 3,
+      "X_bilinear_grade": 2,
+      "copy": "hook429"
+    },
+    {
+      "A_to_W1408_Hom": 4,
+      "X_bilinear_grade": 3,
+      "copy": "hook1430"
+    }
+  ],
+  "all_Clifford_bilinears_grades_0_to_4": 562,
+  "all_Gram_offdiagonal_zero": true,
+  "complete_cross_grade_Gram_checks": 2554,
+  "complete_same_permutation_offdiagonal_Gram_checks": 4777,
+  "different_permutations_disjoint_support_pairs": 496,
+  "exact_gauge_response_minor_H1_H2_F1": "-2/27",
+  "exact_grade_two_response_rank": 3,
+  "exact_grade_two_strict_source_kernel_dimension": 4,
+  "four_independent_all_charge_kernel_lines": [
+    [
+      "1",
+      "-1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "-1",
+      "1",
+      "0"
+    ],
+    [
+      "-1/9",
+      "1/10",
+      "0",
+      "-7/9",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "-1/27",
+      "0",
+      "0",
+      "20/27",
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "four_kernel_line_independence_minor": "2/9",
+  "grade_two_channel_order": [
+    "hook429_H1",
+    "hook429_H2",
+    "hook429_H3",
+    "form165-X0_F1",
+    "form165-X0_F2",
+    "form165-X0_F3",
+    "form11-X1_V"
+  ],
+  "grade_two_copies": [
+    {
+      "Hom": 1,
+      "copy": "form11-X1"
+    },
+    {
+      "Hom": 3,
+      "copy": "form165-X0"
+    },
+    {
+      "Hom": 3,
+      "copy": "hook429"
+    }
+  ],
+  "grade_two_sign_mutation": {
+    "left": [],
+    "left_grade": 0,
+    "right": [
+      0,
+      1
+    ],
+    "right_grade": 2,
+    "single_sign_flip_Gram": 2
+  },
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_form11_mixed_source_descent.json": "815f3bbea0c33a84f3b0c10847d9f798010b25ad977da0be95438df0b2a7669c",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_hook_form165_source_kernel.json": "0208cf92d4773a35667a9d0d11bc412c3eb89038726847bd0472fe7f928fc245",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_inventory.json": "44a69dd3b0c7dd20b09580e91b33933e471f5aeebf75ba355ae79760efe212c4"
+  },
+  "passed": true,
+  "scope": "Complete degree-one A-to-W1408 source Hom and strict U(K_A)=0 response classification for the grade-two Clifford-bilinear sector of the displayed ten-copy A. Other bilinear grades have separate source equations and vanish on pure hook input. Nonzero W gauge graphs, altered source grading and changed old laws remain open.",
+  "ten_copy_source_Hom_dimension": 20,
+  "three_gauge_response_witness_rows": [
+    {
+      "W_coordinate": [
+        4,
+        6,
+        29
+      ],
+      "X_charge": 0,
+      "gauge_spinor": 0,
+      "new_charge": 0,
+      "values": [
+        "-7/45",
+        "-2/3",
+        "-23/45",
+        "1/45",
+        "1/15",
+        "2/45",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "W_coordinate": [
+        0,
+        4,
+        8
+      ],
+      "X_charge": 0,
+      "gauge_spinor": 0,
+      "new_charge": 0,
+      "values": [
+        "-128/45",
+        "-44/9",
+        "-92/45",
+        "-1/45",
+        "7/45",
+        "8/45",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "W_coordinate": [
+        7,
+        10,
+        20
+      ],
+      "X_charge": 0,
+      "gauge_spinor": 0,
+      "new_charge": 0,
+      "values": [
+        "-28/45",
+        "-14/9",
+        "-14/15",
+        "4/45",
+        "7/45",
+        "1/15",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "unique_constant_W1408_to_hook429_Hom": 1
+}

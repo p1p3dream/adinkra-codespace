@@ -1,0 +1,27 @@
+{
+  "compensator_gauge_source": "STF(p_(a h_bc)) with T_0ij=h_ij on transverse STF54",
+  "gauge_parameter_contraction_ranks": {
+    "nonnull_e0": {
+      "65519": 11,
+      "65521": 11
+    },
+    "null_e0_plus_e1": {
+      "65519": 11,
+      "65521": 11
+    }
+  },
+  "gauge_parameter_module": "ker[p contraction: Sym2_0(V) -> V], rank54 at both tested nonzero fibers",
+  "hook_gauge_source": "P_hook(h_{i[a} p_{b]})",
+  "legacy_BF_sha256": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+  "matrix_input_sha256": "951a6b1d8cd415457c019c1c039e74b869bd6d1e6d3495e4143718bdf6756556",
+  "momentum": "e0",
+  "new_bosonic_compensator": "Spin11 symmetric tracefree rank3, dimension275",
+  "new_return": "Y275_alpha(T)_u = T_uab p^a Gamma^b alpha, in the e0 transverse frame",
+  "old_boson_quotient_zero_cells": 9676800,
+  "old_fermion_zero_cells": 608256,
+  "passed": true,
+  "relative_coefficient": 5040,
+  "relative_coefficient_minus_one_mutation_nonzero_cells": 2,
+  "scope": "Exact all54 by all32 old-fermion cancellation at e0, plus all32 BF-return charges on 175 old nongauge boson coordinates. Global Spin11 covariance, null-fiber polynomial identity, remaining full65 parameter directions, compensator X/action, and full Q closure are not certified here.",
+  "source_sha256": "59df09395eb5d9002b87c300a08c19c2a88b5235e901dba207e0daced95d5c73"
+}

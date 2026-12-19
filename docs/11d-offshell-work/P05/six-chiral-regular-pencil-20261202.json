@@ -1,0 +1,97 @@
+{
+  "source_sha256": "28a0480a8cd9cdf9dd72faf94a9d3c40c32d487c28df19e36c885598fb75cfd8",
+  "source_matrix_sha256": "8c86ab803147b0a3df5fc43f702696289e2365dff921ccf52be4906d802f5206",
+  "controls": {
+    "jordan_pass": {
+      "slice_stack_rank": 4,
+      "min_each_chiral_inertia": 2,
+      "quartic_coefficients": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "1"
+      ],
+      "antipodal_quartic": true,
+      "regular": true,
+      "rotation_parameter": 0,
+      "invariant_factors": [
+        "1",
+        "1",
+        "1",
+        "t**4 - 2*t**2 + 1"
+      ],
+      "partner_invariant_factors": [
+        "1",
+        "1",
+        "1",
+        "t**4 - 2*t**2 + 1"
+      ],
+      "trace_lift": true,
+      "allowed_inertia": [
+        2,
+        2
+      ]
+    },
+    "jordan_mismatch": {
+      "slice_stack_rank": 4,
+      "min_each_chiral_inertia": 2,
+      "quartic_coefficients": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "1"
+      ],
+      "antipodal_quartic": true,
+      "regular": true,
+      "rotation_parameter": 0,
+      "invariant_factors": [
+        "1",
+        "1",
+        "t + 1",
+        "t**3 - t**2 - t + 1"
+      ],
+      "partner_invariant_factors": [
+        "1",
+        "1",
+        "t - 1",
+        "t**3 + t**2 - t - 1"
+      ],
+      "trace_lift": false,
+      "allowed_inertia": []
+    },
+    "both_original_slices_singular": {
+      "slice_stack_rank": 4,
+      "min_each_chiral_inertia": 2,
+      "quartic_coefficients": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "antipodal_quartic": true,
+      "regular": true,
+      "rotation_parameter": 1,
+      "invariant_factors": [
+        "1",
+        "1",
+        "t**2 - 1",
+        "t**2 - 1"
+      ],
+      "partner_invariant_factors": [
+        "1",
+        "1",
+        "t**2 - 1",
+        "t**2 - 1"
+      ],
+      "trace_lift": true,
+      "allowed_inertia": [
+        2,
+        2
+      ]
+    }
+  },
+  "scope": "Complete trace-free rank-four lift gate for regular slice pencil only, not a tensor feasibility test. Stacked-slice inertia bound and homogeneous quartic proportionality are necessary without regularity."
+}

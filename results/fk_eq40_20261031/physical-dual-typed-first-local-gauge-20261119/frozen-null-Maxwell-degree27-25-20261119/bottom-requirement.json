@@ -1,0 +1,134 @@
+{
+  "active_volume_constant_by_parity": [
+    1,
+    -1
+  ],
+  "active_volume_has_square_one": true,
+  "all_three_curvature_sectors": {
+    "Einstein": {
+      "bottom_to_top_phase_in_reference_frame": 1,
+      "checked_left_component_labels": 45,
+      "nonzero_left_field_cells": 352,
+      "top_readout_rank": 44
+    },
+    "Maxwell": {
+      "bottom_to_top_phase_in_reference_frame": 1,
+      "checked_left_component_labels": 84,
+      "nonzero_left_field_cells": 648,
+      "top_readout_rank": 84
+    },
+    "Rarita": {
+      "bottom_to_top_phase_in_reference_frame": -1,
+      "checked_left_component_labels": 144,
+      "nonzero_left_field_cells": 1408,
+      "top_readout_rank": 128
+    }
+  },
+  "exact_active_Hodge_pairings_checked": 65536,
+  "exact_active_volume_actions": 256,
+  "excluded_full_Maxwell_lifts_in_momentum_degree_at_most_5": true,
+  "inputs_sha256": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "descendant": "7c662f07ad9ba81912057b40f974af1280e89e7f3ae12201c4a4ac9d0802fb3b",
+    "geometry": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "null_gauge": "691759fc9475fa129294c27adcb65daebbde77543df6cde7f404d5215c1d50ce",
+    "physical": "9e2e779c76293c87deddc7c8a23351b3033d0badb4870fdb4334e65a7f4f9372",
+    "seed": "30c6484f474c59b4f8c4bcd27faa84c541c2b5d39874872dd4050e691f5f0868",
+    "top_volume": "3944894e78e0fb647bc3ba8ce638205cb8d6a40068da39a53cf3735881fbd35b",
+    "verified": "e89f2cef5ea778064852bdab19de7722de299eaacff0e924bda4f35aa8910fa3"
+  },
+  "nonzero_top_in_a_sector_forces_nonzero_degree16_in_that_sector": true,
+  "open_pair_radical_volume": {
+    "active_cartan_slots": [
+      2,
+      3,
+      6,
+      7,
+      10,
+      11,
+      14,
+      15,
+      18,
+      19,
+      22,
+      23,
+      26,
+      27,
+      30,
+      31
+    ],
+    "highest_radical_volume_orbit_weight_doubled": [
+      16,
+      0,
+      0,
+      0,
+      0
+    ],
+    "radical_cartan_slots": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      9,
+      12,
+      13,
+      16,
+      17,
+      20,
+      21,
+      24,
+      25,
+      28,
+      29
+    ],
+    "radical_volume_highest_weight_multiplicity": 1,
+    "radical_volume_momentum_polynomial_degree": 8,
+    "radical_volume_weight_doubled": [
+      0,
+      0,
+      0,
+      -16,
+      0
+    ],
+    "simple_raising_zero_checks": 5
+  },
+  "radical_exterior_degree": 16,
+  "required_frozen_source_depth": {
+    "Einstein": {
+      "excluded_complete_joint_caps_below": 9,
+      "frame_exterior_degree_at_most": 17,
+      "necessary_frame_momentum_degree_at_least": 9,
+      "necessary_scale_momentum_degree_at_least": 10,
+      "scale_exterior_degree_at_most": 16,
+      "source_packet_weights": [
+        35,
+        36
+      ]
+    },
+    "Maxwell": {
+      "excluded_complete_joint_caps_below": 6,
+      "frame_exterior_degree_at_most": 19,
+      "necessary_frame_momentum_degree_at_least": 6,
+      "necessary_scale_momentum_degree_at_least": 7,
+      "scale_exterior_degree_at_most": 18,
+      "source_packet_weights": [
+        31,
+        32
+      ]
+    },
+    "Rarita": {
+      "excluded_complete_joint_caps_below": 6,
+      "frame_exterior_degree_at_most": 20,
+      "necessary_frame_momentum_degree_at_least": 6,
+      "necessary_scale_momentum_degree_at_least": 7,
+      "scale_exterior_degree_at_most": 19,
+      "source_packet_weights": [
+        32,
+        33
+      ]
+    }
+  },
+  "schema": "11d-frozen-null-bottom-volume-lift-necessity-v1",
+  "scope": "The necessity uses the previously authenticated selected right active module and canonical Weyl exterior grading. It does not prove any lift exists at the first non-excluded source degrees."
+}

@@ -1,0 +1,32 @@
+{
+  "charge_pair": [
+    0,
+    0
+  ],
+  "component_bridge_generic_nonnull_graded_rank": [
+    175,
+    320
+  ],
+  "first_nonzero_full_matrix_row_col_value": [
+    33,
+    33,
+    -108
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P04/first-slice-20261030/exact-rank.json": "7542089db90ce5a26fa6b726dee182a673132301b33260bb11ce7084af4dfe47",
+    "docs/11d-offshell-work/P04/first-slice-20261030/kernel-basis-i8.bin": "293e104359363b04f00bf81b96780b5923538e49c5d4a32822efcc88599655cd",
+    "docs/11d-offshell-work/P04/first-slice-20261030/p04-defect.bin": "016737351f55f942b4a428fcbbbe7cfc0043d0df37d6c3a523777f46e07497d4",
+    "docs/11d-offshell-work/P04/first-slice-20261030/p04-rank.json": "97ec2cd3354ef7d889781276eafe9b4c8d11fba7295f83f531ec5caf4aefefe9",
+    "docs/11d-offshell-work/P06/a3-q1-theta18-image-v1/seal.json": "242afe9cd72976f48aaf369c496b46cca31793b95c0364081b51595c3bb082d9",
+    "docs/11d-offshell-work/P06/actual-image-metric-rank55.json": "31a11722891c2463e88cf2f9da236b980f104e016b0da22986fda1bcdf01d8eb",
+    "docs/11d-offshell-work/P06/psi-transverse-144-stream-v1/full320-seal.json": "df8f38f07d3ebb1c3e6e7ace41d842a9e4ca20dec8b2ac14d2ad1ca8137ca808"
+  },
+  "logic": "If an injective old-component bridge T intertwines the frozen old supercharge maps with the strict charges on I_sigma, then T times every old anticommutator defect vanishes. Injectivity forces every old defect to vanish. The displayed 320-quotient charge-pair defect has exact rank 145, contradiction.",
+  "momentum": "p=e0, nonnull",
+  "old_fermion_closure_defect_nonzero_cells": 1790,
+  "old_fermion_closure_defect_rank": 145,
+  "old_fermion_quotient_dimension": 320,
+  "passed": true,
+  "schema": "p06-full320-frozen-law-chainmap-no-go-v1",
+  "scope": "Excludes a strict Q chain map that retains the certified injective component bridge and leaves the frozen old laws unchanged, even at one nonnull momentum. It does not exclude auxiliary fields, modified laws, equation quotients, or a different bridge."
+}

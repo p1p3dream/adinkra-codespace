@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 1.5107825680170208,
+      "report_sha256": "2b564958381d46aa2a0fa2f33b392a2c12792ef7de674630094ac5f0cc7d2d04",
+      "log_sha256": "a7d0cf6eafdd7bf8ca0cf7766bbc9724e0471d99f4715a6b4d05cc0c2d7b01d5",
+      "payload_sha256": "c6f1021c090b1f6d20f68247c60591f23f4b2937e1b02a4f0cd7bdaa06ba27f2",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "minor_dimension": 214,
+        "prime": 65521,
+        "sample_join_checks": 12288,
+        "sample_join_residuals": 0,
+        "actual_residual_rows": 2048,
+        "two_sided_inverse_checks": 91592,
+        "inverse_residuals": 0,
+        "changed_minor_residuals": 212,
+        "nonzero_minor_entries": 13375,
+        "global_identity_requires_written_covariance_argument": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.3911653280374594,
+      "report_sha256": "2b564958381d46aa2a0fa2f33b392a2c12792ef7de674630094ac5f0cc7d2d04",
+      "log_sha256": "a7d0cf6eafdd7bf8ca0cf7766bbc9724e0471d99f4715a6b4d05cc0c2d7b01d5",
+      "payload_sha256": "c6f1021c090b1f6d20f68247c60591f23f4b2937e1b02a4f0cd7bdaa06ba27f2",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "minor_dimension": 214,
+        "prime": 65521,
+        "sample_join_checks": 12288,
+        "sample_join_residuals": 0,
+        "actual_residual_rows": 2048,
+        "two_sided_inverse_checks": 91592,
+        "inverse_residuals": 0,
+        "changed_minor_residuals": 212,
+        "nonzero_minor_entries": 13375,
+        "global_identity_requires_written_covariance_argument": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.27642174501670524,
+      "report_sha256": "2b564958381d46aa2a0fa2f33b392a2c12792ef7de674630094ac5f0cc7d2d04",
+      "log_sha256": "40bb52556ca8cfcb322727e72d2123f5aa40cb3ee2a69df58f9b5bfbe83775b8",
+      "payload_sha256": "c6f1021c090b1f6d20f68247c60591f23f4b2937e1b02a4f0cd7bdaa06ba27f2",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "minor_dimension": 214,
+        "prime": 65521,
+        "sample_join_checks": 12288,
+        "sample_join_residuals": 0,
+        "actual_residual_rows": 2048,
+        "two_sided_inverse_checks": 91592,
+        "inverse_residuals": 0,
+        "changed_minor_residuals": 212,
+        "nonzero_minor_entries": 13375,
+        "global_identity_requires_written_covariance_argument": true,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.26603679003892466,
+      "report_sha256": "2b564958381d46aa2a0fa2f33b392a2c12792ef7de674630094ac5f0cc7d2d04",
+      "log_sha256": "40bb52556ca8cfcb322727e72d2123f5aa40cb3ee2a69df58f9b5bfbe83775b8",
+      "payload_sha256": "c6f1021c090b1f6d20f68247c60591f23f4b2937e1b02a4f0cd7bdaa06ba27f2",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "minor_dimension": 214,
+        "prime": 65521,
+        "sample_join_checks": 12288,
+        "sample_join_residuals": 0,
+        "actual_residual_rows": 2048,
+        "two_sided_inverse_checks": 91592,
+        "inverse_residuals": 0,
+        "changed_minor_residuals": 212,
+        "nonzero_minor_entries": 13375,
+        "global_identity_requires_written_covariance_argument": true,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/five_fermion_invariant_minor_v1.cu": "f3f0a9315365260441774e22581e0a283e09f2780554f7ecb791e3a10ad34ef0",
+    "results/five_fermion_invariant_minor_v1/probe": "a3af00ca50cbf80f2a4dc2106202f2bdebad3234d4c122ba738b8c01ec43cfbf",
+    "scripts/run_five_fermion_invariant_minor_v1.py": "dba03b5373c157554ac099ef17bd29c1602e0ef26812e9a2f57f5e08c619d268",
+    "results/five_fermion_noether_inventory_v1/sealed_report.json": "34a6e8acb8d8a5f515a72f2f8471bc76ae85d3c211ee6cc8a29eb8c61c948a0f",
+    "results/five_fermion_invariant_basis_v4/device.json.bin": "9347f74aea6ea7d883bf0c8f3958e0142f61c1a9a4802ff34fc825ee317f6d91",
+    "results/five_fermion_invariant_basis_v4/validation_report.json": "3f5579bb4a85ee5da6e219d5a334f1162ed2e563fb5d97564373cc674c68b496",
+    "results/five_fermion_noether_pilot_v3/device.json.bin": "bc67ae951f11ad594331562085e1a569292f062fc927180d2bb9c86374cf5b90",
+    "results/five_fermion_noether_pilot_v3/validation_report.json": "aa704bc7c0a152542869437f21da2a64f82399ec98bde16db20389cfb2bdb87d",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61"
+  },
+  "complete_evaluation_minor_and_residual_join_verified": true,
+  "global_five_fermion_identity_requires_written_covariance_proof": true,
+  "irreducibility_proved": false
+}

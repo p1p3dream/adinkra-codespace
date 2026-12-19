@@ -1,0 +1,197 @@
+{
+  "cases": [
+    {
+      "case": "nonnull_transverse",
+      "channels": [
+        {
+          "first_projected_W_cells": [
+            [
+              0,
+              1,
+              31,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              31,
+              1
+            ],
+            [
+              1,
+              1,
+              31,
+              2
+            ],
+            [
+              1,
+              2,
+              0,
+              -11
+            ]
+          ],
+          "kind": 0,
+          "projected_W_nonzero_cells": 40,
+          "return_hook_nonzero_cells": 12,
+          "return_mod_extended_hook_gauge_nonzero_cells": 9,
+          "return_mod_old_hook_gauge_nonzero_cells": 11
+        },
+        {
+          "first_projected_W_cells": [
+            [
+              0,
+              1,
+              31,
+              -11
+            ],
+            [
+              0,
+              2,
+              0,
+              11
+            ],
+            [
+              1,
+              0,
+              31,
+              -11
+            ],
+            [
+              1,
+              1,
+              31,
+              4
+            ],
+            [
+              1,
+              2,
+              0,
+              -9
+            ]
+          ],
+          "kind": 1,
+          "projected_W_nonzero_cells": 40,
+          "return_hook_nonzero_cells": 12,
+          "return_mod_extended_hook_gauge_nonzero_cells": 9,
+          "return_mod_old_hook_gauge_nonzero_cells": 11
+        }
+      ],
+      "p_squared": -1
+    },
+    {
+      "case": "null_transverse",
+      "channels": [
+        {
+          "first_projected_W_cells": [],
+          "kind": 0,
+          "projected_W_nonzero_cells": 0,
+          "return_hook_nonzero_cells": 0,
+          "return_mod_extended_hook_gauge_nonzero_cells": 0,
+          "return_mod_old_hook_gauge_nonzero_cells": 0
+        },
+        {
+          "first_projected_W_cells": [
+            [
+              0,
+              2,
+              30,
+              -26
+            ],
+            [
+              0,
+              3,
+              31,
+              -26
+            ],
+            [
+              1,
+              2,
+              30,
+              26
+            ],
+            [
+              1,
+              3,
+              31,
+              26
+            ],
+            [
+              2,
+              0,
+              30,
+              -26
+            ]
+          ],
+          "kind": 1,
+          "projected_W_nonzero_cells": 8,
+          "return_hook_nonzero_cells": 4,
+          "return_mod_extended_hook_gauge_nonzero_cells": 2,
+          "return_mod_old_hook_gauge_nonzero_cells": 4
+        }
+      ],
+      "p_squared": 0
+    },
+    {
+      "case": "null_mixed",
+      "channels": [
+        {
+          "first_projected_W_cells": [],
+          "kind": 0,
+          "projected_W_nonzero_cells": 0,
+          "return_hook_nonzero_cells": 0,
+          "return_mod_extended_hook_gauge_nonzero_cells": 0,
+          "return_mod_old_hook_gauge_nonzero_cells": 0
+        },
+        {
+          "first_projected_W_cells": [
+            [
+              0,
+              0,
+              31,
+              -52
+            ],
+            [
+              0,
+              1,
+              31,
+              52
+            ],
+            [
+              1,
+              0,
+              31,
+              52
+            ],
+            [
+              1,
+              1,
+              31,
+              -52
+            ]
+          ],
+          "kind": 1,
+          "projected_W_nonzero_cells": 4,
+          "return_hook_nonzero_cells": 4,
+          "return_mod_extended_hook_gauge_nonzero_cells": 9,
+          "return_mod_old_hook_gauge_nonzero_cells": 11
+        }
+      ],
+      "p_squared": 0
+    }
+  ],
+  "channels": [
+    "Pi1760(p^c T_abc epsilon)",
+    "Pi1760(T_abc slash(p) Gamma^c epsilon)"
+  ],
+  "passed": true,
+  "projector": "13 Pi1760 chi_ab=13 chi_ab-Gamma_a t_b-Gamma_b t_a, t_b=Gamma^a chi_ab",
+  "return": "P_hook[(C Gamma_a)_beta,s chi_vb,s -(C Gamma_b)_beta,s chi_va,s]",
+  "scope": "Small exact source/return canary for the 275 compensator and W1760. It does not establish the complete Hom2 basis, gauge descent, or A-A closure on the old hook429 block.",
+  "source_sha256": "31bc830f6db477daa497c7b3528d03940a1f5664977d1968d2b03f6b606d95d1"
+}

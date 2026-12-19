@@ -1,0 +1,96 @@
+{
+  "all_four_h2_coefficients_forced_zero": true,
+  "branches": {
+    "minus": {
+      "C_rank": 3,
+      "h2_rank_after_C": 7,
+      "joint_modular_ranks": {
+        "1000003": 7,
+        "1000033": 7,
+        "1000037": 7
+      },
+      "selected_necessary_source_dimension": 49
+    },
+    "plus": {
+      "C_rank": 3,
+      "h2_rank_after_C": 7,
+      "joint_modular_ranks": {
+        "1000003": 7,
+        "1000033": 7,
+        "1000037": 7
+      },
+      "selected_necessary_source_dimension": 49
+    }
+  },
+  "h2_active_source_indices": [
+    25,
+    26,
+    27,
+    43
+  ],
+  "h2_four_source_numerator_determinant": "23237891191779745889664368640000000",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-full56-allcharge-remote-rank-v1.json": "c0e9293127a2866b2a4fb7d1d99d22fda9d3f2eaa281c7f334b89632208d943d",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-full56-source-manifest-v1.json": "cf2358d214ba4b5945e77d72dd00ba1ab067c9364f5396afe7607d4208960360",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-full56-sparse-independent-v1.json": "e916cc647cae83d69161b861308a6eb667c8f74b140ea0990dda8f0c8b874653",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h2-first-jets-v2.json": "ef4122f44c27872213c9523dae73c8ecb1963f732b861f8c0bc0416c96c1373b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h2-input0-full-output-v1.json": "bbd4b148381807154088c31bcf840228dedfafd11a35320ef9c7b62a5c6784e5",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h2-input0-n1-raw-screen-v1.json": "d860bf461e01c0d7d529731ec99ed3857cbb10c898c499c4ba65ed05f554e94e"
+  },
+  "passed": true,
+  "schema": "p06-grade6-h2-four-row-necessary-binder-v1",
+  "scope": "Four correction-free height-two necessary equations in the complete 56-channel homogeneous grade-six strict regular-G4 source at p=z. Full 636-column raw N1 ambient zero per row makes the selected source outputs necessary, and their 4x4 determinant kills all four first-height source coefficients. The selected C+h2 rank is seven, leaving 49 dimensions; higher heights, mixed grades and irreducibility remain open.",
+  "selected_rows": [
+    {
+      "ambient_N1_raw_target_weight_columns_zero": 636,
+      "input": 0,
+      "output": 4082,
+      "source_numerators": [
+        710899200,
+        1042652160,
+        436592640,
+        14810400
+      ]
+    },
+    {
+      "ambient_N1_raw_target_weight_columns_zero": 636,
+      "input": 0,
+      "output": 6122,
+      "source_numerators": [
+        1184832000,
+        473932800,
+        0,
+        -14810400
+      ]
+    },
+    {
+      "ambient_N1_raw_target_weight_columns_zero": 636,
+      "input": 0,
+      "output": 7100,
+      "source_numerators": [
+        0,
+        -3791462400,
+        436592640,
+        0
+      ]
+    },
+    {
+      "ambient_N1_raw_target_weight_columns_zero": 636,
+      "input": 0,
+      "output": 8186,
+      "source_numerators": [
+        0,
+        0,
+        218296320,
+        0
+      ]
+    }
+  ],
+  "source_channels": 56,
+  "source_radical_degrees": [
+    2,
+    2,
+    2,
+    0
+  ]
+}

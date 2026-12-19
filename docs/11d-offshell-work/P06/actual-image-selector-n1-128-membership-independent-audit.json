@@ -1,0 +1,187 @@
+{
+  "entries": [
+    {
+      "all256_zero": false,
+      "columns_checked": 1,
+      "doubled_highest": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "exact_witness": {
+        "M_q8_support": 0,
+        "N_old_support": 74,
+        "dual": 31,
+        "first_M": null,
+        "first_N_old": [
+          428,
+          0,
+          -66862126718779392000
+        ]
+      },
+      "maximum_q3_support": 16,
+      "maximum_source_support": 1
+    },
+    {
+      "all256_zero": false,
+      "columns_checked": 1,
+      "doubled_highest": [
+        4,
+        2,
+        2,
+        0
+      ],
+      "exact_witness": {
+        "M_q8_support": 0,
+        "N_old_support": 80,
+        "dual": 31,
+        "first_M": null,
+        "first_N_old": [
+          364,
+          0,
+          -66862126718779392000
+        ]
+      },
+      "maximum_q3_support": 32,
+      "maximum_source_support": 2
+    },
+    {
+      "all256_zero": true,
+      "columns_checked": 256,
+      "doubled_highest": [
+        4,
+        2,
+        0,
+        0
+      ],
+      "exact_witness": null,
+      "maximum_q3_support": 112,
+      "maximum_source_support": 4
+    },
+    {
+      "all256_zero": false,
+      "columns_checked": 1,
+      "doubled_highest": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "exact_witness": {
+        "M_q8_support": 128,
+        "N_old_support": 0,
+        "dual": 255,
+        "first_M": [
+          510,
+          0,
+          -5484783832399872000
+        ],
+        "first_N_old": null
+      },
+      "maximum_q3_support": 0,
+      "maximum_source_support": 8
+    },
+    {
+      "all256_zero": false,
+      "columns_checked": 1,
+      "doubled_highest": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "exact_witness": {
+        "M_q8_support": 0,
+        "N_old_support": 74,
+        "dual": 7,
+        "first_M": null,
+        "first_N_old": [
+          428,
+          0,
+          -902638710703521792000
+        ]
+      },
+      "maximum_q3_support": 76,
+      "maximum_source_support": 7
+    },
+    {
+      "all256_zero": false,
+      "columns_checked": 1,
+      "doubled_highest": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "exact_witness": {
+        "M_q8_support": 0,
+        "N_old_support": 80,
+        "dual": 7,
+        "first_M": null,
+        "first_N_old": [
+          364,
+          0,
+          -300879570234507264000
+        ]
+      },
+      "maximum_q3_support": 16,
+      "maximum_source_support": 5
+    },
+    {
+      "all256_zero": true,
+      "columns_checked": 256,
+      "doubled_highest": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "exact_witness": null,
+      "maximum_q3_support": 160,
+      "maximum_source_support": 20
+    },
+    {
+      "all256_zero": true,
+      "columns_checked": 256,
+      "doubled_highest": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "exact_witness": null,
+      "maximum_q3_support": 176,
+      "maximum_source_support": 32
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n1-128-physical-source.json": "d2662b18f4ad86c5bd65509d77695e71c42dd946e8d63ba76d3aacccba7b69e6",
+    "docs/11d-offshell-work/P06/actual-image-selector-n1-128-source-membership.json": "8cdbd8ab8c8a53b4dbe361f419be3a652a30b35b296438f3f7cc7d418390f24b",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/direct_splitting_grade14_weyl_20261031/receipt.json": "bd202702127f1e69d297eb83c9ce932003e60925fd185b7a3c1f8bbd6aa78b07"
+  },
+  "passed": true,
+  "schema": "p06-selector-n1-128-membership-independent-audit-v1",
+  "scope": "Full256 native M/N zero replay for the three physical128 N1 highest survivors, plus independent direct B8 word accumulation at exact first witnesses for five excluded lines. This is source-level left-factor membership, not right-spectator coupling or selector cancellation.",
+  "surviving_reduced_left_types": [
+    [
+      4,
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "same_source_all_three_fields_mod_gauge": true,
+  "closed_primitive_correction_zero": true,
+  "both_primitive_potentials_zero": false,
+  "combined_primitive_potential_nonzero_entries": 14208,
+  "literal_A3_and_Rarita": true,
+  "physical_ranks_h_A_psi_and_joint_boson": [
+    44,
+    84,
+    128,
+    128
+  ],
+  "metric_cells": 16896,
+  "typed_H_A3_real_imag_cells": 84480,
+  "A_U_raw_active_contributions": 47616,
+  "A_U_component_cells": 42240,
+  "connection_and_Rarita_gauge_quotient_fibres": 256,
+  "source_normalization": "H_raw=H_normalized/sqrt(i); U_raw=sqrt(i)*U_normalized; scale=0",
+  "target_normalization": "A=A_raw; psi_raw=-2 sqrt(i) v",
+  "scope": "One combined source at nonzero reference null momentum, with radical derivatives set to zero. No claim for generic momentum, arbitrary radical action, or the frozen source.",
+  "schema": "11d-trace-compensated-combined-reduced-null-lift-verification-v1",
+  "input_sha256": {
+    "prolongation-null-fixture.json": "7c662f07ad9ba81912057b40f974af1280e89e7f3ae12201c4a4ac9d0802fb3b",
+    "null-clifford-section-complete-fixture.json": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "null-rational-maps-and-minors.json": "9e2e779c76293c87deddc7c8a23351b3033d0badb4870fdb4334e65a7f4f9372",
+    "reduced-null-minimal-module.json": "30c6484f474c59b4f8c4bcd27faa84c541c2b5d39874872dd4050e691f5f0868",
+    "null-metric-clifford-fixture.json": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "reduced-null-physical-typed-H-induced-A3-v2.json": "99efa11fe39e9e47241ae36bf3a08ad57fddf305b5e3ab9201a2220eea3fc7f5",
+    "reduced-null-physical-module-verification.json": "50f49e34e2b2023ea234f3cadb93bbd9235f314eb56844276ac1a5f4de2730e7"
+  },
+  "source_sha256": "ee13cdd86af7d6d6a7c512feefc7f4b81e4e7c5152dafaa511e7cdfeee810ee7",
+  "nonzero_source_coefficients": {
+    "H_normalized": 1408,
+    "U_normalized": 9216
+  }
+}

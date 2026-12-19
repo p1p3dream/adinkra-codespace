@@ -1,0 +1,442 @@
+{
+  "schema": "11d-frozen-grade27-augmented-Cartan-matrix-v1",
+  "prime": 257,
+  "inputs": {
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "metric": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "A3_plan": "39f9f534ba7c5edde96b51b9fc68cb33f676b89e5089bda7549853b9c3a52d80",
+    "H3_rank": "75f32eb62a09330b657db2cf5d1df98a91253ce6722d76314ecf5e53da702331",
+    "H1_lift": "1d8b8215ae8fa054be01cf2d3a550c40ce29a5ef3ea471d2e79542e4ad1dc902"
+  },
+  "blocks": [
+    {
+      "doubled_weight": [
+        6,
+        0,
+        0,
+        0
+      ],
+      "orbit": 8,
+      "target_rows": 760,
+      "projection_rows": 765,
+      "source_columns": 4469,
+      "sample_columns_H1_H3": [
+        2069,
+        2400
+      ],
+      "unsampled_columns_H1_H3": [
+        6976,
+        2400
+      ],
+      "exact_metric_and_Cprime_rows": 533,
+      "outside_H3_T_b_rows": 0,
+      "old_H3_joint_rank_at_mod257": 226,
+      "old_H3_target_rows": 227,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "f4e369fca75ead525db25d88498e4eabfc7d759ca845add2fae57e2b53347e79",
+        "f7b7f95565f109cddc706408ec0ef30115d8ce157c245148107929487b73ede8"
+      ],
+      "residue_matrix_sha256": "d8f2ed978ea4aafa6730b167607836014fc1ab39432d1f987db268569ac39a2c"
+    },
+    {
+      "doubled_weight": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "orbit": 64,
+      "target_rows": 1392,
+      "projection_rows": 1406,
+      "source_columns": 6863,
+      "sample_columns_H1_H3": [
+        2418,
+        4445
+      ],
+      "unsampled_columns_H1_H3": [
+        12333,
+        4445
+      ],
+      "exact_metric_and_Cprime_rows": 882,
+      "outside_H3_T_b_rows": 1,
+      "old_H3_joint_rank_at_mod257": 508,
+      "old_H3_target_rows": 509,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "bebb3e207ecdd1907fd2ea8cb1c4ddaf4aba2c254d573e8ae21991646aafab57",
+        "b7468e7b02badf6d1af12e30bd2753db01c81c504fc060ff4309f67989643172"
+      ],
+      "residue_matrix_sha256": "65c5b29c1929f7911bda02cb7bd053ae86294f3d3adabf90946f6f9f27d9bd9b"
+    },
+    {
+      "doubled_weight": [
+        4,
+        2,
+        2,
+        0
+      ],
+      "orbit": 96,
+      "target_rows": 1870,
+      "projection_rows": 1893,
+      "source_columns": 8629,
+      "sample_columns_H1_H3": [
+        2651,
+        5978
+      ],
+      "unsampled_columns_H1_H3": [
+        16296,
+        5978
+      ],
+      "exact_metric_and_Cprime_rows": 1115,
+      "outside_H3_T_b_rows": 2,
+      "old_H3_joint_rank_at_mod257": 752,
+      "old_H3_target_rows": 753,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "4957fbd35959c40bf3aa33ac6d116c17df15186e5cd4d38bf71c0df545b3741d",
+        "841a7c529d4187bae736f230ee70c0102b9f235848f9c9ca51b7a716c22ec6db"
+      ],
+      "residue_matrix_sha256": "399d770c5718f4dca4b562c2b67b67bfb91cf722d5d9fc1e4191974ce27f99ed"
+    },
+    {
+      "doubled_weight": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "orbit": 96,
+      "target_rows": 2624,
+      "projection_rows": 2662,
+      "source_columns": 11094,
+      "sample_columns_H1_H3": [
+        3056,
+        8038
+      ],
+      "unsampled_columns_H1_H3": [
+        21656,
+        8038
+      ],
+      "exact_metric_and_Cprime_rows": 1520,
+      "outside_H3_T_b_rows": 4,
+      "old_H3_joint_rank_at_mod257": 1098,
+      "old_H3_target_rows": 1100,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "ecbfe66aa69628f8eea47e04d8e2b4a7157a9bfad81fec9497e780950f4c6908",
+        "9d7827988e73d178f3fb5a1ebd9d3abfbfc9fd6f246442a610428360fb4c7a49"
+      ],
+      "residue_matrix_sha256": "ea13a9159027bcbcdd4b514eaee73de63bac421b50778201abc3aa8a060281b4"
+    },
+    {
+      "doubled_weight": [
+        4,
+        2,
+        0,
+        0
+      ],
+      "orbit": 48,
+      "target_rows": 2686,
+      "projection_rows": 2725,
+      "source_columns": 11181,
+      "sample_columns_H1_H3": [
+        3121,
+        8060
+      ],
+      "unsampled_columns_H1_H3": [
+        21768,
+        8060
+      ],
+      "exact_metric_and_Cprime_rows": 1585,
+      "outside_H3_T_b_rows": 4,
+      "old_H3_joint_rank_at_mod257": 1094,
+      "old_H3_target_rows": 1097,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "8e0c539ec548ed89ed286181ca355fb93202dbbfeeb034dd317d56d15d3c93e7",
+        "fda3d7604ffe31f68f18c3e9cbdf879f06375eb25e722a446fa5077108d83ecb"
+      ],
+      "residue_matrix_sha256": "2a47fd67af20d98f46cdc4d0ebe5ce43df1d03963b95575a079a768c7a5eaa40"
+    },
+    {
+      "doubled_weight": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "orbit": 8,
+      "target_rows": 3827,
+      "projection_rows": 3892,
+      "source_columns": 14580,
+      "sample_columns_H1_H3": [
+        3772,
+        10808
+      ],
+      "unsampled_columns_H1_H3": [
+        28920,
+        10808
+      ],
+      "exact_metric_and_Cprime_rows": 2236,
+      "outside_H3_T_b_rows": 8,
+      "old_H3_joint_rank_at_mod257": 1577,
+      "old_H3_target_rows": 1583,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "ff7ac8d55211e1a9e2b21fa8fec2603cdec5fb17f08aa2b1a3d8eaa870551f24",
+        "b2839245c7e0a22413825a6de1f0a939268ea037311ab2bb045ae4a84f104450"
+      ],
+      "residue_matrix_sha256": "8544c6a4bfb462ec80f7a8da7bb45b2fe7c4386680cbeba970a5992d2329792b"
+    },
+    {
+      "doubled_weight": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "orbit": 16,
+      "target_rows": 3652,
+      "projection_rows": 3712,
+      "source_columns": 14356,
+      "sample_columns_H1_H3": [
+        3588,
+        10768
+      ],
+      "unsampled_columns_H1_H3": [
+        28640,
+        10768
+      ],
+      "exact_metric_and_Cprime_rows": 2052,
+      "outside_H3_T_b_rows": 8,
+      "old_H3_joint_rank_at_mod257": 1588,
+      "old_H3_target_rows": 1592,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "f659f7889cb82e609e582845335479ec4fa3fbc35c0dc7e4a9aaf3e624a2a0f6",
+        "131e112c4de660d05fbdfaafb9e5524eb3c2ba54bd65ec0395072468f898d05b"
+      ],
+      "residue_matrix_sha256": "8b6445752447cec348a7e241fb1863cb6cfbb1b6fb1ffeb0c67d11d8e8221cd2"
+    },
+    {
+      "doubled_weight": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "orbit": 64,
+      "target_rows": 5192,
+      "projection_rows": 5291,
+      "source_columns": 18817,
+      "sample_columns_H1_H3": [
+        4446,
+        14371
+      ],
+      "unsampled_columns_H1_H3": [
+        37941,
+        14371
+      ],
+      "exact_metric_and_Cprime_rows": 2910,
+      "outside_H3_T_b_rows": 14,
+      "old_H3_joint_rank_at_mod257": 2259,
+      "old_H3_target_rows": 2268,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "e5f79b41a0d52d629618823430c7ee6429b0e605a1cba03aac0751dcc3ab32fe",
+        "6ff8741d1271ee9cb52d551d5dbd44c98ce86817a01b18e69b901b21943a3d97"
+      ],
+      "residue_matrix_sha256": "a2f7a157101395b5dfedf30c50721f6c36be8488046279764bb11098a3bdce8f"
+    },
+    {
+      "doubled_weight": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "orbit": 32,
+      "target_rows": 5155,
+      "projection_rows": 5253,
+      "source_columns": 18767,
+      "sample_columns_H1_H3": [
+        4407,
+        14360
+      ],
+      "unsampled_columns_H1_H3": [
+        37876,
+        14360
+      ],
+      "exact_metric_and_Cprime_rows": 2871,
+      "outside_H3_T_b_rows": 14,
+      "old_H3_joint_rank_at_mod257": 2262,
+      "old_H3_target_rows": 2270,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "5a185ecd077bc1f10d712bf5ae222cef400898e0b10ae0ced960ce60e732f63e",
+        "485def2a5d71ca49fb8c1caa8ffefc73791516891b91657c491fe0de848c5a43"
+      ],
+      "residue_matrix_sha256": "804055c9d07c9ad4bf85a19770472d304916e7b9f88699e4a9275b82f80a5ff1"
+    },
+    {
+      "doubled_weight": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "orbit": 24,
+      "target_rows": 7184,
+      "projection_rows": 7338,
+      "source_columns": 24538,
+      "sample_columns_H1_H3": [
+        5482,
+        19056
+      ],
+      "unsampled_columns_H1_H3": [
+        49848,
+        19056
+      ],
+      "exact_metric_and_Cprime_rows": 3946,
+      "outside_H3_T_b_rows": 24,
+      "old_H3_joint_rank_at_mod257": 3198,
+      "old_H3_target_rows": 3214,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "7fe943c596932db47fd995f8b16717c55d6f2f7ca09a6de1d7f153fdd0148617",
+        "6af18e0c0b499de3e9027eee361e140d3e50a6e17dad31f173c4cac8ca0b0dae"
+      ],
+      "residue_matrix_sha256": "b05737e11731b8c970c68a79b2de7891ce8857961e6e57200ded2c82c864df6c"
+    },
+    {
+      "doubled_weight": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "orbit": 8,
+      "target_rows": 9920,
+      "projection_rows": 10157,
+      "source_columns": 32069,
+      "sample_columns_H1_H3": [
+        6901,
+        25168
+      ],
+      "unsampled_columns_H1_H3": [
+        65304,
+        25168
+      ],
+      "exact_metric_and_Cprime_rows": 5365,
+      "outside_H3_T_b_rows": 40,
+      "old_H3_joint_rank_at_mod257": 4486,
+      "old_H3_target_rows": 4515,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "96f62de3ac69da0f2bfc7191c9550fcb898aa2bf2b3710a9bd6ffddb929ff567",
+        "e76b9f88ee3e2a83ae756fb8da123c71cebddf2b3304e9d0c6b35f4a3938b5db"
+      ],
+      "residue_matrix_sha256": "d54a09a772eee39a3ae0df586ca2c217afacfdc76f815422c3840584254714f5"
+    },
+    {
+      "doubled_weight": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "orbit": 16,
+      "target_rows": 9896,
+      "projection_rows": 10132,
+      "source_columns": 32048,
+      "sample_columns_H1_H3": [
+        6876,
+        25172
+      ],
+      "unsampled_columns_H1_H3": [
+        65244,
+        25172
+      ],
+      "exact_metric_and_Cprime_rows": 5340,
+      "outside_H3_T_b_rows": 40,
+      "old_H3_joint_rank_at_mod257": 4488,
+      "old_H3_target_rows": 4516,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "8052ae5346e123042b175b9dd852220cc40caf8edab98d3dc9368cac90af797b",
+        "c581b1dda4b493361b0a82c38b71c025a64dd7cb1cd84c07cbda80163547e4e7"
+      ],
+      "residue_matrix_sha256": "6e6b64f6f6e6201913c026bab6149b4f825470ddbb3367ff3b2afeeeb32b2a5e"
+    },
+    {
+      "doubled_weight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "orbit": 1,
+      "target_rows": 13608,
+      "projection_rows": 13968,
+      "source_columns": 41872,
+      "sample_columns_H1_H3": [
+        8784,
+        33088
+      ],
+      "unsampled_columns_H1_H3": [
+        85184,
+        33088
+      ],
+      "exact_metric_and_Cprime_rows": 7248,
+      "outside_H3_T_b_rows": 64,
+      "old_H3_joint_rank_at_mod257": 6248,
+      "old_H3_target_rows": 6296,
+      "rank_lower_bound": null,
+      "canary": false,
+      "residue_dtype": "uint16",
+      "H1_top_pivot_basis_included": true,
+      "sample_index_sha256_H1_H3": [
+        "101d9c465b93091e3c7c10006a9d1bffff8f8dff7a1111d84c1b0630d6d4c43d",
+        "7912eacbd198be7f3277e592f5727fe946d28b19a9afa1ba69ced2c7750bcbbc"
+      ],
+      "residue_matrix_sha256": "f703da9d46e9a5f5875a22ded14588437722e7191b0728e80cc61e4707f8acee"
+    }
+  ]
+}

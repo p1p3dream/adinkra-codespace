@@ -1,0 +1,56 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k3_126_0_5_v1.json": "b36c4f66302e4cd414f157bf3d646fdee01aff29d9956c41b5f5dd933ca7bd69",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k3_126_0_5_v1.json.gz": "6c6e8ec7a5c91ae5a0d52110c42173947e19e8463adc4b54724f05852669e07f",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k3_126_5_10_v1.json": "6d298ad10c6e10e33a1e131c0afd1421a7ab6e7fb8f54ace82198c0a34f5cb27",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k3_126_5_10_v1.json.gz": "532a24ec49dd1c25f481509b2e6ae6a57a7d97cd5b307d771e7edb2f2636e7c1",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k3_36_0_15_v1.json": "2b7400cc107e2dc3a1157807b5db30591d2c9401241a519b6fe1cdbaf1bed7e8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s0_old_transport_k3_36_0_15_v1.json.gz": "a43882a5e5621a0e8beac4a607318b068b0de4cdad3ff2184de30b76a2c5c5ed",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_grade2_full_v1.json": "5c3087831b6fbefdc912ab142548512d2124a88f72cc0ef03e7c85cd145a09c8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_grade2_full_v1.json.gz": "8be3ae42f56bd7d9c3b810681058a4d393c8059968e0c6fe1aaf8979bac0ff7f",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_grade2_probe_exact_v1.json": "03a840a44ea913ca817c19873e056ba9391e996fb6e8e58e7c1159a8947effe2",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s1_grade2_old_k3_probe_v1.py": "203192b63b8339543ce174c3aaa660350ab39ae7c281691949669fa13ceeff41",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s1_grade2_probe_full_v1.py": "c0b87563e3e1f061ac1d0895ffcc8aa038bbdd8fc4099d8a3d24f0371c95a529",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s4_mixed_full_replay_v1.py": "eb05189dbaec2a0e5f3dd9d732231589a88850ddaafafbde5712900b2b853183"
+  },
+  "boundary": "Full grade-two replay of one 1/256-derived candidate. A nonzero off-probe residual is not a nonexistence result. Grade-three spill and other fourth coefficients remain open.",
+  "forward_records": 947478048,
+  "grade2_zero": true,
+  "integer_multiplier_of_prior_grade2_residual": 1903,
+  "nonzero_full_grade2_residual_keys": 0,
+  "passed": true,
+  "payload": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_t4_s1_grade2_probe_full_v1.json.gz",
+  "payload_sha256": "3ce7b9455d1ef5224164125e463e1bcf16cbb1db4514677fbbeea50a5c162407",
+  "probe_modulus_256_residual_nonzero_keys": 0,
+  "schema": "coupled-vector-320-t4-s1-grade2-probe-full-v1",
+  "source_keys": 28711456,
+  "source_terms": 23,
+  "stats": [
+    {
+      "branch": "126",
+      "source_assembly_L1_bound": 155926578478964232416460653686947840,
+      "source_keys": 11682688,
+      "start": 0,
+      "stop": 5,
+      "terms": 5
+    },
+    {
+      "branch": "126",
+      "source_assembly_L1_bound": 163753206048295867755259456595558400,
+      "source_keys": 13516960,
+      "start": 5,
+      "stop": 10,
+      "terms": 3
+    },
+    {
+      "branch": "36",
+      "source_assembly_L1_bound": 168947808469290493123588639642091520,
+      "source_keys": 3511808,
+      "start": 0,
+      "stop": 15,
+      "terms": 15
+    }
+  ],
+  "visited_full_target_keys": 9448384
+}

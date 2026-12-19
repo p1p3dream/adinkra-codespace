@@ -1,0 +1,51 @@
+{
+  "byte_identical_compact_solution": true,
+  "compact_panel_count": null,
+  "compact_rank": 11665,
+  "compact_width": 12000,
+  "cpu_per_call_wall_seconds": [
+    0.7604420832358301,
+    0.7339093037880957,
+    0.7394956089556217
+  ],
+  "factor_sha256": "41077f739ebd50f135e95956a75704d08642e0a4200ef6203c0aa361fd81236c",
+  "full_original_rows_verified": true,
+  "gpu_setup_wall_seconds": 0.4141533048823476,
+  "gpu_tail_sha256": "86971d17f996f964abffc956d08411fa2063c121174e258aba13b7ab8cfdcd74",
+  "gpu_warm_trials": [
+    {
+      "device_interval_ms": 61.9437,
+      "protocol_wall_seconds": 0.06586647499352694,
+      "rank": 11665,
+      "wall_seconds": 0.0655962
+    },
+    {
+      "device_interval_ms": 50.1649,
+      "protocol_wall_seconds": 0.05055080307647586,
+      "rank": 11665,
+      "wall_seconds": 0.0503373
+    },
+    {
+      "device_interval_ms": 41.0589,
+      "protocol_wall_seconds": 0.041398017667233944,
+      "rank": 11665,
+      "wall_seconds": 0.0412083
+    }
+  ],
+  "lanes": 2,
+  "planted_forward": {
+    "mode": "forward",
+    "original_rows": 981720,
+    "prime": 257,
+    "rhs_width": 2,
+    "row_updates": 7628986,
+    "sparse_pivots": 203712,
+    "tail_rows": 172244,
+    "wall_seconds": 0.0501505
+  },
+  "prime": 257,
+  "root_rows": 981720,
+  "root_unknowns": 215712,
+  "scope": "Current CPU executable reloads the factor per call. GPU reuses an authenticated resident factor.",
+  "signed_root_rhs_sha256": "1654e9c090609972259fe50bde201c6acd2483be668dca24c6a9ee115609369c"
+}

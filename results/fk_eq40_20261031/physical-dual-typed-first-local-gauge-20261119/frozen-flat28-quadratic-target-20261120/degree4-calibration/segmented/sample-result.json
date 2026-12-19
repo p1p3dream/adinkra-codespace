@@ -1,0 +1,63 @@
+{
+  "columns": 408,
+  "exact_dot_blocks": [
+    {
+      "apply_wall_seconds": 0.2091303481720388,
+      "basis_width": 408,
+      "coefficient_nonzero": 1973530,
+      "coordinate_count": 230482,
+      "exact_dot_bound": 8388608,
+      "precision": "torch.float32",
+      "segments": 11523
+    }
+  ],
+  "full_literal_layout_claim": false,
+  "imag": 16,
+  "independent_direct_cuda_control": null,
+  "input_sha256": {
+    "augmented": "8ed4f31d83edfa1b54c1852a2050be4ff52fb8ab8cf0f11364d207cb662ea1bd",
+    "coefficients": "79c2aaeaf132c3273cef402dd158bc635684c1d9665b138dd67a31579d44b01b",
+    "geometry": "8160ba98f2221a197e094eb0441147a60ce07048bd0ddf65c7a72d10dfcdf82b",
+    "plan": "d8b60af0af39b5f5cf20654ff8f246195f1511b80277fdab3e98c0eea3982fbf",
+    "routes": "2c735a089d8fb709da5ccf80a32bec965f83b113f8cca779ba06353f5cd45362"
+  },
+  "literal_sample_rows": 9747,
+  "nonzero_operator_entries": 1973530,
+  "old_staged_byte_parity": true,
+  "prime": 257,
+  "ranks": {
+    "augmented": {
+      "columns": 409,
+      "iteration": 0,
+      "load_seconds": 0.008285,
+      "prime": 257,
+      "rank": 400,
+      "rows": 9747,
+      "setup_seconds": 0.102167,
+      "solve_event_seconds": 0.079927,
+      "upload_and_solve_wall_seconds": 0.080501,
+      "upload_seconds": 0.000525
+    },
+    "coeff": {
+      "columns": 408,
+      "iteration": 0,
+      "load_seconds": 0.007866,
+      "prime": 257,
+      "rank": 399,
+      "rows": 9747,
+      "setup_seconds": 0.147075,
+      "solve_event_seconds": 0.07882,
+      "upload_and_solve_wall_seconds": 0.079447,
+      "upload_seconds": 0.000572
+    }
+  },
+  "route_records": 2607862,
+  "source_blocks": [
+    {
+      "name": "through-three",
+      "source_sha256": "1992cd0638a4d7d2a6202709b70cc7a06b91ce7d9cbb1797a5a1b3c9fb1aa046",
+      "width": 408
+    }
+  ],
+  "source_momentum_degree": 3
+}

@@ -1,0 +1,58 @@
+{
+  "boundary": "Exact matrix-free radial couplings for every source and adjacent target irrep at degree 13, normalized to unit highest contraction. External-physical factor joins and full scalar wedge/contraction matrices remain to be computed.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k12_v1.json": "f94c8b62e6d5f07b69d260dce3fcf77000b79151fc9fa98b93c6f16de864b944",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k13_v1.json": "ae249e38c1a5f49eacc4dde43e63e5360e2dfb5d2c95ce144af28022a76dc5a0",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k14_v1.json": "29edd9868d6d1708575f534c91d354fd5f9fb71a799a5bef54378f3e7ba05b3c",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k13_irrep0_v1.json.gz": "9ab5caf6e83b379a1e68e589aa0f22915de79ba60c91f51f8afec5b69c8282d6",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k13_irrep1_v1.json.gz": "8f48de34c57f763bf33e1140ba627dafb769dfa085a257c3d6aa63fe787bc7b6",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_module_k13_v1.json": "95cb3a863c51b16aa222beb706476a6f828ee7837a52ca69a35c9f6252aefd8b",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_factorized_band_canary_v1.py": "30bc28dcabc85aa2ed3e86fab6a75414d89d3e3757712c77eca2d9620e219a6a",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_factorized_radical_upper_v1.py": "15a9353f267d05d7c17dfec76a50fd85f34d8fcd6219acd2b1cc6347f6a806b1",
+    "scripts/offshell11/p06_grade24_h3_type768_highest_gate.py": "3e6e611bddeac4225762422212355601aee70934bf8932dbed14c89b449f3fad"
+  },
+  "nonzero_radical_couplings": 218,
+  "passed": true,
+  "schema": "coupled-vector-320-factorized-radical-k13-bands-v1",
+  "source_degree": 13,
+  "source_irrep_shards": [
+    {
+      "channels": 7,
+      "nonzero_couplings": 59,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_factorized_radical_k13_irrep0_v1.json.gz",
+      "payload_sha256": "b028af28ae45adca2f5a944e8aab39113f489ead222539c797b3dc6f382093e0",
+      "raw_coevaluation_highest_sign": 1,
+      "source_irrep_index": 0,
+      "source_radical_dimension": 128,
+      "source_weight_doubled": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "uncompressed_payload_bytes": 1939,
+      "uncompressed_payload_sha256": "e8b3a734659ae79902a8d223982814d49e28368b85aaaade2994fbc4058a976e"
+    },
+    {
+      "channels": 7,
+      "nonzero_couplings": 159,
+      "payload_path": "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_factorized_radical_k13_irrep1_v1.json.gz",
+      "payload_sha256": "7b9d16af78df7a41e8e98028637cdb88587ebea502438a04378db9dd0ff7a951",
+      "raw_coevaluation_highest_sign": -1,
+      "source_irrep_index": 1,
+      "source_radical_dimension": 432,
+      "source_weight_doubled": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "uncompressed_payload_bytes": 3143,
+      "uncompressed_payload_sha256": "2c2005e376cd9d8776f1e4b25ec5c25dfbe10df7ab36d8feb20444d391fbdead"
+    }
+  ],
+  "target_degrees": [
+    14,
+    12
+  ]
+}

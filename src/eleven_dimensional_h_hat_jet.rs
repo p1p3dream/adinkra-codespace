@@ -131,6 +131,50 @@ pub fn canonical_physical_frame_representative(
     })
 }
 
+/// Alternate typed source section for the lower (dual) spinor in the
+/// physical D algebra and the raised Eq. (25)/(39) gamma bilinears.
+///
+/// The old projector is fundamental-spinor valued; the dual projector
+/// is C P_320 C^-1 on H alone. The derivative labels are already dual
+/// and are not changed. This function does not replace the frozen
+/// representative used by existing curvature and gauge certificates.
+pub fn canonical_dual_physical_frame_representative(
+    input: &LinearizedFrameSuperfields,
+) -> Result<LinearizedFrameSuperfields, String> {
+    fn transport_h(
+        source: &LinearizedFrameSuperfields,
+        sign: i64,
+    ) -> Result<LinearizedFrameSuperfields, String> {
+        let c = crate::eleven_dimensional_majorana::real_charge_conjugation();
+        let mut target = LinearizedFrameSuperfields {
+            scale: source.scale.clone(),
+            ..LinearizedFrameSuperfields::default()
+        };
+        for (&slot, polynomial) in &source.h {
+            if slot >= H_COMPONENT_DIMENSION {
+                return Err(format!(
+                    "dual H component {slot} is outside dimension {H_COMPONENT_DIMENSION}"
+                ));
+            }
+            let (spinor, axis) = h_indices(slot);
+            for row in 0..SPINOR_DIMENSION {
+                let factor = sign * i64::from(c[row][spinor]);
+                if factor != 0 {
+                    target
+                        .h
+                        .entry(row * VECTOR_DIMENSION + axis)
+                        .or_default()
+                        .add_assign(&polynomial.scaled(&ExactQi::from_integer(factor)));
+                }
+            }
+        }
+        target.h.retain(|_, p| !p.terms.is_empty());
+        Ok(target)
+    }
+    let old = canonical_physical_frame_representative(&transport_h(input, -1)?)?;
+    transport_h(&old, 1)
+}
+
 #[derive(Clone, Copy, Debug, Eq, PartialEq, Ord, PartialOrd, Serialize)]
 pub enum LinearizedFrameJetSector {
     DH,

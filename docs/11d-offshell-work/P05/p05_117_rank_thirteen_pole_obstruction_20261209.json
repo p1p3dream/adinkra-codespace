@@ -1,0 +1,6160 @@
+{
+  "audit": {
+    "common_vector": [
+      33136,
+      47750,
+      49609,
+      16705,
+      61145,
+      11903,
+      16882,
+      15143,
+      36977,
+      9526,
+      39253,
+      57821,
+      1
+    ],
+    "folds_all_priced": 46341688,
+    "minor": 61590,
+    "prices": [
+      [
+        [
+          1,
+          116,
+          46,
+          32703
+        ],
+        7369760,
+        20219820
+      ],
+      [
+        [
+          1,
+          120,
+          30,
+          32703
+        ],
+        8727534,
+        26121868
+      ]
+    ],
+    "receipt": "330bad169404c765ac76400f9b7d16a9e678d40d09bb3b7d6465403f663f1bcc",
+    "scalar": 53229,
+    "scope": "Independent exact merged price, chosen scalar block and determinant arithmetic audit, no scalar replay.",
+    "selection": "aaab18c0596828d4f14f64eb8d4b69a9f324a18955501243802f31842ace54eb",
+    "witness": "d7b15a0a2e10e5e4635a2bf4c31d8a76b7686a8581895285882770fcb2f4ece7",
+    "witness_audit": "355fff3b501772ea7beb19cf75eb98802ebb7e572508234da7bbc981be23471c"
+  },
+  "prior": "79388ceece1d5d5ccec7ece60d535751664d7433a72f1f01441dd39fab5b8f0e",
+  "receipt": {
+    "binding": "9aecce054595f6af1d582e49a2e038a26e007932a4e45bf470ea121884d1e20b",
+    "index": 0,
+    "price": "669ce1d37ca5f4bb15b9fd4ed5c7d6673011ea2791fa9929b186fc4b4a8273af",
+    "prior_minor": 16807,
+    "scalar_passes": [
+      {
+        "blocks": 143,
+        "checkpoint": "eb6eb9f5fbfad4eee943ed0823efb1da5f3de7919f5cb899b41be69c4016c956",
+        "first": 0,
+        "id": 1,
+        "next": 145518,
+        "sum": 52574,
+        "visits": 3799998
+      },
+      {
+        "blocks": 141,
+        "checkpoint": "3db39c27c3a42d5f53d9d2f33698ecab914cebabd4f83f6924f3c4931f4b0f4f",
+        "first": 145518,
+        "id": 2,
+        "next": 289014,
+        "sum": 655,
+        "visits": 3569762
+      }
+    ],
+    "scalar_visits": 7369760,
+    "scope": "One thirteenth necessary pole read: nonzero certifies rank thirteen on the selected columns; zero provides no rank gain. No full-kernel or ordinary-wave test.",
+    "selected_minor": 61590,
+    "selected_scalar": 53229,
+    "selection": "aaab18c0596828d4f14f64eb8d4b69a9f324a18955501243802f31842ace54eb",
+    "site": [
+      1,
+      116,
+      46,
+      32703
+    ],
+    "stencil": "1041bc428e237ea717bea6d4717484be31e321890ea58246215026fa7559ad7c",
+    "witness": "-256",
+    "x13": [
+      33136,
+      47750,
+      49609,
+      16705,
+      61145,
+      11903,
+      16882,
+      15143,
+      36977,
+      9526,
+      39253,
+      57821,
+      1
+    ]
+  },
+  "scalar_passes": [
+    {
+      "blocks": [
+        {
+          "branches": {
+            "literal_product": 3018,
+            "seed_bucket": 19872
+          },
+          "first": 0,
+          "next": 1024,
+          "sum": 8421,
+          "visits": 22890
+        },
+        {
+          "branches": {
+            "literal_product": 2390,
+            "seed_bucket": 23174
+          },
+          "first": 1024,
+          "next": 2048,
+          "sum": 31691,
+          "visits": 25564
+        },
+        {
+          "branches": {
+            "literal_product": 2284,
+            "seed_bucket": 24570
+          },
+          "first": 2048,
+          "next": 3072,
+          "sum": 46020,
+          "visits": 26854
+        },
+        {
+          "branches": {
+            "literal_product": 1856,
+            "seed_bucket": 25098
+          },
+          "first": 3072,
+          "next": 4096,
+          "sum": 26643,
+          "visits": 26954
+        },
+        {
+          "branches": {
+            "literal_product": 1876,
+            "seed_bucket": 25694
+          },
+          "first": 4096,
+          "next": 5120,
+          "sum": 60294,
+          "visits": 27570
+        },
+        {
+          "branches": {
+            "literal_product": 1364,
+            "seed_bucket": 20262
+          },
+          "first": 5120,
+          "next": 6144,
+          "sum": 42544,
+          "visits": 21626
+        },
+        {
+          "branches": {
+            "literal_product": 2162,
+            "seed_bucket": 17800
+          },
+          "first": 6144,
+          "next": 7168,
+          "sum": 8895,
+          "visits": 19962
+        },
+        {
+          "branches": {
+            "literal_product": 2680,
+            "seed_bucket": 16632
+          },
+          "first": 7168,
+          "next": 8192,
+          "sum": 53598,
+          "visits": 19312
+        },
+        {
+          "branches": {
+            "literal_product": 2492,
+            "seed_bucket": 18532
+          },
+          "first": 8192,
+          "next": 9216,
+          "sum": 47392,
+          "visits": 21024
+        },
+        {
+          "branches": {
+            "literal_product": 2464,
+            "seed_bucket": 13580
+          },
+          "first": 9216,
+          "next": 10240,
+          "sum": 39488,
+          "visits": 16044
+        },
+        {
+          "branches": {
+            "literal_product": 1412,
+            "seed_bucket": 14204
+          },
+          "first": 10240,
+          "next": 11264,
+          "sum": 16017,
+          "visits": 15616
+        },
+        {
+          "branches": {
+            "literal_product": 1960,
+            "seed_bucket": 13248
+          },
+          "first": 11264,
+          "next": 12288,
+          "sum": 7505,
+          "visits": 15208
+        },
+        {
+          "branches": {
+            "literal_product": 1556,
+            "seed_bucket": 13058
+          },
+          "first": 12288,
+          "next": 13312,
+          "sum": 14425,
+          "visits": 14614
+        },
+        {
+          "branches": {
+            "literal_product": 1584,
+            "seed_bucket": 17004
+          },
+          "first": 13312,
+          "next": 14336,
+          "sum": 44756,
+          "visits": 18588
+        },
+        {
+          "branches": {
+            "literal_product": 1760,
+            "seed_bucket": 12598
+          },
+          "first": 14336,
+          "next": 15360,
+          "sum": 37407,
+          "visits": 14358
+        },
+        {
+          "branches": {
+            "literal_product": 1454,
+            "seed_bucket": 13082
+          },
+          "first": 15360,
+          "next": 16384,
+          "sum": 24886,
+          "visits": 14536
+        },
+        {
+          "branches": {
+            "literal_product": 1592,
+            "seed_bucket": 13846
+          },
+          "first": 16384,
+          "next": 17408,
+          "sum": 28586,
+          "visits": 15438
+        },
+        {
+          "branches": {
+            "literal_product": 1128,
+            "seed_bucket": 14038
+          },
+          "first": 17408,
+          "next": 18432,
+          "sum": 18648,
+          "visits": 15166
+        },
+        {
+          "branches": {
+            "literal_product": 4035,
+            "seed_bucket": 14754
+          },
+          "first": 18432,
+          "next": 19456,
+          "sum": 63758,
+          "visits": 18789
+        },
+        {
+          "branches": {
+            "literal_product": 6496,
+            "seed_bucket": 17166
+          },
+          "first": 19456,
+          "next": 20480,
+          "sum": 54317,
+          "visits": 23662
+        },
+        {
+          "branches": {
+            "literal_product": 7266,
+            "seed_bucket": 23006
+          },
+          "first": 20480,
+          "next": 21504,
+          "sum": 52618,
+          "visits": 30272
+        },
+        {
+          "branches": {
+            "literal_product": 6838,
+            "seed_bucket": 23482
+          },
+          "first": 21504,
+          "next": 22528,
+          "sum": 57581,
+          "visits": 30320
+        },
+        {
+          "branches": {
+            "literal_product": 6275,
+            "seed_bucket": 21500
+          },
+          "first": 22528,
+          "next": 23552,
+          "sum": 30990,
+          "visits": 27775
+        },
+        {
+          "branches": {
+            "literal_product": 6003,
+            "seed_bucket": 22026
+          },
+          "first": 23552,
+          "next": 24576,
+          "sum": 24676,
+          "visits": 28029
+        },
+        {
+          "branches": {
+            "literal_product": 5966,
+            "seed_bucket": 23872
+          },
+          "first": 24576,
+          "next": 25600,
+          "sum": 44119,
+          "visits": 29838
+        },
+        {
+          "branches": {
+            "literal_product": 5441,
+            "seed_bucket": 28786
+          },
+          "first": 25600,
+          "next": 26624,
+          "sum": 14796,
+          "visits": 34227
+        },
+        {
+          "branches": {
+            "literal_product": 6118,
+            "seed_bucket": 25770
+          },
+          "first": 26624,
+          "next": 27648,
+          "sum": 18289,
+          "visits": 31888
+        },
+        {
+          "branches": {
+            "literal_product": 5495,
+            "seed_bucket": 18758
+          },
+          "first": 27648,
+          "next": 28672,
+          "sum": 31915,
+          "visits": 24253
+        },
+        {
+          "branches": {
+            "literal_product": 5984,
+            "seed_bucket": 27158
+          },
+          "first": 28672,
+          "next": 29696,
+          "sum": 59996,
+          "visits": 33142
+        },
+        {
+          "branches": {
+            "literal_product": 5984,
+            "seed_bucket": 23612
+          },
+          "first": 29696,
+          "next": 30720,
+          "sum": 11491,
+          "visits": 29596
+        },
+        {
+          "branches": {
+            "literal_product": 6007,
+            "seed_bucket": 19738
+          },
+          "first": 30720,
+          "next": 31744,
+          "sum": 37826,
+          "visits": 25745
+        },
+        {
+          "branches": {
+            "literal_product": 5821,
+            "seed_bucket": 22468
+          },
+          "first": 31744,
+          "next": 32768,
+          "sum": 49185,
+          "visits": 28289
+        },
+        {
+          "branches": {
+            "literal_product": 4812,
+            "seed_bucket": 28670
+          },
+          "first": 32768,
+          "next": 33792,
+          "sum": 11925,
+          "visits": 33482
+        },
+        {
+          "branches": {
+            "literal_product": 5032,
+            "seed_bucket": 25488
+          },
+          "first": 33792,
+          "next": 34816,
+          "sum": 33036,
+          "visits": 30520
+        },
+        {
+          "branches": {
+            "literal_product": 4914,
+            "seed_bucket": 20474
+          },
+          "first": 34816,
+          "next": 35840,
+          "sum": 56719,
+          "visits": 25388
+        },
+        {
+          "branches": {
+            "literal_product": 5530,
+            "seed_bucket": 29150
+          },
+          "first": 35840,
+          "next": 36864,
+          "sum": 31128,
+          "visits": 34680
+        },
+        {
+          "branches": {
+            "literal_product": 6703,
+            "seed_bucket": 18598
+          },
+          "first": 36864,
+          "next": 37888,
+          "sum": 31611,
+          "visits": 25301
+        },
+        {
+          "branches": {
+            "literal_product": 4464,
+            "seed_bucket": 27174
+          },
+          "first": 37888,
+          "next": 38912,
+          "sum": 57164,
+          "visits": 31638
+        },
+        {
+          "branches": {
+            "literal_product": 5701,
+            "seed_bucket": 26846
+          },
+          "first": 38912,
+          "next": 39936,
+          "sum": 32208,
+          "visits": 32547
+        },
+        {
+          "branches": {
+            "literal_product": 5008,
+            "seed_bucket": 25018
+          },
+          "first": 39936,
+          "next": 40960,
+          "sum": 39207,
+          "visits": 30026
+        },
+        {
+          "branches": {
+            "literal_product": 4604,
+            "seed_bucket": 25742
+          },
+          "first": 40960,
+          "next": 41984,
+          "sum": 61139,
+          "visits": 30346
+        },
+        {
+          "branches": {
+            "literal_product": 6404,
+            "seed_bucket": 17456
+          },
+          "first": 41984,
+          "next": 43008,
+          "sum": 18490,
+          "visits": 23860
+        },
+        {
+          "branches": {
+            "literal_product": 4144,
+            "seed_bucket": 28870
+          },
+          "first": 43008,
+          "next": 44032,
+          "sum": 55155,
+          "visits": 33014
+        },
+        {
+          "branches": {
+            "literal_product": 3524,
+            "seed_bucket": 24714
+          },
+          "first": 44032,
+          "next": 45056,
+          "sum": 35545,
+          "visits": 28238
+        },
+        {
+          "branches": {
+            "literal_product": 3492,
+            "seed_bucket": 22442
+          },
+          "first": 45056,
+          "next": 46080,
+          "sum": 18516,
+          "visits": 25934
+        },
+        {
+          "branches": {
+            "literal_product": 4112,
+            "seed_bucket": 21498
+          },
+          "first": 46080,
+          "next": 47104,
+          "sum": 46833,
+          "visits": 25610
+        },
+        {
+          "branches": {
+            "literal_product": 6453,
+            "seed_bucket": 16184
+          },
+          "first": 47104,
+          "next": 48128,
+          "sum": 8943,
+          "visits": 22637
+        },
+        {
+          "branches": {
+            "literal_product": 8501,
+            "seed_bucket": 14818
+          },
+          "first": 48128,
+          "next": 49152,
+          "sum": 44338,
+          "visits": 23319
+        },
+        {
+          "branches": {
+            "literal_product": 3692,
+            "seed_bucket": 24468
+          },
+          "first": 49152,
+          "next": 50176,
+          "sum": 22017,
+          "visits": 28160
+        },
+        {
+          "branches": {
+            "literal_product": 5829,
+            "seed_bucket": 19330
+          },
+          "first": 50176,
+          "next": 51200,
+          "sum": 60729,
+          "visits": 25159
+        },
+        {
+          "branches": {
+            "literal_product": 7939,
+            "seed_bucket": 11588
+          },
+          "first": 51200,
+          "next": 52224,
+          "sum": 7874,
+          "visits": 19527
+        },
+        {
+          "branches": {
+            "literal_product": 5503,
+            "seed_bucket": 21116
+          },
+          "first": 52224,
+          "next": 53248,
+          "sum": 11410,
+          "visits": 26619
+        },
+        {
+          "branches": {
+            "literal_product": 4676,
+            "seed_bucket": 25986
+          },
+          "first": 53248,
+          "next": 54272,
+          "sum": 31836,
+          "visits": 30662
+        },
+        {
+          "branches": {
+            "literal_product": 8316,
+            "seed_bucket": 16848
+          },
+          "first": 54272,
+          "next": 55296,
+          "sum": 17767,
+          "visits": 25164
+        },
+        {
+          "branches": {
+            "literal_product": 4760,
+            "seed_bucket": 16442
+          },
+          "first": 55296,
+          "next": 56320,
+          "sum": 48046,
+          "visits": 21202
+        },
+        {
+          "branches": {
+            "literal_product": 2704,
+            "seed_bucket": 17702
+          },
+          "first": 56320,
+          "next": 57344,
+          "sum": 15361,
+          "visits": 20406
+        },
+        {
+          "branches": {
+            "literal_product": 5943,
+            "seed_bucket": 15352
+          },
+          "first": 57344,
+          "next": 58368,
+          "sum": 30380,
+          "visits": 21295
+        },
+        {
+          "branches": {
+            "literal_product": 4166,
+            "seed_bucket": 17298
+          },
+          "first": 58368,
+          "next": 59392,
+          "sum": 62511,
+          "visits": 21464
+        },
+        {
+          "branches": {
+            "literal_product": 4217,
+            "seed_bucket": 22146
+          },
+          "first": 59392,
+          "next": 60416,
+          "sum": 40501,
+          "visits": 26363
+        },
+        {
+          "branches": {
+            "literal_product": 5629,
+            "seed_bucket": 14680
+          },
+          "first": 60416,
+          "next": 61440,
+          "sum": 41265,
+          "visits": 20309
+        },
+        {
+          "branches": {
+            "literal_product": 3844,
+            "seed_bucket": 17402
+          },
+          "first": 61440,
+          "next": 62464,
+          "sum": 39017,
+          "visits": 21246
+        },
+        {
+          "branches": {
+            "literal_product": 4371,
+            "seed_bucket": 11984
+          },
+          "first": 62464,
+          "next": 63488,
+          "sum": 49473,
+          "visits": 16355
+        },
+        {
+          "branches": {
+            "literal_product": 4310,
+            "seed_bucket": 16844
+          },
+          "first": 63488,
+          "next": 64512,
+          "sum": 10043,
+          "visits": 21154
+        },
+        {
+          "branches": {
+            "literal_product": 5239,
+            "seed_bucket": 16092
+          },
+          "first": 64512,
+          "next": 65536,
+          "sum": 64335,
+          "visits": 21331
+        },
+        {
+          "branches": {
+            "literal_product": 4736,
+            "seed_bucket": 22084
+          },
+          "first": 65536,
+          "next": 66560,
+          "sum": 35017,
+          "visits": 26820
+        },
+        {
+          "branches": {
+            "literal_product": 4962,
+            "seed_bucket": 14278
+          },
+          "first": 66560,
+          "next": 67584,
+          "sum": 52768,
+          "visits": 19240
+        },
+        {
+          "branches": {
+            "literal_product": 4373,
+            "seed_bucket": 20878
+          },
+          "first": 67584,
+          "next": 68608,
+          "sum": 5485,
+          "visits": 25251
+        },
+        {
+          "branches": {
+            "literal_product": 4958,
+            "seed_bucket": 18384
+          },
+          "first": 68608,
+          "next": 69632,
+          "sum": 56408,
+          "visits": 23342
+        },
+        {
+          "branches": {
+            "literal_product": 4996,
+            "seed_bucket": 19226
+          },
+          "first": 69632,
+          "next": 70656,
+          "sum": 27529,
+          "visits": 24222
+        },
+        {
+          "branches": {
+            "literal_product": 3741,
+            "seed_bucket": 15678
+          },
+          "first": 70656,
+          "next": 71680,
+          "sum": 25746,
+          "visits": 19419
+        },
+        {
+          "branches": {
+            "literal_product": 4602,
+            "seed_bucket": 15334
+          },
+          "first": 71680,
+          "next": 72704,
+          "sum": 7259,
+          "visits": 19936
+        },
+        {
+          "branches": {
+            "literal_product": 3976,
+            "seed_bucket": 14654
+          },
+          "first": 72704,
+          "next": 73728,
+          "sum": 50920,
+          "visits": 18630
+        },
+        {
+          "branches": {
+            "literal_product": 5270,
+            "seed_bucket": 18842
+          },
+          "first": 73728,
+          "next": 74752,
+          "sum": 37681,
+          "visits": 24112
+        },
+        {
+          "branches": {
+            "literal_product": 4608,
+            "seed_bucket": 22744
+          },
+          "first": 74752,
+          "next": 75776,
+          "sum": 49043,
+          "visits": 27352
+        },
+        {
+          "branches": {
+            "literal_product": 4437,
+            "seed_bucket": 18198
+          },
+          "first": 75776,
+          "next": 76800,
+          "sum": 31617,
+          "visits": 22635
+        },
+        {
+          "branches": {
+            "literal_product": 4665,
+            "seed_bucket": 19474
+          },
+          "first": 76800,
+          "next": 77824,
+          "sum": 47293,
+          "visits": 24139
+        },
+        {
+          "branches": {
+            "literal_product": 4953,
+            "seed_bucket": 14550
+          },
+          "first": 77824,
+          "next": 78848,
+          "sum": 29853,
+          "visits": 19503
+        },
+        {
+          "branches": {
+            "literal_product": 4252,
+            "seed_bucket": 23620
+          },
+          "first": 78848,
+          "next": 79872,
+          "sum": 47011,
+          "visits": 27872
+        },
+        {
+          "branches": {
+            "literal_product": 4901,
+            "seed_bucket": 16882
+          },
+          "first": 79872,
+          "next": 80896,
+          "sum": 34511,
+          "visits": 21783
+        },
+        {
+          "branches": {
+            "literal_product": 4838,
+            "seed_bucket": 16524
+          },
+          "first": 80896,
+          "next": 81920,
+          "sum": 18367,
+          "visits": 21362
+        },
+        {
+          "branches": {
+            "literal_product": 5271,
+            "seed_bucket": 15612
+          },
+          "first": 81920,
+          "next": 82944,
+          "sum": 38763,
+          "visits": 20883
+        },
+        {
+          "branches": {
+            "literal_product": 12418,
+            "seed_bucket": 10862
+          },
+          "first": 82944,
+          "next": 83968,
+          "sum": 15579,
+          "visits": 23280
+        },
+        {
+          "branches": {
+            "literal_product": 13650,
+            "seed_bucket": 12978
+          },
+          "first": 83968,
+          "next": 84992,
+          "sum": 38242,
+          "visits": 26628
+        },
+        {
+          "branches": {
+            "literal_product": 13702,
+            "seed_bucket": 12600
+          },
+          "first": 84992,
+          "next": 86016,
+          "sum": 62360,
+          "visits": 26302
+        },
+        {
+          "branches": {
+            "literal_product": 14286,
+            "seed_bucket": 15876
+          },
+          "first": 86016,
+          "next": 87040,
+          "sum": 92,
+          "visits": 30162
+        },
+        {
+          "branches": {
+            "literal_product": 15204,
+            "seed_bucket": 17126
+          },
+          "first": 87040,
+          "next": 88064,
+          "sum": 9435,
+          "visits": 32330
+        },
+        {
+          "branches": {
+            "literal_product": 15126,
+            "seed_bucket": 19024
+          },
+          "first": 88064,
+          "next": 89088,
+          "sum": 16198,
+          "visits": 34150
+        },
+        {
+          "branches": {
+            "literal_product": 13588,
+            "seed_bucket": 13602
+          },
+          "first": 89088,
+          "next": 90112,
+          "sum": 56642,
+          "visits": 27190
+        },
+        {
+          "branches": {
+            "literal_product": 13742,
+            "seed_bucket": 15622
+          },
+          "first": 90112,
+          "next": 91136,
+          "sum": 64075,
+          "visits": 29364
+        },
+        {
+          "branches": {
+            "literal_product": 13784,
+            "seed_bucket": 16998
+          },
+          "first": 91136,
+          "next": 92160,
+          "sum": 8427,
+          "visits": 30782
+        },
+        {
+          "branches": {
+            "literal_product": 12548,
+            "seed_bucket": 12464
+          },
+          "first": 92160,
+          "next": 93184,
+          "sum": 33167,
+          "visits": 25012
+        },
+        {
+          "branches": {
+            "literal_product": 13660,
+            "seed_bucket": 17628
+          },
+          "first": 93184,
+          "next": 94208,
+          "sum": 41966,
+          "visits": 31288
+        },
+        {
+          "branches": {
+            "literal_product": 14194,
+            "seed_bucket": 21910
+          },
+          "first": 94208,
+          "next": 95232,
+          "sum": 29763,
+          "visits": 36104
+        },
+        {
+          "branches": {
+            "literal_product": 14956,
+            "seed_bucket": 22544
+          },
+          "first": 95232,
+          "next": 96256,
+          "sum": 28694,
+          "visits": 37500
+        },
+        {
+          "branches": {
+            "literal_product": 11896,
+            "seed_bucket": 14488
+          },
+          "first": 96256,
+          "next": 97280,
+          "sum": 13081,
+          "visits": 26384
+        },
+        {
+          "branches": {
+            "literal_product": 13586,
+            "seed_bucket": 18134
+          },
+          "first": 97280,
+          "next": 98304,
+          "sum": 63083,
+          "visits": 31720
+        },
+        {
+          "branches": {
+            "literal_product": 13208,
+            "seed_bucket": 17244
+          },
+          "first": 98304,
+          "next": 99328,
+          "sum": 52523,
+          "visits": 30452
+        },
+        {
+          "branches": {
+            "literal_product": 11476,
+            "seed_bucket": 14224
+          },
+          "first": 99328,
+          "next": 100352,
+          "sum": 18878,
+          "visits": 25700
+        },
+        {
+          "branches": {
+            "literal_product": 12430,
+            "seed_bucket": 14980
+          },
+          "first": 100352,
+          "next": 101376,
+          "sum": 58921,
+          "visits": 27410
+        },
+        {
+          "branches": {
+            "literal_product": 15330,
+            "seed_bucket": 17006
+          },
+          "first": 101376,
+          "next": 102400,
+          "sum": 59756,
+          "visits": 32336
+        },
+        {
+          "branches": {
+            "literal_product": 14460,
+            "seed_bucket": 18892
+          },
+          "first": 102400,
+          "next": 103424,
+          "sum": 25754,
+          "visits": 33352
+        },
+        {
+          "branches": {
+            "literal_product": 13430,
+            "seed_bucket": 19522
+          },
+          "first": 103424,
+          "next": 104448,
+          "sum": 22884,
+          "visits": 32952
+        },
+        {
+          "branches": {
+            "literal_product": 12832,
+            "seed_bucket": 13728
+          },
+          "first": 104448,
+          "next": 105472,
+          "sum": 20374,
+          "visits": 26560
+        },
+        {
+          "branches": {
+            "literal_product": 13114,
+            "seed_bucket": 14106
+          },
+          "first": 105472,
+          "next": 106496,
+          "sum": 26678,
+          "visits": 27220
+        },
+        {
+          "branches": {
+            "literal_product": 13772,
+            "seed_bucket": 17374
+          },
+          "first": 106496,
+          "next": 107520,
+          "sum": 35971,
+          "visits": 31146
+        },
+        {
+          "branches": {
+            "literal_product": 12536,
+            "seed_bucket": 24556
+          },
+          "first": 107520,
+          "next": 108544,
+          "sum": 14131,
+          "visits": 37092
+        },
+        {
+          "branches": {
+            "literal_product": 12072,
+            "seed_bucket": 20532
+          },
+          "first": 108544,
+          "next": 109568,
+          "sum": 9646,
+          "visits": 32604
+        },
+        {
+          "branches": {
+            "literal_product": 9824,
+            "seed_bucket": 13982
+          },
+          "first": 109568,
+          "next": 110592,
+          "sum": 30709,
+          "visits": 23806
+        },
+        {
+          "branches": {
+            "literal_product": 11688,
+            "seed_bucket": 17002
+          },
+          "first": 110592,
+          "next": 111616,
+          "sum": 6304,
+          "visits": 28690
+        },
+        {
+          "branches": {
+            "literal_product": 11040,
+            "seed_bucket": 16998
+          },
+          "first": 111616,
+          "next": 112640,
+          "sum": 49034,
+          "visits": 28038
+        },
+        {
+          "branches": {
+            "literal_product": 12338,
+            "seed_bucket": 13596
+          },
+          "first": 112640,
+          "next": 113664,
+          "sum": 6334,
+          "visits": 25934
+        },
+        {
+          "branches": {
+            "literal_product": 12502,
+            "seed_bucket": 16742
+          },
+          "first": 113664,
+          "next": 114688,
+          "sum": 31141,
+          "visits": 29244
+        },
+        {
+          "branches": {
+            "literal_product": 10290,
+            "seed_bucket": 20272
+          },
+          "first": 114688,
+          "next": 115712,
+          "sum": 28003,
+          "visits": 30562
+        },
+        {
+          "branches": {
+            "literal_product": 16182,
+            "seed_bucket": 19018
+          },
+          "first": 115712,
+          "next": 116736,
+          "sum": 3993,
+          "visits": 35200
+        },
+        {
+          "branches": {
+            "literal_product": 12944,
+            "seed_bucket": 21414
+          },
+          "first": 116736,
+          "next": 117760,
+          "sum": 57660,
+          "visits": 34358
+        },
+        {
+          "branches": {
+            "literal_product": 12420,
+            "seed_bucket": 12840
+          },
+          "first": 117760,
+          "next": 118784,
+          "sum": 18203,
+          "visits": 25260
+        },
+        {
+          "branches": {
+            "literal_product": 12986,
+            "seed_bucket": 10578
+          },
+          "first": 118784,
+          "next": 119808,
+          "sum": 60875,
+          "visits": 23564
+        },
+        {
+          "branches": {
+            "literal_product": 13214,
+            "seed_bucket": 19392
+          },
+          "first": 119808,
+          "next": 120832,
+          "sum": 56859,
+          "visits": 32606
+        },
+        {
+          "branches": {
+            "literal_product": 10818,
+            "seed_bucket": 21282
+          },
+          "first": 120832,
+          "next": 121856,
+          "sum": 60767,
+          "visits": 32100
+        },
+        {
+          "branches": {
+            "literal_product": 12608,
+            "seed_bucket": 25320
+          },
+          "first": 121856,
+          "next": 122880,
+          "sum": 861,
+          "visits": 37928
+        },
+        {
+          "branches": {
+            "literal_product": 12354,
+            "seed_bucket": 19020
+          },
+          "first": 122880,
+          "next": 123904,
+          "sum": 29964,
+          "visits": 31374
+        },
+        {
+          "branches": {
+            "literal_product": 13618,
+            "seed_bucket": 6802
+          },
+          "first": 123904,
+          "next": 124928,
+          "sum": 2320,
+          "visits": 20420
+        },
+        {
+          "branches": {
+            "literal_product": 10988,
+            "seed_bucket": 17998
+          },
+          "first": 124928,
+          "next": 125952,
+          "sum": 15030,
+          "visits": 28986
+        },
+        {
+          "branches": {
+            "literal_product": 10116,
+            "seed_bucket": 17876
+          },
+          "first": 125952,
+          "next": 126976,
+          "sum": 36731,
+          "visits": 27992
+        },
+        {
+          "branches": {
+            "literal_product": 10296,
+            "seed_bucket": 22536
+          },
+          "first": 126976,
+          "next": 128000,
+          "sum": 24350,
+          "visits": 32832
+        },
+        {
+          "branches": {
+            "literal_product": 15024,
+            "seed_bucket": 11208
+          },
+          "first": 128000,
+          "next": 129024,
+          "sum": 30089,
+          "visits": 26232
+        },
+        {
+          "branches": {
+            "literal_product": 15616,
+            "seed_bucket": 16254
+          },
+          "first": 129024,
+          "next": 130048,
+          "sum": 8201,
+          "visits": 31870
+        },
+        {
+          "branches": {
+            "literal_product": 10866,
+            "seed_bucket": 16632
+          },
+          "first": 130048,
+          "next": 131072,
+          "sum": 13307,
+          "visits": 27498
+        },
+        {
+          "branches": {
+            "literal_product": 11710,
+            "seed_bucket": 23050
+          },
+          "first": 131072,
+          "next": 132096,
+          "sum": 33663,
+          "visits": 34760
+        },
+        {
+          "branches": {
+            "literal_product": 10714,
+            "seed_bucket": 22422
+          },
+          "first": 132096,
+          "next": 133120,
+          "sum": 35172,
+          "visits": 33136
+        },
+        {
+          "branches": {
+            "literal_product": 8832,
+            "seed_bucket": 23302
+          },
+          "first": 133120,
+          "next": 134144,
+          "sum": 5900,
+          "visits": 32134
+        },
+        {
+          "branches": {
+            "literal_product": 8512,
+            "seed_bucket": 19650
+          },
+          "first": 134144,
+          "next": 135168,
+          "sum": 38596,
+          "visits": 28162
+        },
+        {
+          "branches": {
+            "literal_product": 10516,
+            "seed_bucket": 22170
+          },
+          "first": 135168,
+          "next": 136192,
+          "sum": 49893,
+          "visits": 32686
+        },
+        {
+          "branches": {
+            "literal_product": 13756,
+            "seed_bucket": 22676
+          },
+          "first": 136192,
+          "next": 137216,
+          "sum": 58097,
+          "visits": 36432
+        },
+        {
+          "branches": {
+            "literal_product": 13586,
+            "seed_bucket": 11324
+          },
+          "first": 137216,
+          "next": 138240,
+          "sum": 15880,
+          "visits": 24910
+        },
+        {
+          "branches": {
+            "literal_product": 15404,
+            "seed_bucket": 7776
+          },
+          "first": 138240,
+          "next": 139264,
+          "sum": 42005,
+          "visits": 23180
+        },
+        {
+          "branches": {
+            "literal_product": 14070,
+            "seed_bucket": 22770
+          },
+          "first": 139264,
+          "next": 140288,
+          "sum": 51529,
+          "visits": 36840
+        },
+        {
+          "branches": {
+            "literal_product": 11344,
+            "seed_bucket": 22290
+          },
+          "first": 140288,
+          "next": 141312,
+          "sum": 44879,
+          "visits": 33634
+        },
+        {
+          "branches": {
+            "literal_product": 16646,
+            "seed_bucket": 11840
+          },
+          "first": 141312,
+          "next": 142336,
+          "sum": 24357,
+          "visits": 28486
+        },
+        {
+          "branches": {
+            "literal_product": 14344,
+            "seed_bucket": 5544
+          },
+          "first": 142336,
+          "next": 143360,
+          "sum": 21990,
+          "visits": 19888
+        },
+        {
+          "branches": {
+            "literal_product": 14910,
+            "seed_bucket": 18758
+          },
+          "first": 143360,
+          "next": 144384,
+          "sum": 52034,
+          "visits": 33668
+        },
+        {
+          "branches": {
+            "literal_product": 13364,
+            "seed_bucket": 27440
+          },
+          "first": 144384,
+          "next": 145408,
+          "sum": 12426,
+          "visits": 40804
+        },
+        {
+          "branches": {
+            "literal_product": 1760,
+            "seed_bucket": 3398
+          },
+          "first": 145408,
+          "next": 145518,
+          "sum": 48044,
+          "visits": 5158
+        }
+      ],
+      "elapsed_s": 8.976031000027433,
+      "key": [
+        2,
+        9,
+        190,
+        37,
+        219
+      ],
+      "next": 145518,
+      "price": "669ce1d37ca5f4bb15b9fd4ed5c7d6673011ea2791fa9929b186fc4b4a8273af",
+      "range": {
+        "first": 0,
+        "first_key": [
+          0,
+          0,
+          23,
+          254,
+          66
+        ],
+        "next": 145518,
+        "next_key": [
+          2,
+          9,
+          190,
+          37,
+          219
+        ],
+        "visits": 3799998
+      },
+      "scalar": 52574,
+      "selection": "aaab18c0596828d4f14f64eb8d4b69a9f324a18955501243802f31842ace54eb",
+      "state": "sealed",
+      "visits": 3799998
+    },
+    {
+      "blocks": [
+        {
+          "branches": {
+            "literal_product": 17646,
+            "seed_bucket": 12096
+          },
+          "first": 145518,
+          "next": 146542,
+          "sum": 56647,
+          "visits": 29742
+        },
+        {
+          "branches": {
+            "literal_product": 12014,
+            "seed_bucket": 12974
+          },
+          "first": 146542,
+          "next": 147566,
+          "sum": 26014,
+          "visits": 24988
+        },
+        {
+          "branches": {
+            "literal_product": 9000,
+            "seed_bucket": 22420
+          },
+          "first": 147566,
+          "next": 148590,
+          "sum": 4041,
+          "visits": 31420
+        },
+        {
+          "branches": {
+            "literal_product": 12238,
+            "seed_bucket": 12346
+          },
+          "first": 148590,
+          "next": 149614,
+          "sum": 22108,
+          "visits": 24584
+        },
+        {
+          "branches": {
+            "literal_product": 14134,
+            "seed_bucket": 17244
+          },
+          "first": 149614,
+          "next": 150638,
+          "sum": 65288,
+          "visits": 31378
+        },
+        {
+          "branches": {
+            "literal_product": 13060,
+            "seed_bucket": 16244
+          },
+          "first": 150638,
+          "next": 151662,
+          "sum": 43728,
+          "visits": 29304
+        },
+        {
+          "branches": {
+            "literal_product": 12646,
+            "seed_bucket": 28700
+          },
+          "first": 151662,
+          "next": 152686,
+          "sum": 36150,
+          "visits": 41346
+        },
+        {
+          "branches": {
+            "literal_product": 13654,
+            "seed_bucket": 10836
+          },
+          "first": 152686,
+          "next": 153710,
+          "sum": 59129,
+          "visits": 24490
+        },
+        {
+          "branches": {
+            "literal_product": 10676,
+            "seed_bucket": 15368
+          },
+          "first": 153710,
+          "next": 154734,
+          "sum": 13250,
+          "visits": 26044
+        },
+        {
+          "branches": {
+            "literal_product": 13124,
+            "seed_bucket": 14232
+          },
+          "first": 154734,
+          "next": 155758,
+          "sum": 52874,
+          "visits": 27356
+        },
+        {
+          "branches": {
+            "literal_product": 12054,
+            "seed_bucket": 10960
+          },
+          "first": 155758,
+          "next": 156782,
+          "sum": 64173,
+          "visits": 23014
+        },
+        {
+          "branches": {
+            "literal_product": 12334,
+            "seed_bucket": 18258
+          },
+          "first": 156782,
+          "next": 157806,
+          "sum": 36842,
+          "visits": 30592
+        },
+        {
+          "branches": {
+            "literal_product": 15362,
+            "seed_bucket": 20652
+          },
+          "first": 157806,
+          "next": 158830,
+          "sum": 52833,
+          "visits": 36014
+        },
+        {
+          "branches": {
+            "literal_product": 10522,
+            "seed_bucket": 19148
+          },
+          "first": 158830,
+          "next": 159854,
+          "sum": 64159,
+          "visits": 29670
+        },
+        {
+          "branches": {
+            "literal_product": 11706,
+            "seed_bucket": 14486
+          },
+          "first": 159854,
+          "next": 160878,
+          "sum": 26372,
+          "visits": 26192
+        },
+        {
+          "branches": {
+            "literal_product": 11806,
+            "seed_bucket": 15362
+          },
+          "first": 160878,
+          "next": 161902,
+          "sum": 5128,
+          "visits": 27168
+        },
+        {
+          "branches": {
+            "literal_product": 11968,
+            "seed_bucket": 16740
+          },
+          "first": 161902,
+          "next": 162926,
+          "sum": 32274,
+          "visits": 28708
+        },
+        {
+          "branches": {
+            "literal_product": 12946,
+            "seed_bucket": 19764
+          },
+          "first": 162926,
+          "next": 163950,
+          "sum": 15843,
+          "visits": 32710
+        },
+        {
+          "branches": {
+            "literal_product": 14228,
+            "seed_bucket": 24046
+          },
+          "first": 163950,
+          "next": 164974,
+          "sum": 10107,
+          "visits": 38274
+        },
+        {
+          "branches": {
+            "literal_product": 10926,
+            "seed_bucket": 11842
+          },
+          "first": 164974,
+          "next": 165998,
+          "sum": 62205,
+          "visits": 22768
+        },
+        {
+          "branches": {
+            "literal_product": 12416,
+            "seed_bucket": 21916
+          },
+          "first": 165998,
+          "next": 167022,
+          "sum": 35836,
+          "visits": 34332
+        },
+        {
+          "branches": {
+            "literal_product": 12554,
+            "seed_bucket": 15364
+          },
+          "first": 167022,
+          "next": 168046,
+          "sum": 63526,
+          "visits": 27918
+        },
+        {
+          "branches": {
+            "literal_product": 11366,
+            "seed_bucket": 14610
+          },
+          "first": 168046,
+          "next": 169070,
+          "sum": 25223,
+          "visits": 25976
+        },
+        {
+          "branches": {
+            "literal_product": 12424,
+            "seed_bucket": 18006
+          },
+          "first": 169070,
+          "next": 170094,
+          "sum": 65321,
+          "visits": 30430
+        },
+        {
+          "branches": {
+            "literal_product": 13714,
+            "seed_bucket": 21784
+          },
+          "first": 170094,
+          "next": 171118,
+          "sum": 905,
+          "visits": 35498
+        },
+        {
+          "branches": {
+            "literal_product": 12928,
+            "seed_bucket": 22168
+          },
+          "first": 171118,
+          "next": 172142,
+          "sum": 39134,
+          "visits": 35096
+        },
+        {
+          "branches": {
+            "literal_product": 12966,
+            "seed_bucket": 19146
+          },
+          "first": 172142,
+          "next": 173166,
+          "sum": 29625,
+          "visits": 32112
+        },
+        {
+          "branches": {
+            "literal_product": 13334,
+            "seed_bucket": 17256
+          },
+          "first": 173166,
+          "next": 174190,
+          "sum": 22345,
+          "visits": 30590
+        },
+        {
+          "branches": {
+            "literal_product": 11740,
+            "seed_bucket": 17630
+          },
+          "first": 174190,
+          "next": 175214,
+          "sum": 62146,
+          "visits": 29370
+        },
+        {
+          "branches": {
+            "literal_product": 11996,
+            "seed_bucket": 14228
+          },
+          "first": 175214,
+          "next": 176238,
+          "sum": 23442,
+          "visits": 26224
+        },
+        {
+          "branches": {
+            "literal_product": 14140,
+            "seed_bucket": 22792
+          },
+          "first": 176238,
+          "next": 177262,
+          "sum": 30779,
+          "visits": 36932
+        },
+        {
+          "branches": {
+            "literal_product": 14310,
+            "seed_bucket": 16872
+          },
+          "first": 177262,
+          "next": 178286,
+          "sum": 18914,
+          "visits": 31182
+        },
+        {
+          "branches": {
+            "literal_product": 12110,
+            "seed_bucket": 16374
+          },
+          "first": 178286,
+          "next": 179310,
+          "sum": 41473,
+          "visits": 28484
+        },
+        {
+          "branches": {
+            "literal_product": 13436,
+            "seed_bucket": 14476
+          },
+          "first": 179310,
+          "next": 180334,
+          "sum": 7866,
+          "visits": 27912
+        },
+        {
+          "branches": {
+            "literal_product": 13819,
+            "seed_bucket": 13596
+          },
+          "first": 180334,
+          "next": 181358,
+          "sum": 48724,
+          "visits": 27415
+        },
+        {
+          "branches": {
+            "literal_product": 15794,
+            "seed_bucket": 6766
+          },
+          "first": 181358,
+          "next": 182382,
+          "sum": 14984,
+          "visits": 22560
+        },
+        {
+          "branches": {
+            "literal_product": 15583,
+            "seed_bucket": 7100
+          },
+          "first": 182382,
+          "next": 183406,
+          "sum": 50816,
+          "visits": 22683
+        },
+        {
+          "branches": {
+            "literal_product": 16986,
+            "seed_bucket": 6760
+          },
+          "first": 183406,
+          "next": 184430,
+          "sum": 36352,
+          "visits": 23746
+        },
+        {
+          "branches": {
+            "literal_product": 20232,
+            "seed_bucket": 9230
+          },
+          "first": 184430,
+          "next": 185454,
+          "sum": 1046,
+          "visits": 29462
+        },
+        {
+          "branches": {
+            "literal_product": 15469,
+            "seed_bucket": 4038
+          },
+          "first": 185454,
+          "next": 186478,
+          "sum": 3090,
+          "visits": 19507
+        },
+        {
+          "branches": {
+            "literal_product": 17630,
+            "seed_bucket": 7302
+          },
+          "first": 186478,
+          "next": 187502,
+          "sum": 32873,
+          "visits": 24932
+        },
+        {
+          "branches": {
+            "literal_product": 18746,
+            "seed_bucket": 8062
+          },
+          "first": 187502,
+          "next": 188526,
+          "sum": 42518,
+          "visits": 26808
+        },
+        {
+          "branches": {
+            "literal_product": 14684,
+            "seed_bucket": 7136
+          },
+          "first": 188526,
+          "next": 189550,
+          "sum": 44282,
+          "visits": 21820
+        },
+        {
+          "branches": {
+            "literal_product": 15823,
+            "seed_bucket": 7342
+          },
+          "first": 189550,
+          "next": 190574,
+          "sum": 22532,
+          "visits": 23165
+        },
+        {
+          "branches": {
+            "literal_product": 22812,
+            "seed_bucket": 10892
+          },
+          "first": 190574,
+          "next": 191598,
+          "sum": 43135,
+          "visits": 33704
+        },
+        {
+          "branches": {
+            "literal_product": 16594,
+            "seed_bucket": 6234
+          },
+          "first": 191598,
+          "next": 192622,
+          "sum": 56712,
+          "visits": 22828
+        },
+        {
+          "branches": {
+            "literal_product": 15171,
+            "seed_bucket": 6268
+          },
+          "first": 192622,
+          "next": 193646,
+          "sum": 56477,
+          "visits": 21439
+        },
+        {
+          "branches": {
+            "literal_product": 17038,
+            "seed_bucket": 7680
+          },
+          "first": 193646,
+          "next": 194670,
+          "sum": 61888,
+          "visits": 24718
+        },
+        {
+          "branches": {
+            "literal_product": 13833,
+            "seed_bucket": 6406
+          },
+          "first": 194670,
+          "next": 195694,
+          "sum": 24212,
+          "visits": 20239
+        },
+        {
+          "branches": {
+            "literal_product": 15963,
+            "seed_bucket": 6874
+          },
+          "first": 195694,
+          "next": 196718,
+          "sum": 19407,
+          "visits": 22837
+        },
+        {
+          "branches": {
+            "literal_product": 17932,
+            "seed_bucket": 7406
+          },
+          "first": 196718,
+          "next": 197742,
+          "sum": 30695,
+          "visits": 25338
+        },
+        {
+          "branches": {
+            "literal_product": 18738,
+            "seed_bucket": 5916
+          },
+          "first": 197742,
+          "next": 198766,
+          "sum": 65133,
+          "visits": 24654
+        },
+        {
+          "branches": {
+            "literal_product": 18647,
+            "seed_bucket": 8404
+          },
+          "first": 198766,
+          "next": 199790,
+          "sum": 60171,
+          "visits": 27051
+        },
+        {
+          "branches": {
+            "literal_product": 17098,
+            "seed_bucket": 9372
+          },
+          "first": 199790,
+          "next": 200814,
+          "sum": 60701,
+          "visits": 26470
+        },
+        {
+          "branches": {
+            "literal_product": 16904,
+            "seed_bucket": 8098
+          },
+          "first": 200814,
+          "next": 201838,
+          "sum": 55278,
+          "visits": 25002
+        },
+        {
+          "branches": {
+            "literal_product": 17942,
+            "seed_bucket": 7114
+          },
+          "first": 201838,
+          "next": 202862,
+          "sum": 9195,
+          "visits": 25056
+        },
+        {
+          "branches": {
+            "literal_product": 18932,
+            "seed_bucket": 9286
+          },
+          "first": 202862,
+          "next": 203886,
+          "sum": 54701,
+          "visits": 28218
+        },
+        {
+          "branches": {
+            "literal_product": 14430,
+            "seed_bucket": 4874
+          },
+          "first": 203886,
+          "next": 204910,
+          "sum": 32832,
+          "visits": 19304
+        },
+        {
+          "branches": {
+            "literal_product": 14160,
+            "seed_bucket": 7736
+          },
+          "first": 204910,
+          "next": 205934,
+          "sum": 48522,
+          "visits": 21896
+        },
+        {
+          "branches": {
+            "literal_product": 13214,
+            "seed_bucket": 6168
+          },
+          "first": 205934,
+          "next": 206958,
+          "sum": 42186,
+          "visits": 19382
+        },
+        {
+          "branches": {
+            "literal_product": 12859,
+            "seed_bucket": 6500
+          },
+          "first": 206958,
+          "next": 207982,
+          "sum": 62170,
+          "visits": 19359
+        },
+        {
+          "branches": {
+            "literal_product": 16602,
+            "seed_bucket": 7842
+          },
+          "first": 207982,
+          "next": 209006,
+          "sum": 63195,
+          "visits": 24444
+        },
+        {
+          "branches": {
+            "literal_product": 14982,
+            "seed_bucket": 6800
+          },
+          "first": 209006,
+          "next": 210030,
+          "sum": 19914,
+          "visits": 21782
+        },
+        {
+          "branches": {
+            "literal_product": 15400,
+            "seed_bucket": 6812
+          },
+          "first": 210030,
+          "next": 211054,
+          "sum": 65034,
+          "visits": 22212
+        },
+        {
+          "branches": {
+            "literal_product": 18253,
+            "seed_bucket": 8938
+          },
+          "first": 211054,
+          "next": 212078,
+          "sum": 43145,
+          "visits": 27191
+        },
+        {
+          "branches": {
+            "literal_product": 17144,
+            "seed_bucket": 5338
+          },
+          "first": 212078,
+          "next": 213102,
+          "sum": 7686,
+          "visits": 22482
+        },
+        {
+          "branches": {
+            "literal_product": 17980,
+            "seed_bucket": 10432
+          },
+          "first": 213102,
+          "next": 214126,
+          "sum": 46435,
+          "visits": 28412
+        },
+        {
+          "branches": {
+            "literal_product": 14414,
+            "seed_bucket": 2752
+          },
+          "first": 214126,
+          "next": 215150,
+          "sum": 13417,
+          "visits": 17166
+        },
+        {
+          "branches": {
+            "literal_product": 12102,
+            "seed_bucket": 8292
+          },
+          "first": 215150,
+          "next": 216174,
+          "sum": 12580,
+          "visits": 20394
+        },
+        {
+          "branches": {
+            "literal_product": 18936,
+            "seed_bucket": 7310
+          },
+          "first": 216174,
+          "next": 217198,
+          "sum": 12948,
+          "visits": 26246
+        },
+        {
+          "branches": {
+            "literal_product": 17621,
+            "seed_bucket": 9394
+          },
+          "first": 217198,
+          "next": 218222,
+          "sum": 24150,
+          "visits": 27015
+        },
+        {
+          "branches": {
+            "literal_product": 16612,
+            "seed_bucket": 9146
+          },
+          "first": 218222,
+          "next": 219246,
+          "sum": 6829,
+          "visits": 25758
+        },
+        {
+          "branches": {
+            "literal_product": 15100,
+            "seed_bucket": 8034
+          },
+          "first": 219246,
+          "next": 220270,
+          "sum": 33950,
+          "visits": 23134
+        },
+        {
+          "branches": {
+            "literal_product": 15593,
+            "seed_bucket": 6566
+          },
+          "first": 220270,
+          "next": 221294,
+          "sum": 35778,
+          "visits": 22159
+        },
+        {
+          "branches": {
+            "literal_product": 14849,
+            "seed_bucket": 4008
+          },
+          "first": 221294,
+          "next": 222318,
+          "sum": 23490,
+          "visits": 18857
+        },
+        {
+          "branches": {
+            "literal_product": 13616,
+            "seed_bucket": 6812
+          },
+          "first": 222318,
+          "next": 223342,
+          "sum": 23340,
+          "visits": 20428
+        },
+        {
+          "branches": {
+            "literal_product": 14172,
+            "seed_bucket": 8834
+          },
+          "first": 223342,
+          "next": 224366,
+          "sum": 3889,
+          "visits": 23006
+        },
+        {
+          "branches": {
+            "literal_product": 18515,
+            "seed_bucket": 7098
+          },
+          "first": 224366,
+          "next": 225390,
+          "sum": 21059,
+          "visits": 25613
+        },
+        {
+          "branches": {
+            "literal_product": 19883,
+            "seed_bucket": 2286
+          },
+          "first": 225390,
+          "next": 226414,
+          "sum": 39776,
+          "visits": 22169
+        },
+        {
+          "branches": {
+            "literal_product": 16996,
+            "seed_bucket": 7234
+          },
+          "first": 226414,
+          "next": 227438,
+          "sum": 30902,
+          "visits": 24230
+        },
+        {
+          "branches": {
+            "literal_product": 15180,
+            "seed_bucket": 9116
+          },
+          "first": 227438,
+          "next": 228462,
+          "sum": 30549,
+          "visits": 24296
+        },
+        {
+          "branches": {
+            "literal_product": 16844,
+            "seed_bucket": 9524
+          },
+          "first": 228462,
+          "next": 229486,
+          "sum": 7522,
+          "visits": 26368
+        },
+        {
+          "branches": {
+            "literal_product": 15212,
+            "seed_bucket": 10924
+          },
+          "first": 229486,
+          "next": 230510,
+          "sum": 11471,
+          "visits": 26136
+        },
+        {
+          "branches": {
+            "literal_product": 14364,
+            "seed_bucket": 11296
+          },
+          "first": 230510,
+          "next": 231534,
+          "sum": 33965,
+          "visits": 25660
+        },
+        {
+          "branches": {
+            "literal_product": 20196,
+            "seed_bucket": 11380
+          },
+          "first": 231534,
+          "next": 232558,
+          "sum": 5496,
+          "visits": 31576
+        },
+        {
+          "branches": {
+            "literal_product": 21753,
+            "seed_bucket": 10720
+          },
+          "first": 232558,
+          "next": 233582,
+          "sum": 5124,
+          "visits": 32473
+        },
+        {
+          "branches": {
+            "literal_product": 19598,
+            "seed_bucket": 4296
+          },
+          "first": 233582,
+          "next": 234606,
+          "sum": 1941,
+          "visits": 23894
+        },
+        {
+          "branches": {
+            "literal_product": 22060,
+            "seed_bucket": 13352
+          },
+          "first": 234606,
+          "next": 235630,
+          "sum": 35671,
+          "visits": 35412
+        },
+        {
+          "branches": {
+            "literal_product": 18404,
+            "seed_bucket": 1536
+          },
+          "first": 235630,
+          "next": 236654,
+          "sum": 9064,
+          "visits": 19940
+        },
+        {
+          "branches": {
+            "literal_product": 24033,
+            "seed_bucket": 13654
+          },
+          "first": 236654,
+          "next": 237678,
+          "sum": 33904,
+          "visits": 37687
+        },
+        {
+          "branches": {
+            "literal_product": 19221,
+            "seed_bucket": 7822
+          },
+          "first": 237678,
+          "next": 238702,
+          "sum": 57453,
+          "visits": 27043
+        },
+        {
+          "branches": {
+            "literal_product": 20600,
+            "seed_bucket": 12960
+          },
+          "first": 238702,
+          "next": 239726,
+          "sum": 3180,
+          "visits": 33560
+        },
+        {
+          "branches": {
+            "literal_product": 21290,
+            "seed_bucket": 10682
+          },
+          "first": 239726,
+          "next": 240750,
+          "sum": 61185,
+          "visits": 31972
+        },
+        {
+          "branches": {
+            "literal_product": 23319,
+            "seed_bucket": 10588
+          },
+          "first": 240750,
+          "next": 241774,
+          "sum": 18470,
+          "visits": 33907
+        },
+        {
+          "branches": {
+            "literal_product": 19549,
+            "seed_bucket": 6586
+          },
+          "first": 241774,
+          "next": 242798,
+          "sum": 27056,
+          "visits": 26135
+        },
+        {
+          "branches": {
+            "literal_product": 19706,
+            "seed_bucket": 8776
+          },
+          "first": 242798,
+          "next": 243822,
+          "sum": 65429,
+          "visits": 28482
+        },
+        {
+          "branches": {
+            "literal_product": 22620,
+            "seed_bucket": 9936
+          },
+          "first": 243822,
+          "next": 244846,
+          "sum": 21199,
+          "visits": 32556
+        },
+        {
+          "branches": {
+            "literal_product": 18366,
+            "seed_bucket": 8700
+          },
+          "first": 244846,
+          "next": 245870,
+          "sum": 53229,
+          "visits": 27066
+        },
+        {
+          "branches": {
+            "literal_product": 18630,
+            "seed_bucket": 8994
+          },
+          "first": 245870,
+          "next": 246894,
+          "sum": 58926,
+          "visits": 27624
+        },
+        {
+          "branches": {
+            "literal_product": 19304,
+            "seed_bucket": 7864
+          },
+          "first": 246894,
+          "next": 247918,
+          "sum": 40194,
+          "visits": 27168
+        },
+        {
+          "branches": {
+            "literal_product": 25700,
+            "seed_bucket": 14954
+          },
+          "first": 247918,
+          "next": 248942,
+          "sum": 28956,
+          "visits": 40654
+        },
+        {
+          "branches": {
+            "literal_product": 19776,
+            "seed_bucket": 8480
+          },
+          "first": 248942,
+          "next": 249966,
+          "sum": 58487,
+          "visits": 28256
+        },
+        {
+          "branches": {
+            "literal_product": 21641,
+            "seed_bucket": 11940
+          },
+          "first": 249966,
+          "next": 250990,
+          "sum": 43634,
+          "visits": 33581
+        },
+        {
+          "branches": {
+            "literal_product": 19250,
+            "seed_bucket": 9190
+          },
+          "first": 250990,
+          "next": 252014,
+          "sum": 33528,
+          "visits": 28440
+        },
+        {
+          "branches": {
+            "literal_product": 27480,
+            "seed_bucket": 12890
+          },
+          "first": 252014,
+          "next": 253038,
+          "sum": 12424,
+          "visits": 40370
+        },
+        {
+          "branches": {
+            "literal_product": 17846,
+            "seed_bucket": 8778
+          },
+          "first": 253038,
+          "next": 254062,
+          "sum": 13291,
+          "visits": 26624
+        },
+        {
+          "branches": {
+            "literal_product": 20554,
+            "seed_bucket": 7802
+          },
+          "first": 254062,
+          "next": 255086,
+          "sum": 60378,
+          "visits": 28356
+        },
+        {
+          "branches": {
+            "literal_product": 20723,
+            "seed_bucket": 9272
+          },
+          "first": 255086,
+          "next": 256110,
+          "sum": 53075,
+          "visits": 29995
+        },
+        {
+          "branches": {
+            "literal_product": 22974,
+            "seed_bucket": 10244
+          },
+          "first": 256110,
+          "next": 257134,
+          "sum": 42219,
+          "visits": 33218
+        },
+        {
+          "branches": {
+            "literal_product": 18349,
+            "seed_bucket": 7716
+          },
+          "first": 257134,
+          "next": 258158,
+          "sum": 26206,
+          "visits": 26065
+        },
+        {
+          "branches": {
+            "literal_product": 18377,
+            "seed_bucket": 6166
+          },
+          "first": 258158,
+          "next": 259182,
+          "sum": 3946,
+          "visits": 24543
+        },
+        {
+          "branches": {
+            "literal_product": 15292,
+            "seed_bucket": 470
+          },
+          "first": 259182,
+          "next": 260206,
+          "sum": 37644,
+          "visits": 15762
+        },
+        {
+          "branches": {
+            "literal_product": 15156,
+            "seed_bucket": 1442
+          },
+          "first": 260206,
+          "next": 261230,
+          "sum": 27857,
+          "visits": 16598
+        },
+        {
+          "branches": {
+            "literal_product": 15662,
+            "seed_bucket": 630
+          },
+          "first": 261230,
+          "next": 262254,
+          "sum": 17298,
+          "visits": 16292
+        },
+        {
+          "branches": {
+            "literal_product": 17182,
+            "seed_bucket": 1522
+          },
+          "first": 262254,
+          "next": 263278,
+          "sum": 23372,
+          "visits": 18704
+        },
+        {
+          "branches": {
+            "literal_product": 15346,
+            "seed_bucket": 1136
+          },
+          "first": 263278,
+          "next": 264302,
+          "sum": 2611,
+          "visits": 16482
+        },
+        {
+          "branches": {
+            "literal_product": 14790,
+            "seed_bucket": 722
+          },
+          "first": 264302,
+          "next": 265326,
+          "sum": 32510,
+          "visits": 15512
+        },
+        {
+          "branches": {
+            "literal_product": 15702,
+            "seed_bucket": 1848
+          },
+          "first": 265326,
+          "next": 266350,
+          "sum": 15006,
+          "visits": 17550
+        },
+        {
+          "branches": {
+            "literal_product": 16802,
+            "seed_bucket": 736
+          },
+          "first": 266350,
+          "next": 267374,
+          "sum": 15384,
+          "visits": 17538
+        },
+        {
+          "branches": {
+            "literal_product": 18654,
+            "seed_bucket": 1616
+          },
+          "first": 267374,
+          "next": 268398,
+          "sum": 49081,
+          "visits": 20270
+        },
+        {
+          "branches": {
+            "literal_product": 11692,
+            "seed_bucket": 1044
+          },
+          "first": 268398,
+          "next": 269422,
+          "sum": 32148,
+          "visits": 12736
+        },
+        {
+          "branches": {
+            "literal_product": 13938,
+            "seed_bucket": 654
+          },
+          "first": 269422,
+          "next": 270446,
+          "sum": 55366,
+          "visits": 14592
+        },
+        {
+          "branches": {
+            "literal_product": 12402,
+            "seed_bucket": 1038
+          },
+          "first": 270446,
+          "next": 271470,
+          "sum": 13176,
+          "visits": 13440
+        },
+        {
+          "branches": {
+            "literal_product": 14544,
+            "seed_bucket": 1616
+          },
+          "first": 271470,
+          "next": 272494,
+          "sum": 39837,
+          "visits": 16160
+        },
+        {
+          "branches": {
+            "literal_product": 15026,
+            "seed_bucket": 884
+          },
+          "first": 272494,
+          "next": 273518,
+          "sum": 404,
+          "visits": 15910
+        },
+        {
+          "branches": {
+            "literal_product": 13942,
+            "seed_bucket": 1220
+          },
+          "first": 273518,
+          "next": 274542,
+          "sum": 39754,
+          "visits": 15162
+        },
+        {
+          "branches": {
+            "literal_product": 15942,
+            "seed_bucket": 1622
+          },
+          "first": 274542,
+          "next": 275566,
+          "sum": 14023,
+          "visits": 17564
+        },
+        {
+          "branches": {
+            "literal_product": 13950,
+            "seed_bucket": 674
+          },
+          "first": 275566,
+          "next": 276590,
+          "sum": 45760,
+          "visits": 14624
+        },
+        {
+          "branches": {
+            "literal_product": 14862,
+            "seed_bucket": 1114
+          },
+          "first": 276590,
+          "next": 277614,
+          "sum": 7956,
+          "visits": 15976
+        },
+        {
+          "branches": {
+            "literal_product": 13210,
+            "seed_bucket": 1150
+          },
+          "first": 277614,
+          "next": 278638,
+          "sum": 53612,
+          "visits": 14360
+        },
+        {
+          "branches": {
+            "literal_product": 16840,
+            "seed_bucket": 474
+          },
+          "first": 278638,
+          "next": 279662,
+          "sum": 7727,
+          "visits": 17314
+        },
+        {
+          "branches": {
+            "literal_product": 15020,
+            "seed_bucket": 1320
+          },
+          "first": 279662,
+          "next": 280686,
+          "sum": 42623,
+          "visits": 16340
+        },
+        {
+          "branches": {
+            "literal_product": 18038,
+            "seed_bucket": 1572
+          },
+          "first": 280686,
+          "next": 281710,
+          "sum": 1134,
+          "visits": 19610
+        },
+        {
+          "branches": {
+            "literal_product": 23296,
+            "seed_bucket": 1480
+          },
+          "first": 281710,
+          "next": 282734,
+          "sum": 58009,
+          "visits": 24776
+        },
+        {
+          "branches": {
+            "literal_product": 24838,
+            "seed_bucket": 768
+          },
+          "first": 282734,
+          "next": 283758,
+          "sum": 19253,
+          "visits": 25606
+        },
+        {
+          "branches": {
+            "literal_product": 24600,
+            "seed_bucket": 1620
+          },
+          "first": 283758,
+          "next": 284782,
+          "sum": 37966,
+          "visits": 26220
+        },
+        {
+          "branches": {
+            "literal_product": 22286,
+            "seed_bucket": 814
+          },
+          "first": 284782,
+          "next": 285806,
+          "sum": 49595,
+          "visits": 23100
+        },
+        {
+          "branches": {
+            "literal_product": 26218,
+            "seed_bucket": 1750
+          },
+          "first": 285806,
+          "next": 286830,
+          "sum": 63724,
+          "visits": 27968
+        },
+        {
+          "branches": {
+            "literal_product": 24990,
+            "seed_bucket": 1224
+          },
+          "first": 286830,
+          "next": 287854,
+          "sum": 57630,
+          "visits": 26214
+        },
+        {
+          "branches": {
+            "literal_product": 21374,
+            "seed_bucket": 2788
+          },
+          "first": 287854,
+          "next": 288878,
+          "sum": 20320,
+          "visits": 24162
+        },
+        {
+          "branches": {
+            "literal_product": 3526,
+            "seed_bucket": 528
+          },
+          "first": 288878,
+          "next": 289014,
+          "sum": 56366,
+          "visits": 4054
+        }
+      ],
+      "elapsed_s": 8.098144000046887,
+      "key": null,
+      "next": 289014,
+      "price": "669ce1d37ca5f4bb15b9fd4ed5c7d6673011ea2791fa9929b186fc4b4a8273af",
+      "range": {
+        "first": 145518,
+        "first_key": [
+          2,
+          9,
+          190,
+          37,
+          219
+        ],
+        "next": 289014,
+        "next_key": null,
+        "visits": 3569762
+      },
+      "scalar": 655,
+      "selection": "aaab18c0596828d4f14f64eb8d4b69a9f324a18955501243802f31842ace54eb",
+      "state": "sealed",
+      "visits": 3569762
+    }
+  ],
+  "witness": {
+    "audit": "79b2cbbbc58647d8dee2aff3a53eb598842361f49a995bfc744f3e81f77c99f9",
+    "candidates": [
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          116,
+          46,
+          32703
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          120,
+          30,
+          32703
+        ],
+        "value": "128"
+      }
+    ],
+    "common": "79388ceece1d5d5ccec7ece60d535751664d7433a72f1f01441dd39fab5b8f0e",
+    "construction": "d(k) of the alternating metric graph B_a L_I T_J J_mn acting on a compact projected active vacuum. Only the radical contraction contributes on r=1; r>=2 is absent. Exact elimination uses the same admitted scalar-active covariants as the previous cochain witnesses.",
+    "edge_order": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "elim": [
+      [
+        2,
+        "-2",
+        [
+          "old",
+          "84",
+          [
+            [
+              0,
+              14
+            ],
+            [
+              6,
+              15
+            ],
+            [
+              7,
+              14
+            ]
+          ]
+        ]
+      ],
+      [
+        11,
+        "-1",
+        [
+          "L12 exact witness",
+          "e6d2c5e731dcfe6ee2db32ab8ddba884846455b233e5a3b07c2f2aa0c2fb2502"
+        ]
+      ]
+    ],
+    "generators": 9216,
+    "old_values": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "previous_witness": "e6d2c5e731dcfe6ee2db32ab8ddba884846455b233e5a3b07c2f2aa0c2fb2502",
+    "prior": "887da71c8ac9aa23098bd2b0bb0f92185708fcd33b6228a63242ab5197bbd71c",
+    "radial9": "92f36d1ba13cdba4f2b59a7117a56c81faee5d491ce8e63e91436b15116c5765",
+    "rank_old": 10,
+    "recipe": [
+      0,
+      2,
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "84"
+    ],
+    "retained": [
+      [
+        3,
+        192,
+        24,
+        65535
+      ],
+      [
+        2,
+        192,
+        22,
+        65534
+      ],
+      [
+        1,
+        192,
+        63,
+        32703
+      ],
+      [
+        1,
+        193,
+        62,
+        49023
+      ],
+      [
+        1,
+        0,
+        255,
+        49150
+      ],
+      [
+        1,
+        0,
+        255,
+        65215
+      ],
+      [
+        1,
+        1,
+        254,
+        65215
+      ],
+      [
+        1,
+        3,
+        252,
+        65215
+      ],
+      [
+        1,
+        3,
+        252,
+        61435
+      ],
+      [
+        1,
+        18,
+        222,
+        64495
+      ],
+      [
+        1,
+        1,
+        254,
+        61435
+      ],
+      [
+        1,
+        108,
+        24,
+        65439
+      ]
+    ],
+    "scope": "Exact witness only. Neither structural raw-support screen nor witness value reads any selected physical scalar.",
+    "support_screen": [
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          116,
+          46,
+          32703
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          120,
+          30,
+          32703
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          120,
+          45,
+          32703
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          180,
+          30,
+          49023
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          180,
+          45,
+          49023
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          184,
+          29,
+          49023
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          204,
+          51,
+          32703
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          204,
+          51,
+          49023
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          210,
+          30,
+          32703
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          210,
+          45,
+          32703
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          216,
+          6,
+          65391
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          216,
+          27,
+          32703
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          216,
+          27,
+          49023
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          216,
+          33,
+          65463
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          216,
+          39,
+          32703
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          216,
+          39,
+          49023
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          216,
+          45,
+          32751
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          216,
+          45,
+          57279
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          216,
+          46,
+          49135
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          222,
+          0,
+          65391
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          222,
+          18,
+          32703
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          222,
+          36,
+          32751
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          225,
+          30,
+          49023
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          225,
+          30,
+          49150
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          225,
+          45,
+          49023
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          225,
+          45,
+          49150
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          228,
+          9,
+          65439
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          228,
+          18,
+          65403
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          228,
+          27,
+          32703
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          228,
+          27,
+          49023
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          228,
+          29,
+          32735
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          228,
+          30,
+          49119
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          228,
+          30,
+          61311
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          228,
+          39,
+          32703
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          228,
+          39,
+          49023
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          237,
+          0,
+          65439
+        ],
+        "value": "512"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          237,
+          24,
+          49119
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          237,
+          33,
+          49023
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          237,
+          33,
+          49150
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          240,
+          15,
+          32703
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          240,
+          15,
+          49023
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          246,
+          0,
+          65403
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          246,
+          6,
+          32703
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          246,
+          24,
+          32763
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          249,
+          0,
+          65463
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          249,
+          9,
+          49023
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          249,
+          9,
+          49150
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 0,
+        "raw3": 6,
+        "site": [
+          1,
+          249,
+          36,
+          49143
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          116,
+          46,
+          49023
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          116,
+          46,
+          49150
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          120,
+          30,
+          49023
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          120,
+          30,
+          49150
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          120,
+          45,
+          49023
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          120,
+          45,
+          49150
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          180,
+          30,
+          32703
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          180,
+          30,
+          49150
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          180,
+          45,
+          32703
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          180,
+          45,
+          49150
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          184,
+          29,
+          32703
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          184,
+          29,
+          49150
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          197,
+          40,
+          65391
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          197,
+          40,
+          65439
+        ],
+        "value": "512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          197,
+          40,
+          65518
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          198,
+          24,
+          65391
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          198,
+          24,
+          65439
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          201,
+          36,
+          65391
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          201,
+          36,
+          65439
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          201,
+          36,
+          65518
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          202,
+          20,
+          65391
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          202,
+          20,
+          65439
+        ],
+        "value": "512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          204,
+          18,
+          65391
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          204,
+          18,
+          65439
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          204,
+          33,
+          65391
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          204,
+          33,
+          65439
+        ],
+        "value": "512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          204,
+          51,
+          49150
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          209,
+          40,
+          65403
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          209,
+          40,
+          65463
+        ],
+        "value": "512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          209,
+          40,
+          65530
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          210,
+          30,
+          49023
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          210,
+          36,
+          65403
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          210,
+          36,
+          65463
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          210,
+          45,
+          49023
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          216,
+          6,
+          65439
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          216,
+          6,
+          65518
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          216,
+          27,
+          49150
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          216,
+          33,
+          65403
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          216,
+          39,
+          49150
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          216,
+          45,
+          49119
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          216,
+          45,
+          61311
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          216,
+          46,
+          61375
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          222,
+          0,
+          65439
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          222,
+          0,
+          65518
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          222,
+          18,
+          49023
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          222,
+          36,
+          57279
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          222,
+          36,
+          61311
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          222,
+          40,
+          49135
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          222,
+          40,
+          61375
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          225,
+          24,
+          65403
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          225,
+          24,
+          65463
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          225,
+          24,
+          65530
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          225,
+          30,
+          32703
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          225,
+          45,
+          32703
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          226,
+          20,
+          65403
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          226,
+          20,
+          65463
+        ],
+        "value": "512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          228,
+          9,
+          65391
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          228,
+          18,
+          65463
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          228,
+          18,
+          65530
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          228,
+          27,
+          49150
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          228,
+          29,
+          57215
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          228,
+          30,
+          32751
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          228,
+          30,
+          57279
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          228,
+          30,
+          61438
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          228,
+          39,
+          49150
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          237,
+          0,
+          65391
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          237,
+          0,
+          65518
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          237,
+          20,
+          32735
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          237,
+          20,
+          57215
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          237,
+          20,
+          57342
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          237,
+          24,
+          57279
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          237,
+          24,
+          61311
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          237,
+          24,
+          61438
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          237,
+          33,
+          32703
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          6,
+          65403
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          6,
+          65463
+        ],
+        "value": "512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          9,
+          65403
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          9,
+          65463
+        ],
+        "value": "-512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          15,
+          49150
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          29,
+          32759
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          29,
+          63359
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          30,
+          32763
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          30,
+          49143
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          30,
+          63423
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          30,
+          64383
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          45,
+          32763
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          45,
+          49143
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          45,
+          63423
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          45,
+          64383
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          46,
+          49147
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          240,
+          46,
+          64447
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          246,
+          0,
+          65463
+        ],
+        "value": "512"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          246,
+          0,
+          65530
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          246,
+          6,
+          49023
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          246,
+          24,
+          63423
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          246,
+          24,
+          64383
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          246,
+          40,
+          49147
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          246,
+          40,
+          64447
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          249,
+          0,
+          65403
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          249,
+          0,
+          65530
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          249,
+          9,
+          32703
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          249,
+          20,
+          32759
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          249,
+          20,
+          63359
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          249,
+          20,
+          63486
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          249,
+          36,
+          63423
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          249,
+          36,
+          64383
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 1,
+        "raw3": 22,
+        "site": [
+          1,
+          249,
+          36,
+          64510
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          198,
+          24,
+          65518
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          202,
+          20,
+          65518
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          204,
+          18,
+          65518
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          204,
+          33,
+          65518
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          210,
+          30,
+          49150
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          210,
+          36,
+          65530
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          210,
+          45,
+          49150
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          216,
+          33,
+          65530
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          216,
+          45,
+          61438
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          222,
+          18,
+          49150
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          222,
+          36,
+          49119
+        ],
+        "value": "128"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          222,
+          36,
+          61438
+        ],
+        "value": "-64"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          226,
+          20,
+          65530
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          228,
+          9,
+          65518
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          228,
+          29,
+          57342
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          237,
+          24,
+          32751
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          240,
+          6,
+          65530
+        ],
+        "value": "256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          240,
+          9,
+          65530
+        ],
+        "value": "-256"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          240,
+          29,
+          63486
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          240,
+          30,
+          64510
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          240,
+          45,
+          64510
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          246,
+          6,
+          49150
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          246,
+          24,
+          49143
+        ],
+        "value": "-128"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          246,
+          24,
+          64510
+        ],
+        "value": "64"
+      },
+      {
+        "raw1": 6,
+        "raw3": 62,
+        "site": [
+          1,
+          249,
+          36,
+          32763
+        ],
+        "value": "128"
+      }
+    ],
+    "terms": [
+      [
+        "84",
+        "1",
+        [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              [
+                [
+                  0,
+                  10
+                ],
+                "-32"
+              ],
+              [
+                [
+                  2,
+                  15
+                ],
+                "-64"
+              ],
+              [
+                [
+                  3,
+                  14
+                ],
+                "-64"
+              ],
+              [
+                [
+                  6,
+                  11
+                ],
+                "64"
+              ],
+              [
+                [
+                  7,
+                  10
+                ],
+                "32"
+              ]
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              [
+                [
+                  0,
+                  12
+                ],
+                "32"
+              ],
+              [
+                [
+                  4,
+                  15
+                ],
+                "64"
+              ],
+              [
+                [
+                  5,
+                  14
+                ],
+                "64"
+              ],
+              [
+                [
+                  6,
+                  13
+                ],
+                "-64"
+              ],
+              [
+                [
+                  7,
+                  12
+                ],
+                "-32"
+              ]
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                "-64"
+              ],
+              [
+                [
+                  2,
+                  7
+                ],
+                "-64"
+              ],
+              [
+                [
+                  3,
+                  6
+                ],
+                "128"
+              ]
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              [
+                [
+                  0,
+                  4
+                ],
+                "64"
+              ],
+              [
+                [
+                  4,
+                  7
+                ],
+                "64"
+              ],
+              [
+                [
+                  5,
+                  6
+                ],
+                "-128"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              [
+                [
+                  0,
+                  8
+                ],
+                "-64"
+              ],
+              [
+                [
+                  0,
+                  15
+                ],
+                "-64"
+              ],
+              [
+                [
+                  1,
+                  14
+                ],
+                "128"
+              ],
+              [
+                [
+                  6,
+                  9
+                ],
+                "-128"
+              ],
+              [
+                [
+                  7,
+                  8
+                ],
+                "64"
+              ],
+              [
+                [
+                  7,
+                  15
+                ],
+                "64"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              [
+                [
+                  2,
+                  14
+                ],
+                "-128"
+              ],
+              [
+                [
+                  6,
+                  10
+                ],
+                "128"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              7
+            ],
+            [
+              [
+                [
+                  10,
+                  15
+                ],
+                "-128"
+              ],
+              [
+                [
+                  11,
+                  14
+                ],
+                "128"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              [
+                [
+                  0,
+                  14
+                ],
+                "-64"
+              ],
+              [
+                [
+                  6,
+                  15
+                ],
+                "-128"
+              ],
+              [
+                [
+                  7,
+                  14
+                ],
+                "64"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              10
+            ],
+            [
+              [
+                [
+                  0,
+                  11
+                ],
+                "64"
+              ],
+              [
+                [
+                  3,
+                  15
+                ],
+                "128"
+              ],
+              [
+                [
+                  7,
+                  11
+                ],
+                "-64"
+              ]
+            ]
+          ],
+          [
+            [
+              4,
+              5
+            ],
+            [
+              [
+                [
+                  4,
+                  14
+                ],
+                "128"
+              ],
+              [
+                [
+                  6,
+                  12
+                ],
+                "-128"
+              ]
+            ]
+          ],
+          [
+            [
+              4,
+              7
+            ],
+            [
+              [
+                [
+                  12,
+                  15
+                ],
+                "128"
+              ],
+              [
+                [
+                  13,
+                  14
+                ],
+                "-128"
+              ]
+            ]
+          ],
+          [
+            [
+              4,
+              9
+            ],
+            [
+              [
+                [
+                  0,
+                  14
+                ],
+                "-64"
+              ],
+              [
+                [
+                  6,
+                  15
+                ],
+                "-128"
+              ],
+              [
+                [
+                  7,
+                  14
+                ],
+                "64"
+              ]
+            ]
+          ],
+          [
+            [
+              4,
+              10
+            ],
+            [
+              [
+                [
+                  0,
+                  13
+                ],
+                "-64"
+              ],
+              [
+                [
+                  5,
+                  15
+                ],
+                "-128"
+              ],
+              [
+                [
+                  7,
+                  13
+                ],
+                "64"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "84",
+        "2",
+        [
+          [
+            [],
+            [
+              [
+                [
+                  0,
+                  14
+                ],
+                "-128"
+              ],
+              [
+                [
+                  6,
+                  15
+                ],
+                "-256"
+              ],
+              [
+                [
+                  7,
+                  14
+                ],
+                "128"
+              ]
+            ]
+          ]
+        ]
+      ],
+      [
+        "44",
+        "1",
+        [
+          [
+            [
+              0,
+              3
+            ],
+            [
+              [
+                [
+                  0,
+                  10
+                ],
+                "-32"
+              ],
+              [
+                [
+                  2,
+                  15
+                ],
+                "-64"
+              ],
+              [
+                [
+                  3,
+                  14
+                ],
+                "-64"
+              ],
+              [
+                [
+                  6,
+                  11
+                ],
+                "64"
+              ],
+              [
+                [
+                  7,
+                  10
+                ],
+                "32"
+              ]
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ],
+            [
+              [
+                [
+                  0,
+                  12
+                ],
+                "32"
+              ],
+              [
+                [
+                  4,
+                  15
+                ],
+                "64"
+              ],
+              [
+                [
+                  5,
+                  14
+                ],
+                "64"
+              ],
+              [
+                [
+                  6,
+                  13
+                ],
+                "-64"
+              ],
+              [
+                [
+                  7,
+                  12
+                ],
+                "-32"
+              ]
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              [
+                [
+                  0,
+                  2
+                ],
+                "-64"
+              ],
+              [
+                [
+                  2,
+                  7
+                ],
+                "-64"
+              ],
+              [
+                [
+                  3,
+                  6
+                ],
+                "128"
+              ]
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              [
+                [
+                  0,
+                  4
+                ],
+                "64"
+              ],
+              [
+                [
+                  4,
+                  7
+                ],
+                "64"
+              ],
+              [
+                [
+                  5,
+                  6
+                ],
+                "-128"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              4
+            ],
+            [
+              [
+                [
+                  0,
+                  8
+                ],
+                "-64"
+              ],
+              [
+                [
+                  0,
+                  15
+                ],
+                "-64"
+              ],
+              [
+                [
+                  1,
+                  14
+                ],
+                "128"
+              ],
+              [
+                [
+                  6,
+                  9
+                ],
+                "-128"
+              ],
+              [
+                [
+                  7,
+                  8
+                ],
+                "64"
+              ],
+              [
+                [
+                  7,
+                  15
+                ],
+                "64"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              [
+                [
+                  2,
+                  14
+                ],
+                "-128"
+              ],
+              [
+                [
+                  6,
+                  10
+                ],
+                "128"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              7
+            ],
+            [
+              [
+                [
+                  10,
+                  15
+                ],
+                "-128"
+              ],
+              [
+                [
+                  11,
+                  14
+                ],
+                "128"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              [
+                [
+                  0,
+                  14
+                ],
+                "-64"
+              ],
+              [
+                [
+                  6,
+                  15
+                ],
+                "-128"
+              ],
+              [
+                [
+                  7,
+                  14
+                ],
+                "64"
+              ]
+            ]
+          ],
+          [
+            [
+              3,
+              10
+            ],
+            [
+              [
+                [
+                  0,
+                  11
+                ],
+                "64"
+              ],
+              [
+                [
+                  3,
+                  15
+                ],
+                "128"
+              ],
+              [
+                [
+                  7,
+                  11
+                ],
+                "-64"
+              ]
+            ]
+          ],
+          [
+            [
+              4,
+              5
+            ],
+            [
+              [
+                [
+                  4,
+                  14
+                ],
+                "128"
+              ],
+              [
+                [
+                  6,
+                  12
+                ],
+                "-128"
+              ]
+            ]
+          ],
+          [
+            [
+              4,
+              7
+            ],
+            [
+              [
+                [
+                  12,
+                  15
+                ],
+                "128"
+              ],
+              [
+                [
+                  13,
+                  14
+                ],
+                "-128"
+              ]
+            ]
+          ],
+          [
+            [
+              4,
+              9
+            ],
+            [
+              [
+                [
+                  0,
+                  14
+                ],
+                "-64"
+              ],
+              [
+                [
+                  6,
+                  15
+                ],
+                "-128"
+              ],
+              [
+                [
+                  7,
+                  14
+                ],
+                "64"
+              ]
+            ]
+          ],
+          [
+            [
+              4,
+              10
+            ],
+            [
+              [
+                [
+                  0,
+                  13
+                ],
+                "-64"
+              ],
+              [
+                [
+                  5,
+                  15
+                ],
+                "-128"
+              ],
+              [
+                [
+                  7,
+                  13
+                ],
+                "64"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    "tests": 2
+  },
+  "witness_audit": {
+    "candidates": [
+      [
+        [
+          1,
+          116,
+          46,
+          32703
+        ],
+        "-256"
+      ],
+      [
+        [
+          1,
+          120,
+          30,
+          32703
+        ],
+        "128"
+      ]
+    ],
+    "formula": "Radical d(k) of Alt(B_a L T_bi J_c^i)(P84+P44)(vac) plus twice the original cyclic ideal cochain on P84(vac). Exact active and radical contraction, supported in r<=1. Formula checked on twelve old rows and both nominees. No physical scalar.",
+    "old": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "retained": [
+      [
+        3,
+        192,
+        24,
+        65535
+      ],
+      [
+        2,
+        192,
+        22,
+        65534
+      ],
+      [
+        1,
+        192,
+        63,
+        32703
+      ],
+      [
+        1,
+        193,
+        62,
+        49023
+      ],
+      [
+        1,
+        0,
+        255,
+        49150
+      ],
+      [
+        1,
+        0,
+        255,
+        65215
+      ],
+      [
+        1,
+        1,
+        254,
+        65215
+      ],
+      [
+        1,
+        3,
+        252,
+        65215
+      ],
+      [
+        1,
+        3,
+        252,
+        61435
+      ],
+      [
+        1,
+        18,
+        222,
+        64495
+      ],
+      [
+        1,
+        1,
+        254,
+        61435
+      ],
+      [
+        1,
+        108,
+        24,
+        65439
+      ]
+    ],
+    "unsimplified_terms": 3,
+    "witness": "d7b15a0a2e10e5e4635a2bf4c31d8a76b7686a8581895285882770fcb2f4ece7"
+  }
+}

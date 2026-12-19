@@ -1,0 +1,96 @@
+{
+  "direct_9_factorial_canaries": 4,
+  "entries": [
+    {
+      "has_metric_pair": true,
+      "input_radial_state": 127,
+      "nonzero_outputs": [
+        [
+          0,
+          -128
+        ]
+      ],
+      "word": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "has_metric_pair": true,
+      "input_radial_state": 127,
+      "nonzero_outputs": [
+        [
+          3,
+          -32
+        ]
+      ],
+      "word": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        14,
+        15
+      ]
+    },
+    {
+      "has_metric_pair": true,
+      "input_radial_state": 1,
+      "nonzero_outputs": [
+        [
+          0,
+          2
+        ]
+      ],
+      "word": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "has_metric_pair": true,
+      "input_radial_state": 85,
+      "nonzero_outputs": [
+        [
+          171,
+          -8
+        ]
+      ],
+      "word": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        15
+      ]
+    }
+  ],
+  "input_sha256": {
+    "scripts/offshell11/vector_grade14_transverse_scalar_coordinate_charge_dual.py": "2e5a2df8241b00f6baee5d822bb05af5dd7d77f581a1c2c97f1b5a3e8ea7bde3"
+  },
+  "passed": true,
+  "recurrence_identity": "W_n=(1/n) sum_j (-1)^j r_j W_(n-1)(omit j), the exact exterior antisymmetrizer identity",
+  "schema": "p06-selector-n9-radial-wedge-audit-v1",
+  "scope": "Direct nonzero N9 radical-word controls only. Complete N9 source weight rows and selector remain open."
+}

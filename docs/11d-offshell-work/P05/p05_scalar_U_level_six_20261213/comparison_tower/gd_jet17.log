@@ -1,0 +1,20 @@
+start k0 [3, 3, 1, 1] raw 0
+cost 0
+k16 [3, 3, 1, 1] mult 0 columns 0 rank 0
+start k0 [3, 1, 1, 1] raw 1
+cost 0
+k16 [3, 1, 1, 1] mult 1 columns 2 rank 1
+start k1 [3, 3, 1, 1] raw 4
+cost 2
+k15 [3, 3, 1, 1] mult 1 columns 3 rank 2
+start k0 [1, 1, 1, 1] raw 4
+cost 6
+k16 [1, 1, 1, 1] mult 0 columns 3 rank 2
+start k1 [3, 1, 1, 1] raw 14
+cost 28
+k15 [3, 1, 1, 1] mult 2 columns 7 rank 4
+start k1 [1, 1, 1, 1] raw 40
+cost 386
+k15 [1, 1, 1, 1] mult 1 columns 10 rank 5
+k14 [3, 1, 1, 1] mult 4 columns 14 rank 6
+count 17 achieved 6 target 6

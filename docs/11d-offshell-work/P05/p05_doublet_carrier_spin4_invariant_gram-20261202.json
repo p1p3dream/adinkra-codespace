@@ -1,0 +1,164 @@
+{
+  "schema": "p05-six-spin4-invariant-old-odd-gram-v1",
+  "saved_gram_sha256": "b17873923b2b943be41cd80e21b5a87205ada4004582ce7eb680699720a53dcc",
+  "method": "exact compact average by weight-normalized partial trace on each isotype",
+  "input_equations": 36,
+  "infinitesimal_affine_covariance_checks": 216,
+  "compact_ward_generators_checked": 6,
+  "output_equations": 36,
+  "dimensions": [
+    278,
+    278
+  ],
+  "root_scales": [
+    "4",
+    "4"
+  ],
+  "isotypes": [
+    {
+      "type": [
+        1,
+        1
+      ],
+      "copies": 40,
+      "irrep_dimension": 1,
+      "rank": 40,
+      "inertia": [
+        22,
+        18,
+        0
+      ],
+      "rank_on_isotype": 40,
+      "inertia_on_isotype": [
+        22,
+        18,
+        0
+      ],
+      "pivot_chain_sha256": "84bb8c2ccc72f7f5159c0207302c8d8c58fc343c40b65aeeabf41e0126566d43",
+      "weight_basis_norms": [
+        "1"
+      ]
+    },
+    {
+      "type": [
+        1,
+        3
+      ],
+      "copies": 14,
+      "irrep_dimension": 3,
+      "rank": 14,
+      "inertia": [
+        6,
+        8,
+        0
+      ],
+      "rank_on_isotype": 42,
+      "inertia_on_isotype": [
+        18,
+        24,
+        0
+      ],
+      "pivot_chain_sha256": "248e668a2e42dacbb84bf3ec3540a087593d51bd4473e3577708ccfbf10943da",
+      "weight_basis_norms": [
+        "1",
+        "8",
+        "64"
+      ]
+    },
+    {
+      "type": [
+        2,
+        2
+      ],
+      "copies": 34,
+      "irrep_dimension": 4,
+      "rank": 34,
+      "inertia": [
+        13,
+        21,
+        0
+      ],
+      "rank_on_isotype": 136,
+      "inertia_on_isotype": [
+        52,
+        84,
+        0
+      ],
+      "pivot_chain_sha256": "b7c4c21cbef8fe83aebc575bf6645a843a6564db2bfbccd42e77341f9a4ac09c",
+      "weight_basis_norms": [
+        "1",
+        "4",
+        "4",
+        "16"
+      ]
+    },
+    {
+      "type": [
+        3,
+        1
+      ],
+      "copies": 14,
+      "irrep_dimension": 3,
+      "rank": 14,
+      "inertia": [
+        6,
+        8,
+        0
+      ],
+      "rank_on_isotype": 42,
+      "inertia_on_isotype": [
+        18,
+        24,
+        0
+      ],
+      "pivot_chain_sha256": "f5931e76a7eb05ce20151d8f535f28a72bd348c5b0e043deb94f0ebb3d658b3b",
+      "weight_basis_norms": [
+        "1",
+        "8",
+        "64"
+      ]
+    },
+    {
+      "type": [
+        3,
+        3
+      ],
+      "copies": 2,
+      "irrep_dimension": 9,
+      "rank": 2,
+      "inertia": [
+        1,
+        1,
+        0
+      ],
+      "rank_on_isotype": 18,
+      "inertia_on_isotype": [
+        9,
+        9,
+        0
+      ],
+      "pivot_chain_sha256": "cca1a4321e74c3b243c72b6a79526513889298583c9394b0f10c617b5f5ef067",
+      "weight_basis_norms": [
+        "1",
+        "8",
+        "64",
+        "8",
+        "64",
+        "512",
+        "64",
+        "512",
+        "4096"
+      ]
+    }
+  ],
+  "rank": 278,
+  "inertia": [
+    119,
+    159,
+    0
+  ],
+  "matrix_encoding": "JSON list of nonzero (row,column,Q(i) entry) triples, zero-based",
+  "matrix_nonzero": 18152,
+  "matrix_sha256": "542bd47a136d18aa3720ebf71393ac98a276703ba497a663422127cd81922c03",
+  "scope": "restriction pairing on actual D-generated W at pure time only; no P-return covariance, active squares or tilt"
+}

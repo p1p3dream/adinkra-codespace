@@ -1,0 +1,39 @@
+{
+  "deduction": "No nonzero linear combination of only these two source channels annihilates the tested gauge-separator row. Other degree-one A-to-W1408 Hom channels could cancel it.",
+  "exact_determinant": "-25600/3",
+  "gauge_source_cells": 1024,
+  "independent_rows": [
+    {
+      "X_charge": 14,
+      "gauge_spinor": 0,
+      "values": [
+        "-5360/9",
+        "-160/9"
+      ]
+    },
+    {
+      "X_charge": 30,
+      "gauge_spinor": 16,
+      "values": [
+        "1040/9",
+        "160/9"
+      ]
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_hook429_gauge_canary_v2.json": "6ae547955df79350043a54b481e034c09bc262aacc2429f7985f59127018f5e6",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_hook429_quotient_probe_v2.json": "15cdd29fd8ff42aa2f42af7a6d2104858f52c4838af7ef16f0c0ac2905f46db9"
+  },
+  "momentum": "e0 nonnull",
+  "new_charge": 0,
+  "nonzero_gauge_source_cells": 32,
+  "passed": true,
+  "rank": 2,
+  "return_charge": 0,
+  "scope": "Two-source, one-return, one-target-separator necessary gauge test. Not a complete 20D source-Hom no-go or an A-to-A quotient rank result.",
+  "source_channels": [
+    "hook429: P1408(p^i H_{i,ab}epsilon)",
+    "form165-X0: P1408(p^i A_{i,ab}epsilon)"
+  ],
+  "target_separator": "lambda=H429(0;12)-20 form165-X0(0,1,2)"
+}

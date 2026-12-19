@@ -1,0 +1,17 @@
+# The null-rotation gauge class passes the first-normal lift test
+
+**Result.** The actual Cartan gauge cycle \(z_{\rm rot}\) has a regular continuation modulo \(\delta^2\) in the normal direction to the nonzero null cone. Its first-normal image is nonzero as a cochain but exact: the incoming rank is \(34\) both before and after adjoining \(Q'_\ell z_{\rm rot}\), and an explicit \(u\) satisfies \(d_k u=-Q'_\ell z_{\rm rot}\). This does not establish a lift over the full power-series trait or a complete changed gauge.
+
+## Normal and count conventions
+
+Keep \(k\) and the active Clifford corner from the [literal rotation calculation](p05_full32_cartan_null_rotation_obstruction-20261203.md). Choose the opposite null direction \(\ell\) by the archived Clifford word \((6)\) scaled by a half, so its spinor bilinear is supported exclusively on the radical block and \(C\Gamma(\ell)|_{\rm rad}=h_{\rm rad}\) with \(h_{i,15-i}=h_i\) in the checked signs. Write \(Q_{k+\delta\ell}=d_k+\delta Q'_\ell\) in this normalization. On dual radical exterior words the theta derivative is left wedge and theta multiplication is its dual contraction. Thus \(Q'_\ell=-\lambda_{{\rm rad},i} h_{ij}\theta_{{\rm rad},j}\) evaluates as a signed contraction with the same active parity factor as the null radical differential. This increases the radical count by two, from count two at ghost two to count four at ghost three. No active correction is required because the opposite null gamma bilinear has zero active block. Rescaling the normal would rescale the first-order primitive, not the obstruction class.
+
+## Literal parameter and equation
+
+Reconstruct \(z_{\rm rot}\) from the previously sealed gravitational \(w\) and Cartan \(b\) coefficients. Verify the support and all entries of its column in the previous augmented rank-nine minor, and verify \(d_k z_{\rm rot}=0\). The two previous rank tests are not replayed. The new \(Q'_\ell z_{\rm rot}\) has 410 nonzero evaluated coefficients and satisfies \(d_k Q'_\ell z_{\rm rot}=0\). This is the literal first normal of the specified gauge cycle, not a test of a generic representative of the vector isotype.
+
+At the [dense Cartan orbit point](p05_full32_cartan_count5_cohomology-20261203.md), recover the count-four compact vector gauge cochain values from the exact stabilizer equations. Their bidegree dimensions \(20,25,8\) match the independent character counts. By injectivity on the dense orbit and that dimension equality these are genuine global cochains. The exact image has rank 34; appending the evaluated normal does not increase it. The receipt gives all 53 coefficients of \(u\) in this cochain basis, and the checker verifies the whole equation \(d_k u=-Q'_\ell z_{\rm rot}\), not only selected coordinates. The equality at the dense orbit proves the global first-order polynomial identity on the Cartan cone.
+
+For a changed gauge with \(\mathcal A^2=\{a\in A_2:d_B\pi(a)=0\}\), the condition is met modulo \(\delta^2\) by taking Cartan restriction \(z_{\rm rot}+\delta u\). This checks the actual parameter condition at first order only. Higher normal obstructions, a regular all-orders module of such parameters, and the effect of such a gauge on the physical spectrum are not decided.
+
+[Replay checker](../../../scripts/offshell11/p05_full32_cartan_rotation_gauge_first_normal.py) and [exact receipt](p05_full32_cartan_rotation_gauge_first_normal-20261203.json).

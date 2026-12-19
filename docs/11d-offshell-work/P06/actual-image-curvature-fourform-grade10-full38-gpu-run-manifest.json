@@ -1,0 +1,565 @@
+{
+  "columns": 38,
+  "input_sha256": {
+    "cuda/p06_curvature_fourform_longitudinal_membership_grade10_v1.cu": "65b9f48b6764f750bb415cf6182c2b7cd62a883109a89933e17eda54a33881a6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-i64-preflight.json": "808fed0b464515c4b6d095e94615f462c27f2375291daa7d8a0c3ae2af845767",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-payload-readiness-v2.json": "a4df9be86f159faaea228de0daa39b5a82b2cf1b17d0738399a2067291c67c8b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-source-manifest.json": "1c4f616d2a8adcfb00a8ddc73112375a59e91674ab303813498c60b3a83e07b2"
+  },
+  "mode_names": [
+    "normal",
+    "replay",
+    "memcheck",
+    "synccheck"
+  ],
+  "ordered_columns": [
+    {
+      "formal_degree": 20,
+      "index": 0,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column00-first-record-plus1.bin",
+      "mutant_sha256": "a4a7200a55d34457f4300fcba63148a96b79bf5ce6615e08641b36822529082a",
+      "mutated_first_record": {
+        "mask": 33554310,
+        "mutant_value": 0,
+        "original_value": -1
+      },
+      "name": "q1-theta12-00100-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q1-theta12-00100-longitudinal.bin",
+      "payload_sha256": "76f836af6298d244f2fc9ca4082b0ecfd95fc8cb095142afb2552646b8a1492b"
+    },
+    {
+      "formal_degree": 18,
+      "index": 1,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column01-first-record-plus1.bin",
+      "mutant_sha256": "bb6823b186bf1d507c07c7ce5f160680417f1bd67dbc81b41055f8875da949c8",
+      "mutated_first_record": {
+        "mask": 16776966,
+        "mutant_value": -39,
+        "original_value": -40
+      },
+      "name": "q2-theta14-00010-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q2-theta14-00010-copy1-longitudinal.bin",
+      "payload_sha256": "6013bd9a868dfc5676d6f0d3e4c8ba7a4cb5e7a1e33c25d5b855fbfb8f9567a8"
+    },
+    {
+      "formal_degree": 18,
+      "index": 2,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column02-first-record-plus1.bin",
+      "mutant_sha256": "833f22d639a5ebbd4ef1e3cbc4ab2e9646c5867617a1a8c2df6d3dd6ad7f851f",
+      "mutated_first_record": {
+        "mask": 16776966,
+        "mutant_value": 2,
+        "original_value": 1
+      },
+      "name": "q2-theta14-00010-s0-copy2",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q2-theta14-00010-copy2-longitudinal.bin",
+      "payload_sha256": "f35fde38339a01c5e99052eab860483052b73feef2e7e24bf3f55a4e4c3fed2d"
+    },
+    {
+      "formal_degree": 18,
+      "index": 3,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column03-first-record-plus1.bin",
+      "mutant_sha256": "41b14dac5516c12738529c40d707b73d9f63d0e59b553544187c067b8a600cfc",
+      "mutated_first_record": {
+        "mask": 16776966,
+        "mutant_value": -119,
+        "original_value": -120
+      },
+      "name": "q2-theta14-10100-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q2-theta14-10100-longitudinal.bin",
+      "payload_sha256": "5634939cbac910ddbf154b642bb4a8d901cc36f5f54afd34c1ea0dd179c4b8a7"
+    },
+    {
+      "formal_degree": 16,
+      "index": 4,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column04-first-record-plus1.bin",
+      "mutant_sha256": "3cfd054cce92f50dd878abecc351c533134b60d43917f7960245b99770480f9f",
+      "mutated_first_record": {
+        "mask": 8355720,
+        "mutant_value": 25,
+        "original_value": 24
+      },
+      "name": "q3-theta16-10010-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q3-theta16-10010-longitudinal.bin",
+      "payload_sha256": "8bfd9b26efd201d9311b6e2ae6917379d2beb9e2d70741f5329cb67671a57ab7"
+    },
+    {
+      "formal_degree": 16,
+      "index": 5,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column05-first-record-plus1.bin",
+      "mutant_sha256": "05d8d300fdabdba9b4e4c739e3842ae8cd9457a10a9a0b37b58e54594eeaf373",
+      "mutated_first_record": {
+        "mask": 8372040,
+        "mutant_value": 40,
+        "original_value": 39
+      },
+      "name": "q3-theta16-20100-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q3-theta16-20100-copy1-longitudinal.bin",
+      "payload_sha256": "16e2b7bca66d72fa760cb2a751798fb5b801f93de079827636da2b8d43adeef3"
+    },
+    {
+      "formal_degree": 16,
+      "index": 6,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column06-first-record-plus1.bin",
+      "mutant_sha256": "5001b7f48b55923c023cb951f331ec1e2a7590a0956536a69d92c3fb9d072217",
+      "mutated_first_record": {
+        "mask": 8355720,
+        "mutant_value": -1751,
+        "original_value": -1752
+      },
+      "name": "q3-theta16-20100-s0-copy2",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q3-theta16-20100-copy2-longitudinal.bin",
+      "payload_sha256": "b4c4928940a339e485b5e3ceb9611026bf20131d6d3f311e79eceada7067d521"
+    },
+    {
+      "formal_degree": 16,
+      "index": 7,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column07-first-record-plus1.bin",
+      "mutant_sha256": "3a766fd0b0ff4c94d121a69579ea645c89a13665e6ccb8b8968d5bd74868f35a",
+      "mutated_first_record": {
+        "mask": 8355720,
+        "mutant_value": 1729,
+        "original_value": 1728
+      },
+      "name": "q3-theta16-20100-s0-copy3",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q3-theta16-20100-copy3-longitudinal.bin",
+      "payload_sha256": "2f1205d03b6b0574a9df29eac21eb5bc4fe9cd662987362532e791568fc8ba87"
+    },
+    {
+      "formal_degree": 16,
+      "index": 8,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column08-first-record-plus1.bin",
+      "mutant_sha256": "cc2a18c520f66d461c1d65ceb193d786415efdbd4089ad138e56070ae916a8b3",
+      "mutated_first_record": {
+        "mask": 8355720,
+        "mutant_value": 73,
+        "original_value": 72
+      },
+      "name": "q3-theta16-00100-s1-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q1-theta16-00100-copy1-longitudinal.bin",
+      "payload_sha256": "6e4aa942c26ff1865373800fe0f833775c8b929f4433b7c8795adb42d42926be"
+    },
+    {
+      "formal_degree": 16,
+      "index": 9,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column09-first-record-plus1.bin",
+      "mutant_sha256": "dc4e48cf682f437945def66f778c0a51b12f694f55abff85c51f93f220b82415",
+      "mutated_first_record": {
+        "mask": 8388102,
+        "mutant_value": 0,
+        "original_value": -1
+      },
+      "name": "q3-theta16-00100-s1-copy2",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q1-theta16-00100-copy2-longitudinal.bin",
+      "payload_sha256": "8d95602a97ae7a9e11a07407a8bd54a70eb5bb5a865f0133efa159de66615526"
+    },
+    {
+      "formal_degree": 14,
+      "index": 10,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column10-first-record-plus1.bin",
+      "mutant_sha256": "e13e5837a51fbd50c017f2122158ad2ff815c697f604bf65c541e10de2de3c25",
+      "mutated_first_record": {
+        "mask": 4157376,
+        "mutant_value": 40,
+        "original_value": 39
+      },
+      "name": "q4-theta18-20010-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy1-longitudinal.bin",
+      "payload_sha256": "6aafbb3b25226f9b6e67fe587063f3ed8a5ce7ac23ad32a1896df1bd3c1939a9"
+    },
+    {
+      "formal_degree": 14,
+      "index": 11,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column11-first-record-plus1.bin",
+      "mutant_sha256": "39e5aa4cb77ef6542c230c2b5f7157fc21da3eadea320d2f1914a00064e4d473",
+      "mutated_first_record": {
+        "mask": 4157376,
+        "mutant_value": -11,
+        "original_value": -12
+      },
+      "name": "q4-theta18-20010-s0-copy2",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy2-longitudinal.bin",
+      "payload_sha256": "f989a34aa4a991bd829abd1882c6a4694ed6b2b235d25a65eed19d6d1ef0a614"
+    },
+    {
+      "formal_degree": 14,
+      "index": 12,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column12-first-record-plus1.bin",
+      "mutant_sha256": "2a78403adde476e262edd8c71186e957cddfdd65a0e3f44e0f1324412e8e12e7",
+      "mutated_first_record": {
+        "mask": 4157376,
+        "mutant_value": 17233,
+        "original_value": 17232
+      },
+      "name": "q4-theta18-20010-s0-copy3",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy3-longitudinal.bin",
+      "payload_sha256": "e6eac6fc63a39c6d281e3938891d05861ba32c9262080195ceb9e5f2f4f7679d"
+    },
+    {
+      "formal_degree": 14,
+      "index": 13,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column13-first-record-plus1.bin",
+      "mutant_sha256": "62ed3bb121cd1204df8bfb1cf66cf04e851384bd50b4305b5668d0fbc8d902c5",
+      "mutated_first_record": {
+        "mask": 4157376,
+        "mutant_value": 44023,
+        "original_value": 44022
+      },
+      "name": "q4-theta18-20010-s0-copy4",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-20010-copy4-longitudinal.bin",
+      "payload_sha256": "dfb6b4bfd592a6726177fb57c3126035371af1570670fc37f1b566c374fe2834"
+    },
+    {
+      "formal_degree": 14,
+      "index": 14,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column14-first-record-plus1.bin",
+      "mutant_sha256": "73eb87f5759b27ba21cb4540ac25af5e24331b0396a5828cb93bf10992635450",
+      "mutated_first_record": {
+        "mask": 4157376,
+        "mutant_value": 229,
+        "original_value": 228
+      },
+      "name": "q4-theta18-30100-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-30100-copy1-longitudinal.bin",
+      "payload_sha256": "d0d0c369aad1370692868e734235099a8189556c5522be649cfa95ce29367c8e"
+    },
+    {
+      "formal_degree": 14,
+      "index": 15,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column15-first-record-plus1.bin",
+      "mutant_sha256": "45b66c573c783a6f2b3099bb94d44487acdc9b8651ebaccc15e4c37a10d03b7e",
+      "mutated_first_record": {
+        "mask": 4157376,
+        "mutant_value": 13,
+        "original_value": 12
+      },
+      "name": "q4-theta18-30100-s0-copy2",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q4-theta18-30100-copy2-longitudinal.bin",
+      "payload_sha256": "319b73593427d6ee280fc3ac7c9d8179306f5ffce84808966411432c594bca89"
+    },
+    {
+      "formal_degree": 14,
+      "index": 16,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column16-first-record-plus1.bin",
+      "mutant_sha256": "967d3054d694e651fa0f2c752c6189c69eea3b32c886bf99cf95911ba4bbd87e",
+      "mutated_first_record": {
+        "mask": 4157376,
+        "mutant_value": -41,
+        "original_value": -42
+      },
+      "name": "q4-theta18-00010-s1-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-00010-copy1-longitudinal.bin",
+      "payload_sha256": "821b994956b0c482a5cf98a10864c90a344d0a3f11d2924f57b7abcc466f13e4"
+    },
+    {
+      "formal_degree": 14,
+      "index": 17,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column17-first-record-plus1.bin",
+      "mutant_sha256": "ba8c23ece3dbc4c62214300cb3e146040bf73f1d25233865512719905d966248",
+      "mutated_first_record": {
+        "mask": 4193286,
+        "mutant_value": 2,
+        "original_value": 1
+      },
+      "name": "q4-theta18-00010-s1-copy2",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-00010-copy2-longitudinal.bin",
+      "payload_sha256": "bfcf658c5cdadbd33a1ae4167cd174af107b8970805d04b3ba6545a96ce30d21"
+    },
+    {
+      "formal_degree": 14,
+      "index": 18,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column18-first-record-plus1.bin",
+      "mutant_sha256": "766469f1a0d08151b14426527a22c66e19591bbf914a709e78dc68c48ad34fa8",
+      "mutated_first_record": {
+        "mask": 4157376,
+        "mutant_value": -41,
+        "original_value": -42
+      },
+      "name": "q4-theta18-10100-s1-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-theta18-10100-longitudinal.bin",
+      "payload_sha256": "81621b13180ee49222a1cc8811832a481d0d75750933db5d1cbe83d84d4da69d"
+    },
+    {
+      "formal_degree": 12,
+      "index": 19,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column19-first-record-plus1.bin",
+      "mutant_sha256": "47081f9cf402ffdf6e1bdb12197e42172637b9e320022839081d1ec09fe6162c",
+      "mutated_first_record": {
+        "mask": 2047680,
+        "mutant_value": 46,
+        "original_value": 45
+      },
+      "name": "q5-theta20-30010-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-theta20-30010-copy1-longitudinal.bin",
+      "payload_sha256": "54889c632300e85438aaeb4c8b1a93a66c9deed819d0a3833c6c6493ddc399b7"
+    },
+    {
+      "formal_degree": 12,
+      "index": 20,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column20-first-record-plus1.bin",
+      "mutant_sha256": "9c3c86f040f522444ddee784f19a6282d7cc181ff882a29661d6fc996b9e7bb4",
+      "mutated_first_record": {
+        "mask": 2047680,
+        "mutant_value": -8,
+        "original_value": -9
+      },
+      "name": "q5-theta20-30010-s0-copy2",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-theta20-30010-copy2-longitudinal.bin",
+      "payload_sha256": "9a3815ff4146dda3592c86d23f5773a4893f539f94403c173672af88b1833bb9"
+    },
+    {
+      "formal_degree": 12,
+      "index": 21,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column21-first-record-plus1.bin",
+      "mutant_sha256": "6c9d442a6eaca2a80cae5fd3c90b4935eef5422050440c92a0d544035b9feeaf",
+      "mutated_first_record": {
+        "mask": 2047680,
+        "mutant_value": -8,
+        "original_value": -9
+      },
+      "name": "q5-theta20-40100-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-theta20-40100-longitudinal.bin",
+      "payload_sha256": "bd95f318a9e7040cb51f9a23cc6753a67b9b6a8783384337d3e24e6cf91cec86"
+    },
+    {
+      "formal_degree": 12,
+      "index": 22,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column22-first-record-plus1.bin",
+      "mutant_sha256": "703894b232675b9457eb6e726a2b31022288a93e018e7422c49fac33596fe345",
+      "mutated_first_record": {
+        "mask": 2047680,
+        "mutant_value": 40,
+        "original_value": 39
+      },
+      "name": "q5-theta20-20100-s1-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q3-theta20-20100-copy1-longitudinal.bin",
+      "payload_sha256": "1a90b013d47820ea27310b3fdc3b88f4271813836d122601fef16ee4b056d744"
+    },
+    {
+      "formal_degree": 12,
+      "index": 23,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column23-first-record-plus1.bin",
+      "mutant_sha256": "023b7e6bffe8011da5bb56b44040b77839e2ebb12103a91fcf3cff8d0ca46352",
+      "mutated_first_record": {
+        "mask": 2047680,
+        "mutant_value": 22,
+        "original_value": 21
+      },
+      "name": "q5-theta20-20100-s1-copy2",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q3-theta20-20100-copy3-longitudinal.bin",
+      "payload_sha256": "5348d090abeb5e33fa869b2a2564b6c0222d7d811a3262dd51aece27e92fa55e"
+    },
+    {
+      "formal_degree": 12,
+      "index": 24,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column24-first-record-plus1.bin",
+      "mutant_sha256": "dac36fa169250aa6d80a70cfe31d28a51fd3b3bdda5d63300123900680b30c7e",
+      "mutated_first_record": {
+        "mask": 2095110,
+        "mutant_value": 9,
+        "original_value": 8
+      },
+      "name": "q5-theta20-00100-s2-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q1-theta20-00100-longitudinal.bin",
+      "payload_sha256": "8c884fad8fc305adaa1d62b1d914b6bcdafaa1926879733c79c55564885ba681"
+    },
+    {
+      "formal_degree": 10,
+      "index": 25,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column25-first-record-plus1.bin",
+      "mutant_sha256": "1ce70b5df93b3013cf1bbee555392cca6b48c38b09a8578ab6fcbf5280f56c74",
+      "mutated_first_record": {
+        "mask": 997056,
+        "mutant_value": 4,
+        "original_value": 3
+      },
+      "name": "q6-theta22-40010-s0-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-longitudinal.bin",
+      "payload_sha256": "62e18da7ed3b08765d0b478c1b86f93d9faaa1e45fc056489650f5d206ac6909"
+    },
+    {
+      "formal_degree": 10,
+      "index": 26,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column26-first-record-plus1.bin",
+      "mutant_sha256": "12808fd449cda06a3b39134191ca900b0dc041129d4c33ac710a37aef0e76ab4",
+      "mutated_first_record": {
+        "mask": 997056,
+        "mutant_value": -38,
+        "original_value": -39
+      },
+      "name": "q6-theta22-20010-s1-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-20010-copy1-longitudinal.bin",
+      "payload_sha256": "50f68894237e92a52c4980937c9961f3c3d20e613f3c4a75f766746d122d8d30"
+    },
+    {
+      "formal_degree": 10,
+      "index": 27,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column27-first-record-plus1.bin",
+      "mutant_sha256": "b607305296898232d960289aca2a88345d4a56faf217a64bbe03c7af11e2669e",
+      "mutated_first_record": {
+        "mask": 997056,
+        "mutant_value": 7,
+        "original_value": 6
+      },
+      "name": "q6-theta22-20010-s1-copy2",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-20010-copy2-longitudinal.bin",
+      "payload_sha256": "3468a92ec238fe5134e04ab0e49dad98a2233121b568d0d993ee90139260c653"
+    },
+    {
+      "formal_degree": 10,
+      "index": 28,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column28-first-record-plus1.bin",
+      "mutant_sha256": "3340b33fea93a314ea9c47078657653fe22a50db68b5a6c3b15235fe397153d5",
+      "mutated_first_record": {
+        "mask": 997056,
+        "mutant_value": -65,
+        "original_value": -66
+      },
+      "name": "q6-theta22-20010-s1-copy3",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-20010-copy3-longitudinal.bin",
+      "payload_sha256": "467456530422b9bf7cd24a869b704cbed17b766a47abe9b120dce664a0ab48a8"
+    },
+    {
+      "formal_degree": 10,
+      "index": 29,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column29-first-record-plus1.bin",
+      "mutant_sha256": "506e5ce9233aba9b929c8d7a540272c57a89db3f02668951116de6d4e5f6cca7",
+      "mutated_first_record": {
+        "mask": 997056,
+        "mutant_value": -5,
+        "original_value": -6
+      },
+      "name": "q6-theta22-30100-s1-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q4-theta22-30100-longitudinal.bin",
+      "payload_sha256": "e7995b023a97de1e4717255ae869a93d0d99254b6259c8c1590c05e7eb5d5ba5"
+    },
+    {
+      "formal_degree": 10,
+      "index": 30,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column30-first-record-plus1.bin",
+      "mutant_sha256": "df65525e3afa0d1b9bd30c6f49a9b75b66368a1930cc6bc4271deeb15de8920f",
+      "mutated_first_record": {
+        "mask": 1044486,
+        "mutant_value": 9,
+        "original_value": 8
+      },
+      "name": "q6-theta22-00010-s2-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q2-theta22-00010-longitudinal.bin",
+      "payload_sha256": "4fd8d0cd591209d3f987a26811cec399b9de5aae6b217e88b341e0b66712287b"
+    },
+    {
+      "formal_degree": 8,
+      "index": 31,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column31-first-record-plus1.bin",
+      "mutant_sha256": "31b1654372794bc059b0764a2c0b04a96837e9969f12bed41d9731f305103be9",
+      "mutated_first_record": {
+        "mask": 468672,
+        "mutant_value": 4,
+        "original_value": 3
+      },
+      "name": "q7-theta24-30010-s1-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q5-theta24-30010-longitudinal.bin",
+      "payload_sha256": "2cd660d7e6b9f4eff1d6a756a3923e55ffa42f906d865a31123525efad1afcc8"
+    },
+    {
+      "formal_degree": 8,
+      "index": 32,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column32-first-record-plus1.bin",
+      "mutant_sha256": "b5b20a2a803d603dd20af6b3cde483565881445419000607300caef489e0f90a",
+      "mutated_first_record": {
+        "mask": 468672,
+        "mutant_value": 40,
+        "original_value": 39
+      },
+      "name": "q7-theta24-20100-s2-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q3-20100-cyclic-gpu.bin",
+      "payload_sha256": "793044c3342422a3d32edcf19a8659ac56e3449b8e2879bcf1ff87b6cf8f3529"
+    },
+    {
+      "formal_degree": 8,
+      "index": 33,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column33-first-record-plus1.bin",
+      "mutant_sha256": "2c8cd7d227be765bb150697f2f23ffc6059e50f05a803881bbcdab00f76ebc8c",
+      "mutated_first_record": {
+        "mask": 516102,
+        "mutant_value": 9,
+        "original_value": 8
+      },
+      "name": "q7-theta24-00100-s3-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-q1-theta24-longitudinal.bin",
+      "payload_sha256": "61c7dd083e68df9aa3d84fe0af573944dbc09076d0824bdd3db69ecc7b2357ee"
+    },
+    {
+      "formal_degree": 6,
+      "index": 34,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column34-first-record-plus1.bin",
+      "mutant_sha256": "d1107176d29c90484d1f261851458756cde857b10d17646dc188bc6386782ab9",
+      "mutated_first_record": {
+        "mask": 198336,
+        "mutant_value": 40,
+        "original_value": 39
+      },
+      "name": "q8-theta26-20010-s2-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-q4-theta26-20010-cyclic-gpu.bin",
+      "payload_sha256": "6a405449e5fccbe0e2315cc12d3194d80457395a37a981cef28db9638db2ac48"
+    },
+    {
+      "formal_degree": 6,
+      "index": 35,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column35-first-record-plus1.bin",
+      "mutant_sha256": "c1b66d5e4878981bc5862b6d88222c0091dd3b71a0c0c4b975b1e95987a6e102",
+      "mutated_first_record": {
+        "mask": 245766,
+        "mutant_value": -7,
+        "original_value": -8
+      },
+      "name": "q8-theta26-00010-s3-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade22-q2-theta26-00010-geometric-longitudinal.bin",
+      "payload_sha256": "2cbbb2d2c93297e632386543bd51b4ba49fc7cb75ee5c7b1fe4d00f06d8535a4"
+    },
+    {
+      "formal_degree": 4,
+      "index": 36,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column36-first-record-plus1.bin",
+      "mutant_sha256": "6d2d9e7176324b550533c7dc922db46adeb983db2caef46ce2e886a802e17ef3",
+      "mutated_first_record": {
+        "mask": 98310,
+        "mutant_value": -7,
+        "original_value": -8
+      },
+      "name": "q9-theta28-00100-s4-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade26-q1-theta28-00100-geometric-longitudinal.bin",
+      "payload_sha256": "3256ebc3fbef1f05116147d20fd027288200724a7adcadbc19a9387c5893b08a"
+    },
+    {
+      "formal_degree": 2,
+      "index": 37,
+      "mutant": "docs/11d-offshell-work/P06/curvature-fourform-grade10-full38-stream-v1/mutants/column37-first-record-plus1.bin",
+      "mutant_sha256": "55e93aa75447f6c10714154763594ea9856fe8756b29c51ca4e4d97654a506d2",
+      "mutated_first_record": {
+        "mask": 6,
+        "mutant_value": 9,
+        "original_value": 8
+      },
+      "name": "q10-theta30-00010-s4-copy1",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade26-q2-theta30-00010-geometric-longitudinal.bin",
+      "payload_sha256": "132e15c5bb38daf17fe1e5d695de54d1efbf9f4d4bf84bd7ad81503507fa56b5"
+    }
+  ],
+  "passed": true,
+  "schema": "p06-grade10-full38-gpu-run-manifest-v1",
+  "scope": "Ordered full38 normalized-nonnull GPU stream input and one-record mutation manifest. No GPU result, rank, or selector claim.",
+  "source_abs_cap": 20000000,
+  "source_grade_executables": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20
+  ]
+}

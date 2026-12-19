@@ -1,0 +1,31 @@
+{
+  "schema": "p05-six-outer-zero-graph-core-branch-obstruction-v1",
+  "source_graph_receipt_sha256": "627af12e90ff11e460d9f617e58a6ac871b4861a22507a5b9fe24dcba4cac3da",
+  "source_graph_matrix_sha256": "78cbdc2834269e364da6fbc191c648bbf69611a87a7f93680a4e1a1c0fb3dff7",
+  "source_joint_transfer_receipt_sha256": "2b95cc39f83be665f4a7abf886c886ad931dad9430c32491e5b4500cc96ff1b5",
+  "source_joint_transfer_matrix_sha256": "2b8148437bd4d7aa71ff6453a8042c4b5640fb9d00bb0f027c9729d769d1aca6",
+  "source_trace_matrix_sha256": "fe224ac4baaec5918b2111cf065e71761470d2e3be4759e77aba1a6ebeee34f3",
+  "tested_left_tensor": "1,3",
+  "coefficients_lambdas": [
+    "-1",
+    "1",
+    "-I",
+    "-I"
+  ],
+  "exact_original_transfer_and_shared_invisible_conjugation_checked": true,
+  "exact_modulo_outer_core_compressions": true,
+  "annihilator_rank": 6,
+  "annihilator_determinant": "-162673272991225835201014171/432606796171211501603352000",
+  "rank_assumption_on_W": false,
+  "rank_assumption_on_chiral": false,
+  "both_raw_graph_ranks": [
+    6,
+    6
+  ],
+  "joint_raw_graph_rank": 10,
+  "joint_visible_kernel_dimension": 6,
+  "joint_kernel_equals_plus_TN": true,
+  "first_unforced_rank_two_core_branch": "outer 4x4 core has rank one and middle 2x2 core vanishes",
+  "certificate_matrix_sha256": "2b6d24c004cbd5d39e8f6e4d1fde1ec078d2d17b38adfb6b60edb9eba95dd56f",
+  "scope": "closes the outer-zero rank-two graph/core branch of fixed returns, not the alternate rank-one outer core or higher ranks"
+}

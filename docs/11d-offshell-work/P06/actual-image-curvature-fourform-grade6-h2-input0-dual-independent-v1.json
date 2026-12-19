@@ -1,0 +1,126 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h2-first-jets-v2.json": "ef4122f44c27872213c9523dae73c8ecb1963f732b861f8c0bc0416c96c1373b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h2-input0-dual-options-v1.bin": "4cdcc8c6cfa0dc06279f2a8f5dd546c5395df4c34ff8f59c03b5b227be834b70",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade6-h2-input0-full-output-v1.json": "bbd4b148381807154088c31bcf840228dedfafd11a35320ef9c7b62a5c6784e5",
+    "results/p06_grade14_filtered_rotor_generic": "4b66855566b17384549c7e700e83372a30be4ce2dafc1e0bf90aca14a5855305",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "normalization": "Unscaled integer rotor numerators agree exactly with independent full-forward source outputs. Physical column denominators are 128 for d14 N2 and 32 for d10 N0.",
+  "passed": true,
+  "rows": [
+    {
+      "fhat_reverse_row": [
+        [
+          4082,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d10n0": [
+          1,
+          1
+        ],
+        "d14n2": [
+          15,
+          15
+        ]
+      },
+      "input": 0,
+      "output": 4082,
+      "source_values": {
+        "25": 710899200,
+        "26": 1042652160,
+        "27": 436592640,
+        "43": 14810400
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          6122,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d10n0": [
+          1,
+          1
+        ],
+        "d14n2": [
+          15,
+          15
+        ]
+      },
+      "input": 0,
+      "output": 6122,
+      "source_values": {
+        "25": 1184832000,
+        "26": 473932800,
+        "27": 0,
+        "43": -14810400
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          7100,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d10n0": [
+          1,
+          1
+        ],
+        "d14n2": [
+          15,
+          15
+        ]
+      },
+      "input": 0,
+      "output": 7100,
+      "source_values": {
+        "25": 0,
+        "26": -3791462400,
+        "27": 436592640,
+        "43": 0
+      }
+    },
+    {
+      "fhat_reverse_row": [
+        [
+          8186,
+          660
+        ]
+      ],
+      "functional_supports": {
+        "d10n0": [
+          0,
+          0
+        ],
+        "d14n2": [
+          4,
+          48
+        ]
+      },
+      "input": 0,
+      "output": 8186,
+      "source_values": {
+        "25": 0,
+        "26": 0,
+        "27": 218296320,
+        "43": 0
+      }
+    }
+  ],
+  "schema": "p06-grade6-h2-input0-dual-independent-v1",
+  "scope": "Independent graded-right-Q, PBW-left-reverse and transpose-rotor exact replay of all four input-zero height-two source rank witnesses. The separate complete N1 ambient zero check makes them necessary selector rows; higher heights remain open.",
+  "source_indices": [
+    25,
+    26,
+    27,
+    43
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "boundary": "A scoped first-order regularity obstruction for this displayed degree-three head and fixed source category. The null-symbol through degree seven and its nonzero leading scalar-14 image pairing remain correct, but cannot be promoted to a regular identity for this head. Other degree-three heads, higher-leading sources, changed parents or nonregular constructions are not excluded.",
+  "category": "fixed physical-factor old vector/four-form plus 429-hook scalar parent, displayed degree-three head, regular local s expansion",
+  "complete_first_s_low_band_matrix_shape": [
+    26,
+    47
+  ],
+  "exact_rank": 24,
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_radical_dvr_clifford_rule_v1.json": "1666f5b121eb6fbc081726ec16947d264d95d39c2ddf6d01db6d90ffd6a00f24",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_band_index_v1.json": "0d85d3fbe76a18b0006f3e92635fe7c5212ea4f5cd25ca2a241347ec622d5538",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_normalized_scalar_full_v1.json": "068e2f823f8f60b4638c09dbef5153007d530b8758597acd85f95023ca3a68f5",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k0_k1_wedge_v1.json": "4d3010a19b18aee660930db5ae235d06aa3767a1a8a086e8465ee0394371312a",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k0_physical_operator_v1.json": "bbe63e57c09118520bae7624827cf92a9a3cba3750d4e735e6c57d82f63ffe92",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k1_active_factor_v1.json": "653fe6c4a57656d2ecb7cbd6168d116349ab96fd8bffc936dfbbe278b6f8829a",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k1_k2_wedge_v1.json": "2a11a6a0ba65562f6074a615ce3d944190db53d07b4014a59391ed4659110e51",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k2_active_factor_v1.json": "b67005156c84729bd99beec13faef00609290cb5f514e2e32908aee9d8a25f02",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k2_first_s_lower_band_repair_v1.json": "394a5e86de3f7b1c5cf9165952df038b3a8b11a634ca01844516f89d5f81b6a8",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k4_first_s_two_band_repair_v2.json": "6bff3199959d0338251021040c4ab151dd9eed0401af1f01b3f5bd487297d742",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_parity_eligible_active_intersection_v1.json": "00841bd07048a905a0d2b7ca470d345f84393f9d909d886fc741c332cb785d5f",
+    "scripts/offshell11/certify_hook429_k3_first_s_full_low_band_obstruction_v1.py": "ad935431a34b7390876ad9e0814e6e09bcd2a941c51482b4a1800e351bf28e2f"
+  },
+  "leading_head_first_s_target0_and1_zero": true,
+  "leading_head_first_s_target2_local_row12": 11088,
+  "left_cokernel_duals": [
+    [
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        0,
+        7
+      ],
+      [
+        3,
+        0,
+        33
+      ],
+      [
+        7,
+        0,
+        -42
+      ],
+      [
+        22,
+        16128,
+        0
+      ]
+    ]
+  ],
+  "modular_ranks": {
+    "65521": 24,
+    "65537": 24
+  },
+  "passed": true,
+  "prior_k1_correction_target1_residual": [
+    [
+      2,
+      0,
+      37739520
+    ],
+    [
+      3,
+      0,
+      -14902272
+    ],
+    [
+      7,
+      0,
+      -1161216
+    ]
+  ],
+  "prior_two_band_repair_omitted_target1": true,
+  "proof": "The complete s=0 correction map from all degree-zero, one and two old-plus-hook scalar source coefficients to all target degrees zero, one and two is assembled in the same normalization as the certified low-degree mixed relation. Its rank is 24 of 26 over Gaussian rationals and two Gaussian primes. One exact left-cokernel functional is 7i*target1_row0+33i*target1_row1-42i*target1_row5+16128*target2_row12. At first order in s the displayed leading source starts at radical degree three, so the inhomogeneous target degrees zero and one vanish. The independently certified degree-three contraction supplies target2_row12=11088. The functional pairs to 178827264, nonzero, and annihilates every allowed degree-zero-through-two correction. Sources of higher radical degree cannot affect these bands at s=0. Therefore no regular first-s lift exists for this displayed leading head. The prior two-band repair used old k1 column 3 with coefficient -252, which cancels target2_row12 but creates the displayed nonzero target-degree-one residual; it was never a full low-band lift.",
+  "regular_first_s_lift_of_displayed_head_exists": false,
+  "schema": "hook429_k3_first_s_full_low_band_obstruction_v1",
+  "second_dual_pairing_with_leading_head_first_s_rhs": 178827264,
+  "source_correction_bands": [
+    0,
+    1,
+    2
+  ],
+  "target_bands": [
+    0,
+    1,
+    2
+  ]
+}

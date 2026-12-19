@@ -1,0 +1,11 @@
+# Rows 81 through 83: radical 21111 and the common 31111 left support
+
+Both scalar 21111 radical-mode copies project to **(0,0,0)** modulo 65521. This uses 84 fresh radical literal reads and native norms 3042. The known radical control was checked from its cached literal column, and forward and transposed exterior evaluation agreed on a fresh literal radical row. The active modes were not replayed. The largest radical transaction used 2,045,263 moves.
+
+For the five unread two-form and five unread symmetric-traceless 31111 rights, the left highest vector, literal lowering operators, transported packet streams, descendant paths and abstract Grams agree exactly. The cheapest of the three natural quotient axes by measured preparation plus weighted exterior support was **row 82**. One common mask construction used 5,947,588 moves including preparation. The exact intersection with the 545-entry left seed took another 545 moves and was empty. The completed fused pass entered no root and produced no packet dots. This certifies **zero for all ten unread slots on that axis** without any right transpose: the right polarizations act only on the empty left dot table. Rows 81 and 83 are not inferred.
+
+The historical run attempted to read a nonzero-branch diagnostic after the completed empty pass. Its missing diagnostic key is not a cap or an unresolved contraction. The arithmetic audit uses the saved empty dot table and completed zero-entry trace; no mask or left descent was replayed. Neither tensor bank was unaffordable on this axis. The unused Weyl planning alternative identifies 41000 with a 3,912-coordinate right input slice and two expected highest copies; no Weyl highest solve or physical contraction was launched.
+
+The natural 81-row unit **16507** and residual ((49903,53691,42927)) stand. No singleton pivot or crosses were added. These finite-prime tests do not bound the full image.
+
+[Audit](p05_full32_metric_d9_genuine_panel81_radical_shared-20261203.json) · [Radical reads](p05_full32_metric_d9_genuine_panel81_radical_shared-20261203-radical.json) · [Shared tensor trace](p05_full32_metric_d9_genuine_panel81_radical_shared-20261203-shared.json) · [Common dot table](p05_full32_metric_d9_genuine_panel81_radical_shared-20261203-dots.json).

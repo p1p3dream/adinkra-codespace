@@ -1,0 +1,72 @@
+{
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 256,
+      "raw_target_weight_columns": 13286,
+      "sector": "44x128",
+      "unit_input_output": [
+        54817,
+        10512
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 256,
+      "raw_target_weight_columns": 25932,
+      "sector": "84x128",
+      "unit_input_output": [
+        54817,
+        10512
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 256,
+      "raw_target_weight_columns": 13286,
+      "sector": "128x44",
+      "unit_input_output": [
+        54817,
+        10512
+      ]
+    },
+    {
+      "all_rows_zero": true,
+      "integer_input_scale": 256,
+      "raw_target_weight_columns": 25932,
+      "sector": "128x84",
+      "unit_input_output": [
+        54817,
+        10512
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h7-row54817-10512-n4-indexed-v1.json": "58db92392f707a40ac03af61d282b978e2907b5a6075d9c3710d67cadb5eecf3",
+    "docs/11d-offshell-work/P06/actual-image-selector-n4-radial-wedge-independent-audit.json": "8da19f09dcab6e0712c0f1772204d4ca0870c13b2c992da75c70570a07a20b19",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "scripts/offshell11/p06_grade8_h7_other_input_n4_independent_v1.py": "6afbb18f80dc9cbb66806891c7e03f1ca66cc3c6e46dc3addd48c98160ee8509"
+  },
+  "literal_row": [
+    54817,
+    10512
+  ],
+  "passed": true,
+  "physical44_free_normalization": "diagonal 2xy, offdiagonal xy per ordered Cartesian product",
+  "schema": "p06-grade8-h7-other-input-n4-independent-v1",
+  "scope": "Separate physical/Morita and weight-indexed replay for one nonzero-input h7 row, using Chevalley Wick recurrence checked against direct 24-permutation action. Full raw N4 target-weight zero covers every highest type768 N4 correction. Other grades and the full selector remain separate.",
+  "unrestricted_positive_control": {
+    "exact_row": [
+      "0",
+      "2640"
+    ],
+    "left_physical": 11,
+    "quadruple": [
+      0,
+      1,
+      2,
+      14
+    ],
+    "right_physical": 164
+  }
+}

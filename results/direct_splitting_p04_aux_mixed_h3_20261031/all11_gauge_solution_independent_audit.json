@@ -1,0 +1,79 @@
+{
+  "active_types": [
+    "form1",
+    "form2",
+    "form3",
+    "hook1",
+    "hook2",
+    "hook3",
+    "form0"
+  ],
+  "bosonic_dimensions_for_this_solution": 2387,
+  "copies": 10,
+  "dense_gamma_spot_checks": [
+    [
+      0,
+      2,
+      17,
+      1,
+      19,
+      {
+        "form0": 0,
+        "form1": 0,
+        "form2": 77440,
+        "form3": 58080,
+        "hook1": 0,
+        "hook2": -58080,
+        "hook3": -77440
+      }
+    ],
+    [
+      17,
+      22,
+      25,
+      1,
+      30,
+      {
+        "form0": 0,
+        "form1": -104544,
+        "form2": -38720,
+        "form3": -406560,
+        "hook1": 0,
+        "hook2": 511104,
+        "hook3": 38720
+      }
+    ],
+    [
+      7,
+      13,
+      23,
+      3,
+      9,
+      {
+        "form0": 0,
+        "form1": 0,
+        "form2": 0,
+        "form3": 0,
+        "hook1": 0,
+        "hook2": 0,
+        "hook3": 0
+      }
+    ]
+  ],
+  "full_e0_longitudinal_digest": "8da0d3cbf4d75732caf1fff23142f821a57edc24fa2dbf3f7ae6d98e7606a2a5",
+  "full_e0_transverse_cells": 10485760,
+  "full_e0_triplets": 32768,
+  "input_sha256": {
+    "docs/11d-offshell-work/P04/charge-channels-20261030/frozen-defect-multiplicity.json": "ca0c5870ad11782bdb5cde81d4fe58d8dc76af5d4008f206dd14b3de1de06e05",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_full_e0.json": "cef9b1e8d38c51d90175a1721aab35a5c4aa9dabed4d50c4b5e683cd7a49d8aa",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+  },
+  "old_old_equations": 37,
+  "passed": true,
+  "scalar_dense_return_checks": 352,
+  "scalar_dense_source_checks": 1024,
+  "scalar_integer_numerator": -237600,
+  "schema": "p04-aux-all11-gauge-solution-independent-audit-v1",
+  "scope": "Independent exact old-old equality and exhaustive p=e0 minimal-gauge descent for the displayed 10-copy solution. Global polynomial covariance and all Q relations remain separate."
+}

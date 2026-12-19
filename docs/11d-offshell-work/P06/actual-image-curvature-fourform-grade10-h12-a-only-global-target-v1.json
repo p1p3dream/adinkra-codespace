@@ -1,0 +1,77 @@
+{
+  "Fhat_T_rightQ_nonzero_input_count": 0,
+  "after_T_nonzero_input_count": 36774,
+  "all_fock_inputs_scanned": 65536,
+  "combined_split_support": 4096,
+  "combined_unit_sha256": "2593d633ad737ce982540c093907d61b95e549866d12fae342d95052b9c72e42",
+  "combined_unit_support": 16384,
+  "g14_source_coefficients": [
+    -2250,
+    0,
+    0,
+    81000,
+    -3564000,
+    432432000
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-source-guided-preflight-v1.json": "ae29fe9abe1e79ea5c55a8008ecf4ab3be1bd53a12cc1ff7e078cd3cf7225827",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h10-six-source-filtered-jets.json": "78eb3686a653619730e1af6d2b4af6297d4856c9b48c5a706c7679fe4a136e52",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-forward-options.bin": "2c35b7f2ba4ef8b03bb9dc21ef81e46b44b8393a88645edf98863059c131b0ef",
+    "results/p06_grade14_filtered_rotor_generic": "4b66855566b17384549c7e700e83372a30be4ce2dafc1e0bf90aca14a5855305",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "max_after_T_support": 4,
+  "mutation_canary": {
+    "change": "g14 q8 coefficient +1",
+    "input": 2452,
+    "observed_value": -5280,
+    "output": 1641
+  },
+  "passed": true,
+  "schema": "p06-grade10-h12-a-only-global-raw-target-v1",
+  "scope": "Exact all-input raw h12 target identity on one nonnull image-bearing source line inside an explicit h10-satisfying 10D subspace. Its split and unit source jets are nonzero. This does not prove selector survival, ambient h11 compatibility, or any identity on the other nine source directions.",
+  "separate_source_blocks": [
+    {
+      "coefficient": -2250,
+      "forward_run": "input=3003 candidates=49201152 nonzero=9855744 output=12012",
+      "name": "q2-theta18-00010",
+      "radical_degree": 8,
+      "source_degree": 14,
+      "split_sha256": "1965b976d8be025f9d73b4d73c62992f0af254319aa77292c5ab8bf5357ddd18",
+      "split_support": 3003,
+      "unit_support": 12012
+    },
+    {
+      "coefficient": 81000,
+      "forward_run": "input=1001 candidates=1025024 nonzero=503104 output=4004",
+      "name": "q4-theta22-00010",
+      "radical_degree": 6,
+      "source_degree": 10,
+      "split_sha256": "837960e28c462471748104ae10a140258656800a72ff082525b0732517fdc0c5",
+      "split_support": 1001,
+      "unit_support": 4004
+    },
+    {
+      "coefficient": -3564000,
+      "forward_run": "input=91 candidates=5824 nonzero=4720 output=364",
+      "name": "q6-theta26-00010",
+      "radical_degree": 4,
+      "source_degree": 6,
+      "split_sha256": "4150627691234a9a6c93715db601cd361f19431baf2f84b95e11f128aadd6f98",
+      "split_support": 91,
+      "unit_support": 364
+    },
+    {
+      "coefficient": 432432000,
+      "forward_run": "input=1 candidates=4 nonzero=4 output=4",
+      "name": "q8-theta30-00010",
+      "radical_degree": 2,
+      "source_degree": 2,
+      "split_sha256": "fabfdbd01f0b3fe2c6c54360df7e2a8cc4dabf95ba1aade5b888c2b3d70c5fcd",
+      "split_support": 1,
+      "unit_support": 4
+    }
+  ],
+  "source_line_denominator": 11648
+}

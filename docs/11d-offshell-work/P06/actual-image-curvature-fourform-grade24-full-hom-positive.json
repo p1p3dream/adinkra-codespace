@@ -1,0 +1,195 @@
+{
+  "C_minus_rank5_minor": 6912277236876727812096000000,
+  "C_minus_rank5_rows_excluding_q3": [
+    [
+      133120,
+      0,
+      -199680,
+      0,
+      -37440
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      58240
+    ],
+    [
+      -11531520,
+      2882880,
+      -443520,
+      -443520,
+      0
+    ],
+    [
+      -266240,
+      -16640,
+      66560,
+      66560,
+      0
+    ],
+    [
+      532480,
+      416000,
+      133120,
+      133120,
+      0
+    ]
+  ],
+  "C_plus_rank5_minor": -6912277236876727812096000000,
+  "C_plus_rank5_rows_excluding_q3": [
+    [
+      133120,
+      0,
+      -199680,
+      0,
+      -37440
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      58240
+    ],
+    [
+      11531520,
+      -2882880,
+      443520,
+      443520,
+      0
+    ],
+    [
+      -266240,
+      -16640,
+      66560,
+      66560,
+      0
+    ],
+    [
+      532480,
+      416000,
+      133120,
+      133120,
+      0
+    ]
+  ],
+  "all_cell_longitudinal_residual_zero": true,
+  "all_cell_transverse_residual_zero": true,
+  "column_order": [
+    "q0 theta24 00010",
+    "q1 theta26 00100",
+    "q2 theta28 00010 p\u00b2A",
+    "q2 theta28 00010 p wedge i_p A",
+    "q2 theta28 10002",
+    "q3 theta30 00100"
+  ],
+  "complete_hom_dimensions_by_q": [
+    1,
+    1,
+    3,
+    1,
+    0
+  ],
+  "complete_weight_cells": {
+    "longitudinal120": 1639960,
+    "transverse210": 1312584
+  },
+  "four_mode_byte_identical_json_and_sparse": true,
+  "generic_nonnull_rank": 330,
+  "generic_nonnull_rank_argument": "At p=z, Spin10 Lambda4(V11)=210 plus 120. The polynomial source maps and M_sigma/N_old/Fhat operators are equivariant. Exact highest-vector residual vanishing extends to each irreducible; each Fhat highest image is nonzero, so the map is injective on both and hence on their direct sum. Formal degrees k=(8,6,4,2) and momentum degrees q=(0,1,2,3) all scale as t^(q+k/2)=t^4 under p->tp,D->sqrt(t)D. The unit nonnull Lorentz orbit plus common dilation covers the nonnull locus; polynomial density extends the source identity to null momenta and the origin.",
+  "input_sha256": {
+    "cuda/p06_curvature_fourform_longitudinal_membership_v1.cu": "13d2190ae80bec932415627072b039f6ca892343a09e78c65e4032804485188b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-q0-mutant.bin": "84e4feeeab8c0985629e3f0994747669c3d23d1cb44d2e3aa30e4924a7da494c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-q0-theta24.bin": "30e55c1fec90a3457550b942c478830448d19a16dfec8c01fd9f3ada119016fb",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-q1-theta26.bin": "3fb978574de4df3b83a5bb957c521cf490482d4c9134abad595160e2710a66c2",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-q2-theta28-00010.bin": "800a611b89dd62077782ab5e9616ebc400b49ed7d259dd3dfa256febeca1b285",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-q3-theta30.bin": "9bcb2ff45926db8ebe0f3b9c77f86ad3620fc595e7121b52ea0516838dea96fa",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-longitudinal-sources.json": "5369f88192f7c8810fd295b3d9bb42898691a4e7c01b26770b423961d96c6ced",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-transverse-join.json": "495992adc11f77789c15367ee1067b9c70199ae56164314555b940f993be134b",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-mutation.bin": "cfb7e1d608d6469b238fa00a566bd682cb45bff47d17cb8d8e3321e2951bb766",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-mutation.json": "c68817b2d6351acd7dcdfc28aa9d3fc4f60afd59723c2c083de779227eee3643",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24-memcheck.bin": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24-memcheck.json": "b8893a3ea140f52a6f5b9761d3e610a34b94eb07f4420f5fb04fa17ce04b8b83",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24-replay.bin": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24-replay.json": "b8893a3ea140f52a6f5b9761d3e610a34b94eb07f4420f5fb04fa17ce04b8b83",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24-synccheck.bin": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24-synccheck.json": "b8893a3ea140f52a6f5b9761d3e610a34b94eb07f4420f5fb04fa17ce04b8b83",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24.bin": "b8ae0f2b20a809c188d8aa649017620e0e237a2979a747d2b5708c47b97cc8cb",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q0-theta24.json": "b8893a3ea140f52a6f5b9761d3e610a34b94eb07f4420f5fb04fa17ce04b8b83",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26-memcheck.bin": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26-memcheck.json": "657f10914daeefaeb96b4e43aea758dbe7d360b7a86ebddd89509a4b40a997ff",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26-replay.bin": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26-replay.json": "657f10914daeefaeb96b4e43aea758dbe7d360b7a86ebddd89509a4b40a997ff",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26-synccheck.bin": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26-synccheck.json": "657f10914daeefaeb96b4e43aea758dbe7d360b7a86ebddd89509a4b40a997ff",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26.bin": "2988b719f0e6d0e2db5d7be2077c06648a662e5d65ab51f7be1ed6c3fb3718e8",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q1-theta26.json": "657f10914daeefaeb96b4e43aea758dbe7d360b7a86ebddd89509a4b40a997ff",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010-memcheck.bin": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010-memcheck.json": "3635497b72f2a2acb3c2ec1ada4f4998e2eb2ca3ca8ca5524739a04e68bcac0b",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010-replay.bin": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010-replay.json": "3635497b72f2a2acb3c2ec1ada4f4998e2eb2ca3ca8ca5524739a04e68bcac0b",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010-synccheck.bin": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010-synccheck.json": "3635497b72f2a2acb3c2ec1ada4f4998e2eb2ca3ca8ca5524739a04e68bcac0b",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010.bin": "8840cbdcf3d60885714cefafba373d161758663b6328e722bbaf0020fee81d30",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q2-theta28-00010.json": "3635497b72f2a2acb3c2ec1ada4f4998e2eb2ca3ca8ca5524739a04e68bcac0b",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30-memcheck.bin": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30-memcheck.json": "bd07372675e4e63577f5151d7f0a51aa5dc8a5292cf4ea92494cb94210ec844a",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30-memcheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30-replay.bin": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30-replay.json": "bd07372675e4e63577f5151d7f0a51aa5dc8a5292cf4ea92494cb94210ec844a",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30-synccheck.bin": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30-synccheck.json": "bd07372675e4e63577f5151d7f0a51aa5dc8a5292cf4ea92494cb94210ec844a",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30-synccheck.log": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30.bin": "f1fc048a5479495cb36ca80c5a44ae1ec61ceea4b567d043639f29a769649a7e",
+    "docs/11d-offshell-work/P06/curvature-fourform-grade24-longitudinal-stream-v1/q3-theta30.json": "bd07372675e4e63577f5151d7f0a51aa5dc8a5292cf4ea92494cb94210ec844a"
+  },
+  "longitudinal_Fhat": {
+    "first_canary": [
+      77186,
+      1140480
+    ],
+    "nonzero_cells": 548
+  },
+  "mutation": {
+    "M_plus_first_before_after": [
+      11531520,
+      11535480
+    ],
+    "N_old_first_before_after": [
+      -266240,
+      -268320
+    ],
+    "coefficient_before_after": [
+      8,
+      9
+    ],
+    "source_input_mask": 516102
+  },
+  "passed": true,
+  "sanitizer_errors": 0,
+  "schema": "p06-curvature-fourform-grade24-full-hom-seal-v1",
+  "scope": "A unique homogeneous grade24 unrestricted A330 polynomial source map enters C_plus intersect C_minus and has generic-nonnull Fhat rank330. No null physical84 retention, curvature-generator relation/gauge descent, supersymmetry chain map, or off-shell action is claimed.",
+  "transverse_Fhat": {
+    "first_canary": [
+      90876,
+      6842880
+    ],
+    "nonzero_cells": 80
+  },
+  "unique_primitive_constrained_coefficients": [
+    -3,
+    -10,
+    -2,
+    26,
+    0,
+    154
+  ]
+}

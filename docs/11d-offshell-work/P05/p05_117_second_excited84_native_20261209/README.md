@@ -1,0 +1,7 @@
+# 15400 native geometry and formal vacuum transports
+
+The sealed signed source atlas and 75 highest unit-minor maps produce 4/16/26/29 native maps in grades 1/3/5/7. The native compiler uses the actual odd single-creator charge chart and original calibrated vector/spin bridge; it checks geometric chirality, gamma trace and p contraction on all native entries. Geometric epsilon is applied on the vacuum before increasing-order creators, not inferred from total Fock parity.
+
+The forward converter is the unchanged archived bottom1144 geometry executable. It acts only on the new 15400 native TSVs. The independent inverse checks separately reconstruct the compact component and the geometric noncompact derivative sum, enforce zero compact leakage from the derivative contribution, and compare all signed coefficients of every mask/rail. These are source checks, not physical evaluations. The archives include native TSVs, the formal transports and corresponding proofs.
+
+The offline release `highest --native ATLAS ODD_CREATOR_JSON GEOMETRY_BRIDGE_JSON GAMMA HIGHEST_DIR OUT_DIR GRADE` consumes the source and output index schema of the earlier excited84 native stage. `inverse_transport GAMMA CALIBRATION_LOG NATIVE_DIR TRANSPORT_ROOT GRADE NATIVE_SHA TRANSPORT_SHA` verifies the source packet. Use the original calibrated transport.log and SQPGATE1 device articles. See SHA256SUMS for archives and receipts.

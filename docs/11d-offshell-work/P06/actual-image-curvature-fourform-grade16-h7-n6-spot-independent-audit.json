@@ -1,0 +1,145 @@
+{
+  "all_sorted_radial_sextuples": 8008,
+  "entries": [
+    {
+      "producer_sha256": "97fd6e10ff60b01a10b6180370284f0b2222295b404f6a0ad26d7af3ed148648",
+      "row": 1,
+      "sector_spots": [
+        {
+          "full_weight_count_recomputed": 57415,
+          "sampled_raw_weight_indices_zero": [
+            0,
+            1,
+            14353,
+            28707,
+            43061,
+            57413,
+            57414
+          ],
+          "sector": "44x128"
+        },
+        {
+          "full_weight_count_recomputed": 110271,
+          "sampled_raw_weight_indices_zero": [
+            0,
+            1,
+            27567,
+            55135,
+            82703,
+            110269,
+            110270
+          ],
+          "sector": "84x128"
+        },
+        {
+          "full_weight_count_recomputed": 57415,
+          "sampled_raw_weight_indices_zero": [
+            0,
+            1,
+            14353,
+            28707,
+            43061,
+            57413,
+            57414
+          ],
+          "sector": "128x44"
+        },
+        {
+          "full_weight_count_recomputed": 110271,
+          "sampled_raw_weight_indices_zero": [
+            0,
+            1,
+            27567,
+            55135,
+            82703,
+            110269,
+            110270
+          ],
+          "sector": "128x84"
+        }
+      ],
+      "unit_input_output": [
+        54817,
+        26898
+      ],
+      "unrestricted_control_replayed": [
+        "0",
+        "-2640"
+      ]
+    },
+    {
+      "producer_sha256": "1d9cdebfd89012b087999e887d2f077686fa5a9d7647e35dcb773463ab79f11b",
+      "row": 2,
+      "sector_spots": [
+        {
+          "full_weight_count_recomputed": 57415,
+          "sampled_raw_weight_indices_zero": [
+            0,
+            1,
+            14353,
+            28707,
+            43061,
+            57413,
+            57414
+          ],
+          "sector": "44x128"
+        },
+        {
+          "full_weight_count_recomputed": 110271,
+          "sampled_raw_weight_indices_zero": [
+            0,
+            1,
+            27567,
+            55135,
+            82703,
+            110269,
+            110270
+          ],
+          "sector": "84x128"
+        },
+        {
+          "full_weight_count_recomputed": 57415,
+          "sampled_raw_weight_indices_zero": [
+            0,
+            1,
+            14353,
+            28707,
+            43061,
+            57413,
+            57414
+          ],
+          "sector": "128x44"
+        },
+        {
+          "full_weight_count_recomputed": 110271,
+          "sampled_raw_weight_indices_zero": [
+            0,
+            1,
+            27567,
+            55135,
+            82703,
+            110269,
+            110270
+          ],
+          "sector": "128x84"
+        }
+      ],
+      "unit_input_output": [
+        27031,
+        5739
+      ],
+      "unrestricted_control_replayed": [
+        "0",
+        "1320"
+      ]
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n6-radial-wedge-independent-audit.json": "3afacfdbc2551e5568d787fb0b8ea89bf0d33865b7ad197f2c34e398fee4cac0",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780"
+  },
+  "passed": true,
+  "raw_target_weight_columns_per_row": 335372,
+  "schema": "p06-grade16-h7-n6-spot-independent-audit-v1",
+  "scope": "Independent weight-index enumeration and seven widely separated raw source-weight spot rows per sector, plus exact nonzero unrestricted Morita/Fhat control on each selected row. The full 335,372-column zero assertions are bound to indexed producer receipts, not independently rescanned here. W6 720-permutation normalization is separately sealed."
+}

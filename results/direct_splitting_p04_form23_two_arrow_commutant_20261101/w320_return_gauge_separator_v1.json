@@ -1,0 +1,42 @@
+{
+  "boundary": "Sources from the other eight auxiliary irreps can cancel the selected gauge response. A nonzero W320 gauge image, changed old/auxiliary arrows, other new fermion irreps, additional copies or a broader gauge presentation may also evade this one-row obstruction. This is not a full no-go or irreducibility theorem.",
+  "consequence": "If the added W320 has no gauge image and its auxiliary-to-W320 source is restricted to the two form1 copies, with frozen old BF/Y and auxiliary gauge map, the selected gauge equation forces the W320 reverse row to zero while the old reverse row is -81/10. Thus this gauge-inert, form1-source-only W320 trial cannot repair the reverse cross, even though U0+3U2 repairs the forward restricted cross.",
+  "constant_return_Hom_dimension": 1,
+  "exact_identity": "reverse W320 row = 3 x gauge row for all six raw Clifford orders, hence for their complete two-dimensional projected Hom span",
+  "gauge_input": "K_psi(e0) epsilon0 acted on by charge beta0; selected auxiliary form1 copy1 gauge component is axis10 with coefficient +1",
+  "gauge_output": "new W320 source charge alpha0, vector1, spinor0",
+  "gauge_row_six_raw_orders": [
+    "-4/11",
+    "2/11",
+    "4/11",
+    "-2/11",
+    "0",
+    "0"
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "scripts/offshell11/direct_splitting_p04_w320_return_gauge_separator.py": "0b8bef47b89406c8f8ad46439b3df86599b4c910e944dcddc77ddc779dee64ab",
+    "scripts/offshell11/p04_aux_form_degree01_screen.py": "4949868c68f9e1ca7491ea3ce070d3e6c5e2c5eea4c45b452fbed921e79de65d",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa",
+    "scripts/offshell11/p04_w320_form_multiblock_gauge.py": "f0f900e605bf3f3e9b36b807b368ef9ca256002240130b75be4b4b8de5fa9572"
+  },
+  "momentum": "e0",
+  "momentum_linear_form1_to_W320_Hom_dimension": 2,
+  "mutation": "Changing the first reverse W320 row entry by +1 breaks its equality to three times the gauge row.",
+  "old_reverse_value": "-81/10",
+  "passed": true,
+  "reverse_input": "auxiliary form1 copy1, axis2, charge alpha0",
+  "reverse_output": "old A3 spatial triple (3,4,5), boson175, charge beta0",
+  "reverse_w320_row_six_raw_orders": [
+    "-12/11",
+    "6/11",
+    "12/11",
+    "-6/11",
+    "0",
+    "0"
+  ],
+  "schema": "direct-splitting-p04-w320-return-gauge-separator-v1"
+}

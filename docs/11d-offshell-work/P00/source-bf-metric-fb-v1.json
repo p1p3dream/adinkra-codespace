@@ -1,0 +1,30 @@
+{
+  "H1760MJ1_sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+  "QGAUGEP1_sha256": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+  "charge_equals_negative_time_gamma": true,
+  "coefficients_checked": {
+    "BF_metric": 743424,
+    "BF_threeform": 1858560,
+    "six_FB_metric": 8177664
+  },
+  "identities": [
+    "source metric BF = i/8 * stored BF metric",
+    "source three-form BF = ktilde * stored BF three-form",
+    "source metric FB = stored six_FB metric / 12 for unweighted derivative bracket"
+  ],
+  "mutation_controls": [
+    "metric_diagonal_halving",
+    "threeform_bf_sign_flip",
+    "metric_fb_sign_flip"
+  ],
+  "nonzero_coefficients": {
+    "BF_metric": 3872,
+    "BF_threeform": 15840,
+    "six_FB_metric": 38720
+  },
+  "physical_adapter_complete": false,
+  "schema": "offshell11-source-bf-metric-fb-v1",
+  "source": "arXiv:0901.4860 Eqs. (236)-(238), pp. 39-40; formal same-gamma structural comparison before opposite-signature conversion",
+  "source_signature": "(+,-,...,-)",
+  "stored_signature": "(-,+,...,+)"
+}

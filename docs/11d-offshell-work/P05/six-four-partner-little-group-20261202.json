@@ -1,0 +1,46 @@
+{
+  "schema": "p05-injective-four-partner-little-group-v1",
+  "null_rotation_tests": [
+    {
+      "quotient_dim": 4,
+      "joint_translation_rank": 1,
+      "fixed_dim": 3
+    },
+    {
+      "quotient_dim": 6,
+      "joint_translation_rank": 3,
+      "fixed_dim": 3
+    }
+  ],
+  "required_old_curl_ranks": [
+    12,
+    6
+  ],
+  "cases": [
+    {
+      "two_forms": 0,
+      "old_vector_curl_ceiling": 12,
+      "old_tensor_curl_ceiling": 0
+    },
+    {
+      "two_forms": 1,
+      "old_vector_curl_ceiling": 9,
+      "old_tensor_curl_ceiling": 3
+    },
+    {
+      "two_forms": 2,
+      "old_vector_curl_ceiling": 6,
+      "old_tensor_curl_ceiling": 6
+    },
+    {
+      "two_forms": 3,
+      "old_vector_curl_ceiling": 3,
+      "old_tensor_curl_ceiling": 9
+    },
+    {
+      "two_forms": 4,
+      "old_vector_curl_ceiling": 0,
+      "old_tensor_curl_ceiling": 12
+    }
+  ]
+}

@@ -153,13 +153,19 @@ The validator rejects:
 - cancellation between inequivalent source domains;
 - a source prepotential silently reused as the target gauge parameter;
 - an unbound incidence basis;
-- a missing or nonzero `F K` certificate.
+- a partial `F K = 0` claim with missing or malformed digests.
 
-An authority-bound `K` can define the target quotient before complete `F` is
-available. Promotion of that quotient into the final equation complex also
-requires the exact `F K = 0` proof. Only a validated specification reaches the
-existing exact rank, kernel, image containment, and quotient backend in
-`src/eleven_dimensional_level18_target_quotient.rs`.
+A checked specification reaches the exact finite rank, kernel, image
+containment, and quotient backend in
+`src/eleven_dimensional_level18_target_quotient.rs`. Its summary is a
+**checkpoint preflight**, not a physical certificate. A digest-shaped string
+and a claimed-zero flag do not authenticate any operator bytes or prove their
+composition. The summary therefore distinguishes
+`checkpoint_quotient_constructed` and `exact_fk_zero_claimed` from
+`physical_target_gauge_quotient_complete` and `exact_fk_zero`; the latter two
+remain false. The physical conclusion needs the typed polynomial operators
+and coefficientwise identities, as well as a kernel and gauge-image
+completeness argument in the intended domain.
 
 The executable audit is:
 
@@ -183,7 +189,7 @@ The artifact also records that the incidence blocks are not the
 second-momentum response columns and that no physical identification between
 those bases is currently available.
 
-Once the missing specification exists, its executable gate is:
+Once the missing specification exists, its executable checkpoint preflight is:
 
 ```bash
 target/release/adinkra-codespace \

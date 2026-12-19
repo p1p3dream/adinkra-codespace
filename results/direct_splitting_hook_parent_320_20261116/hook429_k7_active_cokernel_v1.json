@@ -1,0 +1,151 @@
+{
+  "block_ranks": [
+    [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      8,
+      8
+    ],
+    [
+      [
+        3,
+        1,
+        1,
+        1
+      ],
+      14,
+      13
+    ],
+    [
+      [
+        3,
+        3,
+        1,
+        1
+      ],
+      10,
+      10
+    ],
+    [
+      [
+        3,
+        3,
+        3,
+        1
+      ],
+      6,
+      5
+    ],
+    [
+      [
+        5,
+        1,
+        1,
+        1
+      ],
+      8,
+      8
+    ],
+    [
+      [
+        5,
+        3,
+        1,
+        1
+      ],
+      4,
+      4
+    ],
+    [
+      [
+        5,
+        3,
+        3,
+        1
+      ],
+      2,
+      2
+    ],
+    [
+      [
+        7,
+        1,
+        1,
+        1
+      ],
+      2,
+      2
+    ]
+  ],
+  "boundary": "A necessary two-dual degree-seven gate, not the wedge residual or a degree-seven lift decision. The fixed degree-six correction is one particular solution and may be adjusted within its active kernel.",
+  "degree6_hook_wedge_available": false,
+  "degree6_old_wedge_available": true,
+  "exact_rank": 52,
+  "hook_source_columns": 56,
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_factorized_scalar_k6_bands_v1.json": "d4f86144dd6463819bad7cd592a1bafdac3e15fd055e252ebf5b1a68a0b0e773",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_active_diagonal_v1.json": "8b7def03f7451395d0193cdf5b5562c38d7773bb368d50c806f49b17b5c88ae3",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_band_index_v1.json": "0d85d3fbe76a18b0006f3e92635fe7c5212ea4f5cd25ca2a241347ec622d5538",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_k6_full_symbol_lift_v1.json": "22745e6ece167b5cae6bd78e833c19b35627410e6f0fa83d35b98fd84fb707f3",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k7_active_factor_v1.json": "d013683de1a80c61926fb751099863f93910681ee5a3e1af6994a69d5503e336",
+    "scripts/offshell11/certify_hook429_k7_active_cokernel_v1.py": "08ab01403ed03eda9ef1d1edc03d427e3a5a4f58eb66dfeca89b728cc0f2c819"
+  },
+  "left_cokernel_duals": [
+    [
+      [
+        14,
+        21,
+        0
+      ],
+      [
+        15,
+        11,
+        0
+      ]
+    ],
+    [
+      [
+        34,
+        1,
+        0
+      ]
+    ]
+  ],
+  "matrix_shape": [
+    54,
+    97
+  ],
+  "modular_ranks": {
+    "65521": 52,
+    "65537": 52
+  },
+  "necessary_degree7_wedge_duals": [
+    [
+      [
+        14,
+        21,
+        0
+      ],
+      [
+        15,
+        11,
+        0
+      ]
+    ],
+    [
+      [
+        34,
+        1,
+        0
+      ]
+    ]
+  ],
+  "old_source_columns": 41,
+  "passed": true,
+  "proof": "The complete old and hook degree-seven active-factor matrices join to rank 52 on 54 target rows over Gaussian rationals and two independent Gaussian primes. One exact cokernel functional is 21 times local row 14 plus 11 times local row 15 in weight [3,1,1,1]; the other is local row 34 in weight [3,3,3,1]. A degree-six wedge can be canceled by a degree-seven active correction only if both dual pairings vanish. The old degree-six wedge is archived; the hook degree-six wedge is the missing computation.",
+  "schema": "hook429_k7_active_cokernel_v1"
+}

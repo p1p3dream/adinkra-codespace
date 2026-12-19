@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "closure": -12,
+    "gauge_lift": -144,
+    "product": -12,
+    "scaled_residual": 0,
+    "translation": 0
+  },
+  "charge_pair": [
+    0,
+    0
+  ],
+  "input_sha256": {
+    "BOSGAUH1": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "QGAUGEP1": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600"
+  },
+  "momentum_axis": 0,
+  "mutations": [
+    {
+      "delta": 1,
+      "input": "BF[0,0,0]",
+      "mutated_product": -6,
+      "scaled_residual": 72
+    },
+    {
+      "delta": 1,
+      "input": "six_FB[0,0,0,1]",
+      "mutated_product": -16,
+      "scaled_residual": -48
+    }
+  ],
+  "output_cell": {
+    "column": 1,
+    "row": 0,
+    "sector": "metric"
+  },
+  "schema": "offshell11-product-mutation-witness-v1",
+  "scope": "algebraic single-cell input-mutation controls for the proposed P02 slice; no GPU execution or full closure replay",
+  "unique_product_contributor": {
+    "BF": -2,
+    "intermediate_fermion": 0,
+    "six_FB": 3
+  }
+}

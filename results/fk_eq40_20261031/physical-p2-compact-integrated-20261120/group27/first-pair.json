@@ -1,0 +1,197 @@
+{
+  "all_lane_hash_counts_and_artifact_bytes_match": true,
+  "cases": {
+    "base1": {
+      "aggregate_device_high_water_bytes": 1023132956,
+      "artifact_hashes": [
+        [
+          1073741783,
+          41,
+          "0b523b850ded9e2e103e92ec524db90585b49a52209bf6ee1b637621b9cd907f",
+          2230428
+        ],
+        [
+          1073741783,
+          42,
+          "e1a6cf5d0d7773c9f2bcde5bc4347e472b945ea77d7cacec1aa79dda353b11ea",
+          2230428
+        ],
+        [
+          1073741783,
+          43,
+          "e291e6f0da282af40944cbc80f5d7a79c48980cc9707bb78abcb47561c0a04c0",
+          2230428
+        ],
+        [
+          1073741723,
+          41,
+          "8ff27d9552a69770a476e195cc42048339601f062a0ac47d065b87e5f7be1775",
+          2230428
+        ],
+        [
+          1073741723,
+          42,
+          "bae1adc5c07080dac4abcfdc671e2af1bb1de896cec23aa64842d9dff7c549a7",
+          2230428
+        ],
+        [
+          1073741723,
+          43,
+          "2c0bd55b86bff8e3196691f21b9ed21453abc2f99f0177ea346273d597cb7f85",
+          2230428
+        ],
+        [
+          1073741719,
+          41,
+          "8df4b13aa5cafe5efae127c0383a11351a676d460b8463bc9a4939b32b6f808a",
+          2230428
+        ],
+        [
+          1073741719,
+          42,
+          "b53ed056425ee541ae7b8df4b6ae208cad01c85dad23d752881f69642ef94800",
+          2230428
+        ],
+        [
+          1073741719,
+          43,
+          "614b5a34f95085871c7f597c1eb9c25b33688f12d7b640a3e56891fbe2d75a9b",
+          2230428
+        ]
+      ],
+      "between_two_durable_commits_seconds": 15.695,
+      "checkpoint_bundle_sha256": "63e3a970a3ec27ae1daaffd78a9c5c15c56442c2c92b0e618cba522e239a43cf",
+      "checkpoint_sha256": "93644415f2979ecda1e0da67bcd55e2e6a94149b96f15c705a8acc6b2d1877ac",
+      "compact_leading_resident_bytes": 0,
+      "cubic_context_resident_bytes": 785999312,
+      "durable_batch_cursors": [
+        6234,
+        6268,
+        6302
+      ],
+      "event_log_sha256": "cdc609bfd4a5b5ec1b1d2a17c660c65e3a0b69ca012da8b1bd912df3bbd61e2d",
+      "kernel_event_seconds": 16.451017532348633,
+      "legacy_quadratic_resident_bytes": 237133644,
+      "new_batches": 68,
+      "new_raw_terms": 26590446,
+      "quadratic_kernel_seconds": 8.045436225891113,
+      "raw_observer_seconds": 1.2435165810000004,
+      "semantic_lane_state_sha256": "d8c8726fdebe4bd81eedd99344d44a17090e7f84bc67b7e86e176125abeeb75f",
+      "word_compute_and_checkpoint_seconds": 31.085333168000002,
+      "worker_wall_seconds": 55.157303049
+    },
+    "fast1": {
+      "aggregate_device_high_water_bytes": 923877048,
+      "artifact_hashes": [
+        [
+          1073741783,
+          41,
+          "0b523b850ded9e2e103e92ec524db90585b49a52209bf6ee1b637621b9cd907f",
+          2230428
+        ],
+        [
+          1073741783,
+          42,
+          "e1a6cf5d0d7773c9f2bcde5bc4347e472b945ea77d7cacec1aa79dda353b11ea",
+          2230428
+        ],
+        [
+          1073741783,
+          43,
+          "e291e6f0da282af40944cbc80f5d7a79c48980cc9707bb78abcb47561c0a04c0",
+          2230428
+        ],
+        [
+          1073741723,
+          41,
+          "8ff27d9552a69770a476e195cc42048339601f062a0ac47d065b87e5f7be1775",
+          2230428
+        ],
+        [
+          1073741723,
+          42,
+          "bae1adc5c07080dac4abcfdc671e2af1bb1de896cec23aa64842d9dff7c549a7",
+          2230428
+        ],
+        [
+          1073741723,
+          43,
+          "2c0bd55b86bff8e3196691f21b9ed21453abc2f99f0177ea346273d597cb7f85",
+          2230428
+        ],
+        [
+          1073741719,
+          41,
+          "8df4b13aa5cafe5efae127c0383a11351a676d460b8463bc9a4939b32b6f808a",
+          2230428
+        ],
+        [
+          1073741719,
+          42,
+          "b53ed056425ee541ae7b8df4b6ae208cad01c85dad23d752881f69642ef94800",
+          2230428
+        ],
+        [
+          1073741719,
+          43,
+          "614b5a34f95085871c7f597c1eb9c25b33688f12d7b640a3e56891fbe2d75a9b",
+          2230428
+        ]
+      ],
+      "between_two_durable_commits_seconds": 12.379,
+      "checkpoint_bundle_sha256": "8af25bcb1f5d2f9d16364a5121669a6027a24c56c6925becc454e6264519cbdb",
+      "checkpoint_sha256": "0d5779f675a808864dfd0e067e7b4770e838a1f6b40ca7526320e02ff6d63dd4",
+      "compact_leading_resident_bytes": 137877736,
+      "cubic_context_resident_bytes": 785999312,
+      "durable_batch_cursors": [
+        6234,
+        6268,
+        6302
+      ],
+      "event_log_sha256": "c156dc335f3ec9667546eab359768d11ec949d10cc55b14f861cd2bbf645afa8",
+      "kernel_event_seconds": 16.306372512817383,
+      "legacy_quadratic_resident_bytes": 0,
+      "new_batches": 68,
+      "new_raw_terms": 26590446,
+      "quadratic_kernel_seconds": 1.839013313293457,
+      "raw_observer_seconds": 1.3244842380000001,
+      "semantic_lane_state_sha256": "d8c8726fdebe4bd81eedd99344d44a17090e7f84bc67b7e86e176125abeeb75f",
+      "word_compute_and_checkpoint_seconds": 23.659647167,
+      "worker_wall_seconds": 46.967531105
+    }
+  },
+  "columns": [
+    41,
+    42,
+    43
+  ],
+  "common_start_sha256": "1b61b6e583c394d6b6ccf3c2f7c5d3537431008568b66e6863967dfd33b81334",
+  "group": 27,
+  "reference_case": "fast_native",
+  "reference_sha256": "a483772a95fe5900d9a73458bffca600a55ff6caf6d18d87533572f5d4eadf11",
+  "run_order": [
+    "base1",
+    "fast1"
+  ],
+  "schema": "11d-canonical-p3-compact-leading-matched-replay-v1",
+  "scope": "Shared-device isolated resumed producer runs; excludes any throughput forecast. Checkpoint comparison retains all algebraic fields and ignores only recorded runtime, residency, and timestamp fields.",
+  "timing": {
+    "quadratic_kernel_seconds": {
+      "baseline": 8.045436225891113,
+      "compact": 1.839013313293457,
+      "fractional_change": -0.7714215535789959
+    },
+    "word_compute_and_checkpoint_seconds": {
+      "baseline": 31.085333168000002,
+      "compact": 23.659647167,
+      "fractional_change": -0.2388806953063055
+    },
+    "worker_wall_seconds": {
+      "baseline": 55.157303049,
+      "compact": 46.967531105,
+      "fractional_change": -0.14848028259692947
+    }
+  },
+  "word_after": 136,
+  "word_before": 134
+}

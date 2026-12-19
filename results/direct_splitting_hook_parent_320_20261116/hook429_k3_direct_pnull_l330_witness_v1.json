@@ -1,0 +1,60 @@
+{
+  "boundary": "A correct-frame, one-radical-triple nonzero raw L330 witness. The full N3 tensor and scalar14 Fhat covector are not computed. The n-null k3 source acts in radical degree five at s=0 and cannot cancel this degree-three triple, but this does not establish a nonzero intrinsic image, C_sigma membership, a complete regular identity, gauge descent or irreducibility.",
+  "exact_raw_l330_physical_odd_output": [
+    [
+      0,
+      -7134511104,
+      0
+    ],
+    [
+      1,
+      0,
+      7134511104
+    ],
+    [
+      16,
+      0,
+      -7134511104
+    ],
+    [
+      17,
+      -7134511104,
+      0
+    ]
+  ],
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k3_v1.json": "4871445da38286577ad223e7fa83e110b59cd12a7870b76a46468256ef6274b4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k3_v1.json.gz": "64c6c03ec6ad7f63cb10dd8c3aa6f6f1ac74097f134b90abc5324a9333746328",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_scalar_row_normalization_k0_k5_v1.json": "f3d744052d9850c0f64646ba09f32408fe32c40dc59474b111331040b0a25892",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_parity_eligible_active_intersection_v1.json": "00841bd07048a905a0d2b7ca470d345f84393f9d909d886fc741c332cb785d5f",
+    "results/direct_splitting_hook_parent_320_20261116/hook429_k3_pnull_probe_frame_rejection_v1.json": "56c70a4581a10e0fa393c84281da86f2e96b9bd2f1d7d488bac737defd800c1f",
+    "scripts/offshell11/certify_hook429_k1_active_factor_v1.py": "baeb74895ed809d4347deae3070b119680a2fd34d9d432803cd459768d47a49d",
+    "scripts/offshell11/certify_hook429_k2_active_factor_v1.py": "b423208997f5f703b87494eed064c17a533b86b86ff6989659e69ee54c89dbfe",
+    "scripts/offshell11/certify_hook429_k3_direct_pnull_l330_witness_v1.py": "81224bf70eca1a36b8645211f46e6f7105e68e816b64168462c09970b94f2ffe",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_gamma_trace_identity_v1.py": "14cf9be6429c4fd19d58a7b32a8cdef44a617a4e9d00bf065ac3554628b63009",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_source_spinor_factor_physical_v1.py": "5ca2a55cab2397a7a53f1214f113c23bc1633ac63ef8bca7d43fe4f5803a8941",
+    "scripts/offshell11/p06_grade24_h3_type768_highest_gate.py": "3e6e611bddeac4225762422212355601aee70934bf8932dbed14c89b449f3fad"
+  },
+  "integer_gaussian_contributions": 1206240,
+  "normalized_old_pnull_source": [
+    [
+      21,
+      2
+    ],
+    [
+      25,
+      -2
+    ]
+  ],
+  "one_source_coefficient_mutation_detected": true,
+  "passed": true,
+  "physical_source_groups_nonzero": 1680,
+  "primitive_records_filtered": 125,
+  "proof": "The displayed mixed head has unit-highest old p-null coefficients 14 and -14 on columns 21 and 25, whose primitive source scales are both 7. Their exact scalar source records on radical triple (9,14,15) are transported through the external four-form frame and the signed abstract spinor phase. The complete 144-cell physical vector-spinor source is first assembled, checked against the gamma-traceless 128 reconstruction, and then restricted to its first 128 free cells. The independent pinned odd-to-even and even-to-odd active derivative matrices evaluate the complete C Gamma4 two-D action with Python integer Gaussian accumulation. Four physical odd output cells survive; a source mutation changes them. The previously used archived-intertwiner p-null adapter is not used.",
+  "radical_triple": [
+    9,
+    14,
+    15
+  ],
+  "schema": "hook429_k3_direct_pnull_l330_witness_v1"
+}

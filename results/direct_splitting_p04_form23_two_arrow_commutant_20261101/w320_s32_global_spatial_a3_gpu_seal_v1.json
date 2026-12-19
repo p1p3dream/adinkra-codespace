@@ -1,0 +1,65 @@
+{
+  "average_kernel_ms": 24.248,
+  "cpu_complete_output_control_cells": 1152000,
+  "cpu_complete_output_control_records": 300,
+  "cpu_deterministic_random_output_control_cells": 3840,
+  "cuda_arch": "sm_89",
+  "cuda_compile_flags": "-O3 -std=c++17 -arch=sm_89",
+  "fixture_sha256": "d217fcd57017adef901ca268576ebcb222f443808aa93d8c4387e16cbc229807",
+  "four_modes_byte_identical_zero": true,
+  "gauge_inputs": 32768,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_binary_sha256": "ffaec11041bff8ff1be2e1fe23e6e97bd8a503b3936c0c5cf655b9c4b5bff61e",
+  "gpu_modes": [
+    {
+      "bad": 0,
+      "first": 4294967295,
+      "kernel_ms": 24.28,
+      "max_abs": 0,
+      "mode": 0
+    },
+    {
+      "bad": 0,
+      "first": 4294967295,
+      "kernel_ms": 24.236,
+      "max_abs": 0,
+      "mode": 1
+    },
+    {
+      "bad": 0,
+      "first": 4294967295,
+      "kernel_ms": 24.237,
+      "max_abs": 0,
+      "mode": 2
+    },
+    {
+      "bad": 0,
+      "first": 4294967295,
+      "kernel_ms": 24.237,
+      "max_abs": 0,
+      "mode": 3
+    }
+  ],
+  "host_input_max_abs": 3929600,
+  "input_binary_sha256": "89956d0fec1d843a98033ad962f4788a515e28d038e2e4723f3e99f56b41130f",
+  "input_sha256": {
+    "cuda/direct_p04_w320_s32_global_a3_check_v1.cu": "0a1e7a4ab1da495170ad42d9a93832aec034ea8994faf7f224f365a91611df68",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/old_a3_spatial_output_cyclicity_v1.json": "9c0093de9698e2b5b6acfbb989b027c47ed45f524c2eff3caeda8947e317a07b",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/old_a3_spin10_covariance_core_v1.json": "e460dd9071618c9d2c3640893b60fac57a796757ce395d449bad4c03a8971c60",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/p04_global_full_v1.fixture.json": "d217fcd57017adef901ca268576ebcb222f443808aa93d8c4387e16cbc229807",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/p04_global_full_v1.gpu.log": "d1de24d0e7e62e03e56fc4c5ef4018223da767ffc6967014ca44879f6419efd5",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/p04_global_smoke_v1.sanitizer.log": "e24ff3035f127a31754729756f967c1078a68f7b8ed4c530c948166d1686a3db",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_s32_no_derivative_return_survivor_v1.json": "4a0da83b920efea145cf035f9946adefbf774b9ae353207dfa62c583dedad9a6",
+    "scripts/offshell11/direct_p04_w320_s32_global_gpu_seal_v1.py": "3fe89fa4c0b0904ecc1667955e5f4b4a2dda7e35e6e9aecb10752a43ba4cad07"
+  },
+  "mutation_nonzero_cells": 36,
+  "output_support_sha256": "c80b44c19867f9cbde5a9dbf1e32d329ab6510db6b4950667d4b3c4364aa3b21",
+  "passed": true,
+  "reverse_inputs": 94368,
+  "sanitizer_smoke_errors": 0,
+  "schema": "direct-p04-w320-s32-global-spatial-a3-gpu-seal-v1",
+  "scope": "Complete exact GPU sweep over all 3840 spatial old-A3 output rows for 94368 selected reverse inputs and all 32768 minimal old-gauge coordinate triples at p=e0. It does not test old metric/gravitino outputs, new fermion equations, full supersymmetry closure, or irreducibility. Other auxiliary sectors and full momentum covariance require separate interpretation.",
+  "spatial_output_rows": 3840,
+  "total_exact_device_cells_per_mode": 488202240,
+  "worst_case_four_term_abs_bound": 15718400
+}

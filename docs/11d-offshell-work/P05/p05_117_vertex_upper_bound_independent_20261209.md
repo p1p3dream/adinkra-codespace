@@ -1,0 +1,25 @@
+# Independent check of the upper bound t84 ≤ 9
+
+**Verdict:** the improved bound follows under the accepted strict matched equation atlas and ordinary comparison. This is an existence result, not a computed polynomial representative or a sharp threshold claim.
+
+On the invariant ambient open write δ=−p²/4, p=αk+v+βℓ with k·ℓ=1, v transverse, and α=p·ℓ. The pinned normal trait is p₀=k−2δℓ. On α≠0 adjoin s with s²=α, and use the boost B_s acting by α on k, α⁻¹ on ℓ and 1 on the screen. Fix the null rotation N_ℓ(v) by
+
+    k ↦ k+v−v²ℓ/2,    x ↦ x−(v·x)ℓ on the screen,    ℓ ↦ ℓ.
+
+It is the exponential of the signed rotation L(ℓ,v). Its spin lift is 1+Γ(v)Γ(ℓ)/2, with the forward Clifford commutator convention. Since the boost fixes v and sends ℓ to α⁻¹ℓ, the equality of spin lifts is
+
+    N_ℓ(v/α) B_s = B_s N_ℓ(v).
+
+This is not a projective equality and introduces no cocycle scalar. On p₀ the left side gives αk+v+((−2δ−v²/2)/α)ℓ=p. The root flip s↦−s multiplies the spin lift by the central involution. The true degree-four transition is the ambient Spin action by the strict atlas (L⁴=0); no field-gauge inverse or Laurent projector is used.
+
+The reordered chart uses the polynomial linear screen projection v and a boost with sixteen +1 and sixteen −1 exponents in s on a spinor, or on its dual. The symmetric degree-four lambda coefficient cost is at most four. For degree q in the single 32-letter theta exterior algebra, each negative weight can appear once, giving minimum exponent −min(q,32−q), at least −16. Thus the action on I⁴ has exponents at least −20. The constant homogeneous ideal coefficient frame, or any fixed constant inclusion/projection used to express it, introduces no momentum denominators. Inverse-action coefficient conventions do not alter the bound because the inverse also comprises one s-independent shear and one boost with the same weight multiset.
+
+Put T=ℓ∧u, with u the transverse isotropic highest three-form, and let w_T be its normalized ordinary bottom-84 wave section under the accepted punctured comparison. It reads u at k. The inverse chart sends T to αT: the unipotent fixes ℓ∧u, since each screen correction is proportional to the already present ℓ. Therefore on the null chart the ordinary equivariant comparison sends the image of α times the transported e to w_T provided e(0) maps to w_T(k). An actual e exists in the regular seed equation lattice over Q[δ]_(δ), by the accepted Smith presentation and ordinary comparison at the *nonzero seed*, not from a formal guess. Coefficient and membership denominators of a finite algebraic lift are functions of δ alone with nonzero value at 0, so they may all be inverted on a further invariant ambient open retaining the entire null cone. This is not shrinking by the chosen chart coordinate and does not remove any relevant null point.
+
+Transport αe and average with its root-flipped expression in the same ambient frame. Both restrictions give w_T because the even tensor wave is fixed by the center and the actual matching is equivariant. Averaging retains even s exponents; after the factor α the lower bound is −18. Multiplying by α⁹ makes the coefficient rows regular on the invariant ambient open, including α=0. Equivalently this is α¹⁰ times the average of the transport of e. This is an ambient polynomial/rational-in-δ statement, not yet a membership claim.
+
+The membership step uses two different facts. On the punctured ambient open, the strict \(S^*\) is an actual subbundle of the fixed I⁴ with locally free quotient, by the archived free complement on the étale charts and descent. The image of the cleared ambient section in that quotient is zero on the dense original chart, hence zero everywhere on the puncture. **This is the step across the codimension-one set α=0.** Reflexivity alone would not do it. At the remaining vertex, \(S=j_*S^*\) and the regular section extends by that actual reflexive prolongation. Its class in C agrees with α⁹w_T on the dense null chart, hence in W globally by torsion-freeness and the matched embedding C→W. No independently transported chart section has to be chosen or glued.
+
+Choose the Borel making the line ℓ and the transverse u jointly highest. The coordinate function α transforms as the vector ℓ, not its opposite: (g·α)(p)=〈p,gℓ〉. The product α⁹w_T is nonzero at k, highest, and pure in the 84 tower by the established Cartan multiplication / right torus grading. It is therefore 84[9], not just an arbitrary nonhomogeneous section supported on a chart. The actual charge thresholds give t44,t128≤t84≤9, and the same tower multiplication gives m⁹W⊂C.
+
+References: the accepted punctured null review, sections 1–3, for the algebraic seed, the signed chart, strict subbundle and actual comparison; the matched-origin extension review, “Set-up and extensions” and “A singular extension,” for the reflexive prolongation and C→W; the reflexive-wave vertex note, section 2, for the grading and Cartan multiplication. The local strictness and ordinary comparison are indispensable hypotheses. The bound uses no sampled equation, pole or physical row.

@@ -1,0 +1,63 @@
+{
+  "boundary": "Exact matrix-free Gram-inverse band contraction equals explicit primitive-scalar contraction across every target type at one degree-four source line. This validates the 44+84 even-factor route, not all bands or an integral DVR matrix.",
+  "checks": [
+    {
+      "exact_cell_mismatches": 0,
+      "mode": "wedge",
+      "nonzero_abstract_factor_charge_cells": 289,
+      "target_irrep_index": 0
+    },
+    {
+      "exact_cell_mismatches": 0,
+      "mode": "wedge",
+      "nonzero_abstract_factor_charge_cells": 119,
+      "target_irrep_index": 1
+    },
+    {
+      "exact_cell_mismatches": 0,
+      "mode": "wedge",
+      "nonzero_abstract_factor_charge_cells": 25,
+      "target_irrep_index": 2
+    },
+    {
+      "exact_cell_mismatches": 0,
+      "mode": "wedge",
+      "nonzero_abstract_factor_charge_cells": 0,
+      "target_irrep_index": 3
+    },
+    {
+      "exact_cell_mismatches": 0,
+      "mode": "wedge",
+      "nonzero_abstract_factor_charge_cells": 0,
+      "target_irrep_index": 4
+    },
+    {
+      "exact_cell_mismatches": 0,
+      "mode": "contraction",
+      "nonzero_abstract_factor_charge_cells": 289,
+      "target_irrep_index": 0
+    },
+    {
+      "exact_cell_mismatches": 0,
+      "mode": "contraction",
+      "nonzero_abstract_factor_charge_cells": 119,
+      "target_irrep_index": 1
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_even_factor_degree4_highest_v1.json": "c1d54cd5388e5d5f27a4c53a61544ef1fbce6c675acbf068cd56f6092a9bf24a",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_irrep0_v1.json.gz": "df737ea9c8b2c479348fb5d5b8ecd3260a337dea7b0e19e02e57c5a3264842e8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_full_scalar_source_k4_v1.json": "9e12a6bbc3590123f4dc003e9e171ed47bb8fdf146b806806d44f95f69e1dd37",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k3_v1.json": "c8a46b4a09f1067d429dd8acba1cc9307179f712bfc49f6ee4893114ef37d0a4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k4_v1.json": "a8e36935fe4a7e5554c9730cba8c7359df5d83d0285df0f269011aa57b4a1584",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_radical_highest_k5_v1.json": "90b2beaa28c4edaa72b04a90d289d5e1c9965a8b868025b328b5e2d832640881",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_factorized_band_k4_canary_v1.py": "6d7c18b6c2c162b48587f67c19bc50fa64e1361fe7c72dfc2662410b6bfc2740",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_fk_degree2_84_survivor_grade4_scalar_basis_v1.py": "0751b8e3508181ff2cb7d8fa2cd64dbb4b61ab2383238ec154bf26afdce23a53",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_full_scalar_source_k4_v1.py": "06b51fab89f074190198939406e592ecbe3c6337b85fbe34b0d46e47f08dc6b3"
+  },
+  "passed": true,
+  "schema": "coupled-vector-320-factorized-band-k4-canary-v1",
+  "source_factor_line_index": 0,
+  "source_irrep_index": 0,
+  "source_radical_degree": 4
+}

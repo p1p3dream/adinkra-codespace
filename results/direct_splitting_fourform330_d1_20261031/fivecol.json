@@ -1,0 +1,85 @@
+{
+  "K9_source_full_dual_covariance_checks": 746496,
+  "N2_radical_target_support": [
+    2944,
+    2560,
+    20864,
+    30208,
+    2304
+  ],
+  "bindings": {
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/direct_splitting_grade14_h_screen_join_20261031/receipt.json": "f2098e579ef966cfabdc9592e76394dda8b9d11b5176b434af44f14285038a68",
+    "results/direct_splitting_vector_spinor320_k9n1_20261031/receipt.json": "f3754462f8589a7b02eaeda38da8c9058866a9e33fd94f5bd9c21ae6540bc445",
+    "results/direct_splitting_vector_spinor320_k9n1_20261031/source.json": "f63a8301402576657f4e7e4df75257232f664e0fbef9ecca0cab4a9d6386efcf",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "boundary": "Full rank on the five explicitly constructed candidate scalar channels in the radical-target-spinor N2 residual block. Algebraic and full Spin9 covariance controls pass, but independent variance/audit is required before complete five-channel exclusion is promoted. Four 84p/N3 scalar-image channels and their other constraint blocks remain open. No physical-head theorem.",
+  "dual_gamma_lie_entry_checks": 82944,
+  "exact_five_by_five_witness": {
+    "determinant": 869730877440,
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        64,
+        0
+      ],
+      [
+        0,
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        -1152
+      ],
+      [
+        -320,
+        -288,
+        0,
+        0,
+        0
+      ],
+      [
+        320,
+        -288,
+        0,
+        0,
+        0
+      ]
+    ],
+    "pivot_rows": [
+      0,
+      2,
+      67,
+      74,
+      76
+    ]
+  },
+  "form126_full_lie_coordinate_checks": {
+    "hodge_wedge": 25200,
+    "metric_contraction": 75600
+  },
+  "missing_charge_dual_mutation_detected": true,
+  "passed": true,
+  "rank_mod": {
+    "65521": 5,
+    "65537": 5
+  },
+  "schema": "direct-splitting-fourform330-d1-fivecol-v1",
+  "source_N2_Csigma_status": "36 channels admitted; 126 and 84n source membership not needed for an ambient injectivity conclusion",
+  "source_channels": [
+    "36/N2 physical44-rad36",
+    "36/N2 physical84-rad84",
+    "126/N2 physical84-rad36 Hodge wedge",
+    "126/N2 physical84-rad84 contraction",
+    "84n/N1 physical128-rad16 gamma wedge"
+  ]
+}

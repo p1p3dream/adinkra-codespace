@@ -1,0 +1,25 @@
+# The ordinary-type comparison reduces to two multiplicity lines on the null trait
+
+Work in the saturated scalar trait lattice of the [complete Casimir-21 isotype](full32-scalar-isotype-null-roadmap-20261203.md). This is a test for the representation type of the ordinary waves **before** any candidate kinetic or Euler reduction. Two copies of a type are not two physical supergravity multiplets.
+
+The 16 active charge operators can be normalized constantly along p(s)=k+s^4 l: in orthogonal real charge axes the active form is constant and the other half scales as s^4. They act on the unscaled theta half. The scalar filtration is stable for the active Clifford algebra and transverse Spin(9). Both are semisimple over the complex numbers here. Its associated graded has the same total multiplicity of the ordinary active-Clifford/little-group module as the transported rest space.
+
+At rest the left oscillator is active oscillator tensor spectator oscillator. The latter restricts to Spin(9) as 44+84+128, via the same spinor action on the 16 spectator charge labels as in the ordinary massless oscillator. The right multiplicity consists of **two** copies of the spatial three-form, each restricting as 84+36. Consequently there is **one Spin(9)-invariant contraction per right copy**, through 84, and two copies of the ordinary active-Clifford module in total. In particular, the large degree-zero piece of the filtration contains **none**: its multiplicity is the dual active oscillator, which has no trivial Spin(9) summand. The [exterior weight count](p05_full32_scalar_null_channels-20261203.json) likewise finds none in ambient degree one. The first admitted ambient slots at degrees two and three occur once each.
+
+## Why both slots actually occur in the selected isotype
+
+Use the active gamma matrices a_i, i=1,...,16, in the normalized matrix partial-trace model of the trait. One right copy has Schmidt matrices a_i a_j in the common degree-2 two-form frame. The other has the same matrices multiplied by active parity Gamma, up to a common nonzero scalar and the volume identification of the two frames: the top right vacuum is the full Clifford volume, and removing two modes leaves the complementary word. The unique Spin(9) invariant comparison in each copy pairs its 84 with the spectator 84. Write the corresponding nonzero spectator spinor-valued two-form as psi_ij. In the common vacuum identification it obeys sum_i a_i psi_ij=0: the gamma trace would be a Spin(9) invariant in 16 tensor (44+84+128), which has none.
+
+Project to a spectator PBW word I of length r. The partial trace computed on the ordinary intertwiner has multiplicity covector proportional, in common Clifford frames, to
+[
+    C_I=\sum_{a<b} a_a a_b a_I\,\psi_{ab}.
+]
+For this formula, the spectator transpose generators are i Gamma a_i. Moving the parity factors through the word on spinors of fixed parity contributes only an invertible common phase. The degree-14 right copy multiplies the result by Gamma. Thus its relative sign against the degree-2 copy changes by (-1)^r, up to one constant choice of the second intertwiner. The additional active parity used to convert the graded tensor convention back to PBW coefficients is common to both.
+
+Moving gamma matrices past one another, modulo the gamma-trace relation, gives C_empty=C_i=0, C_ij=-4 psi_ij and C_ijk=-4(a_i psi_jk+a_j psi_ki+a_k psi_ij) for distinct ordered indices. The last tensor is nonzero: contracting its Clifford wedge with a_i gives (16-4) psi_jk. The [checker](../../../scripts/offshell11/p05_full32_scalar_physical_filtration.py) independently reduces these universal word identities in a 120-column pair basis with all 16 gamma-trace multiples. The augmented rank rises from 16 to 17 only in degrees two and three. [Receipt](p05_full32_scalar_physical_filtration-20261203.json).
+
+The two intertwiners have proportional nonzero degree-two symbols. The linear combination cancelling them has nonzero degree-three symbol because their relative sign reverses. Hence the two primitive ordinary-type lines have filtration degrees **2 and 3** (trait powers 4 and 6 of s). They exhaust this isotypic multiplicity. No assertion about regular descent over all momentum variables follows from this one trait.
+
+## Decisive next computation
+
+Restrict the actual opposite-time kinetic to these **two primitive lines on both sides**, with the fixed normalization and phase conventions. Compute its two invariant factors over the normal trait and the radical-charge action, retaining gauge and all admissible normalization choices. This addresses an actual ordinary-type block, unlike the [separate primitive reflection-sector controls](p05_full32_scalar_normal_pair-20261203.md). A first normal crossing with the right residue is necessary only under the specified physical readout and kinetic hypotheses. If the block passes, check all nonordinary types for spurious waves and verify a global polynomial gauge/kinetic presentation. Do not infer a global theory or an obstruction to all possible actions from this block.

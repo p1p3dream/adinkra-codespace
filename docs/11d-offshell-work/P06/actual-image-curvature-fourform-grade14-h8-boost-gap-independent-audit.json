@@ -1,0 +1,59 @@
+{
+  "branches": {
+    "minus": {
+      "all_h0_h2_h4_coordinates_zero": true,
+      "first_h8_coordinate_rank": 5,
+      "surviving_dimension": 5
+    },
+    "plus": {
+      "all_h0_h2_h4_coordinates_zero": true,
+      "first_h8_coordinate_rank": 5,
+      "surviving_dimension": 5
+    }
+  },
+  "correction_h7": "N7+sN5+s^2N3+s^3N1",
+  "formula": "At p(s)=sqrt(s) boost_s(z), i_p A'=B/2 and a homogeneous regular U of momentum degree m=q-1 yields a fixed-N source block with ord_s=(m+N-d/2)/2. The boost diagonalizes N, so no same-N higher s jet occurs. N+2 raises selector height N+2ord_s by four.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-full20-rank.json": "fddaece0eeef9bdd4693e51dbd12a7ddbae741819ec1a3031dd47751ea11e006",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-geometric-jets.json": "c34bf622c74f8717eb84585a2728daab0a69225099b633e99b50176cf1f7c5bf",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h6-three-row-necessary-reduction.json": "ed182f17ded8202483c030270c7a2bc110b114f8f211e0f2ad8dfc3a8954fcfe",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-h8-preflight.json": "70f41c8c8a2648089cee502fa94204da784e875d053a5863c87c9b4c46a3b3ab",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-q2-h6-filtered-jets.json": "bff715ee8f2809379ceafb167b00c5f2282ad052881d460a1977b252c1fefaf9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-source-height-inventory.json": "462b75a4a0ff1a7d910ccad2fdff3aedfb60faa992c2d8e1990a9fd38e91162f"
+  },
+  "passed": true,
+  "schema": "p06-grade14-h8-boost-gap-independent-audit-v1",
+  "scope": "Exact homogeneous strict regular-G4 boost-gap and coordinate preflight only. It proves no surviving h6 source has an h8 jet; it does not evaluate the h8 target or correction image.",
+  "six_h6_channel_checks": [
+    {
+      "first_h": 6,
+      "name": "q2-theta18-00010",
+      "next_h": 10
+    },
+    {
+      "first_h": 6,
+      "name": "q2-theta18-00010-copy1",
+      "next_h": 10
+    },
+    {
+      "first_h": 6,
+      "name": "q2-theta18-10100",
+      "next_h": 10
+    },
+    {
+      "first_h": 6,
+      "name": "q4-theta22-00010",
+      "next_h": 10
+    },
+    {
+      "first_h": 6,
+      "name": "q6-theta26-00010",
+      "next_h": 10
+    },
+    {
+      "first_h": 6,
+      "name": "q8-theta30-00010",
+      "next_h": 10
+    }
+  ]
+}

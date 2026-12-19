@@ -1,0 +1,468 @@
+diff --git a/Cargo.toml b/Cargo.toml
+index 830fb84..1d60f0a 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -6,6 +6,7 @@ edition = "2024"
+ [features]
+ default = []
+ cuda = []
++fk-primal-p3 = ["cuda"]
+ 
+ [dependencies]
+ matrixmultiply = { version = "0.3", features = ["threading"] }
+diff --git a/src/eleven_dimensional_b5_majorana_target_join.rs b/src/eleven_dimensional_b5_majorana_target_join.rs
+index 7f9f867..f8f458e 100644
+--- a/src/eleven_dimensional_b5_majorana_target_join.rs
++++ b/src/eleven_dimensional_b5_majorana_target_join.rs
+@@ -516,6 +516,39 @@ fn compact_metric(g: &[Matrix]) -> Matrix {
+     metric
+ }
+ 
++/// Coefficient matrices for the intrinsic bracket `S x S -> V` in the
++/// abstract target-stream Chevalley basis. `C Gamma(v)` consumes a
++/// vector argument; the inverse vector metric raises that index to
++/// produce the bracket's *output* coordinate. Normalize against the
++/// archived zero-weight bracket, which has the same spinor convention.
++/// This table is intentionally not the archived p3 translation table.
++pub(crate) fn primal_covariant_translation_weight_basis() -> Vec<ExactMatrix> {
++    let gamma = abstract_gammas();
++    let metric = compact_metric(&gamma);
++    let metric_inverse = inverse(&metric);
++    let charge = from_rational(
++        &crate::eleven_dimensional_abstract_clifford_join::solved_target_spinor_bilinear(),
++    );
++    let bilinears = gamma.iter().map(|g| mul(&charge, g)).collect::<Vec<_>>();
++    let raw: Vec<_> = (0..V)
++        .map(|w| {
++            (0..V).fold(z(S, S), |sum, i| {
++                add(&sum, &scale(&bilinears[i], metric_inverse[w][i].clone()))
++            })
++        })
++        .collect();
++    let legacy =
++        crate::eleven_dimensional_level16_couplings::translation_weight_basis_coefficients();
++    let (a, b) = (0..S)
++        .flat_map(|a| (0..S).map(move |b| (a, b)))
++        .find(|&(a, b)| raw[10][a][b] != q(0, 0))
++        .expect("nonzero zero-weight intrinsic bracket");
++    let (re, im) = legacy[a][b][10];
++    let factor = q(re, im) / raw[10][a][b].clone();
++    assert_ne!(factor, q(0, 0));
++    raw.iter().map(|b| scale(b, factor.clone())).collect()
++}
++
+ fn certified_weight_metric_signature(metric: &Matrix) -> Option<[usize; 3]> {
+     if metric.len() != V || metric.iter().any(|row| row.len() != V) {
+         return None;
+@@ -766,6 +799,107 @@ pub fn write_artifact(path: &Path) -> io::Result<()> {
+ mod tests {
+     use super::*;
+ 
++    fn bracket_chevalley_residual(table: &[Matrix]) -> usize {
++        let mut count = 0;
++        for direction in [Direction::Raise, Direction::Lower] {
++            for root in 0..5 {
++                let spin = spinor_generator(root, direction);
++                let vector = vector_generator(root, direction);
++                for w in 0..V {
++                    let lhs = (0..V).fold(z(S, S), |sum, j| {
++                        add(&sum, &scale(&table[j], vector[w][j].clone()))
++                    });
++                    let rhs = add(&mul(&tr(&spin), &table[w]), &mul(&table[w], &spin));
++                    count += residuals(&lhs, &rhs);
++                }
++            }
++        }
++        count
++    }
++
++    #[test]
++    fn frozen_p3_translation_tensor_variance_canary() {
++        let join = exact_target_join();
++        let frozen =
++            crate::eleven_dimensional_level16_couplings::translation_weight_basis_coefficients();
++        let archived = (0..V)
++            .map(|j| {
++                (0..S)
++                    .map(|a| (0..S).map(|b| {
++                        let (re, im) = frozen[a][b][j];
++                        q(re, im)
++                    }).collect())
++                    .collect::<Matrix>()
++            })
++            .collect::<Vec<_>>();
++        let covariant = primal_covariant_translation_weight_basis();
++        assert_eq!(archived[10], covariant[10]);
++        let by_weight = archived.iter().zip(&covariant)
++            .map(|(a,b)| residuals(a,b)).collect::<Vec<_>>();
++        let corrected_bad = bracket_chevalley_residual(&covariant);
++        let archived_bad = bracket_chevalley_residual(&archived);
++        assert_eq!(corrected_bad, 0);
++        assert!(archived_bad > 0);
++        let charge = from_i8(&crate::eleven_dimensional_majorana::real_charge_conjugation());
++        let cart = real_gammas().into_iter().map(|g| mul(&charge, &g)).collect::<Vec<_>>();
++        let dual_change = tr(&join.majorana_to_spinor);
++        let transport = |table:&[Matrix], axis:usize| {
++            let w=(0..V).fold(z(S,S), |sum, j|
++                add(&sum, &scale(&table[j],join.upper_vector_to_lorentz[axis][j].clone())));
++            mul(&dual_change,&mul(&w,&join.majorana_to_spinor))
++        };
++        let mut scalar = None;
++        let mut archived_outside_clifford_span_by_axis = Vec::new();
++        for axis in 0..V {
++            let actual=transport(&covariant,axis);
++            let expected=&cart[axis];
++            let (a,b)=(0..S).flat_map(|a|(0..S).map(move|b|(a,b)))
++                .find(|&(a,b)| expected[a][b]!=q(0,0)).unwrap();
++            let c = actual[a][b].clone()/expected[a][b].clone();
++            assert_ne!(c,q(0,0));
++            assert_eq!(residuals(&actual,&scale(expected,c.clone())),0);
++            assert_eq!(scalar.get_or_insert(c.clone()), &c);
++            let old=transport(&archived,axis);
++            let projection = cart.iter().fold(z(S,S), |sum,gamma| {
++                let scalar = old.iter().flatten().zip(gamma.iter().flatten())
++                    .map(|(x,y)| x.clone()*y.clone()).sum::<ExactGaussian>()/q(S as i64,0);
++                add(&sum,&scale(gamma,scalar))
++            });
++            archived_outside_clifford_span_by_axis.push(residuals(&old,&projection));
++        }
++        assert!(archived_outside_clifford_span_by_axis.iter().sum::<usize>() > 0);
++        let mut rows = Vec::new();
++        for (w,m) in covariant.iter().enumerate() {
++            assert_eq!(residuals(m,&tr(m)), 0);
++            for (a,row) in m.iter().enumerate() {
++                for (b,v) in row.iter().enumerate() {
++                    if *v!=q(0,0) {
++                        rows.push([w as i64,a as i64,b as i64,*v.re.numer(),*v.re.denom(),
++                                   *v.im.numer(),*v.im.denom()]);
++                    }
++                }
++            }
++        }
++        let c = scalar.unwrap();
++        let report = serde_json::json!({
++            "schema": "fk-primal-p3-translation-bridge-v1",
++            "archived_table_chevalley_residual_entries": archived_bad,
++            "corrected_table_chevalley_residual_entries": corrected_bad,
++            "chevalley_entries_checked_per_table": 10*V*S*S,
++            "residual_entries_between_tables_by_weight": by_weight,
++            "archived_cartesian_rows_outside_vector_bilinear_span_by_axis":
++                archived_outside_clifford_span_by_axis,
++            "corrected_global_cartesian_CGamma_scale": [
++                *c.re.numer(),*c.re.denom(),*c.im.numer(),*c.im.denom()
++            ],
++            "corrected_table_rows_w_a_b_real_num_den_imag_num_den": rows,
++        });
++        if let Some(path)=std::env::var_os("ADYNKRA_PRIMAL_TRANSLATION_AUDIT") {
++            fs::write(path, serde_json::to_string_pretty(&report).unwrap()+"\n").unwrap();
++        }
++        eprintln!("archived bracket residuals: {archived_bad}; corrected: {corrected_bad}; scale {c}");
++    }
++
+     #[test]
+     fn exact_join_closes_generators_and_all_gamma_trace_states() {
+         let report = verify();
+diff --git a/src/eleven_dimensional_physical_curvature.rs b/src/eleven_dimensional_physical_curvature.rs
+index 9944070..74c8eb2 100644
+--- a/src/eleven_dimensional_physical_curvature.rs
++++ b/src/eleven_dimensional_physical_curvature.rs
+@@ -2909,11 +2909,80 @@ fn eliminate_one_degree(
+ pub fn apply_leading_physical_x(d_h: &BTreeMap<usize, ExactQi>) -> PhysicalXImage {
+     let raw_two = cached_gamma_dh_operator(2).apply_sparse(d_h);
+     let raw_five = cached_gamma_dh_operator(5).apply_sparse(d_h);
++    assemble_leading_x_from_gamma_contractions(&raw_two, &raw_five)
++}
++
++/// Pull both spinorial arguments back from the primal Majorana basis to
++/// the lower-spinor frame before contracting the raised gamma bilinear.
++///
++/// This is distinct from the lower-frame `apply_leading_physical_x`.
++/// In primal coordinates the contracted gamma is `C Gamma_I`, not
++/// `Gamma_I C`. The change must precede the mixed-trace/exterior quotient.
++pub(crate) fn apply_primal_leading_x(d_h: &BTreeMap<usize, ExactQi>) -> PhysicalXImage {
++    fn primal_raw(degree: usize, d_h: &BTreeMap<usize, ExactQi>) -> BTreeMap<usize, ExactQi> {
++        let masks = masks_of_degree(degree);
++        cached_gamma_dh_operator(degree)
++            .apply_sparse(d_h)
++            .into_iter()
++            .map(|(index, value)| {
++                // C^{-1} conjugates each spatial Clifford generator to its
++                // negative and leaves the timelike one fixed.
++                let spatial_degree = (masks[index / VECTOR_DIMENSION] >> 1).count_ones();
++                let factor = if spatial_degree % 2 == 0 { 1 } else { -1 };
++                (index, value.scaled(&r(factor)))
++            })
++            .collect()
++    }
++    let two = primal_raw(2, d_h);
++    let five = primal_raw(5, d_h);
++    assemble_leading_x_from_gamma_contractions(&two, &five)
++}
++
++#[cfg(test)]
++#[test]
++fn primal_hook_transport_removes_old_vector_gauge_pbw_witness() {
++    let g = real_gammas();
++    for (degree, outer, mask) in [(2, 17, 3), (5, 24, 31)] {
++        let mut input = BTreeMap::new();
++        for (d, e, sign) in [(outer, 0, 1), (0, outer, -1)] {
++            add_sparse(&mut input, dh_index(d, e, 1), ExactQi::from_integer(sign));
++            for v in 0..VECTOR_DIMENSION {
++                for s in 0..SPINOR_DIMENSION {
++                    let coefficient: i64 = (0..SPINOR_DIMENSION)
++                        .map(|t| i64::from(g[v][s][t]) * i64::from(g[1][t][e]))
++                        .sum();
++                    if coefficient != 0 {
++                        add_sparse(
++                            &mut input,
++                            dh_index(d, s, v),
++                            ExactQi::from_rational(-sign * coefficient, 11),
++                        );
++                    }
++                }
++            }
++        }
++        let old = apply_leading_physical_x(&input);
++        let primal = apply_primal_leading_x(&input);
++        let row = masks_of_degree(degree).iter().position(|&i| i == mask).unwrap()
++            * VECTOR_DIMENSION;
++        assert!(primal.x_two_11000.is_empty() && primal.x_five_10002.is_empty());
++        if degree == 2 {
++            assert_eq!(old.x_two_11000[&row], ExactQi::from_rational(9, 440));
++        } else {
++            assert_eq!(old.x_five_10002[&row], ExactQi::from_rational(3, 154).times_i());
++        }
++    }
++}
++
++fn assemble_leading_x_from_gamma_contractions(
++    raw_two: &BTreeMap<usize, ExactQi>,
++    raw_five: &BTreeMap<usize, ExactQi>,
++) -> PhysicalXImage {
+     let (x_two_11000, x_two_compensators) =
+-        eliminate_one_degree(2, &raw_two, ExactQi::from_rational(1, 16));
++        eliminate_one_degree(2, raw_two, ExactQi::from_rational(1, 16));
+     let (x_five_10002, x_five_compensators) = eliminate_one_degree(
+         5,
+-        &raw_five,
++        raw_five,
+         ExactQi {
+             real: r(0),
+             imaginary: rr(1, 16),
+@@ -4852,6 +4921,14 @@ fn exact_qi_to_solver_gaussian(
+ fn build_fx_derivative_templates(
+     vector_weight: usize,
+     target_spinor: usize,
++) -> Result<FxDerivativeTemplates, String> {
++    build_fx_derivative_templates_with_input_variance(vector_weight, target_spinor, false)
++}
++
++fn build_fx_derivative_templates_with_input_variance(
++    vector_weight: usize,
++    target_spinor: usize,
++    primal: bool,
+ ) -> Result<FxDerivativeTemplates, String> {
+     if vector_weight >= VECTOR_DIMENSION || target_spinor >= SPINOR_DIMENSION {
+         return Err("B5 target coordinate is out of range".to_string());
+@@ -4889,7 +4966,11 @@ fn build_fx_derivative_templates(
+                 }
+             }
+         }
+-        let image = apply_leading_physical_x(&d_h);
++        let image = if primal {
++            apply_primal_leading_x(&d_h)
++        } else {
++            apply_leading_physical_x(&d_h)
++        };
+         let mut response = Vec::with_capacity(image.x_two_11000.len() + image.x_five_10002.len());
+         response.extend(
+             image
+@@ -4926,11 +5007,36 @@ pub(crate) fn visit_exact_fx_derivative_templates<F>(
+     target_spinor: usize,
+     mut visit: F,
+ ) -> Result<(), String>
++where
++    F: FnMut(ExactFxDerivativeTemplateEntry),
++{
++    visit_exact_fx_derivative_templates_with_variance(vector_weight, target_spinor, false, &mut visit)
++}
++
++/// Candidate target-side derivative table for a separately audited primal
++/// response run. This does not retype the existing archived p2/p3 columns.
++pub(crate) fn visit_exact_primal_fx_derivative_templates<F>(
++    vector_weight: usize,
++    target_spinor: usize,
++    mut visit: F,
++) -> Result<(), String>
++where
++    F: FnMut(ExactFxDerivativeTemplateEntry),
++{
++    visit_exact_fx_derivative_templates_with_variance(vector_weight, target_spinor, true, &mut visit)
++}
++
++fn visit_exact_fx_derivative_templates_with_variance<F>(
++    vector_weight: usize,
++    target_spinor: usize,
++    primal: bool,
++    visit: &mut F,
++) -> Result<(), String>
+ where
+     F: FnMut(ExactFxDerivativeTemplateEntry),
+ {
+     for (derivative_spinor_weight_index, entries) in
+-        build_fx_derivative_templates(vector_weight, target_spinor)?
++        build_fx_derivative_templates_with_input_variance(vector_weight, target_spinor, primal)?
+             .into_iter()
+             .enumerate()
+     {
+diff --git a/src/eleven_dimensional_second_momentum_gpu.rs b/src/eleven_dimensional_second_momentum_gpu.rs
+index b074401..61110ec 100644
+--- a/src/eleven_dimensional_second_momentum_gpu.rs
++++ b/src/eleven_dimensional_second_momentum_gpu.rs
+@@ -40,8 +40,12 @@ pub(crate) const FUNCTIONAL_ROW_COUNT: usize = GAUGE_DEGREE_COUNT
+     * SECTOR_COUNT
+     * GPU_FX_FUNCTIONAL_SEEDS.len()
+     * SECOND_MOMENTUM_FX_BUCKETS_PER_SEED;
++#[cfg(not(feature = "fk-primal-p3"))]
+ pub(crate) const GPU_P3_FX_SCHEMA: &str =
+     "adynkra-11d-second-momentum-gpu-p3-fx-v1-one-seed-axis-retained";
++#[cfg(feature = "fk-primal-p3")]
++pub(crate) const GPU_P3_FX_SCHEMA: &str =
++    "adynkra-11d-second-momentum-gpu-p3-primal-fx-v1-one-seed-axis-retained";
+ pub(crate) const P3_CONTRACTION_AXIS_COUNT: usize = 11;
+ pub(crate) const P3_X2_OUTPUT_COORDINATES: usize = 55 * 11;
+ pub(crate) const P3_X5_OUTPUT_COORDINATES: usize = 462 * 11;
+@@ -736,10 +740,35 @@ fn push_exact_coefficient_components(
+     });
+ }
+ 
++// The legacy gauge operators are expressed with the phased D labels.
++// The primal profile uses the raw target-stream spinor coordinate join
++// for both slots. Undo that phase conjugation before taking the seeds.
++fn profile_gauge_form_operator_basis() -> Vec<(usize, Vec<usize>, crate::eleven_dimensional_clifford::Matrix)> {
++    let mut basis = crate::eleven_dimensional_clifford::gauge_form_operator_basis();
++    if cfg!(feature = "fk-primal-p3") {
++        let phases = crate::eleven_dimensional_clifford::spinor_chevalley_basis_phases();
++        for (_, _, matrix) in &mut basis {
++            for (i, row) in matrix.iter_mut().enumerate() {
++                for (j, value) in row.iter_mut().enumerate() {
++                    if phases[i] != phases[j] {
++                        *value = -value.clone();
++                    }
++                }
++            }
++        }
++    }
++    basis
++}
++
++#[cfg(not(feature = "fk-primal-p3"))]
++use crate::eleven_dimensional_physical_curvature::visit_exact_fx_derivative_templates as profile_visit_fx_templates;
++#[cfg(feature = "fk-primal-p3")]
++use crate::eleven_dimensional_physical_curvature::visit_exact_primal_fx_derivative_templates as profile_visit_fx_templates;
++
+ fn p3_denominator_admissibility_report() -> Result<P3DenominatorAdmissibilityReport, String> {
+     let mut records = Vec::new();
+     for (copy_ordinal, (degree, _, matrix)) in
+-        crate::eleven_dimensional_clifford::gauge_form_operator_basis()
++        profile_gauge_form_operator_basis()
+             .into_iter()
+             .enumerate()
+     {
+@@ -795,7 +824,7 @@ fn p3_denominator_admissibility_report() -> Result<P3DenominatorAdmissibilityRep
+     for vector_weight in 0..11 {
+         for spinor_weight in 0..32 {
+             let mut template_ordinal = 0_usize;
+-            crate::eleven_dimensional_physical_curvature::visit_exact_fx_derivative_templates(
++            profile_visit_fx_templates(
+                 vector_weight,
+                 spinor_weight,
+                 |entry| {
+@@ -885,7 +914,11 @@ fn p3_denominator_admissibility_report() -> Result<P3DenominatorAdmissibilityRep
+                 && entry.modular_static_build_passed
+         });
+     Ok(P3DenominatorAdmissibilityReport {
+-        schema_version: "adynkra-11d-p3-denominator-admissibility-v1".to_string(),
++        schema_version: if cfg!(feature = "fk-primal-p3") {
++            "adynkra-11d-p3-primal-denominator-admissibility-v1"
++        } else {
++            "adynkra-11d-p3-denominator-admissibility-v1"
++        }.to_string(),
+         role: "exact denominator audit for the p3 modular static and flat-plan inputs"
+             .to_string(),
+         rational_input_scope: vec![
+@@ -969,7 +1002,7 @@ fn degree14_to_degree13_mask(mask: u32) -> u32 {
+ impl ModularFxStaticData {
+     pub(crate) fn build(prime: u32) -> Result<Self, String> {
+         validate_prime(prime)?;
+-        let gauge_basis = crate::eleven_dimensional_clifford::gauge_form_operator_basis();
++        let gauge_basis = profile_gauge_form_operator_basis();
+         let mut gauge_by_degree_and_free_spinor = vec![Vec::new(); 6 * 32];
+         for degree in 0..6 {
+             let (_, _, matrix) = gauge_basis
+@@ -1026,7 +1059,7 @@ impl ModularFxStaticData {
+         template_offsets.push(0);
+         for vector_weight in 0..11 {
+             for spinor_weight in 0..32 {
+-                crate::eleven_dimensional_physical_curvature::visit_exact_fx_derivative_templates(
++                profile_visit_fx_templates(
+                     vector_weight,
+                     spinor_weight,
+                     |entry| {
+@@ -1123,8 +1156,26 @@ fn static_semantic_sha256(
+ pub(crate) fn build_p3_modular_flat_plan(
+     static_data: &ModularFxStaticData,
+ ) -> Result<P3ModularFlatPlan, String> {
++    #[cfg(not(feature = "fk-primal-p3"))]
+     let translation =
+         crate::eleven_dimensional_level16_couplings::translation_weight_basis_coefficients();
++    #[cfg(feature = "fk-primal-p3")]
++    let translation = {
++        let table =
++            crate::eleven_dimensional_b5_majorana_target_join::primal_covariant_translation_weight_basis();
++        let mut out = vec![vec![[(0_i64,0_i64);11];32];32];
++        for (w, matrix) in table.iter().enumerate() {
++            for (a,row) in matrix.iter().enumerate() {
++                for (b,coef) in row.iter().enumerate() {
++                    if *coef.re.denom() != 1 || *coef.im.denom() != 1 {
++                        return Err("nonintegral entry of primal p3 translation bracket".into());
++                    }
++                    out[a][b][w]=(*coef.re.numer(),*coef.im.numer());
++                }
++            }
++        }
++        out
++    };
+     let mut offsets = Vec::with_capacity(GAUGE_DEGREE_COUNT * 32 + 1);
+     let mut entries = Vec::new();
+     offsets.push(0);
+@@ -1594,7 +1645,10 @@ fn p3_artifact_semantic_sha256(
+     format!("{:x}", hash.finalize())
+ }
+ 
++#[cfg(not(feature = "fk-primal-p3"))]
+ const GPU_P3_ARTIFACT_MAGIC: &[u8; 8] = b"ADFXP3V1";
++#[cfg(feature = "fk-primal-p3")]
++const GPU_P3_ARTIFACT_MAGIC: &[u8; 8] = b"ADFXP3P1";
+ const GPU_P3_ARTIFACT_HEADER_BYTES: usize = 156;
+ 
+ pub(crate) fn encode_p3_column_artifact(
+diff --git a/src/main.rs b/src/main.rs
+index 79ec20b..9722ca0 100644
+--- a/src/main.rs
++++ b/src/main.rs
+@@ -181,6 +181,14 @@ fn main() {
+         std::process::exit(1);
+     }
+ 
++    // This binary uses a different frozen convention profile for the p3
++    // response. Do not allow it to produce legacy p1/p2/F reports.
++    #[cfg(feature = "fk-primal-p3")]
++    if !args[1].starts_with("adynkra-11d-second-momentum-p3-gpu-") {
++        eprintln!("the primal profile only accepts the 11D p3 GPU commands");
++        std::process::exit(2);
++    }
++
+     match args[1].as_str() {
+         "enumerate" => cmd_enumerate(&args),
+         "count" => cmd_count(&args),

@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "full_Fhat_image_support": 0,
+      "nonzero_Fhat_matrix_terms_checked": 0,
+      "sector": "84x128",
+      "split_ket_support": 1,
+      "unit_ket_support": 4
+    },
+    {
+      "full_Fhat_image_support": 0,
+      "nonzero_Fhat_matrix_terms_checked": 0,
+      "sector": "128x84",
+      "split_ket_support": 2,
+      "unit_ket_support": 2
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-grade20-second-row.json": "ee66dff23b9337f03eeea19c508d9ccf208112e8aaa992d0de2a9cf5a8496a61",
+    "docs/11d-offshell-work/P06/actual-image-selector-n0-total768-highest-physical-sources.json": "b937e8e5bd55b24595d54f83f78d418d161ef20302a8126a62579a767e0b0aae",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "schema": "p06-selector-n0-grade20-second-row-independent-audit-v1",
+  "scope": "Independent native U_phys and archived full PBW Fhat replay for the second grade20 h3 row. Both N0 highest operators have nonzero ket but full Fhat zero; hence s-times-N0 option contributes no selected row. No N2 or geometric target inference.",
+  "unit_input_output": [
+    5864,
+    27070
+  ]
+}

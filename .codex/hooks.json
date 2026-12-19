@@ -1,0 +1,29 @@
+{
+  "description": "Standalone 117 continuation review for the coordinating session",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "root=$(git rev-parse --show-toplevel) && state=$(git rev-parse --absolute-git-dir) && test -x \"$root/target/stop-gate/release/irreducibility-stop\" && exec \"$root/target/stop-gate/release/irreducibility-stop\" \"$state/irreducibility-stop\"; echo \"Stop review unavailable: restore the local gate binary or disable this hook manually.\" >&2; exit 2",
+            "timeout": 10,
+            "statusMessage": "Checking irreducibility stop conditions"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "root=$(git rev-parse --show-toplevel) && state=$(git rev-parse --absolute-git-dir) && exec \"$root/target/stop-gate/release/irreducibility-stop\" \"$state/irreducibility-stop\"",
+            "timeout": 10,
+            "statusMessage": "Checking for an explicit pause or resume"
+          }
+        ]
+      }
+    ]
+  }
+}

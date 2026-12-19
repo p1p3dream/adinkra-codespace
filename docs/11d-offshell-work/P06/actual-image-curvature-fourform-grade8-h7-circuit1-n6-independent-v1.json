@@ -1,0 +1,62 @@
+{
+  "circuit_index": 1,
+  "direct_720_permutation_controls": 6,
+  "entries": [
+    {
+      "all_rows_zero": true,
+      "circuit_index": 1,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 57415,
+      "sector": "44x128"
+    },
+    {
+      "all_rows_zero": true,
+      "circuit_index": 1,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 110271,
+      "sector": "84x128"
+    },
+    {
+      "all_rows_zero": true,
+      "circuit_index": 1,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 57415,
+      "sector": "128x44"
+    },
+    {
+      "all_rows_zero": true,
+      "circuit_index": 1,
+      "integer_input_scale": 65536,
+      "raw_target_weight_columns": 110271,
+      "sector": "128x84"
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h5-seven-n0-circuits-v1.json": "084a047b9b4cdc5118ef78e22649595d2a20c9fa80429d40385dbbe5c74a20fb",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-h7-circuit1-n6-full-weight-screen-v1.json": "3fc67bc9a7a6f0a3068eb7c2ddb127890d7429f523397577e35118dc8d7bd859",
+    "docs/11d-offshell-work/P06/actual-image-selector-n6-radial-wedge-independent-audit.json": "3afacfdbc2551e5568d787fb0b8ea89bf0d33865b7ad197f2c34e398fee4cac0",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "scripts/offshell11/p06_grade8_h7_circuit_n6_independent_v1.py": "e50a1a96832620d4159a1555fc435485cdc27d63d98c1b25c7dff42f127352dd"
+  },
+  "passed": true,
+  "schema": "p06-grade8-h7-circuit-n6-independent-v1",
+  "scope": "Independent Chevalley Wick recurrence and physical/Morita replay of all 335372 target-weight raw N6 columns for one grade8 h7 target circuit. This tests ambient N6 vanishing only; N4, N2, N0 and selector rank are separate.",
+  "selected_row": [
+    [
+      10556,
+      "1"
+    ],
+    [
+      10601,
+      "-1"
+    ],
+    [
+      33596,
+      "1"
+    ],
+    [
+      33731,
+      "-2"
+    ]
+  ]
+}

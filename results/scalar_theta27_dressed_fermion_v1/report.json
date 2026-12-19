@@ -1,0 +1,163 @@
+{
+  "schema": "scalar-theta27-dressed-fermion-run-v1",
+  "passed": true,
+  "wall_seconds_two_runs": 3.904981447965838,
+  "sources": [
+    {
+      "path": "cuda/scalar_theta27_dressed_fermion.cu",
+      "sha256": "6ab2f48c08cc43cf1d6eb6a9e105c3dcd9e1762387d58483549219220e87e1ac"
+    },
+    {
+      "path": "cuda/scalar_theta29_operator_library.cuh",
+      "sha256": "d6aa6d26ef491643f07d10db57fd4fcd562bfa9e474b4ecbc367f52e0b79c356"
+    },
+    {
+      "path": "cuda/null_offshell_closure_defect.cu",
+      "sha256": "131e9481b3244250dc449a2db415f3b595047c0bb725cebe923a3e0f282780e6"
+    },
+    {
+      "path": "cuda/physical_null_susy_closure.cu",
+      "sha256": "3bda74cc01fcdac72301060ca5402850c59d3c49a8897fbce7801e7f28163cb6"
+    },
+    {
+      "path": "cuda/physical_null_graviton_arrow.cu",
+      "sha256": "972907bdf9031ff024a84934d9bab1c4a47c7834f84d59fb731b04729313cc43"
+    },
+    {
+      "path": "scripts/run_scalar_theta27_dressed_fermion.sh",
+      "sha256": "73f2c6a00ea3182395aa5509d408114c5d40210281af5a2450e994ae21531785"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/device_report.json",
+      "sha256": "3deeec00e1aa6380643d9b767433a7dc4599f547711d96afc97c2569f3e4c9b4"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/device_report.json.bin",
+      "sha256": "f763a0d337d9b087aebb03bfd04f3b1e22711bab13df2082f1c53d9cc642a583"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/replay_report.json",
+      "sha256": "3deeec00e1aa6380643d9b767433a7dc4599f547711d96afc97c2569f3e4c9b4"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/replay_report.json.bin",
+      "sha256": "f763a0d337d9b087aebb03bfd04f3b1e22711bab13df2082f1c53d9cc642a583"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/memcheck_report.json",
+      "sha256": "3deeec00e1aa6380643d9b767433a7dc4599f547711d96afc97c2569f3e4c9b4"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/memcheck.log",
+      "sha256": "7b57753a5df7774275f594b8639e83d56157e2f1abf89ca24bf7bece4af760ed"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/memcheck_report.json.bin",
+      "sha256": "f763a0d337d9b087aebb03bfd04f3b1e22711bab13df2082f1c53d9cc642a583"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/solver_racecheck_report.json",
+      "sha256": "3deeec00e1aa6380643d9b767433a7dc4599f547711d96afc97c2569f3e4c9b4"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/solver_racecheck.log",
+      "sha256": "8313b1e68dcfb820bd6a14abceb006789d59fc5320ff724867a92f746f9bf188"
+    },
+    {
+      "path": "results/scalar_theta27_dressed_fermion_v1/solver_racecheck_report.json.bin",
+      "sha256": "f763a0d337d9b087aebb03bfd04f3b1e22711bab13df2082f1c53d9cc642a583"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin",
+      "sha256": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/basis.bin",
+      "sha256": "09be0d74c7f63e6282124f1d96fad4a0109c54e93614118d259ad6fc04233f73"
+    },
+    {
+      "path": "results/h_spinor_1760_physical_join_v1/report.json",
+      "sha256": "7d130d3e9be83c0c2a7e2011542fbe607e8351cc7c717245804ac8442634ae79"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/report.json",
+      "sha256": "90c0072b0cbc84ad92b7072663c17287de1a1419b3ceff98127948ce468efb86"
+    },
+    {
+      "path": "results/scalar_theta27_ambient_obstruction_v1/report.json",
+      "sha256": "a159d7b47da60acfbaed7c7018f5a466c61ceffc41ebb9d145fe7e702bb38cab"
+    },
+    {
+      "path": "cuda/scalar_theta27_operator_export.cu",
+      "sha256": "747fd2cd79a69b4d5c4a1dd9534333e1bd2d50d7756fa0002076772401215962"
+    },
+    {
+      "path": "scripts/run_scalar_theta27_operator_export.sh",
+      "sha256": "600fb022d4e6ec241a7de9e2208fe036e078ff12c99ea40325f5661a3c3949fe"
+    },
+    {
+      "path": "results/scalar_theta27_ambient_obstruction_v1/report.json",
+      "sha256": "a159d7b47da60acfbaed7c7018f5a466c61ceffc41ebb9d145fe7e702bb38cab"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/device_report.json",
+      "sha256": "1d28af9f07763dfe4851c76ed06df784126089580955f1e5d91ddd0d49cd8d85"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/memcheck.bin",
+      "sha256": "09be0d74c7f63e6282124f1d96fad4a0109c54e93614118d259ad6fc04233f73"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/racecheck.json",
+      "sha256": "1d28af9f07763dfe4851c76ed06df784126089580955f1e5d91ddd0d49cd8d85"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/device_report.log",
+      "sha256": "e6ae73551ab4e7245698fcbd0dcde42a147da2ff688e9a7e18400dcaa8934564"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/racecheck.log",
+      "sha256": "9ceca04434a0eba3df1e09bc8b246d5b1d6adb053893eaccbf72afd0f5c2c597"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/racecheck.json.bin",
+      "sha256": "c6f42044ef8608dcc3f71e49b9789aba3dd66cd9b7585532b97f06fc11ed3e07"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/basis.bin",
+      "sha256": "09be0d74c7f63e6282124f1d96fad4a0109c54e93614118d259ad6fc04233f73"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/memcheck.json",
+      "sha256": "1d28af9f07763dfe4851c76ed06df784126089580955f1e5d91ddd0d49cd8d85"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/memcheck.json.bin",
+      "sha256": "c6f42044ef8608dcc3f71e49b9789aba3dd66cd9b7585532b97f06fc11ed3e07"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/racecheck.bin",
+      "sha256": "09be0d74c7f63e6282124f1d96fad4a0109c54e93614118d259ad6fc04233f73"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/memcheck.log",
+      "sha256": "1e864fe723ed354f65e9117041b67a01cfe8613a84cad655eed3e5bf2f667fcb"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/operator_export",
+      "sha256": "6055a64a731e6fb76d3a27cdc0e20fe7d3b7f6cdeacf259d83608fbd297080fe"
+    },
+    {
+      "path": "results/scalar_theta27_operator_export_v1/device_report.json.bin",
+      "sha256": "c6f42044ef8608dcc3f71e49b9789aba3dd66cd9b7585532b97f06fc11ed3e07"
+    }
+  ],
+  "binary_sha256": "6d4fdbd61fd7a1a38617bf4d0eea3ae00a283db317f7fe461a23265148004501",
+  "runner_path": "scripts/run_scalar_theta27_dressed_fermion.py",
+  "runner_sha256": "cf2406bd7dc54e960cb24f8ba12db993eeef83df91202b17284070a11d45e641",
+  "racecheck_scope": "Full replay of all custom kernels; no vendor algebra kernels.",
+  "arithmetic": "Exact int64 GPU coefficient identity on all constrained source quints, including structural-support gates and six mutation controls; host orchestration and serialization only.",
+  "boundary": "Constructive degree-three theta-27 polynomial extension of one derivative of the constrained fermionic curvature. Not an all-level extension or off-shell formulation."
+}

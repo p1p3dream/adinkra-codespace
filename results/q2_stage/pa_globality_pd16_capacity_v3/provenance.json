@@ -1,0 +1,21 @@
+{
+  "reason": "Capacity v2 established domain=33492 but four-endpoint sketch construction ran out of VRAM.",
+  "binary_sha256": "ff7b09ddc38018f489d79ff838022b9553e0f4d815a0ef0e28754623880fec18",
+  "compile_definitions": [
+    "PA_PROJECTOR_MAX_DOMAIN=40000",
+    "PA_ENDPOINT_SHARD_SIZE=2"
+  ],
+  "changes": [
+    "Two endpoint weights retained per shard rather than four.",
+    "Same rank, reconstruction, and exact replay algorithms.",
+    "Memory preflight estimates retained memory; CUDA allocation failures still fail closed."
+  ],
+  "validation": "Regressions for manifest ordinals 1,36,38 compare fresh frozen-v2 output to shard2 output. Descriptor alignment is host metadata work. Coefficient comparison up to sign and deliberate corruption rejection run on GPU.",
+  "source_hashes": {
+    "results/q2_stage/pa_globality_pd16_capacity_v3/compare_projector_cuda.cu": "556ee70966b4ec8f23b5bff09765097c210bb25193100f8d6d127c1895a3aca5",
+    "results/q2_stage/pa_globality_pd16_capacity_v3/common_parent_q1_pa_globality_streamed_source_projectors_cuda.cu": "3b6a491e06eb132595ba5baa2ba9a2e5358ccf7ce1a5fd65623e0da3ad147d93",
+    "results/q2_stage/pa_globality_pd16_capacity_v3/source_support/common_parent_q2_dense_basis_cuda.cu": "31f9e45111c20eb0ff1056ebe4394da7b7b39357076923f68fcf97f86c692f13",
+    "results/q2_stage/pa_globality_pd16_capacity_v3/source_support/common_parent_q1_source_spinor_dag_cuda.cu": "87bc7b70fab3f7965b917c76a12af4142920079cb55e6fb1a24742e206b39c1c"
+  },
+  "test_selection_note": "Historical v1 certificates can use different lowering descriptors. Baselines therefore use fresh pinned-v2 runs. Ordinal 2 is not nullity one and was rejected by the unit-kernel comparator; it was replaced with nullity-one ordinals 36 and 38."
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "constrained-construction-global-superspin-selector-v2",
+  "passed": true,
+  "supersedes_v1_for_actual_source_equality": true,
+  "v1_defect": "Invalid assumption that M_C/sM_C injects into M/sM.",
+  "repair": "Equality of the entire active-Morita Spin9 type-1 image lattices before specialization, so the specialization kernel has no selector-solution type.",
+  "whole_specialized_inclusion_proved_injective": false,
+  "carrier": "both actual two-constraint ordinary scalar source image branches over the complex nonzero null cone",
+  "equations": [
+    "p^2=0",
+    "H(p)Q=0",
+    "Delta_abc=p_[a J_bc]+(1/48)(Gamma_abc C)_ij Q_i Q_j=0"
+  ],
+  "joint_kernel_rank": 256,
+  "joint_kernel_content": "(44+84|128)",
+  "joint_kernel_equals_existing_physical_subbundle": true,
+  "complex_nonzero_null_cone_global": true,
+  "pointwise_Majorana_real": true,
+  "origin_controlled": false,
+  "raw_origin_kernel_saturated": false,
+  "free_gauge_resolution_constructed": false,
+  "off_shell_irreducibility_proved": false,
+  "nonlinear_field_equations_derived": false,
+  "bindings": [
+    {
+      "path": "docs/constrained-construction-global-selector-actual-c-basechange-repair-20260913.md",
+      "sha256": "3468ca607c893ccb5bd120077e3dcb1acdd1a4175bdc972f79c4497aa3b98695"
+    },
+    {
+      "path": "docs/constrained-construction-global-superspin-selector-independent-audit-20260913.md",
+      "sha256": "e2c696a4c9c659edcfbc7a25f01966ba235933a66602b1d6be8deb400a8fab4a"
+    },
+    {
+      "path": "docs/constrained-construction-global-superspin-selector-theorem-v2-20260913.md",
+      "sha256": "c2299e5916f6e9a9ee6581e0123cd87bfa70c72a687575c01db07f6e7d2939e0"
+    },
+    {
+      "path": "results/constrained_construction_actual_c_real_descent_v1/sealed_report.json",
+      "sha256": "56e089446603fc77369957c9c45fc38ea36f10c59cf062df468f18ee52ef460e"
+    },
+    {
+      "path": "results/constrained_construction_fock256_join_v1/sealed_report.json",
+      "sha256": "755fb426995529bc33fb01eb413f52a7660929f7b8c25968467078ccdc0e9014"
+    },
+    {
+      "path": "results/constrained_construction_generic_null_socle_v1/sealed_report.json",
+      "sha256": "0d5ba98896e8dfa6d9e5a0574e3a2c1f1a25f1e4de5011ed6244561cb71555cf"
+    },
+    {
+      "path": "results/constrained_construction_global_superspin_convention_v1/sealed_report.json",
+      "sha256": "54364197459e3b6996e260c9b3b1f207564517e4c20e91005048cd377aef055d"
+    },
+    {
+      "path": "results/constrained_construction_global_superspin_selector_v1/sealed_report.json",
+      "sha256": "6733938f56ad156cd6620df8f10eee3395fd59b2460d1d34cf17c09b12db1f00"
+    },
+    {
+      "path": "results/constrained_construction_physical_bundle_descent_v1/sealed_report.json",
+      "sha256": "e98c72ab3f37593b4a920d717e309b035ec470f501c72c0f0981be5d67b13b5b"
+    },
+    {
+      "path": "results/constrained_construction_physical_socle_actual_c_v1/sealed_report.json",
+      "sha256": "5423aabebccc62df63dd92151f292c7b836b562c7ea0c2526c11ca94e13e3a98"
+    },
+    {
+      "path": "results/constrained_construction_physical_source_defects_v1/sealed_report.json",
+      "sha256": "cc02225dc61d4b7343cbcf100b37e4c0c411e13db5b736b1aa504931a7863360"
+    },
+    {
+      "path": "results/constrained_construction_scalar14_image_generator_v1/sealed_report.json",
+      "sha256": "71db30337cadbae2b8eabab378de025dce2308b84f70cbd1dcbb67f8de22e658"
+    },
+    {
+      "path": "results/fock_little_group_scalar_spectrum_v2/validation_report.json",
+      "sha256": "c5a5fa7f05e49d62ccb9df0889e710f08ae819083d1da6de84f2343bfadd7aec"
+    },
+    {
+      "path": "scripts/seal_constrained_construction_global_superspin_selector_v2.py",
+      "sha256": "6b5aa02f305889f3670c503cb2a5d327745a6fc2b2671d0d195b1d352c04670f"
+    }
+  ]
+}

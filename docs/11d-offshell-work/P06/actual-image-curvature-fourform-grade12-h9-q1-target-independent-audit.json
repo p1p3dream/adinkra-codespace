@@ -1,0 +1,33 @@
+{
+  "determinant": -768191189068283904000,
+  "independent_block_rotor_source_sha256": "86ae13694fb8154510eb1c686c11ac7af5d7d56e6f1cf1da8591c5f9231cf0e2",
+  "passed": true,
+  "primary_sha256": "b1ca251f510e56f9c9a16f296ab60ad01fcbd4caa1bc2f8fee34bdab56c6fa59",
+  "rows": [
+    {
+      "first_dual_support": 7458,
+      "formal_dual_support": 18342,
+      "input": 54817,
+      "output": 26898,
+      "source_values": {
+        "q1-theta14-00100": -892108800,
+        "q1-theta14-00100-extra": 36333158400
+      },
+      "unit_functional_support": 3018
+    },
+    {
+      "first_dual_support": 4623,
+      "formal_dual_support": 28140,
+      "input": 27031,
+      "output": 5739,
+      "source_values": {
+        "q1-theta14-00100": 16236380160,
+        "q1-theta14-00100-extra": 199832371200
+      },
+      "unit_functional_support": 6008
+    }
+  ],
+  "schema": "p06-grade12-h9-q1-target-independent-audit-v1",
+  "scope": "Exact two-row q1 target replay: unit right-Q and PBW reverse Fhat, 16-block exterior-minor rotor independently reimplemented at both stages, full dual dictionaries and formal source reconstructions matched. Other h9 sources and ambient h8 correction remain open.",
+  "source_manifest_sha256": "384bd11a911057efbfbfcbe7850acff430aa86eb18bd272275eced0d71e0d830"
+}

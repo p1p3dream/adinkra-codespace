@@ -1,0 +1,66 @@
+{
+  "schema": "p05-specified-vector-linear-BF-prefit-v1",
+  "inputs": {
+    "p05_doublet_partner_gauge_chain-20261202.json": "a579933d5a646ae6f1db83fec88c2d1cb09253304ee33e246bd583a99c737e95",
+    "p05_omega_native_charge_anchor-20261202.json": "410713d4beb96b7fb15c07400d747133785280af7a70d2c80c214f3d217e16d4"
+  },
+  "source": {
+    "vector_WZ_and_flat_BF": "https://arxiv.org/pdf/hep-th/0507176v5",
+    "linear_threeform_and_BF_components": "https://arxiv.org/pdf/1410.8682",
+    "component_references": [
+      "(2.34)",
+      "(4.10)",
+      "(8.23)",
+      "(8.28)",
+      "(8.29b)"
+    ],
+    "old_oneform_channels": [
+      "h_(mu,5)",
+      "h_(mu,9)"
+    ],
+    "new_slots": "one gaugino and one linear spinor per metric-vector flavor; independent 3-form gauges; derivative-free lambda-rho pairing"
+  },
+  "boson_to_new_spinor_coefficientwise_gauge_checks": 168,
+  "gauge_defects": 0,
+  "generated_arrow_gate": {
+    "old_joint_rank": 80,
+    "new_gaugino_joint_rank": 16,
+    "augmented_joint_rank": 96,
+    "additional_directions_beyond_common_old_row_map": 16,
+    "linear_spinor_rows_on_ordinary_section": "zero",
+    "simple_embedding_pretest": [
+      {
+        "prime": 1009,
+        "i_image": 469,
+        "generated_rank": 96,
+        "simple_Hom_dimension_upper_bounds": [
+          6,
+          0
+        ],
+        "maximal_carrier_rank_bound": 48
+      },
+      {
+        "prime": 1013,
+        "i_image": 45,
+        "generated_rank": 96,
+        "simple_Hom_dimension_upper_bounds": [
+          6,
+          0
+        ],
+        "maximal_carrier_rank_bound": 48
+      }
+    ]
+  },
+  "independent_threeform_Euler_forces": "dA^u=0",
+  "excluded_old_waves": [
+    {
+      "F02": "1",
+      "old_Euler_residual": "zero"
+    },
+    {
+      "F02": "1",
+      "old_Euler_residual": "zero"
+    }
+  ],
+  "scope": "fixed native BF pullback and fixed ordinary section; no alternative couplings or auxiliary transformations fitted"
+}

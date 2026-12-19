@@ -1,0 +1,36 @@
+{
+  "copies": [
+    {
+      "D5_support": 135558,
+      "copy": 1,
+      "divisor": 4,
+      "payload_sha256": "a05d157d4bb58b70c12b77109307614b060ef5c72df2af358ebc472fc9391285",
+      "positive_sha256": "bd5f9ce5c2f5d41c15767c21ad3990bd6525d61ccae37d65265d36f400266572"
+    },
+    {
+      "D5_support": 276384,
+      "copy": 2,
+      "divisor": 8,
+      "payload_sha256": "abdebff155c9123230752dab69433debfdd378a5e1257332e5649bbca9878c49",
+      "positive_sha256": "c8120b7e68b0274e76d621c5f59de438ce33a01aec919329b92ba49793484588"
+    },
+    {
+      "D5_support": 324140,
+      "copy": 3,
+      "divisor": 52,
+      "payload_sha256": "267f23740e25ba7b8e29158ab764016b4f6e3233f5409b52a7e07b2e2701c492",
+      "positive_sha256": "f0f9409e0fc92ff52bb7d5ac25558fad2add4d6de6417b11db2d3cf9a2ba9bf4"
+    }
+  ],
+  "independence_minor": [
+    16776966,
+    25149384,
+    25161576,
+    -374400
+  ],
+  "passed": true,
+  "path_reference_sha256": "3b0b7c154a5ec2da4f84d2716ba3584cf77bfca7131a012637b9428b18291b46",
+  "primary_sha256": "da047286326bc7c5ea0345468839e6ca8182c73a974002e9056e9432b2e11184",
+  "schema": "p06-grade12-q3-theta18-20100-independent-audit-v1",
+  "scope": "Separate cached 21-path lowering of all three archived theta18 highest seeds, exact all-mask D5 positive and cyclic formal-degree14 payload comparison, five-raise checks and copy rank3. Field normalization bound to prior E3 pairing proof. No C_sigma, Fhat or null selector inference."
+}

@@ -1,0 +1,385 @@
+{
+  "alpha": 28085,
+  "beta": 7797,
+  "cache_ledgers": [
+    {
+      "file": "p05_full32_metric_d9_genuine_first_disjoint_panel-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 2048,
+      "sha256": "073cab928717bb02f07bb030d3f8e35c7aebde4570a98adb08a38185b37da830"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_second_disjoint_panel-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 2072,
+      "sha256": "4d698b701307164f8d468db99194f8f189f51bd3e0c1d3568ef269c01fe25d38"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel64_carry_blocker-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 2216,
+      "sha256": "40081a456832a802ac7e18d134a55798bb82a9c1d1b389a84d7664fa0cc31b3f"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel68_joint-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 2946,
+      "sha256": "5ed32a2c6ea5e455ff07780979af1ee89b6a3f060afa8636d7aca688385153af"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel72_joint-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 3472,
+      "sha256": "259acd400a4d72beae859cc0740293a402bdc22fcdc0db4f451ff12318aac1f2"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel76_joint-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 3920,
+      "sha256": "1a00b0cf6d02a4a7d94d0f77e4c0281f982c480a42ad195dc6f395d423000609"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel80_joint-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 4244,
+      "sha256": "b70e3b4a6124f80cb3e640ae37da14e0233a6a0679d560836490df633b88143f"
+    },
+    {
+      "file": "p05_full32_metric_d9_materialized_76_carry-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 3724,
+      "sha256": "06bc661eb52b0a50ef9dc414da5ed3acab47907423a1e257b6f66280aa6a9af3"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel80_direct_completion-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 1344,
+      "sha256": "e6c8cb04918fa7930fd265bfcf7628a8bc85497801f6c0aa07de9dff06a9200b"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel81_three_rows-20261203-ledger.json",
+      "new_cells": 0,
+      "read_records": 1008,
+      "sha256": "3bff857e2159d050abd9c873cba6b1aeac876a995644a2f32d8db1ee784614f1"
+    },
+    {
+      "file": "p05_full32_metric_d9_genuine_panel81_radical_shared-20261203-radical.json",
+      "new_cells": 84,
+      "read_records": 84,
+      "sha256": "1243a0b772e06db785d53897cda3cdd32a41ccd57c1679cb65ea58941a3d08c5"
+    }
+  ],
+  "cap": 15000000,
+  "copy": [
+    "weyl",
+    "41000",
+    0,
+    1
+  ],
+  "copy1": {
+    "charged": 1138329,
+    "charged_prefix": 141639,
+    "independent_signed_right_edge": {
+      "after_norm": 7871,
+      "node": 38,
+      "norm": 43241,
+      "packet": 0,
+      "root_path": [
+        1,
+        2,
+        3,
+        4,
+        0,
+        1,
+        0
+      ],
+      "uncut_native_pair": 33837
+    },
+    "meter": {
+      "copy1_right_forward": 898396,
+      "literal_right_sign_dot": 30,
+      "literal_right_sign_transitions": 98248,
+      "saved_left_dot_pairing": 16
+    },
+    "native_norm": 43241,
+    "paths": 27,
+    "proof": {
+      "boost_cuts": 8,
+      "full_highest_norm": 43241,
+      "gram_rhs_checks": [
+        {
+          "all_equal": true,
+          "independent_rhs": [
+            0
+          ],
+          "packet_count": 2,
+          "rhs_rank": 1,
+          "solve_sha256": "12a696ee156f72aef6fbc27984961b41504505b7c4a94b53bb7588a8348ffea7",
+          "unit": [
+            [
+              0,
+              0,
+              7871
+            ]
+          ],
+          "weight": [
+            4,
+            2,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "all_equal": true,
+          "independent_rhs": [
+            0
+          ],
+          "packet_count": 2,
+          "rhs_rank": 1,
+          "solve_sha256": "4732502c8e9b108f7055b213ca20a74960ac580278ec198129f5920ca358ab14",
+          "unit": [
+            [
+              0,
+              0,
+              49779
+            ]
+          ],
+          "weight": [
+            4,
+            4,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "all_equal": true,
+          "independent_rhs": [
+            0
+          ],
+          "packet_count": 2,
+          "rhs_rank": 1,
+          "solve_sha256": "88cdaf63cd9e36567ec985625f7837a748d9082dd781278afb77fcb225d9a207",
+          "unit": [
+            [
+              1,
+              0,
+              7871
+            ]
+          ],
+          "weight": [
+            4,
+            2,
+            2,
+            2,
+            0
+          ]
+        }
+      ],
+      "largest_cut": [
+        56080,
+        60
+      ],
+      "moves": 898396,
+      "paths": 27,
+      "peak": 93680,
+      "total_abstract_work": 457,
+      "work_by_phase": {
+        "gram_factor": 16,
+        "projection_pivot": 115,
+        "projection_solve": 25,
+        "raise_probe": 67,
+        "raise_selected": 58,
+        "rhs_Gx_verify": 19,
+        "rhs_rank": 15,
+        "rhs_reconstruct": 14,
+        "rhs_solve": 19,
+        "rhs_span_verify": 12,
+        "selected_gram": 97
+      }
+    },
+    "s1": 24245,
+    "saved_dots": "3d967c1729d6fc95db9ddafc2b59d1907193c110ce3288c29453d9ad9f9a74ce",
+    "saved_packet_hash": "53753ab2daf012a2f38bfca52e6b6409a31e5b57c77935acddd777701f249b66"
+  },
+  "m": 45837,
+  "missing_complement_value": 45837,
+  "no_older_direct_copy0_replay": true,
+  "no_upper_source_or_full_panel_replay": true,
+  "old_cached_cells": [],
+  "old_complement": {
+    "archive_sha256": "025765a701465c7788e5614fdd1995b46adba29f4caf5a030bff96d9bab87622",
+    "axis": {
+      "charged": 33635,
+      "fused_progress": {
+        "cancelled_after_sum": 206,
+        "completed": true,
+        "dots": 2,
+        "dropped_edges": 1190,
+        "last_node": 4,
+        "nonzero_dots": 2,
+        "peak": 6570,
+        "retained_edges": 2474
+      },
+      "graph_nodes": 4,
+      "literal_branch": {
+        "compared_nonzero": true,
+        "literal_packet_dots": [
+          [
+            0,
+            21944
+          ],
+          [
+            1,
+            43577
+          ]
+        ],
+        "node": 4,
+        "root_path": [
+          0,
+          1,
+          0
+        ],
+        "unpruned_exterior_support": 2376
+      },
+      "literal_dot_table": "88253aed4c6d7baba7155ccc8597d71ffc800845f025b277e60030c923f2d851",
+      "mask_progress": {},
+      "masks": {
+        "deduplicated_parent_contributions": 0,
+        "distinct_immutable_sets": 5,
+        "literal_cached_edge": {
+          "add_index": 2,
+          "child": 56262660,
+          "drop_index": 26,
+          "literal_signed_coeff": 1,
+          "parent": 123371520,
+          "root_index": 0,
+          "transpose_signed_coeff": 1
+        },
+        "live_cache_and_masks": 4392,
+        "logical_mask_entries": 4392,
+        "mask_nodes": 4,
+        "peak_cache_and_masks": 5528,
+        "whole_preimage_hits": 0,
+        "whole_preimage_keys": 3
+      },
+      "meter": {
+        "fixed_left_highest_intersection": 198,
+        "fused_left_packet_dot_terms": 1636,
+        "fused_left_signed_transition_tests": 3664,
+        "intern_probes": 10,
+        "literal_cached_preimage_validation": 3,
+        "literal_validation_dot_terms": 1974,
+        "literal_validation_transitions": 4792,
+        "packet_local_mask_entries": 1974,
+        "parent_edge_requests": 3,
+        "parent_expression_probes": 4,
+        "preimage_child_keys": 4186,
+        "preimage_root_probes": 5816,
+        "right_native_pairing": 3488,
+        "right_predecessor_root_tests": 84,
+        "right_seed_assembly": 60,
+        "right_transpose_transitions": 84,
+        "unique_parent_mask_union_entries": 2582,
+        "whole_preimage_cache_probes": 3
+      },
+      "moves_after_masks": 17655,
+      "packet_sha256": "0c6a1fb28276a6e503436ef6beab64ba0be05b6b65f21d91b4741ed310a7a4a8",
+      "preparation": 3074,
+      "right_seeds": {
+        "largest_seed_entries": 60,
+        "literal_gram_back_substitution": true,
+        "moves": 60,
+        "nonzero_nodes": 1,
+        "right_seed_entries": 60
+      },
+      "right_transpose": {
+        "highest_entries": 4,
+        "paths": 4,
+        "peak": 78,
+        "sampled_literal_right_coefficients": 84
+      },
+      "root_intersections": [
+        186
+      ],
+      "values": [
+        45837
+      ],
+      "weighted_exterior": 1974
+    },
+    "binding": {
+      "E": "555987a0c88052cf22762a165b30a5fca95e2ba4a207d5e890ae75f0c76d02cd",
+      "R": "4761d5e98f534d89af5f6ceb904ccd30ee6184cfb3beafcb74c8ff903e173f3b"
+    },
+    "compressed_packets": 2,
+    "graph_nodes": 4,
+    "native_norm": 4125,
+    "preparation": 3074,
+    "raw_packets": 428,
+    "supported_words": 38,
+    "weighted_exterior": 1974
+  },
+  "old_folded_contribution": 0,
+  "old_missing_weighted_rows": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83
+  ],
+  "pivot": [
+    "weyl",
+    "40000",
+    0,
+    0
+  ],
+  "prime": 65521,
+  "prior": "3c6b3cfbe378c526eea865ca69ecfead462f4e29a4e7fc750a426e1211ee197f",
+  "prior_audit": "cce3df71a5fa1855c8bc4008d6567561e5c7c0aecd7dffd446921afba4d8944e",
+  "rss_bytes": 320356352,
+  "schema": "p05-d9-panel83-direct-weyl-tail-v1",
+  "seconds": 2.1947183750016848,
+  "target": 34630,
+  "unit83": 62750,
+  "unit84": {
+    "coefficient": 7187,
+    "literal_common_carry_materialized": false,
+    "scope": "natural 0..83",
+    "value": 52470
+  },
+  "z": 40911
+}

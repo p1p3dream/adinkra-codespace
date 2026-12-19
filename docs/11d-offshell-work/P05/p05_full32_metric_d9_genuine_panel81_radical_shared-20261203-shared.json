@@ -1,0 +1,299 @@
+{
+  "axis_preflights": [
+    {
+      "compressed_packet_sha256": "7bff12ba01005ae444a5a7f66d7ee8267dd4f26c7f46a1594258f5c06703d3a7",
+      "graph_nodes": 764,
+      "preparation": 1021911,
+      "row": 81,
+      "weighted_exterior": 1748827
+    },
+    {
+      "compressed_packet_sha256": "d1a01a86a08a1b7952284480bb68aa80ac3dff33fe619b69ecd81cf845e029a2",
+      "graph_nodes": 764,
+      "preparation": 1018111,
+      "row": 82,
+      "weighted_exterior": 1725578
+    },
+    {
+      "compressed_packet_sha256": "ce4ce06637a81a5ddf40cc9357ef5b5c059607a98335c80de2aef31f2edbe1ec",
+      "graph_nodes": 764,
+      "preparation": 1023671,
+      "row": 83,
+      "weighted_exterior": 1725468
+    }
+  ],
+  "axis_selection": "minimum compression plus weighted exterior proxy",
+  "blocker": {
+    "detail": "KeyError('compared_nonzero')",
+    "stage": "shared actual left descendants"
+  },
+  "both_literal_packet_streams_equal": true,
+  "cap": 15000000,
+  "carry": "4baa836f4f8e524dd61b3c52ae74debb6d6529da66de3700b635c84ee085d669",
+  "charged": 5948133,
+  "costed_unbound_weyl": {
+    "next_binding": "reuse literal Weyl polarization; solve both sparse highest constraints with archived multiplicities and unit minor under existing caps",
+    "no_contraction": true,
+    "options": [
+      {
+        "feasible_input_slice": true,
+        "highest": "44000",
+        "left_copies": 1,
+        "literal_right_slice": 40,
+        "packet_proxy": 51387014,
+        "right_copies": 1
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "43111",
+        "left_copies": 1,
+        "literal_right_slice": 141,
+        "packet_proxy": 711377712,
+        "right_copies": 6
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "43110",
+        "left_copies": 1,
+        "literal_right_slice": 190,
+        "packet_proxy": 477134685,
+        "right_copies": 4
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "43000",
+        "left_copies": 1,
+        "literal_right_slice": 360,
+        "packet_proxy": 41778902,
+        "right_copies": 2
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "42220",
+        "left_copies": 1,
+        "literal_right_slice": 148,
+        "packet_proxy": 404970102,
+        "right_copies": 2
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "42210",
+        "left_copies": 1,
+        "literal_right_slice": 372,
+        "packet_proxy": 412839101,
+        "right_copies": 4
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "42200",
+        "left_copies": 1,
+        "literal_right_slice": 492,
+        "packet_proxy": 140824320,
+        "right_copies": 2
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "42111",
+        "left_copies": 1,
+        "literal_right_slice": 705,
+        "packet_proxy": 289027259,
+        "right_copies": 8
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "42110",
+        "left_copies": 1,
+        "literal_right_slice": 932,
+        "packet_proxy": 197830578,
+        "right_copies": 6
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "42000",
+        "left_copies": 1,
+        "literal_right_slice": 1656,
+        "packet_proxy": 20325942,
+        "right_copies": 2
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "41111",
+        "left_copies": 1,
+        "literal_right_slice": 1701,
+        "packet_proxy": 58542281,
+        "right_copies": 5
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "41110",
+        "left_copies": 1,
+        "literal_right_slice": 2244,
+        "packet_proxy": 41636044,
+        "right_copies": 4
+      },
+      {
+        "feasible_input_slice": true,
+        "highest": "41000",
+        "left_copies": 1,
+        "literal_right_slice": 3912,
+        "packet_proxy": 6098233,
+        "right_copies": 2
+      }
+    ],
+    "selected": {
+      "compression_moves": 941668,
+      "feasible_input_slice": true,
+      "highest": "41000",
+      "left_copies": 1,
+      "literal_right_slice": 3912,
+      "packet_proxy": 6098233,
+      "right_copies": 2,
+      "weighted_exterior": 712557
+    }
+  },
+  "fused_progress": {
+    "cancelled_after_sum": 0,
+    "completed": true,
+    "dots": 0,
+    "dropped_edges": 0,
+    "nonzero_dots": 0,
+    "peak": 0,
+    "retained_edges": 0
+  },
+  "left_seed_sha256": "344b5ee86205b10ad51deffd3218fbc750ce35bc889db1eb562a361b95b6cefa",
+  "literal_dot_table": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "literal_left_seed_equal": true,
+  "literal_lowering_equal": true,
+  "mask_progress": {
+    "live_cache_and_masks": 1074024,
+    "mask_nodes": 704,
+    "whole_preimage_keys": 214
+  },
+  "meter": {
+    "fixed_left_highest_intersection": 545,
+    "intern_probes": 681,
+    "literal_cached_preimage_validation": 3,
+    "packet_local_mask_entries": 77121,
+    "parent_edge_requests": 763,
+    "parent_expression_probes": 764,
+    "preimage_child_keys": 1044925,
+    "preimage_root_probes": 2518820,
+    "unique_parent_mask_union_entries": 1285637,
+    "whole_preimage_cache_probes": 763
+  },
+  "moves_after_left": 5948133,
+  "moves_after_masks": 5947588,
+  "no_historical_completed_read_replay": true,
+  "old_pivot_zero_control": true,
+  "old_unit": 16507,
+  "parent": "dc16e9870a43cdcc6f3c7ed9d828533867914b63b4e83d0a460faac0a63434cf",
+  "prime": 65521,
+  "radical": "1243a0b772e06db785d53897cda3cdd32a41ccd57c1679cb65ea58941a3d08c5",
+  "residual": [
+    49903,
+    53691,
+    42927
+  ],
+  "right_results": [],
+  "rss_bytes": 1004158976,
+  "same_abstract_grams": true,
+  "same_descendant_plan": true,
+  "schema": "p05-d9-panel81-shared31111-v1",
+  "seconds": 31.865268124995055,
+  "selected_axis": 82,
+  "shared_masks": {
+    "deduplicated_parent_contributions": 29,
+    "distinct_immutable_sets": 318,
+    "literal_cached_edge": {
+      "add_index": 21,
+      "child": 53264400,
+      "drop_index": 20,
+      "literal_signed_coeff": 1,
+      "parent": 52215824,
+      "root_index": 4,
+      "transpose_signed_coeff": 1
+    },
+    "live_cache_and_masks": 1170946,
+    "logical_mask_entries": 2876098,
+    "mask_nodes": 764,
+    "peak_cache_and_masks": 1171788,
+    "whole_preimage_hits": 481,
+    "whole_preimage_keys": 282
+  },
+  "unread": {
+    "symmetric_traceless": [
+      [
+        "symmetric_traceless",
+        "31111",
+        0,
+        2,
+        "full"
+      ],
+      [
+        "symmetric_traceless",
+        "31111",
+        0,
+        3,
+        "full"
+      ],
+      [
+        "symmetric_traceless",
+        "31111",
+        0,
+        4,
+        "full"
+      ],
+      [
+        "symmetric_traceless",
+        "31111",
+        0,
+        5,
+        "full"
+      ],
+      [
+        "symmetric_traceless",
+        "31111",
+        0,
+        6,
+        "full"
+      ]
+    ],
+    "two_form": [
+      [
+        "two_form",
+        "31111",
+        0,
+        0,
+        "full"
+      ],
+      [
+        "two_form",
+        "31111",
+        0,
+        1,
+        "full"
+      ],
+      [
+        "two_form",
+        "31111",
+        0,
+        2,
+        "full"
+      ],
+      [
+        "two_form",
+        "31111",
+        0,
+        3,
+        "full"
+      ],
+      [
+        "two_form",
+        "31111",
+        0,
+        4,
+        "full"
+      ]
+    ]
+  }
+}

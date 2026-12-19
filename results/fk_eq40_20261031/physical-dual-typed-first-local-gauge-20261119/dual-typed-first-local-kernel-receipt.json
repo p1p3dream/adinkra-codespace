@@ -1,0 +1,27 @@
+{
+  "schema": "11d-dual-typed-first-local-riemann-and-hooks-exact-kernel-v1",
+  "scope": "Dual-typed Riemann and X2/X5 first local gauge grade, not the entire superfield K.",
+  "riemann_first_local_kernel_dimension": 528,
+  "independently_verified_hook_rank_lower_bound": 517,
+  "joint_riemann_x2_x5_kernel_dimension": 11,
+  "metric_gradient_projection": "identity in the emitted basis",
+  "complete_exact_integer_hook_checks": 31716399,
+  "device_build_sha256": "816c0922e76c6f93990327822d880f5036ce8998259b3da0bffd49c0886e098d",
+  "full_device_input_sha256": "2518d2073bf13698a9e1d9b23f1be733ce38a1b6398b195a0f6ee87fe53be04e",
+  "full_to_sample_csr_rows_cross_checked": 10240,
+  "full_modes_byte_identical": [
+    "normal",
+    "replay",
+    "memcheck",
+    "racecheck",
+    "synccheck"
+  ],
+  "mutation_nonzero_by_hook_degree": {
+    "2": 276,
+    "5": 3248
+  },
+  "scale_leg_in_covector_gauge_coordinates": "-eta^ab*p_a*xi_b/11",
+  "vertical_kernel_at_first_allowed_order": 0,
+  "exact_basis_sha256": "ac32c55a8053c00b04a2cea1db1029e569d22f34c540a773749b9e0c4f5aab09",
+  "conditional_eulers_or_complete_physical_K_verified": false
+}

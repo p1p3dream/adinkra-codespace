@@ -1,0 +1,73 @@
+{
+  "schema": "constrained-construction-regular-cyclic-source-bridge-validation-v1",
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.37614304799353704,
+      "report_sha256": "b58e450a78e249eb9f326a424f403bb721a78291b8ac8e11ed8269129f8af46d",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "8ce26dd377e37cf9a8aaf2e81595fbfa7ca72ff7883120a35cc26c35fca616f8"
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.343570003984496,
+      "report_sha256": "b58e450a78e249eb9f326a424f403bb721a78291b8ac8e11ed8269129f8af46d",
+      "log_sha256": "a9d061cee538182f762e132abeea7bac7bddb844338f25751bbbb043f242c425",
+      "payload_sha256": "8ce26dd377e37cf9a8aaf2e81595fbfa7ca72ff7883120a35cc26c35fca616f8"
+    },
+    {
+      "mode": "normal",
+      "wall_seconds": 0.1963174509583041,
+      "report_sha256": "b58e450a78e249eb9f326a424f403bb721a78291b8ac8e11ed8269129f8af46d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "8ce26dd377e37cf9a8aaf2e81595fbfa7ca72ff7883120a35cc26c35fca616f8"
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.19060390500817448,
+      "report_sha256": "b58e450a78e249eb9f326a424f403bb721a78291b8ac8e11ed8269129f8af46d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "payload_sha256": "8ce26dd377e37cf9a8aaf2e81595fbfa7ca72ff7883120a35cc26c35fca616f8"
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/constrained_construction_regular_cyclic_source_bridge_v1.cu": "2f66b107386f53c4afd0db94b173c19a7f14c7ced198e65a7e58fbc96fb34224",
+    "cuda/primitive_scalar_exterior_clifford_bridge.cu": "c72aada110ae8479c833bede26206a8a071551abe1df45dc8ca3360c756c3f07",
+    "cuda/scalar_constraint_weight_basis.cuh": "95c638661dd785c489f6a935be26089eccd5e9b6f14cb11f8c5dde588ad00d61",
+    "docs/constrained-construction-new-graviton-theta28-source-bridge-correction-20260913.md": "fc1e5483cc284c4f881898fbd0a62b17560f5460b007dad69b56bc44cf262d25",
+    "docs/constrained-construction-regular-cyclic-source-bridge-frozen-gate-20260913.md": "9e860c281537d99d881ea9c3b26c16bdb4701d85155450fa6b01f8e8d94036af",
+    "docs/constrained-construction-regular-cyclic-source-bridge-proof-20260913.md": "87d24d4c280754e7cdb5f22ad4aa51244d6aa475c11ee7ce83218ea51610593a",
+    "results/constrained_construction_charge_dual32_v1/normal.json.bin": "d10f0f88760951c7a9a027794472e9b77c5ea442beb04bbf48d3e86d481d60bb",
+    "results/constrained_construction_charge_dual32_v1/sealed_report.json": "3bdae8a7d446be4c9ddc9e77f3e15ec6cbb2972db9a75e74b936d4aea1cd3f9c",
+    "results/constrained_construction_new_graviton_theta28_v1/normal.json.bin": "3f8fb65a82d6aa9b2cdfd7aa78906456d482fef31b85644394d2fd6a8587fb8b",
+    "results/constrained_construction_new_graviton_theta28_v1/sealed_report.json": "0914fabef1d94c51093bc9e1476c714174ce73e131bb615c217a08c31f85c513",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b",
+    "scripts/run_constrained_construction_regular_cyclic_source_bridge_v1.py": "ac9262913cab1a0e4ccfc1ec68cb27608054a2a67e0bbc6ba6994dcd0abf5cec",
+    "src/eleven_dimensional_superderivative_normal_form.rs": "008b5b1a0475686743585a55adce1913b3fe4058ea3bc1c5f6023dcaa9767f66"
+  },
+  "negative_controls": 1056,
+  "bad": 0,
+  "C_inverse_checks": 1024,
+  "source_intertwiner_checks": 56320,
+  "dual_gamma_intertwiner_checks": 11264,
+  "metric_congruence_checks": 11264,
+  "historical_momentum_checks": 11264,
+  "K_transport_checks": 56320,
+  "source_trace_checks": 55,
+  "historical_extD_checks": 512,
+  "cyclic_Q_checks": 512,
+  "cyclic_D_checks": 512,
+  "cyclic_even_F_checks": 1024,
+  "corrected_witness_checks": 4,
+  "corrected_theta28_mask": 3170861055,
+  "corrected_theta28_coefficient_num": 1,
+  "corrected_theta28_coefficient_den": 6144,
+  "corrected_theta28_boost": 1,
+  "same_physical_momentum": true,
+  "historical_p_old_rule": "p_old=-T p",
+  "complete_source_bridge_proved": true,
+  "all_even_D_polynomials_intertwined": true,
+  "exterior_2pow32_expanded": false,
+  "irreducibility_proved": false
+}

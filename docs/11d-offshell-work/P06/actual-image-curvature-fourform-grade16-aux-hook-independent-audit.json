@@ -1,0 +1,29 @@
+{
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-hook-cyclic.json": "53a76d0658482e43f8d1508e82cef08742d20562a65b7d47fe89fb2b5612a905",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-hook-sources.json": "358cb2f5d93b84428a9ec24afcab6ce4e562642df7bd3065d348a2f25697649c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q5-20100-field-pairing.json": "67ad47cf03bb0dabd1942e83ce7ca0416de055bd43569fda3e4b7c33b4cf62b3"
+  },
+  "passed": true,
+  "payloads": [
+    {
+      "copy": 1,
+      "label": "20010",
+      "terms": 8252
+    },
+    {
+      "copy": 2,
+      "label": "20010",
+      "terms": 10088
+    },
+    {
+      "copy": 1,
+      "label": "20100",
+      "terms": 1118
+    }
+  ],
+  "q4_two_copy_independence_by_distinct_support": true,
+  "q5_field_pairing_nonzero_in_harmonic_sym4_convention": "180",
+  "schema": "p06-grade16-aux-hook-independent-audit-v1",
+  "scope": "Independent all-mask inverse cyclic transport, D5 highest/weight and q4 two-copy independence for the three grade16 q4/q5 hooks. Exact q5 field-side nonzero is bound to separate harmonic H4 pairing; no GPU C_sigma/Fhat or selector inference."
+}

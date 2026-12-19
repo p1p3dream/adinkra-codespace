@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "actual_records": 262144,
+      "controls": 18386,
+      "cpu_ms": 2.247275,
+      "gpu_h2d_plus_kernel_ms": 2.1001920000000003,
+      "gpu_wall_ms": 2.265847,
+      "input_results_sha256": "4a52f252125fdaec8816d4e5ec1dde4c458a2cd6786fc91866fad893d6cef33b",
+      "residue_count": 841590,
+      "width": 1
+    },
+    {
+      "actual_records": 1048576,
+      "controls": 18386,
+      "cpu_ms": 7.955636,
+      "gpu_h2d_plus_kernel_ms": 4.37616,
+      "gpu_wall_ms": 4.896185,
+      "input_results_sha256": "d0543ad66d6721bd6d5af19c7ad87d992e953dbf628372cc3f9124f4dd256898",
+      "residue_count": 3200886,
+      "width": 2
+    },
+    {
+      "actual_records": 1069068,
+      "controls": 18386,
+      "cpu_ms": 7.838356,
+      "gpu_h2d_plus_kernel_ms": 3.6756800000000003,
+      "gpu_wall_ms": 4.20686,
+      "input_results_sha256": "b2017eb1deeb357397953e6994d478a300ff81add882b2e022e3b63162fa9e19",
+      "residue_count": 3262365,
+      "width": 3
+    }
+  ],
+  "reference": {
+    "coefficient": 8,
+    "column": 1,
+    "raw_sha256": "82f6e6862133ccc75d44605ac4d474491c66d51eabe6fcbbc726d1847839728e",
+    "source_label": "00100",
+    "source_sha256": "f52c7963ee90177ac5406c3a83930084541343bda850b320b56b37da03940ac5",
+    "terms": 1069068
+  },
+  "scope": "Standalone staging canary on real raw coefficients grouped into widths, not production union capture or worker speedup. Both GPU workers share the device during timing.",
+  "source_sha256": "c4782855336aef493e45c6d97ca9c19af4730b7faacbda4c413d3ed22fc50ec9"
+}

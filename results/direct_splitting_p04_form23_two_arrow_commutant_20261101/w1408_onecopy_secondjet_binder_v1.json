@@ -1,0 +1,46 @@
+{
+  "algebra": "For one W1408 copy, write c0 for constant-return coefficient, c1 for pair-gamma derivative-return coefficient, b for a constant-source coefficient, a_m for its matched degree-one-source coefficient, and a_k for the old-overlap source direction. Modulo old BF, first-jet cancellation gives c0*a_m+c1*b=0; all other degree-one quotient directions vanish when c0 is nonzero. The second jet is c1*a_m*Q_pair(m) because Q_pair(k)=0 and the momentum-contraction return factors through old BF. Q_pair(m)=-Q_const(basis_const) is nonzero on a physical input. Hence if c0*c1*b is nonzero, the second jet cannot vanish. If c0=0, first-jet cancellation already forces c1*b=0. These equations hold independently in each direct-sum physical auxiliary source copy.",
+  "conclusion": "In a single W1408 copy with source and return polynomial degrees at most one and no other non-old cancellation, a nonzero constant source cannot coexist with a nonzero pair-gamma derivative return while its old-A3 composition remains in the old-BF image through degree two.",
+  "input_sha256": {
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_full_firstjet_nonold_quotient_v1.json": "3fd1699768d8939b33a36747fd279cc90c9ac4d66a612bb771efa7d99be151a7",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_momentum_return_old_factor_v1.json": "dc793a168e73f1cf1fc9d818ba84067dd93a6cc66a274410d9d808c496268a58",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_functional_orbit_v1.json": "bb3b676cad7928ff3242667f4473e20940dab494c94c5dc6a540fb425ef348d9",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_nonold_joint_source_screen_v2.json": "41340c3fef1b085d3ef6d109cb95894dce09b9151fe0d4cbf2f7f5d3be791989",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_pair_const_secondjet_relation_v1.json": "41f5dceff3d9a408de40923edb78c6b04a543f71e348670c6cdaf96f8241addc",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_pair_return_secondjet_screen_v1.json": "00a79f4a65fd74b578fe66b5a221da955d79f61eb46573f64974a1d1ff801d6c",
+    "scripts/offshell11/direct_p04_w1408_onecopy_secondjet_binder_v1.py": "b84f555b8b70a9daf8c494d00caf3ed63b31a35498680784010356558853ee72"
+  },
+  "passed": true,
+  "schema": "direct-p04-w1408-onecopy-secondjet-binder-v1",
+  "scope": "Fixed p=e0 necessary quotient obstruction for the specified one-copy bounded local ansatz. It does not exclude multiple W1408 copies, higher-degree source/return maps, compensators, altered arrows, or irreducibility of the 11D superfield. A nonzero witness at this momentum suffices to rule out a proposed global polynomial identity in this bounded ansatz.",
+  "source_types_with_constant_channel": {
+    "form2": {
+      "all_physical_rows_checked_for_recurrence": 1760,
+      "constant_source_pair_return_equals_matched_linear_constant_return": true,
+      "matched_linear_pair_return_equals_negative_constant_source_constant_return": true,
+      "nonzero_secondjet_witness_scaled_180": 1440,
+      "old_overlap_linear_pair_return_nonold_quotient_zero": true
+    },
+    "form3": {
+      "all_physical_rows_checked_for_recurrence": 5280,
+      "constant_source_pair_return_equals_matched_linear_constant_return": true,
+      "matched_linear_pair_return_equals_negative_constant_source_constant_return": true,
+      "nonzero_secondjet_witness_scaled_180": -1440,
+      "old_overlap_linear_pair_return_nonold_quotient_zero": true
+    },
+    "hook2": {
+      "all_physical_rows_checked_for_recurrence": 19360,
+      "constant_source_pair_return_equals_matched_linear_constant_return": true,
+      "matched_linear_pair_return_equals_negative_constant_source_constant_return": true,
+      "nonzero_secondjet_witness_scaled_180": -14400,
+      "old_overlap_linear_pair_return_nonold_quotient_zero": true
+    },
+    "hook3": {
+      "all_physical_rows_checked_for_recurrence": 58080,
+      "constant_source_pair_return_equals_matched_linear_constant_return": true,
+      "matched_linear_pair_return_equals_negative_constant_source_constant_return": true,
+      "nonzero_secondjet_witness_scaled_180": -5760,
+      "old_overlap_linear_pair_return_nonold_quotient_zero": true
+    }
+  }
+}

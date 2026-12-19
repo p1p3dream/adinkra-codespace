@@ -1,0 +1,76 @@
+{
+  "algebraic_gauge_descent": "For A=epsilon B or A=iota C, P_G A=0 in R, so S_G(A)=0 in R; equivalently direct T of these gauge inputs need not vanish",
+  "boundary": "Character counts do not certify exact Clebsch maps, source C_sigma membership, selector repair, or a complete gauge-descending grade20 kernel. The 13-dimensional ambient Hom space is not a 13-dimensional constrained-source space.",
+  "grade": "n-2q=20",
+  "hom_channels": [
+    {
+      "hom_dimension": 1,
+      "irreps": {
+        "00010": 1
+      },
+      "momentum_order": 0,
+      "theta_level": 20
+    },
+    {
+      "hom_dimension": 1,
+      "irreps": {
+        "00100": 1
+      },
+      "momentum_order": 1,
+      "theta_level": 22
+    },
+    {
+      "hom_dimension": 5,
+      "irreps": {
+        "00010": 2,
+        "10002": 1,
+        "20010": 2
+      },
+      "momentum_order": 2,
+      "theta_level": 24
+    },
+    {
+      "hom_dimension": 2,
+      "irreps": {
+        "00100": 1,
+        "20100": 1
+      },
+      "momentum_order": 3,
+      "theta_level": 26
+    },
+    {
+      "hom_dimension": 3,
+      "irreps": {
+        "00010": 2,
+        "10002": 1
+      },
+      "momentum_order": 4,
+      "theta_level": 28
+    },
+    {
+      "hom_dimension": 1,
+      "irreps": {
+        "00100": 1
+      },
+      "momentum_order": 5,
+      "theta_level": 30
+    },
+    {
+      "hom_dimension": 0,
+      "irreps": {},
+      "momentum_order": 6,
+      "theta_level": 32
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-restricted-curvature-gate.json": "916985f3b0c9544a23c74b0d4911291a5d2a3b4deaaf766d3a25b541a6f7fdb2",
+    "scripts/offshell11/p06_curvature_fourform_grade26_hom_independent.py": "9bdda2a9724b016b05433e9130fc9d13023d76f397b9340f2d5681302d4d05f1",
+    "scripts/offshell11/p06_psi_q2_hom_inventory.py": "a9cf10499e94811107bfc67a2b4e4915b809d14d81551a121e8872ae79b75a64"
+  },
+  "known_curvature_submodule_line": "S_G=T composed with P_G occupies q2 theta24, q3 theta26, q4 theta28, q5 theta30 channels with coefficients [-3,-10,24,154] after P_G^2=s P_G and i_p P_G=s i_p; q0/q1 vanish for this line",
+  "known_line_formula": "-3 (L^3/3!) Z4(P_G A) -10 s (L^2/2!) Z3(i_p A) +24 s L Z4(P_G A) +154 s^2 Z3(i_p A)",
+  "passed": true,
+  "schema": "p06-grade20-fourform-precomposition-inventory-v1",
+  "source": "unrestricted four-form Lambda4 V (330), symmetric polynomial momentum order q",
+  "total_hom_dimension": 13
+}

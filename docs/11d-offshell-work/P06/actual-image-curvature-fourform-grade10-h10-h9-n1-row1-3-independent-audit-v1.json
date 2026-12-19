@@ -1,0 +1,38 @@
+{
+  "bindings": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-h9-n1-row1-3-screen-v1.json": "dff43f8ba95321e13480e36c2dd2b70e6ed9a95ccf376e9b774c9630affc3fb2",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade24-h3-type768-highest.json": "89103a2209836ee1b3f7f0318e1ec315a5d979543e63ad54da93e953aab30d77",
+    "results/constrained_construction_fock256_join_v1/normal.json.bin": "07f9205cd5c80c85d8e1955e968f0e14715d41a747cb523487857d81e3893780",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "rows": [
+    {
+      "fhat_input_support": {
+        "3": 580
+      },
+      "input": 1,
+      "inverse_split_support": 128,
+      "output": 3,
+      "positive_control": [
+        "-290",
+        "0"
+      ],
+      "positive_control_label": [
+        14,
+        0,
+        0
+      ],
+      "raw_weight_counts": [
+        24,
+        63,
+        63,
+        135,
+        351
+      ]
+    }
+  ],
+  "schema": "p06-grade10-h10-h9-n1-row1-3-independent-audit-v1",
+  "scope": "Independent U_phys/Morita/PBW selected-row replay on all 636 raw total-type768 N1 target-weight columns of the literal 1-to-3 row, with exact PBW diagonal580 and nonzero unrestricted control. This certifies the N1 ambient h9 correction row vanishing without C_sigma assumptions; N3/N5/N7/N9 and selector compatibility remain open.",
+  "total_raw_target_weight_columns_per_row": 636
+}

@@ -1,0 +1,145 @@
+{
+  "XY_exact_rank": 5,
+  "XY_kernel_vector": [
+    "1",
+    "1",
+    "1",
+    "0",
+    "0",
+    "1"
+  ],
+  "X_exact_rank": 4,
+  "X_independent_rows": [
+    {
+      "input": [
+        0,
+        0
+      ],
+      "output": [
+        0,
+        0,
+        17
+      ],
+      "row": [
+        "-1/11",
+        "-10/11",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": [
+        0,
+        0
+      ],
+      "output": [
+        1,
+        0,
+        17
+      ],
+      "row": [
+        "10/11",
+        "-10/11",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "input": [
+        0,
+        0
+      ],
+      "output": [
+        0,
+        1,
+        17
+      ],
+      "row": [
+        "1/11",
+        "-1/11",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": [
+        0,
+        0
+      ],
+      "output": [
+        1,
+        1,
+        17
+      ],
+      "row": [
+        "-10/11",
+        "-1/11",
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "X_kernel_vectors": [
+    [
+      "1",
+      "1",
+      "1",
+      "0",
+      "0",
+      "1"
+    ],
+    [
+      "1",
+      "0",
+      "1/11",
+      "-1/11",
+      "-10/11",
+      "10/11"
+    ]
+  ],
+  "X_nonzero_equations": 7744,
+  "Y_new_independent_rows": [
+    {
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "output": [
+        6,
+        4
+      ],
+      "row": [
+        "1512/1331",
+        "-1512/1331",
+        "0",
+        "0",
+        "27/20",
+        "0"
+      ]
+    }
+  ],
+  "Y_nonzero_equations": 7744,
+  "boundary": "Exact degree0/1 commutant of frozen P04 old-fermion trace32/traceless320 and two-copy form11 X,Y subdiagram at p=e0. Polynomial higher-derivative projector jets cannot repair Y first-jet rank. Full auxiliary/gauge closure and irreducibility open.",
+  "passed": true,
+  "schema": "direct-splitting-p04-form11-two-arrow-six-variable-commutant-v1",
+  "script_sha256": "df1a3dde9d1cc4a8e1fac2c2271db3dbcd4d6d3550f25ba5aa9f2a9f2d289c72",
+  "source_sha256": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+  "two_arrow_sha256": "73ae71c0471b35b299e70b0ad02bd31c6c8c8916e46ee04d8d82bcf5d13cd1ca",
+  "unknown_order": [
+    "old_trace_a",
+    "old_traceless_b",
+    "aux_P00",
+    "aux_P01",
+    "aux_P10",
+    "aux_P11"
+  ]
+}

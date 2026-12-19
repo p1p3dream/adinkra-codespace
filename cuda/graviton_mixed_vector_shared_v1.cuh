@@ -1,0 +1,15 @@
+#pragma once
+// Test a nonnull mixed graviton component, untouched by scalar repairs.
+#include "graviton_repair_little_group_54_shared_v2.cuh"
+#include "primitive_scalar_pbw_rectangular_v1.cuh"
+namespace mixedrank {
+using namespace scalar_constraint_probe;
+struct Stats {unsigned bad,gather_bad,even_nonzero,odd_states,rank,controls[2];unsigned long long lower_checks,matrix_checks,cells,max_coefficient,max_matrix;};
+__global__ void transpose(const ray54::Step*E,ray54::Step*F){unsigned i=threadIdx.x;if(i>=32)return;ray54::Step t{-1,0};for(int j=0;j<32;++j)if(E[j].sign&&E[j].to==int(i))t={j,E[j].sign};F[i]=t;}
+__global__ void act(const unsigned*m,const long long*x,unsigned n,const unsigned*tm,unsigned tn,const ray54::Step*S,long long*y,Stats*z){unsigned i=blockIdx.x*blockDim.x+threadIdx.x;if(i>=n)return;unsigned mask=m[i];for(int from=0;from<32;++from)if(mask&(1u<<from)){auto t=S[from];if(!t.sign||(mask&(1u<<t.to)))continue;int k=find_mask(tm,tn,mask^(1u<<from)^(1u<<t.to));if(k<0){atomicAdd(&z->bad,1u);continue;}long long v=t.sign*replacement_sign(mask,from,t.to)*x[i];atomicAdd((unsigned long long*)(y+k),(unsigned long long)v);}}
+__global__ void gather(const unsigned*m,const long long*x,unsigned n,const unsigned*tm,const long long*y,unsigned tn,const ray54::Step*inverse,Stats*z){unsigned i=blockIdx.x*blockDim.x+threadIdx.x;if(i>=tn)return;unsigned mask=tm[i];long long v=0;for(int to=0;to<32;++to)if(mask&(1u<<to)){auto t=inverse[to];if(!t.sign||(mask&(1u<<t.to)))continue;unsigned old=mask^(1u<<to)^(1u<<t.to);int k=find_mask(m,n,old);if(k<0){atomicAdd(&z->bad,1u);continue;}v+=t.sign*replacement_sign(old,t.to,to)*x[k];}if(v!=y[i])atomicAdd(&z->gather_bad,1u);atomicAdd(&z->lower_checks,1ull);atomicMax(&z->max_coefficient,(unsigned long long)llabs(v));if(llabs(v)>100000)atomicAdd(&z->bad,1u);}
+__global__ void keys(uint64_t*k,unsigned*states){unsigned state=blockIdx.x*blockDim.x+threadIdx.x;if(state>=65536)return;int w[5]={};for(int a=0;a<16;++a)if(state&(1u<<a))for(int axis=1;axis<5;++axis)w[axis]+=spin_weight(a,axis);k[state]=weight_key(0,w);states[state]=state;}
+__global__ void theta_map(unsigned*m,long long*x,unsigned n){unsigned i=blockIdx.x*blockDim.x+threadIdx.x;if(i>=n)return;int sign=1;for(int a=0;a<32;++a)if(m[i]&(1u<<a))sign*=pbw16::metric(min(a,31-a));m[i]=__brev(m[i]);x[i]*=sign;}
+__global__ void inspect(const long long*H,const long long*B,int*M,const unsigned*states,const unsigned*size,const unsigned*offset,Stats*z){unsigned row=blockIdx.x;bool odd=__popc(states[row])&1;if(!threadIdx.x&&odd)atomicAdd(&z->odd_states,1u);for(unsigned j=threadIdx.x;j<size[row];j+=blockDim.x){unsigned i=offset[row]+j;if(H[i]!=B[i])atomicAdd(&z->bad,1u);if(!odd&&H[i])atomicAdd(&z->even_nonzero,1u);atomicMax(&z->max_matrix,(unsigned long long)llabs(H[i]));long long x=H[i]%65521;if(x<0)x+=65521;M[i]=x;atomicAdd(&z->matrix_checks,1ull);}}
+__global__ void controls(unsigned*start,unsigned*size,unsigned*offset,int*M,bool nonzero){unsigned i=threadIdx.x;if(i<4){start[i]=0;size[i]=4;offset[i]=4*i;}if(i<16)M[i]=nonzero?(i==5?2:0):0;}
+}

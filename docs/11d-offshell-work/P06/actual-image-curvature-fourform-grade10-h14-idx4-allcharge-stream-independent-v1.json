@@ -1,0 +1,63 @@
+{
+  "all_charge_output_counts": [
+    9,
+    46,
+    94,
+    5,
+    124
+  ],
+  "byte_identical_unit_sha256": "d11b1bc7d3ff6664ae0a1f82cfcb924ede5a52d42cea3c909fdf09391adc462b",
+  "direct_chevalley_canary": {
+    "full_output": 14706278400,
+    "input": 2452,
+    "intermediate_values": [
+      [
+        1641,
+        22282240
+      ],
+      [
+        2454,
+        0
+      ]
+    ],
+    "one_record_plus_one_mutation_delta": 1320,
+    "output": 1641,
+    "reverse_pbw": [
+      [
+        1641,
+        660
+      ],
+      [
+        2454,
+        -660
+      ]
+    ],
+    "right_q": [
+      [
+        35220,
+        1
+      ]
+    ],
+    "source_word_hits": 3134
+  },
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-idx4-all-charge-crosscheck-v1.json": "7172a9017b78f9a783e96382ec9f1c9d77df42a32c4285671acc191b5fadad3b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-idx4-factorized-full-output-v1.json": "20cfe1f213e7bc38a3d5731f86417f6e7ef00ad4943b1f4552ca35e3e46de098",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-idx4-factorized-unit-v1.bin": "d11b1bc7d3ff6664ae0a1f82cfcb924ede5a52d42cea3c909fdf09391adc462b",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-idx4-full-output-stream-v1.json": "4593c557fe998c9ab9e5033f236ad31532668a60816ee52a874a0a1d402719c0",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h14-idx4-unit-v1.bin": "d11b1bc7d3ff6664ae0a1f82cfcb924ede5a52d42cea3c909fdf09391adc462b",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5"
+  },
+  "passed": true,
+  "sampled_inputs": [
+    0,
+    1,
+    2452,
+    27031,
+    54817
+  ],
+  "schema": "p06-grade10-h14-idx4-allcharge-stream-independent-v1",
+  "scope": "One h14 source channel, two independent unit exterior rotor implementations, identical all-charge full-PBW output hashes on five literal inputs, and one independently evaluated direct-Chevalley literal cell with mutation. Not an all-input selected11 rank, ambient correction quotient, or selector result.",
+  "source_index": 4,
+  "unit_support": 1363248
+}

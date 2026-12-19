@@ -1,0 +1,56 @@
+{
+  "all_gauge_separator_residuals_zero": true,
+  "coefficient_mutation_detected": true,
+  "exact_rank_two_minor": "-1792000/27",
+  "gauge_kernel_coefficient_vector": [
+    "1",
+    "-9/10",
+    "7"
+  ],
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_hook429_probe_v2.json": "87461b5804553388d519fc119b30c4020fdff31762b93931622e63ef18935626",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion1408_return_variance_v2.json": "4de130d2182f02bbdc0b9e61040e23e4cdadc8d3fe0d70c8d01e9c7824ceb99f",
+    "scripts/offshell11/p04_aux429_projector.py": "bd58fd365f3b8cf56c49bcd92d8d468c8a93f5c4a504e93a127e08c59ac45a06"
+  },
+  "joint_gauge_cells": 1024,
+  "momentum": "e0 nonnull",
+  "new_charge": 0,
+  "nonzero_gauge_rows": 32,
+  "passed": true,
+  "pure_hook_kernel_output_lambda": "-112/9",
+  "pure_hook_source_lambda": "2",
+  "pure_hook_three_channel_output": [
+    "320/9",
+    "160/3",
+    "0"
+  ],
+  "rank": 2,
+  "return_charge": 0,
+  "scope": "Positive fixed-charge, one-separator necessary quotient screen only. Does not establish full A-to-W1408 gauge descent, W1408 gauge graph, all return charges, or intrinsic A-to-A rank. Full 20D source Hom remains open.",
+  "source_channels": [
+    "hook429 H1: P1408(eta_a eta_b p^i H_iab epsilon)",
+    "hook429 H2: P1408(eta_a eta_b eta_i H_iab Gamma_i Gamma(p) epsilon)",
+    "form165-X0 F1: P1408(eta_a eta_b p^i A_iab epsilon)"
+  ],
+  "target_separator": "lambda=H429(0;12)-20 form165-X0(0,1,2)",
+  "two_independent_rows": [
+    {
+      "X_charge": 14,
+      "gauge_spinor": 0,
+      "values": [
+        "-5360/9",
+        "-800",
+        "-160/9"
+      ]
+    },
+    {
+      "X_charge": 30,
+      "gauge_spinor": 16,
+      "values": [
+        "1040/9",
+        "800/3",
+        "160/9"
+      ]
+    }
+  ]
+}

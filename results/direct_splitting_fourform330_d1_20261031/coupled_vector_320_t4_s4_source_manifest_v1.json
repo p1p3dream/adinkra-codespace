@@ -1,0 +1,127 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s3_binder_v1.json": "ae85edcc49fec6c554429334287b9683feb708bcc998626b75824b80967acce6",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s3_delta_full_forward_v1.json": "7f1413957686efbe7908bf2b3a1f9251af509fae82f11b83cf0a0445892238d4",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s3_old_exact_v1.json": "01c3616ebc5e832a8766e302f64a9fe8274b256b579f32631a412fedcbed57c8",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_transverse_third_s3_spill_exact_v1.json": "4ca57aed597e9f55f33d07f95923437afb7b42aab3178ed8681f78a53abebb0b",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_t4_s4_source_manifest_v1.py": "d04f5404ca7e3e9ecf7fee6a5334fba8b528e37d39561d85b1c8a50fe9d3a0fa"
+  },
+  "boundary": "This is a normalized cubic correction source, not a fourth-order defect or correction solve.",
+  "common_integer_scale": 60,
+  "normalization": "The original cubic D0 terms have factor 8*c_initial at common integer scale 8*165*5760. The later full-spill repair has factor c_delta. The cubic replay multiplies both by 60. Thus source coefficients below are 8*c_initial+c_delta; multiply by 60 for exact integer action.",
+  "passed": true,
+  "schema": "coupled-vector-320-t4-s4-source-manifest-v1",
+  "source_theta_degree": 8,
+  "terms": [
+    [
+      6,
+      "84p",
+      0,
+      36133,
+      30
+    ],
+    [
+      6,
+      "84p",
+      1,
+      138694,
+      5
+    ],
+    [
+      6,
+      "84p",
+      2,
+      -130277,
+      30
+    ],
+    [
+      6,
+      "84p",
+      3,
+      -44087,
+      5
+    ],
+    [
+      6,
+      "84p",
+      4,
+      -32493,
+      10
+    ],
+    [
+      6,
+      "84p",
+      5,
+      -20569,
+      4
+    ],
+    [
+      6,
+      "84p",
+      6,
+      -20211,
+      2
+    ],
+    [
+      6,
+      "84p",
+      7,
+      -112503,
+      4
+    ],
+    [
+      7,
+      "126",
+      0,
+      41352,
+      1
+    ],
+    [
+      7,
+      "126",
+      1,
+      13377,
+      1
+    ],
+    [
+      7,
+      "126",
+      2,
+      -13496,
+      1
+    ],
+    [
+      7,
+      "126",
+      3,
+      -38213,
+      1
+    ],
+    [
+      7,
+      "36",
+      0,
+      6960,
+      1
+    ],
+    [
+      7,
+      "36",
+      1,
+      22365,
+      1
+    ],
+    [
+      7,
+      "36",
+      2,
+      -315,
+      1
+    ]
+  ],
+  "terms_by_radical_grade": {
+    "6": 8,
+    "7": 7
+  },
+  "total_terms": 15
+}

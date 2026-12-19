@@ -1,0 +1,54 @@
+{
+  "allcharge": true,
+  "branches": {
+    "minus": {
+      "C_exact_rank": 3,
+      "C_kernel_dimension": 44,
+      "C_pivot_columns": [
+        0,
+        1,
+        2
+      ],
+      "C_pivot_minor": "-36777349428019200000",
+      "C_rows_checked_exactly": 60612,
+      "Fhat_rank_on_C_kernel": 44,
+      "joint_modular_ranks": {
+        "1000003": 47,
+        "1000033": 47,
+        "1000037": 47
+      },
+      "joint_witness_rows": 47
+    },
+    "plus": {
+      "C_exact_rank": 3,
+      "C_kernel_dimension": 44,
+      "C_pivot_columns": [
+        0,
+        1,
+        2
+      ],
+      "C_pivot_minor": "-36777349428019200000",
+      "C_rows_checked_exactly": 60612,
+      "Fhat_rank_on_C_kernel": 44,
+      "joint_modular_ranks": {
+        "1000003": 47,
+        "1000033": 47,
+        "1000037": 47
+      },
+      "joint_witness_rows": 47
+    }
+  },
+  "complete_source_channels": 47,
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-full47-allcharge-gpu-manifest-v1.json": "4199a37312438db39de7cbc3c4c409b505faa7cbbc1163e5200ce36efe29870a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-full47-allcharge-gpu-rank-binder-v1.json": "3a23ac6b5b398c85f0db3df6b1b3878abf627d4723ee4d4f0748bb7704d4f019",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-full47-allcharge-gpu-remote-hashes-v1.json": "9e124f2c4bcb5f10239cefdbae4e28a1f149be8af14f7144fb89da2db439aec9",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-full47-allcharge-remote-rank-v1.json": "fac4829946df89909379cb6dd015bd423b4f244647c0579a2e1ff9736a8177e8",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-full47-remote-sparse-independent-v1.json": "242d3b0ee27eb2ca6d3ce2806bafe5ed19977787ae594e2fdf615f35d7034140",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-full47-source-manifest-independent-v1.json": "dce7617472ef86581bd703d327201b43f67fd5820fca0d414d58b38d5ca3abd7",
+    "scripts/offshell11/p06_grade8_full47_remote_sparse_independent_v1.py": "c45eef1811fc74046aff264921e9d3a7acc66bc223df523a6cfb054e0f0d9798"
+  },
+  "passed": true,
+  "schema": "p06-grade8-full47-sparse-binder-independent-v1",
+  "scope": "Hash-bound independent complete grade-eight allcharge source/image triage: C rank3/kernel44 and Fhat rank44 on C kernel. This does not assert a null-selector-compatible source or global parent theorem."
+}

@@ -1,0 +1,201 @@
+{
+  "channels": [
+    {
+      "channel": "E(J q) * (tr h/10)",
+      "charge_chirality": 1,
+      "coefficient": "1/2",
+      "degree_pairs_not_excluded": [
+        [
+          2,
+          3
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "source": "trace",
+      "target": "spinor_1"
+    },
+    {
+      "channel": "J h0_ij gamma_j q",
+      "charge_chirality": 1,
+      "coefficient": "-1/2",
+      "degree_pairs_not_excluded": [
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "source": "traceless_metric",
+      "target": "gamma_traceless_vector_spinor_-1"
+    },
+    {
+      "channel": "E(J slash(A) q)",
+      "charge_chirality": 1,
+      "coefficient": "1/60",
+      "degree_pairs_not_excluded": [
+        [
+          0,
+          1
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "source": "three_form",
+      "target": "spinor_-1"
+    },
+    {
+      "channel": "J contraction_i(A) q + (3/10) E(J slash(A) q)_i",
+      "charge_chirality": 1,
+      "coefficient": "1/2",
+      "degree_pairs_not_excluded": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "source": "three_form",
+      "target": "gamma_traceless_vector_spinor_1"
+    },
+    {
+      "channel": "E(J q) * (tr h/10)",
+      "charge_chirality": -1,
+      "coefficient": "1/2",
+      "degree_pairs_not_excluded": [
+        [
+          2,
+          1
+        ],
+        [
+          14,
+          13
+        ]
+      ],
+      "source": "trace",
+      "target": "spinor_-1"
+    },
+    {
+      "channel": "J h0_ij gamma_j q",
+      "charge_chirality": -1,
+      "coefficient": "-1/2",
+      "degree_pairs_not_excluded": [
+        [
+          2,
+          1
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          14,
+          13
+        ]
+      ],
+      "source": "traceless_metric",
+      "target": "gamma_traceless_vector_spinor_1"
+    },
+    {
+      "channel": "E(J slash(A) q)",
+      "charge_chirality": -1,
+      "coefficient": "1/60",
+      "degree_pairs_not_excluded": [
+        [
+          4,
+          3
+        ],
+        [
+          16,
+          15
+        ]
+      ],
+      "source": "three_form",
+      "target": "spinor_1"
+    },
+    {
+      "channel": "J contraction_i(A) q + (3/10) E(J slash(A) q)_i",
+      "charge_chirality": -1,
+      "coefficient": "1/2",
+      "degree_pairs_not_excluded": [
+        [
+          4,
+          3
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          16,
+          15
+        ]
+      ],
+      "source": "three_form",
+      "target": "gamma_traceless_vector_spinor_-1"
+    }
+  ],
+  "charge_basis": "Archived real columns; complex chirality c means J q = c i q.",
+  "forward_scale": "FB6/6 at p=e0. At p=t e0 multiply by t.",
+  "input_sha256": {
+    "H1760MJ1": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "QGAUGEP1": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "rest_character": "1efecd83f74175ac039b59bf0cb89459bd8e4364b6d73effa24d5b6aaf4e7d82"
+  },
+  "matched_FB6_entries": {
+    "metric_input": 563200,
+    "pure_gauge_input": 573440,
+    "three_form_input": 1228800
+  },
+  "nonzero_real_basis_inputs_by_channel": {
+    "three_form_trace": 120,
+    "three_form_traceless": 120,
+    "trace": 10,
+    "traceless_metric": 55
+  },
+  "schema": "p05-full32-rest-forward-v1",
+  "scope": "Actual archived forward tensor at p=e0 modulo gauge, no Euler projection or fitted completion",
+  "source_dimensions": [
+    55,
+    120
+  ],
+  "target_dimensions": [
+    32,
+    288
+  ],
+  "trace_convention": "E(s)_i=gamma_i s; gamma trace of E(s) is 10s. Coefficients into embedded trace, not contracted trace."
+}

@@ -1,0 +1,80 @@
+{
+  "auxiliary": "original frozen ten-copy A",
+  "charge_pair": [
+    0,
+    0
+  ],
+  "copy_count_minimality": "not claimed",
+  "displayed_fermion_copies": {
+    "W1408": 1,
+    "W320": 4
+  },
+  "displayed_new_fermion_dimension": 2688,
+  "four_diagonal_blocks": [
+    {
+      "all_charge_gauge_response_zero_by_complete_rank_rows": true,
+      "coefficient": "154/9",
+      "combined_diagonal": "1",
+      "new_W320_pair00_spatial_diagonal": "28",
+      "old_pair00_spatial_diagonal": "-27",
+      "raw_six_order_source_direction": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "source_and_target_copy": "form1-X0",
+      "spatial_basis_size": 10
+    },
+    {
+      "all_charge_gauge_response_zero_by_complete_rank_rows": true,
+      "coefficient": "-77/128",
+      "combined_diagonal": "1",
+      "new_W320_pair00_spatial_diagonal": "-7/2",
+      "old_pair00_spatial_diagonal": "9/2",
+      "raw_six_order_source_direction": [
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "source_and_target_copy": "form2-X0",
+      "spatial_basis_size": 45
+    },
+    {
+      "all_charge_gauge_response_zero_by_complete_rank_rows": true,
+      "coefficient": "-583/84",
+      "combined_diagonal": "1",
+      "new_W320_pair00_spatial_diagonal": "-53",
+      "old_pair00_spatial_diagonal": "54",
+      "raw_six_order_source_direction": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      "source_and_target_copy": "form3-X0",
+      "spatial_basis_size": 120
+    },
+    {
+      "W1408_M_coefficient": "1/3",
+      "W320_source": "explicit 16-order vector in new_fermion320_gamma2_hook_repair.json",
+      "all_605_projected_pure_hook_sources_zero_mod_KA": true,
+      "source_and_target_copy": "hook429"
+    }
+  ],
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_form_multiblock_gauge.json": "66a119520345f91d4f3879fdfe3098233ec208b6c49555324130ff7d9273ca68",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion320_gamma2_hook_repair.json": "2ab240d118db5aa0fed52439686a2cb385efabfd0c24dcacdf3e52e43e0b2a4c"
+  },
+  "momentum": "e0",
+  "passed": true,
+  "scope": "Joint diagonal and pure-hook block preflight with separate new fermion copies. Gauge compatibility is all-charge for each isolated form-X0 block and fixed pair00 necessary hook quotient for the hook copy. Offdiagonal A-A, other A copies, W gauge stability, old-boson cross blocks and full closure remain open."
+}

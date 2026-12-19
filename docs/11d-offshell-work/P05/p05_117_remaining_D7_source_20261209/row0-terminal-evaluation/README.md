@@ -1,0 +1,9 @@
+# Column 15: accepted retained row 0
+
+The column-15 response on tuple (3,192,24,65535) at pole order -2 is **35656 modulo 65521**. It was evaluated once. The [independent audit](independent-audit.json) and the [root per-key check](root-term-audit.json) recover the same scalar from the signed proof without another physical evaluation.
+
+The 31,328 signed requests produced 3,469 sealed Ward shards. After merging the shards, the straight and center streams shared 348,490 keys. Exactly 216 canceled. The terminal evaluated the remaining 3,013,686 weighted keys in 886 passes. Both stream weights already include the packet normalization; the sum requires no extra scale. No separate value is inferred for either stream on the canceled keys.
+
+**Triangular prefix.** The old-column response on row 0 is 44728, with inverse 5401 modulo 65521. Subtracting 11837 times that column leaves zero on row 0. Its contribution on row 1 is 10549, so the next coefficient is 37639 × (b1 − 10549) modulo 65521. The [accepted ledger](ingestion.json) preserves the earlier raw b7 = 54409 without inferring its triangular coefficient. The prefix length is one; the verified rank remains 14.
+
+**Recheck without launching a job.** The [producer receipt](receipt.json) binds the physical terms and all pass hashes. The full term proof, per-pass files, Ward shards, stencil and inputs are retained on stonkbot at `~/p05-verified/standalone117/b0/7670dd8d5197ed544ff7281b92f44e10611c2d82861c64f47e7bd61f86032c45/`. The SHA-256 of `physical/terms.json` is `9cc283353465de696ac9a4ea0473e665ace84580bee8d94aa98c3752332473d7`. The independent verifier source is in [this archive](independent/reviewer-source.tar.gz); [review](review/) contains the per-key sum and triangular checks. The files in [source-controls](source-controls/) are controls, not additional physical evaluations.

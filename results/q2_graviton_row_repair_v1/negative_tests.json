@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "name": "wrong_free_spinor",
+      "rejected": true,
+      "error": "ROW_REPAIR_FAIL input validation"
+    },
+    {
+      "name": "wrong_exterior_mask",
+      "rejected": true,
+      "error": "ROW_REPAIR_FAIL input validation"
+    },
+    {
+      "name": "out_of_range_free_spinor",
+      "rejected": true,
+      "error": "ROW_REPAIR_FAIL interval type"
+    },
+    {
+      "name": "column_descriptor_mutation",
+      "rejected": true,
+      "error": "ROW_REPAIR_FAIL input validation"
+    },
+    {
+      "name": "truncated_payload",
+      "rejected": true,
+      "error": "ROW_REPAIR_FAIL batch layout"
+    },
+    {
+      "name": "operator_coefficient_mutation",
+      "rejected": true,
+      "error": "ROW_REPAIR_FAIL input validation"
+    }
+  ],
+  "scope": "GPU binary input gates, not a mathematical completeness proof"
+}

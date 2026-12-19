@@ -1,0 +1,179 @@
+{
+  "actual_h0_channel": "q6 theta22 40010 primitive",
+  "actual_h0_multiplicity": 1,
+  "actual_h2_channels": [
+    {
+      "actual_first_height_or_rigorous_floor": 2,
+      "corrected_generic_bound": 2,
+      "floor_only": false,
+      "irrep": "30010",
+      "multiplicity": 2,
+      "q": 5,
+      "s_power": 0,
+      "source": "primitive grade10 exact first source jet",
+      "theta": 20
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 2,
+      "corrected_generic_bound": 2,
+      "floor_only": false,
+      "irrep": "40100",
+      "multiplicity": 1,
+      "q": 5,
+      "s_power": 0,
+      "source": "primitive grade10 exact first source jet",
+      "theta": 20
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 2,
+      "corrected_generic_bound": 2,
+      "floor_only": false,
+      "irrep": "30010",
+      "multiplicity": 1,
+      "q": 7,
+      "s_power": 1,
+      "source": "grade14 q5 theta24 first N0/h0, then s dressing +2",
+      "theta": 24
+    }
+  ],
+  "actual_h2_multiplicity": 4,
+  "corrected_formula": "For q and theta fixed, ord_s=(q-1+N-(32-theta)/2)/2 and h=N+2ord_s; do not add 2*s_power again. Alternatively transport a primitive grade(10+4s) source jet and shift its actual first height by 2s.",
+  "corrected_generic_candidates_at_h0_or_h2": [
+    {
+      "actual_first_height_or_rigorous_floor": 2,
+      "corrected_generic_bound": 2,
+      "floor_only": false,
+      "irrep": "30010",
+      "multiplicity": 2,
+      "q": 5,
+      "s_power": 0,
+      "source": "primitive grade10 exact first source jet",
+      "theta": 20
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 2,
+      "corrected_generic_bound": 2,
+      "floor_only": false,
+      "irrep": "40100",
+      "multiplicity": 1,
+      "q": 5,
+      "s_power": 0,
+      "source": "primitive grade10 exact first source jet",
+      "theta": 20
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 6,
+      "corrected_generic_bound": 2,
+      "floor_only": false,
+      "irrep": "20100",
+      "multiplicity": 2,
+      "q": 5,
+      "s_power": 1,
+      "source": "grade14 q3 theta20 first h4, then s dressing +2",
+      "theta": 20
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 10,
+      "corrected_generic_bound": 2,
+      "floor_only": false,
+      "irrep": "00100",
+      "multiplicity": 1,
+      "q": 5,
+      "s_power": 2,
+      "source": "grade18 q1 theta20 first h6, then s^2 dressing +4",
+      "theta": 20
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 0,
+      "corrected_generic_bound": 0,
+      "floor_only": false,
+      "irrep": "40010",
+      "multiplicity": 1,
+      "q": 6,
+      "s_power": 0,
+      "source": "primitive grade10 exact first source jet",
+      "theta": 22
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 4,
+      "corrected_generic_bound": 0,
+      "floor_only": false,
+      "irrep": "20010",
+      "multiplicity": 3,
+      "q": 6,
+      "s_power": 1,
+      "source": "grade14 q4 theta22 first N2/h2, then s dressing +2",
+      "theta": 22
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 4,
+      "corrected_generic_bound": 0,
+      "floor_only": false,
+      "irrep": "30100",
+      "multiplicity": 1,
+      "q": 6,
+      "s_power": 1,
+      "source": "grade14 q4 theta22 first N2/h2, then s dressing +2",
+      "theta": 22
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 8,
+      "corrected_generic_bound": 0,
+      "floor_only": false,
+      "irrep": "00010",
+      "multiplicity": 1,
+      "q": 6,
+      "s_power": 2,
+      "source": "grade18 q2 theta22 first h4, then s^2 dressing +4",
+      "theta": 22
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 2,
+      "corrected_generic_bound": 2,
+      "floor_only": false,
+      "irrep": "30010",
+      "multiplicity": 1,
+      "q": 7,
+      "s_power": 1,
+      "source": "grade14 q5 theta24 first N0/h0, then s dressing +2",
+      "theta": 24
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 6,
+      "corrected_generic_bound": 2,
+      "floor_only": false,
+      "irrep": "20100",
+      "multiplicity": 1,
+      "q": 7,
+      "s_power": 2,
+      "source": "grade18 q3 theta24 first h2, then s^2 dressing +4",
+      "theta": 24
+    },
+    {
+      "actual_first_height_or_rigorous_floor": 6,
+      "corrected_generic_bound": 2,
+      "floor_only": true,
+      "irrep": "00100",
+      "multiplicity": 1,
+      "q": 7,
+      "s_power": 3,
+      "source": "regular s^s dressing floor, sufficient to exclude h0/h2",
+      "theta": 24
+    }
+  ],
+  "error": "Archived first_height_lower_bound adds 2*s_power after q already includes the same s dressing. Its Hom count38 remains valid, but its low-height exclusions do not.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-height-formula-correction-independent-audit.json": "009b893c1bd8d43a6c8da6e990b4b1307df25780c03edab8eca75c292279f212",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q5-h2-filtered-jets.json": "68c9c5797a2c2de35924b7e4326b108f909a305df63782f3a95de8d201b8bd0a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q6-theta22-40010-h0-filtered-jet.json": "588c470a6edf9271134461f3d03b07ff8aaed5c7d6f51bd3dbb9337ca7a94401",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-regular-hom-inventory.json": "6ae7105904d6a4781cff3319cede911b4a40d362ca82703fc44790ff1e6d4bf7",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-first-hook-common-jets.json": "50205053edb77db97dea2c3a2dc1f7ae581e7356e115dac82a8eb0e3058e44b6",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade14-source-height-inventory.json": "462b75a4a0ff1a7d910ccad2fdff3aedfb60faa992c2d8e1990a9fd38e91162f",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-geometric-common-parameter-jets.json": "109c67445ce93d872dbd0826bb06a97cc626c6ad05254a45efddd874217d5858",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade18-hook-common-parameter-jets.json": "18a927a0dbae2d573764b1cf0dae361ab1b0e1f4fb0ed360565014f610199e9f"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h0-h2-exact-height-correction-v2",
+  "scope": "Corrected first-height completeness only through h2 for the full38 abstract regular-G4 channels. It does not determine C_sigma, Fhat, selector correction or later heights.",
+  "supersedes_inference_from": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-regular-hom-inventory.json"
+}

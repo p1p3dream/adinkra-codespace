@@ -1,0 +1,275 @@
+{
+  "branches": {
+    "minus": {
+      "common_jet_kernel_line_response": -350957115801600,
+      "nonnull_fhat_rank_on_raw_row_kernel": 3,
+      "raw_row_projection_on_selected15": [
+        "59439513600",
+        "-203723891671040/7",
+        "-72058422558720/119",
+        "-304856159857483776/629",
+        "-196243070156800/17",
+        "-46192877043008256000/629",
+        "-3023739590589696000/629",
+        "11606902368703488000/629",
+        "9226413851719680000/629",
+        "98715470679866688/37",
+        "-7362851803738521600/629",
+        "-1505321030906880000/629",
+        "34232400929343924864/629",
+        "8029698574762368000/629",
+        "-1773146373800098671/4403"
+      ],
+      "raw_row_rank_on_selected15": 1
+    },
+    "plus": {
+      "common_jet_kernel_line_response": 9746369740800,
+      "nonnull_fhat_rank_on_raw_row_kernel": 3,
+      "raw_row_projection_on_selected15": [
+        "59439513600",
+        "-3353623065395200/119",
+        "-181741515571200/119",
+        "-4974985383603560448/8177",
+        "-305926163169280/17",
+        "-3430589263217510400/37",
+        "-224562946460006400/37",
+        "862005512412979200/37",
+        "685214654810112000/37",
+        "2118885717531493056/629",
+        "-9363925281360691200/629",
+        "-111795118574592000/37",
+        "43264454449386962304/629",
+        "10133789788206259200/629",
+        "-29097709868146317453/57239"
+      ],
+      "raw_row_rank_on_selected15": 1
+    }
+  },
+  "full38_raw_target_row": [
+    -17817600,
+    0,
+    0,
+    0,
+    5131468800,
+    -1496678400,
+    -32499302400,
+    59439513600,
+    3207168000,
+    5939200,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -534528000,
+    -17817600,
+    106905600,
+    -249446400,
+    2476646400,
+    -8908800,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2227200,
+    15590400,
+    890880,
+    0,
+    0,
+    -37120,
+    0
+  ],
+  "full_fhat_reverse": [
+    [
+      3,
+      580
+    ]
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-source-manifest.json": "1c4f616d2a8adcfb00a8ddc73112375a59e91674ab303813498c60b3a83e07b2",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-stream-rank.json": "1381305c0fab8be504e7cc3c5f14144f2795f7f8c936660480a325163633e31a",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-all-block-inventory-v1.json": "2e9379a46fe80bd258418516e189262b3926c2e43537e0443434dbe1eda7a16e",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h10-full-active-two-row-binder-v1.json": "148991afc5243da5438d1be03ccd0c60466a9ef2e2253e93d15a49d374a65c45",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h12-h14-common-jet-kernel-image-v1.json": "f81c7c72106af46f96c19cb5a86f561c0886a2dd13234f128ee67ca99d0fdbad",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "passed": true,
+  "right_q": [
+    [
+      0,
+      -2
+    ],
+    [
+      32769,
+      1
+    ]
+  ],
+  "schema": "p06-grade10-h10-full17-row1-3-dual-v1",
+  "scope": "Full unfiltered PBW h10 raw target row on all17 possible source blocks, projected to the exact selected15D kernel and its normalized-nonnull image. The source-only line has nonzero response, but ambient h9 correction and independent row replay remain open. No selector dimension or image reduction is inferred.",
+  "source_rows": [
+    {
+      "dual_support": 8008,
+      "formal_degree": 20,
+      "formal_support": 4004,
+      "index": 0,
+      "name": "q1-theta12-00100-s0-copy1",
+      "radical_degree": 10,
+      "raw_target_value": -17817600
+    },
+    {
+      "dual_support": 13728,
+      "formal_degree": 16,
+      "formal_support": 412060,
+      "index": 4,
+      "name": "q3-theta16-10010-s0-copy1",
+      "radical_degree": 8,
+      "raw_target_value": 5131468800
+    },
+    {
+      "dual_support": 13728,
+      "formal_degree": 16,
+      "formal_support": 161616,
+      "index": 5,
+      "name": "q3-theta16-20100-s0-copy1",
+      "radical_degree": 8,
+      "raw_target_value": -1496678400
+    },
+    {
+      "dual_support": 13728,
+      "formal_degree": 16,
+      "formal_support": 413548,
+      "index": 6,
+      "name": "q3-theta16-20100-s0-copy2",
+      "radical_degree": 8,
+      "raw_target_value": -32499302400
+    },
+    {
+      "dual_support": 13728,
+      "formal_degree": 16,
+      "formal_support": 402024,
+      "index": 7,
+      "name": "q3-theta16-20100-s0-copy3",
+      "radical_degree": 8,
+      "raw_target_value": 59439513600
+    },
+    {
+      "dual_support": 13728,
+      "formal_degree": 16,
+      "formal_support": 410860,
+      "index": 8,
+      "name": "q3-theta16-00100-s1-copy1",
+      "radical_degree": 8,
+      "raw_target_value": 3207168000
+    },
+    {
+      "dual_support": 13728,
+      "formal_degree": 16,
+      "formal_support": 6864,
+      "index": 9,
+      "name": "q3-theta16-00100-s1-copy2",
+      "radical_degree": 8,
+      "raw_target_value": 5939200
+    },
+    {
+      "dual_support": 8008,
+      "formal_degree": 12,
+      "formal_support": 171656,
+      "index": 19,
+      "name": "q5-theta20-30010-s0-copy1",
+      "radical_degree": 6,
+      "raw_target_value": -534528000
+    },
+    {
+      "dual_support": 8008,
+      "formal_degree": 12,
+      "formal_support": 121400,
+      "index": 20,
+      "name": "q5-theta20-30010-s0-copy2",
+      "radical_degree": 6,
+      "raw_target_value": -17817600
+    },
+    {
+      "dual_support": 8008,
+      "formal_degree": 12,
+      "formal_support": 166088,
+      "index": 21,
+      "name": "q5-theta20-40100-s0-copy1",
+      "radical_degree": 6,
+      "raw_target_value": 106905600
+    },
+    {
+      "dual_support": 8008,
+      "formal_degree": 12,
+      "formal_support": 79808,
+      "index": 22,
+      "name": "q5-theta20-20100-s1-copy1",
+      "radical_degree": 6,
+      "raw_target_value": -249446400
+    },
+    {
+      "dual_support": 8008,
+      "formal_degree": 12,
+      "formal_support": 172412,
+      "index": 23,
+      "name": "q5-theta20-20100-s1-copy2",
+      "radical_degree": 6,
+      "raw_target_value": 2476646400
+    },
+    {
+      "dual_support": 8008,
+      "formal_degree": 12,
+      "formal_support": 4004,
+      "index": 24,
+      "name": "q5-theta20-00100-s2-copy1",
+      "radical_degree": 6,
+      "raw_target_value": -8908800
+    },
+    {
+      "dual_support": 1456,
+      "formal_degree": 8,
+      "formal_support": 10088,
+      "index": 31,
+      "name": "q7-theta24-30010-s1-copy1",
+      "radical_degree": 4,
+      "raw_target_value": -2227200
+    },
+    {
+      "dual_support": 1456,
+      "formal_degree": 8,
+      "formal_support": 8252,
+      "index": 32,
+      "name": "q7-theta24-20100-s2-copy1",
+      "radical_degree": 4,
+      "raw_target_value": 15590400
+    },
+    {
+      "dual_support": 1456,
+      "formal_degree": 8,
+      "formal_support": 728,
+      "index": 33,
+      "name": "q7-theta24-00100-s3-copy1",
+      "radical_degree": 4,
+      "raw_target_value": 890880
+    },
+    {
+      "dual_support": 56,
+      "formal_degree": 4,
+      "formal_support": 28,
+      "index": 36,
+      "name": "q9-theta28-00100-s4-copy1",
+      "radical_degree": 2,
+      "raw_target_value": -37120
+    }
+  ],
+  "unit_input_output": [
+    1,
+    3
+  ]
+}

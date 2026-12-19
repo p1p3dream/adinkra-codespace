@@ -1,0 +1,120 @@
+{
+  "schema": "11d-frozen-null-normalized-graviton-hooks-v1",
+  "input_sha256": {
+    "seed": "30c6484f474c59b4f8c4bcd27faa84c541c2b5d39874872dd4050e691f5f0868",
+    "descendant": "7c662f07ad9ba81912057b40f974af1280e89e7f3ae12201c4a4ac9d0802fb3b",
+    "clifford": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "physical": "9e2e779c76293c87deddc7c8a23351b3033d0badb4870fdb4334e65a7f4f9372",
+    "verified": "e89f2cef5ea778064852bdab19de7722de299eaacff0e924bda4f35aa8910fa3",
+    "null_gauge": "691759fc9475fa129294c27adcb65daebbde77543df6cde7f404d5215c1d50ce",
+    "geometry": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c",
+    "highest": "f9785339ac0cb81095f863136d64caa444244f8b49a3ad73a93388e094a73010",
+    "vector_saturation": "b2f7ca000b7c19d109fa48427562daeeeab26d90f6b7063f467db90d7820b892",
+    "gamma": "a53d22f86dad4833e72c30563a72b866610eb5cd0e58760b97a8bccf3c7c5be4",
+    "null": "869254be42a5e544b92fe042743c3f14e38bdad7ca8be4d563e0b20e40037928",
+    "hooks": "2518d2073bf13698a9e1d9b23f1be733ce38a1b6398b195a0f6ee87fe53be04e",
+    "metric": "760d6fe3deb4368cd95f29c51949181a722642dd4dea9db0715a18faba39162c"
+  },
+  "literal_normalized_metric": {
+    "metric_equations_verified_over_Qi": 16896,
+    "gamma_trace_fibres_verified": 256,
+    "source": "H=-i Gamma^0 v/(2 sqrt(i)); Psi=0",
+    "scope": "Literal metric output at the reference null momentum. The induced A3 and gravitino output of this H are not included."
+  },
+  "full_hooks_on_the_free_normalized_metric_lift": [
+    {
+      "degree": 2,
+      "coefficient_cells": 154880,
+      "nonzero_cells": 0
+    },
+    {
+      "degree": 5,
+      "coefficient_cells": 1300992,
+      "nonzero_cells": 0
+    }
+  ],
+  "actual_routed_highest_rows_under_exact_spin_rotation": [
+    {
+      "momentum": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "degree": 2,
+          "nonzero_cells": 0,
+          "first": []
+        },
+        {
+          "degree": 5,
+          "nonzero_cells": 0,
+          "first": []
+        }
+      ]
+    },
+    {
+      "momentum": [
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "degree": 2,
+          "nonzero_cells": 0,
+          "first": []
+        },
+        {
+          "degree": 5,
+          "nonzero_cells": 0,
+          "first": []
+        }
+      ]
+    },
+    {
+      "momentum": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "degree": 2,
+          "nonzero_cells": 0,
+          "first": []
+        },
+        {
+          "degree": 5,
+          "nonzero_cells": 0,
+          "first": []
+        }
+      ]
+    }
+  ],
+  "scope": "Normalized graviton on its top exterior radical H_-1 lift; candidate response only until combined with the representation and higher-head reduction."
+}

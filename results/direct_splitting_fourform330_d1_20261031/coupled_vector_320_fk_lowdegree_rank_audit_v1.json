@@ -1,0 +1,206 @@
+{
+  "blocks": [
+    {
+      "exact_rank": 5,
+      "kernel_dimension": 0,
+      "label": "degree1_spinor",
+      "nonzero_minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "nonzero_minor_determinant": "-1198291572975098186956800",
+      "nonzero_minor_rows": [
+        0,
+        2,
+        3,
+        6,
+        7
+      ],
+      "primitive_kernel_basis": [],
+      "shape": [
+        8,
+        5
+      ]
+    },
+    {
+      "exact_rank": 4,
+      "kernel_dimension": 1,
+      "label": "degree2_[2, 2, 0, 0]",
+      "nonzero_minor_columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "nonzero_minor_determinant": "1101578709636218880",
+      "nonzero_minor_rows": [
+        0,
+        1,
+        3,
+        7
+      ],
+      "primitive_kernel_basis": [
+        [
+          0,
+          0,
+          0,
+          1,
+          -20
+        ]
+      ],
+      "shape": [
+        8,
+        5
+      ]
+    },
+    {
+      "exact_rank": 6,
+      "kernel_dimension": 2,
+      "label": "degree2_[2, 2, 2, 0]",
+      "nonzero_minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "nonzero_minor_determinant": "-2639522116585005613452361728",
+      "nonzero_minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "primitive_kernel_basis": [
+        [
+          0,
+          0,
+          10,
+          0,
+          0,
+          33,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          132,
+          0
+        ]
+      ],
+      "shape": [
+        8,
+        8
+      ]
+    },
+    {
+      "exact_rank": 10,
+      "kernel_dimension": 1,
+      "label": "degree3_[3, 1, 1, 1]",
+      "nonzero_minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "nonzero_minor_determinant": "-20808933633997545521791789933842779489056979819702098329600",
+      "nonzero_minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12,
+        13
+      ],
+      "primitive_kernel_basis": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          189,
+          0
+        ]
+      ],
+      "shape": [
+        14,
+        11
+      ]
+    },
+    {
+      "exact_rank": 7,
+      "kernel_dimension": 1,
+      "label": "degree3_[3, 3, 1, 1]",
+      "nonzero_minor_columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "nonzero_minor_determinant": "1039234133995840210300855434262609920",
+      "nonzero_minor_rows": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        9
+      ],
+      "primitive_kernel_basis": [
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          3,
+          0,
+          0
+        ]
+      ],
+      "shape": [
+        10,
+        8
+      ]
+    }
+  ],
+  "boundary": "Independent exact rational arithmetic audit of five saved coefficient matrices, with nonzero minors and primitive null vectors. It does not independently recompute their operator entries or prove that diagonal special-fiber kernels lift through off-diagonal radical terms or the regular DVR.",
+  "input_sha256": {
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_degree2_factor_block_v1.json": "5e7b6167c8d72fdb3fc5d807bb4d66713de9c3125494383bb301d5221194bdd2",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_degree3_factor_block_v1.json": "757f32139ecf1a5f4c420a2991d51368885044113718dffd44150189ff3a0c04",
+    "results/direct_splitting_fourform330_d1_20261031/coupled_vector_320_fk_n1_highest_block_v2.json": "34284bb3ed03c3a7517d09afb0cee433647eed089eba26f48de8b66edf66d233",
+    "scripts/offshell11/direct_splitting_coupled_vector_320_fk_lowdegree_rank_audit_v1.py": "d40c17ad8e0652905ebc47cd135ec59fb01046b900794c178c2f4891c5c83117"
+  },
+  "passed": true,
+  "schema": "coupled-vector-320-fk-lowdegree-rank-audit-v1"
+}

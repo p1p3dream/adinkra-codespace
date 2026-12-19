@@ -1,0 +1,44 @@
+{
+  "boundary": "This only tests the inherited BF/P320/Y return ansatz on one charge pair. Other W320-to-A3 Clebsch maps, W32 or W1408 channels, changes to Y and gauge quotient may cancel the displayed residual. No full reverse-cross obstruction is claimed.",
+  "charges": [
+    0,
+    0
+  ],
+  "checked_cells": 2640,
+  "consequence": "For the inherited return ansatz BF restricted to W320 and Y projected to W320, no single scalar coefficient makes the reverse old-A3/form1 cross proportional to the archived old BF Y block even on this one-charge slice. The first form1 copy has old=0 but projected return nonzero.",
+  "counts": {
+    "old_nonzero": 56,
+    "old_zero_projected_nonzero": 56,
+    "projected_nonzero": 112
+  },
+  "first_old_nonzero": [
+    "1",
+    "2",
+    "175",
+    "[3, 4, 5]",
+    "-81/10",
+    "-11799/1331"
+  ],
+  "first_old_zero_projected_nonzero": [
+    "0",
+    "2",
+    "175",
+    "[3, 4, 5]",
+    "0",
+    "-24138/1331"
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "scripts/offshell11/direct_splitting_p04_old_a3_w320_reverse_slice.py": "633eb6224a1088984126a7dbb4de3a575c797eef9bfecc5d9ff8c5e45892c3cb",
+    "scripts/offshell11/p04_aux_form_degree01_screen.py": "4949868c68f9e1ca7491ea3ce070d3e6c5e2c5eea4c45b452fbed921e79de65d"
+  },
+  "inputs": "both auxiliary form1 copies, all 11 axes, charge0",
+  "momentum": "e0",
+  "mutation": "Adding +1 to the first old-zero row's projected value changes the displayed two-row minor by minus the nonzero old value in the second row.",
+  "outputs": "120 spatial old A3 quotient triples, BF charge0",
+  "passed": true,
+  "schema": "direct-splitting-p04-old-a3-w320-reverse-slice-v1",
+  "two_row_minor": "-977589/6655"
+}

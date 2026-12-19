@@ -1,0 +1,24 @@
+{
+  "schema": "p05-rank-three-partner-line-independent-audit-v1",
+  "partner_line_receipt_sha256": "42a3415faa7a9e4e21b7dc3a5a0575d22c3b2425f8e10f03018aa46b3b29894f",
+  "raw_transfer_sha256": "2b8148437bd4d7aa71ff6453a8042c4b5640fb9d00bb0f027c9729d769d1aca6",
+  "rebuilt_both_literal_cross_maps": true,
+  "shared_middle_graph_rank": 2,
+  "orientations": [
+    {
+      "saturated_side": "1,3",
+      "partner_outer_determinant": "-98444632650326943030576/249845220499670902374287",
+      "finite_minor_count": 2,
+      "affine_bezout_identity": 1,
+      "infinity_rank": 4
+    },
+    {
+      "saturated_side": "3,1",
+      "partner_outer_determinant": "-98444632650326943030576/249845220499670902374287",
+      "finite_minor_count": 2,
+      "affine_bezout_identity": 1,
+      "infinity_rank": 4
+    }
+  ],
+  "scope": "confirms saturated partner ranks zero and one; does not test s<=1 on both sides"
+}

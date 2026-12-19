@@ -490,6 +490,14 @@ pub(crate) struct CanonicalSparseHighest64 {
 }
 
 impl CanonicalSparseHighest64 {
+    #[cfg(test)]
+    pub(crate) fn lower_for_cpu_reference(&self, roots: &[u8], maximum: &mut i128) -> io::Result<Self> {
+        let state = lower_sparse_coupled_root_word64(&self.state, roots, maximum)?;
+        let maximum_absolute_coefficient = state.components.values().flatten()
+            .map(|(_, n)| n.unsigned_abs()).max().unwrap_or(0);
+        Ok(Self {state, maximum_absolute_coefficient})
+    }
+
     pub(crate) fn term_count(&self) -> usize {
         self.state.components.values().map(Vec::len).sum()
     }
@@ -7126,6 +7134,88 @@ fn prepare_verified_second_momentum_sparse_highest64(
 /// Generic opaque-handle descendant traversal for any of the six exact
 /// second-momentum intermediate channels. This is the common execution
 /// boundary used by the full 77-column inventory.
+pub(crate) struct PreparedSecondMomentumDescendant {
+    source_dynkin_label: String,
+    fixture_copy: usize,
+    fixture_artifact: String,
+    requested_pbw_words: Vec<Vec<u8>>,
+    verified: VerifiedSparseHighest64,
+}
+
+impl PreparedSecondMomentumDescendant {
+    pub(crate) fn new(
+        target_dynkin_label: &str,
+        abstract_certificate: &AbstractCouplingCertificate,
+        fixture_copy: usize,
+        fixture_artifact: &str,
+        coefficient_width_bytes: usize,
+        fixture_bytes: &[u8],
+        expected_source_fixture_sha256: &str,
+        expected_coupled_map_sha256: &str,
+        requested_pbw_words: Vec<Vec<u8>>,
+    ) -> io::Result<Self> {
+        let verified = prepare_verified_second_momentum_sparse_highest64(
+            second_momentum_problem(target_dynkin_label),
+            abstract_certificate, fixture_copy, fixture_artifact, coefficient_width_bytes,
+            fixture_bytes, expected_source_fixture_sha256, expected_coupled_map_sha256,
+            &requested_pbw_words, 0,
+        )?;
+        Ok(Self {
+            source_dynkin_label: abstract_certificate.source_dynkin_label.clone(),
+            fixture_copy,
+            fixture_artifact: fixture_artifact.to_string(),
+            requested_pbw_words,
+            verified,
+        })
+    }
+
+    pub(crate) fn visit<H, U, L, F>(
+        &self, start_word_ordinal: usize, end_word_ordinal_exclusive: usize,
+        upload_highest: U, mut lower_word: L, mut visit: F,
+    ) -> io::Result<OpaqueSecondMomentumDescendantAccounting>
+    where
+        U: FnOnce(&CanonicalSparseHighest64) -> io::Result<H>,
+        L: FnMut(&H, &[u8], &mut i128) -> io::Result<H>,
+        F: FnMut(CoupledWordStateEvent<'_, H>) -> io::Result<u64>,
+    {
+        if start_word_ordinal > end_word_ordinal_exclusive
+            || end_word_ordinal_exclusive > self.requested_pbw_words.len()
+        {
+            return Err(io::Error::new(io::ErrorKind::InvalidInput, "invalid prepared PBW range"));
+        }
+        let highest = upload_highest(&self.verified.highest)?;
+        let mut maximum = self.verified.maximum_absolute_checked_accumulator;
+        let mut emitted_nonzero_components = 0_u64;
+        visit_independent_coupled_word_handle_events_range(
+            &highest, &self.requested_pbw_words, start_word_ordinal,
+            end_word_ordinal_exclusive, &mut maximum, &mut lower_word,
+            &mut |event| {
+                let is_state = matches!(&event, CoupledWordStateEvent::State { .. });
+                let consumed = visit(event)?;
+                if !is_state && consumed != 0 {
+                    return Err(io::Error::new(io::ErrorKind::InvalidData, "prepared visitor counted a boundary"));
+                }
+                if is_state {
+                    emitted_nonzero_components = emitted_nonzero_components.checked_add(consumed)
+                        .ok_or_else(|| io::Error::other("prepared descendant count overflow"))?;
+                }
+                Ok(())
+            },
+        )?;
+        Ok(OpaqueSecondMomentumDescendantAccounting {
+            source_dynkin_label: self.source_dynkin_label.clone(),
+            source_copy: self.fixture_copy,
+            source_fixture: self.fixture_artifact.clone(),
+            source_fixture_sha256: self.verified.source_fixture_sha256.clone(),
+            coupled_map_sha256: self.verified.coupled_map_sha256.clone(),
+            requested_pbw_words: end_word_ordinal_exclusive - start_word_ordinal,
+            emitted_nonzero_components,
+            estimated_host_payload_bytes: self.verified.estimated_payload_bytes,
+            checkpoint_hash_parity_verified: true,
+        })
+    }
+}
+
 pub(crate) fn visit_second_momentum_descendant_handles_range<H, U, L, F>(
     target_dynkin_label: &str,
     abstract_certificate: &AbstractCouplingCertificate,

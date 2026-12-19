@@ -1,0 +1,99 @@
+{
+  "coefficient_interpretation": "Rows use 11 P320-cleared return columns and the archived old path multiplied by 38720. The sparse vector solves the eight selected reverse rows and every selected gauge row exactly. It is a linear outer-envelope vector; full bilinear factorization, other rows and higher-degree terms are not claimed.",
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_joint_selected_gauge_preflight_31744_v1.json": "d7482411f9e39ac3ee704e18d713193d9d99e8740a7a5e2ee1725d60a69793ac",
+    "scripts/offshell11/direct_p04_w320_mixed_joint_selected_exact_survivor_v1.py": "ca3d1bde4d05a5dbbe4d7ca144648e1cabed7d7a62b9d9e77041418c7f5ed202",
+    "scripts/offshell11/p04_aux_mixed_y_gauge_gate.py": "bc79bdd65a42ba7c88fe3f4eed69c23619fc901c6108681aa931b9edf86cbcaa"
+  },
+  "max_abs_exact_joint_gauge_residual": 0,
+  "nonzero_added_path_gauge_rows": 288,
+  "nonzero_archived_old_path_gauge_rows": 288,
+  "passed": true,
+  "schema": "direct-p04-w320-mixed-joint-selected-exact-survivor-v1",
+  "scope": "Exact survivor on eight selected form3 reverse rows plus 31,744 old-gauge rows, all at p=e0, one spatial old-A3 target and one return charge. Scalar-active gauge seeds, other return charges/targets, remaining reverse rows, factorization and full closure remain open.",
+  "selected_exact_pivot_columns": [
+    2,
+    7,
+    8,
+    13,
+    14,
+    19,
+    20,
+    25,
+    26,
+    27,
+    31,
+    32,
+    33,
+    61,
+    62,
+    65,
+    66,
+    77,
+    79
+  ],
+  "selected_exact_pivot_row_rank": 19,
+  "selected_old_gauge_rows_replayed_exactly": 31744,
+  "selected_reverse_rows": 8,
+  "sparse_coefficient_vector": [
+    [
+      7,
+      -39402
+    ],
+    [
+      8,
+      -17820
+    ],
+    [
+      13,
+      -145530
+    ],
+    [
+      14,
+      -187110
+    ],
+    [
+      25,
+      1320
+    ],
+    [
+      26,
+      14520
+    ],
+    [
+      27,
+      33000
+    ],
+    [
+      31,
+      -9900
+    ],
+    [
+      32,
+      -13860
+    ],
+    [
+      33,
+      -9900
+    ],
+    [
+      61,
+      -1023
+    ],
+    [
+      62,
+      -660
+    ],
+    [
+      77,
+      -2640
+    ],
+    [
+      79,
+      -27720
+    ]
+  ]
+}

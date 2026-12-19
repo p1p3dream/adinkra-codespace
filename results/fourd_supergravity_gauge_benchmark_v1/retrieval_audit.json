@@ -1,0 +1,33 @@
+{
+  "schema": "supersymmetry-certificate-retrieval-audit-v1",
+  "passed": true,
+  "report_sha256": "44039f95105ac3d4c8143cb5b71ca4bf6d757b59ee2386e201e153417a13dda9",
+  "binary_sha256": "6b6aa9266a52aefb1ea233bc897105bb6c706335a529e54c764831646d0572b2",
+  "verified_artifacts": [
+    {
+      "path": "cuda/fourd_supergravity_gauge_benchmark.cu",
+      "sha256": "5f832f5d6510f6afd5cb5eb9b64ba4303dfe7235f9a35412df2f95947f6beb3c"
+    },
+    {
+      "path": "cuda/fourd_chiral_splitting_benchmark.cu",
+      "sha256": "72038736b9b5b092d89e67c7f073c50b67bc932db96746d852cf38d13de53b96"
+    },
+    {
+      "path": "results/fourd_supergravity_gauge_benchmark_v1/device_report.json",
+      "sha256": "b18f1c3d5fef8742e3054dcd4c07de41e35b5562ab1f18e4bdd9d0486bf23503"
+    },
+    {
+      "path": "results/fourd_supergravity_gauge_benchmark_v1/replay_report.json",
+      "sha256": "b18f1c3d5fef8742e3054dcd4c07de41e35b5562ab1f18e4bdd9d0486bf23503"
+    }
+  ],
+  "sanitizer": [
+    {
+      "tool": "memcheck",
+      "log_sha256": "c4ab29a4831f74493d595b8eecf7f7e724c7db6a742d3a8e17cdb085d0c33147",
+      "report_sha256": "b18f1c3d5fef8742e3054dcd4c07de41e35b5562ab1f18e4bdd9d0486bf23503",
+      "scope": "full replay"
+    }
+  ],
+  "boundary": "Integrity and exact-replay audit. Mathematical scope remains the scope of each receipt and its accompanying proof."
+}

@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 1.9858824780094437,
+      "report_sha256": "c4e27d538418541b64228ff58d74eb303cdfd1421d61ab5103c4acedaadb87a8",
+      "log_sha256": "03cddb731dd0f269ccf3921da5eb16561c2c5c2b974b68d5bfd3853435486e56",
+      "payload_sha256": "2a0024274871f5dae5c7f652c763c3ad1e4aae4f1c68a9cd62cb694bd1f53c2f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "complex_rows": 15138816,
+        "independent_integer_dot_checks": 15138816,
+        "independent_integer_dot_mismatches": 0,
+        "ward_residuals": 0,
+        "covariant_RS_action_coefficient": [
+          1,
+          1
+        ],
+        "anchor_scalar_row": 13,
+        "anchor_P_R_H": [
+          0,
+          -48,
+          -16
+        ],
+        "max_packed_FB_N_BV": [
+          6,
+          20,
+          16
+        ],
+        "max_P_R_H": [
+          120,
+          60,
+          32
+        ],
+        "omitted_RS_vertex_controls": 566208,
+        "all_cubic_susy_sectors_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.5590444080298766,
+      "report_sha256": "c4e27d538418541b64228ff58d74eb303cdfd1421d61ab5103c4acedaadb87a8",
+      "log_sha256": "03cddb731dd0f269ccf3921da5eb16561c2c5c2b974b68d5bfd3853435486e56",
+      "payload_sha256": "2a0024274871f5dae5c7f652c763c3ad1e4aae4f1c68a9cd62cb694bd1f53c2f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "complex_rows": 15138816,
+        "independent_integer_dot_checks": 15138816,
+        "independent_integer_dot_mismatches": 0,
+        "ward_residuals": 0,
+        "covariant_RS_action_coefficient": [
+          1,
+          1
+        ],
+        "anchor_scalar_row": 13,
+        "anchor_P_R_H": [
+          0,
+          -48,
+          -16
+        ],
+        "max_packed_FB_N_BV": [
+          6,
+          20,
+          16
+        ],
+        "max_P_R_H": [
+          120,
+          60,
+          32
+        ],
+        "omitted_RS_vertex_controls": 566208,
+        "all_cubic_susy_sectors_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.34637787099927664,
+      "report_sha256": "c4e27d538418541b64228ff58d74eb303cdfd1421d61ab5103c4acedaadb87a8",
+      "log_sha256": "8f923e631cc2cb7afc3b27c0194f8a76891cf9e0778f84ab2f879cf5d1c67aa5",
+      "payload_sha256": "2a0024274871f5dae5c7f652c763c3ad1e4aae4f1c68a9cd62cb694bd1f53c2f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "complex_rows": 15138816,
+        "independent_integer_dot_checks": 15138816,
+        "independent_integer_dot_mismatches": 0,
+        "ward_residuals": 0,
+        "covariant_RS_action_coefficient": [
+          1,
+          1
+        ],
+        "anchor_scalar_row": 13,
+        "anchor_P_R_H": [
+          0,
+          -48,
+          -16
+        ],
+        "max_packed_FB_N_BV": [
+          6,
+          20,
+          16
+        ],
+        "max_P_R_H": [
+          120,
+          60,
+          32
+        ],
+        "omitted_RS_vertex_controls": 566208,
+        "all_cubic_susy_sectors_verified": false,
+        "irreducibility_proved": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.34405990899540484,
+      "report_sha256": "c4e27d538418541b64228ff58d74eb303cdfd1421d61ab5103c4acedaadb87a8",
+      "log_sha256": "8f923e631cc2cb7afc3b27c0194f8a76891cf9e0778f84ab2f879cf5d1c67aa5",
+      "payload_sha256": "2a0024274871f5dae5c7f652c763c3ad1e4aae4f1c68a9cd62cb694bd1f53c2f",
+      "result": {
+        "passed": true,
+        "bad": 0,
+        "complex_rows": 15138816,
+        "independent_integer_dot_checks": 15138816,
+        "independent_integer_dot_mismatches": 0,
+        "ward_residuals": 0,
+        "covariant_RS_action_coefficient": [
+          1,
+          1
+        ],
+        "anchor_scalar_row": 13,
+        "anchor_P_R_H": [
+          0,
+          -48,
+          -16
+        ],
+        "max_packed_FB_N_BV": [
+          6,
+          20,
+          16
+        ],
+        "max_P_R_H": [
+          120,
+          60,
+          32
+        ],
+        "omitted_RS_vertex_controls": 566208,
+        "all_cubic_susy_sectors_verified": false,
+        "irreducibility_proved": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/threepoint_h_a_gravitino_susy_ward.cu": "884150d498e7d23989533d71aad09f6937600b8557a159a1a091a9d53a55fa1d",
+    "results/threepoint_h_a_gravitino_susy_ward_v1/probe": "9a9a64e3013b79f271a52752bc32e4a9e731aa6ff7e8ab2768a95d6c6c5c796f",
+    "scripts/run_threepoint_h_a_gravitino_susy_ward.py": "d6af70cd01fcd48c05abef4e4424e4970325b6bcfa9b23321409e4bc2db65da1",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "results/threepoint_physical_frame_preflight_v1/device.json.bin": "c8824ee114f664a4ef6c3408281321c87d18a50670b8db0be3be81fae6502da3",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/physical_null_graviton_arrow_v1/device_report.json.bin": "b1d12e54191faa0c362d991ee6c985a5a30cd6d07c8dc99671567452957b3378",
+    "cuda/threepoint_mixed_cubic_shared_v1.cuh": "213e1a747aed09266fc0ed0d0fab4fbca7fd8783e4bf3fe9b0acd27e04bf1038",
+    "cuda/threepoint_physical_frame_preflight.cu": "97a35c8b70ea99cfae8eb69571e5761ba162b81e0e2a821e977aacccff8a35b1"
+  },
+  "mixed_cubic_coefficient_diagnostic_verified": true,
+  "all_cubic_field_sectors_verified": false,
+  "irreducibility_proved": false
+}

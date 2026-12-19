@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "stages": [
+    {
+      "mode": "memcheck",
+      "wall_seconds": 0.4879657010314986,
+      "report_sha256": "26eb4ba2eb94c12a1f8b7114aa30491520640918960ab4046226b535caeb436f",
+      "log_sha256": "704c2473a9d171442a66515b9ef9ae580319e1160345d1f84275ff5383407ec7",
+      "payload_sha256": "7d1937a891e06a6e1ccfc750bc6cadcb4db396b057c05855aade0820b9a9c384",
+      "result": {
+        "passed": true,
+        "scope": "Complete four-form stress-divergence coefficients with explicit Bianchi term and Chern-Simons force identity",
+        "bad": 0,
+        "divergence_coefficient_checks": 13176900,
+        "wrong_bianchi_sign_controls": 11550,
+        "nonzero_euler_terms": 10560,
+        "top_form_support_checks": 46200,
+        "dropped_contraction_controls": 46200,
+        "full_einstein_cubic_expansion_verified": false,
+        "fermionic_supersymmetric_completion_verified": false,
+        "new_equations_discovered": false
+      }
+    },
+    {
+      "mode": "synccheck",
+      "wall_seconds": 0.33847092097857967,
+      "report_sha256": "26eb4ba2eb94c12a1f8b7114aa30491520640918960ab4046226b535caeb436f",
+      "log_sha256": "704c2473a9d171442a66515b9ef9ae580319e1160345d1f84275ff5383407ec7",
+      "payload_sha256": "7d1937a891e06a6e1ccfc750bc6cadcb4db396b057c05855aade0820b9a9c384",
+      "result": {
+        "passed": true,
+        "scope": "Complete four-form stress-divergence coefficients with explicit Bianchi term and Chern-Simons force identity",
+        "bad": 0,
+        "divergence_coefficient_checks": 13176900,
+        "wrong_bianchi_sign_controls": 11550,
+        "nonzero_euler_terms": 10560,
+        "top_form_support_checks": 46200,
+        "dropped_contraction_controls": 46200,
+        "full_einstein_cubic_expansion_verified": false,
+        "fermionic_supersymmetric_completion_verified": false,
+        "new_equations_discovered": false
+      }
+    },
+    {
+      "mode": "device",
+      "wall_seconds": 0.1867394329747185,
+      "report_sha256": "26eb4ba2eb94c12a1f8b7114aa30491520640918960ab4046226b535caeb436f",
+      "log_sha256": "12c635877f86b2791a0f1bf691fdd7fffed82e9098801a14c3757170c212081b",
+      "payload_sha256": "7d1937a891e06a6e1ccfc750bc6cadcb4db396b057c05855aade0820b9a9c384",
+      "result": {
+        "passed": true,
+        "scope": "Complete four-form stress-divergence coefficients with explicit Bianchi term and Chern-Simons force identity",
+        "bad": 0,
+        "divergence_coefficient_checks": 13176900,
+        "wrong_bianchi_sign_controls": 11550,
+        "nonzero_euler_terms": 10560,
+        "top_form_support_checks": 46200,
+        "dropped_contraction_controls": 46200,
+        "full_einstein_cubic_expansion_verified": false,
+        "fermionic_supersymmetric_completion_verified": false,
+        "new_equations_discovered": false
+      }
+    },
+    {
+      "mode": "replay",
+      "wall_seconds": 0.1665342150372453,
+      "report_sha256": "26eb4ba2eb94c12a1f8b7114aa30491520640918960ab4046226b535caeb436f",
+      "log_sha256": "12c635877f86b2791a0f1bf691fdd7fffed82e9098801a14c3757170c212081b",
+      "payload_sha256": "7d1937a891e06a6e1ccfc750bc6cadcb4db396b057c05855aade0820b9a9c384",
+      "result": {
+        "passed": true,
+        "scope": "Complete four-form stress-divergence coefficients with explicit Bianchi term and Chern-Simons force identity",
+        "bad": 0,
+        "divergence_coefficient_checks": 13176900,
+        "wrong_bianchi_sign_controls": 11550,
+        "nonzero_euler_terms": 10560,
+        "top_form_support_checks": 46200,
+        "dropped_contraction_controls": 46200,
+        "full_einstein_cubic_expansion_verified": false,
+        "fermionic_supersymmetric_completion_verified": false,
+        "new_equations_discovered": false
+      }
+    }
+  ],
+  "source_and_binary_hashes": {
+    "cuda/eleven_dimensional_fourform_noether_benchmark.cu": "7026416ed02e4df31e81a1e709dcc8c302df0d347c39e6fbe18df3190feabeda",
+    "results/eleven_dimensional_fourform_noether_benchmark_v1/probe": "17a2440275c1254970b6dc3fb009108c6765a41463e0c87262bdeb492ce2109d",
+    "scripts/run_eleven_dimensional_fourform_noether_benchmark.py": "0c71a6eaa76151cd33546768576dfda3291dbe81b049335ba58799daf9a3b1a2"
+  },
+  "fourform_noether_benchmark_verified": true,
+  "full_einstein_cubic_expansion_verified": false,
+  "fermionic_supersymmetric_completion_verified": false
+}

@@ -1,0 +1,109 @@
+{
+  "branches": {
+    "minus": {
+      "full_nine_coordinate_projection_rank": 9,
+      "post_h6_dimension": 22,
+      "raw_five_row_rank": 5,
+      "raw_kernel_dimension_before_correction": 17,
+      "saved_raw_kernel_span_exact": true
+    },
+    "plus": {
+      "full_nine_coordinate_projection_rank": 9,
+      "post_h6_dimension": 22,
+      "raw_five_row_rank": 5,
+      "raw_kernel_dimension_before_correction": 17,
+      "saved_raw_kernel_span_exact": true
+    }
+  },
+  "first_five_column_minor": "-2170316864229007133196986535829831680000000000",
+  "full_five_by_nine_raw_target_matrix": [
+    [
+      10380902400,
+      55756800,
+      -36333158400,
+      -2595225600,
+      -13939200,
+      9083289600,
+      -20444160,
+      -1816320,
+      -10560
+    ],
+    [
+      -78505574400,
+      -1159741440,
+      349706649600,
+      16057958400,
+      217451520,
+      -62447616000,
+      -96645120,
+      -1098240,
+      0
+    ],
+    [
+      5514854400,
+      27878400,
+      -16328294400,
+      -1378713600,
+      -6969600,
+      4082073600,
+      -10222080,
+      -908160,
+      -5280
+    ],
+    [
+      -14273740800,
+      0,
+      33305395200,
+      -3568435200,
+      0,
+      8326348800,
+      0,
+      0,
+      0
+    ],
+    [
+      -3568435200,
+      -36241920,
+      -8326348800,
+      -892108800,
+      -9060480,
+      -2081587200,
+      18120960,
+      686400,
+      2640
+    ]
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-full38-h6-three-row-necessary-binder-v2.json": "b9ba59027a8d2ac6655352be90b0143b09df524ccbdb3971a1e9d0280de7f9a2",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-dressed-raw-independent-audit-v1.json": "0ecc0fa8c641789e135163efe3153894cb853ed9ff978a77b2b8f93869281cc3",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-five-full-target-preflight-v2.json": "d7e1dac2236b15191f9acc514fceb27b94983d3020f0f45be2f8adc63654af40",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-full-three-row-independent-binder-v1.json": "15fc0424ccd8066c82d9b52fb3b44456ff92f49632828151101317cd1e4b11f3",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-two-additional-row-dual-target-v2.json": "66b22468929289232df59c3311ac7d6e3107bdc8bc5495c6feafc67b30cd1278",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-h8-q2-two-extra-dual-independent-audit-v2.json": "6801fafdc5bc3423564a614421f2aa1bc92d202c3412b3d61f4f08a12d98bdf3"
+  },
+  "passed": true,
+  "schema": "p06-grade10-h8-five-row-raw-independent-audit-v2",
+  "scope": "Five literal raw h8 target rows over all nine first-h8 source coordinates, using separately regenerated q2 primitive targets and dressed six-source targets. Exact rank5 on post-h6 22D and saved 17D raw kernel span verified in both branches. The fourth and fifth rows lack complete ambient h7 correction audits, so this is not a five-row selector reduction.",
+  "selected_rows": [
+    [
+      54817,
+      26898
+    ],
+    [
+      27031,
+      5739
+    ],
+    [
+      2452,
+      1641
+    ],
+    [
+      5864,
+      10390
+    ],
+    [
+      5864,
+      27070
+    ]
+  ]
+}

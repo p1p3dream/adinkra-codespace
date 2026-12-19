@@ -1,0 +1,93 @@
+{
+  "cuda_phase": "(-1)^(d(d-1)/2) times product metric(a if a<16 else 31-a), then bitreverse32",
+  "manifest_sha256": "e993d4e0c1085d93e4113e7b9396e3eb9a657a15b0b0a3c832e3f782e1ac881a",
+  "passed": true,
+  "payloads": [
+    {
+      "count": 4004,
+      "first_formal": [
+        1612707840,
+        -8
+      ],
+      "first_theta": [
+        2095110,
+        8
+      ],
+      "formal_grade": 12,
+      "name": "q1-theta20-00100",
+      "payload_sha256": "8c884fad8fc305adaa1d62b1d914b6bcdafaa1926879733c79c55564885ba681"
+    },
+    {
+      "count": 2002,
+      "first_formal": [
+        1611657216,
+        8
+      ],
+      "first_theta": [
+        1044486,
+        8
+      ],
+      "formal_grade": 10,
+      "name": "q2-theta22-00010",
+      "payload_sha256": "4fd8d0cd591209d3f987a26811cec399b9de5aae6b217e88b341e0b66712287b"
+    },
+    {
+      "count": 728,
+      "first_formal": [
+        1611128832,
+        -8
+      ],
+      "first_theta": [
+        516102,
+        8
+      ],
+      "formal_grade": 8,
+      "name": "q3-theta24-00100",
+      "payload_sha256": "61c7dd083e68df9aa3d84fe0af573944dbc09076d0824bdd3db69ecc7b2357ee"
+    },
+    {
+      "count": 182,
+      "first_formal": [
+        1610858496,
+        -8
+      ],
+      "first_theta": [
+        245766,
+        -8
+      ],
+      "formal_grade": 6,
+      "name": "q4-theta26-00010",
+      "payload_sha256": "2cbbb2d2c93297e632386543bd51b4ba49fc7cb75ee5c7b1fe4d00f06d8535a4"
+    },
+    {
+      "count": 28,
+      "first_formal": [
+        1610711040,
+        8
+      ],
+      "first_theta": [
+        98310,
+        -8
+      ],
+      "formal_grade": 4,
+      "name": "q5-theta28-00100",
+      "payload_sha256": "3256ebc3fbef1f05116147d20fd027288200724a7adcadbc19a9387c5893b08a"
+    },
+    {
+      "count": 2,
+      "first_formal": [
+        1610612736,
+        8
+      ],
+      "first_theta": [
+        6,
+        8
+      ],
+      "formal_grade": 2,
+      "name": "q6-theta30-00010",
+      "payload_sha256": "132e15c5bb38daf17fe1e5d695de54d1efbf9f4d4bf84bd7ad81503507fa56b5"
+    }
+  ],
+  "schema": "p06-grade18-cyclic-payload-audit-v1",
+  "scope": "All six P06PSGH1 payloads roundtrip through the exact CUDA theta_map ABI. This does not certify the two missing hook columns or any C_sigma rank."
+}

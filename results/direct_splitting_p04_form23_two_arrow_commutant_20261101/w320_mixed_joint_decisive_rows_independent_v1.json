@@ -1,0 +1,29 @@
+{
+  "archived_bf_cells_reconstructed": 352,
+  "decisive_reverse_rows_reconstructed": [
+    {
+      "descriptor": "reverse:form2:0:0:14",
+      "nonzero_source_cells": 6,
+      "rhs": 0,
+      "row_sha256": "e234546e302ba81c070c6c00ae8eb51b694856659d1393ce6ea8af3d7bec2253"
+    },
+    {
+      "descriptor": "reverse:hook1:0:1:14",
+      "nonzero_source_cells": 9,
+      "rhs": 0,
+      "row_sha256": "2d69e02c1b96b4d202997f26f0bdeaf21358b46053883336037a48fff9b606da"
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P00/legacy-layouts.json": "9b258261a26c02f8fb9574f31fe94d183d5df4010e399dbaa3012a0ec69b363c",
+    "results/component_susy_gauge_polynomial_v1/device.json.bin": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/all11_gauge_solution.json": "5080cb839c4b654bfeb12858cdc6886d67b2f48bd3253a3a3a02fdec1ea65158",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_mixed_joint_raw87_separator_v1.json": "22dbff7233912b5fb483a78c94ba013e6b44f908ba2704d0a2390e96a13937ca",
+    "results/direct_splitting_p04_repeated_form_projector_20261101/receipt.json": "c617cbbe60a7e649362313ce29d5d7aa956582c799bd33d4a11c1af60d20e898",
+    "results/h_spinor_1760_physical_join_v1/device_report.json.basis.bin": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044",
+    "scripts/offshell11/direct_p04_w320_mixed_joint_decisive_rows_independent_v1.py": "8d235a4a4a90eb12c908d2c1eec0edbb50173905fada26e820464cee454d5019"
+  },
+  "passed": true,
+  "schema": "direct-p04-w320-mixed-joint-decisive-rows-independent-v1",
+  "scope": "Independent pinned-gamma and archived BF-byte reconstruction of the form2 and hook1 reverse rows in the exact separator. Other selected gauge rows are checked by the producer and rowspace auditor, not independently physically rebuilt here."
+}

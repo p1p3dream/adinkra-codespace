@@ -1,0 +1,36 @@
+{
+  "channels": 1,
+  "entries": [
+    {
+      "D5_gcd_divisor": 1,
+      "D5_max_path_support": 4004,
+      "D5_path_count": 1,
+      "D5_support": 4004,
+      "conditional_i64_bound_14400": 57657600,
+      "copy": 1,
+      "cyclic_absolute_sum": 4004,
+      "cyclic_first_cell": [
+        33554310,
+        -1
+      ],
+      "cyclic_terms": 4004,
+      "highest_terms": 2002,
+      "irrep": "00010",
+      "payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-q2-theta12-00010-copy1-longitudinal-v1.bin",
+      "payload_bytes": 48060,
+      "payload_sha256": "6f5451105ad28e0a06fd8dc6f02864e6aef18bca77a32f7554583548429c8183",
+      "q": 2,
+      "theta": 12
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade10-q2-theta14-primitive-sources.json": "88ff6cd9ae3e45cc3a15ddaa4b904b8f986132b14d1b7ff9e82a029455ba00fb",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-complete18-highest-manifest-v1.json": "9f0c94654acf8b5868bdd623e27846778fc98e56b1002eddbd669a3de5e97e1c",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade8-theta12-00010-copy1-highest-archive-v1.bin": "21f380a71521a1d23b89c746dc0fcf7bdcb061a1ad885bfe3f5b8fbd1abc8e02"
+  },
+  "passed": true,
+  "q": 2,
+  "schema": "p06-grade8-primitive-longitudinal-stage-v1",
+  "scope": "Guarded exact primitive highest-to-D5-to-cyclic source export, all-five/four raising and fifth-root checks, per-source 2M-term and conditional 14,400-times-absolute-sum i64 bounds. Field Clebsch and complete grade-eight C/Fhat/selector remain open; conditional i64 bound is not a full GPU capacity proof.",
+  "total_payload_bytes": 48060
+}

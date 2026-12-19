@@ -1,0 +1,172 @@
+{
+  "entries": [
+    {
+      "copy": 1,
+      "factor_to_common_integer_scale_1024": 1,
+      "label": "q3",
+      "rows": {
+        "27031": {
+          "F_T_right_r": [],
+          "after_T_support": 68,
+          "direct_term_checks": 210924
+        },
+        "54817": {
+          "F_T_right_r": [
+            [
+              26898,
+              -2372198400
+            ],
+            [
+              31638,
+              494208000
+            ],
+            [
+              38433,
+              2372198400
+            ],
+            [
+              46953,
+              -494208000
+            ]
+          ],
+          "after_T_support": 114,
+          "direct_term_checks": 105462
+        },
+        "5864": {
+          "F_T_right_r": [],
+          "after_T_support": 98,
+          "direct_term_checks": 105462
+        },
+        "6169": {
+          "F_T_right_r": [],
+          "after_T_support": 63,
+          "direct_term_checks": 210924
+        }
+      },
+      "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q3-20100-copy1-common-h3-split.bin",
+      "split_sha256": "67582fa816db8a3649cb9861fefc170198e5eba0f4ed77a1da7f5686e4db8177",
+      "split_terms": 11118,
+      "unit_source_integer_scale": 1024,
+      "unit_terms": 105462
+    },
+    {
+      "copy": 3,
+      "factor_to_common_integer_scale_1024": 1,
+      "label": "q3",
+      "rows": {
+        "27031": {
+          "F_T_right_r": [],
+          "after_T_support": 100,
+          "direct_term_checks": 388088
+        },
+        "54817": {
+          "F_T_right_r": [
+            [
+              26898,
+              52553318400
+            ],
+            [
+              31638,
+              -13138329600
+            ],
+            [
+              38433,
+              -52553318400
+            ],
+            [
+              46953,
+              13138329600
+            ]
+          ],
+          "after_T_support": 245,
+          "direct_term_checks": 194044
+        },
+        "5864": {
+          "F_T_right_r": [],
+          "after_T_support": 173,
+          "direct_term_checks": 194044
+        },
+        "6169": {
+          "F_T_right_r": [
+            [
+              5739,
+              182476800
+            ],
+            [
+              10647,
+              182476800
+            ]
+          ],
+          "after_T_support": 166,
+          "direct_term_checks": 388088
+        }
+      },
+      "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q3-20100-copy3-common-h3-split.bin",
+      "split_sha256": "5751bde46b03330370fc99be55362683580cce3fb295548764f744cfb7d75102",
+      "split_terms": 21738,
+      "unit_source_integer_scale": 1024,
+      "unit_terms": 194044
+    },
+    {
+      "copy": 1,
+      "factor_to_common_integer_scale_1024": 16,
+      "label": "q5",
+      "rows": {
+        "27031": {
+          "F_T_right_r": [],
+          "after_T_support": 68,
+          "direct_term_checks": 7352
+        },
+        "54817": {
+          "F_T_right_r": [
+            [
+              26898,
+              -3294720
+            ],
+            [
+              31638,
+              686400
+            ],
+            [
+              38433,
+              3294720
+            ],
+            [
+              46953,
+              -686400
+            ]
+          ],
+          "after_T_support": 114,
+          "direct_term_checks": 3676
+        },
+        "5864": {
+          "F_T_right_r": [],
+          "after_T_support": 98,
+          "direct_term_checks": 3676
+        },
+        "6169": {
+          "F_T_right_r": [],
+          "after_T_support": 64,
+          "direct_term_checks": 7352
+        }
+      },
+      "split_payload": "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-20100-copy1-common-h3-split.bin",
+      "split_sha256": "1ce98d0c55ed5f9cde183940633cebe8ed87e36e05b1632c0782d24d797eee21",
+      "split_terms": 320,
+      "unit_source_integer_scale": 64,
+      "unit_terms": 3676
+    }
+  ],
+  "input_sha256": {
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-aux-hook-common-jets.json": "662127012680c97406de9581eaa2f33678e7fdfd7572dd4f107cb8c00e666ebc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-full13-stream-rank.json": "59d9bc3ace8824ce4d7ca1bea62ae12b08991cbfc3f90e2ec6e141874397d5bc",
+    "docs/11d-offshell-work/P06/actual-image-curvature-fourform-grade16-q1-q3-common-parameter-jets.json": "25b25e5457167d172b2da2e05bea285901c1699112fcad10e3219fc37483806c",
+    "results/primitive_scalar_pbw_v2/device.json.bin": "8b21d63ce1dc31604a6c96f4344e43d22e9ed257fbefa1e383e4d424886a24d5",
+    "results/scalar_quartic_primitive_graviton_gate_v1/device.json.bin": "330f5339e144d2917a87b34aecdf0d179c153a935103ebf2e6a5f99b0c4caa0b"
+  },
+  "normalization": "All split payloads are actual T(A') with i_p A'=B/2. Forward rotor gives 2^d times true unit source: q3 d10 scale1024, q5 d6 scale64. Multiply q5 target rows by16 before combining with the C-kernel at common integer scale1024. Each field Hom scalar remains free.",
+  "passed": true,
+  "schema": "p06-grade16-h3-hook-target-preflight-v1",
+  "scope": "Raw common-A' Fhat*T*right-r target rows for q3 and q5 hook channels only. No full-kernel or correction quotient conclusion.",
+  "valid_selector_inference": false
+}

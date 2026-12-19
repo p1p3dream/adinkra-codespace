@@ -1,0 +1,11 @@
+# 45760: necessary v* pole matrix
+
+The second-excited spinorial mark uses the two extra ell vector factors; both contract with matched momentum with coefficient +1. Boost −7/2 and reference t⁻³/² give powers d−5. At the extreme mark the literal positive deck half-trace agrees with the direct representative on odd d. Thus these d=1,3 rows constrain powers −4 and −2, without extra half factors or a source-chirality/geometry-center identification. Any actual ordinary count-five response would require the same constant J-even coefficient. A necessary pole matrix of deficient rank would not establish membership.
+
+The panel contains 128 full masks and 64 disjoint partial masks, with row coordinates (r,t,u,dual_mask) and d=r+16−popcount(dual_mask). Candidate selection uses the pinned compact mark weight, correct parity and literal root weights only. New 45760 columns do not reuse older physical output even where row coordinates agree. Each transport is gated by its own signed forward and inverse receipts. The evaluator uses the literal selected seed and the archived Ward tables, applies geometry center before ordered creators, and publishes each grade atomically. The 128-column order is the increasing grade list 0,2,4,6,8 with lexical IDs within grade and counts 2,14,34,50,28.
+
+Offline release builds from this directory. To regenerate row selection, use `sites TABLES 64 0 > top.tsv` and `more_sites TABLES LITERAL_ROOT_CONTROLS top.tsv > reserve.tsv`, then concatenate top and reserve in that order. `physical-grade.sh` documents the once-only production gate with all input pins. The `join` binary is read-only on matrix receipts; no seed opens in that step. These instructions are not a request to repeat physical evaluation.
+
+## Production seal
+
+The 192×128 matrix has rank **128**, with the literal full-width row minor determinant **33419 modulo 65521**. The rank computation preserves source, row, and column order and includes its exact pivot-row and pivot-column indices. The homogeneous source model and separately audited good-prime lift are needed to interpret nonzero residue as characteristic-zero nonvanishing. No secondary panel or extra boost was physically evaluated.

@@ -1,0 +1,45 @@
+{
+  "column_gcd_counts": {
+    "1": 320,
+    "4": 1760
+  },
+  "exact_rank_if_upper_bound_attained": null,
+  "exact_rank_upper_bound": 1728,
+  "input_sha256": {
+    "results/direct_splitting_p04_aux_mixed_h3_20261031/new_fermion_rep_independent_audit.json": "f9a552cab9f18072ea0209c5cc7f7517a752fb1ea240098ab0dc2f301556436a",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w1408_a3_return_inventory_v1.json": "aac27223794f00981c804039c35b069db581d314d9112252d6763c1b4c077efd",
+    "results/direct_splitting_p04_form23_two_arrow_commutant_20261101/w320_s32_old_copy_identity_v1.json": "67e39ef46cecb8fbf8b741906309f39ceeb0d0226b989e1f67772507eaadceb6",
+    "scripts/offshell11/direct_p04_w1408_constant_return_quotient_rank_v2.py": "18e08940012c5123834ed07a35da655d85781e2aaa67fd039d85fc7e990ddbd4"
+  },
+  "matrix_max_abs_before_gcd": 112,
+  "matrix_nonzero_cells": 222720,
+  "matrix_shape": [
+    3840,
+    2080
+  ],
+  "modular_ranks": {
+    "11": {
+      "W1408_constant_return_rank": 1408,
+      "combined_rank": 1440,
+      "intersection_dimension_if_good_prime": 288,
+      "old_BF_rank": 320
+    },
+    "2": {
+      "W1408_constant_return_rank": 1152,
+      "combined_rank": 1440,
+      "intersection_dimension_if_good_prime": 32,
+      "old_BF_rank": 320
+    },
+    "7": {
+      "W1408_constant_return_rank": 1408,
+      "combined_rank": 1440,
+      "intersection_dimension_if_good_prime": 288,
+      "old_BF_rank": 320
+    }
+  },
+  "output_support_sha256": "c80b44c19867f9cbde5a9dbf1e32d329ab6510db6b4950667d4b3c4364aa3b21",
+  "passed": true,
+  "schema": "direct-p04-w1408-constant-return-quotient-rank-v2",
+  "scope": "Spatial old-A3 output at p=e0. The 3840-by-2080 integer matrix joins the 320 old BF spatial columns with all 1760 projected ambient W1408 basis columns. Each projected column is multiplied by 180 and then divided by its exact integer gcd, preserving rational rank. Modular ranks are lower bounds on the corresponding exact ranks unless paired with separate upper bounds. The displayed modular intersection dimensions are not exact intersection dimensions without rank certification.",
+  "upper_bound_reason": "Old BF spatial image dimension 320 plus projected W1408 representation dimension 1408."
+}

@@ -1,0 +1,57 @@
+{
+  "bindings": {
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_28term_physical_k3_84p.bin": "4dd3d293ac843d736a6621e091c27ad80db5e019ccf8a9a9c3cac109379db737",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_28term_physical_k3_84p_unpaired_invalid.bin": "9a20d271940e500b3af44b264dec77192de0b053aebb4c22230657a2209d80b3",
+    "results/direct_splitting_fourform330_d1_20261031/theta8_leading_projected_actions.bin": "a4f8dd7342b1bf74719d151e80c466deb819971bec2492aae3616200d8460240"
+  },
+  "boundary": "One exact target coordinate and a single-record mutation delta. Full P320 symbol reduction separate.",
+  "deliberately_unpaired_invalid": {
+    "action_hits": 132,
+    "coordinate": [
+      -304128,
+      0
+    ],
+    "first_matching_record_mutation": {
+      "beta": 1,
+      "delta_if_real_plus_one": [
+        7,
+        0
+      ],
+      "source_coefficient": [
+        -1536,
+        0
+      ],
+      "source_form": 44,
+      "source_mask": 20715522
+    },
+    "physical_records": 6817664
+  },
+  "paired": {
+    "action_hits": 132,
+    "coordinate": [
+      0,
+      0
+    ],
+    "first_matching_record_mutation": {
+      "beta": 1,
+      "delta_if_real_plus_one": [
+        7,
+        0
+      ],
+      "source_coefficient": [
+        1536,
+        0
+      ],
+      "source_form": 44,
+      "source_mask": 20715522
+    },
+    "physical_records": 6817664
+  },
+  "passed": true,
+  "schema": "direct-splitting-fourform330-320-theta8-physical-pair-canary-v1",
+  "target": [
+    0,
+    16,
+    20715520
+  ]
+}
