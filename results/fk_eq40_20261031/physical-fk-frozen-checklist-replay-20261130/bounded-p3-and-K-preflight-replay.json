@@ -1,0 +1,30 @@
+{
+  "K_checkpoint_preflight": {
+    "full_physical_quotient_certified": false,
+    "passed_rust_tests": [
+      "audit_separates_g_a_k_and_f_and_stays_fail_closed",
+      "declared_source_authority_does_not_promote_checkpoint_quotient",
+      "digest_only_fk_claim_reaches_checkpoint_but_is_not_certified",
+      "incomplete_or_unbound_fk_proof_is_rejected",
+      "independent_source_channels_cannot_be_cancelled_as_scalars",
+      "projected_gamma_trace_cannot_be_promoted_to_nonzero_k"
+    ],
+    "polynomial_FK_certified": false,
+    "source_sha256": "68112690c9fc53d39946a11d51a16e6b485aad0df19599736cd48d017884ad65"
+  },
+  "bounded_p3": {
+    "archived_bytes": 1191193472,
+    "archived_files": 635,
+    "byte_identical_denominator_and_inventory_replay": true,
+    "denominator_certificate_sha256": "4888b47230a2e87c6ee47d64ed176bd3ce677d0f1dda0bcbce601a6b6e2da828",
+    "exact_coefficients": 2877186,
+    "phase0_full_inventory_sha256": "a790dad975d15892af83bafebbb3ba2a30dcd2c5829d1ffee07928e1bd5b443d",
+    "primes": [
+      1073741783,
+      1073741723,
+      1073741719
+    ]
+  },
+  "schema": "11d-frozen-checklist-bounded-p3-and-K-checkpoint-tests-v1",
+  "scope": "The p3 archive here is the original bounded axis-retained run. The K preflight verifies finite routing/rank only. Neither result makes a physical F or K claim."
+}

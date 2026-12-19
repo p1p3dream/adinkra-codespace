@@ -1,0 +1,96 @@
+// Bounded ambient theta-29 curvature-extension probe.
+#define NULL_OFFSHELL_DEFECT_LIBRARY
+#include "null_offshell_closure_defect.cu"
+namespace theta29 {
+using Step=full_susy::Step;
+constexpr int TRIPLES=4960,CELLS=55*TRIPLES,JOINS=55*32*120;
+struct Result {unsigned bad,radical_bad,pivot,candidate_nonzeros,target_nonzeros,
+    cross_residuals,mutation_residuals;int candidate_scale,target_scale;};
+__device__ int choose(int n,int k){int z=1;for(int i=1;i<=k;++i)z=z*(n-i+1)/i;return z;}
+__device__ void tuple(int x,int n,int d,int* a){int start=0;for(int pos=0;pos<d;++pos){for(int i=start;i<n;++i){int c=choose(n-i-1,d-pos-1);if(x<c){a[pos]=i;start=i+1;break;}x-=c;}}}
+__device__ int index3(int a,int b,int c,int& sign){int v[3]={a,b,c};sign=1;
+    for(int i=0;i<3;++i)for(int j=i+1;j<3;++j){if(v[i]==v[j]){sign=0;return 0;}if(v[i]>v[j]){int t=v[i];v[i]=v[j];v[j]=t;sign=-sign;}}
+    int z=0,start=0;for(int i=0;i<3;++i){for(int j=start;j<v[i];++j)z+=choose(31-j,2-i);start=v[i]+1;}return z;
+}
+__device__ void pair16(int x,int& a,int& b){a=0;while(x>=15-a){x-=15-a;++a;}b=a+1+x;}
+__device__ void pair11(int x,int& a,int& b){a=0;while(x>=10-a){x-=10-a;++a;}b=a+1+x;}
+__device__ void add(Step& z,Step v,int scale,Result* r){if(!v.sign||!scale)return;
+    if(!z.sign){z={v.to,v.sign*scale};return;}if(z.to!=v.to){atomicAdd(&r->bad,1u);return;}z.sign+=v.sign*scale;
+}
+__global__ void bilinears(const Step* g,const int8_t* c,Step* h){int x=blockIdx.x*blockDim.x+threadIdx.x;if(x>=330*32)return;
+    int axes[4];tuple(x/32,11,4,axes);auto v=full_susy::word(g,axes,4,x%32);if(axes[0]==0)v.sign=-v.sign;
+    for(int row=0;row<32;++row)if(c[row*32+v.to]){h[x]={row,v.sign*c[row*32+v.to]};return;}
+}
+__device__ int bilinear(const Step* h,int form,int a,int b){auto v=h[form*32+b];return v.to==a?v.sign:0;}
+__global__ void cubic(const Step* h,const Step* phi,Step* out,Step* mutation,Result* r){int x=blockIdx.x*blockDim.x+threadIdx.x;if(x>=CELLS)return;
+    int pair=x/TRIPLES,triple=x%TRIPLES,v[3];tuple(triple,32,3,v);Step z{},w{};
+    for(int form=0;form<330;++form){int coeff[3]={bilinear(h,form,v[1],v[2]),-bilinear(h,form,v[0],v[2]),bilinear(h,form,v[0],v[1])};
+        for(int j=0;j<3;++j){auto term=phi[(pair*330+form)*32+v[j]];add(z,term,coeff[j],r);add(w,term,(j==2?-1:1)*coeff[j],r);}}
+    out[x]=z;mutation[x]=w;
+}
+__global__ void radical(const int* n,Step* basis,int* counts,Result* r){int col=threadIdx.x;if(col>=16)return;int count=0;
+    for(int row=0;row<32;++row)if(n[row*16+col]){if(count<2)basis[col*2+count]={row,n[row*16+col]};++count;}
+    counts[col]=count;if(count<1||count>2)atomicAdd(&r->radical_bad,1u);
+}
+__global__ void seed(const Step* h,const Step* basis,const int* counts,int* out){int x=blockIdx.x*blockDim.x+threadIdx.x;if(x>=330*120)return;
+    int form=x/120,r,s;pair16(x%120,r,s);int z=0;
+    for(int i=0;i<counts[r];++i)for(int j=0;j<counts[s];++j){auto a=basis[2*r+i],b=basis[2*s+j];z+=a.sign*b.sign*bilinear(h,form,a.to,b.to);}out[x]=z;
+}
+__device__ Step evaluate(const Step* y,const Step* g,const Step* basis,const int* counts,int pair,int alpha,int r,int s,Result* result){Step sum{};
+    for(int i=0;i<counts[r];++i)for(int j=0;j<counts[s];++j){auto a=basis[r*2+i],b=basis[s*2+j];int sign;int input=index3(alpha,a.to,b.to,sign);
+        if(!sign)continue;auto v=y[pair*TRIPLES+input];if(!v.sign)continue;
+        for(int axis=0;axis<2;++axis){auto w=g[axis*32+v.to];add(sum,w,sign*a.sign*b.sign*v.sign,result);}}
+    return sum;
+}
+__device__ Step raw(const Step* y,const Step* basis,const int* counts,int pair,int alpha,int r,int s,Result* result){Step sum{};
+    for(int i=0;i<counts[r];++i)for(int j=0;j<counts[s];++j){auto a=basis[r*2+i],b=basis[s*2+j];int sign;int input=index3(alpha,a.to,b.to,sign);
+        if(sign)add(sum,y[pair*TRIPLES+input],sign*a.sign*b.sign,result);}return sum;
+}
+__device__ Step projected(const Step* y,const Step* g,const Step* basis,const int* counts,int pair,int alpha,int r,int s,Result* result){
+    Step sum{};add(sum,evaluate(y,g,basis,counts,pair,alpha,r,s,result),9,result);int a,b;pair11(pair,a,b);
+    for(int c=0;c<2;++c)for(int part=0;part<2;++part){int index=part==0?b:a,axis=part==0?a:b;if(c==index)continue;
+        int u=c<index?c:index,v=c<index?index:c,sign=c<index?1:-1,pair2=u*(21-u)/2+v-u-1;
+        auto t=raw(y,basis,counts,pair2,alpha,r,s,result);if(!t.sign)continue;auto w=g[axis*32+t.to];
+        add(sum,w,t.sign*sign*(axis==0?-1:1)*(c==0?-1:1)*(part==0?-2:2),result);}
+    return sum;
+}
+__global__ void joined(const Step* y,const Step* mutation,const Step* g,const Step* basis,const int* counts,const int* seed,const Step* flux,
+                       Step* candidate,Step* target,Step* wrong,Result* result){int x=blockIdx.x*blockDim.x+threadIdx.x;if(x>=JOINS)return;
+    int pair=x/(32*120),alpha=(x/120)%32,r,s,a,b;pair16(x%120,r,s);pair11(pair,a,b);
+    auto v=projected(y,g,basis,counts,pair,alpha,r,s,result),w=projected(mutation,g,basis,counts,pair,alpha,r,s,result);Step t{};
+    if(a<2||b<2)for(int form=0;form<330;++form){int z=seed[form*120+x%120];if(!z)continue;
+        if(a<2)add(t,flux[(b*330+form)*32+alpha],z,result);
+        if(b<2)add(t,flux[(a*330+form)*32+alpha],-z,result);}
+    candidate[x]=v;target[x]=t;wrong[x]=w;
+    if(v.sign)atomicAdd(&result->candidate_nonzeros,1u);if(t.sign)atomicAdd(&result->target_nonzeros,1u);
+    if(v.sign&&t.sign&&v.to==t.to)atomicMin(&result->pivot,unsigned(x));
+}
+__global__ void scales(const Step* candidate,const Step* target,Result* r){if(threadIdx.x||blockIdx.x)return;
+    if(r->pivot>=JOINS){++r->bad;return;}r->candidate_scale=candidate[r->pivot].sign;r->target_scale=target[r->pivot].sign;
+}
+__device__ unsigned residual(Step a,int ca,Step b,int cb){int x=a.sign*ca,y=b.sign*cb;if(!x&&!y)return 0;
+    return a.to==b.to?unsigned(x!=y):unsigned(x!=0)+unsigned(y!=0);}
+__global__ void verify(const Step* candidate,const Step* target,const Step* wrong,Result* r){int x=blockIdx.x*blockDim.x+threadIdx.x;if(x>=JOINS)return;
+    unsigned bad=residual(candidate[x],r->target_scale,target[x],r->candidate_scale),mutation=residual(wrong[x],r->target_scale,target[x],r->candidate_scale);
+    if(bad)atomicAdd(&r->cross_residuals,bad);if(mutation)atomicAdd(&r->mutation_residuals,mutation);
+}
+}
+int main(int argc,char** argv){using namespace theta29;try{
+    if(argc!=6)throw std::runtime_error("usage: theta29 BASIS.bin PHI.bin NULL_BASIS.bin FLUX.bin OUTPUT.json");
+    auto read=[&](const char* path,const char* header,size_t offset,size_t bytes){std::ifstream in(path,std::ios::binary);char magic[8];in.read(magic,8);if(!in||std::string(magic,8)!=header)throw std::runtime_error("input header");std::vector<char> data(bytes);in.seekg(offset);in.read(data.data(),bytes);if(!in)throw std::runtime_error("input read");return data;};
+    auto hg=read(argv[1],"H1760MJ1",16392,12288),hp=read(argv[2],"GRAVPOL1",8+55*55*32*8,55*330*32*8),
+        hn=read(argv[3],"NULLQH01",8,32*16*4),hf=read(argv[4],"CURVCH01",8,11*330*32*8);
+    auto* g=alloc<int8_t>(12288);auto* phi=alloc<Step>(55*330*32);auto* n=alloc<int>(512);auto* flux=alloc<Step>(11*330*32);
+    ck(cudaMemcpy(g,hg.data(),hg.size(),cudaMemcpyHostToDevice));ck(cudaMemcpy(phi,hp.data(),hp.size(),cudaMemcpyHostToDevice));ck(cudaMemcpy(n,hn.data(),hn.size(),cudaMemcpyHostToDevice));ck(cudaMemcpy(flux,hf.data(),hf.size(),cudaMemcpyHostToDevice));
+    auto* steps=alloc<Step>(352);auto* stats=alloc<full_susy::Stats>(1);auto* h=alloc<Step>(330*32);auto* y=alloc<Step>(CELLS);auto* mutation=alloc<Step>(CELLS);
+    auto* basis=alloc<Step>(32);auto* counts=alloc<int>(16);auto* seeds=alloc<int>(330*120);auto* candidates=alloc<Step>(JOINS);auto* targets=alloc<Step>(JOINS);auto* wrong=alloc<Step>(JOINS);auto* result=alloc<Result>(1);
+    Result initial{};initial.pivot=JOINS;ck(cudaMemcpy(result,&initial,sizeof(initial),cudaMemcpyHostToDevice));
+    full_susy::steps<<<4,256>>>(g,g+11264,steps,stats);bilinears<<<42,256>>>(steps,g+11264,h);cubic<<<(CELLS+255)/256,256>>>(h,phi,y,mutation,result);
+    radical<<<1,32>>>(n,basis,counts,result);seed<<<(330*120+255)/256,256>>>(h,basis,counts,seeds);
+    joined<<<(JOINS+255)/256,256>>>(y,mutation,steps,basis,counts,seeds,flux,candidates,targets,wrong,result);scales<<<1,1>>>(candidates,targets,result);verify<<<(JOINS+255)/256,256>>>(candidates,targets,wrong,result);
+    ck(cudaGetLastError());ck(cudaDeviceSynchronize());Result r{};full_susy::Stats b{};ck(cudaMemcpy(&r,result,sizeof(r),cudaMemcpyDeviceToHost));ck(cudaMemcpy(&b,stats,sizeof(b),cudaMemcpyDeviceToHost));
+    printf("basis=%u support=%u radical=%u candidates=%u targets=%u candidate_ref=%d target_ref=%d cross=%u mutation=%u\n",b.bad,r.bad,r.radical_bad,r.candidate_nonzeros,r.target_nonzeros,r.candidate_scale,r.target_scale,r.cross_residuals,r.mutation_residuals);
+    std::ofstream report(argv[5]);report<<"{\"schema\":\"scalar-theta29-probe-v1\",\"structural_pass\":"<<(!b.bad&&!r.bad&&!r.radical_bad?"true":"false")<<",\"cross_residuals\":"<<r.cross_residuals<<",\"candidate_reference\":"<<r.candidate_scale<<",\"target_reference\":"<<r.target_scale<<",\"mutation_residuals\":"<<r.mutation_residuals<<"}\n";report.close();
+    std::vector<Step> hy(CELLS);ck(cudaMemcpy(hy.data(),y,hy.size()*8,cudaMemcpyDeviceToHost));std::ofstream payload(std::string(argv[5])+".bin",std::ios::binary);payload.write("THETA029",8);payload.write((char*)hy.data(),hy.size()*8);payload.close();
+    if(!report||!payload)throw std::runtime_error("output write");ck(cudaDeviceReset());return b.bad||r.bad||r.radical_bad?1:0;
+}catch(const std::exception& e){fprintf(stderr,"%s\n",e.what());return 1;}}

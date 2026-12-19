@@ -1,0 +1,96 @@
+{
+  "AA_origin_mutation_witness": {
+    "bare_ordered_defect": 1,
+    "charges": [
+      0,
+      16
+    ],
+    "input_carrier": [
+      2,
+      [
+        0,
+        3
+      ]
+    ],
+    "input_vector": 0,
+    "omit_half_path_mutation_nonzero_cells": 4976,
+    "output_carrier": [
+      1,
+      [
+        0
+      ]
+    ],
+    "output_dual_bivector": [
+      1,
+      2
+    ]
+  },
+  "actual_spinor_gauge_noether_cells": 743424,
+  "full_generic_quotient_even_odd": [
+    1495,
+    960
+  ],
+  "full_ordered_even_OA_origin_cells": 171730944,
+  "new_odd_fields_one_form_nine_form": [
+    352,
+    1760
+  ],
+  "ordered_even_AA_origin_cross_control_cells": 5270760,
+  "refined_V_contains_L": {
+    "even_AA_translation_failure": {
+      "carrier_grade": 1,
+      "carrier_vector_slot": 0,
+      "charges": [
+        0,
+        0
+      ],
+      "momentum_axis": 0,
+      "one_form_vector_slot": 1,
+      "required_translation_coefficient": 2,
+      "two_Q_product_coefficient": 0
+    },
+    "note": "AA product vanishes by the separate exact factorization; translation is independently bound",
+    "odd_OA_transverse_failure": {
+      "charges": [
+        0,
+        0
+      ],
+      "input_and_output_vector_spinor_index": 33,
+      "momentum_axis": 0,
+      "residual_denominator": 108,
+      "residual_numerator": -108
+    },
+    "tested_OA_cell_cancelling_numerator": 54
+  },
+  "schema": "11d-compressed-BF-graded-action-origin-control-v1",
+  "scope": "factorized all-charge origin identities; not full first-jet or supersymmetry closure",
+  "source_sha256": {
+    "BF_FB6": "df9708491406e7dc6a6ba8849b1f0903a69002b7b30b7bc241bedaaae72f6600",
+    "Euler": "478137027af1a25e2582b7519317a6786700c3f84e45b12c4f3385320bd14b3e",
+    "boson_homotopy": "6bf6ee8ae71833f724b5c9733ef6efff87b88a92ee09f6dd6d34dcf44bf56ba2",
+    "compressed_bridge_receipt": "2a7bd133b29c7af5d7c13f79af5639f50d27c78562a4a53967d18b61b1dfbc57",
+    "fermion_homotopy": "76e8081dda72202b5da1225f9df88ac1b668d2eb9d7cfee00e29545630dd715e",
+    "gamma": "9e93baf58e60ccd9b4e2be2eab2ca722a03c770dfabacb6619056ae901ce2044"
+  },
+  "uncancelled_even_OA_first_jet_cell": {
+    "charges": [
+      0,
+      16
+    ],
+    "input_carrier": [
+      1,
+      [
+        0
+      ]
+    ],
+    "input_dual_bivector": [
+      0,
+      1
+    ],
+    "momentum_axis": 0,
+    "output_old_boson": 153,
+    "residual_denominator": 108,
+    "residual_numerator": -54
+  },
+  "universal_Zhat_contraction_cells": 1362944
+}

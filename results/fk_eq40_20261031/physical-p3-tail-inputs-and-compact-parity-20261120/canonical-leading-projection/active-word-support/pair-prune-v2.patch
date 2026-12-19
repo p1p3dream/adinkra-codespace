@@ -1,0 +1,29 @@
+--- reference/p3_weyl_stream-selected.rs	2026-11-20 07:05:21.818308549 -0700
++++ reference/p3_weyl_stream-selected-v2.rs	2026-11-20 07:06:22.988565733 -0700
+@@ -1073,7 +1073,7 @@
+                 }
+                 Ok(())
+             })?;
+-            let report = serde_json::json!({
++            let mut report = serde_json::json!({
+             "event":format!("{}_shard_published",symbol.name()), "schema":profile.schema(symbol,physical_x5), "group":group,
+             "word_start":begin, "word_end_exclusive":end, "word_count_total":max_word,
+             "next_word":next_word, "union_batches":union_batches,
+@@ -1098,13 +1098,15 @@
+             "prepared_pbw_cache":std::env::var_os("ADYNKRA_GPU_CACHE_PREPARED_PBW").is_some_and(|v|v=="1"),
+             "resident_leading_hook":resident_leading,
+             "canonical_momentum_pair_projection":canonical_pairs,
+-            "projected_active_word_support":projected_word_support,
+-            "source_transcript_scope":if prune_canonical_words {"projected-active-words"} else {"all-words-in-range"},
+             "resident_cubic_hook":resident_cubic,
+             "resident_quartic_hook":resident_quartic,
+             "integer_plan_denominator":if symbol==Symbol::Quartic {QUARTIC_INTEGER_DENOMINATOR} else {super::p3_weyl_hook_response::CUBIC_PLAN_DENOMINATOR},
+             "resident_terminal_components_by_lane":resident_components,
+             });
++            if prune_canonical_words {
++                report["projected_active_word_support"] = serde_json::json!(projected_word_support);
++                report["source_transcript_scope"] = serde_json::json!("projected-active-words");
++            }
+             atomic_new(json_path, |output| {
+                 serde_json::to_writer(output, &report).map_err(std::io::Error::other)
+             })?;

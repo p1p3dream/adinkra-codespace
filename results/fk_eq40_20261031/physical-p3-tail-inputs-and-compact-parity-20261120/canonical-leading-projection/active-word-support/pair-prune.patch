@@ -1,0 +1,190 @@
+--- reference/p3_weyl_stream.rs	2026-11-20 07:02:55.736727197 -0700
++++ reference/p3_weyl_stream-selected.rs	2026-11-20 07:05:21.818308549 -0700
+@@ -490,6 +490,31 @@
+     result.map_err(|e| format!("publish {}: {e}", path.display()))
+ }
+ 
++type ReciprocalWeights = Vec<Vec<([usize; 2], i64)>>;
++
++fn canonical_reciprocal_words(c: usize, maps: &Path) -> Result<(String, ReciprocalWeights), String> {
++    match c {
++        0..=52 => crate::eleven_dimensional_second_momentum_full_fx::canonical_resident_reciprocal_words(c, maps),
++        53..=61 => crate::eleven_dimensional_second_momentum_20001_fx::canonical_resident_reciprocal_words(c - 53),
++        62..=76 => crate::eleven_dimensional_second_momentum_30001_fx::canonical_resident_reciprocal_words(c - 62),
++        _ => return Err("canonical reciprocal source ordinal is outside 0..77".into()),
++    }.map_err(|e| e.to_string())
++}
++
++fn canonical_word_has_pair(word: &[([usize; 2], i64)], pairs: &[usize]) -> Result<bool, String> {
++    if word.is_empty() {
++        return Err("empty reciprocal word".into());
++    }
++    let mut active = false;
++    for &([a, b], value) in word {
++        if a > b || b >= 11 || value == 0 {
++            return Err("invalid canonical reciprocal word".into());
++        }
++        active |= pairs.binary_search(&(a * (23 - a) / 2 + b - a)).is_ok();
++    }
++    Ok(active)
++}
++
+ fn canonical_reciprocal_support(
+     groups: &[usize], maps: &Path, out: &Path, pairs: &[usize],
+ ) -> Result<(), String> {
+@@ -498,21 +523,14 @@
+         let ords=P3ProductionJobKey::new(group,0)?.global_ordinals()?;
+         let mut lanes=Vec::new();
+         for &c in &ords {
+-            let (digest,weights)=match c {
+-                0..=52=>crate::eleven_dimensional_second_momentum_full_fx::canonical_resident_reciprocal_words(c,maps),
+-                53..=61=>crate::eleven_dimensional_second_momentum_20001_fx::canonical_resident_reciprocal_words(c-53),
+-                _=>crate::eleven_dimensional_second_momentum_30001_fx::canonical_resident_reciprocal_words(c-62),
+-            }.map_err(|e|e.to_string())?;
++            let (digest,weights)=canonical_reciprocal_words(c,maps)?;
+             let mut kept=Vec::new();
+             let mut counts=[0_usize;66];
+             for (word,w) in weights.iter().enumerate() {
+-                if w.is_empty() {return Err("empty reciprocal word".into());}
+-                let mut attended=false;
+-                for &([a,b],v) in w {
+-                    if a>b || b>=11 || v==0 {return Err("invalid canonical reciprocal word".into());}
++                let attended=canonical_word_has_pair(w,pairs)?;
++                for &([a,b], _) in w {
+                     let slot=a*(23-a)/2+b-a;
+                     counts[slot]+=1;
+-                    attended|=pairs.binary_search(&slot).is_ok();
+                 }
+                 if attended {kept.push(word);}
+             }
+@@ -629,6 +647,12 @@
+         Err(std::env::VarError::NotPresent) => None,
+         Err(_) => return Err("invalid canonical momentum-pair environment".into()),
+     };
++    let prune_canonical_words = match std::env::var("ADYNKRA_GPU_PRUNE_CANONICAL_WORDS") {
++        Ok(v) if v == "1" && canonical_resident_leading && canonical_pairs.is_some() => true,
++        Ok(v) if v == "0" => false,
++        Err(std::env::VarError::NotPresent) => false,
++        _ => return Err("word pruning requires the projected canonical resident leading mode".into()),
++    };
+     let resident_quartic = symbols.contains(&Symbol::Quartic);
+     let resident = resident_leading || resident_cubic || resident_quartic;
+     if (refine || transverse!=Profile::Cartesian) && !(resident_leading && resident_cubic) {
+@@ -826,6 +850,9 @@
+         if exact_source_export && (width != 1 || begin != 0 || end != max_word) {
+             return Err("exact source export requires one complete column per group".into());
+         }
++        if exact_source_export && prune_canonical_words {
++            return Err("exact full source export cannot omit projection-invisible words".into());
++        }
+         let source_setup_started = Instant::now();
+         let lane_adapter = PersistentGroupLaneAdapter::new(
+             &source,
+@@ -859,7 +886,15 @@
+         let mut hashes = vec![Sha256::new(); width];
+         for h in &mut hashes {
+             h.update(GPU_FX_SCHEMA.as_bytes());
+-            h.update(b"\0streamed-source-terms-v1\0");
++            if prune_canonical_words {
++                h.update(b"\0projected-active-word-source-terms-v1\0");
++                for &pair in canonical_pairs.as_ref().unwrap() {
++                    h.update((pair as u64).to_le_bytes());
++                }
++                h.update(b"\0");
++            } else {
++                h.update(b"\0streamed-source-terms-v1\0");
++            }
+         }
+         let mut raw = vec![0_u64; width];
+         let mut keys = 0_u64;
+@@ -867,6 +902,7 @@
+         let ident = source_group_identity_sha256(&source);
+         let traversal_started = Instant::now();
+         let mut resident_components = Vec::new();
++        let mut projected_word_support = Vec::new();
+         let mut export = if exact_source_export {
+             let path=out.join(format!("exact-source-column-{:02}.bin", ordinals[0]));
+             Some(BufWriter::with_capacity(1<<20, OpenOptions::new().write(true)
+@@ -875,12 +911,45 @@
+         let mut export_error=None;
+         let (next_word, union_batches) = if resident {
+             for (lane, &ordinal) in ordinals.iter().enumerate() {
+-                let (components, terms) = lane_adapter.visit_resident_range(
++                let mut spans = vec![(begin, end)];
++                let supported = if prune_canonical_words {
++                    let (reciprocal, weights) = canonical_reciprocal_words(ordinal, maps)?;
++                    if reciprocal != source.reciprocal_map_sha256 || weights.len() != max_word {
++                        return Err("projected word support source identity changed".into());
++                    }
++                    let pairs = canonical_pairs.as_ref().unwrap();
++                    let kept = (begin..end).map(|w| canonical_word_has_pair(&weights[w], pairs)
++                        .map(|active| active.then_some(w)))
++                        .collect::<Result<Vec<_>, _>>()?.into_iter().flatten().collect::<Vec<_>>();
++                    spans.clear();
++                    for &word in &kept {
++                        match spans.last_mut() {
++                            Some((_, e)) if *e == word => *e += 1,
++                            _ => spans.push((word, word + 1)),
++                        }
++                    }
++                    projected_word_support.push(serde_json::json!({
++                        "ordinal":ordinal, "retained_word_ordinals":kept,
++                        "all_reciprocal_weights_sha256":format!("{:x}", Sha256::digest(
++                            serde_json::to_vec(&weights).map_err(|e| e.to_string())?)),
++                    }));
++                    Some(weights)
++                } else {
++                    None
++                };
++                let mut components = 0_u64;
++                for (span_begin, span_end) in spans {
++                let (new_components, terms) = lane_adapter.visit_resident_range(
+                     lane,
+                     ordinal,
+-                    begin,
+-                    end,
++                    span_begin,
++                    span_end,
+                     |word, view, momentum| {
++                        if let Some(weights) = &supported {
++                            if weights[word].as_slice() != momentum {
++                                return Err("selected active word reciprocal weights changed".into());
++                            }
++                        }
+                         for (stream, elapsed) in gpu.iter_mut().zip(&mut gpu_ms) {
+                             *elapsed += f64::from(stream.push_resident(
+                                 lane,
+@@ -905,8 +974,10 @@
+                         }
+                     },
+                 )?;
++                    components = components.checked_add(new_components).ok_or("resident component overflow")?;
++                    raw[lane] = raw[lane].checked_add(terms).ok_or("resident term overflow")?;
++                }
+                 resident_components.push(components);
+-                raw[lane] = terms;
+             }
+             (end, 0)
+         } else {
+@@ -974,7 +1045,11 @@
+             .map(|(lane, h)| {
+                 let mut outer = Sha256::new();
+                 outer.update(GPU_FX_SCHEMA.as_bytes());
+-                outer.update(b"\0bounded-streamed-source-v1\0");
++                if prune_canonical_words {
++                    outer.update(b"\0bounded-projected-active-word-source-v1\0");
++                } else {
++                    outer.update(b"\0bounded-streamed-source-v1\0");
++                }
+                 outer.update((ordinals[lane] as u64).to_le_bytes());
+                 outer.update(source.source_dynkin_label.as_bytes());
+                 outer.update((source.ordered_source_copies[lane] as u64).to_le_bytes());
+@@ -1023,6 +1098,8 @@
+             "prepared_pbw_cache":std::env::var_os("ADYNKRA_GPU_CACHE_PREPARED_PBW").is_some_and(|v|v=="1"),
+             "resident_leading_hook":resident_leading,
+             "canonical_momentum_pair_projection":canonical_pairs,
++            "projected_active_word_support":projected_word_support,
++            "source_transcript_scope":if prune_canonical_words {"projected-active-words"} else {"all-words-in-range"},
+             "resident_cubic_hook":resident_cubic,
+             "resident_quartic_hook":resident_quartic,
+             "integer_plan_denominator":if symbol==Symbol::Quartic {QUARTIC_INTEGER_DENOMINATOR} else {super::p3_weyl_hook_response::CUBIC_PLAN_DENOMINATOR},

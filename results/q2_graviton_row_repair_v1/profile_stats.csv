@@ -1,0 +1,47 @@
+Generating SQLite file results/q2_graviton_row_repair_v1/profile_interval55_corrected.sqlite from results/q2_graviton_row_repair_v1/profile_interval55_corrected.nsys-rep
+Processing [results/q2_graviton_row_repair_v1/profile_interval55_corrected.sqlite] with [/opt/nvidia/nsight-systems/2024.4.2/host-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+75.6,8265437,64,129147.5,128641.0,118657,132289,2128.1,"void gather<(bool)0>(const QfTerm *, const unsigned int *, const unsigned int *, const unsigned int *, unsigned int, const unsigned int *, unsigned int *)"
+6.0,658148,1,658148.0,658148.0,658148,658148,0.0,"reference(const QfTerm *, const unsigned int *, unsigned long long *)"
+4.0,439139,2,219569.5,219569.5,215458,223681,5814.5,"pack(const unsigned int *, const unsigned int *, unsigned int, unsigned int, unsigned int, Entry *, unsigned char *)"
+3.6,389699,8,48712.4,48464.5,48032,49984,746.3,"void cub::CUB_200500_890_NS::DeviceMergeSortMergeKernel<cub::CUB_200500_890_NS::DeviceMergeSortPolicy<thrust::THRUST_200500_890_NS::device_ptr<QfTerm>>::Policy600, thrust::THRUST_200500_890_NS::device_ptr<QfTerm>, cub::CUB_200500_890_NS::NullType *, thrust::THRUST_200500_890_NS::device_ptr<QfTerm>, cub::CUB_200500_890_NS::NullType *, long, ByOutput, QfTerm, cub::CUB_200500_890_NS::NullType>(bool, T4, T5, T6, T8 *, T9 *, T7, T6 *, T6, cub::CUB_200500_890_NS::detail::vsmem_t)"
+3.4,371458,2,185729.0,185729.0,178209,193249,10634.9,"void cub::CUB_200500_890_NS::DeviceSelectSweepKernel<cub::CUB_200500_890_NS::detail::device_select_policy_hub<Entry, unsigned char, int, (bool)0, (bool)0>::Policy900, Entry *, unsigned char *, Entry *, unsigned int *, cub::CUB_200500_890_NS::ScanTileState<int, (bool)1>, cub::CUB_200500_890_NS::NullType, cub::CUB_200500_890_NS::NullType, int, (bool)0>(T2, T3, T4, T5, T6, T7, T8, T9, int, cub::CUB_200500_890_NS::detail::vsmem_t)"
+2.5,275491,1,275491.0,275491.0,275491,275491,0.0,"compare_reference(const unsigned int *, const unsigned long long *, const unsigned int *, unsigned int, Receipt *)"
+1.8,196801,1,196801.0,196801.0,196801,196801,0.0,"compare_correction(const unsigned int *, const unsigned int *, unsigned int, Receipt *)"
+1.2,126273,1,126273.0,126273.0,126273,126273,0.0,"void gather<(bool)1>(const QfTerm *, const unsigned int *, const unsigned int *, const unsigned int *, unsigned int, const unsigned int *, unsigned int *)"
+0.8,89185,8,11148.1,11712.0,6688,13568,2408.6,"void cub::CUB_200500_890_NS::DeviceMergeSortPartitionKernel<thrust::THRUST_200500_890_NS::device_ptr<QfTerm>, long, ByOutput, QfTerm>(bool, T1, T4 *, T2, T2, T2 *, T3, T2, int)"
+0.5,51456,1,51456.0,51456.0,51456,51456,0.0,"void cub::CUB_200500_890_NS::DeviceMergeSortBlockSortKernel<cub::CUB_200500_890_NS::DeviceMergeSortPolicy<thrust::THRUST_200500_890_NS::device_ptr<QfTerm>>::Policy600, thrust::THRUST_200500_890_NS::device_ptr<QfTerm>, cub::CUB_200500_890_NS::NullType *, thrust::THRUST_200500_890_NS::device_ptr<QfTerm>, cub::CUB_200500_890_NS::NullType *, long, ByOutput, QfTerm, cub::CUB_200500_890_NS::NullType>(bool, T2, T3, T4, T5, T6, T8 *, T9 *, T7, cub::CUB_200500_890_NS::detail::vsmem_t)"
+0.3,35329,8,4416.1,4128.0,3232,5280,715.5,"void cub::CUB_200500_890_NS::DeviceRadixSortOnesweepKernel<cub::CUB_200500_890_NS::DeviceRadixSortPolicy<unsigned long, cub::CUB_200500_890_NS::NullType, unsigned int>::Policy900, (bool)0, unsigned long, cub::CUB_200500_890_NS::NullType, unsigned int, int, int, cub::CUB_200500_890_NS::detail::identity_decomposer_t>(T7 *, T7 *, T5 *, const T5 *, T3 *, const T3 *, T4 *, const T4 *, T6, int, int, T8)"
+0.0,5376,3,1792.0,2208.0,864,2304,805.1,"void cub::CUB_200500_890_NS::DeviceCompactInitKernel<cub::CUB_200500_890_NS::ScanTileState<int, (bool)1>, unsigned int *>(T1, int, T2)"
+0.0,5216,1,5216.0,5216.0,5216,5216,0.0,"check_legacy(const Entry *, unsigned int, const Entry *, unsigned int, unsigned int, unsigned int, Receipt *)"
+0.0,4000,1,4000.0,4000.0,4000,4000,0.0,"void cub::CUB_200500_890_NS::DeviceRadixSortHistogramKernel<cub::CUB_200500_890_NS::DeviceRadixSortPolicy<unsigned long, cub::CUB_200500_890_NS::NullType, unsigned int>::Policy900, (bool)0, unsigned long, unsigned int, cub::CUB_200500_890_NS::detail::identity_decomposer_t>(T4 *, const T3 *, T4, int, int, T5)"
+0.0,2944,1,2944.0,2944.0,2944,2944,0.0,"void cub::CUB_200500_890_NS::DeviceSelectSweepKernel<cub::CUB_200500_890_NS::detail::device_select_policy_hub<unsigned int, unsigned char, int, (bool)0, (bool)0>::Policy900, unsigned int *, unsigned char *, unsigned int *, unsigned int *, cub::CUB_200500_890_NS::ScanTileState<int, (bool)1>, cub::CUB_200500_890_NS::NullType, cub::CUB_200500_890_NS::NullType, int, (bool)0>(T2, T3, T4, T5, T6, T7, T8, T9, int, cub::CUB_200500_890_NS::detail::vsmem_t)"
+0.0,2848,1,2848.0,2848.0,2848,2848,0.0,"validate_qf(const QfTerm *, Receipt *)"
+0.0,1984,1,1984.0,1984.0,1984,1984,0.0,"legacy_keys(const Entry *, unsigned int, unsigned long *, Receipt *)"
+0.0,1984,1,1984.0,1984.0,1984,1984,0.0,"scatter_curl(const Entry *, unsigned long, const Descriptor *, unsigned int *, unsigned int, unsigned int, Receipt *)"
+0.0,1760,1,1760.0,1760.0,1760,1760,0.0,"index_qf(const QfTerm *, unsigned int *, unsigned int *)"
+0.0,1696,1,1696.0,1696.0,1696,1696,0.0,"validate_descriptors(const Header *, const Descriptor *, Receipt *)"
+0.0,1312,1,1312.0,1312.0,1312,1312,0.0,"duplicates(const unsigned long *, unsigned int, Receipt *)"
+0.0,1216,1,1216.0,1216.0,1216,1216,0.0,"row_flags(const unsigned int *, unsigned int *, unsigned char *)"
+0.0,1120,1,1120.0,1120.0,1120,1120,0.0,"void cub::CUB_200500_890_NS::DeviceRadixSortExclusiveSumKernel<cub::CUB_200500_890_NS::DeviceRadixSortPolicy<unsigned long, cub::CUB_200500_890_NS::NullType, unsigned int>::Policy900, unsigned int>(T2 *)"
+
+Processing [results/q2_graviton_row_repair_v1/profile_interval55_corrected.sqlite] with [/opt/nvidia/nsight-systems/2024.4.2/host-linux-x64/reports/cuda_gpu_mem_time_sum.py]... 
+Time (%),Total Time (ns),Count,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Operation
+49.1,275905,14,19707.5,1024.0,384,262529,69889.8,[CUDA memset]
+36.4,204674,2,102337.0,102337.0,79457,125217,32357.2,[CUDA memcpy Host-to-Device]
+14.5,81344,6,13557.3,1184.0,864,75968,30575.3,[CUDA memcpy Device-to-Host]
+
+Processing [results/q2_graviton_row_repair_v1/profile_interval55_corrected.sqlite] with [/opt/nvidia/nsight-systems/2024.4.2/host-linux-x64/reports/cuda_api_sum.py]... 
+Time (%),Total Time (ns),Num Calls,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+50.6,9061126,6,1510187.7,1816287.0,2560,2743531,1342701.0,cudaEventSynchronize
+25.4,4549617,23,197809.4,38130.0,1290,1054764,364225.4,cudaMalloc
+9.3,1665857,111,15007.7,1710.0,1480,1240345,117466.7,cudaLaunchKernel
+8.8,1572647,8,196580.9,136015.5,7811,713552,246332.8,cudaMemcpy
+2.8,499052,4,124763.0,39630.0,22060,397732,182195.7,cudaFree
+2.7,483812,2,241906.0,241906.0,840,482972,340918.8,cudaStreamSynchronize
+0.1,21380,10,2138.0,1860.0,1620,3180,539.8,cudaMemsetAsync
+0.1,18311,4,4577.8,4585.5,4510,4630,61.6,cudaMemset
+0.1,18250,12,1520.8,1165.0,980,3180,673.5,cudaEventRecord
+0.0,5960,2,2980.0,2980.0,260,5700,3846.7,cudaEventCreate
+0.0,970,1,970.0,970.0,970,970,0.0,cuModuleGetLoadingMode
+

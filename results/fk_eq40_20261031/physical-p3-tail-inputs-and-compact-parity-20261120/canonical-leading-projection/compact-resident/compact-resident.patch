@@ -1,0 +1,197 @@
+--- cuda/fk_quadratic_hook_kernel.cuh.before
++++ cuda/fk_quadratic_hook_kernel.cuh.after
+@@ -325,6 +325,71 @@
+   }
+ }
+ 
++// Resident variant of the compact integer-row reduction. Momentum slots
++// occupy a separate grid axis and produce disjoint literal rows.
++__global__ void accumulate_compact_resident(
++    const ResidentSourceEntry *__restrict__ states, uint32_t lane, uint32_t width,
++    const ResidentMomentum *__restrict__ momentum, const uint32_t *__restrict__ offsets,
++    const SparseEntry *__restrict__ entries, Gaussian64 *__restrict__ striped,
++    uint32_t *__restrict__ invalid) {
++  const uint32_t source = blockIdx.x, degree = blockIdx.y;
++  const auto t = states[source];
++  const uint32_t mask = uint32_t(t.key), spinor = t.key >> 32;
++  if (spinor >= 32 || __popc(mask) != 12 || !t.value ||
++      (source && states[source-1].key >= t.key)) {
++    if (!threadIdx.x) atomicExch(invalid, 3U);
++    return;
++  }
++  const uint32_t schedule = degree * 32 + spinor;
++  const uint32_t first = offsets[schedule], last = offsets[schedule + 1];
++  if (first == last) return;
++  const auto q = momentum[blockIdx.z];
++  const uint32_t a = q.pair & 15, b = q.pair >> 4;
++  __shared__ int real[64], imaginary[64];
++  __shared__ uint32_t weights[3];
++  if (threadIdx.x < 64) real[threadIdx.x] = imaginary[threadIdx.x] = 0;
++  if (threadIdx.x == 0)
++    weights[0] = uint64_t(signed_source_mod<kPrime0>(t.value)) * q.weights[0] % kPrime0;
++  if (threadIdx.x == 1)
++    weights[1] = uint64_t(signed_source_mod<kPrime1>(t.value)) * q.weights[1] % kPrime1;
++  if (threadIdx.x == 2)
++    weights[2] = uint64_t(signed_source_mod<kPrime2>(t.value)) * q.weights[2] % kPrime2;
++  __syncthreads();
++  const uint64_t common = momentum_salt(a,b) ^ rot(degree,9) ^ 0x02d1300000000001ULL;
++  for (uint32_t j = first + threadIdx.x; j < last; j += blockDim.x) {
++    const auto s = entries[j];
++    const uint32_t added = (1U << s.g) | (1U << s.f);
++    if (mask & added) continue;
++    const uint32_t full = mask | added;
++    const uint32_t cut = full ^ (1U << (31 - __clz(full)));
++    const auto e = s.entry;
++    const uint64_t salt = e.sector ? 0x1000200000000005ULL : 0x1100000000000002ULL;
++    const uint64_t base = common ^ rot(cut,43) ^ rot(e.coordinate,31) ^ salt;
++    const uint64_t h = mix((mix(base + kGolden) ^ kSeed) + kGolden);
++    const uint32_t row = e.sector * 32 + (h & 31);
++    const int sign = ((h >> 63) != ((greater(mask,s.g) + greater(mask,s.f)) & 1)) ? -1 : 1;
++    if (e.re) atomicAdd(real + row, sign * int(e.re));
++    if (e.im) atomicAdd(imaginary + row, sign * int(e.im));
++  }
++  __syncthreads();
++  const uint32_t local = threadIdx.x;
++  if (local < 64) {
++    const int re = real[local], im = imaginary[local];
++    if (!re && !im) return;
++    const uint32_t pair = a * (23 - a) / 2 + b - a;
++    const uint32_t row = (degree * 66 + pair) * 64 + local;
++    #pragma unroll
++    for (uint32_t k = 0; k < 3; ++k) {
++      const uint32_t p = prime_at(k), w = weights[k];
++      if (!w) continue;
++      const uint32_t r = uint64_t(signed_mod(static_cast<unsigned long long>(re),p)) * w % p;
++      const uint32_t i = uint64_t(signed_mod(static_cast<unsigned long long>(im),p)) * w % p;
++      store_sparse<true>(nullptr,striped,(k*width+lane)*kLeadingRows+row,
++                         3*width*kLeadingRows,source,r,i,p);
++    }
++  }
++}
++
+ // Same row hash, cut exterior mask, and common sign as the legacy leading
+ // hook. Only the execution is changed: one pair schedule and one reduction
+ // is shared by all three primes with no host fold between batches.
+--- cuda/fk_cubic_hook_stream.cu.before
++++ cuda/fk_cubic_hook_stream.cu.after
+@@ -28,6 +28,7 @@
+   uint32_t selected_pairs_high = 3;
+   bool select_canonical_pairs = false;
+   bool compact_leading = false;
++  bool compact_resident_leading = false;
+   bool used = false;
+   uint64_t allocated_bytes = 0;
+   uint64_t sparse_pending = 0;
+@@ -121,9 +122,16 @@
+   if (!s) return msg(err, len, "cannot allocate cubic stream metadata");
+   const char *request_sparse = std::getenv("ADYNKRA_GPU_SPARSE_LEADING_HOOK");
+   const char *request_cubic = std::getenv("ADYNKRA_GPU_RESIDENT_CUBIC_HOOK");
++  const char *request_compact_resident = std::getenv("ADYNKRA_GPU_COMPACT_RESIDENT_LEADING");
++  const char *canonical_resident = std::getenv("ADYNKRA_GPU_RESIDENT_CANONICAL_LEADING");
++  const char *projected_pairs = std::getenv("ADYNKRA_GPU_CANONICAL_LEADING_PAIRS");
++  const bool compact_resident = leading == 1 && !transverse && !force_compact
++      && request_compact_resident && request_compact_resident[0] == '1' && !request_compact_resident[1]
++      && canonical_resident && canonical_resident[0] == '1' && !canonical_resident[1]
++      && projected_pairs && *projected_pairs;
+   const bool resident_cubic = !leading && request_cubic &&
+       request_cubic[0] == '1' && request_cubic[1] == '\0';
+-  const bool compact_leading = force_compact ||
++  const bool compact_leading = force_compact || compact_resident ||
+       (leading == 1 && !transverse && request_sparse &&
+        request_sparse[0] == '3' && request_sparse[1] == '\0');
+   const bool sparse_leading = leading && request_sparse &&
+@@ -132,10 +140,11 @@
+   const bool striped = quartic || resident_cubic || compact_leading ||
+                        (sparse_leading && request_sparse[0] == '2');
+   s->compact_leading = compact_leading;
++  s->compact_resident_leading = compact_resident;
+   if (transverse && !striped) return msg(err, len, "transverse plan requires the resident stripe path");
+   if (const char *pairs = std::getenv("ADYNKRA_GPU_CANONICAL_LEADING_PAIRS")) {
+     const char *resident = std::getenv("ADYNKRA_GPU_RESIDENT_CANONICAL_LEADING");
+-    if (leading != 1 || transverse || !striped || compact_leading || !resident ||
++    if (leading != 1 || transverse || !striped || (compact_leading && !compact_resident) || !resident ||
+         resident[0] != '1' || resident[1] != '\0' || !*pairs)
+       return msg(err, len, "pair projection requires canonical resident leading stripes");
+     s->select_canonical_pairs = true;
+@@ -335,14 +344,22 @@
+     const fk_quadratic_hook::ResidentMomentum *momenta, uint32_t momentum_count,
+     float *ms, char *err, size_t len) {
+   auto *s = static_cast<Stream *>(handle);
+-  if (!s || s->compact_leading || !s->striped || source_device != s->device || lane >= s->width ||
++  if (!s || (s->compact_leading && !s->compact_resident_leading) || !s->striped ||
++      source_device != s->device || lane >= s->width ||
+       (!source && count) || !momenta || !momentum_count || momentum_count > 66 || !ms)
+     return msg(err, len, "invalid resident hook source");
+   *ms = 0;
++  std::array<bool, 66> seen{};
+   for (uint32_t i = 0; i < momentum_count; ++i) {
+     const auto &m = momenta[i];
+-    if ((m.pair >> 4) >= 11 || (m.pair & 15) > (m.pair >> 4))
++    const uint32_t a = m.pair & 15, b = m.pair >> 4;
++    if (b >= 11 || a > b)
+       return msg(err, len, "invalid resident momentum pair");
++    if (s->compact_resident_leading) {
++      const uint32_t pair = a * (23 - a) / 2 + b - a;
++      if (seen[pair]) return msg(err, len, "duplicate compact resident momentum pair");
++      seen[pair] = true;
++    }
+     for (uint32_t k = 0; k < 3; ++k)
+       if (m.weights[k] >= kPrimes[k])
+         return msg(err, len, "invalid resident momentum residue");
+@@ -364,8 +381,10 @@
+   CHECK(cudaSetDevice(s->device));
+   constexpr uint64_t max_products = UINT64_MAX / (kPrime0 - 1) - 1;
+   // For the same output component, every accepted source/plan/momentum
+-  // triple contributes at most one field residue.
+-  const uint64_t per_source = uint64_t(momentum_count) * s->sparse_max_entries;
++  // triple contributes at most one field residue. Compact output combines
++  // all scheduled contributions per source, and pair/degree select disjoint rows.
++  const uint64_t per_source = s->compact_resident_leading
++      ? 1 : uint64_t(momentum_count) * s->sparse_max_entries;
+   const uint64_t max_chunk = per_source ? max_products / per_source : count;
+   if (!max_chunk)
+     return msg(err, len, "one resident source exceeds the stripe integer bound");
+@@ -376,13 +395,16 @@
+   // Split only the immutable device view. Each segment keeps the same source
+   // order and its bounded accumulation has exactly the same field sum.
+   for (uint32_t offset = 0; offset < count;) {
+-    const uint32_t chunk = uint32_t(std::min<uint64_t>(count - offset, max_chunk));
++    const uint32_t chunk = uint32_t(std::min<uint64_t>(count - offset, std::min<uint64_t>(max_chunk, INT_MAX)));
+     const uint64_t possible = per_source * chunk;
+     if (possible > max_products - s->sparse_pending) STREAM_CHECK(s->flush_sparse());
+     s->sparse_pending += possible;
+     const auto *subspan = entries + offset;
+     const uint32_t blocks = (chunk - 1) / kThreads + 1;
+-    if (s->transverse == 2 && s->quartic())
++    if (s->compact_resident_leading)
++      fk_quadratic_hook::accumulate_compact_resident<<<dim3(chunk,6,momentum_count),kThreads,0,s->cuda>>>(
++          subspan,lane,s->width,s->resident_momentum,s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
++    else if (s->transverse == 2 && s->quartic())
+       fk_quartic_hook::accumulate_resident<2><<<blocks,kThreads,0,s->cuda>>>(
+           subspan,chunk,lane,s->width,s->resident_momentum,momentum_count,
+           s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
+--- src/p3_weyl_stream.rs.before
++++ src/p3_weyl_stream.rs.after
+@@ -652,6 +652,12 @@
+         Ok(v) if v == "0" => false,
+         Err(std::env::VarError::NotPresent) => false,
+         _ => return Err("word pruning requires the projected canonical resident leading mode".into()),
++    };
++    let compact_resident_leading = match std::env::var("ADYNKRA_GPU_COMPACT_RESIDENT_LEADING") {
++        Ok(v) if v == "1" && canonical_resident_leading && canonical_pairs.is_some() => true,
++        Ok(v) if v == "0" => false,
++        Err(std::env::VarError::NotPresent) => false,
++        _ => return Err("compact resident leading requires the projected canonical mode".into()),
+     };
+     let resident_quartic = symbols.contains(&Symbol::Quartic);
+     let resident = resident_leading || resident_cubic || resident_quartic;
+@@ -1107,6 +1113,9 @@
+                 report["projected_active_word_support"] = serde_json::json!(projected_word_support);
+                 report["source_transcript_scope"] = serde_json::json!("projected-active-words");
+             }
++            if compact_resident_leading {
++                report["compact_resident_leading_hook"] = serde_json::json!(true);
++            }
+             atomic_new(json_path, |output| {
+                 serde_json::to_writer(output, &report).map_err(std::io::Error::other)
+             })?;

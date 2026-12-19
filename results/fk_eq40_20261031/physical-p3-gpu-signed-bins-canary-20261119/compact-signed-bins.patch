@@ -1,0 +1,190 @@
+--- a/cuda/second_momentum_fx_cuda.cu
++++ b/cuda/second_momentum_fx_cuda.cu
+@@ -5,6 +5,8 @@
+ #include <cstdint>
+ #include <cstdio>
+ #include <cstring>
++#include <cstdlib>
++#include <type_traits>
+ #include <vector>
+ 
+ namespace {
+@@ -252,6 +254,7 @@
+   uint32_t p3_three_prime_values[3]{};
+   uint32_t p3_three_prime_inverse_scale[3]{};
+   uint32_t p3_three_prime_active_columns = 0;
++  bool p3_three_prime_use_compact_bins = false;
+   uint32_t *p3_three_prime_output_real = nullptr;
+   uint32_t *p3_three_prime_output_imaginary = nullptr;
+   unsigned long long *p3_three_prime_expanded = nullptr;
+@@ -418,14 +421,12 @@
+   return reduce_u64_mod(static_cast<uint64_t>(left) * right, prime);
+ }
+ 
+-__device__ __forceinline__ uint32_t twos_complement_i64_mod(
+-    unsigned long long bits, uint32_t prime) {
+-  if ((bits >> 63) == 0) {
+-    return static_cast<uint32_t>(bits % prime);
+-  }
+-  const unsigned long long magnitude = (~bits) + 1ULL;
+-  const uint32_t residue = static_cast<uint32_t>(magnitude % prime);
+-  return residue == 0 ? 0 : prime - residue;
++template <typename Bin>
++__device__ __forceinline__ uint32_t signed_bin_mod(Bin bits, uint32_t prime) {
++  const bool negative = (bits >> (8 * sizeof(Bin) - 1)) != 0;
++  const Bin magnitude = negative ? Bin(~bits) + Bin(1) : bits;
++  const uint32_t residue = reduce_u64_mod(static_cast<uint64_t>(magnitude), prime);
++  return negative ? negate_mod(residue, prime) : residue;
+ }
+ 
+ __device__ __forceinline__ GaussianResidue multiply_gaussian(
+@@ -982,6 +983,7 @@
+ // pinned fields only during the column flush. Rows and contribution counts
+ // remain disjoint by prime while all plan traversal and shared atomics are
+ // reused.
++template <bool CompactBins>
+ __global__ void accumulate_p3_three_prime_multicol_kernel(
+     const uint64_t *__restrict__ keys,
+     const uint32_t *__restrict__ key_prime_column_coefficients,
+@@ -1017,8 +1019,9 @@
+   __shared__ uint8_t shared_negative[kAdmissiblePairs];
+   constexpr uint32_t kRowsPerDegreePair =
+       kSectors * kContractionAxes * kSeeds * kBuckets;
+-  __shared__ unsigned long long shared_real[kRowsPerDegreePair];
+-  __shared__ unsigned long long shared_imaginary[kRowsPerDegreePair];
++  using Bin = std::conditional_t<CompactBins, unsigned int, unsigned long long>;
++  __shared__ Bin shared_real[kRowsPerDegreePair];
++  __shared__ Bin shared_imaginary[kRowsPerDegreePair];
+ 
+   if (threadIdx.x == 0) {
+     shared_valid = 0;
+@@ -1046,8 +1049,15 @@
+         (static_cast<uint64_t>(source_index) * kPrimeCount + prime_slot) *
+             active_columns +
+         column];
+-    shared_coefficients[prime_slot][column] = coefficient;
+-    if (coefficient >= primes[prime_slot]) atomicExch(invalid, 2U);
++    if (coefficient >= primes[prime_slot]) {
++      atomicExch(invalid, 2U);
++      shared_coefficients[prime_slot][column] = 0;
++    } else {
++      // Scale once per source, column and field, rather than once for
++      // every output row in the flush. The inverse is already validated.
++      shared_coefficients[prime_slot][column] =
++          multiply_mod(coefficient, inverse_scales[prime_slot], primes[prime_slot]);
++    }
+   }
+   __syncthreads();
+ 
+@@ -1116,8 +1126,8 @@
+                    seed) *
+                   kBuckets) +
+                 bucket;
+-            long long contribution_real = entry.scaled_real;
+-            long long contribution_imaginary = entry.scaled_imaginary;
++            int32_t contribution_real = entry.scaled_real;
++            int32_t contribution_imaginary = entry.scaled_imaginary;
+             if ((shared_negative[pair_slot] != 0) !=
+                 ((hash >> 63) != 0)) {
+               contribution_real = -contribution_real;
+@@ -1125,12 +1135,11 @@
+             }
+             if (contribution_real != 0) {
+               atomicAdd(&shared_real[local_row],
+-                        static_cast<unsigned long long>(contribution_real));
++                        static_cast<Bin>(contribution_real));
+             }
+             if (contribution_imaginary != 0) {
+               atomicAdd(&shared_imaginary[local_row],
+-                        static_cast<unsigned long long>(
+-                            contribution_imaginary));
++                        static_cast<Bin>(contribution_imaginary));
+             }
+           }
+           ++local_expanded;
+@@ -1150,12 +1159,10 @@
+         if (coefficient == 0) continue;
+         const uint32_t prime = primes[prime_slot];
+         const GaussianResidue scaled_response{
+-            twos_complement_i64_mod(shared_real[local_row], prime),
+-            twos_complement_i64_mod(shared_imaginary[local_row], prime)};
+-        const GaussianResidue response =
+-            scale_gaussian(scaled_response, inverse_scales[prime_slot], prime);
++            signed_bin_mod(shared_real[local_row], prime),
++            signed_bin_mod(shared_imaginary[local_row], prime)};
+         const GaussianResidue contribution =
+-            scale_gaussian(response, coefficient, prime);
++            scale_gaussian(scaled_response, coefficient, prime);
+         if (contribution.real == 0 && contribution.imaginary == 0) continue;
+         const uint32_t row =
+             (degree * kMomentumPairs + shared_pair) * kRowsPerDegreePair +
+@@ -2883,6 +2890,7 @@
+       return 1;
+     }
+   }
++  uint64_t largest_signed_schedule_sum = 0;
+   for (uint32_t schedule = 0; schedule < kP3ScheduleCount; ++schedule) {
+     if (plan_offsets[schedule] > plan_offsets[schedule + 1]) {
+       set_error(error, error_capacity,
+@@ -2890,6 +2898,7 @@
+       return 1;
+     }
+     const uint32_t degree = schedule / kSpinors;
++    uint64_t absolute_re = 0, absolute_im = 0;
+     for (uint32_t index = plan_offsets[schedule];
+          index < plan_offsets[schedule + 1]; ++index) {
+       const P3ThreePrimePlanEntry &entry = plan_entries[index];
+@@ -2912,7 +2921,11 @@
+                   "invalid CUDA p3 three-prime exact coefficient");
+         return 1;
+       }
++      absolute_re += static_cast<uint64_t>(std::abs(static_cast<int>(entry.scaled_real)));
++      absolute_im += static_cast<uint64_t>(std::abs(static_cast<int>(entry.scaled_imaginary)));
+     }
++    largest_signed_schedule_sum =
++        max(largest_signed_schedule_sum, max(absolute_re, absolute_im));
+   }
+   std::vector<uint32_t> host_pair_offsets;
+   try {
+@@ -3083,6 +3096,19 @@
+   std::memcpy(context->p3_three_prime_values, primes, sizeof(pinned_primes));
+   std::memcpy(context->p3_three_prime_inverse_scale, inverse_scales,
+               sizeof(context->p3_three_prime_inverse_scale));
++  // Every block visits at most the entries of one degree/free-spinor
++  // schedule before clearing its bins. The schedule L1 bounds every
++  // bin at every partial sum, even if the insertion order changes.
++  const char *force_wide = std::getenv("ADYNKRA_P3_FORCE_WIDE_BINS");
++  context->p3_three_prime_use_compact_bins =
++      largest_signed_schedule_sum <= 0x7fffffffULL &&
++      !(force_wide != nullptr && std::strcmp(force_wide, "1") == 0);
++  const char *report_bins = std::getenv("ADYNKRA_P3_REPORT_BIN_POLICY");
++  if (report_bins != nullptr && std::strcmp(report_bins, "1") == 0) {
++    std::fprintf(stderr, "p3_signed_bins width=%u exact_schedule_l1=%llu\n",
++                 context->p3_three_prime_use_compact_bins ? 32U : 64U,
++                 static_cast<unsigned long long>(largest_signed_schedule_sum));
++  }
+   context->p3_plan_entry_count = plan_entry_count;
+   context->p3_three_prime_active_columns = 1;
+   context->allocated_bytes += additional_bytes;
+@@ -3429,8 +3455,9 @@
+     return 1;
+   }
+   constexpr uint32_t threads = 128;
+-  accumulate_p3_three_prime_multicol_kernel<<<unique_count, threads, 0,
+-                                               context->stream>>>(
++  const auto launch = [&](auto compact) {
++    accumulate_p3_three_prime_multicol_kernel<decltype(compact)::value>
++        <<<unique_count, threads, 0, context->stream>>>(
+       context->multicol_keys,
+       reinterpret_cast<const uint32_t *>(context->multicol_values),
+       unique_count, active_columns, context->p3_plan_pair_offsets,
+@@ -3443,6 +3470,9 @@
+       context->p3_three_prime_output_real,
+       context->p3_three_prime_output_imaginary,
+       context->p3_three_prime_expanded, context->p3_three_prime_invalid);
++  };
++  if (context->p3_three_prime_use_compact_bins) launch(std::true_type{});
++  else launch(std::false_type{});
+   uint32_t invalid = 0;
+   if (!check_cuda(cudaGetLastError(), error, error_capacity,
+                   "launch CUDA p3 three-prime multi-column kernel") ||

@@ -1,0 +1,17 @@
+Generating SQLite file results/scalar_graviton_polynomial_lift_v1/optimization_profile_tn.sqlite from results/scalar_graviton_polynomial_lift_v1/optimization_profile_tn.nsys-rep
+Processing [results/scalar_graviton_polynomial_lift_v1/optimization_profile_tn.sqlite] with [/opt/nvidia/nsight-systems/2024.4.2/host-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+31.2,683910,3,227970.0,227874.0,227810,228226,224.0,void cutlass::Kernel2<cutlass_80_tensorop_i16832gemm_s8_64x64_64x6_tn_align16>(T1::Params)
+24.7,542212,1,542212.0,542212.0,542212,542212,0.0,"graviton_lift::exact_dots(const int *, const long *, graviton_lift::Result *)"
+10.3,226114,1,226114.0,226114.0,226114,226114,0.0,"graviton_lift::combine(const int *, const int *, const int *, const int *, long *, graviton_lift::Result *)"
+9.8,214146,1,214146.0,214146.0,214146,214146,0.0,"graviton_lift::omega_ricci(const full_susy::Step *, const signed char *, const full_susy::Step *, graviton_lift::Result *)"
+7.4,163169,1,163169.0,163169.0,163169,163169,0.0,"graviton_lift::projector(const int *, const int *, int *, graviton_lift::Result *)"
+6.5,142273,1,142273.0,142273.0,142273,142273,0.0,"graviton_lift::split(const int *, signed char *, signed char *, signed char *, signed char *, signed char *, signed char *, graviton_lift::Result *)"
+5.5,120769,1,120769.0,120769.0,120769,120769,0.0,graviton_lift::polynomial(graviton_lift::Result *)
+2.9,63200,1,63200.0,63200.0,63200,63200,0.0,"graviton_lift::symmetries(const int *, graviton_lift::Result *)"
+0.9,19968,1,19968.0,19968.0,19968,19968,0.0,"graviton_lift::pack(const int *, short *)"
+0.4,9248,1,9248.0,9248.0,9248,9248,0.0,graviton_lift::ricci6(int *)
+0.2,5344,1,5344.0,5344.0,5344,5344,0.0,"graviton_lift::gamma_trace(const full_susy::Step *, graviton_lift::Result *)"
+0.1,2784,1,2784.0,2784.0,2784,2784,0.0,"full_susy::steps(const signed char *, const signed char *, full_susy::Step *, full_susy::Stats *)"
+0.1,1216,1,1216.0,1216.0,1216,1216,0.0,"graviton_lift::scalar6(const int *, int *)"
+

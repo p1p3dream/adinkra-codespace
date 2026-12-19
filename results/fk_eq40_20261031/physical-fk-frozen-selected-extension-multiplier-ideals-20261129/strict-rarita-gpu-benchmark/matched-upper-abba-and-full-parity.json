@@ -1,0 +1,155 @@
+{
+  "complete": false,
+  "concurrent_canonical_cubic_gpu_worker": true,
+  "full_quadratic": {
+    "identical_curvature_and_receipt_bytes": true,
+    "literal_reference_sha256": "9ed672a3455d13fbaf7569ee99731e27e3f6b26448a088dd0a5b337cb2a6949c",
+    "mean_wall_seconds": {
+      "CUDA": 173.96322817599867
+    },
+    "separating_rows": 96,
+    "source_columns": {
+      "257": 2663
+    },
+    "speedup": null,
+    "trials": [
+      {
+        "complete_device_bank_controls_per_field": 0,
+        "cuda_library_sha256": "2e163cf73b1e8900575f9ba03de809ddaf2322484585deedaf9bc4bc24532506",
+        "device": "CUDA",
+        "device_literal_banks": true,
+        "fields": {
+          "257": {
+            "banks": 165,
+            "device_setup_seconds": 0.1349869220284745,
+            "exterior_CUDA_seconds": 0.3066971516609192,
+            "exterior_transform_seconds": 0.41732031502760947,
+            "literal_bank_seconds": 0.0,
+            "sparse_pullback_seconds": 129.53319534822367
+          }
+        },
+        "trial": "quad-cuda-fused",
+        "worker_wall_seconds": 173.96322817599867
+      }
+    ],
+    "variant_count": 1
+  },
+  "schema": "11d-frozen-strict-Rarita-literal-wall-benchmark-v1",
+  "upper_ABBA": {
+    "identical_curvature_and_receipt_bytes": true,
+    "literal_reference_sha256": "835bcb15eaff177ecda7ff6904093e163477929e896a108dbed9d842497fd915",
+    "mean_wall_seconds": {
+      "CPU": 111.00294276548084,
+      "CUDA": 6.19165803049691
+    },
+    "separating_rows": 1,
+    "source_columns": {
+      "257": 52,
+      "509": 52
+    },
+    "speedup": 17.927821953140445,
+    "trials": [
+      {
+        "complete_device_bank_controls_per_field": 0,
+        "cuda_library_sha256": null,
+        "device": "CPU",
+        "device_literal_banks": false,
+        "fields": {
+          "257": {
+            "banks": 72,
+            "device_setup_seconds": 2.600718289613724e-07,
+            "exterior_transform_seconds": 29.955855067120865,
+            "literal_bank_seconds": 22.81967643077951,
+            "sparse_pullback_seconds": 0.9367306081112474
+          },
+          "509": {
+            "banks": 72,
+            "device_setup_seconds": 5.00003807246685e-07,
+            "exterior_transform_seconds": 29.90401162940543,
+            "literal_bank_seconds": 22.715798881603405,
+            "sparse_pullback_seconds": 0.9405307963024825
+          }
+        },
+        "trial": "upper-wall-abba-0",
+        "worker_wall_seconds": 111.04706366395112
+      },
+      {
+        "complete_device_bank_controls_per_field": 0,
+        "cuda_library_sha256": "2e163cf73b1e8900575f9ba03de809ddaf2322484585deedaf9bc4bc24532506",
+        "device": "CUDA",
+        "device_literal_banks": true,
+        "fields": {
+          "257": {
+            "banks": 72,
+            "device_setup_seconds": 0.19210029405076057,
+            "exterior_CUDA_seconds": 0.14803020989894866,
+            "exterior_transform_seconds": 0.1775354545097798,
+            "literal_bank_seconds": 0.0,
+            "sparse_pullback_seconds": 0.9623954227427021
+          },
+          "509": {
+            "banks": 72,
+            "device_setup_seconds": 0.016031453968025744,
+            "exterior_CUDA_seconds": 0.10573321616649628,
+            "exterior_transform_seconds": 0.13353270792867988,
+            "literal_bank_seconds": 0.0,
+            "sparse_pullback_seconds": 0.9221090254141018
+          }
+        },
+        "trial": "upper-wall-abba-1",
+        "worker_wall_seconds": 6.184687730972655
+      },
+      {
+        "complete_device_bank_controls_per_field": 0,
+        "cuda_library_sha256": "2e163cf73b1e8900575f9ba03de809ddaf2322484585deedaf9bc4bc24532506",
+        "device": "CUDA",
+        "device_literal_banks": true,
+        "fields": {
+          "257": {
+            "banks": 72,
+            "device_setup_seconds": 0.1957140660379082,
+            "exterior_CUDA_seconds": 0.15125084728002547,
+            "exterior_transform_seconds": 0.18111754674464464,
+            "literal_bank_seconds": 0.0,
+            "sparse_pullback_seconds": 0.9692669661017135
+          },
+          "509": {
+            "banks": 72,
+            "device_setup_seconds": 0.01585236401297152,
+            "exterior_CUDA_seconds": 0.09102316814661025,
+            "exterior_transform_seconds": 0.11877880548126996,
+            "literal_bank_seconds": 0.0,
+            "sparse_pullback_seconds": 0.934975886833854
+          }
+        },
+        "trial": "upper-wall-abba-2",
+        "worker_wall_seconds": 6.198628330021165
+      },
+      {
+        "complete_device_bank_controls_per_field": 0,
+        "cuda_library_sha256": null,
+        "device": "CPU",
+        "device_literal_banks": false,
+        "fields": {
+          "257": {
+            "banks": 72,
+            "device_setup_seconds": 3.50060872733593e-07,
+            "exterior_transform_seconds": 30.102435305831023,
+            "literal_bank_seconds": 22.906736831762828,
+            "sparse_pullback_seconds": 0.9378774609649554
+          },
+          "509": {
+            "banks": 72,
+            "device_setup_seconds": 6.50063157081604e-07,
+            "exterior_transform_seconds": 29.796537320013158,
+            "literal_bank_seconds": 22.5245615063468,
+            "sparse_pullback_seconds": 0.9484657549764961
+          }
+        },
+        "trial": "upper-wall-abba-3",
+        "worker_wall_seconds": 110.95882186701056
+      }
+    ],
+    "variant_count": 4
+  }
+}

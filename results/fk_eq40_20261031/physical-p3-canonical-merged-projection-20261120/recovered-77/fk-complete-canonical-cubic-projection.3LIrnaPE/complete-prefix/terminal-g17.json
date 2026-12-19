@@ -1,0 +1,290 @@
+{
+  "command": "adynkra-11d-second-momentum-p3-gpu-three-prime-worker",
+  "cpu_parity_terms": 0,
+  "device": 0,
+  "elapsed_seconds": 167.849576419,
+  "error": null,
+  "event": "terminal",
+  "global_column_ordinal": 22,
+  "gpu_batches": {
+    "average_batch_milliseconds": 114.22441275167785,
+    "completed": 298,
+    "last_batch_milliseconds": 71.57,
+    "last_stage_milliseconds": {
+      "contract": 71.57,
+      "download": 0.0,
+      "reduce": 0.0,
+      "sort": 0.0,
+      "upload": 0.0
+    },
+    "total_batch_milliseconds": 34038.875,
+    "total_stage_milliseconds": {
+      "contract": 34038.875,
+      "download": 0.0,
+      "reduce": 0.0,
+      "sort": 0.0,
+      "upload": 0.0
+    }
+  },
+  "group": {
+    "active_columns": 1,
+    "checkpoint_path": "fast/probe-output/jobs/p3-g17-mp012/checkpoint.json",
+    "event_log_path": "fast/probe-output/jobs/p3-g17-mp012/events.jsonl",
+    "group_id": "pending-preflight:p3-g17-mp012",
+    "job_id": "p3-g17-mp012",
+    "ordered_global_ordinals": [
+      22
+    ],
+    "ordered_local_ordinals": [
+      22
+    ],
+    "ordered_source_copies": [
+      2
+    ],
+    "resumable": true
+  },
+  "group_progress": {
+    "aggregate_device_cap_bytes": 15032385536,
+    "aggregate_host_cap_bytes": 1073741824,
+    "checkpoint_generation": 35,
+    "checkpoint_sha256": "f52b7c660020e28bc3b7fd6170db031758c4e1b0fb90fa4577bbf47148b1e4c1",
+    "checkpoint_written_unix_ms": 1795121822437,
+    "cumulative_union_keys": 0,
+    "device_high_water_bytes": 936142108,
+    "device_resident_bytes": 936142108,
+    "global_batch_ordinal": 298,
+    "group_id": "p3-g17-mp012",
+    "host_capacity_bytes": 0,
+    "keys_by_present_lane_count": [],
+    "last_union_key_count": 0,
+    "raw_terms_per_column": [
+      37073528
+    ],
+    "words_completed": 35,
+    "words_total": 35
+  },
+  "heartbeat_interval_seconds": 5,
+  "hostname": "stonkbot",
+  "local_column_ordinal": 22,
+  "message": "GPU column completed and artifacts were published",
+  "paths": {
+    "binary_output_path": "fast/probe-output/jobs/p3-g17-mp012/bundle-result.json",
+    "checkpoint_path": "fast/probe-output/jobs/p3-g17-mp012/checkpoint.json",
+    "event_log_path": "fast/probe-output/jobs/p3-g17-mp012/events.jsonl",
+    "output_directory": "fast/probe-output",
+    "report_output_path": "fast/probe-output/jobs/p3-g17-mp012/bundle-result.json",
+    "status_snapshot_path": "fast/probe-output/jobs/p3-g17-mp012/status.json"
+  },
+  "phase": "terminal",
+  "phase_elapsed_seconds": 5.4e-6,
+  "pid": 3253221,
+  "prime": 1073741783,
+  "progress": {
+    "batches_flushed": 298,
+    "columns_completed": 1,
+    "columns_total": 1,
+    "gpu_batches_completed": 298,
+    "gpu_batches_total": null,
+    "prime_index": 0,
+    "primes_completed": 1,
+    "primes_total": 1
+  },
+  "resources": {
+    "gpu": {
+      "available": true,
+      "device_name": "NVIDIA GeForce RTX 4090",
+      "gpu_utilization_percent": 99,
+      "memory_free_bytes": 17274241024,
+      "memory_used_bytes": 7969177600,
+      "memory_utilization_percent": 3,
+      "power_watts": 418.58,
+      "source": "nvidia-smi",
+      "temperature_celsius": 66
+    },
+    "process": {
+      "available": true,
+      "peak_rss_bytes": 5202972672,
+      "reason": null,
+      "rss_bytes": 5003116544,
+      "source": "/proc/self/status"
+    }
+  },
+  "result": [
+    {
+      "artifacts": [
+        {
+          "artifact_sha256": "de066f9440713f6795f3601a4484973cf86400b3ed109b7fc066973bbe0028cd",
+          "column_semantic_sha256": "f58f00067c74901d3e059b019cd20ad9ca3fe2f689fd5f4d4435655b7bbebe95",
+          "expanded_contributions": 1384227116408,
+          "global_ordinal": 22,
+          "relative_path": "columns/p3-c22-p0.adfxp3"
+        }
+      ],
+      "batches_completed": 298,
+      "completed_unix_ms": 1795121822484,
+      "completed_words": 35,
+      "expanded_contributions_per_column": [
+        1384227116408
+      ],
+      "flat_plan_sha256": "0ce875fb9b22ddcb64fadc72e74b44be2425275a127569053a33695b6172238c",
+      "group_plan_sha256": "bd3e00c1b003019094d47b91b19cddf9a6aa7254c922ff4471c55b292bebe0db",
+      "job": {
+        "group_index": 17,
+        "prime_index": 0
+      },
+      "kernel_milliseconds": 34038.87522125244,
+      "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4",
+      "p2_batches_folded": 298,
+      "p2_rows_sha256": [
+        "39d32b81d02f651931b39e247f54c9b427edccb83776458e333209a746188362"
+      ],
+      "passed": true,
+      "pbw_plan_sha256": "79e9bca70d331405cb234f0db6fd0b6a6416fcc12be21194a562abb90f279e57",
+      "prime": 1073741783,
+      "raw_terms_per_column": [
+        37073528
+      ],
+      "reduced_expanded_contributions_per_column": [
+        1384227116408
+      ],
+      "schema_version": "adynkra-11d-second-momentum-p3-production-run-v2",
+      "source_copies": [
+        2
+      ],
+      "source_group_sha256": "b7d4e65e96e17c69aebf083ff9c822332c4417b6c15c36fff082cce90ab308bf",
+      "source_label": "10002",
+      "source_terms_sha256": [
+        "2b6c5a7c2e8f2e0a47fc81e38e2529c8052457c78bd290124b5744ec58417f19"
+      ],
+      "total_words": 35
+    },
+    {
+      "artifacts": [
+        {
+          "artifact_sha256": "8aa0130b871e85f813c6d7dd548f09057ec28ab3b973e8e2283f4328fa751866",
+          "column_semantic_sha256": "bd3a057c67ac3d799e4d84b8374c3cebd3aaf8d3bb2dd64b0d987bd87ca47343",
+          "expanded_contributions": 1384227116408,
+          "global_ordinal": 22,
+          "relative_path": "columns/p3-c22-p1.adfxp3"
+        }
+      ],
+      "batches_completed": 298,
+      "completed_unix_ms": 1795121822484,
+      "completed_words": 35,
+      "expanded_contributions_per_column": [
+        1384227116408
+      ],
+      "flat_plan_sha256": "e601cb3cd94a8a201a30fb1262a0ba2fbb9afdd1dfd362e9090dd4822a6e48bb",
+      "group_plan_sha256": "4a9c0dfc599748068be5dbda0ea8ca0c1b4742e5765869629babb73e15296c59",
+      "job": {
+        "group_index": 17,
+        "prime_index": 1
+      },
+      "kernel_milliseconds": 34038.87522125244,
+      "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4",
+      "p2_batches_folded": 298,
+      "p2_rows_sha256": [
+        "04fccae32543a68f6947cf3ba7999d47001c30b35422e460fb041929d487b065"
+      ],
+      "passed": true,
+      "pbw_plan_sha256": "79e9bca70d331405cb234f0db6fd0b6a6416fcc12be21194a562abb90f279e57",
+      "prime": 1073741723,
+      "raw_terms_per_column": [
+        37073528
+      ],
+      "reduced_expanded_contributions_per_column": [
+        1384227116408
+      ],
+      "schema_version": "adynkra-11d-second-momentum-p3-production-run-v2",
+      "source_copies": [
+        2
+      ],
+      "source_group_sha256": "b7d4e65e96e17c69aebf083ff9c822332c4417b6c15c36fff082cce90ab308bf",
+      "source_label": "10002",
+      "source_terms_sha256": [
+        "2b6c5a7c2e8f2e0a47fc81e38e2529c8052457c78bd290124b5744ec58417f19"
+      ],
+      "total_words": 35
+    },
+    {
+      "artifacts": [
+        {
+          "artifact_sha256": "62b89ba82fac015c93291532d363c81c6a2d57d240172455749234b30f309645",
+          "column_semantic_sha256": "83b66b3386b50e1fe7bdd65c99d06862ec9c23c99891226b28a0231b876a6c31",
+          "expanded_contributions": 1384227116408,
+          "global_ordinal": 22,
+          "relative_path": "columns/p3-c22-p2.adfxp3"
+        }
+      ],
+      "batches_completed": 298,
+      "completed_unix_ms": 1795121822484,
+      "completed_words": 35,
+      "expanded_contributions_per_column": [
+        1384227116408
+      ],
+      "flat_plan_sha256": "a6ecd4fb8b9dc3fdb19b3540527088a54eb4ee5bbeac7c112915a17ba463a4c2",
+      "group_plan_sha256": "68397c1262a4f112b21e137e370a16cd7ed3c19e842ef73483b067ef56eddead",
+      "job": {
+        "group_index": 17,
+        "prime_index": 2
+      },
+      "kernel_milliseconds": 34038.87522125244,
+      "manifest_sha256": "d1bd9f5c25beaf284f0c993cd03a0872e5bb4a05de65b8f8a75b4b8a1d348ce4",
+      "p2_batches_folded": 298,
+      "p2_rows_sha256": [
+        "5d823d02f9f7381e514f25ba2864b492c199faf197b76d17d5293406def3159e"
+      ],
+      "passed": true,
+      "pbw_plan_sha256": "79e9bca70d331405cb234f0db6fd0b6a6416fcc12be21194a562abb90f279e57",
+      "prime": 1073741719,
+      "raw_terms_per_column": [
+        37073528
+      ],
+      "reduced_expanded_contributions_per_column": [
+        1384227116408
+      ],
+      "schema_version": "adynkra-11d-second-momentum-p3-production-run-v2",
+      "source_copies": [
+        2
+      ],
+      "source_group_sha256": "b7d4e65e96e17c69aebf083ff9c822332c4417b6c15c36fff082cce90ab308bf",
+      "source_label": "10002",
+      "source_terms_sha256": [
+        "2b6c5a7c2e8f2e0a47fc81e38e2529c8052457c78bd290124b5744ec58417f19"
+      ],
+      "total_words": 35
+    }
+  ],
+  "schema_version": "adynkra-11d-second-momentum-gpu-progress-v2",
+  "state": "succeeded",
+  "status_snapshot": {
+    "path": "fast/probe-output/jobs/p3-g17-mp012/status.json",
+    "resumable": true,
+    "semantics": "observational snapshot plus separately durable word-boundary checkpoint"
+  },
+  "streaming": {
+    "batches_flushed": 298,
+    "current_batch_bytes": 0,
+    "current_batch_terms": 0,
+    "eta_sample_count": 298,
+    "hard_memory_cap_bytes": 1073741824,
+    "memory_cap_exceeded": false,
+    "memory_cap_utilization": 0.0,
+    "raw_terms_emitted": 37073528,
+    "root": null,
+    "word": 34
+  },
+  "termination_signal": null,
+  "throughput": {
+    "batches_flushed_per_second": 1.7753991779884375,
+    "batches_per_second": 1.7753991779884375,
+    "columns_per_second": 0.005957715362377307,
+    "expanded_contributions_per_second": null,
+    "primes_per_second": 0.005957715362377307,
+    "rolling_raw_terms_per_second": 218508.87105134677,
+    "source_terms_per_second": 220873.52730312524
+  },
+  "timestamp_unix_ms": 1795121822529,
+  "tranche": "10001",
+  "tranche_columns_total": 8
+}

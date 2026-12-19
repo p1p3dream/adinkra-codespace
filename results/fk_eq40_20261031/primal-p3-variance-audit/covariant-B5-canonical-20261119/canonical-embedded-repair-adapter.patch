@@ -1,0 +1,98 @@
+--- a/src/eleven_dimensional_second_momentum_full_fx.rs
++++ b/src/eleven_dimensional_second_momentum_full_fx.rs
+@@ -447,7 +447,7 @@
+     start_word_ordinal: usize,
+     end_word_ordinal_exclusive: usize,
+     upload_highest: U,
+-    lower_word: L,
++    mut lower_word: L,
+     mut download_terms: D,
+     mut visit: F,
+ ) -> io::Result<GpuFxColumnInput>
+@@ -461,7 +461,85 @@
+ {
+     if (19..=22).contains(&expected_preflight.global_column_ordinal) {
+         if corrected_10001_enabled() {
+-            return Err(io::Error::other("corrected established (10001) requires the resident source path"));
++            if established_10001_preflight(expected_preflight.global_column_ordinal)?
++                .as_ref() != Some(expected_preflight)
++                || start_word_ordinal > end_word_ordinal_exclusive
++                || end_word_ordinal_exclusive > expected_preflight.pbw_word_count
++            {
++                return Err(io::Error::other("corrected established (10001) stream identity changed"));
++            }
++            let spec = column_spec(expected_preflight.global_column_ordinal)?;
++            let (words, weights, digest) = path_10001_source(spec.momentum_path)?;
++            if digest != expected_preflight.reciprocal_map_sha256
++                || weights.len() != words.len()
++            {
++                return Err(io::Error::other("corrected established (10001) reciprocal identity changed"));
++            }
++            if start_word_ordinal < end_word_ordinal_exclusive {
++                let highest = upload_highest(&established_10001_highest(expected_preflight.source_copy)?)?;
++                let mut maximum = 0;
++                for word in start_word_ordinal..end_word_ordinal_exclusive {
++                    let roots = &words[word];
++                    visit(FullFxColumnEvent::WordLoweringStart {
++                        requested_word_ordinal: word,
++                        pbw_word_simple_roots: roots.clone(),
++                    })?;
++                    let lowered = if roots.is_empty() {
++                        None
++                    } else {
++                        Some(lower_word(&highest, roots, &mut maximum)?)
++                    };
++                    visit(FullFxColumnEvent::WordStart {
++                        requested_word_ordinal: word,
++                        pbw_word_simple_roots: roots.clone(),
++                    })?;
++                    let reciprocal = &weights[word];
++                    if reciprocal.is_empty()
++                        || reciprocal.iter().any(|&(pair, v)| pair[0] > pair[1] || pair[1] >= 11 || v == 0)
++                    {
++                        return Err(io::Error::other("invalid corrected established (10001) reciprocal row"));
++                    }
++                    let mut prior = None;
++                    let mut count = 0_u64;
++                    let observed = download_terms(lowered.as_ref().unwrap_or(&highest), &mut |key, coefficient| {
++                        let free_spinor = key >> 32;
++                        let exterior_mask = key as u32;
++                        if free_spinor >= 32 || exterior_mask.count_ones() != 12 || coefficient == 0
++                            || prior.is_some_and(|value| value >= key)
++                        {
++                            return Err(io::Error::other("noncanonical corrected established (10001) terminal state"));
++                        }
++                        prior = Some(key);
++                        for &(pair, scale) in reciprocal {
++                            visit(FullFxColumnEvent::Term {
++                                requested_word_ordinal: word,
++                                term: RecoupledSourceTerm {
++                                    momentum_pair: pair.map(|x| x as u8),
++                                    free_spinor: free_spinor as u8,
++                                    exterior_mask,
++                                    coefficient: i128::from(coefficient) * i128::from(scale),
++                                },
++                            })?;
++                        }
++                        count = count.checked_add(1)
++                            .ok_or_else(|| io::Error::other("corrected established (10001) terminal count overflow"))?;
++                        Ok(())
++                    })?;
++                    if observed != count {
++                        return Err(io::Error::other("corrected established (10001) terminal count changed"));
++                    }
++                    let raw_terms_emitted = count.checked_mul(reciprocal.len() as u64)
++                        .ok_or_else(|| io::Error::other("corrected established (10001) raw count overflow"))?;
++                    visit(FullFxColumnEvent::WordEnd { requested_word_ordinal: word, raw_terms_emitted })?;
++                }
++            }
++            return Ok(GpuFxColumnInput {
++                global_ordinal: expected_preflight.global_column_ordinal,
++                source_label: expected_preflight.source_dynkin_label.clone(),
++                source_copy: expected_preflight.source_copy,
++                terms: Vec::new(),
++                raising_residuals: [0; 5],
++            });
+         }
+         if established_10001_preflight(expected_preflight.global_column_ordinal)?
+             != Some(expected_preflight.clone())

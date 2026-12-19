@@ -1,0 +1,13 @@
+Generating SQLite file results/scalar_theta28_ambient_obstruction_v1/optimization_profile.sqlite from results/scalar_theta28_ambient_obstruction_v1/optimization_profile.nsys-rep
+Processing [results/scalar_theta28_ambient_obstruction_v1/optimization_profile.sqlite] with [/opt/nvidia/nsight-systems/2024.4.2/host-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+84.9,1073927,1,1073927.0,1073927.0,1073927,1073927,0.0,"th28cert::dense(const signed char *, const full_susy::Step *, const full_susy::Step *, const full_susy::Step *, const th28cert::Domain *, const int *, const int *, int *, int *, th28cert::Result *)"
+10.2,128929,1,128929.0,128929.0,128929,128929,0.0,"th28cert::residual(const int *, const int *, const th28cert::Domain *, th28cert::Result *)"
+2.9,36097,1,36097.0,36097.0,36097,36097,0.0,"th28cert::witnesses(const signed char *, const full_susy::Step *, const int *, const int *, const th28cert::Domain *, const int *, const int *, th28cert::Result *)"
+0.8,9536,1,9536.0,9536.0,9536,9536,0.0,"th28cert::domains(const int *, const full_susy::Step *, th28cert::Domain *, int *, int *, th28cert::Result *)"
+0.4,5600,1,5600.0,5600.0,5600,5600,0.0,"th28cert::cg3_build(const full_susy::Step *, const signed char *, full_susy::Step *)"
+0.4,5216,1,5216.0,5216.0,5216,5216,0.0,"th28cert::cg(const full_susy::Step *, const signed char *, full_susy::Step *, int)"
+0.2,2560,1,2560.0,2560.0,2560,2560,0.0,"full_susy::steps(const signed char *, const signed char *, full_susy::Step *, full_susy::Stats *)"
+0.1,1887,1,1887.0,1887.0,1887,1887,0.0,"th28cert::radical_map(const int *, int *, full_susy::Step *, th28cert::Result *)"
+0.1,1377,1,1377.0,1377.0,1377,1377,0.0,th28cert::finish(th28cert::Result *)
+

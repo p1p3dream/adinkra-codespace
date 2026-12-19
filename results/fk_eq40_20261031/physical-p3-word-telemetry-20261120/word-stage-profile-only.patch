@@ -1,0 +1,203 @@
+--- a/src/second_momentum_gpu_group.rs
++++ b/src/second_momentum_gpu_group.rs
+@@ -1044,7 +1083,7 @@
+     pub aggregate_host_payload_cap_bytes: u64,
+ }
+ 
+-#[derive(Clone, Debug, Eq, PartialEq, Serialize, Deserialize)]
++#[derive(Clone, Debug, Serialize, Deserialize)]
+ #[serde(deny_unknown_fields)]
+ pub(crate) struct GroupWordOrchestrationReport {
+     pub schema_version: String,
+@@ -1057,6 +1096,17 @@
+     pub union_batches: u64,
+     pub raw_terms_per_column: Vec<u64>,
+     pub aggregate_host_payload_cap_bytes: u64,
++    // Local coordinator timings are not part of the replay ABI.
++    #[serde(skip)]
++    pub coordinator: GroupWordCoordinatorTiming,
++}
++
++#[derive(Clone, Debug, Default)]
++pub(crate) struct GroupWordCoordinatorTiming {
++    pub lane_receive_wait: std::time::Duration,
++    pub lane_reduce: std::time::Duration,
++    pub exact_union_build: std::time::Duration,
++    pub union_consumer: std::time::Duration,
+ }
+ 
+ enum LaneSourceMessage {
+@@ -1197,6 +1247,7 @@
+     let mut global_batch_ordinal = config.first_global_batch_ordinal;
+     let mut union_batches = 0_u64;
+     let mut total_raw_terms = vec![0_u64; plan.active_columns];
++    let mut coordinator = GroupWordCoordinatorTiming::default();
+ 
+     for word_ordinal in config.start_word_ordinal..config.end_word_ordinal_exclusive {
+         let mut word_raw_terms = vec![0_u64; plan.active_columns];
+@@ -1262,10 +1313,12 @@
+                     if complete[lane] {
+                         continue;
+                     }
+-                    match receivers[lane]
++                    let receive_start = std::time::Instant::now();
++                    let message = receivers[lane]
+                         .recv()
+-                        .map_err(|_| "group lane source ended without completion".to_string())?
+-                    {
++                        .map_err(|_| "group lane source ended without completion".to_string())?;
++                    coordinator.lane_receive_wait += receive_start.elapsed();
++                    match message {
+                         LaneSourceMessage::RawBatch(raw) => {
+                             received_batch = true;
+                             raw_by_lane[lane] = raw;
+@@ -1306,8 +1359,11 @@
+                     total_raw_terms[lane] = total_raw_terms[lane]
+                         .checked_add(count)
+                         .ok_or_else(|| "group raw lane count overflow".to_string())?;
++                    let reduce_start = std::time::Instant::now();
+                     reduced_by_lane.push(reduce_raw_lane_batch(raw, reduced_lane_bytes)?);
++                    coordinator.lane_reduce += reduce_start.elapsed();
+                 }
++                let union_start = std::time::Instant::now();
+                 let mut union = ExactUnionBatcher::new_from_batch_ordinal(
+                     batch_group_id,
+                     &reduced_by_lane,
+@@ -1315,7 +1371,12 @@
+                     union_host_cap,
+                     global_batch_ordinal,
+                 )?;
+-                while let Some(batch) = union.next_batch()? {
++                coordinator.exact_union_build += union_start.elapsed();
++                loop {
++                    let next_start = std::time::Instant::now();
++                    let batch = union.next_batch()?;
++                    coordinator.exact_union_build += next_start.elapsed();
++                    let Some(batch) = batch else { break };
+                     global_batch_ordinal = batch
+                         .telemetry
+                         .batch_ordinal
+@@ -1324,7 +1385,9 @@
+                     union_batches = union_batches
+                         .checked_add(1)
+                         .ok_or_else(|| "group union batch count overflow".to_string())?;
++                    let consumer_start = std::time::Instant::now();
+                     consume_union(word_ordinal, raw_counts.clone(), batch)?;
++                    coordinator.union_consumer += consumer_start.elapsed();
+                 }
+             }
+             Ok(())
+@@ -1347,6 +1410,7 @@
+         union_batches,
+         raw_terms_per_column: total_raw_terms,
+         aggregate_host_payload_cap_bytes: config.aggregate_host_payload_cap_bytes,
++        coordinator,
+     })
+ }
+ 
+--- a/src/second_momentum_p3_gpu_production.rs
++++ b/src/second_momentum_p3_gpu_production.rs
+@@ -949,10 +991,14 @@
+         .clone();
+     let mut p2_high_water_bytes_by_prime = p2_resident_bytes_by_prime.clone();
+     for word in bundle.next_word_ordinal..plans[0].pbw_word_count {
++        let word_start = std::time::Instant::now();
+         let first_batch = bundle.next_batch_ordinal;
+         let mut source_hashers = bundle.primes[0].source_hashers.clone();
+         let mut raw_terms = bundle.primes[0].raw_terms_per_column.clone();
+         let mut raw_observation_milliseconds = 0.0_f64;
++        let mut cubic_consumer_wall = std::time::Duration::ZERO;
++        let mut cubic_device_ms = 0.0_f64;
++        let mut quadratic_device_ms = [0.0_f64; 5];
+         let mut raw_expanded = bundle
+             .primes
+             .iter()
+@@ -1017,6 +1063,7 @@
+                 Ok(())
+             },
+             |_, union| {
++                let cubic_consumer_start = std::time::Instant::now();
+                 let timing = p3.accumulate_reduced_union_multilane_persistent(
+                     &union.keys,
+                     &union.key_major_values,
+@@ -1048,6 +1095,8 @@
+                     total_contract_ms: bundle.primes[0].kernel_milliseconds,
+                     ..GpuBatchProgress::default()
+                 });
++                cubic_device_ms += f64::from(timing.kernel_milliseconds);
++                cubic_consumer_wall += cubic_consumer_start.elapsed();
+                 Ok(())
+             },
+             |prime_slot, _, observation| {
+@@ -1058,6 +1107,15 @@
+                 p2_resident_bytes_by_prime[prime_slot] = cuda.device_resident_bytes;
+                 p2_high_water_bytes_by_prime[prime_slot] =
+                     p2_high_water_bytes_by_prime[prime_slot].max(cuda.device_high_water_bytes);
++                for (total, batch) in quadratic_device_ms.iter_mut().zip([
++                    cuda.upload_milliseconds,
++                    cuda.contract_milliseconds,
++                    cuda.finalize_milliseconds,
++                    cuda.download_milliseconds,
++                    cuda.total_milliseconds,
++                ]) {
++                    *total += batch;
++                }
+                 Ok(())
+             },
+             |completed_word, completions| {
+@@ -1067,7 +1125,10 @@
+                 Ok(())
+             },
+         )?;
++        let word_compute_ms = word_start.elapsed().as_secs_f64() * 1000.0;
++        let checkpoint_start = std::time::Instant::now();
+         let p3_rows = p3.download_persistent_columns(width)?;
++        let checkpoint_device_readback_ms = checkpoint_start.elapsed().as_secs_f64() * 1000.0;
+         let generation = (word + 1) as u64;
+         let mut superseded = Vec::new();
+         for prime_index in 0..GPU_FX_PRIMES.len() {
+@@ -1098,6 +1159,7 @@
+         bundle.updated_unix_ms = unix_ms();
+         write_three_prime_bundle(&path, &mut bundle)?;
+         remove_superseded_partials(output, &superseded);
++        let checkpoint_ms = checkpoint_start.elapsed().as_secs_f64() * 1000.0;
+         live.update_source(SourceVisitorProgress {
+             word: Some(word as u64),
+             raw_terms_emitted: raw_terms.iter().sum(),
+@@ -1133,6 +1195,8 @@
+             checkpoint_written_unix_ms: Some(bundle.updated_unix_ms),
+             ..GroupLiveProgress::default()
+         });
++        let to_ms = |span: std::time::Duration| span.as_secs_f64() * 1000.0;
++        let coordinator = &orchestration.coordinator;
+         append_event(
+             &events,
+             &serde_json::json!({
+@@ -1143,7 +1207,27 @@
+                 "next_word_ordinal": bundle.next_word_ordinal,
+                 "next_batch_ordinal": bundle.next_batch_ordinal,
+                 "checkpoint_generation": bundle.checkpoint_generation,
++                "word_compute_ms": word_compute_ms,
++                "checkpoint_ms": checkpoint_ms,
+                 "raw_observation_milliseconds": raw_observation_milliseconds,
++                "word_stage_timings_v1": {
++                    "lane_receive_wait_ms": to_ms(coordinator.lane_receive_wait),
++                    "lane_reduce_wall_ms": to_ms(coordinator.lane_reduce),
++                    "exact_union_build_wall_ms": to_ms(coordinator.exact_union_build),
++                    "cubic_consumer_wall_ms": to_ms(cubic_consumer_wall),
++                    "quadratic_consumer_and_dispatch_wall_ms": to_ms(
++                        coordinator.union_consumer.saturating_sub(cubic_consumer_wall)
++                    ),
++                    "cubic_device_event_ms": cubic_device_ms,
++                    "quadratic_device_events_ms": {
++                        "upload": quadratic_device_ms[0],
++                        "contract": quadratic_device_ms[1],
++                        "finalize": quadratic_device_ms[2],
++                        "download": quadratic_device_ms[3],
++                        "total": quadratic_device_ms[4],
++                    },
++                    "checkpoint_device_readback_wall_ms": checkpoint_device_readback_ms,
++                },
+                 "fast_raw_accounting": fast_raw_accounting,
+                 "bundle_sha256": bundle.bundle_sha256,
+                 "p2_resident_bytes_by_prime": p2_resident_bytes_by_prime,
