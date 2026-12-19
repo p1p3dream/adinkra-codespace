@@ -78,6 +78,34 @@ __device__ __forceinline__ uint32_t signed_mod(unsigned long long x, uint32_t p)
   return y ? p - y : 0;
 }
 
+// The three pinned primes are 2^30-d with d <= 105. For any u64 x, the
+// first fold is at most (2^30-1)+(2^34-1)*105 and the second is at most
+// (2^30-1)+1680*105 < 2p. One subtraction then gives the canonical residue.
+__host__ __device__ __forceinline__ uint32_t near30_mod(uint64_t x,uint32_t p) {
+  constexpr uint32_t base = 1U<<30, mask = base-1;
+  const uint32_t d = base-p;
+  const uint64_t y = (x & mask) + (x>>30)*d;
+  const uint32_t z = (uint32_t(y) & mask) + uint32_t(y>>30)*d;
+  return z>=p ? z-p : z;
+}
+
+__host__ __device__ __forceinline__ uint32_t signed_near30_mod(uint64_t x,uint32_t p) {
+  if (!(x>>63)) return near30_mod(x,p);
+  const uint32_t z=near30_mod(~x+1,p);
+  return z?p-z:0;
+}
+
+template<bool Fast>
+__device__ __forceinline__ uint32_t hook_mod(uint64_t x,uint32_t p) {
+  if constexpr (Fast) return near30_mod(x,p);
+  else return x % p;
+}
+template<bool Fast>
+__device__ __forceinline__ uint32_t hook_signed_mod(uint64_t x,uint32_t p) {
+  if constexpr (Fast) return signed_near30_mod(x,p);
+  else return signed_mod(x,p);
+}
+
 __device__ __forceinline__ void atomic_add_mod(uint32_t *address, uint32_t x, uint32_t p) {
   if (x == 0) return;
   uint32_t old = atomicAdd(address, 0U);
@@ -93,7 +121,7 @@ __device__ __forceinline__ void atomic_add_mod(uint32_t *address, uint32_t x, ui
 // Grid x is canonical source keys. Grid y is the gauge channel, so short
 // batches have six times as many independent blocks. Each block shares an
 // exact accumulation across every active column and all three primes.
-template<bool Resident = false, bool Projected = false>
+template<bool Resident = false, bool Projected = false, bool FastPrime = false>
 __global__ void accumulate(const uint64_t *__restrict__ keys,
                            const uint32_t *__restrict__ coefficients,
                            uint32_t width, const uint32_t *__restrict__ offsets,
@@ -106,6 +134,7 @@ __global__ void accumulate(const uint64_t *__restrict__ keys,
                            Gaussian64 *__restrict__ striped) {
   const uint32_t source = blockIdx.x, degree = blockIdx.y;
   static_assert(!Projected || Resident);
+  static_assert(!FastPrime || Resident);
   uint32_t mask, p0, p1, spinor;
   uint32_t axes = (1U << 11) - 1;
   int64_t value = 0;
@@ -170,8 +199,9 @@ __global__ void accumulate(const uint64_t *__restrict__ keys,
   if constexpr (Resident) {
     if (threadIdx.x < 3) {
       const uint32_t prime = threadIdx.x, p = prime_at(prime);
-      weights[prime] = (uint64_t(signed_mod(static_cast<unsigned long long>(value), p))
-          * momentum[blockIdx.z].weights[prime]) % p;
+      weights[prime] = hook_mod<FastPrime>(
+          uint64_t(hook_signed_mod<FastPrime>(static_cast<unsigned long long>(value), p))
+          * momentum[blockIdx.z].weights[prime],p);
     }
   } else if (threadIdx.x < 3 * width) {
     const uint32_t prime = threadIdx.x / width;
@@ -218,8 +248,8 @@ __global__ void accumulate(const uint64_t *__restrict__ keys,
     if (weight == 0 || (re == 0 && im == 0)) continue;
     const uint32_t axis = Projected ? nth(axes, r / 64) : r / 64;
     const uint32_t row = (sector_rows[axis] + ((r / 32) & 1)) * 32 + (r & 31);
-    const uint32_t rmod = uint64_t(signed_mod(re, p)) * weight % p;
-    const uint32_t imod = uint64_t(signed_mod(im, p)) * weight % p;
+    const uint32_t rmod = hook_mod<FastPrime>(uint64_t(hook_signed_mod<FastPrime>(re,p))*weight,p);
+    const uint32_t imod = hook_mod<FastPrime>(uint64_t(hook_signed_mod<FastPrime>(im,p))*weight,p);
     if constexpr (Resident) {
       const uint64_t stripe = (source >> 5) % kSparseStripes;
       auto *result = striped + (stripe * 3 * width + pc * width + resident_lane) * kRows + row;

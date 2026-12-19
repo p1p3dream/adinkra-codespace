@@ -31,6 +31,7 @@ struct Stream {
   bool compact_leading = false;
   bool compact_resident_leading = false;
   bool block_resident_cubic = false;
+  bool fast_cubic_prime = false;
   bool select_canonical_cubics = false;
   std::array<uint16_t, 66> cubic_axes{};
   bool used = false;
@@ -150,6 +151,11 @@ extern "C" int fk_cubic_stream_open(int device, int leading, uint32_t width, uin
   s->compact_leading = compact_leading;
   s->compact_resident_leading = compact_resident;
   s->block_resident_cubic = block_resident_cubic;
+  if (const char* fast = std::getenv("ADYNKRA_GPU_CANONICAL_CUBIC_FAST_PRIME")) {
+    if (std::strcmp(fast,"0") && (std::strcmp(fast,"1") || !block_resident_cubic))
+      return msg(err,len,"fast prime folding requires resident canonical cubic blocks");
+    s->fast_cubic_prime = !std::strcmp(fast,"1");
+  }
   if (const char *triples = std::getenv("ADYNKRA_GPU_CANONICAL_CUBIC_TRIPLES")) {
     const char *canonical = std::getenv("ADYNKRA_GPU_RESIDENT_CANONICAL_CUBIC");
     if (!block_resident_cubic || !canonical || std::strcmp(canonical, "1") || !*triples)
@@ -466,8 +472,16 @@ extern "C" int fk_hook_stream_push_resident(void *handle, const void *source,
     if (s->compact_resident_leading)
       fk_quadratic_hook::accumulate_compact_resident<<<dim3(chunk,6,momentum_count),kThreads,0,s->cuda>>>(
           subspan,lane,s->width,s->resident_momentum,s->sparse_offsets,s->sparse_entries,s->striped,s->invalid);
+    else if (s->select_canonical_cubics && s->fast_cubic_prime)
+      fk_cubic_hook::accumulate<true,true,true><<<dim3(chunk,6,momentum_count),kThreads,0,s->cuda>>>(
+          nullptr,nullptr,s->width,s->offsets,s->entries,nullptr,s->invalid,
+          subspan,lane,s->resident_momentum,s->striped);
     else if (s->select_canonical_cubics)
       fk_cubic_hook::accumulate<true,true><<<dim3(chunk,6,momentum_count),kThreads,0,s->cuda>>>(
+          nullptr,nullptr,s->width,s->offsets,s->entries,nullptr,s->invalid,
+          subspan,lane,s->resident_momentum,s->striped);
+    else if (s->block_resident_cubic && s->fast_cubic_prime)
+      fk_cubic_hook::accumulate<true,false,true><<<dim3(chunk,6,momentum_count),kThreads,0,s->cuda>>>(
           nullptr,nullptr,s->width,s->offsets,s->entries,nullptr,s->invalid,
           subspan,lane,s->resident_momentum,s->striped);
     else if (s->block_resident_cubic)

@@ -20,6 +20,7 @@ use crate::permutahedron::{
 };
 use crate::permutahedron_fixtures::{R8_DIADEM_OCTET, S8_REPRESENTATION_OCTETS};
 use serde::Serialize;
+use sha2::Digest;
 use std::collections::{BTreeMap, BTreeSet, HashSet};
 use std::path::Path;
 
@@ -618,6 +619,476 @@ pub fn write_complete_garden_scan(path: &Path) -> CompleteGardenScan {
     report
 }
 
+#[derive(Debug, Serialize)]
+pub struct GardenTheoremMatrix {
+    pub name: String,
+    pub entries: Vec<Vec<String>>,
+}
+
+#[derive(Debug, Serialize)]
+pub struct GardenTheoremProvenance {
+    pub right_slice_id: u32,
+    pub representative_rank: u32,
+    pub abnormal: bool,
+    pub equation_rank: usize,
+    pub nullity: usize,
+    pub solution_count: u64,
+    pub canonical_sign_mask: String,
+    pub independent_sparse_verifier_passed: bool,
+    pub dense_entries_checked: usize,
+    pub dense_residual_entries: usize,
+}
+
+#[derive(Debug, Serialize)]
+pub struct GardenTheoremCorpus {
+    pub name: String,
+    pub dimension: usize,
+    pub matrices: Vec<GardenTheoremMatrix>,
+    pub provenance: GardenTheoremProvenance,
+}
+
+#[derive(Debug, Serialize)]
+pub struct GardenTheoremCorpusFile {
+    pub right_slice_id: u32,
+    pub path: String,
+    pub sha256: String,
+}
+
+#[derive(Debug, Serialize)]
+pub struct GardenTheoremExport {
+    pub schema_version: &'static str,
+    pub unsigned_object: &'static str,
+    pub sign_equation: &'static str,
+    pub corpus_count: usize,
+    pub signable_cosets: usize,
+    pub independent_sparse_verifications: usize,
+    pub dense_entries_checked: usize,
+    pub dense_residual_entries: usize,
+    pub interpretation: &'static str,
+    pub passed: bool,
+    pub corpora: Vec<GardenTheoremCorpusFile>,
+}
+
+fn theorem_corpus(
+    right_slice_id: u32,
+    representative_rank: u32,
+    abnormal: bool,
+    octet: &[Permutation],
+    result: &GardenSigningResult,
+) -> GardenTheoremCorpus {
+    assert_eq!(octet.len(), N);
+    assert!(result.feasible);
+    assert!(result.independent_sparse_verifier_passed);
+    assert_eq!(result.dense_residual_entries, 0);
+    let color_perms: Vec<Vec<usize>> = octet.iter().map(|&p| zero_based(p)).collect();
+    let representation = AdinkraRep::from_parts(N, D, &color_perms, &result.canonical_signs);
+    assert!(representation.verify_garden_algebra());
+    let matrices = octet
+        .iter()
+        .enumerate()
+        .map(|(color, permutation)| {
+            let entries = (0..D)
+                .map(|row| {
+                    (0..D)
+                        .map(|column| {
+                            let nonzero_column = usize::from(permutation.as_slice()[row] - 1);
+                            let value = if column == nonzero_column {
+                                result.canonical_signs[color * D + row]
+                            } else {
+                                0
+                            };
+                            value.to_string()
+                        })
+                        .collect()
+                })
+                .collect();
+            GardenTheoremMatrix {
+                name: format!("L{color}"),
+                entries,
+            }
+        })
+        .collect();
+    GardenTheoremCorpus {
+        name: format!("s8-r8-right-coset-{right_slice_id:05}"),
+        dimension: D,
+        matrices,
+        provenance: GardenTheoremProvenance {
+            right_slice_id,
+            representative_rank,
+            abnormal,
+            equation_rank: result.rank,
+            nullity: result.nullity,
+            solution_count: result.solution_count,
+            canonical_sign_mask: canonical_mask(&result.canonical_signs),
+            independent_sparse_verifier_passed: result.independent_sparse_verifier_passed,
+            dense_entries_checked: result.dense_entries_checked,
+            dense_residual_entries: result.dense_residual_entries,
+        },
+    }
+}
+
+pub fn write_garden_theorem_export(directory: &Path) -> GardenTheoremExport {
+    assert!(
+        !directory.exists(),
+        "refusing to overwrite existing theorem export {}",
+        directory.display()
+    );
+    std::fs::create_dir_all(directory).unwrap_or_else(|error| {
+        panic!("failed to create {}: {error}", directory.display());
+    });
+    let subgroup = rana_r8();
+    let right = coset_partition(&subgroup, CosetSide::Right).expect("R8 right cosets");
+    let abnormal = abnormal_slices(&subgroup).expect("R8 abnormal cosets");
+    let abnormal_minima: HashSet<u32> = abnormal.representative_ranks.iter().copied().collect();
+    let mut corpora = Vec::with_capacity(right.slices.len());
+    let mut signable_cosets = 0usize;
+    let mut sparse_verifications = 0usize;
+    let mut dense_checked = 0usize;
+    let mut dense_residuals = 0usize;
+    for (id, slice) in right.slices.iter().enumerate() {
+        let octet: Vec<Permutation> = slice
+            .iter()
+            .map(|&rank| Permutation::unrank(N, rank as usize).expect("S8 rank"))
+            .collect();
+        let result = solve_garden_signing(&octet);
+        signable_cosets += usize::from(result.feasible);
+        sparse_verifications += usize::from(result.independent_sparse_verifier_passed);
+        dense_checked += result.dense_entries_checked;
+        dense_residuals += result.dense_residual_entries;
+        let corpus = theorem_corpus(
+            id as u32,
+            slice[0],
+            abnormal_minima.contains(&slice[0]),
+            &octet,
+            &result,
+        );
+        let filename = format!("coset_{id:05}.json");
+        let path = directory.join(&filename);
+        let mut bytes =
+            serde_json::to_vec_pretty(&corpus).expect("serialize Garden theorem corpus");
+        bytes.push(b'\n');
+        std::fs::write(&path, &bytes)
+            .unwrap_or_else(|error| panic!("failed to write {}: {error}", path.display()));
+        let digest = sha2::Sha256::digest(&bytes);
+        let sha256 = digest.iter().map(|byte| format!("{byte:02x}")).collect();
+        corpora.push(GardenTheoremCorpusFile {
+            right_slice_id: id as u32,
+            path: filename,
+            sha256,
+        });
+    }
+    let passed = corpora.len() == factorial(N).expect("8 factorial") / subgroup.len()
+        && signable_cosets == corpora.len()
+        && sparse_verifications == corpora.len()
+        && dense_residuals == 0;
+    let report = GardenTheoremExport {
+        schema_version: "permutahedron-garden-theorem-export-v1",
+        unsigned_object: "eight 8x8 permutation matrices in each right R8 coset",
+        sign_equation: "L_I L_J^T + L_J L_I^T = 2 delta_IJ I over signed monomial matrices",
+        corpus_count: corpora.len(),
+        signable_cosets,
+        independent_sparse_verifications: sparse_verifications,
+        dense_entries_checked: dense_checked,
+        dense_residual_entries: dense_residuals,
+        interpretation: "Each JSON file is a finite canonical Garden-signed corpus. Export and exact verification do not establish literature novelty or identities beyond the supplied matrices.",
+        passed,
+        corpora,
+    };
+    let manifest_path = directory.join("s8-garden-theorem-export.json");
+    let mut bytes = serde_json::to_vec_pretty(&report).expect("serialize Garden theorem manifest");
+    bytes.push(b'\n');
+    std::fs::write(&manifest_path, bytes)
+        .unwrap_or_else(|error| panic!("failed to write {}: {error}", manifest_path.display()));
+    report
+}
+
+#[derive(Clone, Copy, Debug)]
+enum SigningSymmetryProperty {
+    SquaresSymmetric,
+    DistinctProductsAntisymmetric,
+}
+
+#[derive(Debug, Serialize)]
+pub struct SigningSymmetryClass {
+    pub rank: Option<usize>,
+    pub nullity: Option<usize>,
+    pub solution_count: u64,
+    pub canonical_satisfies: bool,
+    pub universal_among_garden_signings: bool,
+    pub canonical_is_proper_signing_subset: bool,
+}
+
+#[derive(Debug, Serialize)]
+pub struct CosetSigningSymmetryRecord {
+    pub right_slice_id: u32,
+    pub representative_rank: u32,
+    pub abnormal: bool,
+    pub garden_rank: usize,
+    pub garden_solution_count: u64,
+    pub square_symmetric: SigningSymmetryClass,
+    pub distinct_product_antisymmetric: SigningSymmetryClass,
+    pub both_properties: SigningSymmetryClass,
+}
+
+#[derive(Debug, Default, Serialize)]
+pub struct SigningSymmetrySummary {
+    pub cosets_with_canonical_property: usize,
+    pub cosets_with_any_signing: usize,
+    pub cosets_with_all_signings: usize,
+    pub cosets_where_canonical_is_proper_signing_subset: usize,
+    pub total_signings_with_property: u64,
+}
+
+#[derive(Debug, Serialize)]
+pub struct GardenSigningSymmetryReport {
+    pub schema_version: &'static str,
+    pub cosets_scanned: usize,
+    pub square_symmetric: SigningSymmetrySummary,
+    pub distinct_product_antisymmetric: SigningSymmetrySummary,
+    pub both_properties: SigningSymmetrySummary,
+    pub canonical_cross_check_matches_max_cost_4_atlas: bool,
+    pub interpretation: &'static str,
+    pub records: Vec<CosetSigningSymmetryRecord>,
+    pub passed: bool,
+}
+
+fn product_relation_equation(
+    permutations: &[Vec<usize>],
+    first: usize,
+    second: usize,
+    row: usize,
+    column: usize,
+    antisymmetric: bool,
+) -> Result<Option<Equation>, ()> {
+    let forward_intermediate = permutations[first][row];
+    let forward =
+        (permutations[second][forward_intermediate] == column).then_some(forward_intermediate);
+    let reverse_intermediate = permutations[first][column];
+    let reverse =
+        (permutations[second][reverse_intermediate] == row).then_some(reverse_intermediate);
+    match (forward, reverse) {
+        (None, None) => Ok(None),
+        (Some(forward), Some(reverse)) => {
+            let mut coefficients = 0u64;
+            for variable in [
+                sign_variable(first, row),
+                sign_variable(second, forward),
+                sign_variable(first, column),
+                sign_variable(second, reverse),
+            ] {
+                coefficients ^= 1u64 << variable;
+            }
+            Ok(Some(Equation {
+                coefficients,
+                rhs: antisymmetric,
+            }))
+        }
+        _ => Err(()),
+    }
+}
+
+fn signing_symmetry_equations(
+    octet: &[Permutation],
+    property: SigningSymmetryProperty,
+) -> Option<Vec<Equation>> {
+    let permutations: Vec<Vec<usize>> = octet.iter().copied().map(zero_based).collect();
+    let mut equations = BTreeSet::new();
+    for first in 0..N {
+        for second in 0..N {
+            match property {
+                SigningSymmetryProperty::SquaresSymmetric if first != second => continue,
+                SigningSymmetryProperty::DistinctProductsAntisymmetric if first == second => {
+                    continue;
+                }
+                _ => {}
+            }
+            for row in 0..D {
+                for column in row + 1..D {
+                    let antisymmetric = matches!(
+                        property,
+                        SigningSymmetryProperty::DistinctProductsAntisymmetric
+                    );
+                    let equation = product_relation_equation(
+                        &permutations,
+                        first,
+                        second,
+                        row,
+                        column,
+                        antisymmetric,
+                    )
+                    .ok()?;
+                    if let Some(equation) = equation {
+                        equations.insert(equation);
+                    }
+                }
+            }
+        }
+    }
+    Some(equations.into_iter().collect())
+}
+
+fn canonical_satisfies_symmetry(equations: Option<&[Equation]>, signs: &[i8]) -> bool {
+    let Some(equations) = equations else {
+        return false;
+    };
+    equations.iter().all(|equation| {
+        let mut parity = false;
+        for variable in 0..VARIABLE_COUNT {
+            if (equation.coefficients >> variable) & 1 == 1 {
+                parity ^= signs[variable] < 0;
+            }
+        }
+        parity == equation.rhs
+    })
+}
+
+fn signing_symmetry_class(
+    garden_equations: &[Equation],
+    garden_solution_count: u64,
+    symmetry_equations: Option<&[Equation]>,
+    canonical_signs: &[i8],
+) -> SigningSymmetryClass {
+    let canonical_satisfies = canonical_satisfies_symmetry(symmetry_equations, canonical_signs);
+    let solution = symmetry_equations.and_then(|symmetry| {
+        let mut augmented = garden_equations.to_vec();
+        augmented.extend_from_slice(symmetry);
+        solve_affine(augmented)
+    });
+    let (rank, solution_count) = match solution {
+        Some((rank, _)) => (Some(rank), 1u64 << (VARIABLE_COUNT - rank)),
+        None => (None, 0),
+    };
+    SigningSymmetryClass {
+        rank,
+        nullity: rank.map(|rank| VARIABLE_COUNT - rank),
+        solution_count,
+        canonical_satisfies,
+        universal_among_garden_signings: solution_count == garden_solution_count,
+        canonical_is_proper_signing_subset: canonical_satisfies
+            && solution_count < garden_solution_count,
+    }
+}
+
+fn summarize_signing_symmetry(
+    records: &[CosetSigningSymmetryRecord],
+    select: impl Fn(&CosetSigningSymmetryRecord) -> &SigningSymmetryClass,
+) -> SigningSymmetrySummary {
+    let mut summary = SigningSymmetrySummary::default();
+    for class in records.iter().map(select) {
+        summary.cosets_with_canonical_property += usize::from(class.canonical_satisfies);
+        summary.cosets_with_any_signing += usize::from(class.solution_count > 0);
+        summary.cosets_with_all_signings += usize::from(class.universal_among_garden_signings);
+        summary.cosets_where_canonical_is_proper_signing_subset +=
+            usize::from(class.canonical_is_proper_signing_subset);
+        summary.total_signings_with_property += class.solution_count;
+    }
+    summary
+}
+
+pub fn garden_signing_symmetry_report() -> GardenSigningSymmetryReport {
+    let subgroup = rana_r8();
+    let right = coset_partition(&subgroup, CosetSide::Right).expect("R8 right cosets");
+    let abnormal = abnormal_slices(&subgroup).expect("R8 abnormal cosets");
+    let abnormal_minima: HashSet<u32> = abnormal.representative_ranks.iter().copied().collect();
+    let mut records = Vec::with_capacity(right.slices.len());
+    for (id, slice) in right.slices.iter().enumerate() {
+        let octet: Vec<Permutation> = slice
+            .iter()
+            .map(|&rank| Permutation::unrank(N, rank as usize).expect("S8 rank"))
+            .collect();
+        let garden = solve_garden_signing(&octet);
+        assert!(garden.feasible && garden.independent_sparse_verifier_passed);
+        assert_eq!(garden.dense_residual_entries, 0);
+        let garden_equations = affine_equations(&octet).expect("Garden affine equations");
+        let squares = signing_symmetry_equations(&octet, SigningSymmetryProperty::SquaresSymmetric);
+        let products = signing_symmetry_equations(
+            &octet,
+            SigningSymmetryProperty::DistinctProductsAntisymmetric,
+        );
+        let both = match (&squares, &products) {
+            (Some(squares), Some(products)) => Some(
+                squares
+                    .iter()
+                    .chain(products.iter())
+                    .copied()
+                    .collect::<BTreeSet<_>>()
+                    .into_iter()
+                    .collect::<Vec<_>>(),
+            ),
+            _ => None,
+        };
+        records.push(CosetSigningSymmetryRecord {
+            right_slice_id: id as u32,
+            representative_rank: slice[0],
+            abnormal: abnormal_minima.contains(&slice[0]),
+            garden_rank: garden.rank,
+            garden_solution_count: garden.solution_count,
+            square_symmetric: signing_symmetry_class(
+                &garden_equations,
+                garden.solution_count,
+                squares.as_deref(),
+                &garden.canonical_signs,
+            ),
+            distinct_product_antisymmetric: signing_symmetry_class(
+                &garden_equations,
+                garden.solution_count,
+                products.as_deref(),
+                &garden.canonical_signs,
+            ),
+            both_properties: signing_symmetry_class(
+                &garden_equations,
+                garden.solution_count,
+                both.as_deref(),
+                &garden.canonical_signs,
+            ),
+        });
+    }
+    let square_symmetric = summarize_signing_symmetry(&records, |record| &record.square_symmetric);
+    let distinct_product_antisymmetric =
+        summarize_signing_symmetry(&records, |record| &record.distinct_product_antisymmetric);
+    let both_properties = summarize_signing_symmetry(&records, |record| &record.both_properties);
+    let canonical_cross_check_matches_max_cost_4_atlas =
+        square_symmetric.cosets_with_canonical_property == 34
+            && distinct_product_antisymmetric.cosets_with_canonical_property == 1
+            && records
+                .first()
+                .is_some_and(|record| record.distinct_product_antisymmetric.canonical_satisfies);
+    let passed = records.len() == factorial(N).expect("8 factorial") / subgroup.len()
+        && records
+            .iter()
+            .all(|record| record.garden_rank == 45 && record.garden_solution_count == 1u64 << 19)
+        && canonical_cross_check_matches_max_cost_4_atlas;
+    GardenSigningSymmetryReport {
+        schema_version: "s8-garden-signing-symmetries-v1",
+        cosets_scanned: records.len(),
+        square_symmetric,
+        distinct_product_antisymmetric,
+        both_properties,
+        canonical_cross_check_matches_max_cost_4_atlas,
+        interpretation: "Solution counts quantify Garden signings of each unsigned coset. Canonical flags describe only the exporter's selected signing. Universal flags mean every Garden signing of that unsigned coset satisfies the property.",
+        records,
+        passed,
+    }
+}
+
+pub fn write_garden_signing_symmetry_report(path: &Path) -> GardenSigningSymmetryReport {
+    assert!(
+        !path.exists(),
+        "refusing to overwrite existing signing symmetry report {}",
+        path.display()
+    );
+    if let Some(parent) = path.parent() {
+        std::fs::create_dir_all(parent)
+            .unwrap_or_else(|error| panic!("failed to create {}: {error}", parent.display()));
+    }
+    let report = garden_signing_symmetry_report();
+    let mut bytes = serde_json::to_vec_pretty(&report).expect("serialize signing symmetry report");
+    bytes.push(b'\n');
+    std::fs::write(path, bytes)
+        .unwrap_or_else(|error| panic!("failed to write {}: {error}", path.display()));
+    report
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -662,6 +1133,35 @@ mod tests {
     }
 
     #[test]
+    fn theorem_corpus_reconstructs_the_verified_signed_matrices() {
+        let octet: Vec<Permutation> = R8_DIADEM_OCTET.iter().map(from_array).collect();
+        let result = solve_garden_signing(&octet);
+        let corpus = theorem_corpus(7, octet[0].rank() as u32, true, &octet, &result);
+        assert_eq!(corpus.dimension, 8);
+        assert_eq!(corpus.matrices.len(), 8);
+        assert_eq!(corpus.provenance.right_slice_id, 7);
+        assert_eq!(corpus.provenance.equation_rank, 45);
+        assert_eq!(corpus.provenance.nullity, 19);
+        assert!(corpus.provenance.abnormal);
+        for (color, matrix) in corpus.matrices.iter().enumerate() {
+            assert_eq!(matrix.name, format!("L{color}"));
+            for row in 0..D {
+                for column in 0..D {
+                    let expected_column = usize::from(octet[color].as_slice()[row] - 1);
+                    let expected = if column == expected_column {
+                        result.canonical_signs[color * D + row]
+                    } else {
+                        0
+                    };
+                    assert_eq!(matrix.entries[row][column], expected.to_string());
+                }
+            }
+        }
+        let encoded = serde_json::to_string(&corpus).unwrap();
+        assert!(encoded.contains("\"canonical_sign_mask\""));
+    }
+
+    #[test]
     fn all_seven_published_unsigned_octets_admit_some_garden_signing() {
         for fixture in &S8_REPRESENTATION_OCTETS {
             let octet: Vec<Permutation> = fixture.permutations.iter().map(from_array).collect();
@@ -671,6 +1171,76 @@ mod tests {
             assert_eq!(result.nullity, 19);
             assert!(result.independent_sparse_verifier_passed);
             assert_eq!(result.dense_residual_entries, 0);
+        }
+    }
+
+    #[test]
+    fn signing_symmetry_equations_match_direct_matrix_products() {
+        let octet: Vec<Permutation> = R8_DIADEM_OCTET.iter().map(from_array).collect();
+        let square_equations =
+            signing_symmetry_equations(&octet, SigningSymmetryProperty::SquaresSymmetric);
+        let product_equations = signing_symmetry_equations(
+            &octet,
+            SigningSymmetryProperty::DistinctProductsAntisymmetric,
+        );
+        let masks = garden_solution_masks(&octet).expect("Garden signings");
+        for &mask in masks.iter().take(64) {
+            let signs: Vec<i8> = (0..VARIABLE_COUNT)
+                .map(|variable| if (mask >> variable) & 1 == 1 { -1 } else { 1 })
+                .collect();
+            let matrices: Vec<Vec<Vec<i32>>> = octet
+                .iter()
+                .enumerate()
+                .map(|(color, permutation)| {
+                    (0..D)
+                        .map(|row| {
+                            (0..D)
+                                .map(|column| {
+                                    if column == usize::from(permutation.as_slice()[row] - 1) {
+                                        i32::from(signs[color * D + row])
+                                    } else {
+                                        0
+                                    }
+                                })
+                                .collect()
+                        })
+                        .collect()
+                })
+                .collect();
+            let multiply = |first: usize, second: usize| {
+                let mut product = vec![vec![0i32; D]; D];
+                for row in 0..D {
+                    for column in 0..D {
+                        for inner in 0..D {
+                            product[row][column] +=
+                                matrices[first][row][inner] * matrices[second][inner][column];
+                        }
+                    }
+                }
+                product
+            };
+            let direct_squares = (0..N).all(|color| {
+                let square = multiply(color, color);
+                (0..D).all(|row| (0..D).all(|column| square[row][column] == square[column][row]))
+            });
+            let direct_products = (0..N).all(|first| {
+                (0..N).filter(|&second| second != first).all(|second| {
+                    let product = multiply(first, second);
+                    (0..D).all(|row| {
+                        (0..D).all(|column| product[row][column] == -product[column][row])
+                    })
+                })
+            });
+            assert_eq!(
+                canonical_satisfies_symmetry(square_equations.as_deref(), &signs),
+                direct_squares,
+                "square symmetry mismatch for mask {mask:016x}"
+            );
+            assert_eq!(
+                canonical_satisfies_symmetry(product_equations.as_deref(), &signs),
+                direct_products,
+                "product antisymmetry mismatch for mask {mask:016x}"
+            );
         }
     }
 

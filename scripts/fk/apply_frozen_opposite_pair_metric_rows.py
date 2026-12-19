@@ -46,11 +46,13 @@ def row_selections(sector, fixture, readout):
 
 def source_bands(sector, inputs, device_inputs=()):
     packets=[]
+    exponents=set()
     for s in inputs:
         raw=(s/"manifest.json").read_bytes()
         z=json.loads(raw)
         assert z["schema"] == "11d-frozen-opposite-pair-highest-coefficient-source-v1"
-        assert z["sector"] == sector and z["exponent"] == 2 and z["passive_lowest_weight_slot"] == 16
+        assert z["sector"] == sector and z["exponent"] in (1,2) and z["passive_lowest_weight_slot"] == 16
+        exponents.add(z["exponent"])
         for k, band in z["bands"].items():
             assert all(a["exact_rank_from_characteristic_zero_ceiling"] for a in band["fields"].values())
             labels_raw=(s/f"g{k}.labels.json").read_bytes()
@@ -68,7 +70,8 @@ def source_bands(sector, inputs, device_inputs=()):
         r,k=plan["grade"],plan["carrier"]
         assert v["plan_sha256"]==sha256(plan_raw).hexdigest()
         assert sha256(raw).hexdigest()==plan["source_stage_sha256"]
-        assert z["sector"]==sector and plan["sector"]==sector and z["carrier"]==k and z["exponent"]==2
+        assert z["sector"]==sector and plan["sector"]==sector and z["carrier"]==k and z["exponent"] in (1,2)
+        exponents.add(z["exponent"])
         band=z["bands"][str(r)]
         p,n=plan["prime"],band["polynomial_dimension"]
         assert v["polynomial_rank"]==plan["polynomial_dimension"]==n
@@ -87,6 +90,7 @@ def source_bands(sector, inputs, device_inputs=()):
         packets.append((r,k,labels,{str(p):{"dense":bank}},n,
                         sha256(raw).hexdigest(),origin.hexdigest()))
     packets.sort(key=lambda q:(q[0],q[1]))
+    assert len(exponents)==1
     assert len({q[:2] for q in packets}) == len(packets)
     return packets
 

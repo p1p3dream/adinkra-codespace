@@ -16,6 +16,8 @@ from seal_frozen_universal_membership_packets import DOUBLED
 
 
 def sym(n):
+    if n<0:
+        return Counter()
     if n==0:
         return Counter({ZERO:1})
     return Counter(tuple(map(sum,zip(*slot,strict=True))) for slot in combinations_with_replacement(VECTOR,n))

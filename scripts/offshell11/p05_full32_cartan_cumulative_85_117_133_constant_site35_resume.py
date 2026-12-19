@@ -1,0 +1,381 @@
+#!/usr/bin/env python3
+"""Resume site 35 from its exact, non-replayed cubic checkpoint."""
+from argparse import ArgumentParser
+from collections import Counter, defaultdict
+from fractions import Fraction as F
+from functools import lru_cache
+import gzip
+from hashlib import sha256
+from itertools import product
+import json
+from pathlib import Path
+import resource
+from time import monotonic
+
+import p05_full32_cartan_cumulative_85_117_suffix as X
+import p05_full32_cartan_cumulative_85_117_site104_finish as Y
+from p05_full32_cartan_85_joint_low_augmentation_audit import rank
+
+K,V,LC,P,E,S,C,W,L,J,M,cl,A,H=X.K,X.V,X.LC,X.P,X.E,X.S,X.C,X.W,X.L,X.J,X.M,X.cl,X.A,X.H
+put,accum,mpack,gzwrite=X.put,X.accum,X.mpack,X.gzwrite
+CARRY='5701333df3fda428b031dafadf22e35a03a2e302795785484c74dcfa7639d919'
+AUDIT='1831441f5400466b3477180ed95ae9aa3fa7ded1c7c80d70c89e59ce8125fc36'
+PAIRS='fbb0cd5df271f59374d63abe01e04ed3e8ac70d4043b89f10406b232c256ddeb'
+ORDERED='9a916f9cff6f0e32bf6d342a03599c1dadbec46384091f9b55f9ee6a808ba55b'
+MODES=(-1,0,1)
+VALS=(-1,0,1,2,3)
+CUBIC={v:[(s,v-s) for s in range(-2,3) if v-s in MODES] for v in VALS}
+SITE=35
+INHERITED=73
+BASE_RANK=52
+SEALED=[6,7,26,27,28,29,30,32,33,34,36,42,44,45,46,47,48,49,55,56,59,61,62,63,64,65]
+LOW_SOURCE='a9cea2764bbe315a9c7936e8143f936ec394b02d0ca8d5fa3ae0814d2bbf6665'
+CARRY_STEM="p05_full32_cartan_cumulative_85_117_133_constant_site32_contract"
+NATIVE_STEM='p05_full32_cartan_cumulative_85_117_133_constant_site35'
+NATIVE='8f679caa74afc3cd7108681d76b4b8bd72b96413d78b6a80e99b327b511c69e2'
+NATIVE_AUDIT='34f2fb2bf3432d11bb3dddb1333e767dc3f528cfca450eafb68525968395d3e4'
+PARTIAL='be0ac524968bc95a4cf822d893086d96d8b173a2a0d6f78f51662d2cef118620'
+LABEL='triple:0;1'
+CURSOR=617
+
+
+def dot(a,b):
+    return sum(x*y for x,y in zip(a,b))
+
+
+def decode(v):
+    out={tuple(k):F(x) for k,x in v}
+    assert len(out)==len(v) and all(out.values())
+    return out
+
+
+def load(meta):
+    raw=(P/meta['file']).read_bytes()
+    assert sha256(raw).hexdigest()==meta['sha256']
+    return json.loads(gzip.decompress(raw))
+
+
+def pack_native(v):
+    return [(k,str(x)) for k,x in v.items()]
+
+
+def add(*vals):
+    out={}
+    for v in vals:
+        accum(out,1,v)
+    return out
+
+
+def main():
+    p=ArgumentParser(description=__doc__)
+    p.add_argument('out',type=Path)
+    a=p.parse_args()
+    assert not a.out.exists()
+    start=monotonic()
+    carry=E.hash_check(CARRY_STEM+'-20261204.json',CARRY)
+    audit=E.hash_check(CARRY_STEM+'_audit-20261204.json',AUDIT)
+    assert audit['receipt']==CARRY and audit['homogeneous_directions']==INHERITED
+    assert carry['site_complete'] and not carry['gate_decided'] and carry['site_index']==32
+    base=E.hash_check('p05_full32_cartan_85_joint_constant_r0-20261204.json',H.BASE)
+    ids=list(map(tuple,carry['column_ids']))
+    assert ids==list(map(tuple,base['column_ids'])) and len(set(ids))==125
+    assert ids[-2:]==[('pole',0),('pole',1)]
+    prior=carry['linear_comparison']
+    assert prior['rank']==prior['augmented_rank']==BASE_RANK
+    x0=list(map(F,prior['particular']))
+    def dense(v):
+        t=decode(v)
+        assert t.keys()<=set(ids)
+        return [t.get(k,F(0)) for k in ids]
+    Z=[dense(v) for v in prior['homogeneous_kernel_sparse']]
+    assert len(Z)==INHERITED
+    old=[dense(r['nonzero_left'])+[F(r['target'])] for r in carry['rows']]
+    assert len(old)==BASE_RANK and Counter(r['order'] for r in carry['rows'])=={-2:2,-1:24,0:26}
+    assert sorted(r['chart_row_index'] for r in carry['rows'] if not r['order'])==SEALED
+    sq=E.hash_check('p05_full32_cartan_cumulative_85_117_constant-20261204.json',PAIRS)
+    assert sorted(map(int,sq['full_stencil_checkpoints']))==[6,7,55,56]
+    costs={int(i):v['valuation2_stencil_nnz'] for i,v in sq['priced_sites'].items() if int(i) not in SEALED}
+    assert len(costs)==33 and min(costs,key=lambda i:(costs[i],i))==SITE
+    assert sorted((v,i) for i,v in costs.items())[:3]==[(1270,35),(1310,39),(1322,31)]
+    i=str(SITE)
+    site=base['rows'][SITE]['target_coordinate']
+    n,r,u,m=site
+    assert (n,r,u,len(m))==(5,3,30,14)
+    source=E.hash_check('p05_full32_cartan_cumulative_85_117_n9r2_final-20261204.json',LOW_SOURCE)
+    assert i not in sq['full_stencil_checkpoints']
+    low_meta=source['new_stencils'][i]
+    high_meta=sq['priced_sites'][i]['artifact']
+    low,high=load(low_meta),load(high_meta)
+    assert site==low['target']==high['target']==sq['priced_sites'][i]['site']
+    assert low['source_valuation2_receipt']==high_meta['sha256']
+    assert [low_meta['sha256'],high_meta['sha256']]==[
+        'b23247968f0301a663c5b7ce39384dafc827e291d7b25ad1d91860e589e2a3e5',
+        '32088d15fa9e57e1685a3159cfd5401b975317dc7c7feddfd4f62576bc0c7e6f']
+    pairs={s:decode(z) for s,z in enumerate((low['input_valuation0'],low['input_valuation1'],high['input_valuation2']))}
+    assert list(map(len,pairs.values()))==[1380,2416,costs[SITE]]==[1380,2416,1270]
+    assert all(rr+16-mm.bit_count()==5+2*s for s,y in pairs.items() for rr,uu,mm in y)
+    assert Counter(v for v in VALS for w in product(MODES,repeat=3) if sum(w)==v)=={-1:6,0:7,1:6,2:3,3:1}
+    assert all(len([w for w in product(MODES,repeat=3) if (w[0]+w[1],w[2]) in CUBIC[v]])==
+               len([w for w in product(MODES,repeat=3) if sum(w)==v]) for v in VALS)
+    pre=E.hash_check(NATIVE_STEM+'-20261204.json',NATIVE)
+    pre_audit=E.hash_check(NATIVE_STEM+'_audit-20261204.json',NATIVE_AUDIT)
+    assert pre_audit['receipt']==NATIVE and pre['carry_receipt']==CARRY
+    assert not pre['site_complete'] and pre['rows']==carry['rows'] and pre['linear_comparison']==prior
+    assert pre['column_ids']==carry['column_ids'] and pre['target_coordinate']==site
+    assert pre['reusable_partial_work']['sha256']==PARTIAL
+    state=load(pre['reusable_partial_work'])
+    assert state['index']==SITE and state['site']==site
+    assert not any(state[k] for k in ('physical_progress','physical','pullbacks'))
+    prior_parts=state['parts'].copy()
+    r0=prior_parts[LABEL]
+    assert r0['cursor']==CURSOR and len(r0['entries'])==1380
+    assert r0['entries'][CURSOR]==[[1,246,55290],'32'] and len(r0['accumulator'])==11842
+    assert (pre_audit['cursor'],pre_audit['label'],pre_audit['unread_in_factor'])==(CURSOR,LABEL,763)
+    done=set(pre_audit['complete_factors'])
+    assert set(prior_parts)==done|{LABEL}
+    traversal=[f'triple:{s};{c}' for v in (3,2,1,0,-1) for s,c in CUBIC[v]]
+    assert set(traversal[:traversal.index(LABEL)])=={k for k in done if k.startswith('triple:')}
+    assert traversal[traversal.index(LABEL)+1:]==pre_audit['later_factors']
+    assert set(state['complete'])=={'pairs'}
+    for s,v in state['complete']['pairs'].items():
+        saved=decode(v)
+        if int(s)>=0:
+            assert saved==pairs[int(s)]
+        pairs[int(s)]=saved
+    assert {s:len(v) for s,v in pairs.items()}=={-2:8,-1:272,0:1380,1:2416,2:1270}
+    for st in state['parts'].values():
+        st['accumulator']=decode(st['accumulator'])
+    mt=A.LiveMeter()
+    doc=dict(schema='p05-cumulative-85-117-133-constant-site35-resume-v1',roots=[85,117,133],
+        polynomial='A^3-80 A^2+1536 A',order=0,mode_sign='A Laurent order is negative mode',
+        carry_receipt=CARRY,carry_audit=AUDIT,base_receipt=H.BASE,full_original_domain=K.PARAM,
+        column_ids=ids,inherited_directions=INHERITED,rows=carry['rows'].copy(),linear_comparison=prior,
+        site_index=SITE,target_coordinate=site,selection_rule=pre['selection_rule'],
+        complete_sites_excluded=SEALED,valuation2_support_screen=costs,pair_chart_receipt=PAIRS,
+        secondary_pair_receipt=LOW_SOURCE,archived_pair_support=[1380,2416,1270],
+        measured_outer_support=pre['measured_outer_support'],
+        archived_pairs=[low_meta,high_meta],cubic=CUBIC,source_order_binding=ORDERED,
+        excluded_input_orders=[-3,-2],absence_reason=pre['absence_reason'],
+        native_receipt=NATIVE,native_audit=NATIVE_AUDIT,previous_partial=pre['reusable_partial_work'],
+        resume=dict(label=LABEL,index=CURSOR,first_unread=r0['entries'][CURSOR],
+                    accumulator_nnz=len(r0['accumulator']),inputs_remaining=763,
+                    inherited_complete_parts=sorted(done),ordered_suffix=pre_audit['later_factors']),
+        no_negative_or_pilot_replay=True,no_completed_factor_replay=True,no_repricing=True,
+        no_smaller_pencil_constraints=True,work_cap=S.CAP,gate_decided=False,site_complete=False)
+    def checkpoint():
+        K.commit(a.out,doc|dict(metered_total=mt.work,cost_by_stage=dict(mt.buckets),
+                    elapsed=monotonic()-start,peak_rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss))
+    checkpoint()
+
+    @lru_cache(maxsize=32768)
+    def reflected(u,m):
+        t,sg=J.EV.signed_complement(m)
+        assert J.EV.signed_complement(t)==(m,sg)
+        return t,sg*(-1)**u.bit_count()
+
+    try:
+        q=X.compiler(mt)
+        outer={int(s):decode(v) for s,v in state['outer'].items()}
+        assert set(outer)==set(MODES)
+        def compose(v,count,mode,label):
+            if label in prior_parts:
+                rec=state['parts'][label]
+                assert decode(rec['entries'])==v and (rec['count'],rec['mode'])==(count,mode)
+                offset=rec['cursor']
+                y=rec['accumulator']
+                if label in done:
+                    assert offset==len(rec['entries'])
+                    return y
+                assert label==LABEL and offset==CURSOR
+                native=[(tuple(k),F(x)) for k,x in rec['entries']]
+            else:
+                y={}
+                offset=0
+                native=list(v.items())
+                rec=dict(count=count,mode=mode,entries=pack_native(v),cursor=0,accumulator=y)
+                state['parts'][label]=rec
+            for j,((rr,uu,mm),x) in enumerate(native[offset:],offset):
+                mt.stage=('literal inner term',SITE,label,j,(rr,uu,mm))
+                w=q(count,rr,uu,mm,mode)
+                mt.inc(len(w))
+                accum(y,x,w)
+                rec['cursor']=j+1
+            assert all(rr+16-mm.bit_count()==count+2*mode for rr,uu,mm in y)
+            return y
+        mt.part='remaining_ordered_cubic_inputs'
+        cubic={}
+        for v in (3,2,1,0,-1):
+            cubic[v]=add(*(compose(pairs[s],n+2*s,c,f'triple:{s};{c}') for s,c in CUBIC[v]))
+        combined={v:cubic[v].copy() for v in VALS}
+        for v in VALS:
+            accum(combined[v],-80,pairs.get(v,{}))
+            accum(combined[v],1536,outer.get(v,{}))
+        assert all(rr+16-mm.bit_count()==5+2*v for v,y in combined.items() for rr,uu,mm in y)
+        state['complete'].update(cubic={v:mpack(y) for v,y in cubic.items()},
+                                 combined={v:mpack(y) for v,y in combined.items()})
+        checkpoint()
+
+        mt.part='physical_bank_setup'
+        E.hash_check('p05_full32_cartan_pinned_theta_eigenlifts-20261204.json',E.EIGEN)
+        r1=E.hash_check('p05_full32_cartan_85_joint_constant_r1-20261204.json',base['original_receipt'])
+        r2=E.hash_check('p05_full32_cartan_85_joint_constant_r2_from_fixed_bank-20261204.json',r1['original_receipt'])
+        r3=E.hash_check('p05_full32_cartan_85_joint_constant_r3-20261204.json',r2['original_receipt'])
+        neg=E.hash_check('p05_full32_cartan_85_joint_laurent_completion-20261204.json',r3['original_receipt'])
+        r4=E.hash_check('p05_full32_cartan_85_joint_disjoint_constant-20261204.json',neg['original_receipt'])
+        ordered=E.hash_check('p05_full32_cartan_cumulative_85_117_final3-20261204.json',ORDERED)['ordered_count9_banks']
+        assert ordered['1'][1]['sha256']=='31f75d17a7f1b87c2534e9a22cea9b1bad54f83f56c234f8c94be890557ce312'
+        assert ordered['2'][1]['sha256']=='9992dd7e4ef7182424945d39c85875e511c8d92ddc96f222a23fb35ce8e6de38'
+        c5=LC.bank(r4)
+        c7={r:load(meta)['columns'] for r in range(3)
+            for meta in [base['source_basis_checkpoints'][f'count7_r{r}']]}
+        p0=E.hash_check('p05_full32_cartan_85_joint_poles-20261204.json',K.POLE)
+        _,p3,_=J.poles()
+        w,bind=C.stored_wave()
+        assert bind==base['actual_physical_binding']==carry['actual_source_binding']['wave']
+        banks={3:[L.lin(v,p3) for v in p0['exact_negative_parameter_kernel']]+[w],
+               5:[v for rr,cols in sorted(c5.items()) for v in cols],
+               7:[{(rr,u,tuple(m)):F(x) for (rr,u,m),x in col} for rr,cols in sorted(c7.items()) for col in cols]}
+        bank_ids={5:[(5,rr,j) for rr,cols in sorted(c5.items()) for j in range(len(cols))],
+                  7:[(7,rr,j) for rr,cols in sorted(c7.items()) for j in range(len(cols))]}
+        assert list(map(len,banks.values()))==[3,34,55]
+        transforms={}
+        for rr in (1,2):
+            fm,om=ordered[str(rr)]
+            o,fix=load(om),load(fm)['columns']
+            assert o['column_ids']==[[9,rr,j] for j in range(17)] and o['fixed_bank_receipt']==fm['sha256']
+            if rr==1:
+                assert o['normalization']=='G(w)'
+            T=[list(map(F,v)) for v in o['columns']]
+            assert len(T)==17 and all(len(v)==len(fix) for v in T)
+            transforms[rr]=T
+            banks[9,rr]=[{(r,u,tuple(m)):F(x) for (r,u,m),x in col} for col in fix]
+            assert all(r==rr for b in banks[9,rr] for r,u,m in b)
+        doc['actual_source_binding']=dict(wave=bind,pole_receipt=K.POLE,signed_volume=E.EIGEN,
+                    count7=base['source_basis_checkpoints'],count9=ordered,count5_receipt=neg['original_receipt'],
+                    count9_normalization={'1':'bare self-plus','2':'bare minus signed reflection'})
+        groups=defaultdict(list)
+        for key,cols in banks.items():
+            cnt=key[0] if isinstance(key,tuple) else key
+            for j,v in enumerate(cols):
+                mt.stage=('index bank',key,j)
+                mt.inc(len(v))
+                assert all(r+16-len(m)==cnt for r,u,m in v)
+                for rr in {rr for rr,uu,mm in v}:
+                    groups[key,rr].append(j)
+        f=M.Coefficients()
+        cw,nodes,orb=W.orbit(f)
+        hh=K.actual_h_functionals(f,cw,orb)
+        readers={}
+        def section(key,r,u,m):
+            w=tuple(x-y for x,y in zip(cl.sum_weight(m),L.weights[u]))
+            h=hh.get((r,w),{})
+            js=groups[key,r]
+            if not h or not js:
+                return []
+            if (key,r) not in readers:
+                readers[key,r]=A.CheckedReader(nodes,[banks[key][j] for j in js],mt)
+            return list(zip(js,readers[key,r].ev(h,u,m,r)))
+        def read(key,kind,v):
+            native=list(v.items())
+            acc=[F(0)]*len(banks[key])
+            tag=f'{key}:{kind}'
+            record=dict(entries=pack_native(v),cursor=0,partial=acc)
+            state['physical_progress'][tag]=record
+            for j,((rr,uu,mm),c) in enumerate(native):
+                mt.stage=('literal physical contraction',SITE,tag,j,(rr,uu,mm))
+                b=([(i,banks[key][i].get((rr,uu,mm),0)) for i in groups[key,rr]]
+                   if kind=='direct' else section(key,rr,uu,mm))
+                mt.inc(len(b))
+                for i,x in b:
+                    if x:
+                        acc[i]+=c*x
+                record['cursor']=j+1
+            state['physical_progress'].pop(tag)
+            state['physical'][tag]=list(map(str,acc))
+            return acc
+
+        plain=defaultdict(dict)
+        fold=defaultdict(dict)
+        for v,U in combined.items():
+            for (rr,uu,mm),x in U.items():
+                nn=5+2*v
+                put(plain[nn],(rr,uu,mm),x)
+                put(fold[nn],(rr,uu,mm),x)
+                t,sg=reflected(uu,mm)
+                put(fold[rr+16-t.bit_count()],(rr,uu,t),-sg*x)
+        def pre(table,n,sec):
+            k=n+2*sec
+            out={}
+            for (r,u,m),x in add(V.pre_d(table.get(k,{}),0),V.pre_d(table.get(k+2,{}),1)).items():
+                rr=r-2*sec
+                assert rr+16-len(m)==n
+                if rr>=0:
+                    put(out,(rr,u,m),x)
+            return out
+        req={}
+        for key in banks:
+            nn=key[0] if isinstance(key,tuple) else key
+            for sec,kind in enumerate(('direct','section')):
+                z=pre(plain if key==(9,1) else fold,nn,sec)
+                if nn==9:
+                    z={k:x for k,x in z.items() if k[0]==key[1]}
+                state['pullbacks'][f'{key}:{kind}']=pack_native(z)
+                req[key,kind]=z
+        sp=a.out.with_name(a.out.stem+'-stencils.json.gz')
+        doc['stencils']=gzwrite(sp,state|dict(parts={
+            k:v|{'accumulator':mpack(v['accumulator'])} for k,v in state['parts'].items()}))
+        checkpoint()
+        mt.part='ordered_source_and_wave_reads'
+        heads={}
+        for key in banks:
+            ds=read(key,'direct',req[key,'direct'])
+            hs=read(key,'section',req[key,'section'])
+            v=[x-y for x,y in zip(ds,hs)]
+            if key==3:
+                heads.update({('pole',j):-v[j] for j in (0,1)})
+                target=v[2]
+            elif key==5 or key==7:
+                heads.update(zip(bank_ids[key],v))
+            else:
+                rr=key[1]
+                heads.update({(9,rr,j):dot(t,v) for j,t in enumerate(transforms[rr])})
+        assert set(heads)==set(ids)
+        row=[heads[k] for k in ids]+[target]
+        new=[dot(z,row[:-1]) for z in Z]
+        residual=target-dot(x0,row[:-1])
+        doc['inherited_restriction']=dict(read=list(map(str,new)),target_minus_particular=str(residual),
+                                          coefficient_rank=int(any(new)),augmented_rank=int(bool(any(new) or residual)))
+        panel=old+[row]
+        fit=K.kernel_ids(panel,ids)
+        k0,k1=rank([r[:-1] for r in panel]),rank(panel)
+        assert (k0,k1)==(fit['rank'],fit['augmented_rank'])==(BASE_RANK+int(any(new)),BASE_RANK+int(bool(any(new) or residual)))
+        if k0<k1:
+            left={j:{i:v[j] for i,v in enumerate(panel) if v[j]} for j in range(125)}
+            _,ker=cl.exact_kernel(left,len(panel))
+            d=next(v for v in ker if dot(v,[r[-1] for r in panel]))
+            assert all(not dot(d,[r[j] for r in panel]) for j in range(125))
+            doc.update(gate_decided=True,separator=dict(weights=list(map(str,d)),
+                target=str(dot(d,[r[-1] for r in panel])),all_125_columns_checked=True))
+        else:
+            x=list(map(F,fit['particular']))
+            assert all(dot(x,r[:-1])==r[-1] for r in panel)
+            kernel=[dense(v) for v in fit['homogeneous_kernel_sparse']]
+            assert len(kernel)==rank(kernel)==125-k0
+            assert all(not dot(z,r[:-1]) for z in kernel for r in panel)
+        doc['rows'].append(dict(chart_row_index=SITE,target_coordinate=site,order=0,
+            nonzero_left=[(k,str(x)) for k,x in heads.items() if x],target=str(target),
+            component_vectors=state['physical']))
+        doc.update(site_complete=True,linear_comparison=fit,no_positive_order_test=True,full_membership=False)
+    except (S.Bound,C.Stop) as ex:
+        doc['measured_blocker']=list(ex.args)
+        for v in state['parts'].values():
+            v['accumulator']=mpack(v['accumulator'])
+        for v in state['physical_progress'].values():
+            v['partial']=list(map(str,v['partial']))
+        doc['reusable_partial_work']=gzwrite(a.out.with_name(a.out.stem+'-partial.json.gz'),state)
+    finally:
+        checkpoint()
+
+
+if __name__=='__main__':
+    main()

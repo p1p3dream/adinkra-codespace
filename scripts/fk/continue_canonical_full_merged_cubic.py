@@ -36,6 +36,33 @@ def prefix(anchor, upto):
                 anchor / "complete-prefix" / f"terminal-g{g}.json") for g in range(upto+1)}
 
 
+def recovered_shards(root, reference, cfg):
+    """Adopt only already sealed groups, revalidating payload and source."""
+    require(root.is_dir() and root.name.startswith("fk-full-merged-cubic-tail."),
+            "invalid recovery run")
+    collected = {}
+    for path in sorted(root.glob("authenticated-full-g??.json")):
+        g = int(path.stem[-2:])
+        require(g in reference and g not in collected, f"unexpected previous group {g}")
+        receipt = read(path)
+        options = [p for p in root.glob(f"complete-merged-g{g:02}-r*/cubic-g{g:02}-w*.json")
+                   if sha256(p.read_bytes()).hexdigest() == receipt["report_sha256"]]
+        require(len(options) == 1, f"missing or duplicate previously approved report for {g}")
+        _, check = authenticate(g, options[0], reference[g], cfg)
+        require(receipt == check, f"receipt altered for {g}")
+        collected[g] = options[0], reference[g]
+    return collected
+
+
+def group_env(env, group):
+    out = env.copy()
+    if 10 <= group <= 17:
+        out["ADYNKRA_FK_B5_10001_CORRECTED"] = "1"
+    else:
+        out.pop("ADYNKRA_FK_B5_10001_CORRECTED", None)
+    return out
+
+
 def selected_status(anchor):
     verified=set()
     files=sorted(anchor.glob("all-projected-??-groups.json"))
@@ -75,9 +102,16 @@ def main():
     p.add_argument("--wait-b5", nargs=2, metavar=("PID", "START_TICKS"))
     p.add_argument("--preflight", type=int, metavar="LAST_COMPLETE_PREFIX_GROUP")
     p.add_argument("--recover-prefix", type=int, metavar="LAST_COMPLETE_PREFIX_GROUP")
+    p.add_argument("--recover-run", type=Path, action="append", default=[],
+                   help="replay and adopt already authenticated groups; repeat for multiple runs")
+    p.add_argument("--recover-run-check-only", action="store_true")
     a = p.parse_args()
     require(sum(x is not None for x in (a.wait_b5,a.preflight,a.recover_prefix))==1,
             "choose preflight, queued production, or checkpoint-prefix recovery")
+    require(not a.recover_run or a.recover_prefix is not None,
+            "previous run adoption requires a recovery prefix")
+    require(not a.recover_run_check_only or a.recover_run,
+            "check-only mode requires a previous run")
     anchor = a.anchor.resolve(strict=True)
     executable = anchor / "target/release/adinkra-codespace"
     require(sha256(executable.read_bytes()).hexdigest() == a.executable_sha256, "binary identity changed")
@@ -101,6 +135,11 @@ def main():
         log({"recover_after_failed_full_g7_workspace_limit":True,"failed_log_sha256":sha256(failure).hexdigest()})
         collected=prefix(anchor,a.recover_prefix)
         routed.update({g:anchor/"complete-prefix"/f"terminal-g{g}.json" for g in range(7,18)})
+        for prev in a.recover_run:
+            seen=recovered_shards(prev.resolve(strict=True),routed,cfg)
+            require(not (collected.keys() & seen.keys()), "prefix and recovered groups overlap")
+            collected.update(seen)
+            log({"adopted_previous_full_groups":sorted(seen)})
     else:
         pid, ticks = a.wait_b5
         log({"waiting_for_repaired_B5_full_prefix":int(pid),"groups_after_prefix":list(routed)})
@@ -110,6 +149,10 @@ def main():
                 (BASE/"b5-prefix-finished.utc").is_file(), "full repaired B5 prefix did not finish")
         collected = prefix(anchor,17)
     snapshot = join(collected,cfg)
+    if a.recover_run_check_only:
+        log({"recovered_full_columns":snapshot["columns"],
+             "ranks":{p:z["rank"] for p,z in snapshot["by_prime"].items()}})
+        return
     write(Path(f"full-merged-through-g{max(collected)}.json"),snapshot)
     require(sha256(executable.read_bytes()).hexdigest() == a.executable_sha256, "binary changed while waiting")
     env = fixed_env()
@@ -120,9 +163,9 @@ def main():
         return sum(r["raw_terms_by_lane"] if g>=18 else r["result"][0]["raw_terms_per_column"])
     estimate = {g:raw_count(g,source) for g,source in routed.items()}
     write(Path("tail-work-estimates.json"),estimate)
-    pending = set(routed)
+    pending = set(routed) - set(collected)
     caps = {g:17*SLAB for g in pending}
-    if recovery:
+    if recovery and 7 in pending:
         caps[7]=21*SLAB
     attempt = {g:0 for g in pending}
     defer = {g:0 for g in pending}
@@ -137,13 +180,13 @@ def main():
             continue
         g = min(ready,key=lambda i:(i not in verified, i>=10, i if i<10 else estimate[i], i))
         attempt[g] += 1
-        out = Path(f"complete-merged-g{g:02}-r{attempt[g]}")
+        out = Path.cwd()/f"complete-merged-g{g:02}-r{attempt[g]}"
         log({"start_full_group":g,"attempt":attempt[g],"gpu_free_mib":free,"workspace_cap":caps[g],
-             "raw_terms":estimate[g]})
+             "raw_terms":estimate[g], "source_chart":"corrected-B5-10001" if 10 <= g <= 17 else "default"})
         with out.with_suffix(".log").open("x") as handle:
             rc = sp.run(["/usr/bin/time","-f","%e %U %S","-o",str(out.with_suffix(".time")),
                          str(executable),CMD,str(g),MAPS,str(out),"all","0",str(caps[g])],
-                        stdout=handle,stderr=sp.STDOUT,env=env).returncode
+                        stdout=handle,stderr=sp.STDOUT,env=group_env(env,g),cwd=anchor).returncode
         if rc:
             msg = out.with_suffix(".log").read_text(errors="replace")
             if matches := list(CAP.finditer(msg)):

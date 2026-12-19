@@ -223,6 +223,8 @@ fn main() {
         "perm-atlas-build" => cmd_perm_atlas_build(&args),
         "perm-atlas-verify" => cmd_perm_atlas_verify(),
         "perm-garden-scan" => cmd_perm_garden_scan(&args),
+        "perm-garden-theorem-export" => cmd_perm_garden_theorem_export(&args),
+        "perm-garden-signing-symmetries" => cmd_perm_garden_signing_symmetries(&args),
         "perm-hypergraph-build" => cmd_perm_hypergraph_build(&args),
         "perm-hypergraph-verify" => cmd_perm_hypergraph_verify(),
         "perm-hypergraph-controls-build" => cmd_perm_hypergraph_controls_build(&args),
@@ -579,6 +581,12 @@ fn print_usage(prog: &str) {
     eprintln!("  perm-atlas-verify       Verify graphs, paper correlators, cosets, and embeddings");
     eprintln!("  perm-garden-scan [json]");
     eprintln!("                          Solve Garden signs for all 5,040 R8 cosets");
+    eprintln!("  perm-garden-theorem-export [dir]");
+    eprintln!("                          Export all 5,040 canonical signed theorem corpora");
+    eprintln!("  perm-garden-signing-symmetries [json]");
+    eprintln!(
+        "                          Count Garden signings satisfying the atlas symmetry classes"
+    );
     eprintln!("  perm-hypergraph-build [data-json] [validation-json]");
     eprintln!("                          Discover exact S4/S8 unsigned constraint hypergraphs");
     eprintln!("  perm-hypergraph-verify Verify the unlabeled clique and incidence calculation");
@@ -977,6 +985,55 @@ fn cmd_perm_garden_scan(args: &[String]) {
         report.normalizer.normalizer_order,
         report.passed
     );
+}
+
+fn cmd_perm_garden_theorem_export(args: &[String]) {
+    let output = args
+        .get(2)
+        .map(String::as_str)
+        .unwrap_or("data/permutahedron_s8_garden_theorem_corpora");
+    let report = permutahedron_garden::write_garden_theorem_export(std::path::Path::new(output));
+    println!(
+        "{{\"output\":{},\"corpus_count\":{},\"signable_cosets\":{},\"dense_residual_entries\":{},\"passed\":{}}}",
+        serde_json::to_string(output).unwrap(),
+        report.corpus_count,
+        report.signable_cosets,
+        report.dense_residual_entries,
+        report.passed
+    );
+    if !report.passed {
+        std::process::exit(2);
+    }
+}
+
+fn cmd_perm_garden_signing_symmetries(args: &[String]) {
+    let output = args
+        .get(2)
+        .map(String::as_str)
+        .unwrap_or("data/permutahedron_s8_garden_signing_symmetries.json");
+    let report =
+        permutahedron_garden::write_garden_signing_symmetry_report(std::path::Path::new(output));
+    println!(
+        "{{\"output\":{},\"cosets_scanned\":{},\"canonical_square_symmetric\":{},\"any_square_symmetric\":{},\"all_square_symmetric\":{},\"canonical_distinct_product_antisymmetric\":{},\"any_distinct_product_antisymmetric\":{},\"all_distinct_product_antisymmetric\":{},\"passed\":{}}}",
+        serde_json::to_string(output).unwrap(),
+        report.cosets_scanned,
+        report.square_symmetric.cosets_with_canonical_property,
+        report.square_symmetric.cosets_with_any_signing,
+        report.square_symmetric.cosets_with_all_signings,
+        report
+            .distinct_product_antisymmetric
+            .cosets_with_canonical_property,
+        report
+            .distinct_product_antisymmetric
+            .cosets_with_any_signing,
+        report
+            .distinct_product_antisymmetric
+            .cosets_with_all_signings,
+        report.passed
+    );
+    if !report.passed {
+        std::process::exit(2);
+    }
 }
 
 fn cmd_perm_hypergraph_build(args: &[String]) {

@@ -8,6 +8,7 @@ from hashlib import sha256
 from itertools import combinations
 import json
 from pathlib import Path
+from time import perf_counter
 
 import numpy as np
 
@@ -76,7 +77,9 @@ def select(fixture, data, sector, grades):
     return S,sd,vd,H[1:].reshape(320,320),rows
 
 
-def run(clifford,metric,plan,readout,sector,inputs,out,device_inputs=(),grades=()):
+def run(clifford,metric,plan,readout,sector,inputs,out,device_inputs=(),grades=(),
+        cuda_ext=None,cuda_literal=False,cuda_controls=0,cuda_pullback=False,cuda_project=False):
+    start=perf_counter()
     c,m,t=(k.read_bytes() for k in (clifford,metric,readout))
     assert sha256(c).hexdigest()==GAMMA_PIN and sha256(m).hexdigest()==METRIC_PIN
     assert sha256(plan.read_bytes()).hexdigest()==oracle.PLAN_SHA
@@ -93,10 +96,13 @@ def run(clifford,metric,plan,readout,sector,inputs,out,device_inputs=(),grades=(
     index={v:q for q,v in enumerate(labs)}
     forms,W,checked=strict_covectors(cl,sd,vd,labs)
     columns=source_bands(sector,inputs,device_inputs)
-    addr={(r,k):{tuple(x):i for i,x in enumerate(l)} for r,k,l,*_ in columns}
+    addr={} if cuda_pullback else {(r,k):{tuple(x):i for i,x in enumerate(l)} for r,k,l,*_ in columns}
+    wanted={r for r,k,*_ in columns if k=="H"}
+    scalar={r for r,k,*_ in columns if k=="scale"}
     count=sum(q[4] for q in columns)
     out.mkdir(exist_ok=False,parents=True)
     results={}
+    clocks={}
     for p,i in FIELDS.items():
         if any(str(p) not in c[3] for c in columns):
             continue
@@ -105,11 +111,8 @@ def run(clifford,metric,plan,readout,sector,inputs,out,device_inputs=(),grades=(
         pull,forward_controls,transpose_controls=adjoint(b,p)
         # Each raw operator is D_j on a literal scalar A3 component.
         weights=field_matmul(residues(W,p,i),change.T,p)
-        assert all(pow(540,-1,p)*540%p==1 for _ in range(1))
         weights=weights*pow(540,-1,p)%p
         requests=defaultdict(list)
-        wanted={r for r,k in addr if k=="H"}
-        scalar={r for r,k in addr if k=="scale"}
         for row,(word,lab) in enumerate(rows):
             for k,form in enumerate(forms):
                 v=defaultdict(int)
@@ -122,7 +125,7 @@ def run(clifford,metric,plan,readout,sector,inputs,out,device_inputs=(),grades=(
 
         all_ops=oracle.TRI+tuple((j,) for j in range(32))
         # Cache only form-independent word paths, with a bounded entry count.
-        @lru_cache(maxsize=128)
+        @lru_cache(maxsize=1024)
         def frame_paths(word):
             by={}
             addresses={}
@@ -140,13 +143,55 @@ def run(clifford,metric,plan,readout,sector,inputs,out,device_inputs=(),grades=(
 
         regs=[defaultdict(lambda:defaultdict(int)) for _ in rows]
         nforms=0; form_words=0
+        device=None
+        t1=perf_counter()
+        if cuda_ext:
+            from frozen_strict_curvature_cuda import ExteriorCUDA
+            device=ExteriorCUDA(cuda_ext,h,change,np.array(oracle.TRI,dtype=np.int32),p)
+            if cuda_literal:
+                device.load_plan(plan,cl,br,mom,i)
+            if cuda_pullback:
+                device.load_pullback(b,columns,requests,len(rows))
+            if cuda_project:
+                device.load_projection(columns)
+        clock=dict(device_setup_seconds=perf_counter()-t1,literal_bank_seconds=0.,
+                   exterior_transform_seconds=0.,sparse_pullback_seconds=0.)
+        clocks[str(p)]=clock
         for form, req in requests.items():
             if not req:
                 continue
-            C,L,Z=oracle.make_bank(cl,plan,form,br,mom)
-            X,Y=transform_bank(C,L,change,h,p,return_arrays=True)
-            bank=np.column_stack((X,Y))
+            t0=perf_counter()
+            if cuda_pullback:
+                bank,Z=device.pull_form(form,nforms<cuda_controls)
+                if bank is not None:
+                    C,L,Z0=oracle.make_bank(cl,plan,form,br,mom)
+                    X,Y=transform_bank(C,L,change,h,p,return_arrays=True)
+                    assert np.array_equal(Z,Z0) and np.array_equal(bank[:,:4960],X)
+                    assert np.array_equal(bank[:,4960:],Y)
+                nforms+=1
+                form_words+=len({w for _,w,_ in req})
+                clock["device_form_and_pull_wall_seconds"]=clock.get("device_form_and_pull_wall_seconds",0)+perf_counter()-t0
+                if nforms%25==0:
+                    print(sector,p,"strict CUDA pullback",nforms,"word pairs",form_words,flush=True)
+                continue
+            if cuda_literal:
+                t1=t0
+                bank,Z=device.form(form)
+                if nforms<cuda_controls:
+                    C,L,Z0=oracle.make_bank(cl,plan,form,br,mom)
+                    X,Y=transform_bank(C,L,change,h,p,return_arrays=True)
+                    assert np.array_equal(Z,Z0) and np.array_equal(bank[:,:4960],X)
+                    assert np.array_equal(bank[:,4960:],Y)
+            else:
+                C,L,Z=oracle.make_bank(cl,plan,form,br,mom)
+                t1=perf_counter()
+                if device is None:
+                    X,Y=transform_bank(C,L,change,h,p,return_arrays=True)
+                    bank=np.column_stack((X,Y))
+                else:
+                    bank=device(C,L)
             sz=field_matmul(field_matmul(change,Z,p),change.T,p)
+            t2=perf_counter()
             @lru_cache(None)
             def form_row(word):
                 ret={}
@@ -169,18 +214,46 @@ def run(clifford,metric,plan,readout,sector,inputs,out,device_inputs=(),grades=(
                         dest[j]+=w*v
             nforms+=1
             form_words+=form_row.cache_info().currsize
+            clock["literal_bank_seconds"]+=t1-t0
+            clock["exterior_transform_seconds"]+=t2-t1
+            clock["sparse_pullback_seconds"]+=perf_counter()-t2
+            if nforms%25==0:
+                print(sector,p,"strict form progress",nforms,"word pairs",form_words,
+                      "path cache",frame_paths.cache_info().currsize,flush=True)
+        if device is not None:
+            assert device.banks==nforms
+            clock["exterior_CUDA_seconds"]=device.device_ms/1000
+            if cuda_pullback:
+                clock["sparse_pullback_CUDA_seconds"]=device.pullback_ms/1000
+                clock["pullback_layout_sha256"]=device.pullback_layout_sha256
+                clock["pullback_requests"]=device.pullback_nrequests
+                clock["pullback_workspace_bytes"]=device.pullback_workspace_bytes
+        clock["banks"]=nforms
         outrows=[]
-        for rr in regs:
-            off=0
-            r={}
-            for g,k,_,fields,n,*_ in columns:
-                r.update((off+j,v) for j,v in apply_row(rr.get((g,k),{}),fields[str(p)],n,p))
-                off+=n
-            assert off==count
-            outrows.append(r)
+        device_rank=None
+        t0=perf_counter()
+        if cuda_project:
+            z,clock["source_basis_CUDA_seconds"],device_rank,clock["rank_CUDA_seconds"]=device.project()
+            assert z.shape==(len(rows),count)
+            clock["source_basis_bytes"]=device.projection_bytes
+            outrows=[{int(j):int(a[j]) for j in np.flatnonzero(a)} for a in z]
+        else:
+            projected_rows=device.pulled_rows() if cuda_pullback else (
+                [rr.get((g,k),{}) for g,k,*_ in columns] for rr in regs)
+            for rr in projected_rows:
+                off=0
+                r={}
+                for raw,(_,_,_,fields,n,*_) in zip(rr,columns,strict=True):
+                    r.update((off+j,v) for j,v in apply_row(raw,fields[str(p)],n,p))
+                    off+=n
+                assert off==count
+                outrows.append(r)
+        clock["row_readback_and_basis_seconds"]=perf_counter()-t0
+        if device is not None:
+            device.close()
         wire=json.dumps(outrows,separators=(",",":")).encode()+b"\n"
         (out/f"rows-{p}.json").write_bytes(wire)
-        rank=solve(outrows,count,p)["rank"]
+        rank=device_rank if device_rank is not None else solve(outrows,count,p)["rank"]
         results[str(p)]={"columns":count,"rank":rank,"matrix_sha256":sha256(wire).hexdigest(),
                          "raw_threeform_components_used":nforms,"form_word_pairs":form_words,
                          "forward_PBW_controls":forward_controls,"transpose_pairing_controls":transpose_controls}
@@ -195,6 +268,14 @@ def run(clifford,metric,plan,readout,sector,inputs,out,device_inputs=(),grades=(
              "literal_potential_kept_before_D":True,
              "complete_selected_Rarita_row_set":not grades,"full_source_membership_claim":False}
     (out/"receipt.json").write_text(json.dumps(receipt,indent=2,sort_keys=True)+"\n")
+    time_receipt=dict(fields=clocks,worker_wall_seconds=perf_counter()-start,
+                      device_literal_banks=cuda_literal,
+                      device_sparse_pullback=cuda_pullback,
+                      device_source_basis=cuda_project,
+                      device_exact_rank=cuda_project,
+                      complete_device_bank_controls_per_field=cuda_controls,
+                      cuda_library_sha256=sha256(cuda_ext.read_bytes()).hexdigest() if cuda_ext else None)
+    (out/"timing.json").write_text(json.dumps(time_receipt,indent=2,sort_keys=True)+"\n")
 
 
 if __name__=="__main__":
@@ -205,6 +286,19 @@ if __name__=="__main__":
     p.add_argument("--input",type=Path,action="append",default=[])
     p.add_argument("--gpu-input",type=Path,nargs=2,action="append",default=[])
     p.add_argument("--rarita-grades",type=int,nargs="+",default=())
+    p.add_argument("--cuda-exterior",type=Path,
+                   help="persistent strict curvature exterior transform .so")
+    p.add_argument("--cuda-literal",action="store_true")
+    p.add_argument("--cuda-controls",type=int,default=0,
+                   help="cross-check this many complete fused banks against the CPU oracle per field")
+    p.add_argument("--cuda-pullback",action="store_true",
+                   help="keep frame and scale pullbacks on the same device as the fused banks")
+    p.add_argument("--cuda-project",action="store_true",
+                   help="project the accumulated rows onto the source basis on the same device")
     a=p.parse_args()
     assert a.input or a.gpu_input
-    run(a.clifford,a.metric,a.plan,a.readout,a.sector,a.input,a.out,a.gpu_input,a.rarita_grades)
+    assert (not a.cuda_literal or a.cuda_exterior) and (not a.cuda_controls or a.cuda_literal) and a.cuda_controls>=0
+    assert not a.cuda_pullback or a.cuda_literal
+    assert not a.cuda_project or a.cuda_pullback
+    run(a.clifford,a.metric,a.plan,a.readout,a.sector,a.input,a.out,a.gpu_input,a.rarita_grades,
+        a.cuda_exterior,a.cuda_literal,a.cuda_controls,a.cuda_pullback,a.cuda_project)
